@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-28T18:08:46Z",
+ "updated": "2026-11-28T19:09:14Z",
  "items": [
+  {
+   "id": "20261128-1830-eisenkot-24h-talks",
+   "time": "2026-11-28T18:30:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Gadi Eisenkot invites Netanyahu to unity talks tonight at Herzliya's Dan Accadia Hotel, saying he will test Likud's rotation offer over the next 24 hours.",
+   "ar": "غادي آيزنكوت يدعو نتنياهو إلى مفاوضات حكومة وحدة الليلة في فندق دان أكاديا في هرتسليا، ويقول إنه سيختبر جدية عرض التناوب الذي قدّمه الليكود خلال 24 ساعة.",
+   "source": {
+    "name": "Ynet",
+    "url": "https://www.ynetnews.com/article/hkuvsqdj7l"
+   }
+  },
+  {
+   "id": "20261128-1829-rubicon-berdiansk-strike",
+   "time": "2026-11-28T18:29:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "Ukraine's Southern Forces say they struck a base of Russia's elite Rubicon drone unit in occupied Berdiansk, with preliminary reports of over 30 troops killed and up to 70 injured.",
+   "ar": "القوات الجنوبية الأوكرانية تقول إنها ضربت قاعدة لوحدة «روبيكون» الروسية للمسيّرات في بيرديانسك المحتلة، وتقارير أولية تتحدث عن مقتل أكثر من 30 عسكرياً وإصابة نحو 70.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/"
+   }
+  },
   {
    "id": "20261128-1730-la-earthquake",
    "time": "2026-11-28T17:30:00Z",
@@ -1674,30 +1698,6 @@
    "source": {
     "name": "Reuters via Investing.com",
     "url": "https://za.investing.com/news/stock-market-news/sp-global-places-nvidia-rating-on-creditwatch-negative-on-rising-management-and-governance-risks-4597377"
-   }
-  },
-  {
-   "id": "20261125-1821-giza-tanker-fire-21-killed",
-   "time": "2026-11-25T18:21:00Z",
-   "theater": "africa",
-   "status": "confirmed",
-   "en": "Egypt's Public Prosecution says it arrested the driver whose car hit a fuel tanker that overturned and burned on Giza's Ring Road; the Health Ministry's final toll is 31 dead, 21 injured.",
-   "ar": "النيابة العامة المصرية تعلن توقيف السائق الذي صدمت سيارته شاحنة وقود انقلبت واحترقت على الطريق الدائري في الجيزة، والحصيلة النهائية لوزارة الصحة 31 قتيلاً و21 جريحاً.",
-   "source": {
-    "name": "Asharq News",
-    "url": "https://asharq.com/reports/204423/%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%A8%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%B6%D8%A8%D8%B7-%D8%A7%D9%84%D9%85%D8%AA%D9%87%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%B3%D8%A8%D8%A8-%D9%81%D9%8A-%D8%AD%D8%A7%D8%AF%D8%AB-%D8%AF%D8%A7%D8%A6%D8%B1%D9%8A-%D8%A7%D9%84%D9%88%D8%B1%D8%A7%D9%82/"
-   }
-  },
-  {
-   "id": "20261125-1812-eisenkot-liberman-defense-justice",
-   "time": "2026-11-25T18:12:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Eisenkot agrees in a coalition deal to give Liberman's Yisrael Beytenu the defence, justice and immigration ministries, per Israel's Channel 13.",
-   "ar": "آيزنكوت يوافق في اتفاق ائتلافي على منح حزب «يسرائيل بيتينو» بزعامة ليبرمان وزارات الدفاع والعدل والهجرة، بحسب القناة 13 الإسرائيلية.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-promise-libermans-party-the-justice-and-defense-portfolios/"
    }
   }
  ]
