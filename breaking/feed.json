@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-28T20:08:34Z",
+ "updated": "2026-11-28T22:10:05Z",
  "items": [
+  {
+   "id": "20261128-2041-madama-palestinian-killed",
+   "time": "2026-11-28T20:41:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Israel's army says troops killed a Palestinian who tried to seize an officer's weapon during a raid in Madama near Nablus, moderately wounding an officer; the PA names him Hakam Faraj, 57.",
+   "ar": "الجيش الإسرائيلي يقول إن جنوده قتلوا فلسطينياً حاول انتزاع سلاح ضابط خلال مداهمة في مادما قرب نابلس، وأصيب ضابط بجروح متوسطة؛ والسلطة الفلسطينية تسمّيه حكم فرج (57 عاماً).",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/palestinian-man-killed-idf-officer-moderately-hurt-in-west-bank-altercation/"
+   }
+  },
   {
    "id": "20261128-1830-eisenkot-24h-talks",
    "time": "2026-11-28T18:30:00Z",
@@ -26,6 +38,18 @@
    }
   },
   {
+   "id": "20261128-1801-iran-downs-drone-hormuz",
+   "time": "2026-11-28T18:01:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's army says its air defences shot down an 'enemy reconnaissance drone' over the Strait of Hormuz, without naming its operator, per state broadcaster IRIB.",
+   "ar": "الجيش الإيراني يقول إن دفاعاته الجوية أسقطت «طائرة استطلاع معادية» فوق مضيق هرمز من دون تحديد الجهة المشغّلة، بحسب التلفزيون الرسمي.",
+   "source": {
+    "name": "IRIB via Anadolu",
+    "url": "https://www.anews.com.tr/middle-east/2026/11/28/iranian-army-says-it-shot-down-enemy-reconnaissance-drone-over-strait-of-hormuz"
+   }
+  },
+  {
    "id": "20261128-1730-la-earthquake",
    "time": "2026-11-28T17:30:00Z",
    "theater": "usa",
@@ -47,6 +71,18 @@
    "source": {
     "name": "Kyiv Post",
     "url": "https://www.kyivpost.com/post/91504"
+   }
+  },
+  {
+   "id": "20261128-1702-iran-rial-record-low",
+   "time": "2026-11-28T17:02:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Iran's rial falls to a record low of about 2.99 million to the US dollar on the free market, from 2.938 million on Friday, as sanctions and the US blockade weigh.",
+   "ar": "الريال الإيراني يتراجع إلى مستوى قياسي بلغ نحو 2.99 مليون ريال للدولار في السوق الحرة، مقابل 2.938 مليون يوم الجمعة، تحت وطأة العقوبات والحصار الأميركي.",
+   "source": {
+    "name": "Asharq Al-Awsat",
+    "url": "https://english.aawsat.com/world/5346669-iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh"
    }
   },
   {
@@ -773,11 +809,11 @@
    "time": "2026-11-27T09:12:00Z",
    "theater": "israel",
    "status": "reported",
-   "en": "Ra'am leader Mansour Abbas says he 'will address the definition of Hamas' in a Saturday Channel 12 interview, where he is reportedly set to call it a terror group, clearing an Eisenkot coalition condition.",
-   "ar": "رئيس «القائمة الموحدة» منصور عباس يقول إنه «سيتناول تعريف حماس» في مقابلة مع القناة 12 السبت، حيث يُتوقع أن يصنّفها منظمة إرهابية، ما يزيل شرطاً لائتلاف آيزنكوت.",
+   "en": "Ra'am leader Mansour Abbas affirms in a Channel 12 interview that his party considers Hamas a terror organization, clearing an Eisenkot coalition condition, and says his life is now at risk.",
+   "ar": "رئيس «القائمة العربية الموحدة» منصور عباس يؤكد في مقابلة مع القناة 12 أن حزبه يعتبر «حماس» منظمة إرهابية، ما يزيل شرطاً لائتلاف آيزنكوت، ويقول إن حياته باتت في خطر.",
    "source": {
-    "name": "Times of Israel via ANI",
-    "url": "https://www.tribuneindia.com/news/arab-led-party/raam-party-chair-mansour-abbas-to-address-definition-of-hamas-on-saturday-ahead-of-eisenkot-coalition-push-report"
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/raam-chair-abbas-my-life-is-at-risk-after-signing-bill-calling-hamas-terror-group/"
    }
   },
   {
@@ -1662,54 +1698,6 @@
    "source": {
     "name": "Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-11-25/billions-in-data-center-deals-grind-to-halt-after-ai-chip-curbs"
-   }
-  },
-  {
-   "id": "20261125-2142-kyiv-ballistic-shopping-centre",
-   "time": "2026-11-25T21:42:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "A Russian ballistic missile attack on Kyiv hits a shopping centre and an industrial building in Desnianskyi district, wounding 7 people, Mayor Vitali Klitschko says.",
-   "ar": "هجوم روسي بصواريخ باليستية على كييف يصيب مركزاً تجارياً ومبنى صناعياً في حي ديسنيانسكي ويجرح 7 أشخاص، بحسب رئيس البلدية فيتالي كليتشكو.",
-   "source": {
-    "name": "Reuters via US News",
-    "url": "https://www.usnews.com/news/world/articles/2026-11-25/russian-forces-hit-kyiv-with-ballistic-missiles-mayor-says"
-   }
-  },
-  {
-   "id": "20261125-2100-wall-street-close-comeback",
-   "time": "2026-11-25T21:00:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Wall Street ends a volatile day mixed: the Dow closes up 0.3% after erasing a 1,100-point drop, while the Nasdaq falls 0.6% after briefly entering bear-market territory.",
-   "ar": "وول ستريت تُنهي يوماً متقلّباً على تباين: مؤشر داو يُغلق مرتفعاً 0.3% بعدما محا تراجعاً بـ1100 نقطة، فيما يتراجع ناسداك 0.6% بعد دخوله لفترة وجيزة منطقة السوق الهابطة.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-25/us-stock-index-futures-slide-as-ai-worries-fuel-tech-losses"
-   }
-  },
-  {
-   "id": "20261125-2100-saudi-riyadh-missiles",
-   "time": "2026-11-25T21:00:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi air defences destroy two Houthi ballistic missiles fired at Riyadh, where an explosion was heard around midnight, plus a cruise missile and drones; the coalition reports no casualties.",
-   "ar": "الدفاعات الجوية السعودية تدمّر صاروخين باليستيين حوثيين أُطلقا نحو الرياض، حيث سُمع دويّ انفجار قرابة منتصف الليل، إضافة إلى صاروخ كروز ومسيّرات؛ والتحالف لا يبلّغ عن إصابات.",
-   "source": {
-    "name": "AFP via Gulf News",
-    "url": "https://gulfnews.com/world/mena/middle-east-conflict-saudi-arabia-intercepts-missiles-and-drones-as-trump-keeps-iran-options-open-1.500761343"
-   }
-  },
-  {
-   "id": "20261125-2053-sp-nvidia-creditwatch",
-   "time": "2026-11-25T20:53:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "S&P Global places Nvidia's AA credit rating on CreditWatch negative over management and governance risks after Jensen Huang's exit and reinstatement, warning of a possible cut within 90 days.",
-   "ar": "«إس أند بي غلوبال» تضع تصنيف «إنفيديا» الائتماني AA قيد المراقبة السلبية بسبب مخاطر الإدارة والحوكمة بعد خروج جنسن هوانغ وإعادته، محذّرةً من خفض محتمل خلال 90 يوماً.",
-   "source": {
-    "name": "Reuters via Investing.com",
-    "url": "https://za.investing.com/news/stock-market-news/sp-global-places-nvidia-rating-on-creditwatch-negative-on-rising-management-and-governance-risks-4597377"
    }
   }
  ]
