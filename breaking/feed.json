@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-28T16:08:41Z",
+ "updated": "2026-11-28T17:09:05Z",
  "items": [
+  {
+   "id": "20261128-1555-bahrain-summons-lebanon-envoy",
+   "time": "2026-11-28T15:55:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Bahrain's Foreign Ministry summons Lebanese ambassador Hadi Hachem and hands him a protest note over remarks about the kingdom's judiciary at a Beirut meeting, calling them blatant interference.",
+   "ar": "وزارة الخارجية البحرينية تستدعي السفير اللبناني هادي هاشم وتسلّمه مذكرة احتجاج على تصريحات طالت القضاء البحريني خلال لقاء في بيروت، معتبرةً إياها تدخلاً سافراً في شؤونها الداخلية.",
+   "source": {
+    "name": "Anadolu via A News",
+    "url": "https://www.anews.com.tr/world/2026/11/28/bahrain-summons-lebanese-ambassador-over-remarks-at-beirut-meeting"
+   }
+  },
   {
    "id": "20261128-1426-houthi-missile-shuqaiq",
    "time": "2026-11-28T14:26:00Z",
@@ -316,12 +328,12 @@
    "id": "20261127-2057-netanyahu-rotation-offer",
    "time": "2026-11-27T20:57:00Z",
    "theater": "israel",
-   "status": "reported",
-   "en": "Netanyahu is preparing to offer Gadi Eisenkot the first turn as prime minister in a rotation government, Channel 13 reports, while Eisenkot readies to swear in his government next week.",
-   "ar": "نتنياهو يستعد لعرض الدور الأول في رئاسة الحكومة على غادي آيزنكوت ضمن حكومة تناوب، بحسب القناة 13، فيما يستعد آيزنكوت لتنصيب حكومته الأسبوع المقبل.",
+   "status": "confirmed",
+   "en": "Netanyahu confirms in a statement he will let Gadi Eisenkot serve first as prime minister in a unity rotation government, with himself as alternate PM, and calls for accelerated talks.",
+   "ar": "نتنياهو يؤكد في بيان أنه سيتيح لغادي آيزنكوت تولّي رئاسة الحكومة أولاً ضمن حكومة وحدة بالتناوب، على أن يكون هو رئيس الحكومة البديل، ويدعو إلى مفاوضات متسارعة.",
    "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-reportedly-ready-to-serve-as-second-pm-in-rotation-with-eisenkot/"
+    "name": "The Jerusalem Post",
+    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916389"
    }
   },
   {
@@ -1674,42 +1686,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-promise-libermans-party-the-justice-and-defense-portfolios/"
-   }
-  },
-  {
-   "id": "20261125-1700-houthi-projectile-jazan-port",
-   "time": "2026-11-25T17:00:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The Houthis say they struck Saudi Arabia's Jeddah and Jazan ports in response to coalition strikes on Hodeidah; the Saudi-led coalition confirms only a projectile hit at Jazan Port, causing minor damage.",
-   "ar": "الحوثيون يقولون إنهم استهدفوا ميناءَي جدة وجازان السعوديين ردّاً على غارات التحالف على الحديدة، والتحالف بقيادة السعودية يؤكد فقط سقوط مقذوف في ميناء جازان مُحدثاً أضراراً طفيفة.",
-   "source": {
-    "name": "Hindustan Times",
-    "url": "https://www.hindustantimes.com/world-news/houthis-say-hit-two-saudi-ports-in-response-to-coalition-strikes-101795635242211.html"
-   }
-  },
-  {
-   "id": "20261125-1659-netanyahu-trial-fell-apart",
-   "time": "2026-11-25T16:59:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Netanyahu says in televised Knesset remarks that 'today the trial fell apart' and calls for his corruption case to be dismissed after judges questioned the gravest charges.",
-   "ar": "نتنياهو يقول في كلمة متلفزة من الكنيست إن «المحاكمة انهارت اليوم» ويطالب بإسقاط قضية الفساد بحقه بعدما شكّك القضاة في أخطر التهم.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-demands-end-of-graft-trial-lashes-out-at-rivals-after-court-questions-gravest-charges-against-him/"
-   }
-  },
-  {
-   "id": "20261125-1636-araghchi-chemical-claim",
-   "time": "2026-11-25T16:36:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iranian Foreign Minister Abbas Araghchi says Israel's claim that Iran hides chemical weapons in pharmaceutical plants aims 'to deceive the US into fighting yet another war on its behalf'.",
-   "ar": "وزير الخارجية الإيراني عباس عراقجي يقول إن الادعاء الإسرائيلي بأن إيران تخفي أسلحة كيميائية في مصانع أدوية يهدف إلى «خداع الولايات المتحدة لتخوض حرباً أخرى نيابةً عنها».",
-   "source": {
-    "name": "AFP via RTÉ",
-    "url": "https://www.rte.ie/news/middle-east/2026/1125/1600662-iran-israel/"
    }
   }
  ]
