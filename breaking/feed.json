@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-29T17:08:38Z",
+ "updated": "2026-11-29T18:08:24Z",
  "items": [
+  {
+   "id": "20261129-1718-araghchi-two-day-plan",
+   "time": "2026-11-29T17:18:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iranian Foreign Minister Araghchi says there are no new developments in talks with the US and that Iran's two-day plan, which would quickly reopen the Strait of Hormuz, remains on the table.",
+   "ar": "وزير الخارجية الإيراني عراقجي يقول إنه لا جديد في المحادثات مع الولايات المتحدة، وإن خطة إيران ذات اليومين، التي تتيح إعادة فتح مضيق هرمز سريعاً، لا تزال مطروحة.",
+   "source": {
+    "name": "Tasnim via TASS",
+    "url": "https://tass.com/world/2226675"
+   }
+  },
   {
    "id": "20261129-1649-araghchi-iraq-territory",
    "time": "2026-11-29T16:49:00Z",
@@ -35,6 +47,18 @@
    "source": {
     "name": "OPEC statement via Mugglehead",
     "url": "https://mugglehead.com/opec-plus-seven-countries-january-output-statement-november-29-2026/"
+   }
+  },
+  {
+   "id": "20261129-1510-zawtar-two-bodies",
+   "time": "2026-11-29T15:10:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Lebanese Civil Defense recovers 2 bodies in Zawtar al-Gharbiyeh after Israeli strikes, as an Israeli drone explodes in Nabatieh al-Fawqa and a large blast hits Kfar Tebnit, per Lebanon's National News Agency.",
+   "ar": "الدفاع المدني اللبناني ينتشل جثتين في زوطر الغربية بعد غارات إسرائيلية، فيما تنفجر مسيّرة إسرائيلية في النبطية الفوقا ويدوّي انفجار كبير في كفرتبنيت، بحسب الوكالة الوطنية للإعلام.",
+   "source": {
+    "name": "Arab News",
+    "url": "https://www.arabnews.com/middle-east/israeli-strikes-hit-south-lebanon-ahead-of-talks-2-bodies-recovered-in-nabatieh-3014507"
    }
   },
   {
@@ -1557,18 +1581,6 @@
    "source": {
     "name": "EUobserver",
     "url": "https://euobserver.com/252027/eu-leaders-leave-brussels-with-no-budget-deal-piling-pressure-on-christmas-summit"
-   }
-  },
-  {
-   "id": "20261126-1738-iraq-closes-kurdistan-crossings",
-   "time": "2026-11-26T17:38:00Z",
-   "theater": "iraq",
-   "status": "confirmed",
-   "en": "Iraq's border forces commander says the Al-Waleed crossing with Syria and the Bashta crossing with Iran, both in the Kurdistan Region, have been closed, after Baghdad ordered federal control of Kurdish-run crossings.",
-   "ar": "قائد قوات الحدود العراقية يعلن إغلاق معبر الوليد مع سوريا ومعبر باشته مع إيران في إقليم كردستان، بعد أمر بغداد بفرض السيطرة الاتحادية على المعابر التي يديرها الإقليم.",
-   "source": {
-    "name": "Reuters via Arab News",
-    "url": "https://www.arabnews.com/middle-east/iraq-closes-border-crossings-in-kurdistan-region-with-syria-and-iran-3014174"
    }
   }
  ]
