@@ -1,6 +1,54 @@
 {
- "updated": "2026-11-29T00:08:25Z",
+ "updated": "2026-11-29T03:10:01Z",
  "items": [
+  {
+   "id": "20261129-0300-south-lebanon-dawn-strikes",
+   "time": "2026-11-29T03:00:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Lebanese media report Israeli airstrikes on Wadi al-Salouqi and the outskirts of Shaqra and Tallousa, shelling of Hadatha and Khiam, and a large blast in Kfar Tebnit before dawn.",
+   "ar": "وسائل إعلام لبنانية تفيد بغارات إسرائيلية على وادي السلوقي وأطراف شقرا وطلوسة، وقصف مدفعي على حداثا والخيام، وتفجير كبير في كفرتبنيت قبيل الفجر.",
+   "source": {
+    "name": "Youm7",
+    "url": "https://www.youm7.com/story/2026/11/29/%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%88%D9%82%D8%B5%D9%81-%D9%85%D8%AF%D9%81%D8%B9%D9%89-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%A7%D9%86-%D8%A8%D9%84%D8%AF%D8%A7%D8%AA-%D8%B9%D8%AF%D8%A9-%D9%81%D9%89-%D8%AC%D9%86%D9%88%D8%A8-%D9%84%D8%A8%D9%86%D8%A7%D9%86/7636086"
+   }
+  },
+  {
+   "id": "20261129-0300-iran-army-tanker-fire-hormuz",
+   "time": "2026-11-29T03:00:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's army says an oil tanker caught fire after hitting a naval mine in a 'prohibited area' east of Hormuz, and Mehr says two other tankers turned back; there is no independent confirmation.",
+   "ar": "الجيش الإيراني يقول إن ناقلة نفط اشتعلت بعد اصطدامها بلغم بحري في «منطقة محظورة» شرق هرمز، و«مهر» تقول إن ناقلتين أخريين عادتا أدراجهما؛ ولا تأكيد مستقلاً.",
+   "source": {
+    "name": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-tanker-catches-fire-after-hitting-mine-enemy-drone-downed"
+   }
+  },
+  {
+   "id": "20261129-0257-zaporizhzhia-strike-woman-killed",
+   "time": "2026-11-29T02:57:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "A Russian overnight attack on Zaporizhzhia killed a woman and injured 2 people, including a child pulled from rubble, and damaged a multi-storey residential building, the regional military administration says.",
+   "ar": "هجوم روسي ليلي على زابوريجيا يقتل امرأة ويصيب شخصين، بينهم طفل انتُشل من تحت الأنقاض، ويُلحق أضراراً بمبنى سكني متعدد الطبقات، وفق الإدارة العسكرية للمقاطعة.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/russian-attack-on-zaporizhzhia-kills-1-injures-2-including-child/"
+   }
+  },
+  {
+   "id": "20261128-2345-iran-starlink-washington-post",
+   "time": "2026-11-28T23:45:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran used SpaceX's Starlink in attacks on US forces, The Washington Post reports citing sources; the Pentagon says it is not aware of the classified report cited, and SpaceX has not commented.",
+   "ar": "إيران استخدمت خدمة «ستارلينك» التابعة لـ«سبايس إكس» في هجمات على القوات الأميركية، وفق «واشنطن بوست» نقلاً عن مصادر؛ والبنتاغون يقول إنه لا علم له بالتقرير السري المذكور.",
+   "source": {
+    "name": "Reuters via Arab News",
+    "url": "https://www.arabnews.com/world/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-3014440"
+   }
+  },
   {
    "id": "20261128-2041-madama-palestinian-killed",
    "time": "2026-11-28T20:41:00Z",
@@ -23,6 +71,18 @@
    "source": {
     "name": "Saudi Press Agency via Arab News",
     "url": "https://www.arabnews.com/saudi-arabia/coalition-says-it-carried-out-military-operation-against-houthi-facilities-3014428"
+   }
+  },
+  {
+   "id": "20261128-2008-houthis-claim-five-attacks",
+   "time": "2026-11-28T20:08:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Houthi spokesman Yahya Saree claims 5 attacks on Saudi Arabia in 48 hours, on Riyadh's King Khalid airport, radars in Abha and Khamis Mushait, the Jazan refinery and the Hawiyah gas plant.",
+   "ar": "المتحدث باسم الحوثيين يحيى سريع يدّعي تنفيذ 5 هجمات على السعودية خلال 48 ساعة، طالت مطار الملك خالد في الرياض ورادارات في أبها وخميس مشيط ومصفاة جازان ومعمل غاز الحوية.",
+   "source": {
+    "name": "Roya News",
+    "url": "https://en.royanews.tv/news/76610/Houthis-claim-five-attacks-on-Saudi-airports,-energy-facilities"
    }
   },
   {
@@ -1626,66 +1686,6 @@
    "source": {
     "name": "Kyiv Independent",
     "url": "https://kyivindependent.com/ukrainian-drones-attack-key-russian-fertilizer-plant-linked-to-explosives-production-in-stavropol-krai-local-official-says/"
-   }
-  },
-  {
-   "id": "20261126-0218-opcw-34-countries-chemical",
-   "time": "2026-11-26T02:18:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Thirty-four countries and the EU demand at the OPCW that Russia immediately stop using toxic chemicals in Ukraine, after a Ukrainian report documented 14,000 cases; Moscow denies it.",
-   "ar": "34 دولة والاتحاد الأوروبي يطالبون في منظمة حظر الأسلحة الكيميائية روسيا بوقف فوري لاستخدام المواد السامة في أوكرانيا، بعد تقرير أوكراني وثّق 14 ألف حالة، وموسكو تنفي.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/over-30-countries-demand-russia-stop-using-chemical-agents-as-weapons-of-war-in-ukraine/"
-   }
-  },
-  {
-   "id": "20261126-0106-lukoil-international-deal",
-   "time": "2026-11-26T01:06:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "A US consortium led by Eldridge Industries, with the US Development Finance Corporation, agrees to acquire sanctioned Lukoil's Austria-based global arm via a share swap, pending US Treasury approval.",
-   "ar": "تحالف أميركي بقيادة «إلدريدج إندستريز» ومعه مؤسسة تمويل التنمية الأميركية يتّفق على شراء ذراع «لوك أويل» الدولية الخاضعة للعقوبات عبر مبادلة أسهم، بانتظار موافقة الخزانة الأميركية.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/us-consortium-announces-deal-to-acquire-sanctioned-russian-oil-company-lukoils-global-subsidiary/"
-   }
-  },
-  {
-   "id": "20261126-0052-bank-of-korea-hike-325",
-   "time": "2026-11-26T00:52:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "The Bank of Korea raises its policy rate by a quarter point to 3.25%, its third hike this year, and lifts its 2027 growth forecast to 4.1% from 2.9%.",
-   "ar": "بنك كوريا يرفع سعر الفائدة الرئيسي ربع نقطة إلى 3.25%، في ثالث زيادة هذا العام، ويرفع توقعاته للنمو في 2027 إلى 4.1% من 2.9%.",
-   "source": {
-    "name": "Seoul Economic Daily",
-    "url": "https://en.sedaily.com/economy/2026/11/26/bank-of-korea-raises-rate-to-325-percent-lifts-growth"
-   }
-  },
-  {
-   "id": "20261126-0041-hasakah-isil-checkpoint-attack",
-   "time": "2026-11-26T00:41:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "Four gunmen blamed on ISIL attack a security checkpoint in Syria's Hasakah, killing 2 security personnel and wounding 5; all four attackers die, two in suicide blasts, local authorities say.",
-   "ar": "أربعة مسلحين يُنسبون إلى تنظيم داعش يهاجمون حاجزاً أمنياً في الحسكة السورية، فيقتلون عنصرَين أمنيَّين ويجرحون 5، ويُقتل المهاجمون الأربعة، اثنان منهم بتفجيرين انتحاريَّين، وفق السلطات المحلية.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/11/26/two-syrian-security-personnel-killed-in-isil-suicide-attack"
-   }
-  },
-  {
-   "id": "20261126-0028-bennett-denies-netanyahu-channel",
-   "time": "2026-11-26T00:28:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Naftali Bennett denies a Haaretz report that his aide runs a secret channel with Netanyahu's envoy, who allegedly offered Eisenkot-bloc defectors 7 slots on Likud's slate, per Times of Israel.",
-   "ar": "نفتالي بينيت ينفي تقريراً لـ«هآرتس» عن قناة سرّية يديرها مساعده مع مبعوث نتنياهو، الذي عرض بحسب التقرير 7 مقاعد على لائحة الليكود لمنشقّين عن كتلة آيزنكوت، وفق «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/bennett-denies-report-that-his-aide-is-holding-secret-talks-with-pm-confidant-on-unity-govt/"
    }
   }
  ]
