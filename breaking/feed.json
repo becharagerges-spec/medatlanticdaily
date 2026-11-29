@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-29T05:07:28Z",
+ "updated": "2026-11-29T06:08:34Z",
  "items": [
+  {
+   "id": "20261129-0604-russia-1017-drones",
+   "time": "2026-11-29T06:04:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "Russia's Defence Ministry says air defences downed 1,017 Ukrainian drones overnight over more than a dozen regions, and Moscow's mayor says over 500 headed for the capital region.",
+   "ar": "وزارة الدفاع الروسية تقول إن دفاعاتها الجوية أسقطت 1,017 مسيّرة أوكرانية ليلاً فوق أكثر من عشر مناطق، ورئيس بلدية موسكو يقول إن أكثر من 500 منها توجّهت نحو منطقة العاصمة.",
+   "source": {
+    "name": "AFP via Arab News",
+    "url": "https://www.arabnews.com/world/russia-says-downed-more-than-1000-ukrainian-drones-3014455"
+   }
+  },
+  {
+   "id": "20261129-0508-odesa-strike-woman-killed",
+   "time": "2026-11-29T05:08:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "A Russian overnight attack on Odesa killed an elderly woman, injured others and damaged a multi-storey residential building, city military administration head Serhiy Lysak says.",
+   "ar": "هجوم روسي ليلي على أوديسا يقتل امرأة مسنّة ويصيب آخرين ويلحق أضراراً بمبنى سكني متعدد الطبقات، بحسب رئيس الإدارة العسكرية للمدينة سيرغي ليساك.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/elderly-woman-killed-others-injured-in-russian-attack-on-odesa/"
+   }
+  },
   {
    "id": "20261129-0414-china-tao-taiwan-elections",
    "time": "2026-11-29T04:14:00Z",
@@ -83,6 +107,30 @@
    "source": {
     "name": "Reuters via Arab News",
     "url": "https://www.arabnews.com/world/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-3014440"
+   }
+  },
+  {
+   "id": "20261128-2309-hatami-hormuz-closed",
+   "time": "2026-11-28T23:09:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iran's army chief Amir Hatami says in a Navy Day message that the Strait of Hormuz will remain closed until Tehran's conditions are met, and vows to answer any aggression.",
+   "ar": "قائد الجيش الإيراني أمير حاتمي يقول في رسالة بمناسبة يوم البحرية إن مضيق هرمز سيبقى مغلقاً حتى تُلبّى شروط طهران، متوعّداً بالرد على أي اعتداء.",
+   "source": {
+    "name": "Mehr News Agency",
+    "url": "https://en.mehrnews.com/news/249752/Hormuz-to-remain-closed-until-Iran-conditions-met"
+   }
+  },
+  {
+   "id": "20261128-2125-netanyahu-iran-condition-rotation",
+   "time": "2026-11-28T21:25:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Netanyahu wants to stay prime minister for an undefined period to oversee a possible confrontation with Iran before handing over to Eisenkot, who rejects the condition, Ynet reports.",
+   "ar": "نتنياهو يريد البقاء رئيساً للحكومة لفترة غير محددة للإشراف على مواجهة محتملة مع إيران قبل تسليم آيزنكوت، الذي يرفض هذا الشرط، بحسب «يديعوت أحرونوت» (Ynet).",
+   "source": {
+    "name": "Ynet via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog-november-29-2026"
    }
   },
   {
@@ -1664,28 +1712,6 @@
    "source": {
     "name": "Ukrainian Air Force via Glavnoe",
     "url": "https://glavnoe.in.ua/en/news-en/russia-attacks-ukraine-with-missiles-and-113-drones-air-defenses-neutralize-87-uavs"
-   }
-  },
-  {
-   "id": "20261126-0600-saudi-minerals-forum-delay",
-   "time": "2026-11-26T06:00:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Saudi Arabia is preparing to postpone its flagship Future Minerals Forum, due in January, because of continuing attacks on the kingdom, the Financial Times reports.",
-   "ar": "السعودية تستعد لتأجيل «منتدى مستقبل المعادن»، أبرز مؤتمراتها للتعدين والمقرّر في كانون الثاني، بسبب استمرار الهجمات على المملكة، بحسب «فايننشال تايمز».",
-   "source": {
-    "name": "Financial Times"
-   }
-  },
-  {
-   "id": "20261126-0600-nvidia-halts-se-asia-shipments",
-   "time": "2026-11-26T06:00:00Z",
-   "theater": "markets",
-   "status": "reported",
-   "en": "Nvidia halts chip server shipments to Malaysia, Singapore, Thailand and Indonesia as the US tightens export controls on AI computing power, the Financial Times reports.",
-   "ar": "«إنفيديا» توقف شحن خوادم رقائقها إلى ماليزيا وسنغافورة وتايلاند وإندونيسيا مع تشديد واشنطن قيود تصدير قدرات الذكاء الاصطناعي، بحسب «فايننشال تايمز».",
-   "source": {
-    "name": "Financial Times"
    }
   }
  ]
