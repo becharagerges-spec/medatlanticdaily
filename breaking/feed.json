@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:10:01Z",
+ "updated": "2026-11-29T04:08:49Z",
  "items": [
   {
    "id": "20261129-0300-south-lebanon-dawn-strikes",
@@ -38,6 +38,30 @@
    }
   },
   {
+   "id": "20261129-0017-coalition-missile-riyadh",
+   "time": "2026-11-29T00:17:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi air defences intercept and destroy a Houthi ballistic missile fired toward Riyadh, coalition spokesman Turki al-Maliki says.",
+   "ar": "الدفاعات الجوية السعودية تعترض وتدمّر صاروخاً باليستياً أطلقه الحوثيون باتجاه الرياض، بحسب المتحدث باسم التحالف تركي المالكي.",
+   "source": {
+    "name": "Saudi Press Agency via Sabq",
+    "url": "https://sabq.org/en/article/coalition-ballistic-missile-launched-by-terrorist-houthi-militia-toward-riyadh"
+   }
+  },
+  {
+   "id": "20261129-0005-coalition-two-missiles-eastern",
+   "time": "2026-11-29T00:05:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says air defences intercepted and destroyed 2 Houthi ballistic missiles fired at Saudi Arabia's Eastern Region, with debris causing no civilian harm.",
+   "ar": "التحالف بقيادة السعودية يعلن أن الدفاعات الجوية اعترضت ودمّرت صاروخين باليستيين أطلقهما الحوثيون باتجاه المنطقة الشرقية، من دون أن تُلحق الشظايا أذى بالمدنيين.",
+   "source": {
+    "name": "Saudi Press Agency",
+    "url": "https://www.spa.gov.sa/en/N2738553"
+   }
+  },
+  {
    "id": "20261128-2345-iran-starlink-washington-post",
    "time": "2026-11-28T23:45:00Z",
    "theater": "iran",
@@ -47,6 +71,18 @@
    "source": {
     "name": "Reuters via Arab News",
     "url": "https://www.arabnews.com/world/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-3014440"
+   }
+  },
+  {
+   "id": "20261128-2115-uae-solidarity-bahrain-beirut",
+   "time": "2026-11-28T21:15:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "UAE Foreign Ministry declares solidarity with Bahrain and condemns offensive remarks against its judiciary made at a Beirut meeting, after Lebanon's Foreign Ministry disowned them.",
+   "ar": "وزارة الخارجية الإماراتية تعلن تضامنها مع البحرين وتستنكر تصريحات مسيئة لقضائها صدرت في لقاء ببيروت، بعدما أكدت الخارجية اللبنانية أنها لا تمثّل موقف الدولة.",
+   "source": {
+    "name": "WAM",
+    "url": "https://www.wam.ae/en/article/17jssty-uae-expresses-solidarity-with-bahrain-denounces"
    }
   },
   {
@@ -1674,18 +1710,6 @@
    "source": {
     "name": "Reuters via ThePrint",
     "url": "https://theprint.in/world/israel-kills-nine-in-gaza-including-a-hamas-appointed-minister-officials-say/3109802/"
-   }
-  },
-  {
-   "id": "20261126-0314-nevinnomyssk-drone-attack",
-   "time": "2026-11-26T03:14:00Z",
-   "theater": "russia",
-   "status": "reported",
-   "en": "Ukrainian drones attack the industrial zone of Nevinnomyssk, home to the Azot fertiliser and explosives-feedstock plant, Stavropol Krai governor Vladimir Vladimirov says; no damage is confirmed.",
-   "ar": "مسيّرات أوكرانية تهاجم المنطقة الصناعية في نيفينوميسك حيث مصنع «آزوت» للأسمدة ومواد المتفجرات، بحسب حاكم ستافروبول فلاديمير فلاديميروف، من دون تأكيد أضرار.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/ukrainian-drones-attack-key-russian-fertilizer-plant-linked-to-explosives-production-in-stavropol-krai-local-official-says/"
    }
   }
  ]
