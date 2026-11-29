@@ -1,6 +1,42 @@
 {
- "updated": "2026-11-29T20:08:37Z",
+ "updated": "2026-11-29T22:09:02Z",
  "items": [
+  {
+   "id": "20261129-2200-sanchez-concedes-spain",
+   "time": "2026-11-29T22:00:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "Spain's Pedro Sánchez concedes defeat and congratulates Feijóo; with about 92% counted, the PP has 134 seats and Vox 53, a combined absolute majority, Reuters reports citing EFE.",
+   "ar": "بيدرو سانشيث يقرّ بالهزيمة في إسبانيا ويهنّئ فيخو؛ ومع فرز نحو 92% من الأصوات، ينال الحزب الشعبي 134 مقعداً وفوكس 53، أي أغلبية مطلقة مشتركة، وفق رويترز نقلاً عن «إيفي».",
+   "source": {
+    "name": "Reuters via ThePrint",
+    "url": "https://theprint.in/world/spains-pm-sanchez-concedes-defeat-in-election-efe-reports/3112655/"
+   }
+  },
+  {
+   "id": "20261129-2052-irgc-third-tanker-ghanam",
+   "time": "2026-11-29T20:52:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards navy says a third tanker struck a naval mine about 2 km off Oman's Umm al-Ghanam Island in Hormuz, caught fire and was abandoned, per Tasnim; no independent confirmation.",
+   "ar": "بحرية الحرس الثوري الإيراني تقول إن ناقلة ثالثة اصطدمت بلغم بحري على بعد نحو 2 كلم من جزيرة أم الغنم العُمانية في هرمز فاشتعلت وهُجرت، وفق «تسنيم»؛ ولا تأكيد مستقلاً.",
+   "source": {
+    "name": "Rudaw",
+    "url": "https://www.rudaw.net/english/categories/iran/1080386"
+   }
+  },
+  {
+   "id": "20261129-2014-israel-isf-pilot-gaza",
+   "time": "2026-11-29T20:14:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israel's cabinet authorises an initial pilot of the International Stabilization Force to enter Gaza with one mission, disarming Hamas, and says reconstruction waits until the Strip is demilitarised.",
+   "ar": "الحكومة الإسرائيلية تأذن بدخول دفعة تجريبية أولى من قوة الاستقرار الدولية إلى غزة بمهمة واحدة هي نزع سلاح حماس، وتؤكد أن الإعمار مؤجّل حتى نزع سلاح القطاع.",
+   "source": {
+    "name": "AFP via Arab News",
+    "url": "https://www.arabnews.com/middle-east/israel-says-it-will-allow-an-initial-pilot-of-international-force-into-gaza-3014525"
+   }
+  },
   {
    "id": "20261129-1900-spain-exit-poll-pp-vox",
    "time": "2026-11-29T19:00:00Z",
@@ -131,6 +167,18 @@
    "source": {
     "name": "Euronews",
     "url": "https://www.euronews.com/2026/11/29/spanish-election-turnout-hits-4574-by-2-pm-highest-on-record-at-this-hour"
+   }
+  },
+  {
+   "id": "20261129-1226-khamenei-intel-overhaul",
+   "time": "2026-11-29T12:26:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Supreme Leader Mojtaba Khamenei orders an overhaul of Iran's intelligence system, speaker Qalibaf says, as parliament approves a bill's outline; the minister's post has been vacant since Esmail Khatib's killing in March.",
+   "ar": "المرشد مجتبى خامنئي يأمر بإصلاح شامل لجهاز الاستخبارات الإيراني، بحسب رئيس البرلمان قاليباف، والبرلمان يقرّ الخطوط العريضة لمشروع قانون؛ ومنصب الوزير شاغر منذ مقتل إسماعيل خطيب في آذار.",
+   "source": {
+    "name": "Reuters via The Korea Times",
+    "url": "https://www.koreatimes.co.kr/world/20261129/iranian-supreme-leader-orders-intelligence-ministry-overhaul"
    }
   },
   {
@@ -1510,65 +1558,6 @@
    "source": {
     "name": "i24NEWS",
     "url": "https://www.i24news.tv/en/news/israel/politics/artc-bennett-issues-ultimatums-to-netanyahu-and-eisenkot-over-coalition-talks"
-   }
-  },
-  {
-   "id": "20261126-2146-ramat-hasharon-suspect",
-   "time": "2026-11-26T21:46:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Israeli police arrest a suspect near Ramat Hasharon whom Hebrew media describe as a Palestinian who said he planned a terror attack; no weapons were reportedly found.",
-   "ar": "الشرطة الإسرائيلية توقف مشتبهاً به قرب رمات هشارون تصفه وسائل إعلام عبرية بأنه فلسطيني قال إنه كان يخطّط لهجوم، ولم يُعثر بحسب التقارير على أسلحة.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog-november-26-2026/"
-   }
-  },
-  {
-   "id": "20261126-2119-frugals-walk-out-costa",
-   "time": "2026-11-26T21:19:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "Leaders of the 'frugal' EU states seeking a smaller budget walk out on European Council President António Costa's summit format and demand a change of approach, Politico reports.",
-   "ar": "قادة الدول الأوروبية «المقتصدة» الساعية إلى موازنة أصغر ينسحبون من صيغة القمة التي اعتمدها رئيس المجلس الأوروبي أنطونيو كوستا ويطالبون بتغيير المقاربة، بحسب «بوليتيكو».",
-   "source": {
-    "name": "Politico Europe"
-   }
-  },
-  {
-   "id": "20261126-2107-board-of-peace-netanyahu",
-   "time": "2026-11-26T21:07:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Gaza's Board of Peace says it is encouraged by talks with Netanyahu's office, after reports he told Jared Kushner he would let more aid into Gaza, per Times of Israel.",
-   "ar": "«مجلس السلام» الخاص بغزة يقول إنه متفائل بالمحادثات مع مكتب نتنياهو، بعد تقارير عن إبلاغه جاريد كوشنر بأنه سيسمح بإدخال مزيد من المساعدات إلى غزة، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/gazas-board-of-peace-says-it-is-encouraged-by-recent-conversations-with-netanyahu/"
-   }
-  },
-  {
-   "id": "20261126-2059-utj-rabbis-official-talks",
-   "time": "2026-11-26T20:59:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "UTJ's senior rabbis approve official coalition talks with Gadi Eisenkot, after Kan reports his Yashar and UTJ agreed draft-law principles that scrap enlistment quotas, per The Times of Israel.",
-   "ar": "كبار حاخامات «يهدوت هتوراه» يوافقون على بدء مفاوضات ائتلافية رسمية مع غادي آيزنكوت، بعدما أفادت «كان» باتفاق «يشار» والحزب على مبادئ قانون تجنيد يلغي حصص التجنيد، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/utj-rabbis-said-to-give-go-ahead-to-launching-official-talks-with-eisenkot/"
-   }
-  },
-  {
-   "id": "20261126-2029-macron-unbalanced-budget",
-   "time": "2026-11-26T20:29:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "Macron says France will not sign an 'unbalanced' 2028–2034 EU budget deal, and that without one at December's summit, talks would resume in the second half of 2027.",
-   "ar": "ماكرون يقول إن فرنسا لن توقّع اتفاقاً «غير متوازن» على موازنة الاتحاد الأوروبي 2028–2034، وإنه في غياب اتفاق في قمة كانون الأول ستُستأنف المفاوضات في النصف الثاني من 2027.",
-   "source": {
-    "name": "Euronews",
-    "url": "https://www.euronews.com/2026/11/26/eu-summit-leaders-ready-to-spar-over-new-budget-and-ukraine-aid"
    }
   }
  ]
