@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-29T11:07:41Z",
+ "updated": "2026-11-29T12:10:00Z",
  "items": [
+  {
+   "id": "20261129-1100-maliki-yemen-war-can-end",
+   "time": "2026-11-29T11:00:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi-led coalition spokesman Turki al-Maliki tells Reuters the Yemen war 'can end tomorrow' if the Houthis accept the UN roadmap, and calls Aden, some 60 km from Houthi lines, a red line.",
+   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يقول لرويترز إن حرب اليمن «يمكن أن تنتهي غداً» إذا قبل الحوثيون خارطة الطريق الأممية، ويعتبر عدن، على بُعد نحو 60 كلم من خطوطهم، خطاً أحمر.",
+   "source": {
+    "name": "Reuters via ThePrint",
+    "url": "https://theprint.in/world/yemen-war-can-end-tomorrow-if-houthis-come-to-the-table-saudi-led-coalition-official-says/3112396/"
+   }
+  },
+  {
+   "id": "20261129-1050-russia-claims-kolomiytsi",
+   "time": "2026-11-29T10:50:00Z",
+   "theater": "russia",
+   "status": "reported",
+   "en": "Russia's Defence Ministry says its forces captured the village of Kolomiytsi in Ukraine's Dnipropetrovsk region, as Ukrainian officials say Russian strikes killed at least 3 people overnight.",
+   "ar": "وزارة الدفاع الروسية تقول إن قواتها سيطرت على قرية كولوميتسي في منطقة دنيبروبيتروفسك الأوكرانية، فيما يقول مسؤولون أوكرانيون إن الضربات الروسية قتلت 3 أشخاص على الأقل ليلاً.",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
+   }
+  },
   {
    "id": "20261129-0952-houthis-threaten-saudi-red-sea-ports",
    "time": "2026-11-29T09:52:00Z",
@@ -11,6 +35,18 @@
    "source": {
     "name": "Reuters via Cyprus Mail",
     "url": "https://cyprus-mail.com/2026/11/29/houthis-threaten-to-retaliate-after-saudi-strikes-on-yemeni-port"
+   }
+  },
+  {
+   "id": "20261129-0941-pezeshkian-economic-war",
+   "time": "2026-11-29T09:41:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iranian President Masoud Pezeshkian says Iran is 'in an economic war' and orders emergency measures bypassing existing regulations to ease pressure on businesses, assigning ministers and the central bank chief to tasks.",
+   "ar": "الرئيس الإيراني مسعود بزشكيان يقول إن إيران «في حرب اقتصادية» ويأمر بإجراءات طارئة تتخطى الأنظمة القائمة لتخفيف الضغط عن القطاعات التجارية، مكلّفاً وزراء وحاكم المصرف المركزي بمهام محددة.",
+   "source": {
+    "name": "ANI",
+    "url": "https://news.webindia123.com/news/Articles/World/20261129/4526001.html"
    }
   },
   {
@@ -1593,53 +1629,6 @@
    "source": {
     "name": "The Moscow Times via GSM Global",
     "url": "https://gsmglobalnews.com/article/d20261126-bodyexchange1.html"
-   }
-  },
-  {
-   "id": "20261126-1154-katz-gaza-one-million",
-   "time": "2026-11-26T11:54:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "Israeli Defence Minister Israel Katz says Hamas must disarm voluntarily or the army will do it, including 'another evacuation of one million Gaza residents southward'.",
-   "ar": "وزير الدفاع الإسرائيلي يسرائيل كاتس يقول إن على «حماس» نزع سلاحها طوعاً وإلا فسيتولى الجيش ذلك، بما يشمل «إخلاءً آخر لمليون من سكان غزة نحو الجنوب».",
-   "source": {
-    "name": "AFP via Naharnet",
-    "url": "https://naharnet.com/stories/en/324028-israel-defense-minister-threatens-to-displace-1-million-gazans-if-hamas-won-t-disarm"
-   }
-  },
-  {
-   "id": "20261126-1149-zelensky-new-mass-strike",
-   "time": "2026-11-26T11:49:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelensky says Ukrainian intelligence shows Russia is finishing preparations for a new mass strike on Ukraine's energy and logistics infrastructure.",
-   "ar": "زيلينسكي يقول إن الاستخبارات الأوكرانية تُظهر أن روسيا تُنهي استعداداتها لضربة واسعة جديدة على البنى التحتية للطاقة والنقل في أوكرانيا.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russia-prepares-new-mass-attack-on-ukraines-energy-infrastructure-zelensky-says/"
-   }
-  },
-  {
-   "id": "20261126-1116-army-aley-gunpowder",
-   "time": "2026-11-26T11:16:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Lebanon's army says it seized 16 barrels of military-grade gunpowder, weapons and ammunition at a factory in Bakhshtiyeh, Aley, and arrested three Syrian nationals.",
-   "ar": "الجيش اللبناني يعلن ضبط 16 برميلاً من البارود الحربي وأسلحة وذخائر في معمل في بخشتيه، قضاء عاليه، وتوقيف ثلاثة سوريين.",
-   "source": {
-    "name": "Lebanese Army via MTV Lebanon"
-   }
-  },
-  {
-   "id": "20261126-1110-araghchi-seoul-call",
-   "time": "2026-11-26T11:10:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Araghchi tells South Korea's foreign minister that foreign military involvement will escalate tensions; Cho Hyun says Seoul will not intervene or send forces, per Iran's Foreign Ministry.",
-   "ar": "عراقجي يقول لوزير الخارجية الكوري الجنوبي إن أي تدخل عسكري أجنبي سيصعّد التوتر، وتشو هيون يؤكد أن سيول لن تتدخل ولن ترسل قوات، بحسب الخارجية الإيرانية.",
-   "source": {
-    "name": "Trend",
-    "url": "https://www.trend.az/iran/4250963.html"
    }
   }
  ]
