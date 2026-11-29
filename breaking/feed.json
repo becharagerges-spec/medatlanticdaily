@@ -1,6 +1,42 @@
 {
- "updated": "2026-11-29T14:08:55Z",
+ "updated": "2026-11-29T16:09:06Z",
  "items": [
+  {
+   "id": "20261129-1537-opec7-no-january-level",
+   "time": "2026-11-29T15:37:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman end their virtual OPEC+ meeting without setting January output levels or a date for the next meeting, their statement says.",
+   "ar": "السعودية وروسيا والعراق والكويت وكازاخستان والجزائر وعُمان تختتم اجتماع «أوبك+» الافتراضي من دون تحديد مستويات إنتاج كانون الثاني أو موعد الاجتماع المقبل، بحسب بيانها.",
+   "source": {
+    "name": "OPEC statement via Mugglehead",
+    "url": "https://mugglehead.com/opec-plus-seven-countries-january-output-statement-november-29-2026/"
+   }
+  },
+  {
+   "id": "20261129-1505-lebanon-prosecutor-bahrain-probe",
+   "time": "2026-11-29T15:05:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Lebanon's Public Prosecutor at the Court of Cassation orders judicial police to investigate a Beirut southern-suburbs gathering where speakers insulted Bahrain, Al Arabiya reports.",
+   "ar": "النائب العام لدى محكمة التمييز في لبنان يكلّف الضابطة العدلية التحقيق في لقاء عُقد في الضاحية الجنوبية لبيروت تخلّلته إساءات للبحرين، بحسب «العربية».",
+   "source": {
+    "name": "Al Arabiya via Sabq",
+    "url": "https://sabq.org/en/article/lebanese-judicial-move-after-gathering-featuring-insults-against-bahrain-and"
+   }
+  },
+  {
+   "id": "20261129-1300-spain-turnout-record",
+   "time": "2026-11-29T13:00:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "Turnout in Spain's general election reaches 45.74% by 2 pm, the highest on record at that hour, as Sánchez's Socialists face Feijóo's PP and Vox.",
+   "ar": "نسبة الاقتراع في الانتخابات العامة الإسبانية تبلغ 45.74% حتى الثانية بعد الظهر، الأعلى على الإطلاق في هذه الساعة، في مواجهة بين اشتراكيي سانشيز وحزب فيخو الشعبي و«فوكس».",
+   "source": {
+    "name": "Euronews",
+    "url": "https://www.euronews.com/2026/11/29/spanish-election-turnout-hits-4574-by-2-pm-highest-on-record-at-this-hour"
+   }
+  },
   {
    "id": "20261129-1100-maliki-yemen-war-can-end",
    "time": "2026-11-29T11:00:00Z",
@@ -89,12 +125,12 @@
    "id": "20261129-0800-netanyahu-eisenkot-talks-open",
    "time": "2026-11-29T08:00:00Z",
    "theater": "israel",
-   "status": "reported",
-   "en": "Likud and Yashar call the two-hour Netanyahu–Eisenkot unity talks 'businesslike', but large gaps remain and no further meetings are planned, per The Times of Israel; Eisenkot's mandate runs to December 6.",
-   "ar": "الليكود و«يشار» يصفان محادثات الوحدة بين نتنياهو وآيزنكوت التي استمرت ساعتين بأنها «عملية»، لكن فجوات كبيرة لا تزال قائمة ولا لقاءات جديدة مقررة، بحسب «تايمز أوف إسرائيل»؛ وينتهي تكليف آيزنكوت في 6 كانون الأول.",
+   "status": "confirmed",
+   "en": "Netanyahu–Eisenkot unity government talks collapse after a two-hour meeting, with no further meetings planned; a Netanyahu aide says Eisenkot 'is not interested' in unity. Eisenkot's mandate runs to December 6.",
+   "ar": "انهيار محادثات حكومة الوحدة بين نتنياهو وآيزنكوت بعد لقاء استمر ساعتين ولا لقاءات جديدة مقررة؛ ومقرّب من نتنياهو يقول إن آيزنكوت «غير مهتم» بالوحدة. وينتهي تكليف آيزنكوت في 6 كانون الأول.",
    "source": {
     "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog-november-29-2026/"
+    "url": "https://www.timesofisrael.com/netanyahu-eisenkot-unity-talks-said-to-collapse-no-further-meetings-planned/"
    }
   },
   {
@@ -131,6 +167,18 @@
    "source": {
     "name": "UA.News",
     "url": "https://ua.news/en/war-vs-rf/rosiiski-viiska-za-tizhden-atakuvali-energoobiekti-v-piati-oblastiakh-zelenskii"
+   }
+  },
+  {
+   "id": "20261129-0622-herzog-invites-trial-talks",
+   "time": "2026-11-29T06:22:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "President Herzog invites Netanyahu and the prosecution to his residence for talks on ending the prime minister's corruption trial; Netanyahu's lawyers accept, per The Times of Israel.",
+   "ar": "الرئيس الإسرائيلي هرتسوغ يدعو نتنياهو والنيابة العامة إلى مقرّه لمحادثات حول إنهاء محاكمة رئيس الوزراء بتهم الفساد، ومحامو نتنياهو يقبلون الدعوة، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/herzog-invites-netanyahu-prosecution-to-his-residence-for-talks-on-potential-deal-to-end-trial/"
    }
   },
   {
@@ -1473,78 +1521,6 @@
    "source": {
     "name": "Reuters via Arab News",
     "url": "https://www.arabnews.com/middle-east/iraq-closes-border-crossings-in-kurdistan-region-with-syria-and-iran-3014174"
-   }
-  },
-  {
-   "id": "20261126-1552-von-der-leyen-iran-pressure",
-   "time": "2026-11-26T15:52:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "European Commission President Ursula von der Leyen says the EU must step up pressure on Iran to end 'these unacceptable attacks' after two Italians were killed in Kuwait.",
-   "ar": "رئيسة المفوضية الأوروبية أورسولا فون دير لاين تقول إن على الاتحاد الأوروبي تصعيد الضغط على إيران لوقف «هذه الهجمات غير المقبولة» بعد مقتل إيطاليَّين في الكويت.",
-   "source": {
-    "name": "Iran International",
-    "url": "https://www.iranintl.com/en/liveblog/202611214578"
-   }
-  },
-  {
-   "id": "20261126-1544-houthis-jazan-refinery",
-   "time": "2026-11-26T15:44:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi Arabia's energy ministry says a Houthi attack on Aramco's Jazan refinery killed a Nepalese worker; the Saudi-led coalition says it then hit 50 Houthi targets in Sanaa, Hodeidah and Saada.",
-   "ar": "وزارة الطاقة السعودية تقول إن هجوماً حوثياً على مصفاة أرامكو في جازان قتل عاملاً نيبالياً، والتحالف بقيادة السعودية يقول إنه ضرب بعدها 50 هدفاً حوثياً في صنعاء والحديدة وصعدة.",
-   "source": {
-    "name": "Anadolu",
-    "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-50-houthi-military-targets-across-yemen/4139651"
-   }
-  },
-  {
-   "id": "20261126-1535-araghchi-mediators-hormuz",
-   "time": "2026-11-26T15:35:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iran's Araghchi says Qatari and Pakistani mediators are still passing ideas between Tehran and Washington, but Iran's demands must be met before the Strait of Hormuz reopens.",
-   "ar": "عراقجي يقول إن الوسيطين القطري والباكستاني ما زالا ينقلان الأفكار بين طهران وواشنطن، لكن مطالب إيران يجب أن تُلبّى قبل إعادة فتح مضيق هرمز.",
-   "source": {
-    "name": "Reuters via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/irans-fm-qatari-and-pakistani-mediators-still-transmitting-messages-between-iran-and-us"
-   }
-  },
-  {
-   "id": "20261126-1521-opec-quota-rollover-january",
-   "time": "2026-11-26T15:21:00Z",
-   "theater": "markets",
-   "status": "reported",
-   "en": "OPEC+ is considering keeping its current oil output quotas unchanged into January because of uncertainty from the Iran war, two delegates tell Bloomberg, ahead of Sunday's online meeting.",
-   "ar": "«أوبك+» تدرس إبقاء حصص إنتاج النفط الحالية دون تغيير حتى كانون الثاني بسبب الغموض الناجم عن حرب إيران، بحسب مندوبَين لـ«بلومبرغ»، قبل اجتماعها الافتراضي الأحد.",
-   "source": {
-    "name": "Bloomberg via Rigzone",
-    "url": "https://www.rigzone.com/news/wire/opec_mulls_sticking_with_current_quotas-26-nov-2026-185177-article/"
-   }
-  },
-  {
-   "id": "20261126-1440-hezbollah-50-percent-capabilities",
-   "time": "2026-11-26T14:40:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Unnamed US sources tell Al-Hadath that Hezbollah has regained 50% of its capabilities and that recent weapons seizures in Lebanon capture only a limited share of its smuggled supply.",
-   "ar": "مصادر أميركية لم تُسمَّ تقول لقناة «الحدث» إن حزب الله استعاد 50% من قدراته، وإن المضبوطات الأخيرة في لبنان لا تطال سوى جزء محدود من إمداداته المهرّبة.",
-   "source": {
-    "name": "Al-Hadath via Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324049-hezbollah-has-restored-50-of-its-capabilities"
-   }
-  },
-  {
-   "id": "20261126-1426-eisenkot-lebanon-talks-meeting",
-   "time": "2026-11-26T14:26:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "An Israeli source tells Al-Hadath that PM-designate Eisenkot will keep negotiating with Lebanon and Syria, and that Washington seeks a Lebanese-Israeli political meeting within 2 to 3 weeks.",
-   "ar": "مصدر إسرائيلي يقول لقناة «الحدث» إن رئيس الحكومة المكلّف آيزنكوت سيواصل التفاوض مع لبنان وسوريا، وإن واشنطن تسعى إلى اجتماع سياسي لبناني-إسرائيلي خلال أسبوعين إلى ثلاثة.",
-   "source": {
-    "name": "Al-Hadath via Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324048-eisenkot-to-continue-talks-with-lebanon-meeting-to-be-held-within-2-3-weeks"
    }
   }
  ]
