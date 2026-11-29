@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-29T18:08:24Z",
+ "updated": "2026-11-29T20:08:37Z",
  "items": [
+  {
+   "id": "20261129-1900-spain-exit-poll-pp-vox",
+   "time": "2026-11-29T19:00:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "A Sigma Dos exit poll for RTVE gives Feijóo's PP 131–136 of Spain's 350 seats, Sánchez's Socialists 119–124 and Vox 44–48, putting a PP–Vox majority within reach.",
+   "ar": "استطلاع «سيغما دوس» عند الخروج لصالح RTVE يمنح الحزب الشعبي بقيادة فيخو 131–136 من أصل 350 مقعداً في إسبانيا، واشتراكيي سانشيز 119–124، و«فوكس» 44–48، ما يقرّب أغلبية يمينية.",
+   "source": {
+    "name": "RTVE (Sigma Dos) via Colombia One",
+    "url": "https://colombiaone.com/2026/11/29/spain-election-3/"
+   }
+  },
+  {
+   "id": "20261129-1850-wh-netanyahu-iran-strike-pressure",
+   "time": "2026-11-29T18:50:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "Some White House officials believe Netanyahu is trying to 'manipulate' Trump into approving an Iran strike, a senior source says, per The Times of Israel; Trump has not decided.",
+   "ar": "بعض مسؤولي البيت الأبيض يرون أن نتنياهو يحاول «التلاعب» بترامب لانتزاع موافقته على ضربة لإيران، بحسب مصدر رفيع نقلت عنه «تايمز أوف إسرائيل»؛ وترامب لم يحسم قراره بعد.",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/report-some-white-house-officials-feel-netanyahu-trying-to-manipulate-trump-into-oking-iran-strike/"
+   }
+  },
   {
    "id": "20261129-1718-araghchi-two-day-plan",
    "time": "2026-11-29T17:18:00Z",
@@ -1545,42 +1569,6 @@
    "source": {
     "name": "Euronews",
     "url": "https://www.euronews.com/2026/11/26/eu-summit-leaders-ready-to-spar-over-new-budget-and-ukraine-aid"
-   }
-  },
-  {
-   "id": "20261126-1938-idf-bekaa-radwan-camp",
-   "time": "2026-11-26T19:38:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Israel's army says it struck dozens of Hezbollah rockets and launchers at a Radwan Force training camp near Ain al-Tina in the Bekaa Valley, and says it remains committed to the ceasefire.",
-   "ar": "الجيش الإسرائيلي يقول إنه استهدف عشرات الصواريخ ومنصات الإطلاق التابعة لحزب الله في معسكر تدريب لقوة الرضوان قرب عين التينة في البقاع، ويؤكد التزامه بوقف إطلاق النار.",
-   "source": {
-    "name": "Israeli army via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-it-struck-hezbollah-rockets-and-launchers-in-strikes-on-lebanons-beqaa-valley/"
-   }
-  },
-  {
-   "id": "20261126-1910-north-korea-pauses-arms-russia",
-   "time": "2026-11-26T19:10:00Z",
-   "theater": "russia",
-   "status": "reported",
-   "en": "Ukraine's military intelligence says North Korea has paused KN-23 missile and artillery shell deliveries to Russia and stalled a request to raise its troops there from about 8,500 to 50,000.",
-   "ar": "الاستخبارات العسكرية الأوكرانية تقول إن كوريا الشمالية علّقت تسليم صواريخ KN-23 وقذائف المدفعية إلى روسيا، وجمّدت طلباً برفع عديد قواتها هناك من نحو 8,500 إلى 50 ألفاً.",
-   "source": {
-    "name": "Fox News",
-    "url": "https://www.yahoo.com/news/world/articles/ukrainian-intelligence-says-north-korea-191013408.html"
-   }
-  },
-  {
-   "id": "20261126-1836-eu-summit-cut-short",
-   "time": "2026-11-26T18:36:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "EU leaders leave their Brussels summit without a deal on the 2028–2034 budget or new Ukraine funding, pushing the talks to December's summit.",
-   "ar": "قادة الاتحاد الأوروبي يغادرون قمّتهم في بروكسل من دون اتفاق على موازنة 2028–2034 ولا على تمويل جديد لأوكرانيا، فتُرحَّل المفاوضات إلى قمّة كانون الأول.",
-   "source": {
-    "name": "EUobserver",
-    "url": "https://euobserver.com/252027/eu-leaders-leave-brussels-with-no-budget-deal-piling-pressure-on-christmas-summit"
    }
   }
  ]
