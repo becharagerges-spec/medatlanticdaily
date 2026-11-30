@@ -1,6 +1,54 @@
 {
- "updated": "2026-11-30T00:08:49Z",
+ "updated": "2026-11-30T03:09:16Z",
  "items": [
+  {
+   "id": "20261130-0215-centcom-sea-drone-hormuz",
+   "time": "2026-11-30T02:15:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "US Central Command says a US aircraft destroyed an IRGC unmanned surface vessel trying to lay sea mines in the Strait of Hormuz on November 29, before any mines were deployed.",
+   "ar": "القيادة المركزية الأميركية تعلن أن طائرة أميركية دمّرت زورقاً مسيّراً تابعاً للحرس الثوري كان يحاول زرع ألغام بحرية في مضيق هرمز في 29 تشرين الثاني، قبل نشر أي لغم.",
+   "source": {
+    "name": "US Central Command",
+    "url": "https://www.dvidshub.net/news/580363/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormuz"
+   }
+  },
+  {
+   "id": "20261130-0145-bessent-rial-pressure",
+   "time": "2026-11-30T01:45:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "US Treasury Secretary Scott Bessent says the rial's collapse shows Iran's leaders squandered the economy and vows Washington will keep denying Tehran resources under 'Operation Economic Outcast'.",
+   "ar": "وزير الخزانة الأميركي سكوت بيسنت يقول إن انهيار الريال يكشف تبديد القيادة الإيرانية للاقتصاد، ويتعهد بمواصلة حرمان طهران من الموارد ضمن «عملية المنبوذ الاقتصادي».",
+   "source": {
+    "name": "US Treasury Secretary Scott Bessent on X",
+    "url": "https://x.com/SecScottBessent/status/2127217402953830795"
+   }
+  },
+  {
+   "id": "20261130-0130-china-nbs-pmi-494",
+   "time": "2026-11-30T01:30:00Z",
+   "theater": "china",
+   "status": "confirmed",
+   "en": "China's official manufacturing PMI edges up to 49.4 in November from 49.3, in line with forecasts and still in contraction, while the non-manufacturing PMI holds at 49.7, NBS data show.",
+   "ar": "مؤشر مديري المشتريات الصناعي الرسمي في الصين يرتفع إلى 49.4 في تشرين الثاني من 49.3، وفق التوقعات وما زال في الانكماش، فيما يستقر المؤشر غير الصناعي عند 49.7.",
+   "source": {
+    "name": "National Bureau of Statistics of China via FXStreet",
+    "url": "https://www.fxstreet.com/news/chinas-nbs-manufacturing-pmi-rises-to-494-in-november-non-manufacturing-pmi-steadies-at-497-202611300132"
+   }
+  },
+  {
+   "id": "20261129-2214-saar-spain-ties",
+   "time": "2026-11-29T22:14:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Israeli Foreign Minister Gideon Sa'ar congratulates Feijóo and Vox leader Abascal and says Israel and Spain can now restore their relations, per The Times of Israel.",
+   "ar": "وزير الخارجية الإسرائيلي جدعون ساعر يهنّئ فيخو وزعيم «فوكس» أباسكال ويقول إن إسرائيل وإسبانيا قادرتان الآن على ترميم علاقاتهما، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/saar-says-israel-spain-ties-can-be-restored-following-election-loss-of-left-wing-pm/"
+   }
+  },
   {
    "id": "20261129-2200-sanchez-concedes-spain",
    "time": "2026-11-29T22:00:00Z",
@@ -11,6 +59,18 @@
    "source": {
     "name": "Reuters via ThePrint",
     "url": "https://theprint.in/world/spains-pm-sanchez-concedes-defeat-in-election-efe-reports/3112655/"
+   }
+  },
+  {
+   "id": "20261129-2150-coalition-41-targets-cruise",
+   "time": "2026-11-29T21:50:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says it intercepted 3 Houthi cruise missiles and a drone over western Saudi Arabia and destroyed 41 Houthi military targets in Sanaa, Saada, Amran and Ras Isa.",
+   "ar": "التحالف بقيادة السعودية يعلن اعتراض 3 صواريخ كروز ومسيّرة حوثية فوق المنطقة الغربية، وتدمير 41 هدفاً عسكرياً حوثياً في صنعاء وصعدة وعمران ورأس عيسى.",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/world/gulf/saudi/saudi-led-coalition-intercepts-houthi-missiles-destroys-41-military-targets-in-yemen-1.500765582"
    }
   },
   {
@@ -1486,42 +1546,6 @@
    "source": {
     "name": "Kyiv Independent",
     "url": "https://kyivindependent.com/explosions-reported-at-power-plant-synthetic-rubber-factory-in-russias-tula-oblast-following-drone-attack/"
-   }
-  },
-  {
-   "id": "20261127-0141-eu-24-states-ukraine-loan",
-   "time": "2026-11-27T01:41:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "European Council President António Costa says 24 member states back a new €45 billion loan for Ukraine in 2027, but Hungary, Czechia and Slovakia's opposition pushes it to December.",
-   "ar": "رئيس المجلس الأوروبي أنطونيو كوستا يقول إن 24 دولة عضواً تؤيد قرضاً جديداً لأوكرانيا بقيمة 45 مليار يورو لعام 2027، لكن معارضة المجر وتشيكيا وسلوفاكيا ترجئه إلى كانون الأول.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/11/27/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back"
-   }
-  },
-  {
-   "id": "20261127-0140-trump-china-russia-iran",
-   "time": "2026-11-27T01:40:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump says China is 'very little involved' with Iran and Russia does not 'give very much', despite reports they helped target US bases, adding 'we spy on them too'.",
-   "ar": "ترامب يقول إن الصين «متورطة قليلاً جداً» مع إيران وإن روسيا «لا تقدّم الكثير»، رغم تقارير عن مساعدتهما في استهداف قواعد أميركية، مضيفاً «نحن نتجسس عليهم أيضاً».",
-   "source": {
-    "name": "AFP via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/trump-downplays-china-and-russias-support-to-iran/"
-   }
-  },
-  {
-   "id": "20261127-0048-hamas-weighs-response",
-   "time": "2026-11-27T00:48:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "Hamas chief Khalil al-Hayya says the group cannot keep withstanding Israeli attacks and will discuss a response with other factions, after strikes kill at least 10 in Gaza, Reuters reports.",
-   "ar": "رئيس حركة حماس خليل الحية يقول إن الحركة لا تستطيع تحمّل استمرار الهجمات الإسرائيلية وستبحث الرد مع الفصائل الأخرى، بعد غارات قتلت 10 أشخاص على الأقل في غزة، وفق رويترز.",
-   "source": {
-    "name": "Reuters via Dawn",
-    "url": "https://www.dawn.com/news/2047355/hamas-weighs-response-after-israel-kills-10-people-in-gaza"
    }
   }
  ]
