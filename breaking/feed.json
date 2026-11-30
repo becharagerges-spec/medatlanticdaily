@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-30T16:09:13Z",
+ "updated": "2026-11-30T17:10:34Z",
  "items": [
+  {
+   "id": "20261130-1514-eisenkot-backs-trump-iran-consensus",
+   "time": "2026-11-30T15:14:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Gadi Eisenkot backs Trump's call for broad national consensus before any new strike on Iran, saying current intelligence does not justify an immediate attack.",
+   "ar": "غادي آيزنكوت يؤيّد دعوة ترامب إلى توافق وطني واسع قبل أي ضربة جديدة على إيران، ويقول إن المعطيات الاستخبارية الحالية لا تبرّر هجوماً فورياً.",
+   "source": {
+    "name": "This is Beirut",
+    "url": "https://thisisbeirut.com.lb/news/politics/eisenkot-backs-trumps-call-for-national-consensus-before-striking-iran-criticizes-netanyahu"
+   }
+  },
   {
    "id": "20261130-1433-south-lebanon-strikes",
    "time": "2026-11-30T14:33:00Z",
@@ -109,6 +121,18 @@
    }
   },
   {
+   "id": "20261130-1158-isf-gaza-january-five-states",
+   "time": "2026-11-30T11:58:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Foreign peacekeepers could enter Gaza as soon as January, with Morocco, Uganda, Burundi, Kosovo and Albania expected to send troops, Israeli officials and briefed sources tell Reuters.",
+   "ar": "قوات حفظ سلام أجنبية قد تدخل غزة اعتباراً من كانون الثاني، ويُتوقّع أن ترسل المغرب وأوغندا وبوروندي وكوسوفو وألبانيا جنوداً، بحسب مسؤولين إسرائيليين ومصادر مطّلعة لرويترز.",
+   "source": {
+    "name": "Reuters via Arab News",
+    "url": "https://arabnews.com/middle-east/foreign-peacekeepers-expected-to-enter-gaza-as-soon-as-january-sources-say-3014603"
+   }
+  },
+  {
    "id": "20261130-1102-trump-no-israel-strike-iran",
    "time": "2026-11-30T11:02:00Z",
    "theater": "usa",
@@ -189,6 +213,18 @@
    "source": {
     "name": "Asharq Al-Awsat",
     "url": "https://english.aawsat.com/gulf/5347218-raggi-tells-bahraini-counterpart-lebanon-rejects-use-its-territory-attack-bahrain"
+   }
+  },
+  {
+   "id": "20261130-0839-lavrov-no-pause-talks",
+   "time": "2026-11-30T08:39:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "Russian Foreign Minister Sergei Lavrov writes in Vedomosti that Russia will not pause military operations during negotiations and is ready for talks with Europe if it clarifies its positions.",
+   "ar": "وزير الخارجية الروسي سيرغي لافروف يكتب في «فيدوموستي» أن روسيا لن توقف عملياتها العسكرية خلال المفاوضات، وأنها مستعدة للحوار مع أوروبا إذا أوضحت مواقفها.",
+   "source": {
+    "name": "Vedomosti via Türkiye Today",
+    "url": "https://www.turkiyetoday.com/world/russia-open-to-ukraine-peace-talks-with-europe-but-rules-out-ceasefire-lavrov-3233522"
    }
   },
   {
@@ -1448,42 +1484,6 @@
    "source": {
     "name": "US Central Command",
     "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4644273/us-forces-disable-cargo-vessel-attempting-to-violate-naval-blockade/"
-   }
-  },
-  {
-   "id": "20261127-1633-eisenkot-likud-stalling",
-   "time": "2026-11-27T16:33:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Gadi Eisenkot accuses Likud of putting no concrete proposal on the table in two weeks of talks and trying to run down the clock before his December 6 mandate expires.",
-   "ar": "غادي آيزنكوت يتّهم الليكود بعدم طرح أي اقتراح ملموس خلال أسبوعين من المفاوضات وبمحاولة استنزاف الوقت قبل انتهاء تكليفه في 6 كانون الأول.",
-   "source": {
-    "name": "AFP and Reuters via Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/11/27/israels-eisenkot-accuses-netanyahus-party-of-stalling-coalition-talks"
-   }
-  },
-  {
-   "id": "20261127-1622-kuwait-summons-iran-envoy",
-   "time": "2026-11-27T16:22:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "Kuwait summons Iran's ambassador Mohammad Totonji and hands him a protest note over continued attacks, holding Iran fully responsible for the drone strike that killed two Italians.",
-   "ar": "الكويت تستدعي السفير الإيراني محمد توتونجي وتسلّمه مذكرة احتجاج على الاعتداءات المتواصلة، محمّلةً إيران المسؤولية الكاملة عن هجوم المسيّرة الذي قتل إيطاليَّين.",
-   "source": {
-    "name": "Kuwait Times",
-    "url": "https://kuwaittimes.com/article/54482/kuwait/kuwaits-foreign-ministry-summons-iranian-envoy-hands-him-protest-note-over-continued-iranian-attacks/"
-   }
-  },
-  {
-   "id": "20261127-1619-germany-budget-ukraine-aid",
-   "time": "2026-11-27T16:19:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "Germany's Bundestag approves a record €556 billion 2027 budget by 317 votes to 260, with about €210 billion in borrowing, nearly €140 billion for defence and €12 billion for Ukraine.",
-   "ar": "البوندستاغ الألماني يقرّ موازنة 2027 القياسية البالغة 556 مليار يورو بأغلبية 317 صوتاً مقابل 260، مع اقتراض بنحو 210 مليارات وقرابة 140 ملياراً للدفاع و12 ملياراً لأوكرانيا.",
-   "source": {
-    "name": "European Pravda",
-    "url": "https://www.yahoo.com/news/world/articles/germany-adopts-2027-budget-record-161900062.html"
    }
   }
  ]
