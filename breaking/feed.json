@@ -1,6 +1,65 @@
 {
- "updated": "2026-11-30T13:11:21Z",
+ "updated": "2026-11-30T14:09:55Z",
  "items": [
+  {
+   "id": "20261130-1406-netanyahu-eisenkot-iran-attack",
+   "time": "2026-11-30T14:06:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Netanyahu sought backing from Eisenkot, who is tasked with forming Israel's next government, for an attack on Iran as early as this week, CNN reports, citing two sources.",
+   "ar": "نتنياهو سعى إلى الحصول على دعم آيزنكوت، المكلّف تشكيل الحكومة الإسرائيلية المقبلة، لهجوم على إيران ابتداءً من هذا الأسبوع، بحسب «سي إن إن» نقلاً عن مصدرين.",
+   "source": {
+    "name": "CNN"
+   }
+  },
+  {
+   "id": "20261130-1353-kristersson-new-term",
+   "time": "2026-11-30T13:53:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "Sweden's parliament gives Ulf Kristersson a new term as prime minister after the Center Party switches sides, with 127 votes for, 158 against and 63 abstentions.",
+   "ar": "البرلمان السويدي يمنح أولف كريسترسون ولاية جديدة رئيساً للوزراء بعد انتقال حزب الوسط إلى صفّه، بـ127 صوتاً مؤيداً و158 معارضاً و63 ممتنعاً.",
+   "source": {
+    "name": "AP via Yahoo News",
+    "url": "https://ca.news.yahoo.com/sweden-parliament-hands-kristersson-term-135322991.html"
+   }
+  },
+  {
+   "id": "20261130-1351-lebanon-detains-bassam-hassan",
+   "time": "2026-11-30T13:51:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Lebanon detains former Syrian Major General Bassam al-Hassan, an Assad-era adviser, at France's request, a Lebanese security official tells AFP.",
+   "ar": "لبنان يوقف اللواء السوري السابق بسام الحسن، المستشار في عهد الأسد، بناءً على طلب فرنسي، بحسب مسؤول أمني لبناني لوكالة فرانس برس.",
+   "source": {
+    "name": "AFP via MTV Lebanon",
+    "url": "https://www.mtv.com.lb/en/news/1763383"
+   }
+  },
+  {
+   "id": "20261130-1331-sarkozy-appeal-conspiracy",
+   "time": "2026-11-30T13:31:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "A Paris appeals court upholds former French President Nicolas Sarkozy's criminal conspiracy conviction over Libyan campaign funding, acquits him of corruption and rules out immediate prison.",
+   "ar": "محكمة الاستئناف في باريس تثبّت إدانة الرئيس الفرنسي السابق نيكولا ساركوزي بتهمة تكوين عصابة إجرامية في قضية التمويل الليبي، وتبرّئه من الفساد وتستبعد سجنه فوراً.",
+   "source": {
+    "name": "RTÉ",
+    "url": "https://www.rte.ie/news/europe/2026/1130/1601156-nicolas-sarkozy-court/"
+   }
+  },
+  {
+   "id": "20261130-1312-rubio-nato-brussels",
+   "time": "2026-11-30T13:12:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The State Department says Secretary Marco Rubio will attend the NATO foreign ministers meeting in Brussels on 2 December, focusing on burden-sharing, and meet Secretary General Mark Rutte.",
+   "ar": "الخارجية الأميركية تعلن أن الوزير ماركو روبيو سيشارك في اجتماع وزراء خارجية الناتو في بروكسل في 2 كانون الأول، مع التركيز على تقاسم الأعباء، ويلتقي الأمين العام مارك روته.",
+   "source": {
+    "name": "US State Department",
+    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/secretary-rubios-travel-to-belgium/"
+   }
+  },
   {
    "id": "20261130-1240-russia-energy-six-regions",
    "time": "2026-11-30T12:40:00Z",
@@ -1461,18 +1520,6 @@
    "source": {
     "name": "LB.ua",
     "url": "https://en.lb.ua/news/2026/11/27/51758_zelenskyy_orders_kyiv_prepare.html"
-   }
-  },
-  {
-   "id": "20261127-1342-baabda-us-pullout-priority",
-   "time": "2026-11-27T13:42:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Baabda Palace sources say Washington now backs President Aoun's sequencing: Israeli withdrawal, army support and reconstruction before any talk of Hezbollah's disarmament, per Al-Akhbar.",
-   "ar": "مصادر قصر بعبدا تقول إن واشنطن باتت تتبنّى أولويات الرئيس عون: الانسحاب الإسرائيلي ودعم الجيش وإعادة الإعمار قبل البحث في نزع سلاح حزب الله، بحسب «الأخبار».",
-   "source": {
-    "name": "Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324062-baabda-says-us-adopted-aoun-s-stance-on-israeli-pullout-priority"
    }
   }
  ]
