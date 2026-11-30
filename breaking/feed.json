@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-30T14:09:55Z",
+ "updated": "2026-11-30T15:09:22Z",
  "items": [
+  {
+   "id": "20261130-1433-south-lebanon-strikes",
+   "time": "2026-11-30T14:33:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Israeli airstrikes hit Kafr Tebnit and the area between Zawtar al-Sharqiya and Mayfadoun in south Lebanon, and a drone explodes over a Mayfadoun house without injuries, per Egypt's MENA.",
+   "ar": "غارات إسرائيلية تستهدف كفرتبنيت والمنطقة بين زوطر الشرقية وميفدون في جنوب لبنان، ومسيّرة تنفجر فوق منزل في ميفدون من دون إصابات، بحسب وكالة أنباء الشرق الأوسط المصرية.",
+   "source": {
+    "name": "MENA via Youm7",
+    "url": "https://www.youm7.com/story/2026/11/30/%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A8%D9%84%D8%AF%D8%A7%D8%AA-%D8%AC%D9%86%D9%88%D8%A8-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%88%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A9-%D9%81%D9%88%D9%82-%D9%85%D9%86%D8%B2%D9%84/7637989"
+   }
+  },
+  {
+   "id": "20261130-1414-eisenkot-rejects-likud",
+   "time": "2026-11-30T14:14:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Eisenkot rejects Netanyahu's unity-government offer as unacceptable after 3 weeks of talks, saying Likud would drop a state inquiry and the draft law and complete the judicial overhaul.",
+   "ar": "آيزنكوت يرفض عرض نتنياهو لحكومة وحدة معتبراً إياه غير مقبول بعد 3 أسابيع من المفاوضات، ويقول إن الليكود يريد إسقاط لجنة التحقيق الرسمية وقانون التجنيد واستكمال التعديلات القضائية.",
+   "source": {
+    "name": "The Jerusalem Post",
+    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916614"
+   }
+  },
   {
    "id": "20261130-1406-netanyahu-eisenkot-iran-attack",
    "time": "2026-11-30T14:06:00Z",
@@ -1472,54 +1496,6 @@
    "source": {
     "name": "AP via Naharnet",
     "url": "https://www.naharnet.com/stories/en/324080-salam-not-seeking-confrontation-with-hezbollah-but-won-t-succumb-to-its-intimidation"
-   }
-  },
-  {
-   "id": "20261127-1443-wall-street-black-friday-rally",
-   "time": "2026-11-27T14:43:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Wall Street rises in shortened post-Thanksgiving trading, with the S&P 500 up 1.2%, the Dow up 501 points (about 1%) and the Nasdaq up 1.5%, AP reports.",
-   "ar": "وول ستريت ترتفع في جلسة مختصرة بعد عيد الشكر، مع صعود مؤشر ستاندرد آند بورز 500 بنسبة 1.2% وداو جونز 501 نقطة (نحو 1%) وناسداك 1.5%، بحسب أسوشيتد برس.",
-   "source": {
-    "name": "AP via BNN Bloomberg",
-    "url": "https://www.bnnbloomberg.ca/markets/2026/11/27/stocks-rise-and-keep-wall-street-on-track-to-close-out-an-erratic-week-with-big-gains/"
-   }
-  },
-  {
-   "id": "20261127-1426-deir-ezzor-security-killed",
-   "time": "2026-11-27T14:26:00Z",
-   "theater": "mideast",
-   "status": "reported",
-   "en": "Syrian state television says an armed attack in Deir ez-Zor killed 2 members of Syria's Internal Security Forces.",
-   "ar": "التلفزيون السوري يقول إن هجوماً مسلحاً في دير الزور أدى إلى مقتل عنصرين من قوى الأمن الداخلي السورية.",
-   "source": {
-    "name": "Syrian TV via LBCI",
-    "url": "https://www.lbcgroup.tv/news/latest-news/969991/التلفزيون-السوري-مقتل-عنصرين-من-قوى-الأمن-الداخلي-جرّاء-هجوم-مسلّح-بدي/ar"
-   }
-  },
-  {
-   "id": "20261127-1423-air-force-cloud-one-breach",
-   "time": "2026-11-27T14:23:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Hackers breached the US Air Force's flagship Cloud One computing platform during an upgrade and Cyber Command was called in to assess the damage, Reuters reports; the Air Force declined to give details.",
-   "ar": "قراصنة اخترقوا منصة الحوسبة السحابية الرئيسية «كلاود وان» التابعة لسلاح الجو الأميركي خلال تحديثها، واستُدعيت القيادة السيبرانية لتقييم الأضرار، وفق رويترز؛ وسلاح الجو رفض إعطاء تفاصيل.",
-   "source": {
-    "name": "Reuters via Air Force Times",
-    "url": "https://www.airforcetimes.com/news/your-air-force/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/"
-   }
-  },
-  {
-   "id": "20261127-1415-zelensky-kyiv-transport",
-   "time": "2026-11-27T14:15:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelenskyy orders Kyiv to prepare for transport disruptions from Russian strikes, including free rides on designated bus routes, after warning Russia is preparing a new mass attack.",
-   "ar": "زيلينسكي يأمر كييف بالاستعداد لتعطّل النقل جرّاء الضربات الروسية، بما في ذلك رحلات مجانية على خطوط حافلات محددة، بعد تحذيره من أن روسيا تحضّر لهجوم واسع جديد.",
-   "source": {
-    "name": "LB.ua",
-    "url": "https://en.lb.ua/news/2026/11/27/51758_zelenskyy_orders_kyiv_prepare.html"
    }
   }
  ]
