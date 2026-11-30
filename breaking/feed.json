@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-30T11:07:21Z",
+ "updated": "2026-11-30T12:09:35Z",
  "items": [
+  {
+   "id": "20261130-1102-trump-no-israel-strike-iran",
+   "time": "2026-11-30T11:02:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump tells Axios Israel should not launch new strikes on Iran until it has a stable government with a clear mandate, and says he gave Netanyahu no green light.",
+   "ar": "ترامب يقول لموقع «أكسيوس» إن على إسرائيل ألّا تشنّ ضربات جديدة على إيران قبل أن تتشكّل لديها حكومة مستقرة بتفويض واضح، ويؤكد أنه لم يمنح نتنياهو ضوءاً أخضر.",
+   "source": {
+    "name": "Axios via Reuters",
+    "url": "https://www.arabnews.com/world/trump-says-israel-should-not-attack-iran-before-new-government-forms-axios-reports-3014595"
+   }
+  },
   {
    "id": "20261130-1055-sanchez-quits-psoe",
    "time": "2026-11-30T10:55:00Z",
@@ -106,6 +118,18 @@
    "source": {
     "name": "The Kyiv Independent",
     "url": "https://kyivindependent.com/10-injured-in-russian-attack-on-zaporizhzhia/"
+   }
+  },
+  {
+   "id": "20261130-0416-zelensky-ceasefire-contact-line",
+   "time": "2026-11-30T04:16:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "Zelensky tells Al Jazeera Ukraine is ready for a ceasefire along the current contact line, calling it 'a very big compromise', per Meduza.",
+   "ar": "زيلينسكي يقول لقناة «الجزيرة» إن أوكرانيا مستعدة لوقف إطلاق النار على خط التماس الحالي، واصفاً ذلك بأنه «تنازل كبير جداً»، بحسب «ميدوزا».",
+   "source": {
+    "name": "Al Jazeera via Meduza",
+    "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise"
    }
   },
   {
@@ -1413,78 +1437,6 @@
    "source": {
     "name": "IANS",
     "url": "https://ommcomnews.com/world-news/iran-says-its-air-defences-forced-us-f-16-to-leave-airspace/"
-   }
-  },
-  {
-   "id": "20261127-1155-nvidia-blackwell-shanghai",
-   "time": "2026-11-27T11:55:00Z",
-   "theater": "china",
-   "status": "reported",
-   "en": "Two Chinese firms installed Nvidia's Blackwell AI chips, which US export controls bar from China, in a Shanghai data centre linked to Alice Huang, Bloomberg reports.",
-   "ar": "شركتان صينيتان ركّبتا رقائق «بلاكويل» من إنفيديا، التي تحظر الضوابط الأميركية تصديرها إلى الصين، في مركز بيانات في شنغهاي مرتبط بأليس هوانغ، بحسب «بلومبرغ».",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang"
-   }
-  },
-  {
-   "id": "20261127-1155-ghavam-tanker-mine",
-   "time": "2026-11-27T11:55:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards navy says an oil tanker exploded after hitting a naval mine north of Ghavam Island on Friday morning and a second tanker turned back, per Fars.",
-   "ar": "بحرية الحرس الثوري الإيراني تقول إن ناقلة نفط انفجرت بعد اصطدامها بلغم بحري شمال جزيرة قوام صباح الجمعة وإن ناقلة ثانية أُجبرت على العودة، بحسب «فارس».",
-   "source": {
-    "name": "Anadolu",
-    "url": "https://www.aa.com.tr/en/middle-east/iran-says-oil-tanker-explodes-after-hitting-naval-mine-in-strait-of-hormuz/4140346"
-   }
-  },
-  {
-   "id": "20261127-1145-ammar-hezbollah-silence",
-   "time": "2026-11-27T11:45:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Hezbollah MP Ali Ammar says the group's 'silence' toward some Lebanese parties is not weakness and that no one will drag it or the army into a confrontation Israel wants.",
-   "ar": "النائب في حزب الله علي عمار يقول إن «صمت» الحزب تجاه بعض الأطراف اللبنانية ليس ضعفاً، وإن أحداً لن يجرّه أو الجيش إلى مواجهة تريدها إسرائيل.",
-   "source": {
-    "name": "Naharnet",
-    "url": "https://mobile.naharnet.com/stories/en/324058-ammar-says-hezbollah-s-silence-does-not-reflect-weakness"
-   }
-  },
-  {
-   "id": "20261127-1122-mansouri-coast-shelling",
-   "time": "2026-11-27T11:22:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Israeli forces heavily shell the Mansouri coast south of Tyre from positions in Bayada and Shamaa, with drones flying over the western sector, MTV reports.",
-   "ar": "القوات الإسرائيلية تقصف بكثافة ساحل المنصوري جنوب صور من مواقعها في البياضة وشمع، مع تحليق للمسيّرات فوق القطاع الغربي، بحسب «إم تي في».",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1762560"
-   }
-  },
-  {
-   "id": "20261127-1122-zelensky-us-pressure-putin",
-   "time": "2026-11-27T11:22:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelenskyy urges the US to pressure Putin, calls Trump's 'my friend' remark strange, and says the Pentagon is not delivering paid-for Patriot missiles, AP reports.",
-   "ar": "زيلينسكي يدعو الولايات المتحدة إلى الضغط على بوتين، ويصف وصف ترامب له بـ«صديقي» بالغريب، ويقول إن البنتاغون لا يسلّم صواريخ باتريوت مدفوعة الثمن، بحسب أسوشيتد برس.",
-   "source": {
-    "name": "AP",
-    "url": "https://abcnews.com/International/wireStory/zelenskyy-urges-us-pressure-putin-calling-trumps-friend-138478386"
-   }
-  },
-  {
-   "id": "20261127-1117-taiz-strike-11-killed",
-   "time": "2026-11-27T11:17:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "The Houthi-run health ministry says a Saudi airstrike on a building in Turbah, Taiz province, killed at least 11 people including children; the Saudi-led coalition has not commented, AP reports.",
-   "ar": "وزارة الصحة التابعة للحوثيين تقول إن غارة سعودية على مبنى في التربة بمحافظة تعز قتلت 11 شخصاً على الأقل بينهم أطفال، والتحالف بقيادة السعودية لم يعلّق، بحسب «أسوشيتد برس».",
-   "source": {
-    "name": "AP via WSLS",
-    "url": "https://www.wsls.com/news/world/2026/11/27/houthis-report-11-killed-including-children-in-an-airstrike-and-other-mideast-news/"
    }
   }
  ]
