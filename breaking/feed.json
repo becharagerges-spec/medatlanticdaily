@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-30T08:09:02Z",
+ "updated": "2026-11-30T09:09:21Z",
  "items": [
+  {
+   "id": "20261130-0810-estonia-closes-russia-border",
+   "time": "2026-11-30T08:10:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "Estonia closes all road and pedestrian crossings with Russia, including Narva, at 7pm local time Monday for at least six months over an alleged Russian sabotage plot; Moscow denies it.",
+   "ar": "إستونيا تغلق كل المعابر البرية والمشاة مع روسيا، ومنها نارفا، عند السابعة مساء الاثنين بالتوقيت المحلي لستة أشهر على الأقل بسبب مخطط تخريب تنسبه إلى روسيا؛ وموسكو تنفي.",
+   "source": {
+    "name": "AFP via RTÉ",
+    "url": "https://www.rte.ie/news/2026/1130/1601108-estonia-closes-border-last-people-cross/"
+   }
+  },
   {
    "id": "20261130-0719-peskov-talks-year-end",
    "time": "2026-11-30T07:19:00Z",
@@ -23,6 +35,18 @@
    "source": {
     "name": "CNN",
     "url": "https://www.cnn.com/2026/11/29/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk"
+   }
+  },
+  {
+   "id": "20261130-0554-houthis-oman-ceasefire-terms",
+   "time": "2026-11-30T05:54:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Houthi leader Mahdi al-Mashat says the group answered peace proposals sent to Riyadh via Oman, offering a full ceasefire, reopened ports and airports and a prisoner swap; Riyadh has not responded.",
+   "ar": "رئيس المجلس السياسي الأعلى للحوثيين مهدي المشاط يقول إن الجماعة ردّت على مقترحات سلام نُقلت إلى الرياض عبر عُمان، عارضةً وقفاً شاملاً للنار وفتح الموانئ والمطارات وتبادل الأسرى؛ والرياض لم تردّ.",
+   "source": {
+    "name": "Al-Masirah via NationPress",
+    "url": "https://www.nationpress.com/international/houthis-set-saudi-ceasefire-terms-via-oman"
    }
   },
   {
@@ -1486,30 +1510,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/raam-chair-abbas-my-life-is-at-risk-after-signing-bill-calling-hamas-terror-group/"
-   }
-  },
-  {
-   "id": "20261127-0853-south-lebanon-qantara-strikes",
-   "time": "2026-11-27T08:53:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Israeli aircraft strike the town of Qantara, the area between Zawtar al-Sharqiya and Mifdoun and the outskirts of Kfar Tebnit in south Lebanon, per Lebanon's National News Agency.",
-   "ar": "الطيران الإسرائيلي يغير على بلدة القنطرة والمنطقة الواقعة بين زوطر الشرقية وميفدون وأطراف كفرتبنيت في جنوب لبنان، بحسب الوكالة الوطنية للإعلام.",
-   "source": {
-    "name": "National News Agency via Factjo",
-    "url": "https://factjo.com/news/153352"
-   }
-  },
-  {
-   "id": "20261127-0824-izium-combined-strike",
-   "time": "2026-11-27T08:24:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "A combined Russian strike on Izium in Kharkiv region kills 1 person and injures 6, hitting residential and administrative buildings, the city's military administration says.",
-   "ar": "ضربة روسية مركّبة على مدينة إيزيوم في منطقة خاركيف تقتل شخصاً وتصيب 6 وتطال مبانيَ سكنية وإدارية، بحسب الإدارة العسكرية للمدينة.",
-   "source": {
-    "name": "Izium City Military Administration via LB.ua",
-    "url": "https://en.lb.ua/news/2026/11/27/51684_combined_russian_strike_hits.html"
    }
   }
  ]
