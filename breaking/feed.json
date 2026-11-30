@@ -1,6 +1,17 @@
 {
- "updated": "2026-11-30T10:10:18Z",
+ "updated": "2026-11-30T11:07:21Z",
  "items": [
+  {
+   "id": "20261130-1055-sanchez-quits-psoe",
+   "time": "2026-11-30T10:55:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "Spanish Prime Minister Pedro Sánchez resigns as leader of the Socialist Party after losing Sunday's election, in which the PP and Vox won enough seats to govern.",
+   "ar": "رئيس الوزراء الإسباني بيدرو سانشيز يستقيل من زعامة الحزب الاشتراكي بعد خسارته انتخابات الأحد التي نال فيها حزب الشعب و«فوكس» مقاعد كافية لتشكيل الحكومة.",
+   "source": {
+    "name": "AP"
+   }
+  },
   {
    "id": "20261130-0941-hamas-isf-obligations",
    "time": "2026-11-30T09:41:00Z",
@@ -1474,78 +1485,6 @@
    "source": {
     "name": "AP via WSLS",
     "url": "https://www.wsls.com/news/world/2026/11/27/houthis-report-11-killed-including-children-in-an-airstrike-and-other-mideast-news/"
-   }
-  },
-  {
-   "id": "20261127-1055-iran-navy-recovers-tankers",
-   "time": "2026-11-27T10:55:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's navy commander Shahram Irani says special forces boarded and recovered two Iranian tankers seized by US forces near the Strait of Hormuz, per Fars; there is no US confirmation.",
-   "ar": "قائد البحرية الإيرانية شهرام إيراني يقول إن القوات الخاصة صعدت إلى ناقلتين إيرانيتين احتجزتهما القوات الأميركية قرب مضيق هرمز واستعادتهما، بحسب «فارس»، من دون تأكيد أميركي.",
-   "source": {
-    "name": "Fars via TASS",
-    "url": "https://tass.com/world/2225829"
-   }
-  },
-  {
-   "id": "20261127-1052-aoun-framework-agreement",
-   "time": "2026-11-27T10:52:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "President Joseph Aoun tells a French delegation Lebanon is committed to the framework agreement but Israel has not implemented it, and Beirut awaits Israel's new government's policy.",
-   "ar": "الرئيس جوزاف عون يقول لوفد فرنسي إن لبنان ملتزم باتفاق الإطار لكن إسرائيل لم تنفّذه، وإن بيروت تنتظر سياسة الحكومة الإسرائيلية الجديدة.",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1762553"
-   }
-  },
-  {
-   "id": "20261127-1048-idf-hezbollah-fishing-boats",
-   "time": "2026-11-27T10:48:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Israel's army accuses Hezbollah of using civilian fishing boats to gather intelligence off south Lebanon; Hezbollah has not responded.",
-   "ar": "الجيش الإسرائيلي يتّهم حزب الله باستخدام قوارب صيد مدنية لجمع المعلومات قبالة جنوب لبنان، من دون ردّ من الحزب.",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1762552"
-   }
-  },
-  {
-   "id": "20261127-1045-bnehrane-isf-checkpoint",
-   "time": "2026-11-27T10:45:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Lebanon's Internal Security Forces set up a checkpoint at the entrance to Bnehrane in Koura, where two Hezbollah officials wanted in a northern cell probe are reportedly hiding, LBCI reports.",
-   "ar": "قوى الأمن الداخلي تقيم حاجزاً عند مدخل بنهران في الكورة، حيث يُفيد أن مسؤولَين في حزب الله مطلوبَين في التحقيق بخلية في الشمال يتواريان، بحسب «إل بي سي آي».",
-   "source": {
-    "name": "LBCI",
-    "url": "https://www.lbcgroup.tv/news/lebanon-news/969910/security-measures-in-bnehrane-internal-security-forces-set-up-checkpoi/en"
-   }
-  },
-  {
-   "id": "20261127-1022-france-gdp-q3-revised",
-   "time": "2026-11-27T10:22:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "France's statistics office INSEE revises third-quarter GDP to a 0.2% contraction from its first estimate of a 0.1% fall.",
-   "ar": "المعهد الوطني للإحصاء في فرنسا (INSEE) يعدّل الناتج المحلي للربع الثالث إلى انكماش بنسبة 0.2% بدلاً من تقديره الأول بتراجع 0.1%.",
-   "source": {
-    "name": "INSEE via Xinhua",
-    "url": "https://english.news.cn/20261127/000306d319ce4086bc0295444c10b85f/c.html"
-   }
-  },
-  {
-   "id": "20261127-1012-gaza-hayya-son-strike",
-   "time": "2026-11-27T10:12:00Z",
-   "theater": "mideast",
-   "status": "reported",
-   "en": "An Israeli strike in Gaza City targeted the last surviving son of Hamas leader Khalil al-Hayya, who reportedly survived; 6 Palestinians were wounded, per Sky News Arabia.",
-   "ar": "غارة إسرائيلية في مدينة غزة استهدفت آخر أبناء رئيس حركة حماس خليل الحية الأحياء، وأفادت تقارير بنجاته، فيما أُصيب 6 فلسطينيين، بحسب «سكاي نيوز عربية».",
-   "source": {
-    "name": "Sky News Arabia via The Jerusalem Post",
-    "url": "https://www.yahoo.com/news/world/articles/israel-strikes-hamas-leader-khalil-122459717.html"
    }
   }
  ]
