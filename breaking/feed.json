@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-30T03:09:16Z",
+ "updated": "2026-11-30T04:08:28Z",
  "items": [
+  {
+   "id": "20261130-0339-netanyahu-rotation-terms",
+   "time": "2026-11-30T03:39:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Netanyahu told Eisenkot any rotation would not start for several months and would run one year each, and no further unity talks are expected, per Keshet sources.",
+   "ar": "نتنياهو أبلغ آيزنكوت أن أي تناوب لن يبدأ قبل أشهر عدة وسيكون سنة لكل منهما، ولا يُتوقع مزيد من محادثات الوحدة، بحسب مصادر «كيشت».",
+   "source": {
+    "name": "Jerusalem Post",
+    "url": "https://www.jpost.com/israel-election-2026/2026-11-30/live-updates-916547"
+   }
+  },
+  {
+   "id": "20261130-0301-houthis-claim-jeddah-gas",
+   "time": "2026-11-30T03:01:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "The Houthis say they attacked Saudi Arabia's Jeddah port and two gas facilities in the Eastern Province; Saudi authorities have not confirmed any attack, per Reuters.",
+   "ar": "الحوثيون يعلنون أنهم هاجموا ميناء جدة ومنشأتين للغاز في المنطقة الشرقية في السعودية، ولم تؤكد السلطات السعودية أي هجوم، بحسب «رويترز».",
+   "source": {
+    "name": "Reuters via Business Recorder",
+    "url": "https://www.brecorder.com/news/40451269/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port"
+   }
+  },
   {
    "id": "20261130-0215-centcom-sea-drone-hormuz",
    "time": "2026-11-30T02:15:00Z",
@@ -1534,18 +1558,6 @@
    "source": {
     "name": "ERR via LB.ua",
     "url": "https://en.lb.ua/news/2026/11/27/51680_nato_fighter_jets_scrambled.html"
-   }
-  },
-  {
-   "id": "20261127-0403-tula-efremov-drone-blasts",
-   "time": "2026-11-27T04:03:00Z",
-   "theater": "russia",
-   "status": "reported",
-   "en": "Explosions hit a synthetic rubber plant and a thermal power plant in Efremov, Tula region, after an overnight Ukrainian drone attack, per ASTRA; the governor says 4 drones were downed.",
-   "ar": "انفجارات تهزّ مصنعاً للمطاط الصناعي ومحطة كهرباء حرارية في يفريموف بمنطقة تولا الروسية إثر هجوم ليلي بمسيّرات أوكرانية، وفق «أسترا»، والحاكم يقول إن 4 مسيّرات أُسقطت.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/explosions-reported-at-power-plant-synthetic-rubber-factory-in-russias-tula-oblast-following-drone-attack/"
    }
   }
  ]
