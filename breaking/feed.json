@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-30T06:09:11Z",
+ "updated": "2026-11-30T07:09:47Z",
  "items": [
+  {
+   "id": "20261130-0645-rezaei-economic-crisis-warning",
+   "time": "2026-11-30T06:45:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Supreme National Security Council chief Mohsen Rezaei tells CNN that if the US restarts the war, Iran will trigger 'the greatest economic crisis of the century', and could hit regional AI data centres.",
+   "ar": "أمين المجلس الأعلى للأمن القومي الإيراني محسن رضائي يقول لـCNN إن إيران ستُشعل «أكبر أزمة اقتصادية في القرن» إذا استأنفت واشنطن الحرب، وقد تستهدف مراكز بيانات الذكاء الاصطناعي في المنطقة.",
+   "source": {
+    "name": "CNN",
+    "url": "https://www.cnn.com/2026/11/29/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk"
+   }
+  },
+  {
+   "id": "20261130-0510-zaporizhzhia-10-injured",
+   "time": "2026-11-30T05:10:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "A Russian overnight attack on Zaporizhzhia destroys a residential building and injures at least 10 people, including boys aged 11 and 16, the region's military administration head Mykhailo Semikin says.",
+   "ar": "هجوم روسي ليلي على زابوريجيا يدمّر مبنى سكنياً ويُصيب 10 أشخاص على الأقل، بينهم صبيّان في الحادية عشرة والسادسة عشرة، وفق الإدارة العسكرية للمنطقة.",
+   "source": {
+    "name": "The Kyiv Independent",
+    "url": "https://kyivindependent.com/10-injured-in-russian-attack-on-zaporizhzhia/"
+   }
+  },
   {
    "id": "20261130-0403-brent-november-20pct-drop",
    "time": "2026-11-30T04:03:00Z",
@@ -11,6 +35,18 @@
    "source": {
     "name": "Reuters via MyJoyOnline",
     "url": "https://www.myjoyonline.com/oil-heads-for-first-loss-in-five-months-on-middle-east-exports/"
+   }
+  },
+  {
+   "id": "20261130-0354-coalition-16-houthi-targets",
+   "time": "2026-11-30T03:54:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says it destroyed 16 more Houthi military targets in Sanaa, Saada and Amran early Monday, including a Houthi leadership headquarters in Saada, after an attempted attack on western Saudi Arabia.",
+   "ar": "التحالف بقيادة السعودية يعلن تدمير 16 هدفاً عسكرياً حوثياً إضافياً في صنعاء وصعدة وعمران فجر الإثنين، بينها مقر قيادي حوثي في صعدة، بعد محاولة هجوم على غرب المملكة.",
+   "source": {
+    "name": "Anadolu Agency",
+    "url": "https://www.anews.com.tr/middle-east/2026/11/30/saudi-led-coalition-says-it-destroyed-16-houthi-military-targets-in-yemen"
    }
   },
   {
@@ -1474,30 +1510,6 @@
    "source": {
     "name": "The National",
     "url": "https://www.thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns/"
-   }
-  },
-  {
-   "id": "20261127-0635-kharkiv-strike",
-   "time": "2026-11-27T06:35:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "A Russian morning attack on Kharkiv hits the Kyivskyi and Shevchenkivskyi districts and injures 3 people, regional governor Oleh Syniehubov says.",
-   "ar": "هجوم روسي صباحي على خاركيف يصيب حيَّي كييفسكي وشيفتشينكيفسكي ويجرح 3 أشخاص، بحسب حاكم المنطقة أوليغ سينيهوبوف.",
-   "source": {
-    "name": "LB.ua",
-    "url": "https://en.lb.ua/news/2026/11/27/51664_russians_attack_kharkiv_morning.html"
-   }
-  },
-  {
-   "id": "20261127-0613-ukraine-155-drones",
-   "time": "2026-11-27T06:13:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukraine's air force says Russia launched 155 strike drones overnight, 83 of them jet-powered; 110 were downed, with hits recorded at 27 locations.",
-   "ar": "سلاح الجو الأوكراني يعلن أن روسيا أطلقت 155 مسيّرة هجومية خلال الليل، بينها 83 نفاثة؛ أُسقطت 110 منها وسُجّلت إصابات في 27 موقعاً.",
-   "source": {
-    "name": "Ukraine's Air Force via LB.ua",
-    "url": "https://en.lb.ua/news/2026/11/27/51660_russia_attacks_ukraine_overnight.html"
    }
   }
  ]
