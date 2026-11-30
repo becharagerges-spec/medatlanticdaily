@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-30T18:10:06Z",
+ "updated": "2026-11-30T19:09:37Z",
  "items": [
+  {
+   "id": "20261130-1823-netanyahu-rebuffs-mladenov",
+   "time": "2026-11-30T18:23:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Netanyahu rejects Board of Peace envoy Mladenov's call to halt strikes on Hamas operatives, saying Israel acts only for its security and Hamas must fully demilitarize immediately.",
+   "ar": "نتنياهو يرفض دعوة مبعوث مجلس السلام ملادينوف إلى وقف استهداف عناصر «حماس»، قائلاً إن إسرائيل تتحرك لأمنها فقط وإن على «حماس» نزع سلاحها بالكامل فوراً.",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-pushes-back-on-mladenovs-call-for-israel-to-stop-assassinating-hamas-operatives/"
+   }
+  },
   {
    "id": "20261130-1720-iraq-denies-opec-exit",
    "time": "2026-11-30T17:20:00Z",
@@ -161,11 +173,11 @@
    "time": "2026-11-30T13:31:00Z",
    "theater": "europe",
    "status": "confirmed",
-   "en": "A Paris appeals court upholds former French President Nicolas Sarkozy's criminal conspiracy conviction over Libyan campaign funding, acquits him of corruption and rules out immediate prison.",
-   "ar": "محكمة الاستئناف في باريس تثبّت إدانة الرئيس الفرنسي السابق نيكولا ساركوزي بتهمة تكوين عصابة إجرامية في قضية التمويل الليبي، وتبرّئه من الفساد وتستبعد سجنه فوراً.",
+   "en": "A Paris appeals court upholds Nicolas Sarkozy's criminal conspiracy conviction over Libyan campaign funding and sentences him to five years, not served immediately; Sarkozy will appeal to France's highest court.",
+   "ar": "محكمة الاستئناف في باريس تثبّت إدانة نيكولا ساركوزي بتكوين عصابة إجرامية في قضية التمويل الليبي وتحكم عليه بالسجن خمس سنوات لا تُنفَّذ فوراً؛ وساركوزي سيطعن أمام محكمة التمييز.",
    "source": {
-    "name": "RTÉ",
-    "url": "https://www.rte.ie/news/europe/2026/1130/1601156-nicolas-sarkozy-court/"
+    "name": "France 24",
+    "url": "https://www.france24.com/en/video/20261130-paris-appeals-court-sentences-sarkozy-to-five-years-in-jail"
    }
   },
   {
@@ -178,6 +190,18 @@
    "source": {
     "name": "US State Department",
     "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/secretary-rubios-travel-to-belgium/"
+   }
+  },
+  {
+   "id": "20261130-1312-bank-sepah-uk-administration",
+   "time": "2026-11-30T13:12:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "The Bank of England says Bank Sepah International, the UK arm of sanctioned Iranian state lender Bank Sepah, is failing and will enter administration; eligible deposits are protected up to £120,000.",
+   "ar": "بنك إنكلترا يعلن أن «بنك سبه الدولي»، الذراع البريطانية لمصرف «سبه» الإيراني الحكومي الخاضع للعقوبات، متعثّر وسيدخل الحراسة القضائية؛ والودائع المؤهلة مضمونة حتى 120 ألف جنيه إسترليني.",
+   "source": {
+    "name": "Bank of England",
+    "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc"
    }
   },
   {
@@ -1508,30 +1532,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/raam-pledges-to-back-eisenkot-governments-security-decisions-seeks-cabinet-posts-report/"
-   }
-  },
-  {
-   "id": "20261127-1906-south-lebanon-evening-strikes",
-   "time": "2026-11-27T19:06:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Israeli aircraft carry out three strikes on Bar'ashit, Bani Hayyan and Kfar Tebnit in south Lebanon, with large blasts in Zawtar al-Sharqiya and Qantara, Lebanon's National News Agency says.",
-   "ar": "الطيران الإسرائيلي يشنّ ثلاث غارات على برعشيت وبني حيان وكفرتبنيت في جنوب لبنان، مع تفجيرات كبيرة في زوطر الشرقية والقنطرة، بحسب الوكالة الوطنية للإعلام.",
-   "source": {
-    "name": "NNA via Shafaq News",
-    "url": "https://shafaq.com/ar/%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%AA%D9%81%D8%AC%D9%8A%D8%B1%D8%A7%D8%AA-%D8%B3%D8%B1%D8%A7-%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-5-%D8%A8%D9%84%D8%AF%D8%A7%D8%AA"
-   }
-  },
-  {
-   "id": "20261127-1814-mokhber-hormuz-blockade",
-   "time": "2026-11-27T18:14:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Mohammad Mokhber, adviser to Supreme Leader Mojtaba Khamenei, says Iran will neither reopen the Strait of Hormuz nor allow the US blockade to remain, per state media.",
-   "ar": "محمد مخبر، مستشار المرشد مجتبى خامنئي، يقول إن إيران لن تعيد فتح مضيق هرمز ولن تسمح ببقاء الحصار الأميركي، بحسب الإعلام الرسمي.",
-   "source": {
-    "name": "Reuters via Arab News",
-    "url": "https://www.arabnews.com/middle-east/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade-3014303"
    }
   }
  ]
