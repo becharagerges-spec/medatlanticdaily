@@ -1,6 +1,77 @@
 {
- "updated": "2026-11-30T20:09:04Z",
+ "updated": "2026-11-30T22:08:55Z",
  "items": [
+  {
+   "id": "20261130-2145-bennett-eisenkot-deal-near",
+   "time": "2026-11-30T21:45:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Eisenkot and Bennett meet for coalition talks, and sources tell Haaretz a deal could be signed within hours, which would bring Eisenkot to 48 seats, per The Times of Israel.",
+   "ar": "آيزنكوت وبينيت يجتمعان لمحادثات ائتلافية، ومصادر تقول لـ«هآرتس» إن اتفاقاً قد يُوقَّع خلال ساعات يرفع رصيد آيزنكوت إلى 48 مقعداً، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "Haaretz via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/bennett-and-eisenkot-meeting-now-for-coalition-talks-with-gaps-said-to-be-bridged/"
+   }
+  },
+  {
+   "id": "20261130-2130-sp500-worst-month-since-march",
+   "time": "2026-11-30T21:30:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "The S&P 500 rises 0.9% to 7,363.99 on Monday but ends November with its third straight monthly loss and its worst month since March, amid fears over the AI industry.",
+   "ar": "مؤشر ستاندرد آند بورز 500 يرتفع 0.9% إلى 7,363.99 نقطة الاثنين، لكنه يختم تشرين الثاني بثالث خسارة شهرية متتالية وأسوأ شهر منذ آذار وسط مخاوف بشأن قطاع الذكاء الاصطناعي.",
+   "source": {
+    "name": "The New York Times"
+   }
+  },
+  {
+   "id": "20261130-2126-knesset-judicial-committee-repeal",
+   "time": "2026-11-30T21:26:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "The Knesset passes in first reading, 60 to 43, a bill repealing the previous government's law that increased political control over the Judicial Selection Committee; two more votes are needed.",
+   "ar": "الكنيست يقرّ بالقراءة الأولى، بـ60 صوتاً مقابل 43، مشروع قانون يلغي قانون الحكومة السابقة الذي وسّع السيطرة السياسية على لجنة تعيين القضاة، ويحتاج إلى قراءتين إضافيتين.",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/knesset-approves-in-1st-reading-repealing-politicization-of-judicial-selection-committee/"
+   }
+  },
+  {
+   "id": "20261130-2037-netanyahu-knesset-protest-call",
+   "time": "2026-11-30T20:37:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Netanyahu calls on supporters to rally outside the Knesset on Tuesday at 7:30 pm against a possible Eisenkot coalition backed by Arab-led parties, saying 'the insanity has to stop'.",
+   "ar": "نتنياهو يدعو أنصاره إلى التظاهر أمام الكنيست الثلاثاء عند السابعة والنصف مساءً ضد ائتلاف محتمل لآيزنكوت مدعوم من أحزاب عربية، قائلاً إن «الجنون يجب أن يتوقف».",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-calls-on-supporters-to-protest-at-knesset-tomorrow-against-coalition-with-arab-parties/"
+   }
+  },
+  {
+   "id": "20261130-2000-us-china-business-advisory",
+   "time": "2026-11-30T20:00:00Z",
+   "theater": "china",
+   "status": "confirmed",
+   "en": "The State Department, Homeland Security and USTR issue a joint China Business Advisory warning US firms that 6 new Chinese State Council decrees sharply raise legal and operational risks.",
+   "ar": "الخارجية والأمن الداخلي ومكتب الممثل التجاري الأميركي تصدر تحذيراً مشتركاً للشركات الأميركية من أن 6 مراسيم جديدة لمجلس الدولة الصيني ترفع بشدة المخاطر القانونية والتشغيلية.",
+   "source": {
+    "name": "US State Department",
+    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/united-states-warns-of-heightened-risks-for-american-businesses-operating-in-china/"
+   }
+  },
+  {
+   "id": "20261130-1943-houthi-drone-khamis-gas",
+   "time": "2026-11-30T19:43:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says a Houthi drone attack on a gas facility in Khamis Mushait caused a limited fire with no injuries and no impact on operations.",
+   "ar": "التحالف بقيادة السعودية يعلن أن هجوماً بمسيّرة حوثية على منشأة غاز في خميس مشيط تسبّب بحريق محدود من دون إصابات أو تأثير على العمليات.",
+   "source": {
+    "name": "Reuters via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-says-gas-facility-attacked-by-houthis-no-impact-on-operations/"
+   }
+  },
   {
    "id": "20261130-1920-us-official-unapproved-strike",
    "time": "2026-11-30T19:20:00Z",
@@ -1484,42 +1555,6 @@
    "source": {
     "name": "IRIB via ANI",
     "url": "https://www.aninews.in/news/world/middle-east/breaking-through-enemy-blockade-is-underway-iran-navy-chief-dismisses-us-blockade-in-strait-of-hormuz20261128042046/"
-   }
-  },
-  {
-   "id": "20261127-2203-ukraine-laser-downs-geran",
-   "time": "2026-11-27T22:03:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Ukraine's state-backed defence cluster Brave1 says a Ukrainian laser weapon, Blysk, shot down a Russian jet-powered Geran drone for the first time, but cautions it is not ready for mass use.",
-   "ar": "تجمّع «Brave1» الدفاعي المدعوم من الدولة الأوكرانية يقول إن سلاحاً ليزرياً أوكرانياً اسمه «بليسك» أسقط للمرة الأولى مسيّرة «غيران» روسية نفاثة، محذّراً من أنه غير جاهز للاستخدام الواسع.",
-   "source": {
-    "name": "AFP via Times of Israel",
-    "url": "https://timesofisrael.com/liveblog-november-28-2026"
-   }
-  },
-  {
-   "id": "20261127-2127-sp-france-outlook-negative",
-   "time": "2026-11-27T21:27:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "S&P affirms France's A+ sovereign rating but cuts its outlook from stable to negative, citing growing budget pressures, weak growth and higher interest costs, Reuters reports.",
-   "ar": "وكالة «ستاندرد آند بورز» تثبّت تصنيف فرنسا السيادي عند A+ لكنها تخفّض النظرة المستقبلية من مستقرة إلى سلبية، بسبب تزايد ضغوط الموازنة وضعف النمو وارتفاع كلفة الفوائد، بحسب «رويترز».",
-   "source": {
-    "name": "Reuters",
-    "url": "https://whbl.com/2026/11/27/sp-revises-france-outlook-to-negative-on-mounting-budget-pressures-weak-growth/"
-   }
-  },
-  {
-   "id": "20261127-2057-netanyahu-rotation-offer",
-   "time": "2026-11-27T20:57:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Netanyahu confirms in a statement he will let Gadi Eisenkot serve first as prime minister in a unity rotation government, with himself as alternate PM, and calls for accelerated talks.",
-   "ar": "نتنياهو يؤكد في بيان أنه سيتيح لغادي آيزنكوت تولّي رئاسة الحكومة أولاً ضمن حكومة وحدة بالتناوب، على أن يكون هو رئيس الحكومة البديل، ويدعو إلى مفاوضات متسارعة.",
-   "source": {
-    "name": "The Jerusalem Post",
-    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916389"
    }
   }
  ]
