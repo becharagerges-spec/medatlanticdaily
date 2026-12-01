@@ -1,16 +1,52 @@
 {
- "updated": "2026-12-01T08:09:08Z",
+ "updated": "2026-12-01T09:08:57Z",
  "items": [
+  {
+   "id": "20261201-0850-lagarde-wef-chair",
+   "time": "2026-12-01T08:50:00Z",
+   "theater": "europe",
+   "status": "reported",
+   "en": "ECB President Christine Lagarde is set to be appointed chair of the World Economic Forum this week after a rule change at a Friday meeting, Bloomberg reports.",
+   "ar": "رئيسة البنك المركزي الأوروبي كريستين لاغارد على وشك تعيينها رئيسة للمنتدى الاقتصادي العالمي هذا الأسبوع بعد تعديل في القواعد خلال اجتماع الجمعة، بحسب «بلومبرغ».",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/lagarde-set-to-take-wef-helm-after-rule-change-at-friday-meeting"
+   }
+  },
   {
    "id": "20261201-0749-kyiv-bridges-closed-tu160",
    "time": "2026-12-01T07:49:00Z",
    "theater": "ukraine",
    "status": "confirmed",
-   "en": "Kyiv suspends traffic on all its bridges under a red-level air alert after Ukraine's Air Force reports up to 5 Russian Tu-160 bombers airborne; Mayor Klitschko says bridges are likely primary targets.",
-   "ar": "كييف توقف حركة السير على جميع جسورها في ظل إنذار جوي أحمر، بعدما أفاد سلاح الجو الأوكراني بإقلاع ما يصل إلى 5 قاذفات روسية من طراز «تو-160»؛ ورئيس البلدية كليتشكو يقول إن الجسور أهداف رئيسية محتملة.",
+   "en": "Ukraine's Air Force says 5 Russian Tu-160 bombers have launched cruise missiles and warns of likely ballistic strikes on Kyiv, which has closed all its bridges under a red-level alert.",
+   "ar": "سلاح الجو الأوكراني يقول إن 5 قاذفات روسية من طراز «تو-160» أطلقت صواريخ كروز، ويحذّر من ضربات باليستية مرجّحة على كييف التي أغلقت جميع جسورها في ظل إنذار أحمر.",
    "source": {
-    "name": "Ukrinform",
-    "url": "https://www.ukrinform.net/rubric-ato/4190307-kyiv-temporarily-closes-all-bridges.html"
+    "name": "UNN",
+    "url": "https://unn.ua/en/news/the-ukrainian-armed-forces-air-force-warned-of-the-launch-of-russian-missiles-in-kyiv-a-partially-constructed-residential-complex-was-damaged-in-the-russian-attack"
+   }
+  },
+  {
+   "id": "20261201-0746-irgc-two-tankers-mines-khasab",
+   "time": "2026-12-01T07:46:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards navy says 2 more tankers exploded after hitting mines east of Musandam and north of Oman's Khasab while using an 'unauthorised' southern route under US air cover; no independent confirmation.",
+   "ar": "بحرية الحرس الثوري الإيراني تقول إن ناقلتين إضافيتين انفجرتا بعد اصطدامهما بألغام شرق مسندم وشمال خصب العُمانية أثناء سلوكهما مساراً جنوبياً «غير مرخّص» بغطاء جوي أميركي؛ ولا تأكيد مستقلاً.",
+   "source": {
+    "name": "Reuters via Business Recorder",
+    "url": "https://www.brecorder.com/news/40451531/iran-says-two-tankers-exploded-after-hitting-naval-mines-near-strait-of-hormuz"
+   }
+  },
+  {
+   "id": "20261201-0742-houthi-missiles-60-yemeni-soldiers",
+   "time": "2026-12-01T07:42:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "An overnight Houthi missile attack on a unit in the Saudi border village of Al-Thuwaylah killed 60 Yemeni government soldiers and wounded over 150, three Yemeni military sources tell AFP.",
+   "ar": "هجوم صاروخي ليلي للحوثيين على وحدة عسكرية في قرية الثويلة السعودية الحدودية قتل 60 جندياً يمنياً حكومياً وجرح أكثر من 150، بحسب ثلاثة مصادر عسكرية يمنية لوكالة الصحافة الفرنسية.",
+   "source": {
+    "name": "AFP via Naharnet",
+    "url": "https://naharnet.com/stories/en/324117-houthi-strike-kills-60-yemeni-soldiers-across-saudi-border"
    }
   },
   {
@@ -1530,30 +1566,6 @@
    "source": {
     "name": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis"
-   }
-  },
-  {
-   "id": "20261128-0901-ukraine-10-killed-nizhyn",
-   "time": "2026-11-28T09:01:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Ukrainian regional authorities say Russian attacks killed 10 people and injured 55 over the past day, including 7 killed in a strike on a business in Nizhyn, Chernihiv Oblast.",
-   "ar": "السلطات الأوكرانية في المناطق تقول إن الهجمات الروسية قتلت 10 أشخاص وأصابت 55 خلال اليوم الماضي، بينهم 7 قتلى في ضربة على منشأة تجارية في نيجين بمقاطعة تشيرنيهيف.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-55-across-ukraine-over-past-day-as-deadly-strike-hits-chernihiv-oblast-businesses/"
-   }
-  },
-  {
-   "id": "20261128-0828-board-of-peace-mandate-warning",
-   "time": "2026-11-28T08:28:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Board of Peace envoy Nickolay Mladenov warned Netanyahu by letter that the board will hand its Gaza mandate back to the UN if Israel breaks the 20-point plan, per Times of Israel.",
-   "ar": "مبعوث «مجلس السلام» نيكولاي ملادينوف حذّر نتنياهو في رسالة من أن المجلس سيعيد تفويضه في غزة إلى الأمم المتحدة إذا أخلّت إسرائيل بخطة النقاط العشرين، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/board-of-peace-warns-pm-it-will-return-gaza-mandate-if-he-doesnt-uphold-commitments/"
    }
   }
  ]
