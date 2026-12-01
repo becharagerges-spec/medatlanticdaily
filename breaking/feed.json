@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-01T10:09:28Z",
+ "updated": "2026-12-01T11:09:45Z",
  "items": [
   {
    "id": "20261201-0952-kyiv-daytime-strike",
    "time": "2026-12-01T09:52:00Z",
    "theater": "ukraine",
    "status": "confirmed",
-   "en": "Explosions hit Kyiv in a rare daytime Russian cruise-missile and drone attack that wounded 10 people, Mayor Klitschko says, as police shut all bridges across the Dnipro.",
-   "ar": "انفجارات تهزّ كييف في هجوم روسي نهاري نادر بصواريخ كروز ومسيّرات أسفر عن إصابة 10 أشخاص، بحسب رئيس البلدية كليتشكو، فيما أغلقت الشرطة كل الجسور على نهر دنيبرو.",
+   "en": "A rare daytime Russian cruise-missile and drone attack on Kyiv kills 4 people and injures 22, 8 of them hospitalised, Mayor Klitschko says, as police shut all Dnipro bridges.",
+   "ar": "هجوم روسي نهاري نادر بصواريخ كروز ومسيّرات على كييف يقتل 4 أشخاص ويصيب 22، نُقل 8 منهم إلى المستشفى، بحسب رئيس البلدية كليتشكو، فيما أغلقت الشرطة كل جسور نهر دنيبرو.",
    "source": {
-    "name": "AFP via Yahoo News",
-    "url": "https://www.yahoo.com/news/world/articles/explosions-heard-kyiv-zelensky-warns-095234580.html"
+    "name": "Glavnoe",
+    "url": "https://glavnoe.in.ua/en/news-en/death-toll-from-russian-attack-on-kyiv-rises-to-four-22-injured"
    }
   },
   {
@@ -61,6 +61,18 @@
    }
   },
   {
+   "id": "20261201-0819-turkey-s400-f35",
+   "time": "2026-12-01T08:19:00Z",
+   "theater": "europe",
+   "status": "reported",
+   "en": "Turkish Defence Minister Yaşar Güler says Ankara is ready to give up ownership of its Russian S-400 systems to return to the US F-35 programme, after meeting Hegseth in Washington.",
+   "ar": "وزير الدفاع التركي يشار غولر يقول إن أنقرة مستعدة للتخلي عن ملكية منظومات «إس-400» الروسية للعودة إلى برنامج «إف-35» الأميركي، بعد لقائه هيغسيث في واشنطن.",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/turkey-says-it-s-ready-to-give-up-russian-missiles-for-f-35-jets"
+   }
+  },
+  {
    "id": "20261201-0810-huckabee-settler-churches",
    "time": "2026-12-01T08:10:00Z",
    "theater": "israel",
@@ -89,11 +101,11 @@
    "time": "2026-12-01T07:46:00Z",
    "theater": "iran",
    "status": "reported",
-   "en": "Iran's Revolutionary Guards navy says 2 more tankers exploded after hitting mines east of Musandam and north of Oman's Khasab while using an 'unauthorised' southern route under US air cover; no independent confirmation.",
-   "ar": "بحرية الحرس الثوري الإيراني تقول إن ناقلتين إضافيتين انفجرتا بعد اصطدامهما بألغام شرق مسندم وشمال خصب العُمانية أثناء سلوكهما مساراً جنوبياً «غير مرخّص» بغطاء جوي أميركي؛ ولا تأكيد مستقلاً.",
+   "en": "Iran's Revolutionary Guards navy says 3 more tankers exploded after hitting mines north of Musandam and Oman's Khasab while using an 'unauthorised' southern route; no independent confirmation.",
+   "ar": "بحرية الحرس الثوري الإيراني تقول إن 3 ناقلات إضافية انفجرت بعد اصطدامها بألغام شمال مسندم وخصب العُمانية أثناء سلوكها مساراً جنوبياً «غير مرخّص»؛ ولا تأكيد مستقلاً.",
    "source": {
-    "name": "Reuters via Business Recorder",
-    "url": "https://www.brecorder.com/news/40451531/iran-says-two-tankers-exploded-after-hitting-naval-mines-near-strait-of-hormuz"
+    "name": "IRIB via Newsquawk",
+    "url": "https://www.newsquawk.com/headlines/irgc-says-explosion-of-a-third-non-compliant-tanker-off-the-southern-coast-of-the-strait-of-hormuz"
    }
   },
   {
@@ -118,6 +130,18 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-speaks-with-trump-for-1st-time-tells-us-president-he-looks-forward-to-working-closely-together"
+   }
+  },
+  {
+   "id": "20261201-0614-rafah-hamas-naval-commander",
+   "time": "2026-12-01T06:14:00Z",
+   "theater": "mideast",
+   "status": "confirmed",
+   "en": "The Israeli army and Shin Bet say a Sunday airstrike in Rafah killed Hamas naval commander Nafed Masran, accusing him of taking part in the 7 October 2023 attack.",
+   "ar": "الجيش الإسرائيلي و«الشاباك» يعلنان أن غارة جوية يوم الأحد في رفح قتلت قائد الوحدة البحرية في «حماس» نافذ مسران، متّهمَين إياه بالمشاركة في هجوم 7 تشرين الأول 2023.",
+   "source": {
+    "name": "Xinhua",
+    "url": "https://english.news.cn/20261201/4963596e9063495e9a248efa5a681705/c.html"
    }
   },
   {
@@ -1565,30 +1589,6 @@
    "source": {
     "name": "MTV Lebanon",
     "url": "https://www.mtv.com.lb/news/1762818"
-   }
-  },
-  {
-   "id": "20261128-1051-mughayyir-settlers-workers",
-   "time": "2026-11-28T10:51:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israel's army says masked settlers wounded 4 electric company workers, two Israeli civilians and two Palestinians, near al-Mughayyir by Ramallah, revising the police count of 3, and condemns 'indiscriminate violence'.",
-   "ar": "الجيش الإسرائيلي يقول إن مستوطنين ملثمين أصابوا 4 عمال من شركة الكهرباء، مدنيَّين إسرائيليَّين وفلسطينيَّين، قرب المغيّر في رام الله، معدّلاً حصيلة الشرطة البالغة 3، ويدين «العنف العشوائي».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog-november-28-2026/"
-   }
-  },
-  {
-   "id": "20261128-1033-south-lebanon-kfar-tebnit-strikes",
-   "time": "2026-11-28T10:33:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Israeli warplanes strike Kfar Tebnit in Nabatieh district in two waves and hit Bar'ashit, while artillery and machine guns target Rashaf and Srebbine in south Lebanon, Egypt's MENA agency reports.",
-   "ar": "الطيران الإسرائيلي يغير على كفرتبنيت في قضاء النبطية على دفعتين ويستهدف برعشيت، فيما يطال القصف المدفعي والرشاشات رشاف وصربين في جنوب لبنان، بحسب وكالة أنباء الشرق الأوسط المصرية.",
-   "source": {
-    "name": "MENA via Maspero",
-    "url": "https://www.maspero.eg/arab-and-world/2026/11/28/1009386/%D9%82%D8%B5%D9%81-%D9%85%D8%AF%D9%81%D8%B9%D9%8A-%D9%88%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%B9%D8%AF%D8%A9-%D8%A8%D9%84%D8%AF%D8%A7%D8%AA-%D9%81%D9%8A-%D8%AC%D9%86%D9%88%D8%A8-%D9%84%D8%A8%D9%86%D8%A7%D9%86"
    }
   }
  ]
