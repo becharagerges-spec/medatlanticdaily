@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-01T09:08:57Z",
+ "updated": "2026-12-01T10:09:28Z",
  "items": [
+  {
+   "id": "20261201-0952-kyiv-daytime-strike",
+   "time": "2026-12-01T09:52:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Explosions hit Kyiv in a rare daytime Russian cruise-missile and drone attack that wounded 10 people, Mayor Klitschko says, as police shut all bridges across the Dnipro.",
+   "ar": "انفجارات تهزّ كييف في هجوم روسي نهاري نادر بصواريخ كروز ومسيّرات أسفر عن إصابة 10 أشخاص، بحسب رئيس البلدية كليتشكو، فيما أغلقت الشرطة كل الجسور على نهر دنيبرو.",
+   "source": {
+    "name": "AFP via Yahoo News",
+    "url": "https://www.yahoo.com/news/world/articles/explosions-heard-kyiv-zelensky-warns-095234580.html"
+   }
+  },
+  {
+   "id": "20261201-0951-china-funds-selling",
+   "time": "2026-12-01T09:51:00Z",
+   "theater": "markets",
+   "status": "reported",
+   "en": "Chinese authorities warned investment funds against heavy selling after a stock market rout, Bloomberg reports.",
+   "ar": "السلطات الصينية حذّرت صناديق الاستثمار من البيع المكثّف بعد انهيار في سوق الأسهم، بحسب «بلومبرغ».",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-warned-funds-against-heavy-selling-after-stock-market-rout"
+   }
+  },
+  {
+   "id": "20261201-0912-un-israel-lebanon-crimes",
+   "time": "2026-12-01T09:12:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "The UN human rights office says it has 'reasonable grounds to believe' Israel committed war crimes and crimes against humanity in Lebanon since March.",
+   "ar": "مكتب الأمم المتحدة لحقوق الإنسان يقول إن لديه «أسباباً معقولة للاعتقاد» بأن إسرائيل ارتكبت جرائم حرب وجرائم ضد الإنسانية في لبنان منذ آذار.",
+   "source": {
+    "name": "AP"
+   }
+  },
+  {
+   "id": "20261201-0907-saudi-opec-cohesion",
+   "time": "2026-12-01T09:07:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi Energy Minister Prince Abdulaziz bin Salman tells CNBC OPEC is not breaking up and its cohesion is essential to market stability, after reports Iraq may leave.",
+   "ar": "وزير الطاقة السعودي الأمير عبد العزيز بن سلمان يقول لـ«سي إن بي سي» إن أوبك لن تتفكك وإن تماسكها أساسي لاستقرار السوق، بعد تقارير عن احتمال انسحاب العراق.",
+   "source": {
+    "name": "CNBC via The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/01/opec-is-not-breaking-up-says-saudi-energy-minister-after-reports-of-iraq-leaving/"
+   }
+  },
   {
    "id": "20261201-0850-lagarde-wef-chair",
    "time": "2026-12-01T08:50:00Z",
@@ -11,6 +58,18 @@
    "source": {
     "name": "Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/lagarde-set-to-take-wef-helm-after-rule-change-at-friday-meeting"
+   }
+  },
+  {
+   "id": "20261201-0810-huckabee-settler-churches",
+   "time": "2026-12-01T08:10:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "US Ambassador Mike Huckabee calls the settlers who attacked 3 West Bank churches overnight 'Israeli terrorists' and urges Israel to arrest those responsible.",
+   "ar": "السفير الأميركي مايك هاكابي يصف المستوطنين الذين هاجموا 3 كنائس في الضفة الغربية ليلاً بـ«الإرهابيين الإسرائيليين» ويدعو إسرائيل إلى اعتقال المسؤولين.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/huckabee-says-israeli-terrorists-who-carried-out-despicable-attacks-on-west-bank-churches-must-face-consequences/"
    }
   },
   {
@@ -1530,42 +1589,6 @@
    "source": {
     "name": "MENA via Maspero",
     "url": "https://www.maspero.eg/arab-and-world/2026/11/28/1009386/%D9%82%D8%B5%D9%81-%D9%85%D8%AF%D9%81%D8%B9%D9%8A-%D9%88%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%B9%D8%AF%D8%A9-%D8%A8%D9%84%D8%AF%D8%A7%D8%AA-%D9%81%D9%8A-%D8%AC%D9%86%D9%88%D8%A8-%D9%84%D8%A8%D9%86%D8%A7%D9%86"
-   }
-  },
-  {
-   "id": "20261128-1000-taiwan-vote-count",
-   "time": "2026-11-28T10:00:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "Taipei's KMT mayor Chiang Wan-an wins re-election as DPP challenger Puma Shen concedes, while the DPP's Lai Jui-lung claims Kaohsiung after KMT rival Ko Chih-en concedes.",
-   "ar": "رئيس بلدية تايبيه من الكومينتانغ تشيانغ وان-آن يفوز بولاية جديدة بعد إقرار منافسه من الحزب الديمقراطي التقدمي بوما شين بالهزيمة، فيما يعلن لاي جوي-لونغ من الحزب التقدمي فوزه في كاوهسيونغ بعد إقرار منافسه كو تشي-إن.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
-   }
-  },
-  {
-   "id": "20261128-0935-yemen-govt-726-attacks",
-   "time": "2026-11-28T09:35:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Yemen's government military spokesman Majed al-Nuzaili says forces carried out 726 attacks on Houthi positions in 24 hours, killing or wounding 121 fighters, as coalition strikes hit over six governorates.",
-   "ar": "المتحدث العسكري باسم الحكومة اليمنية ماجد النزيلي يقول إن القوات نفّذت 726 هجوماً على مواقع الحوثيين خلال 24 ساعة، فقُتل أو جُرح 121 مقاتلاً، فيما طالت غارات التحالف أكثر من ست محافظات.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis"
-   }
-  },
-  {
-   "id": "20261128-0935-taiz-houthi-shelling",
-   "time": "2026-11-28T09:35:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Yemen's government-run Saba agency says Houthi attacks on government-held areas of Taiz on Saturday killed 3 civilians, including a 10-year-old boy, and wounded 3.",
-   "ar": "وكالة سبأ التابعة للحكومة اليمنية تقول إن هجمات للحوثيين على مناطق خاضعة للحكومة في تعز السبت قتلت 3 مدنيين بينهم طفل في العاشرة وأصابت 3 آخرين.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis"
    }
   }
  ]
