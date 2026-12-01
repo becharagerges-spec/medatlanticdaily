@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-01T04:08:24Z",
+ "updated": "2026-12-01T05:09:37Z",
  "items": [
+  {
+   "id": "20261201-0446-kim-arrives-china",
+   "time": "2026-12-01T04:46:00Z",
+   "theater": "china",
+   "status": "confirmed",
+   "en": "Kim Jong Un's train crosses into China at Dandong for his first full state visit to meet Xi Jinping, with Foreign Minister Choe Son Hui; Seoul expects him back Thursday.",
+   "ar": "قطار كيم جونغ أون يعبر إلى الصين عند داندونغ في أول زيارة دولة كاملة للقاء شي جينبينغ، برفقة وزيرة الخارجية تشوي سون هوي، وسيول تتوقع عودته الخميس.",
+   "source": {
+    "name": "AFP",
+    "url": "https://www.yahoo.com/news/world/articles/north-koreas-kim-jong-un-044628466.html"
+   }
+  },
+  {
+   "id": "20261201-0352-coalition-cruise-riyadh",
+   "time": "2026-12-01T03:52:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says it intercepted 2 Houthi cruise missiles aimed at the Riyadh region and 6 drones over the Eastern Province, and vows a firm response.",
+   "ar": "التحالف بقيادة السعودية يعلن اعتراض صاروخَي كروز حوثيين استهدفا منطقة الرياض و6 مسيّرات فوق المنطقة الشرقية، ويتوعّد بردّ حازم.",
+   "source": {
+    "name": "Reuters via The Jerusalem Post"
+   }
+  },
   {
    "id": "20261201-0345-zelensky-new-strikes-warning",
    "time": "2026-12-01T03:45:00Z",
@@ -1507,42 +1530,6 @@
    "source": {
     "name": "Reuters via Arab News",
     "url": "https://www.arabnews.com/world/us-military-repelled-drones-at-uk-air-base-this-month-ft-reports-3014346"
-   }
-  },
-  {
-   "id": "20261128-0444-taiwan-vote-china-warplanes",
-   "time": "2026-11-28T04:44:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "Taiwan's defence ministry reports 33 Chinese military aircraft and 8 warships around the island in 24 hours as Taiwan votes, while Chinese state media accuse Taipei DPP candidate Puma Shen of taking US money.",
-   "ar": "وزارة الدفاع التايوانية ترصد 33 طائرة عسكرية صينية و8 سفن حربية حول الجزيرة خلال 24 ساعة بالتزامن مع الاقتراع، فيما يتّهم الإعلام الرسمي الصيني مرشّح الحزب التقدمي في تايبيه بوما شين بتلقّي أموال أميركية.",
-   "source": {
-    "name": "Reuters via The Korea Times",
-    "url": "https://www.koreatimes.co.kr/world/20261128/taiwan-votes-in-local-elections-as-china-sends-warplanes-lambasts-taipei-candidate"
-   }
-  },
-  {
-   "id": "20261128-0428-houthis-sanaa-strike-13-wounded",
-   "time": "2026-11-28T04:28:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "The Houthi-run health ministry says a strike it blames on Saudi Arabia wounded at least 15 people in Sanaa's Abu Shamla area, and Al-Masirah says strikes set a Mokha power plant ablaze.",
-   "ar": "وزارة الصحة التابعة للحوثيين تقول إن غارة تنسبها إلى السعودية أصابت 15 شخصاً على الأقل في منطقة أبو شملة في صنعاء، و«المسيرة» تقول إن غارات أشعلت حريقاً في محطة كهرباء المخا.",
-   "source": {
-    "name": "AP via Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/houthis-report-airstrikes-in-yemens-sanaa-red-sea-port-city-mokha/"
-   }
-  },
-  {
-   "id": "20261128-0419-ukraine-162-drones",
-   "time": "2026-11-28T04:19:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Ukraine's air force says Russia launched 162 drones overnight, 74 of them jet-powered; 141 were downed or suppressed, with hits recorded at 13 locations.",
-   "ar": "سلاح الجو الأوكراني يقول إن روسيا أطلقت 162 مسيّرة خلال الليل، بينها 74 نفاثة؛ أُسقطت أو عُطّلت 141 منها، وسُجّلت إصابات في 13 موقعاً.",
-   "source": {
-    "name": "UNN",
-    "url": "https://unn.ua/en/news/russia-attacked-ukraine-with-162-drones-how-many-were-destroyed"
    }
   }
  ]
