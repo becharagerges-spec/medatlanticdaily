@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-01T19:09:21Z",
+ "updated": "2026-12-01T20:08:39Z",
  "items": [
+  {
+   "id": "20261201-2003-vigils-eisenkot-bloc-mks-utj-extension",
+   "time": "2026-12-01T20:03:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Channel 12 says Netanyahu-bloc supporters will hold vigils at the homes of 11 MKs in Eisenkot's bloc, and that UTJ wants Eisenkot to seek a 14-day extension from President Herzog.",
+   "ar": "القناة 12 تفيد بأن أنصار كتلة نتنياهو سيعتصمون أمام منازل 11 نائباً من كتلة آيزنكوت، وبأن «يهدوت هتوراه» تريد أن يطلب آيزنكوت تمديداً لـ14 يوماً من الرئيس هرتسوغ.",
+   "source": {
+    "name": "Channel 12 via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-bloc-supporters-to-maintain-protest-vigils-at-homes-of-11-potential-weak-link-mks-in-the-eisenkot-bloc/"
+   }
+  },
+  {
+   "id": "20261201-1959-netanyahu-message-knesset-rally",
+   "time": "2026-12-01T19:59:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "In a recorded message to several thousand right-wing protesters at the Knesset, Netanyahu warns an Eisenkot government backed by Arab parties would lead to a Palestinian state, per Times of Israel.",
+   "ar": "نتنياهو، في رسالة مسجّلة إلى آلاف المتظاهرين اليمينيين أمام الكنيست، يحذّر من أن حكومة برئاسة آيزنكوت مدعومة من الأحزاب العربية ستقود إلى دولة فلسطينية، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/in-message-to-right-wing-protesters-at-knesset-netanyahu-warns-eisenkot-government-backed-by-arabs-will-lead-to-end-of-jewish-state/"
+   }
+  },
   {
    "id": "20261201-1859-trump-eisenkot-chemical-threat",
    "time": "2026-12-01T18:59:00Z",
@@ -78,8 +102,8 @@
    "time": "2026-12-01T16:34:00Z",
    "theater": "lebanon",
    "status": "confirmed",
-   "en": "Hezbollah supporters block main roads in Beirut and at the entrances to its southern suburbs with burning tyres and bins on Tuesday evening, and the army works to reopen them.",
-   "ar": "مناصرو حزب الله يقطعون طرقاً رئيسية في بيروت وعند مداخل الضاحية الجنوبية بالإطارات والمستوعبات المشتعلة مساء الثلاثاء، والجيش يعمل على إعادة فتحها.",
+   "en": "Hezbollah supporters block main roads in Beirut and its southern suburbs with burning tyres and bins on Tuesday evening; most roads reopen later as protests ebb, per Beirut 24.",
+   "ar": "مناصرو حزب الله يقطعون طرقاً رئيسية في بيروت والضاحية الجنوبية بالإطارات والمستوعبات المشتعلة مساء الثلاثاء، ثم يُعاد فتح معظمها مع تراجع التحركات، بحسب «بيروت 24».",
    "source": {
     "name": "Arab News",
     "url": "https://www.arabnews.com/middle-east/hezbollahs-mobilization-fails-to-stop-government-sending-explosives-case-to-judicial-council-3014769"
@@ -1696,18 +1720,6 @@
    "source": {
     "name": "Saudi Press Agency via Arab News",
     "url": "https://www.arabnews.com/saudi-arabia/coalition-says-it-carried-out-military-operation-against-houthi-facilities-3014428"
-   }
-  },
-  {
-   "id": "20261128-2008-houthis-claim-five-attacks",
-   "time": "2026-11-28T20:08:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Houthi spokesman Yahya Saree claims 5 attacks on Saudi Arabia in 48 hours, on Riyadh's King Khalid airport, radars in Abha and Khamis Mushait, the Jazan refinery and the Hawiyah gas plant.",
-   "ar": "المتحدث باسم الحوثيين يحيى سريع يدّعي تنفيذ 5 هجمات على السعودية خلال 48 ساعة، طالت مطار الملك خالد في الرياض ورادارات في أبها وخميس مشيط ومصفاة جازان ومعمل غاز الحوية.",
-   "source": {
-    "name": "Roya News",
-    "url": "https://en.royanews.tv/news/76610/Houthis-claim-five-attacks-on-Saudi-airports,-energy-facilities"
    }
   }
  ]
