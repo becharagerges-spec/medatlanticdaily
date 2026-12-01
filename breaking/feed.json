@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-01T11:09:45Z",
+ "updated": "2026-12-01T12:09:26Z",
  "items": [
+  {
+   "id": "20261201-1139-xi-kim-talks-beijing",
+   "time": "2026-12-01T11:39:00Z",
+   "theater": "china",
+   "status": "confirmed",
+   "en": "Xi Jinping holds a welcome ceremony for Kim Jong Un at Beijing's Great Hall of the People, followed by about 2 hours of talks, Chinese state broadcaster CCTV reports.",
+   "ar": "شي جين بينغ يقيم مراسم استقبال لكيم جونغ أون في قاعة الشعب الكبرى في بكين، تلتها محادثات استمرت نحو ساعتين، بحسب التلفزيون الصيني الرسمي CCTV.",
+   "source": {
+    "name": "CCTV via ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-01/kim-jong-un-visits-china-for-first-state-visit/107449288"
+   }
+  },
+  {
+   "id": "20261201-1113-hezbollah-sitin-explosives-case",
+   "time": "2026-12-01T11:13:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah calls a 2 pm sit-in at Beirut's Galerie Semaan against a cabinet item referring the Dahr al-Baidar explosives case to the Judicial Council, an hour before the session, Naharnet reports.",
+   "ar": "حزب الله يدعو إلى اعتصام عند الثانية بعد الظهر عند تقاطع غاليري سمعان رفضاً لبند إحالة ملف متفجرات ضهر البيدر إلى المجلس العدلي، قبل ساعة من جلسة مجلس الوزراء، بحسب «نهارنت».",
+   "source": {
+    "name": "Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324126-hezbollah-calls-for-sit-in-against-referring-explosives-case-to-judicial-council"
+   }
+  },
+  {
+   "id": "20261201-1046-nuseirat-strike",
+   "time": "2026-12-01T10:46:00Z",
+   "theater": "mideast",
+   "status": "reported",
+   "en": "An Israeli airstrike west of Gaza's Nuseirat camp kills at least 1 person and wounds many others, a source at Al-Awda Hospital tells Al Jazeera.",
+   "ar": "غارة إسرائيلية غرب مخيم النصيرات في غزة تقتل شخصاً واحداً على الأقل وتصيب كثيرين، بحسب مصدر في مستشفى العودة لقناة الجزيرة.",
+   "source": {
+    "name": "Al Jazeera via Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-air-strike-kills-one-near-gazas-nuseirat-camp"
+   }
+  },
   {
    "id": "20261201-0952-kyiv-daytime-strike",
    "time": "2026-12-01T09:52:00Z",
@@ -1577,18 +1613,6 @@
    "source": {
     "name": "Reuters via Arab News",
     "url": "https://www.arabnews.com/middle-east/irans-supreme-leader-adviser-warns-iraq-not-to-become-tool-of-trump-3014380"
-   }
-  },
-  {
-   "id": "20261128-1131-geagea-cabinet-decisions",
-   "time": "2026-11-28T11:31:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Lebanese Forces leader Samir Geagea says cabinet decisions are for implementation, not negotiation, and anyone who defies them should be jailed, rejecting Hezbollah's line that its resistance does not operate in secret.",
-   "ar": "رئيس حزب القوات اللبنانية سمير جعجع يقول إنّ قرارات الحكومة للتنفيذ لا للتفاوض ومن لا يلتزمها يجب أن يُزجّ في السجن، رافضاً قول حزب الله إنّ مقاومته لا تعمل في الخفاء.",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1762818"
    }
   }
  ]
