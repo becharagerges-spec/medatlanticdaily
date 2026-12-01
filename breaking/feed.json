@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-01T17:09:46Z",
+ "updated": "2026-12-01T18:07:49Z",
  "items": [
+  {
+   "id": "20261201-1730-knesset-right-wing-protest",
+   "time": "2026-12-01T17:30:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Hundreds gather outside the Knesset for a right-wing protest called by Netanyahu against a possible Eisenkot government backed by Arab parties, per Times of Israel.",
+   "ar": "المئات يتجمّعون أمام الكنيست في تظاهرة يمينية دعا إليها نتنياهو ضد حكومة محتملة برئاسة آيزنكوت مدعومة من الأحزاب العربية، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/hundreds-gather-for-right-wing-protest-called-by-netanyahu-against-possible-eisenkot-government-backed-by-arabs"
+   }
+  },
   {
    "id": "20261201-1634-hezbollah-supporters-block-beirut-roads",
    "time": "2026-12-01T16:34:00Z",
@@ -1660,42 +1672,6 @@
    "source": {
     "name": "Kyiv Independent",
     "url": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/"
-   }
-  },
-  {
-   "id": "20261128-1801-iran-downs-drone-hormuz",
-   "time": "2026-11-28T18:01:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's army says its air defences shot down an 'enemy reconnaissance drone' over the Strait of Hormuz, without naming its operator, per state broadcaster IRIB.",
-   "ar": "الجيش الإيراني يقول إن دفاعاته الجوية أسقطت «طائرة استطلاع معادية» فوق مضيق هرمز من دون تحديد الجهة المشغّلة، بحسب التلفزيون الرسمي.",
-   "source": {
-    "name": "IRIB via Anadolu",
-    "url": "https://www.anews.com.tr/middle-east/2026/11/28/iranian-army-says-it-shot-down-enemy-reconnaissance-drone-over-strait-of-hormuz"
-   }
-  },
-  {
-   "id": "20261128-1730-la-earthquake",
-   "time": "2026-11-28T17:30:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "A magnitude 5.0 earthquake strikes off Manhattan Beach near Los Angeles, the US Geological Survey says, shaking much of the city; no damage and no tsunami threat are reported.",
-   "ar": "زلزال بقوة 5.0 درجات يضرب قبالة شاطئ مانهاتن قرب لوس أنجلوس، بحسب هيئة المسح الجيولوجي الأميركية، ويهزّ أنحاء واسعة من المدينة، من دون تسجيل أضرار أو خطر تسونامي.",
-   "source": {
-    "name": "FOX 11 Los Angeles",
-    "url": "https://www.foxla.com/news/los-angeles-earthquake-california"
-   }
-  },
-  {
-   "id": "20261128-1714-zelensky-strike-reporting-decree",
-   "time": "2026-11-28T17:14:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelensky signs a decree ordering media publication of Russian strike damage and repair schedules at energy facilities blocked, and electronic-warfare defences deployed at key plants within a month.",
-   "ar": "زيلينسكي يوقّع مرسوماً يقضي بحظر نشر وسائل الإعلام لأضرار الضربات الروسية وجداول الإصلاح في منشآت الطاقة، ونشر وسائل حرب إلكترونية لحماية المحطات الرئيسية خلال شهر.",
-   "source": {
-    "name": "Kyiv Post",
-    "url": "https://www.kyivpost.com/post/91504"
    }
   }
  ]
