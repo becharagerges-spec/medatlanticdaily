@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-01T14:08:36Z",
+ "updated": "2026-12-01T15:09:25Z",
  "items": [
+  {
+   "id": "20261201-1438-huang-congress-spy",
+   "time": "2026-12-01T14:38:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Nvidia CEO Jensen Huang tells House lawmakers he did not believe Alice Huang was a Chinese spy, received no US intelligence briefing on her, and that Nvidia obeyed export controls.",
+   "ar": "الرئيس التنفيذي لـ«إنفيديا» جنسن هوانغ يبلغ نواباً في مجلس النواب الأميركي أنه لم يعتقد أن أليس هوانغ جاسوسة صينية، ولم يتلقَّ إحاطة استخباراتية بشأنها، وأن الشركة التزمت ضوابط التصدير.",
+   "source": {
+    "name": "AP"
+   }
+  },
   {
    "id": "20261201-1354-cabinet-baabda-explosives-referral",
    "time": "2026-12-01T13:54:00Z",
@@ -23,6 +34,18 @@
    "source": {
     "name": "AP via Arab News",
     "url": "https://www.arabnews.com/world/uk-summons-russian-diplomat-after-british-diplomatic-residence-in-kyiv-damaged-by-drone-fragments-3014767"
+   }
+  },
+  {
+   "id": "20261201-1348-nato-no-intercept-ukraine",
+   "time": "2026-12-01T13:48:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "NATO Secretary General Mark Rutte says there is no consensus among allies to shoot down Russian missiles or drones over Ukraine, while extra deployments to defend NATO territory are being considered.",
+   "ar": "الأمين العام لحلف الناتو مارك روته يقول إنه لا إجماع بين الحلفاء على إسقاط الصواريخ والمسيّرات الروسية فوق أوكرانيا، فيما يُدرس نشر قوات إضافية للدفاع عن أراضي الحلف.",
+   "source": {
+    "name": "dpa",
+    "url": "https://www.yahoo.com/news/world/articles/rutte-nato-wont-intercept-russian-134841694.html"
    }
   },
   {
@@ -1613,18 +1636,6 @@
    "source": {
     "name": "Anadolu via A News",
     "url": "https://www.anews.com.tr/world/2026/11/28/bahrain-summons-lebanese-ambassador-over-remarks-at-beirut-meeting"
-   }
-  },
-  {
-   "id": "20261128-1426-houthi-missile-shuqaiq",
-   "time": "2026-11-28T14:26:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The Saudi-led coalition says it intercepted and destroyed a Houthi ballistic missile fired at Al Shuqaiq in Jazan, home to desalination and power plants, with debris causing no civilian casualties.",
-   "ar": "التحالف بقيادة السعودية يعلن اعتراض وتدمير صاروخ باليستي أطلقه الحوثيون نحو الشقيق في جازان، حيث محطات تحلية وكهرباء، من دون إصابات بين المدنيين جراء الشظايا.",
-   "source": {
-    "name": "Reuters via Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog-november-28-2026/"
    }
   }
  ]
