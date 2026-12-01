@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-01T16:08:33Z",
+ "updated": "2026-12-01T17:09:46Z",
  "items": [
+  {
+   "id": "20261201-1634-hezbollah-supporters-block-beirut-roads",
+   "time": "2026-12-01T16:34:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Hezbollah supporters block main roads in Beirut on Tuesday evening, with a fire lit on one road and a bus blocking another, security sources say.",
+   "ar": "مناصرو حزب الله يقطعون طرقاً رئيسية في بيروت مساء الثلاثاء، بإشعال النار في طريق وإغلاق آخر بحافلة، بحسب مصادر أمنية.",
+   "source": {
+    "name": "Reuters via Arab News",
+    "url": "https://www.arabnews.pk/middle-east/hezbollah-supporters-block-beirut-roads-in-anti-government-protest-sources-say-3008645"
+   }
+  },
+  {
+   "id": "20261201-1626-cabinet-refers-explosives-judicial-council",
+   "time": "2026-12-01T16:26:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Lebanon's cabinet refers the case of 13 people accused of smuggling explosives for Hezbollah to the Judicial Council, whose rulings cannot be appealed, the state news agency says.",
+   "ar": "مجلس الوزراء اللبناني يحيل قضية 13 متهماً بتهريب متفجرات لحزب الله إلى المجلس العدلي، الذي لا تقبل أحكامه الاستئناف، بحسب الوكالة الوطنية للإعلام.",
+   "source": {
+    "name": "Reuters via Al-Monitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/lebanese-government-refers-explosives-smuggling-case-judicial-council-state-news"
+   }
+  },
+  {
+   "id": "20261201-1623-trump-eisenkot-same-wavelength",
+   "time": "2026-12-01T16:23:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump tells reporters at the White House he and Gadi Eisenkot are 'on the same wavelength' on Iran after their first call, adding 'you cannot let Iran have a nuclear weapon.'",
+   "ar": "ترامب يقول للصحافيين في البيت الأبيض إنه وغادي آيزنكوت «على الموجة نفسها» بشأن إيران بعد أول اتصال بينهما، مضيفاً: «لا يمكن السماح لإيران بامتلاك سلاح نووي».",
+   "source": {
+    "name": "AP",
+    "url": "https://www.yahoo.com/news/politics/articles/trump-says-israeli-opposition-leader-164510940.html"
+   }
+  },
+  {
+   "id": "20261201-1602-brent-jumps-hormuz-mines",
+   "time": "2026-12-01T16:02:00Z",
+   "theater": "markets",
+   "status": "reported",
+   "en": "Brent crude jumps 4.7% to $94.67 a barrel and WTI 4.9% to $86.45 after Iran's Guards say 3 tankers hit mines in the Strait of Hormuz, per The National.",
+   "ar": "خام برنت يقفز 4.7% إلى 94.67 دولاراً للبرميل وخام غرب تكساس 4.9% إلى 86.45 دولاراً بعد إعلان الحرس الثوري اصطدام 3 ناقلات بألغام في مضيق هرمز، بحسب «ذا ناشونال».",
+   "source": {
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/"
+   }
+  },
   {
    "id": "20261201-1550-schumer-majority-leader",
    "time": "2026-12-01T15:50:00Z",
@@ -23,6 +71,18 @@
    "source": {
     "name": "Safir al-Shamal",
     "url": "https://safiralchamal.com/2026/12/01/745648/"
+   }
+  },
+  {
+   "id": "20261201-1535-irgc-counter-us-blockade",
+   "time": "2026-12-01T15:35:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "A Revolutionary Guards navy official, Ali Mohammadi, tells Fars Iran will soon implement plans to counter the US naval blockade, possibly targeting US interests in the Arabian Sea and Gulf of Oman.",
+   "ar": "مسؤول في بحرية الحرس الثوري، علي محمدي، يقول لوكالة فارس إن إيران ستنفّذ قريباً خططاً لمواجهة الحصار البحري الأميركي، قد تشمل استهداف مصالح أميركية في بحر العرب وخليج عُمان.",
+   "source": {
+    "name": "Reuters via Investing.com",
+    "url": "https://www.investing.com/news/commodities-news/iran-will-soon-carry-out-plans-to-counter-us-blockade-guards-navy-official-says-5059143"
    }
   },
   {
@@ -1636,18 +1696,6 @@
    "source": {
     "name": "Kyiv Post",
     "url": "https://www.kyivpost.com/post/91504"
-   }
-  },
-  {
-   "id": "20261128-1702-iran-rial-record-low",
-   "time": "2026-11-28T17:02:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Iran's rial falls to a record low of about 2.99 million to the US dollar on the free market, from 2.938 million on Friday, as sanctions and the US blockade weigh.",
-   "ar": "الريال الإيراني يتراجع إلى مستوى قياسي بلغ نحو 2.99 مليون ريال للدولار في السوق الحرة، مقابل 2.938 مليون يوم الجمعة، تحت وطأة العقوبات والحصار الأميركي.",
-   "source": {
-    "name": "Asharq Al-Awsat",
-    "url": "https://english.aawsat.com/world/5346669-iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh"
    }
   }
  ]
