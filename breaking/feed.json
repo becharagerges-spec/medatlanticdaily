@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:09:07Z",
+ "updated": "2026-12-02T07:09:25Z",
  "items": [
   {
    "id": "20261202-0520-operation-milestone-outposts",
@@ -11,6 +11,18 @@
    "source": {
     "name": "i24NEWS",
     "url": "https://www.i24news.tv/en/news/middle-east/palestinian-territories/artc-israel-launches-operation-milestone-against-six-illegal-west-bank-settler-outposts-nationalist-crime-crackdown"
+   }
+  },
+  {
+   "id": "20261202-0451-houthi-media-saudi-strikes-sanaa-hodeidah",
+   "time": "2026-12-02T04:51:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Houthi media Al Masirah and Saba say Saudi strikes hit several Houthi-held cities early Wednesday, including Sanaa and Hodeidah; the Saudi-led coalition has not confirmed the operations, per AFP.",
+   "ar": "إعلام الحوثيين («المسيرة» و«سبأ») يقول إن غارات سعودية استهدفت فجر الأربعاء مدناً عدة خاضعة لسيطرتهم بينها صنعاء والحديدة، فيما لم يؤكد التحالف بقيادة السعودية العمليات، بحسب وكالة الصحافة الفرنسية.",
+   "source": {
+    "name": "AFP via France 24",
+    "url": "https://www.france24.com/en/middle-east/20261202-live-saudi-arabia-strikes-cities-across-yemen-houthi-media-reports"
    }
   },
   {
@@ -61,6 +73,17 @@
    }
   },
   {
+   "id": "20261202-0008-china-rejects-us-business-advisory",
+   "time": "2026-12-02T00:08:00Z",
+   "theater": "china",
+   "status": "confirmed",
+   "en": "China's commerce ministry rejects the US China Business Advisory as 'malicious interference', saying its new laws are defensive, target no country and blaming US 'unilateral bullying' for business risks.",
+   "ar": "وزارة التجارة الصينية ترفض التحذير الأميركي بشأن الأعمال في الصين وتصفه بـ«التدخل الخبيث»، مؤكدة أن قوانينها الجديدة دفاعية ولا تستهدف أي دولة، وتحمّل «التنمّر الأحادي» الأميركي مسؤولية المخاطر.",
+   "source": {
+    "name": "Xinhua"
+   }
+  },
+  {
    "id": "20261202-0001-house-epstein-records-bill",
    "time": "2026-12-02T00:01:00Z",
    "theater": "usa",
@@ -94,6 +117,18 @@
    "source": {
     "name": "AP",
     "url": "https://apnews.com/article/permitting-bill-house-power-grid-data-centers-83383dc30f5eabd8d75fd65d8d228cb7"
+   }
+  },
+  {
+   "id": "20261201-2228-raf-molesworth-chemical-package",
+   "time": "2026-12-01T22:28:00Z",
+   "theater": "europe",
+   "status": "reported",
+   "en": "A suspicious package at RAF Molesworth, a British base hosting US and NATO intelligence operations, tested positive for a chemical substance, the Wall Street Journal reports, citing US and British officials; no injuries.",
+   "ar": "طرد مشبوه في قاعدة مولزوورث البريطانية التي تضم عمليات استخبارية أميركية وأطلسية جاءت نتيجة فحصه إيجابية لمادة كيميائية، بحسب «وول ستريت جورنال» نقلاً عن مسؤولين أميركيين وبريطانيين، من دون إصابات.",
+   "source": {
+    "name": "Wall Street Journal via Fox News",
+    "url": "https://www.foxnews.com/world/us-nato-intel-base-uk-alert-suspicious-package-tests-positive-chemicals"
    }
   },
   {
@@ -1740,42 +1775,6 @@
    "source": {
     "name": "Anadolu Agency",
     "url": "https://www.aa.com.tr/en/eurasia/zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line/4141880"
-   }
-  },
-  {
-   "id": "20261129-0700-zelensky-weekly-strike-toll",
-   "time": "2026-11-29T07:00:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelensky says Russia launched over 1,960 attack drones, over 1,600 guided bombs and 8 missiles at Ukraine this week, hitting energy substations in Vinnytsia, Kirovohrad, Rivne, Kharkiv and Odesa regions.",
-   "ar": "زيلينسكي يقول إن روسيا أطلقت هذا الأسبوع أكثر من 1960 مسيّرة هجومية وأكثر من 1600 قنبلة موجّهة و8 صواريخ على أوكرانيا، وأصابت محطات كهرباء فرعية في مناطق فينيتسا وكيروفوهراد وريفنه وخاركيف وأوديسا.",
-   "source": {
-    "name": "UA.News",
-    "url": "https://ua.news/en/war-vs-rf/rosiiski-viiska-za-tizhden-atakuvali-energoobiekti-v-piati-oblastiakh-zelenskii"
-   }
-  },
-  {
-   "id": "20261129-0622-herzog-invites-trial-talks",
-   "time": "2026-11-29T06:22:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "President Herzog invites Netanyahu and the prosecution to his residence for talks on ending the prime minister's corruption trial; Netanyahu's lawyers accept, per The Times of Israel.",
-   "ar": "الرئيس الإسرائيلي هرتسوغ يدعو نتنياهو والنيابة العامة إلى مقرّه لمحادثات حول إنهاء محاكمة رئيس الوزراء بتهم الفساد، ومحامو نتنياهو يقبلون الدعوة، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/herzog-invites-netanyahu-prosecution-to-his-residence-for-talks-on-potential-deal-to-end-trial/"
-   }
-  },
-  {
-   "id": "20261129-0612-ukraine-140-drones",
-   "time": "2026-11-29T06:12:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukraine's air force says Russia launched 140 drones overnight, 93 of them Shahed-type; 101 were downed or suppressed, with hits recorded at 27 locations and the attack still under way.",
-   "ar": "سلاح الجو الأوكراني يقول إن روسيا أطلقت 140 مسيّرة خلال الليل، 93 منها من طراز «شاهد»؛ أُسقطت أو عُطّلت 101، وسُجّلت إصابات في 27 موقعاً فيما الهجوم مستمر.",
-   "source": {
-    "name": "Ukrainian Air Force via UA.NEWS",
-    "url": "https://ua.news/en/war-vs-rf/ppo-vnochi-29-listopada-zbila-ta-podavila-101-zi-140-rosiiskikh-bezpilotnikiv"
    }
   }
  ]
