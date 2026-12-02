@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-02T15:09:45Z",
+ "updated": "2026-12-02T16:09:37Z",
  "items": [
+  {
+   "id": "20261202-1413-turk-urges-curbs-lebanon",
+   "time": "2026-12-02T14:13:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "UN rights chief Volker Türk urges states in Geneva to curb Israeli and Hezbollah violations in Lebanon and to make military aid conditional on international law, Reuters reports.",
+   "ar": "المفوّض السامي لحقوق الإنسان فولكر تورك يدعو الدول في جنيف إلى كبح انتهاكات إسرائيل وحزب الله في لبنان وربط المساعدات العسكرية باحترام القانون الدولي، وفق «رويترز».",
+   "source": {
+    "name": "Reuters via The Jerusalem Post",
+    "url": "https://www.jpost.com/middle-east/article-916868"
+   }
+  },
   {
    "id": "20261202-1405-lng-tanker-glasgow-hormuz",
    "time": "2026-12-02T14:05:00Z",
@@ -49,6 +61,18 @@
    }
   },
   {
+   "id": "20261202-1320-kahana-arab-backed-government",
+   "time": "2026-12-02T13:20:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Knesset Speaker Matan Kahana has privately said he would struggle to back a government relying on Joint List votes, complicating Eisenkot's coalition bid before Sunday's deadline, per The Jerusalem Post.",
+   "ar": "رئيس الكنيست متان كهانا قال في مجالس مغلقة إنه سيجد صعوبة في دعم حكومة تعتمد على أصوات القائمة المشتركة، ما يعقّد مسعى آيزنكوت قبل مهلة الأحد، وفق «جيروزاليم بوست».",
+   "source": {
+    "name": "The Jerusalem Post",
+    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916867"
+   }
+  },
+  {
    "id": "20261202-1303-eu-scrap-gas-storage-target",
    "time": "2026-12-02T13:03:00Z",
    "theater": "europe",
@@ -58,6 +82,18 @@
    "source": {
     "name": "Euronews",
     "url": "https://www.euronews.com/2026/12/02/eu-to-scrap-mandatory-gas-storage-targets-in-energy-security-overhaul"
+   }
+  },
+  {
+   "id": "20261202-1234-kyiv-daytime-drone-attack",
+   "time": "2026-12-02T12:34:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "A Russian daytime drone attack on Kyiv kills at least 5 people and injures 27, including 3 killed at an infrastructure facility in Dniprovskyi district, city officials say.",
+   "ar": "هجوم روسي نهاري بالمسيّرات على كييف يقتل 5 أشخاص على الأقل ويصيب 27، بينهم 3 قتلى في منشأة بنى تحتية في حي دنيبروفسكي، بحسب سلطات المدينة.",
+   "source": {
+    "name": "LB.ua",
+    "url": "https://en.lb.ua/news/2026/12/02/52484_russia_again_attacks_kyiv_drones.html"
    }
   },
   {
@@ -1748,42 +1784,6 @@
    "source": {
     "name": "US Central Command",
     "url": "https://www.dvidshub.net/news/580363/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormuz"
-   }
-  },
-  {
-   "id": "20261130-0145-bessent-rial-pressure",
-   "time": "2026-11-30T01:45:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "US Treasury Secretary Scott Bessent says the rial's collapse shows Iran's leaders squandered the economy and vows Washington will keep denying Tehran resources under 'Operation Economic Outcast'.",
-   "ar": "وزير الخزانة الأميركي سكوت بيسنت يقول إن انهيار الريال يكشف تبديد القيادة الإيرانية للاقتصاد، ويتعهد بمواصلة حرمان طهران من الموارد ضمن «عملية المنبوذ الاقتصادي».",
-   "source": {
-    "name": "US Treasury Secretary Scott Bessent on X",
-    "url": "https://x.com/SecScottBessent/status/2127217402953830795"
-   }
-  },
-  {
-   "id": "20261130-0130-china-nbs-pmi-494",
-   "time": "2026-11-30T01:30:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "China's official manufacturing PMI edges up to 49.4 in November from 49.3, in line with forecasts and still in contraction, while the non-manufacturing PMI holds at 49.7, NBS data show.",
-   "ar": "مؤشر مديري المشتريات الصناعي الرسمي في الصين يرتفع إلى 49.4 في تشرين الثاني من 49.3، وفق التوقعات وما زال في الانكماش، فيما يستقر المؤشر غير الصناعي عند 49.7.",
-   "source": {
-    "name": "National Bureau of Statistics of China via FXStreet",
-    "url": "https://www.fxstreet.com/news/chinas-nbs-manufacturing-pmi-rises-to-494-in-november-non-manufacturing-pmi-steadies-at-497-202611300132"
-   }
-  },
-  {
-   "id": "20261130-0121-bennett-conditions-eisenkot-deal",
-   "time": "2026-11-30T01:21:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Bennett tells Eisenkot he will not sign a coalition deal until Yashar agrees Haredi draft legislation with UTJ and he reviews it, per Kan; Eisenkot aims to inform Herzog by Wednesday.",
-   "ar": "بينيت يبلغ آيزنكوت أنه لن يوقّع اتفاقاً ائتلافياً قبل أن يتوصّل «يشار» إلى اتفاق مع «يهدوت هتوراة» على قانون تجنيد الحريديم ويطّلع عليه، بحسب «كان»؛ وآيزنكوت يسعى لإبلاغ هرتسوغ بحلول الأربعاء.",
-   "source": {
-    "name": "Kan via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/bennett-said-to-inform-eisenkot-he-wont-sign-coalition-deal-before-reviewing-yashar-utj-agreement/"
    }
   }
  ]
