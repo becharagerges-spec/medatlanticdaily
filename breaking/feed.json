@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-02T03:09:04Z",
+ "updated": "2026-12-02T05:08:49Z",
  "items": [
+  {
+   "id": "20261202-0256-lithuania-kaliningrad-troops",
+   "time": "2026-12-02T02:56:00Z",
+   "theater": "europe",
+   "status": "reported",
+   "en": "Lithuanian President Gitanas Nauseda says Lithuania will deploy more military units to its border with Russia's Kaliningrad region over possible Russian provocations, per the Kyiv Independent.",
+   "ar": "الرئيس الليتواني غيتاناس ناوسيدا يقول إن ليتوانيا ستنشر وحدات عسكرية إضافية على حدودها مع منطقة كالينينغراد الروسية تحسّباً لاستفزازات روسية محتملة، بحسب «كييف إندبندنت».",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/lithuania-to-reinforce-troops-along-russias-kaliningrad-border-amid-threat-of-provocations/"
+   }
+  },
   {
    "id": "20261202-0153-lutnick-will-testify",
    "time": "2026-12-02T01:53:00Z",
@@ -22,6 +34,18 @@
    "source": {
     "name": "US State Department",
     "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/an-important-step-toward-accountability-in-lebanon/"
+   }
+  },
+  {
+   "id": "20261202-0014-kim-xi-primary-task",
+   "time": "2026-12-02T00:14:00Z",
+   "theater": "china",
+   "status": "confirmed",
+   "en": "Kim Jong Un told Xi Jinping in Beijing that developing ties with China is North Korea's 'primary task', and Xi pledged unwavering support, North Korea's KCNA reports.",
+   "ar": "كيم جونغ أون قال لشي جين بينغ في بكين إن تطوير العلاقات مع الصين «مهمة أساسية» لكوريا الشمالية، وشي تعهّد بدعم ثابت، بحسب وكالة الأنباء الكورية الشمالية.",
+   "source": {
+    "name": "Reuters via The Jerusalem Post",
+    "url": "https://www.jpost.com/international/article-916802"
    }
   },
   {
@@ -267,11 +291,11 @@
    "time": "2026-12-01T17:01:00Z",
    "theater": "usa",
    "status": "confirmed",
-   "en": "Trump tells reporters he can end the war with Iran whenever he wants but is looking for a long-term solution to the Iranian threat.",
-   "ar": "ترامب يقول للصحافيين إنه قادر على إنهاء الحرب مع إيران متى شاء، لكنه يبحث عن حلّ طويل الأمد للتهديد الإيراني.",
+   "en": "Trump says the US is 'not looking for an agreement in any way, shape or form' with Iran, and that any US strike would target the suspected Pickaxe Mountain nuclear site.",
+   "ar": "ترامب يقول إن الولايات المتحدة «لا تسعى إلى اتفاق بأي شكل من الأشكال» مع إيران، وإن أي ضربة أميركية ستستهدف موقع «جبل بيكاكس» النووي المشتبه به.",
    "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/trump-says-he-can-end-iran-war-whenever-he-wants-but-looking-for-long-term-solution/"
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
    }
   },
   {
@@ -1752,30 +1776,6 @@
    "source": {
     "name": "AFP via Arab News",
     "url": "https://www.arabnews.com/world/russia-says-downed-more-than-1000-ukrainian-drones-3014455"
-   }
-  },
-  {
-   "id": "20261129-0508-odesa-strike-woman-killed",
-   "time": "2026-11-29T05:08:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "A Russian overnight attack on Odesa killed an elderly woman, injured others and damaged a multi-storey residential building, city military administration head Serhiy Lysak says.",
-   "ar": "هجوم روسي ليلي على أوديسا يقتل امرأة مسنّة ويصيب آخرين ويلحق أضراراً بمبنى سكني متعدد الطبقات، بحسب رئيس الإدارة العسكرية للمدينة سيرغي ليساك.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/elderly-woman-killed-others-injured-in-russian-attack-on-odesa/"
-   }
-  },
-  {
-   "id": "20261129-0414-china-tao-taiwan-elections",
-   "time": "2026-11-29T04:14:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "China's Taiwan Affairs Office says Taiwan's political changes cannot stop 'reunification', after local elections in which the DPP won 10 of 22 top local posts, double its 2022 tally.",
-   "ar": "مكتب شؤون تايوان الصيني يقول إن التحولات السياسية في تايوان لا يمكن أن توقف «إعادة التوحيد»، بعد انتخابات محلية فاز فيها الحزب الديمقراطي التقدمي بـ10 من 22 منصباً محلياً رئيسياً، أي ضعف حصيلته في 2022.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains"
    }
   }
  ]
