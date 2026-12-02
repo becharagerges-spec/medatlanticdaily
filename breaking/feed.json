@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-01T22:08:47Z",
+ "updated": "2026-12-02T00:08:56Z",
  "items": [
+  {
+   "id": "20261202-0001-house-epstein-records-bill",
+   "time": "2026-12-02T00:01:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US House overwhelmingly passes a bill to compel the release of more Jeffrey Epstein records by letting state attorneys general and Epstein's victims sue the federal government.",
+   "ar": "مجلس النواب الأميركي يقرّ بأغلبية ساحقة مشروع قانون يُلزم بالإفراج عن مزيد من ملفات جيفري إبستين، عبر السماح للمدّعين العامين في الولايات وضحايا إبستين بمقاضاة الحكومة الفدرالية.",
+   "source": {
+    "name": "AP",
+    "url": "https://apnews.com/article/epstein-justice-department-house-massie-3cf9436482317216df9a326aef3ee575"
+   }
+  },
+  {
+   "id": "20261201-2310-warren-buffett-dies",
+   "time": "2026-12-01T23:10:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Warren Buffett, the investor who built Berkshire Hathaway into one of the world's largest companies, has died aged 96, Berkshire Hathaway says.",
+   "ar": "وفاة المستثمر وارن بافيت، الذي جعل من «بيركشاير هاثاواي» إحدى أكبر الشركات في العالم، عن 96 عاماً، بحسب «بيركشاير هاثاواي».",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
+   }
+  },
+  {
+   "id": "20261201-2307-house-permitting-overhaul",
+   "time": "2026-12-01T23:07:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US House passes a sweeping overhaul of federal permitting for major energy and infrastructure projects, shortening start-up timelines and requiring data centres to pay for the energy they use.",
+   "ar": "مجلس النواب الأميركي يقرّ إصلاحاً شاملاً لنظام التراخيص الفدرالية لمشاريع الطاقة والبنى التحتية الكبرى، يقصّر مهل إطلاقها ويُلزم مراكز البيانات بدفع كلفة الطاقة التي تستهلكها.",
+   "source": {
+    "name": "AP",
+    "url": "https://apnews.com/article/permitting-bill-house-power-grid-data-centers-83383dc30f5eabd8d75fd65d8d228cb7"
+   }
+  },
   {
    "id": "20261201-2137-macron-2032-comeback",
    "time": "2026-12-01T21:37:00Z",
@@ -81,6 +117,18 @@
    "source": {
     "name": "LBCI",
     "url": "https://www.lbcgroup.tv/news/lebanon-news/970611/lebanese-army-soldier-dies-after-being-run-over-on-airport-road-driver/en"
+   }
+  },
+  {
+   "id": "20261201-2023-raam-to-back-eisenkot-government",
+   "time": "2026-12-01T20:23:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Ra'am leader Mansour Abbas says his party will vote for Eisenkot's government even without a coalition deal, per Kan, as Eisenkot is expected to tell President Herzog on Wednesday he has formed it.",
+   "ar": "رئيس «القائمة العربية الموحّدة» منصور عباس يقول إن حزبه سيصوّت لحكومة آيزنكوت حتى من دون اتفاق ائتلافي، بحسب «كان»، فيما يُتوقّع أن يُبلغ آيزنكوت الرئيس هرتسوغ الأربعاء بتشكيلها.",
+   "source": {
+    "name": "Jerusalem Post via Yahoo News",
+    "url": "https://www.yahoo.com/news/politics/articles/eisenkot-announce-succeeded-forming-government-202307804.html"
    }
   },
   {
@@ -237,6 +285,17 @@
    "source": {
     "name": "The National",
     "url": "https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/"
+   }
+  },
+  {
+   "id": "20261201-1601-qalibaf-oil-export-threat",
+   "time": "2026-12-01T16:01:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's chief negotiator and parliament speaker Mohammad Bagher Qalibaf threatens that if Iran cannot export oil, no one else will, per The Times of Israel.",
+   "ar": "كبير المفاوضين الإيرانيين ورئيس البرلمان محمد باقر قاليباف يهدّد بأنه إذا لم تتمكّن إيران من تصدير نفطها فلن يتمكّن أحد غيرها من ذلك، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "The Times of Israel"
    }
   },
   {
@@ -1730,42 +1789,6 @@
    "source": {
     "name": "Saudi Press Agency via Sabq",
     "url": "https://sabq.org/en/article/coalition-ballistic-missile-launched-by-terrorist-houthi-militia-toward-riyadh"
-   }
-  },
-  {
-   "id": "20261129-0005-coalition-two-missiles-eastern",
-   "time": "2026-11-29T00:05:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The Saudi-led coalition says air defences intercepted and destroyed 2 Houthi ballistic missiles fired at Saudi Arabia's Eastern Region, with debris causing no civilian harm.",
-   "ar": "التحالف بقيادة السعودية يعلن أن الدفاعات الجوية اعترضت ودمّرت صاروخين باليستيين أطلقهما الحوثيون باتجاه المنطقة الشرقية، من دون أن تُلحق الشظايا أذى بالمدنيين.",
-   "source": {
-    "name": "Saudi Press Agency",
-    "url": "https://www.spa.gov.sa/en/N2738553"
-   }
-  },
-  {
-   "id": "20261128-2345-iran-starlink-washington-post",
-   "time": "2026-11-28T23:45:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran used SpaceX's Starlink in attacks on US forces, The Washington Post reports citing sources; the Pentagon says it is not aware of the classified report cited, and SpaceX has not commented.",
-   "ar": "إيران استخدمت خدمة «ستارلينك» التابعة لـ«سبايس إكس» في هجمات على القوات الأميركية، وفق «واشنطن بوست» نقلاً عن مصادر؛ والبنتاغون يقول إنه لا علم له بالتقرير السري المذكور.",
-   "source": {
-    "name": "Reuters via Arab News",
-    "url": "https://www.arabnews.com/world/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-3014440"
-   }
-  },
-  {
-   "id": "20261128-2309-hatami-hormuz-closed",
-   "time": "2026-11-28T23:09:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iran's army chief Amir Hatami says in a Navy Day message that the Strait of Hormuz will remain closed until Tehran's conditions are met, and vows to answer any aggression.",
-   "ar": "قائد الجيش الإيراني أمير حاتمي يقول في رسالة بمناسبة يوم البحرية إن مضيق هرمز سيبقى مغلقاً حتى تُلبّى شروط طهران، متوعّداً بالرد على أي اعتداء.",
-   "source": {
-    "name": "Mehr News Agency",
-    "url": "https://en.mehrnews.com/news/249752/Hormuz-to-remain-closed-until-Iran-conditions-met"
    }
   }
  ]
