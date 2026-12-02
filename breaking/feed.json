@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-02T09:09:06Z",
+ "updated": "2026-12-02T10:09:20Z",
  "items": [
+  {
+   "id": "20261202-0950-kharkiv-bus-station-strike",
+   "time": "2026-12-02T09:50:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "A Russian missile strike on Kharkiv's central bus station kills at least 6 people and injures 13, Ukrainian Prime Minister Serhii Koretskyi says.",
+   "ar": "ضربة صاروخية روسية على محطة الحافلات المركزية في خاركيف تقتل 6 أشخاص على الأقل وتجرح 13، بحسب رئيس الوزراء الأوكراني سيرهي كوريتسكي.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/"
+   }
+  },
+  {
+   "id": "20261202-0911-arrow-4-first-flight-test",
+   "time": "2026-12-02T09:11:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israel's Defence Ministry and Israel Aerospace Industries say they completed the first flight test of the Arrow 4 anti-ballistic missile, which is set to replace the Arrow 2.",
+   "ar": "وزارة الدفاع الإسرائيلية وشركة الصناعات الجوية تعلنان إنجاز أول تجربة طيران لصاروخ «حيتس 4» المضاد للصواريخ الباليستية، والمعدّ ليحلّ محلّ «حيتس 2».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/in-major-technological-leap-israel-completes-successful-flight-test-for-arrow-4-air-defense-system"
+   }
+  },
+  {
+   "id": "20261202-0841-russia-helps-iran-icbm",
+   "time": "2026-12-02T08:41:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Russian state engineers are helping Iran develop components for intercontinental ballistic missiles, including RD-250 engine technology, The Wall Street Journal reports, citing Western officials.",
+   "ar": "مهندسون روس من شركات حكومية يساعدون إيران على تطوير مكوّنات لصواريخ باليستية عابرة للقارات، بينها تقنية محرّك RD-250، بحسب «وول ستريت جورنال» نقلاً عن مسؤولين غربيين.",
+   "source": {
+    "name": "The Wall Street Journal via Iran International",
+    "url": "https://www.iranintl.com/en/202612024006"
+   }
+  },
+  {
+   "id": "20261202-0812-hezbollah-decision-of-discord",
+   "time": "2026-12-02T08:12:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Hezbollah calls the cabinet's referral of the Dahr al-Baidar explosives case to the Judicial Council a 'decision of discord' serving US-Israeli aims, and holds the government responsible.",
+   "ar": "حزب الله يصف إحالة الحكومة ملف متفجرات ضهر البيدر إلى المجلس العدلي بـ«قرار الفتنة» الذي يخدم أهدافاً أميركية-إسرائيلية، ويحمّل السلطة المسؤولية.",
+   "source": {
+    "name": "Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324147-hezbollah-says-lebanon-govt-move-on-explosives-case-a-decision-of-discord"
+   }
+  },
   {
    "id": "20261202-0811-uae-quits-sudan-quad",
    "time": "2026-12-02T08:11:00Z",
@@ -47,6 +95,18 @@
    "source": {
     "name": "Interfax-Ukraine",
     "url": "https://en.interfax.com.ua/news/general/1245630.html"
+   }
+  },
+  {
+   "id": "20261202-0704-uk-sanctions-rassvet-crypto",
+   "time": "2026-12-02T07:04:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "Britain adopts 17 new sanctions listings targeting Rassvet, Russia's answer to Starlink, its parent Bureau 1440 and Moscow's use of cryptocurrency to evade restrictions.",
+   "ar": "بريطانيا تفرض 17 إدراجاً جديداً على قوائم العقوبات تستهدف «راسفيت»، البديل الروسي لـ«ستارلينك»، والشركة الأم «بيورو 1440»، واستخدام موسكو العملات المشفّرة للالتفاف على القيود.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/new-uk-sanctions-follow-russia-into-outer-space-in-bid-to-thwart-moscows-answer-to-starlink/"
    }
   },
   {
@@ -165,6 +225,18 @@
    "source": {
     "name": "AP",
     "url": "https://apnews.com/article/epstein-justice-department-house-massie-3cf9436482317216df9a326aef3ee575"
+   }
+  },
+  {
+   "id": "20261201-2339-poland-intercepts-russian-il20",
+   "time": "2026-12-01T23:39:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "Two Polish fighter jets intercepted a Russian Il-20 reconnaissance plane flying without a transponder over the Baltic Sea, Polish Defence Minister Wladyslaw Kosiniak-Kamysz says.",
+   "ar": "مقاتلتان بولنديتان اعترضتا طائرة استطلاع روسية من طراز Il-20 كانت تحلّق فوق بحر البلطيق من دون جهاز إرسال، بحسب وزير الدفاع البولندي فلاديسلاف كوسينياك-كاميش.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/polish-jets-intercept-russian-plane-amid-heightened-tensions-with-moscow/"
    }
   },
   {
@@ -1715,66 +1787,6 @@
    "source": {
     "name": "Euronews",
     "url": "https://www.euronews.com/2026/11/29/spanish-election-turnout-hits-4574-by-2-pm-highest-on-record-at-this-hour"
-   }
-  },
-  {
-   "id": "20261129-1226-khamenei-intel-overhaul",
-   "time": "2026-11-29T12:26:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Supreme Leader Mojtaba Khamenei orders an overhaul of Iran's intelligence system, speaker Qalibaf says, as parliament approves a bill's outline; the minister's post has been vacant since Esmail Khatib's killing in March.",
-   "ar": "المرشد مجتبى خامنئي يأمر بإصلاح شامل لجهاز الاستخبارات الإيراني، بحسب رئيس البرلمان قاليباف، والبرلمان يقرّ الخطوط العريضة لمشروع قانون؛ ومنصب الوزير شاغر منذ مقتل إسماعيل خطيب في آذار.",
-   "source": {
-    "name": "Reuters via The Korea Times",
-    "url": "https://www.koreatimes.co.kr/world/20261129/iranian-supreme-leader-orders-intelligence-ministry-overhaul"
-   }
-  },
-  {
-   "id": "20261129-1100-maliki-yemen-war-can-end",
-   "time": "2026-11-29T11:00:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi-led coalition spokesman Turki al-Maliki tells Reuters the Yemen war 'can end tomorrow' if the Houthis accept the UN roadmap, and calls Aden, some 60 km from Houthi lines, a red line.",
-   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يقول لرويترز إن حرب اليمن «يمكن أن تنتهي غداً» إذا قبل الحوثيون خارطة الطريق الأممية، ويعتبر عدن، على بُعد نحو 60 كلم من خطوطهم، خطاً أحمر.",
-   "source": {
-    "name": "Reuters via ThePrint",
-    "url": "https://theprint.in/world/yemen-war-can-end-tomorrow-if-houthis-come-to-the-table-saudi-led-coalition-official-says/3112396/"
-   }
-  },
-  {
-   "id": "20261129-1050-russia-claims-kolomiytsi",
-   "time": "2026-11-29T10:50:00Z",
-   "theater": "russia",
-   "status": "reported",
-   "en": "Russia's Defence Ministry says its forces captured the village of Kolomiytsi in Ukraine's Dnipropetrovsk region, as Ukrainian officials say Russian strikes killed at least 3 people overnight.",
-   "ar": "وزارة الدفاع الروسية تقول إن قواتها سيطرت على قرية كولوميتسي في منطقة دنيبروبيتروفسك الأوكرانية، فيما يقول مسؤولون أوكرانيون إن الضربات الروسية قتلت 3 أشخاص على الأقل ليلاً.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
-   }
-  },
-  {
-   "id": "20261129-0952-houthis-threaten-saudi-red-sea-ports",
-   "time": "2026-11-29T09:52:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The Houthis say they will target Jeddah port and all Saudi Red Sea ports, urging workers to leave and shippers to pull vessels, after Al Masirah said Saudi Arabia attacked Ras Isa.",
-   "ar": "الحوثيون يعلنون أنهم سيستهدفون ميناء جدة وجميع الموانئ السعودية على البحر الأحمر، ويدعون العاملين إلى المغادرة وشركات الشحن إلى سحب سفنها، بعدما قالت «المسيرة» إن السعودية هاجمت رأس عيسى.",
-   "source": {
-    "name": "Reuters via Cyprus Mail",
-    "url": "https://cyprus-mail.com/2026/11/29/houthis-threaten-to-retaliate-after-saudi-strikes-on-yemeni-port"
-   }
-  },
-  {
-   "id": "20261129-0941-pezeshkian-economic-war",
-   "time": "2026-11-29T09:41:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iranian President Masoud Pezeshkian says Iran is 'in an economic war' and orders emergency measures bypassing existing regulations to ease pressure on businesses, assigning ministers and the central bank chief to tasks.",
-   "ar": "الرئيس الإيراني مسعود بزشكيان يقول إن إيران «في حرب اقتصادية» ويأمر بإجراءات طارئة تتخطى الأنظمة القائمة لتخفيف الضغط عن القطاعات التجارية، مكلّفاً وزراء وحاكم المصرف المركزي بمهام محددة.",
-   "source": {
-    "name": "ANI",
-    "url": "https://news.webindia123.com/news/Articles/World/20261129/4526001.html"
    }
   }
  ]
