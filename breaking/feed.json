@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-02T16:09:37Z",
+ "updated": "2026-12-02T17:09:19Z",
  "items": [
+  {
+   "id": "20261202-1656-senate-epstein-bill",
+   "time": "2026-12-02T16:56:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US Senate passes by unanimous consent a bill forcing the Justice Department to release all Epstein records and justify redactions in writing, sending it to Trump.",
+   "ar": "مجلس الشيوخ الأميركي يقرّ بالإجماع مشروع قانون يُلزم وزارة العدل بنشر كل ملفات إبستين وتبرير أي حجب خطياً، ويحيله إلى ترامب.",
+   "source": {
+    "name": "The Hill",
+    "url": "https://thehill.com/homenews/senate/5611756-senate-epstein-files-bill/"
+   }
+  },
+  {
+   "id": "20261202-1554-coalition-jazan-missile",
+   "time": "2026-12-02T15:54:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says it intercepted and destroyed a Houthi ballistic missile aimed at Jazan, after downing Houthi drones aimed at the Riyadh, southern and western regions earlier on Wednesday.",
+   "ar": "التحالف بقيادة السعودية يعلن اعتراض صاروخ باليستي حوثي وتدميره كان يستهدف جازان، بعد إسقاط مسيّرات حوثية استهدفت مناطق الرياض والجنوب والغرب في وقت سابق الأربعاء.",
+   "source": {
+    "name": "Arab News",
+    "url": "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-houthi-drone-targeting-riyadh-ballistic-missile-targeting-jazan-3014898"
+   }
+  },
   {
    "id": "20261202-1413-turk-urges-curbs-lebanon",
    "time": "2026-12-02T14:13:00Z",
@@ -410,11 +434,11 @@
    "id": "20261202-0153-lutnick-will-testify",
    "time": "2026-12-02T01:53:00Z",
    "theater": "usa",
-   "status": "confirmed",
-   "en": "The White House says Commerce Secretary Lutnick will testify to the Senate Banking Committee on Nvidia after chairman Tim Scott threatened to subpoena him.",
-   "ar": "البيت الأبيض يعلن أن وزير التجارة لوتنيك سيدلي بشهادته أمام لجنة المصارف في مجلس الشيوخ بشأن «إنفيديا»، بعدما هدّد رئيسها تيم سكوت باستدعائه.",
+   "status": "reported",
+   "en": "Commerce Secretary Lutnick agrees to a closed-door interview under oath with the Senate Banking Committee on 17 December over Nvidia chip exports, Chairman Tim Scott's office says, per Politico.",
+   "ar": "وزير التجارة الأميركي لوتنيك يوافق على مقابلة مغلقة تحت القسم مع لجنة المصارف في مجلس الشيوخ في 17 كانون الأول بشأن صادرات رقائق إنفيديا، بحسب مكتب رئيس اللجنة تيم سكوت («بوليتيكو»).",
    "source": {
-    "name": "AP"
+    "name": "Politico"
    }
   },
   {
@@ -826,10 +850,11 @@
    "time": "2026-12-01T14:38:00Z",
    "theater": "usa",
    "status": "confirmed",
-   "en": "Nvidia CEO Jensen Huang tells House lawmakers he did not believe Alice Huang was a Chinese spy, received no US intelligence briefing on her, and that Nvidia obeyed export controls.",
-   "ar": "الرئيس التنفيذي لـ«إنفيديا» جنسن هوانغ يبلغ نواباً في مجلس النواب الأميركي أنه لم يعتقد أن أليس هوانغ جاسوسة صينية، ولم يتلقَّ إحاطة استخباراتية بشأنها، وأن الشركة التزمت ضوابط التصدير.",
+   "en": "Nvidia CEO Jensen Huang concedes to House lawmakers for the first time that Nvidia AI chips were diverted to China, reversing earlier denials; Nvidia shares fall.",
+   "ar": "الرئيس التنفيذي لإنفيديا جنسن هوانغ يقرّ للمرة الأولى أمام نواب أميركيين بأن رقائق إنفيديا للذكاء الاصطناعي هُرّبت إلى الصين، متراجعاً عن نفي سابق؛ وأسهم الشركة تتراجع.",
    "source": {
-    "name": "AP"
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
    }
   },
   {
@@ -1760,30 +1785,6 @@
    "source": {
     "name": "Reuters via Yahoo News",
     "url": "https://www.yahoo.com/news/articles/north-koreas-kim-jong-un-012217317.html"
-   }
-  },
-  {
-   "id": "20261130-0229-us-france-south-lebanon-resolution",
-   "time": "2026-11-30T02:29:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "US-French talks on a new UN resolution for south Lebanon after UNIFIL's mandate ends are intensive but have no fixed draft, with both backing a UN-flagged force, French sources tell LBCI.",
-   "ar": "مصادر فرنسية تقول لـLBCI إن المشاورات الأميركية الفرنسية حول قرار أممي جديد لجنوب لبنان بعد انتهاء ولاية اليونيفيل مكثّفة بلا مسودة نهائية، والطرفان يريدان قوة تحت علم الأمم المتحدة.",
-   "source": {
-    "name": "LBCI",
-    "url": "https://www.lbcgroup.tv/news/lebanon-news/970263/france-us-continue-talks-on-new-south-lebanon-resolution-after-unifil/en"
-   }
-  },
-  {
-   "id": "20261130-0215-centcom-sea-drone-hormuz",
-   "time": "2026-11-30T02:15:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "US Central Command says a US aircraft destroyed an IRGC unmanned surface vessel trying to lay sea mines in the Strait of Hormuz on November 29, before any mines were deployed.",
-   "ar": "القيادة المركزية الأميركية تعلن أن طائرة أميركية دمّرت زورقاً مسيّراً تابعاً للحرس الثوري كان يحاول زرع ألغام بحرية في مضيق هرمز في 29 تشرين الثاني، قبل نشر أي لغم.",
-   "source": {
-    "name": "US Central Command",
-    "url": "https://www.dvidshub.net/news/580363/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormuz"
    }
   }
  ]
