@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-02T14:08:41Z",
+ "updated": "2026-12-02T15:09:45Z",
  "items": [
+  {
+   "id": "20261202-1405-lng-tanker-glasgow-hormuz",
+   "time": "2026-12-02T14:05:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "An unknown projectile strikes the Liberian-flagged LNG tanker Glasgow leaving the Strait of Hormuz, UKMTO says; India's shipping minister says all crew, including 2 Indians, are safe.",
+   "ar": "مقذوف مجهول يصيب ناقلة الغاز المسال «غلاسكو» التي ترفع علم ليبيريا أثناء خروجها من مضيق هرمز، بحسب UKMTO، ووزير الشحن الهندي يؤكد سلامة الطاقم كله ومنهم هنديان.",
+   "source": {
+    "name": "Reuters via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/lng-tanker-said-hit-by-projectile-in-strait-of-hormuz/"
+   }
+  },
+  {
+   "id": "20261202-1404-saudi-sudan-after-uae-quad",
+   "time": "2026-12-02T14:04:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "A senior Saudi official calls the UAE's exit from the Sudan Quad 'a sovereign decision' and says Riyadh will keep working with all parties for peace in Sudan.",
+   "ar": "مسؤول سعودي رفيع يصف انسحاب الإمارات من الرباعية بشأن السودان بأنه «قرار سيادي»، ويؤكد أن الرياض ستواصل العمل مع جميع الأطراف من أجل السلام في السودان.",
+   "source": {
+    "name": "Reuters via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/saudi-arabia-to-pursue-sudan-peace-efforts-after-uae-quits-quad-senior-official-says/"
+   }
+  },
+  {
+   "id": "20261202-1400-eu-gas-storage-plunge",
+   "time": "2026-12-02T14:00:00Z",
+   "theater": "markets",
+   "status": "reported",
+   "en": "EU gas storage has fallen 10.5 points from its pre-winter peak, the steepest early-winter drop since 2016, leaving stocks near 64% against an 83% five-year average, per Bloomberg.",
+   "ar": "مخزون الغاز في الاتحاد الأوروبي تراجع 10.5 نقاط عن ذروته قبل الشتاء، في أكبر هبوط لهذا التوقيت منذ 2016، ليبلغ نحو 64% مقابل معدل 83% في خمس سنوات، بحسب «بلومبرغ».",
+   "source": {
+    "name": "Bloomberg"
+   }
+  },
+  {
+   "id": "20261202-1351-eu-boards-shadow-tanker-soufia",
+   "time": "2026-12-02T13:51:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "The EU naval force's Operation Atalanta boards the sanctioned tanker Soufia 1, suspected of serving Russia's shadow fleet, about 100 km off Oman and finds it flagless with 24 crew.",
+   "ar": "قوة «أتالانتا» البحرية الأوروبية تصعد إلى الناقلة الخاضعة للعقوبات «صوفيا 1»، المشتبه بانتمائها إلى «أسطول الظل» الروسي، على بعد نحو 100 كلم من عُمان، وتجدها بلا علم وعلى متنها 24 بحاراً.",
+   "source": {
+    "name": "BBC",
+    "url": "https://www.yahoo.com/news/world/articles/eu-force-boards-suspected-russian-135158379.html"
+   }
+  },
   {
    "id": "20261202-1303-eu-scrap-gas-storage-target",
    "time": "2026-12-02T13:03:00Z",
@@ -59,6 +106,18 @@
    "source": {
     "name": "The Jerusalem Post",
     "url": "https://www.yahoo.com/news/politics/articles/knesset-vote-ex-supreme-court-112503465.html"
+   }
+  },
+  {
+   "id": "20261202-1125-eisenkot-swear-in-without-utj",
+   "time": "2026-12-02T11:25:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Gadi Eisenkot aims to swear in his government before his mandate expires on Sunday, even without a deal with United Torah Judaism, Israel's Channel 12 reports.",
+   "ar": "غادي آيزنكوت يسعى إلى أداء حكومته اليمين قبل انتهاء تكليفه يوم الأحد، حتى من دون اتفاق مع «يهدوت هتوراه»، بحسب القناة 12 الإسرائيلية.",
+   "source": {
+    "name": "Channel 12 via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-aiming-to-swear-in-government-before-mandate-expires-sunday-even-without-utj-report/"
    }
   },
   {
@@ -256,11 +315,11 @@
    "time": "2026-12-02T05:20:00Z",
    "theater": "israel",
    "status": "confirmed",
-   "en": "Israel's army, Shin Bet and police say Border Police raided 6 illegal settler outposts near Shiloh in the West Bank overnight and arrested suspects, a day after arson attacks on 3 churches.",
-   "ar": "الجيش الإسرائيلي والشاباك والشرطة يعلنون أن حرس الحدود داهم 6 بؤر استيطانية غير قانونية قرب شيلو في الضفة الغربية ليلاً واعتقل مشتبهين، غداة إحراق 3 كنائس.",
+   "en": "Israel's army says security forces have dismantled 8 illegal settler outposts in the West Bank's Shiloh Valley and detained 8 suspects in Operation Milestone, launched overnight after arson attacks on churches.",
+   "ar": "الجيش الإسرائيلي يعلن أن القوات الأمنية فكّكت 8 بؤر استيطانية غير قانونية في وادي شيلو بالضفة الغربية واعتقلت 8 مشتبهين في عملية «ميلستون» التي انطلقت ليلاً بعد إحراق كنائس.",
    "source": {
-    "name": "i24NEWS",
-    "url": "https://www.i24news.tv/en/news/middle-east/palestinian-territories/artc-israel-launches-operation-milestone-against-six-illegal-west-bank-settler-outposts-nationalist-crime-crackdown"
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-8-outposts-dismantled-so-far-in-west-bank-operation/"
    }
   },
   {
@@ -1725,66 +1784,6 @@
    "source": {
     "name": "Kan via The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/bennett-said-to-inform-eisenkot-he-wont-sign-coalition-deal-before-reviewing-yashar-utj-agreement/"
-   }
-  },
-  {
-   "id": "20261129-2214-saar-spain-ties",
-   "time": "2026-11-29T22:14:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Israeli Foreign Minister Gideon Sa'ar congratulates Feijóo and Vox leader Abascal and says Israel and Spain can now restore their relations, per The Times of Israel.",
-   "ar": "وزير الخارجية الإسرائيلي جدعون ساعر يهنّئ فيخو وزعيم «فوكس» أباسكال ويقول إن إسرائيل وإسبانيا قادرتان الآن على ترميم علاقاتهما، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/saar-says-israel-spain-ties-can-be-restored-following-election-loss-of-left-wing-pm/"
-   }
-  },
-  {
-   "id": "20261129-2200-sanchez-concedes-spain",
-   "time": "2026-11-29T22:00:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "Spain's Pedro Sánchez concedes defeat and congratulates Feijóo; with about 92% counted, the PP has 134 seats and Vox 53, a combined absolute majority, Reuters reports citing EFE.",
-   "ar": "بيدرو سانشيث يقرّ بالهزيمة في إسبانيا ويهنّئ فيخو؛ ومع فرز نحو 92% من الأصوات، ينال الحزب الشعبي 134 مقعداً وفوكس 53، أي أغلبية مطلقة مشتركة، وفق رويترز نقلاً عن «إيفي».",
-   "source": {
-    "name": "Reuters via ThePrint",
-    "url": "https://theprint.in/world/spains-pm-sanchez-concedes-defeat-in-election-efe-reports/3112655/"
-   }
-  },
-  {
-   "id": "20261129-2150-coalition-41-targets-cruise",
-   "time": "2026-11-29T21:50:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The Saudi-led coalition says it intercepted 3 Houthi cruise missiles and a drone over western Saudi Arabia and destroyed 41 Houthi military targets in Sanaa, Saada, Amran and Ras Isa.",
-   "ar": "التحالف بقيادة السعودية يعلن اعتراض 3 صواريخ كروز ومسيّرة حوثية فوق المنطقة الغربية، وتدمير 41 هدفاً عسكرياً حوثياً في صنعاء وصعدة وعمران ورأس عيسى.",
-   "source": {
-    "name": "Gulf News",
-    "url": "https://gulfnews.com/world/gulf/saudi/saudi-led-coalition-intercepts-houthi-missiles-destroys-41-military-targets-in-yemen-1.500765582"
-   }
-  },
-  {
-   "id": "20261129-2052-irgc-third-tanker-ghanam",
-   "time": "2026-11-29T20:52:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards navy says a third tanker struck a naval mine about 2 km off Oman's Umm al-Ghanam Island in Hormuz, caught fire and was abandoned, per Tasnim; no independent confirmation.",
-   "ar": "بحرية الحرس الثوري الإيراني تقول إن ناقلة ثالثة اصطدمت بلغم بحري على بعد نحو 2 كلم من جزيرة أم الغنم العُمانية في هرمز فاشتعلت وهُجرت، وفق «تسنيم»؛ ولا تأكيد مستقلاً.",
-   "source": {
-    "name": "Rudaw",
-    "url": "https://www.rudaw.net/english/categories/iran/1080386"
-   }
-  },
-  {
-   "id": "20261129-2014-israel-isf-pilot-gaza",
-   "time": "2026-11-29T20:14:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israel's cabinet authorises an initial pilot of the International Stabilization Force to enter Gaza with one mission, disarming Hamas, and says reconstruction waits until the Strip is demilitarised.",
-   "ar": "الحكومة الإسرائيلية تأذن بدخول دفعة تجريبية أولى من قوة الاستقرار الدولية إلى غزة بمهمة واحدة هي نزع سلاح حماس، وتؤكد أن الإعمار مؤجّل حتى نزع سلاح القطاع.",
-   "source": {
-    "name": "AFP via Arab News",
-    "url": "https://www.arabnews.com/middle-east/israel-says-it-will-allow-an-initial-pilot-of-international-force-into-gaza-3014525"
    }
   }
  ]
