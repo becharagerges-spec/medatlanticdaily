@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-02T18:10:13Z",
+ "updated": "2026-12-02T19:10:17Z",
  "items": [
+  {
+   "id": "20261202-1832-ukraine-daily-toll-24",
+   "time": "2026-12-02T18:32:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukraine's Interior Minister Ivan Vyhivsky says Russian attacks on Wednesday killed 24 people, 10 of them in Kyiv, and injured more than 90 across 13 regions.",
+   "ar": "وزير الداخلية الأوكراني إيفان فيهيفسكي يقول إن الهجمات الروسية يوم الأربعاء قتلت 24 شخصاً، بينهم 10 في كييف، وأصابت أكثر من 90 في 13 منطقة.",
+   "source": {
+    "name": "Interfax-Ukraine",
+    "url": "https://en.interfax.com.ua/news/general/1246249.html"
+   }
+  },
+  {
+   "id": "20261202-1822-beirut-hezbollah-rallies-serail",
+   "time": "2026-12-02T18:22:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Hezbollah supporters stage motorcycle rallies in Beirut for a second night, block Salim Salam and Bliss roads, and throw stones and firecrackers at security forces at the Grand Serail.",
+   "ar": "مناصرو حزب الله يجوبون بيروت بمسيرات دراجات نارية لليلة الثانية، ويقطعون طريقَي سليم سلام وبلس، ويرشقون القوى الأمنية عند السراي الحكومي بالحجارة والمفرقعات.",
+   "source": {
+    "name": "Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324176-hezbollah-stages-scooter-rallies-blocks-roads-anew-in-beirut"
+   }
+  },
+  {
+   "id": "20261202-1754-eisenkot-netanyahu-meeting",
+   "time": "2026-12-02T17:54:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Gadi Eisenkot says he met Netanyahu again on Tuesday night and that the prime minister 'does not want unity', refusing to discuss core issues, per Times of Israel.",
+   "ar": "غادي آيزنكوت يقول إنه التقى نتنياهو مجدداً ليل الثلاثاء وإن رئيس الحكومة «لا يريد الوحدة» ويرفض البحث في القضايا الجوهرية، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-reveals-meeting-with-pm-last-night-accuses-him-of-not-genuinely-seeking-unity-govt/"
+   }
+  },
   {
    "id": "20261202-1656-senate-epstein-bill",
    "time": "2026-12-02T16:56:00Z",
@@ -47,6 +83,18 @@
    "source": {
     "name": "US Treasury via Rudaw",
     "url": "https://www.rudaw.net/english/categories/world/1080422"
+   }
+  },
+  {
+   "id": "20261202-1453-mauritania-migrant-boat",
+   "time": "2026-12-02T14:53:00Z",
+   "theater": "africa",
+   "status": "confirmed",
+   "en": "More than 100 people are feared dead after a migrant boat from Senegal carrying about 176 people reached Mauritania after six days without food or water, the UN migration agency says.",
+   "ar": "أكثر من 100 شخص يُخشى أنهم لقوا حتفهم بعدما وصل قارب مهاجرين من السنغال يقلّ نحو 176 شخصاً إلى موريتانيا إثر ستة أيام بلا طعام أو ماء، بحسب منظمة الهجرة الدولية.",
+   "source": {
+    "name": "AFP via Arab News",
+    "url": "https://www.arabnews.com/world/more-than-100-feared-dead-on-migrant-boat-off-mauritania-iom-3014926"
    }
   },
   {
@@ -1737,54 +1785,6 @@
    "source": {
     "name": "The Kyiv Independent",
     "url": "https://kyivindependent.com/10-injured-in-russian-attack-on-zaporizhzhia/"
-   }
-  },
-  {
-   "id": "20261130-0416-zelensky-ceasefire-contact-line",
-   "time": "2026-11-30T04:16:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Zelensky tells Al Jazeera Ukraine is ready for a ceasefire along the current contact line, calling it 'a very big compromise', per Meduza.",
-   "ar": "زيلينسكي يقول لقناة «الجزيرة» إن أوكرانيا مستعدة لوقف إطلاق النار على خط التماس الحالي، واصفاً ذلك بأنه «تنازل كبير جداً»، بحسب «ميدوزا».",
-   "source": {
-    "name": "Al Jazeera via Meduza",
-    "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise"
-   }
-  },
-  {
-   "id": "20261130-0403-brent-november-20pct-drop",
-   "time": "2026-11-30T04:03:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Brent crude rises 0.8% to $96.20 a barrel in Asian trading but, with WTI at $83.97, is heading for a fall of about 20% in November, its first monthly loss since June.",
-   "ar": "خام برنت يرتفع 0.8% إلى 96.20 دولاراً للبرميل في التداولات الآسيوية، لكنه يتّجه مع غرب تكساس عند 83.97 دولاراً إلى تراجع بنحو 20% في تشرين الثاني، أول خسارة شهرية منذ حزيران.",
-   "source": {
-    "name": "Reuters via MyJoyOnline",
-    "url": "https://www.myjoyonline.com/oil-heads-for-first-loss-in-five-months-on-middle-east-exports/"
-   }
-  },
-  {
-   "id": "20261130-0354-coalition-16-houthi-targets",
-   "time": "2026-11-30T03:54:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The Saudi-led coalition says it destroyed 16 more Houthi military targets in Sanaa, Saada and Amran early Monday, including a Houthi leadership headquarters in Saada, after an attempted attack on western Saudi Arabia.",
-   "ar": "التحالف بقيادة السعودية يعلن تدمير 16 هدفاً عسكرياً حوثياً إضافياً في صنعاء وصعدة وعمران فجر الإثنين، بينها مقر قيادي حوثي في صعدة، بعد محاولة هجوم على غرب المملكة.",
-   "source": {
-    "name": "Anadolu Agency",
-    "url": "https://www.anews.com.tr/middle-east/2026/11/30/saudi-led-coalition-says-it-destroyed-16-houthi-military-targets-in-yemen"
-   }
-  },
-  {
-   "id": "20261130-0339-netanyahu-rotation-terms",
-   "time": "2026-11-30T03:39:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Netanyahu told Eisenkot any rotation would not start for several months and would run one year each, and no further unity talks are expected, per Keshet sources.",
-   "ar": "نتنياهو أبلغ آيزنكوت أن أي تناوب لن يبدأ قبل أشهر عدة وسيكون سنة لكل منهما، ولا يُتوقع مزيد من محادثات الوحدة، بحسب مصادر «كيشت».",
-   "source": {
-    "name": "Jerusalem Post",
-    "url": "https://www.jpost.com/israel-election-2026/2026-11-30/live-updates-916547"
    }
   }
  ]
