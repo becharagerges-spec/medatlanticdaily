@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-02T13:08:59Z",
+ "updated": "2026-12-02T14:08:41Z",
  "items": [
+  {
+   "id": "20261202-1303-eu-scrap-gas-storage-target",
+   "time": "2026-12-02T13:03:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "The European Commission proposes scrapping the EU's mandatory 90% gas storage target, replacing fixed filling obligations with supply standards and safeguards for critical industries.",
+   "ar": "المفوضية الأوروبية تقترح إلغاء الهدف الإلزامي لملء مخزونات الغاز بنسبة 90% في الاتحاد الأوروبي، واستبدال موجبات الملء الثابتة بمعايير إمداد وضمانات للصناعات الحيوية.",
+   "source": {
+    "name": "Euronews",
+    "url": "https://www.euronews.com/2026/12/02/eu-to-scrap-mandatory-gas-storage-targets-in-energy-security-overhaul"
+   }
+  },
   {
    "id": "20261202-1226-katz-eisenkot-minority-gov-iran",
    "time": "2026-12-02T12:26:00Z",
@@ -23,6 +35,18 @@
    "source": {
     "name": "National News Agency via MTV Lebanon",
     "url": "https://www.mtv.com.lb/news/1764128"
+   }
+  },
+  {
+   "id": "20261202-1126-rubio-no-need-military-action-iran",
+   "time": "2026-12-02T11:26:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Secretary of State Rubio says in Brussels that Trump 'sees no need for military action' against Iran now, as the US blockade deepens its economic crisis.",
+   "ar": "وزير الخارجية الأميركي روبيو يقول في بروكسل إن ترامب «لا يرى حاجة إلى عمل عسكري» ضد إيران حالياً، فيما يعمّق الحصار الأميركي أزمتها الاقتصادية.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/rubio-trump-sees-no-reason-to-attack-iran-right-now/"
    }
   },
   {
@@ -1761,30 +1785,6 @@
    "source": {
     "name": "AFP via Arab News",
     "url": "https://www.arabnews.com/middle-east/israel-says-it-will-allow-an-initial-pilot-of-international-force-into-gaza-3014525"
-   }
-  },
-  {
-   "id": "20261129-1900-spain-exit-poll-pp-vox",
-   "time": "2026-11-29T19:00:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "A Sigma Dos exit poll for RTVE gives Feijóo's PP 131–136 of Spain's 350 seats, Sánchez's Socialists 119–124 and Vox 44–48, putting a PP–Vox majority within reach.",
-   "ar": "استطلاع «سيغما دوس» عند الخروج لصالح RTVE يمنح الحزب الشعبي بقيادة فيخو 131–136 من أصل 350 مقعداً في إسبانيا، واشتراكيي سانشيز 119–124، و«فوكس» 44–48، ما يقرّب أغلبية يمينية.",
-   "source": {
-    "name": "RTVE (Sigma Dos) via Colombia One",
-    "url": "https://colombiaone.com/2026/11/29/spain-election-3/"
-   }
-  },
-  {
-   "id": "20261129-1850-wh-netanyahu-iran-strike-pressure",
-   "time": "2026-11-29T18:50:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "Some White House officials believe Netanyahu is trying to 'manipulate' Trump into approving an Iran strike, a senior source says, per The Times of Israel; Trump has not decided.",
-   "ar": "بعض مسؤولي البيت الأبيض يرون أن نتنياهو يحاول «التلاعب» بترامب لانتزاع موافقته على ضربة لإيران، بحسب مصدر رفيع نقلت عنه «تايمز أوف إسرائيل»؛ وترامب لم يحسم قراره بعد.",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/report-some-white-house-officials-feel-netanyahu-trying-to-manipulate-trump-into-oking-iran-strike/"
    }
   }
  ]
