@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-03T20:09:23Z",
+ "updated": "2026-12-03T22:09:52Z",
  "items": [
+  {
+   "id": "20261203-2138-utj-shas-draft-deal",
+   "time": "2026-12-03T21:38:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "UTJ leader Rabbi Dov Lando plans to meet Shas's Rabbi Yitzhak Yosef to seek backing for an Eisenkot-led government and the Haredi conscription framework, per Channel 12.",
+   "ar": "الحاخام دوف لاندو من «يهدوت هتوراه» يعتزم لقاء الحاخام يتسحاق يوسف من «شاس» لكسب دعمه لحكومة برئاسة آيزنكوت ولإطار تجنيد الحريديم، بحسب القناة 12.",
+   "source": {
+    "name": "Channel 12 via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/utj-reportedly-planning-to-push-shas-to-back-haredi-conscription-deal-with-yashar/"
+   }
+  },
+  {
+   "id": "20261203-2129-us-eu-china-dialogue",
+   "time": "2026-12-03T21:29:00Z",
+   "theater": "china",
+   "status": "confirmed",
+   "en": "US Under Secretary Allison Hooker and EU diplomat Olof Skoog hold the 8th US-EU Dialogue on China in Brussels and agree to deepen cooperation on economic security, the State Department says.",
+   "ar": "وكيلة وزارة الخارجية الأميركية أليسون هوكر والدبلوماسي الأوروبي أولوف سكوغ يعقدان في بروكسل الجولة الثامنة من الحوار الأميركي-الأوروبي حول الصين ويتفقان على تعميق التعاون في الأمن الاقتصادي، بحسب الخارجية الأميركية.",
+   "source": {
+    "name": "US State Department",
+    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/8th-meeting-of-u-s-eu-dialogue-on-china/"
+   }
+  },
+  {
+   "id": "20261203-2105-trump-63-pardons",
+   "time": "2026-12-03T21:05:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump signs 63 pardons and commutations, including for drug offences and Clean Air Act violations, adding to about 220 pardons earlier in his second term, AP reports.",
+   "ar": "ترامب يوقّع 63 قرار عفو وتخفيف أحكام، بينها قضايا مخدرات ومخالفات لقانون الهواء النظيف، لتُضاف إلى نحو 220 عفواً سابقاً في ولايته الثانية، بحسب أسوشيتد برس.",
+   "source": {
+    "name": "AP"
+   }
+  },
+  {
+   "id": "20261203-2058-yashar-utj-knesset-posts",
+   "time": "2026-12-03T20:58:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Eisenkot's Yashar party offers United Torah Judaism control of the Knesset Finance and House committees in a proposed coalition deal, per Ynet.",
+   "ar": "حزب «ياشار» بزعامة آيزنكوت يعرض على «يهدوت هتوراه» رئاسة لجنتَي المالية والكنيست في مسودة اتفاق ائتلافي، بحسب «يديعوت أحرونوت».",
+   "source": {
+    "name": "Ynet via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkots-party-said-to-offer-key-knesset-posts-to-utj-in-proposed-coalition-deal/"
+   }
+  },
   {
    "id": "20261203-1916-coalition-hajjah-launcher-destroyed",
    "time": "2026-12-03T19:16:00Z",
@@ -1740,54 +1787,6 @@
    "source": {
     "name": "AFP via Naharnet",
     "url": "https://naharnet.com/stories/en/324117-houthi-strike-kills-60-yemeni-soldiers-across-saudi-border"
-   }
-  },
-  {
-   "id": "20261201-0614-eisenkot-trump-first-call",
-   "time": "2026-12-01T06:14:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Gadi Eisenkot, tasked with forming Israel's next government, holds his first call with Trump, discussing Iran, disarming Hamas and expanding the Abraham Accords, his Yashar party says.",
-   "ar": "غادي آيزنكوت، المكلّف تشكيل الحكومة الإسرائيلية المقبلة، يجري أول اتصال مع ترامب تناول إيران ونزع سلاح حماس وتوسيع اتفاقات أبراهام، بحسب حزبه «يشار».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-speaks-with-trump-for-1st-time-tells-us-president-he-looks-forward-to-working-closely-together"
-   }
-  },
-  {
-   "id": "20261201-0614-rafah-hamas-naval-commander",
-   "time": "2026-12-01T06:14:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "The Israeli army and Shin Bet say a Sunday airstrike in Rafah killed Hamas naval commander Nafed Masran, accusing him of taking part in the 7 October 2023 attack.",
-   "ar": "الجيش الإسرائيلي و«الشاباك» يعلنان أن غارة جوية يوم الأحد في رفح قتلت قائد الوحدة البحرية في «حماس» نافذ مسران، متّهمَين إياه بالمشاركة في هجوم 7 تشرين الأول 2023.",
-   "source": {
-    "name": "Xinhua",
-    "url": "https://english.news.cn/20261201/4963596e9063495e9a248efa5a681705/c.html"
-   }
-  },
-  {
-   "id": "20261201-0457-taybeh-church-fire",
-   "time": "2026-12-01T04:57:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Israeli settlers set fire to the entrance of the Greek Catholic church in the West Bank Christian village of Taybeh and sprayed Hebrew graffiti, Palestinian media say, per Times of Israel and Haaretz.",
-   "ar": "مستوطنون إسرائيليون يضرمون النار في مدخل كنيسة الروم الكاثوليك في قرية الطيبة المسيحية بالضفة الغربية ويخطّون شعارات بالعبرية، وفق وسائل إعلام فلسطينية نقلتها «تايمز أوف إسرائيل» و«هآرتس».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/reports-settlers-set-fire-to-church-entrance-in-west-bank-village-of-taybeh"
-   }
-  },
-  {
-   "id": "20261201-0452-kyiv-zaporizhzhia-drone-attack",
-   "time": "2026-12-01T04:52:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "A Russian overnight drone attack sets fires in 3 Kyiv districts and injures several people, Mayor Klitschko says; a strike in Zaporizhzhia kills 1 and injures 2, regional officials say.",
-   "ar": "هجوم روسي ليلي بالمسيّرات يُشعل حرائق في 3 أحياء في كييف ويوقع عدداً من الجرحى، بحسب رئيس البلدية كليتشكو، وضربة في زابوريجيا تقتل شخصاً وتصيب اثنين، وفق السلطات المحلية.",
-   "source": {
-    "name": "Kyiv Post",
-    "url": "https://www.kyivpost.com/post/91679"
    }
   }
  ]
