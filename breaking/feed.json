@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-03T03:09:54Z",
+ "updated": "2026-12-03T04:09:23Z",
  "items": [
+  {
+   "id": "20261203-0344-zaporizhzhia-glide-bombs",
+   "time": "2026-12-03T03:44:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Russian glide bombs on Zaporizhzhia kill 4 people and injure 14, including 3 children, destroying a residential building and striking again during rescue work, Ukrainian officials say.",
+   "ar": "قنابل روسية موجّهة على زابوريجيا تقتل 4 أشخاص وتصيب 14 بينهم 3 أطفال، وتدمّر مبنى سكنياً ثم تضرب مجدداً خلال عمليات الإنقاذ، وفق مسؤولين أوكرانيين.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/4-killed-14-injured-in-zaporizhzhia-following-russian-glide-bomb-attack/"
+   }
+  },
+  {
+   "id": "20261203-0342-japan-alert-china-air-patrols",
+   "time": "2026-12-03T03:42:00Z",
+   "theater": "china",
+   "status": "confirmed",
+   "en": "Japan says it will stay alert after China cites 'Japanese provocations' for combat-readiness air patrols over the East China Sea; a Chinese H-6 bomber flew within about 150 km of Japan.",
+   "ar": "اليابان تعلن أنها ستبقى في حال تأهّب بعدما برّرت الصين دوريات جوية قتالية فوق بحر الصين الشرقي بـ«استفزازات يابانية»؛ وقاذفة صينية من طراز H-6 حلّقت على بُعد نحو 150 كلم من الأراضي اليابانية.",
+   "source": {
+    "name": "Reuters via Yahoo News",
+    "url": "https://www.yahoo.com/news/world/articles/japan-says-stay-alert-china-034237018.html"
+   }
+  },
   {
    "id": "20261203-0145-rubio-purl-interceptors-licensing",
    "time": "2026-12-03T01:45:00Z",
@@ -54,11 +78,11 @@
    "time": "2026-12-02T22:57:00Z",
    "theater": "usa",
    "status": "confirmed",
-   "en": "The US 10th Circuit Court of Appeals overturns a judge's stay and clears the way for the firing-squad execution of Fort Hood gunman Nidal Hasan, scheduled for Thursday.",
-   "ar": "محكمة الاستئناف الأميركية للدائرة العاشرة تُلغي قرار قاضٍ بوقف التنفيذ وتفتح الطريق لإعدام منفّذ هجوم فورت هود نضال حسن رمياً بالرصاص، والمقرّر الخميس.",
+   "en": "After the 10th Circuit lifts a judge's stay, the US Army says it will execute Fort Hood gunman Nidal Hasan by firing squad on Saturday at Fort Hood; his lawyers plan a Supreme Court appeal.",
+   "ar": "بعد رفع محكمة الاستئناف للدائرة العاشرة قرار وقف التنفيذ، الجيش الأميركي يعلن أنه سيعدم منفّذ هجوم فورت هود نضال حسن رمياً بالرصاص السبت في فورت هود، ومحاموه يعتزمون الطعن أمام المحكمة العليا.",
    "source": {
-    "name": "AP via PBS NewsHour",
-    "url": "https://www.pbs.org/newshour/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules"
+    "name": "AP via The Washington Times",
+    "url": "https://www.washingtontimes.com/news/2026/dec/2/army-schedules-nidal-hasan-execution-saturday-fort-hood-massacre/"
    }
   },
   {
@@ -1762,30 +1786,6 @@
    "source": {
     "name": "Bank of England",
     "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc"
-   }
-  },
-  {
-   "id": "20261130-1240-russia-energy-six-regions",
-   "time": "2026-11-30T12:40:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Russian overnight air attacks hit energy facilities in 6 Ukrainian regions, officials say, after 79 strikes on energy, oil and gas sites last week.",
-   "ar": "هجمات جوية روسية ليلية تصيب منشآت للطاقة في 6 مناطق أوكرانية، وفق مسؤولين، بعد 79 ضربة على منشآت الطاقة والنفط والغاز الأسبوع الماضي.",
-   "source": {
-    "name": "AP",
-    "url": "https://www.cp24.com/news/world/2026/11/30/russian-air-attacks-hit-ukrainian-energy-sites-in-6-regions-as-winter-looms/"
-   }
-  },
-  {
-   "id": "20261130-1158-isf-gaza-january-five-states",
-   "time": "2026-11-30T11:58:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Foreign peacekeepers could enter Gaza as soon as January, with Morocco, Uganda, Burundi, Kosovo and Albania expected to send troops, Israeli officials and briefed sources tell Reuters.",
-   "ar": "قوات حفظ سلام أجنبية قد تدخل غزة اعتباراً من كانون الثاني، ويُتوقّع أن ترسل المغرب وأوغندا وبوروندي وكوسوفو وألبانيا جنوداً، بحسب مسؤولين إسرائيليين ومصادر مطّلعة لرويترز.",
-   "source": {
-    "name": "Reuters via Arab News",
-    "url": "https://arabnews.com/middle-east/foreign-peacekeepers-expected-to-enter-gaza-as-soon-as-january-sources-say-3014603"
    }
   }
  ]
