@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-03T19:09:12Z",
+ "updated": "2026-12-03T20:09:23Z",
  "items": [
+  {
+   "id": "20261203-1916-coalition-hajjah-launcher-destroyed",
+   "time": "2026-12-03T19:16:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says it destroyed a Houthi ballistic missile launch platform in Yemen's Hajjah province that was used in an attempted attack on Jazan on Wednesday.",
+   "ar": "التحالف بقيادة السعودية يعلن تدمير منصة إطلاق صواريخ باليستية حوثية في محافظة حجة اليمنية، استُخدمت في محاولة استهداف جازان يوم الأربعاء.",
+   "source": {
+    "name": "Arab News",
+    "url": "https://www.arabnews.com/middle-east/coalition-spokesman-briefs-military-attaches-on-houthi-attacks-on-saudi-arabia-3015122"
+   }
+  },
   {
    "id": "20261203-1834-byachad-rebels-back-eisenkot",
    "time": "2026-12-03T18:34:00Z",
@@ -35,6 +47,18 @@
    "source": {
     "name": "AFP via The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/france-indicts-former-syrian-general-over-2013-chemical-weapons-attacks/"
+   }
+  },
+  {
+   "id": "20261203-1656-houthis-claim-four-saudi-attacks",
+   "time": "2026-12-03T16:56:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Houthi spokesman Yahya Saree claims strikes on Riyadh's King Khalid airport, an East-West pipeline pumping station, Jazan's Shuqaiq power plant and 2 Saudi army camps; the claims are unverified.",
+   "ar": "المتحدث باسم الحوثيين يحيى سريع يزعم استهداف مطار الملك خالد في الرياض ومحطة ضخ على خط أنابيب شرق-غرب ومحطة الشقيق للكهرباء في جازان ومعسكرين للجيش السعودي، من دون تأكيد مستقل.",
+   "source": {
+    "name": "The New Arab",
+    "url": "https://www.newarab.com/news/houthis-say-saudi-officers-killed-new-wave-attacks"
    }
   },
   {
@@ -1764,29 +1788,6 @@
    "source": {
     "name": "Kyiv Post",
     "url": "https://www.kyivpost.com/post/91679"
-   }
-  },
-  {
-   "id": "20261201-0446-kim-arrives-china",
-   "time": "2026-12-01T04:46:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "Kim Jong Un's train crosses into China at Dandong for his first full state visit to meet Xi Jinping, with Foreign Minister Choe Son Hui; Seoul expects him back Thursday.",
-   "ar": "قطار كيم جونغ أون يعبر إلى الصين عند داندونغ في أول زيارة دولة كاملة للقاء شي جينبينغ، برفقة وزيرة الخارجية تشوي سون هوي، وسيول تتوقع عودته الخميس.",
-   "source": {
-    "name": "AFP",
-    "url": "https://www.yahoo.com/news/world/articles/north-koreas-kim-jong-un-044628466.html"
-   }
-  },
-  {
-   "id": "20261201-0352-coalition-cruise-riyadh",
-   "time": "2026-12-01T03:52:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The Saudi-led coalition says it intercepted 2 Houthi cruise missiles aimed at the Riyadh region and 6 drones over the Eastern Province, and vows a firm response.",
-   "ar": "التحالف بقيادة السعودية يعلن اعتراض صاروخَي كروز حوثيين استهدفا منطقة الرياض و6 مسيّرات فوق المنطقة الشرقية، ويتوعّد بردّ حازم.",
-   "source": {
-    "name": "Reuters via The Jerusalem Post"
    }
   }
  ]
