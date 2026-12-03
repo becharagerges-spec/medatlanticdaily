@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-02T22:09:00Z",
+ "updated": "2026-12-03T00:08:48Z",
  "items": [
+  {
+   "id": "20261202-2257-hasan-execution-appeals-court",
+   "time": "2026-12-02T22:57:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US 10th Circuit Court of Appeals overturns a judge's stay and clears the way for the firing-squad execution of Fort Hood gunman Nidal Hasan, scheduled for Thursday.",
+   "ar": "محكمة الاستئناف الأميركية للدائرة العاشرة تُلغي قرار قاضٍ بوقف التنفيذ وتفتح الطريق لإعدام منفّذ هجوم فورت هود نضال حسن رمياً بالرصاص، والمقرّر الخميس.",
+   "source": {
+    "name": "AP via PBS NewsHour",
+    "url": "https://www.pbs.org/newshour/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules"
+   }
+  },
+  {
+   "id": "20261202-2222-army-report-shuaiba-drone",
+   "time": "2026-12-02T22:22:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "A US Army report obtained by AP says 'every effort' was made to protect soldiers at Kuwait's Port Shuaiba, where an undetected Iranian drone killed 6 in March, and recommends no discipline.",
+   "ar": "تقرير للجيش الأميركي حصلت عليه «أسوشييتد برس» يقول إنه «بُذل كل جهد» لحماية الجنود في ميناء الشعيبة الكويتي، حيث قتلت مسيّرة إيرانية لم تُرصد 6 منهم في آذار، ولا يوصي بأي عقوبات.",
+   "source": {
+    "name": "AP via WRAL",
+    "url": "https://www.wral.com/news/ap/08057-every-effort-was-made-to-prevent-casualties-from-undetected-iranian-drone-in-kuwait-army-says/"
+   }
+  },
   {
    "id": "20261202-2150-zaidi-pezeshkian-call",
    "time": "2026-12-02T21:50:00Z",
@@ -11,6 +35,18 @@
    "source": {
     "name": "The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/iraqi-prime-minister-iranian-president-discuss-efforts-to-bolster-stability-office-says/"
+   }
+  },
+  {
+   "id": "20261202-2150-houthis-claim-124-saudi-strikes",
+   "time": "2026-12-02T21:50:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Houthi military spokesman Yahya Sarea claims 124 Saudi airstrikes and missile attacks hit Sanaa and 8 other Yemeni provinces in 24 hours, per Xinhua, which could not verify it.",
+   "ar": "المتحدث العسكري باسم الحوثيين يحيى سريع يزعم أن 124 غارة وهجوماً صاروخياً سعودياً طالت صنعاء و8 محافظات يمنية أخرى خلال 24 ساعة، بحسب «شينخوا» التي لم تتمكّن من التحقق.",
+   "source": {
+    "name": "Xinhua",
+    "url": "https://english.news.cn/20261203/1ac181222a374f0aa7e17f3bc4a3daa5/c.html"
    }
   },
   {
@@ -1749,42 +1785,6 @@
    "source": {
     "name": "A News",
     "url": "https://www.anews.com.tr/world/2026/11/30/hamas-says-international-force-deployment-to-gaza-must-not-overshadow-ceasefire-obligations"
-   }
-  },
-  {
-   "id": "20261130-0926-salam-uae-partnership",
-   "time": "2026-11-30T09:26:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Prime Minister Nawaf Salam opens the UAE-Lebanon Strategic Partnership at the Grand Serail, calling for direct ties between Lebanese and Emirati companies and pledging banking and administrative reform.",
-   "ar": "رئيس الحكومة نواف سلام يفتتح الشراكة الاستراتيجية الإماراتية-اللبنانية في السراي الكبير، داعياً إلى تواصل مباشر بين الشركات اللبنانية والإماراتية ومتعهّداً بإصلاح القطاع المصرفي والإدارة.",
-   "source": {
-    "name": "LBCI",
-    "url": "https://www.lbcgroup.tv/news/economy/970268/lebanon-seeks-to-expand-economic-partnerships-with-uae-salam-says/en"
-   }
-  },
-  {
-   "id": "20261130-0914-baghaei-starlink-mecca-pact",
-   "time": "2026-11-30T09:14:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iran's Foreign Ministry spokesman Baghaei calls seized Starlink equipment 'lawful spoils' without confirming military use, and urges Pakistan, Saudi Arabia and Turkey to keep the Mecca Pact non-divisive.",
-   "ar": "المتحدث باسم الخارجية الإيرانية بقائي يصف معدات «ستارلينك» المصادَرة بأنها «غنائم مشروعة» من دون تأكيد استخدامها عسكرياً، ويدعو باكستان والسعودية وتركيا إلى ألّا يكون «ميثاق مكة» عامل انقسام.",
-   "source": {
-    "name": "Reuters via The Jerusalem Post",
-    "url": "https://www.jpost.com/middle-east/iran-news/article-916572"
-   }
-  },
-  {
-   "id": "20261130-0844-raggi-zayani-bahrain",
-   "time": "2026-11-30T08:44:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Foreign Minister Youssef Raggi tells Bahrain's Abdullatif Al Zayani that Lebanon will not allow its territory to be used as a platform to attack Bahrain.",
-   "ar": "وزير الخارجية يوسف رجّي يؤكد لنظيره البحريني عبد اللطيف الزياني أن لبنان لن يسمح باستخدام أراضيه منصةً للتهجّم على البحرين.",
-   "source": {
-    "name": "Asharq Al-Awsat",
-    "url": "https://english.aawsat.com/gulf/5347218-raggi-tells-bahraini-counterpart-lebanon-rejects-use-its-territory-attack-bahrain"
    }
   }
  ]
