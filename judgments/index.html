@@ -136,7 +136,7 @@ var h="",cur="";
 for(i=0;i<it.length;i++){var x=it[i],r=riy(x.time);if(!r)continue;if(F!="all"&&x.theater!=F)continue;var k=dayKey(r);
 if(k!=cur){if(cur)h+="</ol>";h+='<div class="day">'+esc(dayLabel(r))+"</div><ol>";cur=k;}
 var th=TH[x.theater]||["",""],cf=CF[x.confidence]||CF.moderate,rd=RD[x.round];
-h+='<li class="kj"><div class="tags"><span class="pill '+(CF[x.confidence]?x.confidence:"moderate")+'">'+esc(cf[L=="ar"?1:0])+"</span><span>"+esc(th[L=="ar"?1:0])+"</span>"+(rd?"<span>·</span><span>"+esc(rd[L=="ar"?1:0])+"</span>":"")+"</div>"
+h+='<li class="kj"><div class="tags"><span>'+esc(th[L=="ar"?1:0])+"</span>"+(rd?"<span>·</span><span>"+esc(rd[L=="ar"?1:0])+"</span>":"")+"</div>"
 +'<div class="kh">'+esc(tx(x.head))+'</div><p class="ka">'+esc(tx(x.text))+"</p>"
 +(tx(x.watch)?'<div class="kw"><b>'+(L=="ar"?"ما يجب رصده:":"What to watch:")+"</b>"+esc(tx(x.watch))+"</div>":"")+basis(x.basis)+"</li>";}
 if(cur)h+="</ol>";list.innerHTML=h;}
