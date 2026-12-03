@@ -1,13 +1,49 @@
 {
- "updated": "2026-12-03T10:08:28Z",
+ "updated": "2026-12-03T11:09:23Z",
  "items": [
+  {
+   "id": "20261203-1045-assir-release-rejected",
+   "time": "2026-12-03T10:45:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Lebanon's Military Court of Cassation rejects jailed Sunni cleric Ahmad al-Assir's release request, dismissing both petitions filed on his behalf.",
+   "ar": "محكمة التمييز العسكرية في لبنان ترفض طلب إخلاء سبيل الشيخ أحمد الأسير الموقوف، وتردّ الطلبين المقدَّمين باسمه.",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/en/news/1764488"
+   }
+  },
+  {
+   "id": "20261203-1020-peskov-poland-missiles",
+   "time": "2026-12-03T10:20:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "Kremlin spokesman Dmitry Peskov warns that Poland shooting down Russian missiles over Ukraine would be 'a highly confrontational step' forcing Russia into 'symmetrical decisions'.",
+   "ar": "الناطق باسم الكرملين دميتري بيسكوف يحذّر من أن إسقاط بولندا صواريخ روسية فوق أوكرانيا سيكون «خطوة تصادمية للغاية» تُرغم روسيا على «قرارات متماثلة».",
+   "source": {
+    "name": "AFP via Insider Paper",
+    "url": "https://insiderpaper.com/kremlin-warns-poland-against-downing-russian-missiles-over-ukraine/"
+   }
+  },
+  {
+   "id": "20261203-1006-bitcoin-two-year-low",
+   "time": "2026-12-03T10:06:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Bitcoin falls more than 11% to below $52,300, a two-year low, on fears that AI could break cryptographic security.",
+   "ar": "البيتكوين يهبط أكثر من 11% إلى ما دون 52,300 دولار، أدنى مستوى منذ عامين، وسط مخاوف من قدرة الذكاء الاصطناعي على كسر الحماية التشفيرية.",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-falls-toward-56-000-as-crypto-remains-under-pressure"
+   }
+  },
   {
    "id": "20261203-0903-irgc-tanker-mine-southern-route",
    "time": "2026-12-03T09:03:00Z",
    "theater": "iran",
    "status": "reported",
-   "en": "Iran's Revolutionary Guards navy says another unnamed tanker hit a sea mine in the Strait of Hormuz while leaving by the 'unauthorised' southern route under US air cover, per Fars.",
-   "ar": "بحرية الحرس الثوري الإيراني تقول إن ناقلة أخرى لم تُسمَّ اصطدمت بلغم بحري في مضيق هرمز أثناء خروجها عبر المسار الجنوبي «غير المرخّص» بحماية طائرات أميركية، بحسب «فارس».",
+   "en": "Iran's Revolutionary Guards navy says an unnamed tanker exploded and caught fire after hitting a sea mine on the 'unauthorised' southern route through Hormuz; no independent confirmation.",
+   "ar": "بحرية الحرس الثوري الإيراني تقول إن ناقلة لم تُسمَّ انفجرت واشتعلت فيها النيران بعد اصطدامها بلغم بحري على المسار الجنوبي «غير المرخّص» في هرمز، من دون تأكيد مستقل.",
    "source": {
     "name": "Asharq Al-Awsat",
     "url": "https://english.aawsat.com/world/5348529-irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz"
@@ -17,12 +53,12 @@
    "id": "20261203-0810-bennett-weighs-quitting",
    "time": "2026-12-03T08:10:00Z",
    "theater": "israel",
-   "status": "reported",
-   "en": "Naftali Bennett is weighing quitting politics after all 6 other members of his faction broke away to negotiate directly with Eisenkot, Channel 12 reports, per The Times of Israel.",
-   "ar": "نفتالي بينيت يدرس اعتزال السياسة بعد انشقاق النواب الستة الآخرين في كتلته للتفاوض مباشرة مع آيزنكوت، بحسب القناة 12 نقلاً عن «تايمز أوف إسرائيل».",
+   "status": "confirmed",
+   "en": "Naftali Bennett says he is staying in politics after all 6 other members of his faction broke away to negotiate directly with Eisenkot: 'I'm staying.'",
+   "ar": "نفتالي بينيت يعلن بقاءه في السياسة بعد انشقاق النواب الستة الآخرين في كتلته للتفاوض مباشرة مع آيزنكوت، قائلاً: «أنا باقٍ».",
    "source": {
     "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/report-bennett-weighing-quitting-politics-after-faction-mutiny"
+    "url": "https://www.timesofisrael.com/liveblog_entry/bennett-says-he-is-staying-in-politics-after-being-isolated-by-his-own-faction/"
    }
   },
   {
@@ -1749,42 +1785,6 @@
    "source": {
     "name": "Iran International",
     "url": "https://www.iranintl.com/en/liveblog/202611214578"
-   }
-  },
-  {
-   "id": "20261130-1720-iraq-denies-opec-exit",
-   "time": "2026-11-30T17:20:00Z",
-   "theater": "iraq",
-   "status": "confirmed",
-   "en": "Iraq's Oil Ministry denies plans to suspend or quit OPEC, calling its dispute with Saudi Arabia over a 4.9 million bpd capacity assessment 'purely technical'; Baghdad seeks 5.9 million.",
-   "ar": "وزارة النفط العراقية تنفي أي خطة لتعليق عضويتها في أوبك أو الانسحاب منها، وتصف خلافها مع السعودية حول تقدير طاقتها بـ4.9 ملايين برميل يومياً بأنه «فني بحت»؛ وبغداد تطالب بـ5.9 ملايين.",
-   "source": {
-    "name": "Shafaq News",
-    "url": "https://shafaq.com/en/Economy/Iraq-denies-OPEC-exit-plans-dispute-with-Saudi-Arabia"
-   }
-  },
-  {
-   "id": "20261130-1709-khan-younis-strike",
-   "time": "2026-11-30T17:09:00Z",
-   "theater": "mideast",
-   "status": "reported",
-   "en": "Gaza civil defence says Israeli fire killed 3, a woman and her 3-year-old niece in Khan Younis and a 14-year-old in Al-Zawayda; Israel says it targeted a Hamas operative.",
-   "ar": "الدفاع المدني في غزة يقول إن نيراناً إسرائيلية قتلت 3 أشخاص، امرأة وابنة أخيها البالغة 3 سنوات في خان يونس وفتى في الرابعة عشرة في الزوايدة، وإسرائيل تقول إنها استهدفت عنصراً في حماس.",
-   "source": {
-    "name": "AFP via 24 News HD",
-    "url": "https://www.24newshd.tv/01-Dec-2026/gaza-authorities-say-israeli-strikes-kill-three-including-girl"
-   }
-  },
-  {
-   "id": "20261130-1639-ukmto-tanker-khasab-projectile",
-   "time": "2026-11-30T16:39:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "UKMTO says a tanker leaving the Strait of Hormuz was struck by an unknown projectile north of Oman's Khasab on Friday, according to a delayed report; no casualties or pollution.",
-   "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إن ناقلة خارجة من مضيق هرمز أصيبت بمقذوف مجهول شمال خصب العُمانية يوم الجمعة، وفق بلاغ متأخر، من دون إصابات أو تلوث.",
-   "source": {
-    "name": "UKMTO via Dawn",
-    "url": "https://www.dawn.com/news/2048152/vessel-struck-by-unknown-projectile-north-of-omans-khasab-while-leaving-strait-of-hormuz-ukmto"
    }
   }
  ]
