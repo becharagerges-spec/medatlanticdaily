@@ -83,6 +83,16 @@ body.ar .ka{font-size:17px;line-height:1.85}
 .kb a{color:var(--link)}
 .kb q{quotes:"\201C" "\201D";font-style:italic;color:var(--ink-2)}
 .pill.high{color:var(--ok)}.pill.moderate{color:var(--rep)}.pill.low{color:var(--esc)}
+
+/* theater colour: a coloured rule at the side of each judgment, a coloured dot and a larger theater name */
+:root{--thl:40%;--ths:62%}
+@media (prefers-color-scheme:dark){:root{--thl:68%;--ths:70%}}
+li.kj{border-inline-start:4px solid hsl(var(--th,210) var(--ths) var(--thl));padding-inline-start:14px}
+.thn{display:inline-flex;align-items:center;gap:7px;font:700 15px/1.2 var(--f-ui);letter-spacing:.01em;color:hsl(var(--th,210) var(--ths) var(--thl))}
+body.ar .thn{font-family:var(--f-ar);font-size:16px}
+.thn i{width:10px;height:10px;border-radius:50%;background:currentColor;flex:none}
+.fc .d{width:8px;height:8px;border-radius:50%;background:hsl(var(--th,210) var(--ths) var(--thl));flex:none}
+.fc.on .d{background:currentColor}
 </style>
 </head>
 <body>
@@ -103,6 +113,7 @@ var L="en";try{L=localStorage.getItem("ma_bk_lang")||"en";}catch(e){}
 var F="all";try{F=localStorage.getItem("ma_kj_th")||"all";}catch(e){}
 var TH={lebanon:["Lebanon","لبنان"],usa:["United States","الولايات المتحدة"],israel:["Israel","إسرائيل"],saudi:["Saudi Arabia","السعودية"],iraq:["Iraq","العراق"],iran:["Iran","إيران"],mideast:["Middle East","الشرق الأوسط"],gulf:["The Gulf","الخليج"],europe:["Europe","أوروبا"],russia:["Russia","روسيا"],ukraine:["Ukraine","أوكرانيا"],africa:["Africa","أفريقيا"],china:["China","الصين"],markets:["Markets","الأسواق"],world:["World","العالم"]};
 var CF={high:["High confidence","ثقة عالية"],moderate:["Moderate confidence","ثقة متوسطة"],low:["Low confidence","ثقة منخفضة"]};
+var HU={lebanon:145,usa:222,israel:198,saudi:165,iraq:28,iran:0,mideast:42,gulf:185,europe:255,russia:285,ukraine:52,africa:15,china:340,markets:110,world:210};
 var RD={R1:["Morning round","جولة الصباح"],R2:["Midday round","جولة الظهيرة"],R3:["Evening round","جولة المساء"]};
 var MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],MAR=["كانون الثاني","شباط","آذار","نيسان","أيار","حزيران","تموز","آب","أيلول","تشرين الأول","تشرين الثاني","كانون الأول"];
 var data=null;
@@ -115,7 +126,7 @@ function tx(o){if(!o)return"";if(typeof o=="string")return o;return L=="ar"?(o.a
 function statics(){document.body.className=L=="ar"?"ar":"";document.documentElement.lang=L;document.getElementById("lang").textContent=L=="ar"?"EN":"عربي";
 var n=document.querySelectorAll("[data-en]");for(var i=0;i<n.length;i++)n[i].textContent=n[i].getAttribute("data-"+L);
 document.getElementById("fbar").setAttribute("aria-label",L=="ar"?"تصفية حسب الساحة":"Filter by theater");}
-function chip(k,name,n){return '<button type="button" class="fc'+(F==k?" on":"")+'" data-th="'+esc(k)+'" aria-pressed="'+(F==k?"true":"false")+'">'+esc(name)+"<i>"+n+"</i></button>";}
+function chip(k,name,n){return '<button type="button" class="fc'+(F==k?" on":"")+'" data-th="'+esc(k)+'" aria-pressed="'+(F==k?"true":"false")+'"'+(HU[k]!=null?' style="--th:'+HU[k]+'"':"")+">"+(HU[k]!=null?'<b class="d" aria-hidden="true"></b>':"")+esc(name)+"<i>"+n+"</i></button>";}
 function basis(b){if(!b||!b.length)return"";var h='<div class="kb"><span class="sl">'+(L=="ar"?"يستند إلى:":"Based on:")+"</span><ul>";
 for(var i=0;i<b.length;i++){var x=b[i],t=esc(x.channel||"")+" — "+esc(tx(x.title))+(x.date?" ("+esc(x.date)+")":"");
 var who=x.speaker?esc(tx(x.speaker))+": ":"",q=tx(x.quote)?" <q>"+esc(tx(x.quote))+"</q>":"";
@@ -136,7 +147,7 @@ var h="",cur="";
 for(i=0;i<it.length;i++){var x=it[i],r=riy(x.time);if(!r)continue;if(F!="all"&&x.theater!=F)continue;var k=dayKey(r);
 if(k!=cur){if(cur)h+="</ol>";h+='<div class="day">'+esc(dayLabel(r))+"</div><ol>";cur=k;}
 var th=TH[x.theater]||["",""],cf=CF[x.confidence]||CF.moderate,rd=RD[x.round];
-h+='<li class="kj"><div class="tags"><span>'+esc(th[L=="ar"?1:0])+"</span>"+(rd?"<span>·</span><span>"+esc(rd[L=="ar"?1:0])+"</span>":"")+"</div>"
+h+='<li class="kj" style="--th:'+(HU[x.theater]==null?210:HU[x.theater])+'"><div class="tags"><span class="thn"><i aria-hidden="true"></i>'+esc(th[L=="ar"?1:0])+"</span></div>"
 +'<div class="kh">'+esc(tx(x.head))+'</div><p class="ka">'+esc(tx(x.text))+"</p>"
 +(tx(x.watch)?'<div class="kw"><b>'+(L=="ar"?"ما يجب رصده:":"What to watch:")+"</b>"+esc(tx(x.watch))+"</div>":"")+basis(x.basis)+"</li>";}
 if(cur)h+="</ol>";list.innerHTML=h;}
