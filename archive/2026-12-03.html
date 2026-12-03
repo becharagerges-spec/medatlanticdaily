@@ -4978,8 +4978,9 @@ html.js .dockwrap.mini .dock .btn.makj-dock{width:42px;height:42px}
 @media (max-width:400px){.dock .btn.makj-dock,html.js .dockwrap.mini .dock .btn.makj-dock{width:44px;height:44px}.dock .btn.makj-dock svg{width:21px;height:21px}}
 @media (max-width:340px){.dock .btn.makj-dock,html.js .dockwrap.mini .dock .btn.makj-dock{width:40px;height:40px}}
 @media (prefers-reduced-motion: reduce){.makj-dock,.makj-band{animation-duration:3s}}
-/* v1.7: Key Judgments banner under the markets strip */
-.makj-band{display:flex;align-items:center;gap:12px;margin:14px 0 2px;padding:12px 14px;border-radius:16px;background:#1A5DAB;color:#fff!important;text-decoration:none!important;-webkit-tap-highlight-color:transparent;animation:makj-blink2 1.6s ease-in-out infinite;min-width:0}
+/* v1.7: Key Judgments banner under the markets strip; v1.8: the strategic picture moves up right under it (no empty band) */
+.makj-band + .brief,.makj-band + section{margin-top:6px!important;padding-top:14px!important}
+.makj-band{display:flex;align-items:center;gap:12px;margin:12px 0 0;padding:12px 14px;border-radius:16px;background:#1A5DAB;color:#fff!important;text-decoration:none!important;-webkit-tap-highlight-color:transparent;animation:makj-blink2 1.6s ease-in-out infinite;min-width:0}
 .makj-band:hover{filter:brightness(1.08)}.makj-band:active{transform:scale(.985)}.makj-band:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .makj-bi{width:40px;height:40px;flex:none;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.18)}.makj-bi svg{width:22px;height:22px}
 .makj-bt{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
