@@ -1,13 +1,37 @@
 {
- "updated": "2026-12-03T16:09:11Z",
+ "updated": "2026-12-03T18:10:41Z",
  "items": [
+  {
+   "id": "20261203-1715-france-charges-bassam-hassan",
+   "time": "2026-12-03T17:15:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "French prosecutors charge former Syrian general Bassam al-Hassan with complicity in crimes against humanity and war crimes over the 2013 chemical attacks, a day after Lebanon extradited him.",
+   "ar": "النيابة العامة الفرنسية توجّه إلى اللواء السوري السابق بسام الحسن تهمة التواطؤ في جرائم ضد الإنسانية وجرائم حرب بسبب الهجمات الكيميائية عام 2013، غداة تسليمه من لبنان.",
+   "source": {
+    "name": "AFP via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/france-indicts-former-syrian-general-over-2013-chemical-weapons-attacks/"
+   }
+  },
+  {
+   "id": "20261203-1526-huang-chips-smuggled",
+   "time": "2026-12-03T15:26:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "Nvidia CEO Jensen Huang tells the Senate Banking Committee he 'regretfully' believes computers containing Nvidia chips are being smuggled, but denies the company violated export controls.",
+   "ar": "الرئيس التنفيذي لـ«إنفيديا» جنسن هوانغ يقول أمام لجنة المصارف في مجلس الشيوخ إنه يعتقد «للأسف» أن حواسيب تحتوي رقائق «إنفيديا» تُهرَّب، لكنه ينفي أن تكون الشركة خالفت قيود التصدير.",
+   "source": {
+    "name": "The Boston Globe",
+    "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/"
+   }
+  },
   {
    "id": "20261203-1438-houthi-strike-syrian-officers",
    "time": "2026-12-03T14:38:00Z",
    "theater": "saudi",
    "status": "confirmed",
-   "en": "Four Syrian officials tell Reuters a Houthi strike killed senior Syrian officers, including the navy commander, deployed in Saudi Arabia; Damascus had blamed an accident at a Saudi naval base.",
-   "ar": "أربعة مسؤولين سوريين يقولون لـ«رويترز» إن ضربة حوثية قتلت ضباطاً سوريين كباراً، بينهم قائد القوى البحرية، كانوا منتشرين في السعودية؛ وكانت دمشق قد نسبت مقتلهم إلى حادث في قاعدة بحرية سعودية.",
+   "en": "Syrian officials tell Reuters a Houthi strike killed 4 senior Syrian officers, including the navy commander, in Saudi Arabia; a Houthi official tells AFP they targeted a camp housing Syrian troops.",
+   "ar": "مسؤولون سوريون يقولون لـ«رويترز» إن ضربة حوثية قتلت 4 ضباط سوريين كبار، بينهم قائد القوى البحرية، في السعودية؛ ومسؤول حوثي يقول لـ«فرانس برس» إنهم استهدفوا معسكراً يضم جنوداً سوريين.",
    "source": {
     "name": "Reuters via ThePrint",
     "url": "https://theprint.in/world/houthi-strike-kills-syrian-officers-deployed-in-saudi-mission-syrian-officials-say/3117052/"
@@ -1763,29 +1787,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/board-of-peace-reps-meet-trump-at-white-house-which-praises-bodys-great-strides/"
-   }
-  },
-  {
-   "id": "20261130-2233-fort-hood-execution-stay",
-   "time": "2026-11-30T22:33:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "A federal judge stays the military firing-squad execution of Fort Hood shooter Nidal Hasan, set for Thursday, and gives him until 1 June to file a full challenge.",
-   "ar": "قاضٍ فدرالي يوقف تنفيذ حكم الإعدام رمياً بالرصاص بحق منفّذ هجوم فورت هود نضال حسن، الذي كان مقرراً الخميس، ويمهله حتى 1 حزيران لتقديم طعن كامل.",
-   "source": {
-    "name": "CNN"
-   }
-  },
-  {
-   "id": "20261130-2221-un-chief-poll-nusseibeh",
-   "time": "2026-11-30T22:21:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "In a new Security Council straw poll for UN secretary-general, UAE candidate Lana Nusseibeh's permanent-member objections fall from 3 to 1, while frontrunner Rebeca Grynspan again draws 2, Reuters reports.",
-   "ar": "في استطلاع جديد لمجلس الأمن على منصب الأمين العام للأمم المتحدة، تتراجع اعتراضات الدول دائمة العضوية على المرشحة الإماراتية لانا نسيبة من 3 إلى 1، فيما تنال المتصدرة ريبيكا غرينسبان اعتراضين مجدداً، بحسب رويترز.",
-   "source": {
-    "name": "Reuters via Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/emirati-un-chief-candidate-nusseibeh-said-to-draw-just-one-objection-in-poll/"
    }
   }
  ]
