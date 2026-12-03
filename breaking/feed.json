@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-03T09:08:35Z",
+ "updated": "2026-12-03T10:08:28Z",
  "items": [
+  {
+   "id": "20261203-0903-irgc-tanker-mine-southern-route",
+   "time": "2026-12-03T09:03:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards navy says another unnamed tanker hit a sea mine in the Strait of Hormuz while leaving by the 'unauthorised' southern route under US air cover, per Fars.",
+   "ar": "بحرية الحرس الثوري الإيراني تقول إن ناقلة أخرى لم تُسمَّ اصطدمت بلغم بحري في مضيق هرمز أثناء خروجها عبر المسار الجنوبي «غير المرخّص» بحماية طائرات أميركية، بحسب «فارس».",
+   "source": {
+    "name": "Asharq Al-Awsat",
+    "url": "https://english.aawsat.com/world/5348529-irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz"
+   }
+  },
+  {
+   "id": "20261203-0810-bennett-weighs-quitting",
+   "time": "2026-12-03T08:10:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Naftali Bennett is weighing quitting politics after all 6 other members of his faction broke away to negotiate directly with Eisenkot, Channel 12 reports, per The Times of Israel.",
+   "ar": "نفتالي بينيت يدرس اعتزال السياسة بعد انشقاق النواب الستة الآخرين في كتلته للتفاوض مباشرة مع آيزنكوت، بحسب القناة 12 نقلاً عن «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/report-bennett-weighing-quitting-politics-after-faction-mutiny"
+   }
+  },
   {
    "id": "20261203-0741-kallas-ukraine-territory-kyiv",
    "time": "2026-12-03T07:41:00Z",
@@ -49,6 +73,18 @@
    }
   },
   {
+   "id": "20261203-0622-saudi-un-houthi-concrete-measures",
+   "time": "2026-12-03T06:22:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi Arabia tells the UN Security Council it expects 'concrete measures' to end Houthi attacks on its territory, including on civilians, holy sites and economic facilities, envoy Faris Al-Otaibi says.",
+   "ar": "السعودية تبلغ مجلس الأمن أنها تنتظر «إجراءات ملموسة» لوقف هجمات الحوثيين على أراضيها، بما فيها المدنيون والأماكن المقدسة والمنشآت الاقتصادية، وفق القائم بالأعمال فارس العتيبي.",
+   "source": {
+    "name": "Asharq Al-Awsat",
+    "url": "https://english.aawsat.com/gulf/5348472-saudi-arabia-condemns-continued-houthi-attacks-its-territory-calls-concrete-security"
+   }
+  },
+  {
    "id": "20261203-0603-russia-claims-918-drones",
    "time": "2026-12-03T06:03:00Z",
    "theater": "russia",
@@ -82,6 +118,18 @@
    "source": {
     "name": "Iran International",
     "url": "https://www.iranintl.com/en/liveblog/202612032147"
+   }
+  },
+  {
+   "id": "20261203-0534-russia-cargo-ships-odesa",
+   "time": "2026-12-03T05:34:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "Russia's defence ministry says it struck 2 cargo ships south and southwest of Odesa overnight, claiming they carried weapons for Ukraine; a separate strike on Kharkiv injures 9, its mayor says.",
+   "ar": "وزارة الدفاع الروسية تقول إنها ضربت سفينتي شحن جنوب وجنوب غرب أوديسا ليلاً، مدّعية أنهما تنقلان أسلحة لأوكرانيا؛ وضربة منفصلة على خاركيف تجرح 9 أشخاص بحسب رئيس بلديتها.",
+   "source": {
+    "name": "Reuters via US News",
+    "url": "https://www.usnews.com/news/world/articles/2026-12-03/russia-hits-ukraines-kharkiv-cargo-vessels-near-odesa"
    }
   },
   {
@@ -1737,54 +1785,6 @@
    "source": {
     "name": "UKMTO via Dawn",
     "url": "https://www.dawn.com/news/2048152/vessel-struck-by-unknown-projectile-north-of-omans-khasab-while-leaving-strait-of-hormuz-ukmto"
-   }
-  },
-  {
-   "id": "20261130-1631-border-police-settler-violence",
-   "time": "2026-11-30T16:31:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "The Israeli army confirms it is doubling Border Police companies tasked with combating settler violence in the West Bank from 2 to 4.",
-   "ar": "الجيش الإسرائيلي يؤكد مضاعفة سرايا حرس الحدود المكلّفة مكافحة عنف المستوطنين في الضفة الغربية من سريتين إلى أربع.",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/idf-confirms-doubling-border-police-forces-tasked-with-combating-settler-violence-in-west-bank/"
-   }
-  },
-  {
-   "id": "20261130-1627-eu-nato-kyiv-guarantees",
-   "time": "2026-11-30T16:27:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "An EU delegation led by von der Leyen's chief of staff Björn Seibert and NATO commander Alexis Grinkevich hold talks in Kyiv on security guarantees and postwar reconstruction.",
-   "ar": "وفد أوروبي برئاسة مدير مكتب فون دير لاين بيورن زايبرت والقائد الأعلى لقوات الناتو أليكسيس غرينكيفيتش يجريان محادثات في كييف حول الضمانات الأمنية وإعادة الإعمار بعد الحرب.",
-   "source": {
-    "name": "h.ua",
-    "url": "https://en.h.ua/index.php/2026/11/30/eu-delegation-grinkevich-kyiv-security-talks"
-   }
-  },
-  {
-   "id": "20261130-1612-israel-signs-isf-sofa",
-   "time": "2026-11-30T16:12:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "Board of Peace envoy Nickolay Mladenov tells the UN Security Council Israel has signed the Status of Forces Agreement for the Gaza stabilization force, paving the way for initial deployment.",
-   "ar": "مبعوث مجلس السلام نيكولاي ملادينوف يبلغ مجلس الأمن أن إسرائيل وقّعت اتفاقية وضع القوات الخاصة بقوة الاستقرار في غزة، ما يمهّد لانتشارها الأولي.",
-   "source": {
-    "name": "Nickolay Mladenov",
-    "url": "https://x.com/nmladenov/status/2127430402537107563"
-   }
-  },
-  {
-   "id": "20261130-1543-army-tayouneh-cabinet",
-   "time": "2026-11-30T15:43:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "The Lebanese army sends reinforcements to Beirut's Tayouneh area ahead of Tuesday's cabinet session, according to IMLebanon and MTV.",
-   "ar": "الجيش اللبناني يرسل تعزيزات إلى منطقة الطيونة في بيروت قبيل جلسة مجلس الوزراء الثلاثاء، بحسب «IMLebanon» و«MTV».",
-   "source": {
-    "name": "IMLebanon",
-    "url": "https://www.imlebanon.org/2026/11/30/lebanese-army-005/"
    }
   }
  ]
