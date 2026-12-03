@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-03T14:09:07Z",
+ "updated": "2026-12-03T15:09:27Z",
  "items": [
+  {
+   "id": "20261203-1411-hezbollah-friday-popular-anger",
+   "time": "2026-12-03T14:11:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Hezbollah calls a 'Friday of Popular Anger', with sit-ins outside mosques across Lebanon after noon prayers on 4 December, to protest the explosives case's referral to the Judicial Council.",
+   "ar": "حزب الله يدعو إلى «جمعة الغضب الشعبي» باعتصامات أمام المساجد في مختلف المناطق اللبنانية بعد صلاة الظهر في 4 كانون الأول، احتجاجاً على إحالة ملف المتفجرات إلى المجلس العدلي.",
+   "source": {
+    "name": "Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324202-new-demos-expected-tonight-as-hezbollah-calls-for-friday-of-popular-anger"
+   }
+  },
+  {
+   "id": "20261203-1348-aoun-warns-street-unrest",
+   "time": "2026-12-03T13:48:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "President Joseph Aoun warns that street unrest hurts struggling Lebanese, saying 'the right to differ is sacred' but division is not allowed, per Naharnet.",
+   "ar": "الرئيس جوزاف عون يحذّر من أن الفوضى في الشارع تؤذي اللبنانيين المنهكين، قائلاً إن «حق الاختلاف مقدّس» أما الانقسام فممنوع، بحسب «نهارنت».",
+   "source": {
+    "name": "Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324196-aoun-warns-against-street-unrest-foreign-alignment"
+   }
+  },
+  {
+   "id": "20261203-1250-berri-amal-will-not-quit",
+   "time": "2026-12-03T12:50:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Speaker Nabih Berri tells An-Nahar that Amal's ministers 'will not leave the government' and that he stands with the army, declining to call supporters into the streets.",
+   "ar": "رئيس مجلس النواب نبيه بري يقول لـ«النهار» إن وزراء حركة أمل «لن يخرجوا من الحكومة» وإنه يقف مع الجيش، من دون أن يدعو مناصريه إلى الشارع.",
+   "source": {
+    "name": "An-Nahar via Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324192-berri-rejects-street-escalation-vows-amal-ministers-will-not-quit"
+   }
+  },
   {
    "id": "20261203-1148-yashar-utj-draft-framework",
    "time": "2026-12-03T11:48:00Z",
@@ -1749,42 +1785,6 @@
    "ar": "مؤشر ستاندرد آند بورز 500 يرتفع 0.9% إلى 7,363.99 نقطة الاثنين، لكنه يختم تشرين الثاني بثالث خسارة شهرية متتالية وأسوأ شهر منذ آذار وسط مخاوف بشأن قطاع الذكاء الاصطناعي.",
    "source": {
     "name": "The New York Times"
-   }
-  },
-  {
-   "id": "20261130-2126-knesset-judicial-committee-repeal",
-   "time": "2026-11-30T21:26:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "The Knesset passes in first reading, 60 to 43, a bill repealing the previous government's law that increased political control over the Judicial Selection Committee; two more votes are needed.",
-   "ar": "الكنيست يقرّ بالقراءة الأولى، بـ60 صوتاً مقابل 43، مشروع قانون يلغي قانون الحكومة السابقة الذي وسّع السيطرة السياسية على لجنة تعيين القضاة، ويحتاج إلى قراءتين إضافيتين.",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/knesset-approves-in-1st-reading-repealing-politicization-of-judicial-selection-committee/"
-   }
-  },
-  {
-   "id": "20261130-2037-netanyahu-knesset-protest-call",
-   "time": "2026-11-30T20:37:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Netanyahu calls on supporters to rally outside the Knesset on Tuesday at 7:30 pm against a possible Eisenkot coalition backed by Arab-led parties, saying 'the insanity has to stop'.",
-   "ar": "نتنياهو يدعو أنصاره إلى التظاهر أمام الكنيست الثلاثاء عند السابعة والنصف مساءً ضد ائتلاف محتمل لآيزنكوت مدعوم من أحزاب عربية، قائلاً إن «الجنون يجب أن يتوقف».",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-calls-on-supporters-to-protest-at-knesset-tomorrow-against-coalition-with-arab-parties/"
-   }
-  },
-  {
-   "id": "20261130-2000-us-china-business-advisory",
-   "time": "2026-11-30T20:00:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "The State Department, Homeland Security and USTR issue a joint China Business Advisory warning US firms that 6 new Chinese State Council decrees sharply raise legal and operational risks.",
-   "ar": "الخارجية والأمن الداخلي ومكتب الممثل التجاري الأميركي تصدر تحذيراً مشتركاً للشركات الأميركية من أن 6 مراسيم جديدة لمجلس الدولة الصيني ترفع بشدة المخاطر القانونية والتشغيلية.",
-   "source": {
-    "name": "US State Department",
-    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/united-states-warns-of-heightened-risks-for-american-businesses-operating-in-china/"
    }
   }
  ]
