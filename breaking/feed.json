@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:08:42Z",
+ "updated": "2026-12-03T09:08:35Z",
  "items": [
   {
    "id": "20261203-0741-kallas-ukraine-territory-kyiv",
@@ -10,6 +10,30 @@
    "ar": "مسؤولة السياسة الخارجية في الاتحاد الأوروبي كايا كالاس لا تستبعد تنازل أوكرانيا عن أراضٍ ضمن اتفاق سلام تفاوضي، مؤكدةً أن القرار يعود لكييف وأن روسيا يجب أن تُحاسَب («بلومبرغ»).",
    "source": {
     "name": "Bloomberg"
+   }
+  },
+  {
+   "id": "20261203-0730-byachad-six-mks-break-bennett",
+   "time": "2026-12-03T07:30:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Six of Naftali Bennett's B'Yachad lawmakers break with him and open their own coalition talks with Eisenkot's Yashar party; Bennett responds 'I'm staying'.",
+   "ar": "ستة من نواب حزب «بياحد» ينشقّون عن نفتالي بينيت ويفتحون مفاوضات ائتلافية مستقلة مع حزب «يشار» بزعامة آيزنكوت، وبينيت يردّ: «أنا باقٍ».",
+   "source": {
+    "name": "Israel Hayom",
+    "url": "https://www.israelhayom.com/2026/12/03/bennett-isolated-as-six-mks-defy-him-pursue-coalition-talks"
+   }
+  },
+  {
+   "id": "20261203-0650-kyiv-oasis-mall-strike",
+   "time": "2026-12-03T06:50:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "A Russian strike on the Oasis shopping centre in Kyiv's Obolon district kills at least 4 people and injures 12, Mayor Vitali Klitschko says, on a third straight day of daytime attacks.",
+   "ar": "ضربة روسية على مركز «أواسيس» التجاري في حي أوبولون في كييف تقتل 4 أشخاص على الأقل وتجرح 12، بحسب رئيس البلدية فيتالي كليتشكو، في ثالث يوم توالياً من الهجمات النهارية.",
+   "source": {
+    "name": "The Kyiv Independent",
+    "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
    }
   },
   {
@@ -280,11 +304,11 @@
    "time": "2026-12-02T18:22:00Z",
    "theater": "lebanon",
    "status": "confirmed",
-   "en": "Hezbollah supporters stage motorcycle rallies in Beirut for a second night, block Salim Salam and Bliss roads, and throw stones and firecrackers at security forces at the Grand Serail.",
-   "ar": "مناصرو حزب الله يجوبون بيروت بمسيرات دراجات نارية لليلة الثانية، ويقطعون طريقَي سليم سلام وبلس، ويرشقون القوى الأمنية عند السراي الحكومي بالحجارة والمفرقعات.",
+   "en": "Hezbollah supporters rally in Beirut for a second night and clash with the army at the Grand Serail, throwing stones, fireworks and Molotov cocktails; troops fire tear gas.",
+   "ar": "مناصرو حزب الله يجوبون بيروت لليلة الثانية ويشتبكون مع الجيش عند السراي الحكومي، فيرشقونه بالحجارة والمفرقعات وزجاجات المولوتوف، والجيش يرد بالغاز المسيل للدموع.",
    "source": {
-    "name": "Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324176-hezbollah-stages-scooter-rallies-blocks-roads-anew-in-beirut"
+    "name": "Xinhua via The Star",
+    "url": "https://www.thestar.com.my/news/world/2026/12/03/clashes-continue-as-hezbollah-supporters-protest-over-explosives-case"
    }
   },
   {
@@ -1761,30 +1785,6 @@
    "source": {
     "name": "IMLebanon",
     "url": "https://www.imlebanon.org/2026/11/30/lebanese-army-005/"
-   }
-  },
-  {
-   "id": "20261130-1514-eisenkot-backs-trump-iran-consensus",
-   "time": "2026-11-30T15:14:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Gadi Eisenkot backs Trump's call for broad national consensus before any new strike on Iran, saying current intelligence does not justify an immediate attack.",
-   "ar": "غادي آيزنكوت يؤيّد دعوة ترامب إلى توافق وطني واسع قبل أي ضربة جديدة على إيران، ويقول إن المعطيات الاستخبارية الحالية لا تبرّر هجوماً فورياً.",
-   "source": {
-    "name": "This is Beirut",
-    "url": "https://thisisbeirut.com.lb/news/politics/eisenkot-backs-trumps-call-for-national-consensus-before-striking-iran-criticizes-netanyahu"
-   }
-  },
-  {
-   "id": "20261130-1433-south-lebanon-strikes",
-   "time": "2026-11-30T14:33:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Israeli airstrikes hit Kafr Tebnit and the area between Zawtar al-Sharqiya and Mayfadoun in south Lebanon, and a drone explodes over a Mayfadoun house without injuries, per Egypt's MENA.",
-   "ar": "غارات إسرائيلية تستهدف كفرتبنيت والمنطقة بين زوطر الشرقية وميفدون في جنوب لبنان، ومسيّرة تنفجر فوق منزل في ميفدون من دون إصابات، بحسب وكالة أنباء الشرق الأوسط المصرية.",
-   "source": {
-    "name": "MENA via Youm7",
-    "url": "https://www.youm7.com/story/2026/11/30/%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A8%D9%84%D8%AF%D8%A7%D8%AA-%D8%AC%D9%86%D9%88%D8%A8-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%88%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A9-%D9%81%D9%88%D9%82-%D9%85%D9%86%D8%B2%D9%84/7637989"
    }
   }
  ]
