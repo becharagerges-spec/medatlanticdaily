@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-03T00:08:48Z",
+ "updated": "2026-12-03T03:09:54Z",
  "items": [
+  {
+   "id": "20261203-0145-rubio-purl-interceptors-licensing",
+   "time": "2026-12-03T01:45:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Secretary of State Rubio says Washington is ready to license transfers of air-defence interceptors from European allies' stockpiles to Ukraine through the PURL programme.",
+   "ar": "وزير الخارجية روبيو يقول إن واشنطن مستعدة لمنح التراخيص لنقل صواريخ اعتراض من مخزونات حلفاء أوروبيين إلى أوكرانيا عبر برنامج PURL.",
+   "source": {
+    "name": "US State Department",
+    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-with-andrea-mitchell-of-nbc-news/"
+   }
+  },
+  {
+   "id": "20261203-0024-nvidia-counsel-contradicted-huang",
+   "time": "2026-12-03T00:24:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "US lawmakers say Nvidia's general counsel 'absolutely' contradicted parts of CEO Jensen Huang's testimony to Congress, Bloomberg reports.",
+   "ar": "نواب أميركيون يقولون إن المستشار القانوني العام لشركة «إنفيديا» ناقض «بالتأكيد» أجزاء من شهادة رئيسها التنفيذي جنسن هوانغ أمام الكونغرس، بحسب «بلومبرغ».",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/live-blog/2026-12-02/jensen-huang-at-nvidia-gtc-event-live-updates"
+   }
+  },
+  {
+   "id": "20261203-0019-trump-hegseth-replacement-wapo",
+   "time": "2026-12-03T00:19:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "Trump has asked allies who could replace Defense Secretary Hegseth, including Ratcliffe, DeSantis and Sullivan, per The Washington Post; the White House says Hegseth is doing 'an exceptional job'.",
+   "ar": "ترامب سأل حلفاءه عمّن يمكن أن يخلف وزير الدفاع هيغسيث، ومن بين الأسماء راتكليف وديسانتيس وسوليفان، بحسب «واشنطن بوست»؛ والبيت الأبيض يقول إن هيغسيث «يؤدي عملاً استثنائياً».",
+   "source": {
+    "name": "The Washington Post",
+    "url": "https://www.washingtonpost.com/national-security/2026/12/02/trump-has-asked-allies-about-who-could-replace-hegseth-pentagon/"
+   }
+  },
+  {
+   "id": "20261202-2300-houthi-missile-riyadh-olaya-tower",
+   "time": "2026-12-02T23:00:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi air defences destroy a Houthi cruise missile fired at Riyadh; debris hits an office tower in the central Olaya district and injures 4 people, the coalition and Civil Defense say.",
+   "ar": "الدفاعات الجوية السعودية تدمّر صاروخ كروز أطلقه الحوثيون نحو الرياض، وشظاياه تصيب برجاً مكتبياً في حي العليا وسط المدينة وتجرح 4 أشخاص، بحسب التحالف والدفاع المدني.",
+   "source": {
+    "name": "Saudi Civil Defense via Gulf News",
+    "url": "https://gulfnews.com/world/gulf/saudi/middle-east-conflict-us-iran-tensions-rise-as-intercepted-houthi-missile-debris-injures-four-in-riyadh-1.500769566"
+   }
+  },
   {
    "id": "20261202-2257-hasan-execution-appeals-court",
    "time": "2026-12-02T22:57:00Z",
@@ -1738,53 +1786,6 @@
    "source": {
     "name": "Reuters via Arab News",
     "url": "https://arabnews.com/middle-east/foreign-peacekeepers-expected-to-enter-gaza-as-soon-as-january-sources-say-3014603"
-   }
-  },
-  {
-   "id": "20261130-1102-trump-no-israel-strike-iran",
-   "time": "2026-11-30T11:02:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump tells Axios Israel should not launch new strikes on Iran until it has a stable government with a clear mandate, and says he gave Netanyahu no green light.",
-   "ar": "ترامب يقول لموقع «أكسيوس» إن على إسرائيل ألّا تشنّ ضربات جديدة على إيران قبل أن تتشكّل لديها حكومة مستقرة بتفويض واضح، ويؤكد أنه لم يمنح نتنياهو ضوءاً أخضر.",
-   "source": {
-    "name": "Axios via Reuters",
-    "url": "https://www.arabnews.com/world/trump-says-israel-should-not-attack-iran-before-new-government-forms-axios-reports-3014595"
-   }
-  },
-  {
-   "id": "20261130-1101-drone-near-polish-border",
-   "time": "2026-11-30T11:01:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Russian attacks killed 5 and injured 57 across Ukraine in a day, Ukrainian officials say; one drone struck 7 km from Poland's Dorohusk, and Poland says none entered its airspace.",
-   "ar": "هجمات روسية تقتل 5 أشخاص وتصيب 57 في أنحاء أوكرانيا خلال يوم، بحسب مسؤولين أوكرانيين؛ ومسيّرة سقطت على بعد 7 كلم من بلدة دوروهوسك البولندية، وبولندا تقول إن أياً منها لم يدخل أجواءها.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-57-across-ukraine-over-past-day-as-russian-drone-strikes-7-kilometers-from-polish-border/"
-   }
-  },
-  {
-   "id": "20261130-1055-sanchez-quits-psoe",
-   "time": "2026-11-30T10:55:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "Spanish Prime Minister Pedro Sánchez resigns as leader of the Socialist Party after losing Sunday's election, in which the PP and Vox won enough seats to govern.",
-   "ar": "رئيس الوزراء الإسباني بيدرو سانشيز يستقيل من زعامة الحزب الاشتراكي بعد خسارته انتخابات الأحد التي نال فيها حزب الشعب و«فوكس» مقاعد كافية لتشكيل الحكومة.",
-   "source": {
-    "name": "AP"
-   }
-  },
-  {
-   "id": "20261130-0941-hamas-isf-obligations",
-   "time": "2026-11-30T09:41:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "Hamas spokesman Hazem Qassem says Israel's approval of an International Stabilization Force pilot must not distract from its ceasefire obligations, including aid entry and lifting the Gaza blockade.",
-   "ar": "المتحدث باسم «حماس» حازم قاسم يقول إن موافقة إسرائيل على تجربة قوة الاستقرار الدولية يجب ألّا تصرف الأنظار عن التزاماتها بوقف النار، ومنها إدخال المساعدات ورفع الحصار عن غزة.",
-   "source": {
-    "name": "A News",
-    "url": "https://www.anews.com.tr/world/2026/11/30/hamas-says-international-force-deployment-to-gaza-must-not-overshadow-ceasefire-obligations"
    }
   }
  ]
