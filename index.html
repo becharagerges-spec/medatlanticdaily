@@ -1661,6 +1661,7 @@ l-14-4l0-4l-8-10l0-5l-4-5l0-2l3 2l-2-4l5-1l-9 1l-9-18l2-10l-3-11l2-7l1-21l5 1l-5
 <span class="tk" role="listitem"><b><span class="en">Gold</span>
 <span class="ar" lang="ar">الذهب</span></b><span class="tv">$3,662.40</span><span class="td u">↑ +0.96%</span></span>
 </div>
+<a class="makj-band" href="/judgments/" aria-label="Key Judgments: daily analysis and conclusions"><span class="makj-bi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M5 7l-3 7h6zM19 7l-3 7h6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></span><span class="makj-bt"><b><span class="en">Key Judgments</span><span class="ar" lang="ar">الخلاصات والتقديرات</span></b><small><span class="en">Daily analysis and conclusions. Open now</span><span class="ar" lang="ar">التحليل والاستنتاجات اليومية. افتحها الآن</span></small></span><svg class="makj-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 <section id="brief" class="brief glass" aria-labelledby="brief-h"><input class="go" id="go-brief-1" readonly inputmode="none" tabindex="-1" aria-hidden="true" autocomplete="off"><input class="go" id="go-brief-2" readonly inputmode="none" tabindex="-1" aria-hidden="true" autocomplete="off">
 <div class="eyebrow"><span class="en">Strategic picture · Day 279 of the US–Iran war</span>
 <span class="ar" lang="ar">الصورة الاستراتيجية · اليوم 279 من الحرب الأميركية-الإيرانية</span></div>
@@ -4972,11 +4973,29 @@ html.js .dockwrap.mini .dock .btn.mabk-dock:hover{transform:translateY(-2px)}
 @media (max-width:359px){.dock .btn.mabk-dock,html.js .dockwrap.mini .dock .btn.mabk-dock{min-width:96px;padding-inline:11px 11px}.dock .btn.mabk-dock .mabk-go,html.js .dockwrap.mini .dock .btn.mabk-dock .mabk-go{display:none}}
 @media (max-width:340px){.dock .btn:not(.mabk-dock),.dock .nv>label{width:44px}.dock .bl{display:none}.dock .btn.mabk-dock,html.js .dockwrap.mini .dock .btn.mabk-dock{min-width:86px;height:50px;margin:-3px 2px;padding-inline:8px 8px;gap:5px}html.js .dockwrap.mini .dock .btn.mabk-dock{height:44px}.dock .btn.mabk-dock .mabk-l{font-size:14px}}
 .row1{padding-inline:104px}
-.makj-top{position:absolute;right:48px;top:50%;transform:translateY(-50%);display:inline-flex;align-items:center;justify-content:center;gap:7px;width:40px;height:40px;padding:0;border-radius:999px;background:var(--card);color:var(--ink)!important;border:1px solid var(--hair-2);font:700 13px/1 var(--f-ui);text-decoration:none!important;-webkit-tap-highlight-color:transparent;z-index:2;cursor:pointer;transition:transform .15s ease}
+.makj-top{position:absolute;right:48px;top:50%;transform:translateY(-50%);display:inline-flex;align-items:center;justify-content:center;gap:7px;width:40px;height:40px;padding:0;border-radius:999px;background:#1A5DAB;color:#fff!important;border:0;font:700 13px/1 var(--f-ui);text-decoration:none!important;-webkit-tap-highlight-color:transparent;z-index:2;cursor:pointer;animation:makj-blink 1.6s ease-in-out infinite}
 .makj-top:active{transform:translateY(-50%) scale(.95)}.makj-top:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .makj-ic{width:20px;height:20px;flex:none}.makj-top .makj-t{display:none}
 #l-ar:checked ~ .page .makj-top{font-family:var(--f-ar);font-size:14px}
-@media (min-width:760px){.row1{padding-inline:180px}.makj-top{width:auto;padding:0 14px 0 11px}.makj-top .makj-t{display:inline}}
+@keyframes makj-blink{0%,100%{background-color:#1A5DAB;box-shadow:0 0 0 0 rgba(43,124,233,.75)}50%{background-color:#2B7CE9;box-shadow:0 0 0 7px rgba(43,124,233,0)}}
+@media (min-width:760px){.row1{padding-inline:200px}.makj-top{width:auto;padding:0 15px 0 12px}.makj-top .makj-t{display:inline}}
+/* v1.6: the name and date never run under the two round buttons: on phones the row keeps 52px for AR/EN on the left and 102px for the two round buttons on the right, and the name and date shrink with the screen */
+.row1 .nv-brand{min-width:0;max-width:100%}.row1 .brand{max-width:100%}
+@media (max-width:759px){.row1 .brand-sub{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.3;text-wrap:balance}
+.row1,.row1[class]{padding-left:52px!important;padding-right:102px!important}.row1 .brand-name{font-size:clamp(15px,4.6vw,19px)!important}.row1 .brand-sub{font-size:clamp(10.5px,3vw,12px)!important}}
+/* v1.6: the second Key Judgments place, a wide blue banner under the markets strip */
+.makj-band{display:flex;align-items:center;gap:12px;margin:14px 0 2px;padding:12px 14px;border-radius:16px;background:#1A5DAB;color:#fff!important;text-decoration:none!important;-webkit-tap-highlight-color:transparent;animation:makj-blink2 1.6s ease-in-out infinite;min-width:0}
+.makj-band:hover{filter:brightness(1.08)}.makj-band:active{transform:scale(.985)}.makj-band:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.makj-bi{width:40px;height:40px;flex:none;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.18)}.makj-bi svg{width:22px;height:22px}
+.makj-bt{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.makj-bt b{font:800 18px/1.15 var(--f-display);letter-spacing:-.01em;color:#fff}
+.makj-bt small{font:500 13.5px/1.3 var(--f-ui);color:rgba(255,255,255,.9)}
+#l-ar:checked ~ .page .makj-bt b{font-family:var(--f-ar);letter-spacing:0;font-size:19px;line-height:1.4}
+#l-ar:checked ~ .page .makj-bt small{font-family:var(--f-ar);font-size:14px}
+.makj-go{width:30px;height:30px;padding:7px;flex:none;border-radius:50%;background:rgba(255,255,255,.22);color:#fff}
+#l-ar:checked ~ .page .makj-go{transform:scaleX(-1)}
+@keyframes makj-blink2{0%,100%{background-color:#1A5DAB;box-shadow:0 0 0 0 rgba(43,124,233,.7)}50%{background-color:#2B7CE9;box-shadow:0 0 0 8px rgba(43,124,233,0)}}
+@media (prefers-reduced-motion: reduce){.makj-top,.makj-band{animation-duration:3s}}
 @media (max-width:400px){.row1{padding-inline:96px}.brand-name{font-size:18px}.brand-sub{font-size:11.5px}}
 @media (max-width:360px){.row1{padding-inline:92px}.brand-name{font-size:16.5px}}
 .mapsvg .mageo .sea{fill:var(--sea)}.mapsvg .mageo .land{fill:var(--land);stroke:var(--map-edge);stroke-width:.7;stroke-linejoin:round}.mapsvg .mageo .focus{fill:var(--focus);stroke:var(--map-edge);stroke-width:.8;stroke-linejoin:round}
