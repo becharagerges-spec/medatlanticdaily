@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-03T12:09:09Z",
+ "updated": "2026-12-03T13:10:07Z",
  "items": [
+  {
+   "id": "20261203-1142-isf-500-troops-rafah",
+   "time": "2026-12-03T11:42:00Z",
+   "theater": "mideast",
+   "status": "confirmed",
+   "en": "The commander of the International Stabilization Force for Gaza, US Maj. Gen. Jasper Jeffers, says it aims to deploy up to 500 armed troops in Rafah within 60 days.",
+   "ar": "قائد قوة الاستقرار الدولية في غزة، اللواء الأميركي جاسبر جيفرز، يقول إن القوة تسعى إلى نشر ما يصل إلى 500 جندي مسلّح في رفح خلال 60 يوماً.",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/gaza-force-chief-says-500-troops-to-deploy-to-rafah-will-eventually-facilitate-demilitarization"
+   }
+  },
+  {
+   "id": "20261203-1102-eu-meta-scam-ads-dsa",
+   "time": "2026-12-03T11:02:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "The European Commission preliminarily finds Meta in breach of the Digital Services Act for failing to curb scam ads on Facebook and Instagram, risking a fine of up to 6% of global turnover.",
+   "ar": "المفوضية الأوروبية تخلص مبدئياً إلى أن «ميتا» خالفت قانون الخدمات الرقمية لتقاعسها عن الحدّ من الإعلانات الاحتيالية على فيسبوك وإنستغرام، ما يعرّضها لغرامة تصل إلى 6% من إيراداتها العالمية.",
+   "source": {
+    "name": "EUobserver",
+    "url": "https://euobserver.com/253372/eu-commission-says-meta-failed-to-learn-from-years-of-scam-ads-on-instagram-and-facebook/"
+   }
+  },
   {
    "id": "20261203-1051-iran-army-drone-downed",
    "time": "2026-12-03T10:51:00Z",
@@ -388,11 +412,11 @@
    "time": "2026-12-02T18:32:00Z",
    "theater": "ukraine",
    "status": "confirmed",
-   "en": "Ukraine's Interior Minister Ivan Vyhivsky says Russian attacks on Wednesday killed 24 people, 10 of them in Kyiv, and injured more than 90 across 13 regions.",
-   "ar": "وزير الداخلية الأوكراني إيفان فيهيفسكي يقول إن الهجمات الروسية يوم الأربعاء قتلت 24 شخصاً، بينهم 10 في كييف، وأصابت أكثر من 90 في 13 منطقة.",
+   "en": "Russian attacks over the past day killed 33 people and injured 124 across Ukraine, including 10 dead in Kyiv, local authorities say, up from an earlier toll of 24.",
+   "ar": "الهجمات الروسية خلال اليوم الماضي قتلت 33 شخصاً وأصابت 124 في أنحاء أوكرانيا، بينهم 10 قتلى في كييف، بحسب السلطات المحلية، بعد حصيلة سابقة بلغت 24 قتيلاً.",
    "source": {
-    "name": "Interfax-Ukraine",
-    "url": "https://en.interfax.com.ua/news/general/1246249.html"
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/russian-attacks-kill-33-injure-124-across-ukraine-over-past-day-after-massive-daytime-attack-hits-kyiv/"
    }
   },
   {
@@ -1761,30 +1785,6 @@
    "source": {
     "name": "Channel 12 via Iran International",
     "url": "https://www.iranintl.com/en/liveblog/202611214578"
-   }
-  },
-  {
-   "id": "20261130-1826-us-spr-lowest-1982",
-   "time": "2026-11-30T18:26:00Z",
-   "theater": "markets",
-   "status": "reported",
-   "en": "US Strategic Petroleum Reserve stocks fall to 270.5 million barrels, the lowest since August 1982, per Energy Department data cited by Iran International.",
-   "ar": "مخزون الاحتياطي النفطي الاستراتيجي الأميركي يتراجع إلى 270.5 مليون برميل، وهو الأدنى منذ آب 1982، وفق بيانات وزارة الطاقة التي نقلتها «إيران إنترناشونال».",
-   "source": {
-    "name": "Iran International",
-    "url": "https://www.iranintl.com/en/liveblog/202611214578"
-   }
-  },
-  {
-   "id": "20261130-1823-netanyahu-rebuffs-mladenov",
-   "time": "2026-11-30T18:23:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Netanyahu rejects Board of Peace envoy Mladenov's call to halt strikes on Hamas operatives, saying Israel acts only for its security and Hamas must fully demilitarize immediately.",
-   "ar": "نتنياهو يرفض دعوة مبعوث مجلس السلام ملادينوف إلى وقف استهداف عناصر «حماس»، قائلاً إن إسرائيل تتحرك لأمنها فقط وإن على «حماس» نزع سلاحها بالكامل فوراً.",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-pushes-back-on-mladenovs-call-for-israel-to-stop-assassinating-hamas-operatives/"
    }
   }
  ]
