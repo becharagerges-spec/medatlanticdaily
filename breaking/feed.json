@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-03T18:10:41Z",
+ "updated": "2026-12-03T19:09:12Z",
  "items": [
+  {
+   "id": "20261203-1834-byachad-rebels-back-eisenkot",
+   "time": "2026-12-03T18:34:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "The 6 B'Yachad lawmakers who broke with Naftali Bennett tell Gadi Eisenkot they will back any government he forms, per Channel 12.",
+   "ar": "النواب الستة في «بياحد» الذين انشقّوا عن نفتالي بينيت يبلغون غادي آيزنكوت أنهم سيدعمون أي حكومة يشكّلها، بحسب «القناة 12».",
+   "source": {
+    "name": "Channel 12 via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/after-split-from-bennett-byachad-rebels-said-to-pledge-support-for-any-eisenkot-led-government/"
+   }
+  },
+  {
+   "id": "20261203-1725-centcom-blockade-163-vessels",
+   "time": "2026-12-03T17:25:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "US Central Command says its naval blockade of Iran has now redirected 163 vessels, up from nearly 150 on 11 November.",
+   "ar": "القيادة المركزية الأميركية تعلن أن حصارها البحري على إيران حوّل مسار 163 سفينة حتى الآن، بعدما كان العدد نحو 150 في 11 تشرين الثاني.",
+   "source": {
+    "name": "CENTCOM via CBS News",
+    "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+   }
+  },
   {
    "id": "20261203-1715-france-charges-bassam-hassan",
    "time": "2026-12-03T17:15:00Z",
@@ -11,6 +35,18 @@
    "source": {
     "name": "AFP via The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/france-indicts-former-syrian-general-over-2013-chemical-weapons-attacks/"
+   }
+  },
+  {
+   "id": "20261203-1602-army-arrests-7-serail",
+   "time": "2026-12-03T16:02:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Lebanon's army arrests 7 people, 4 Lebanese, 2 Syrians and 1 Sudanese, for throwing stones and firecrackers at troops near the Grand Serail during Wednesday's Hezbollah protests.",
+   "ar": "الجيش اللبناني يوقف 7 أشخاص، 4 لبنانيين وسوريَّين وسودانياً، بتهمة رمي الحجارة والمفرقعات على العسكريين قرب السراي الكبير خلال احتجاجات مناصري حزب الله مساء الأربعاء.",
+   "source": {
+    "name": "Lebanese Army via Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324208-army-arrests-7-over-grand-serail-attack-including-sudanese-and-2-syrians"
    }
   },
   {
@@ -1751,42 +1787,6 @@
    "ar": "التحالف بقيادة السعودية يعلن اعتراض صاروخَي كروز حوثيين استهدفا منطقة الرياض و6 مسيّرات فوق المنطقة الشرقية، ويتوعّد بردّ حازم.",
    "source": {
     "name": "Reuters via The Jerusalem Post"
-   }
-  },
-  {
-   "id": "20261201-0345-zelensky-new-strikes-warning",
-   "time": "2026-12-01T03:45:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelensky says Ukraine has 'clear intelligence' that Russia is preparing new large-scale strikes on Ukrainian cities, and urges allies to send more Patriot missiles after talks with NATO commander Grynkewich.",
-   "ar": "زيلينسكي يقول إن لدى أوكرانيا «معلومات استخباراتية واضحة» بأن روسيا تحضّر لضربات واسعة جديدة على المدن الأوكرانية، ويحثّ الحلفاء على إرسال مزيد من صواريخ باتريوت بعد محادثات مع قائد الناتو غرينكيفيتش.",
-   "source": {
-    "name": "The Kyiv Independent",
-    "url": "https://kyivindependent.com/zelensky-warns-russia-preparing-new-large-scale-strikes-against-ukraine/"
-   }
-  },
-  {
-   "id": "20261201-0050-knesset-ag-repeal-first-reading",
-   "time": "2026-12-01T00:50:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "The Knesset passes in first reading, 53 to 35, a bill repealing the July law that let ministers disregard the attorney general's opinions and gave the coalition control over the post.",
-   "ar": "الكنيست يقرّ بالقراءة الأولى، بأغلبية 53 مقابل 35، مشروع قانون يلغي قانون تموز الذي سمح للوزراء بتجاهل آراء المستشارة القضائية ومنح الائتلاف السيطرة على المنصب.",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/knesset-advances-bill-repealing-legislation-that-weakened-the-attorney-general"
-   }
-  },
-  {
-   "id": "20261130-2331-trump-board-of-peace-meeting",
-   "time": "2026-11-30T23:31:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump meets Board of Peace envoys Witkoff, Kushner, Blair and Mladenov at the White House, which says the board has made 'great strides' and backs disarming Hamas.",
-   "ar": "ترامب يلتقي في البيت الأبيض مبعوثي «مجلس السلام» ويتكوف وكوشنر وبلير وملادينوف، والبيت الأبيض يقول إن المجلس حقق «خطوات كبيرة» ويؤيد نزع سلاح حماس.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/board-of-peace-reps-meet-trump-at-white-house-which-praises-bodys-great-strides/"
    }
   }
  ]
