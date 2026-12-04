@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-04T09:08:09Z",
+ "updated": "2026-12-04T10:08:07Z",
  "items": [
+  {
+   "id": "20261204-0901-ukraine-energy-attack-six-regions",
+   "time": "2026-12-04T09:01:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukrainian Prime Minister Serhii Koretskyi says a massive overnight Russian attack hit energy facilities in 6 regions, including Kyiv, Kharkiv and Dnipropetrovsk, injuring 6 people.",
+   "ar": "رئيس الوزراء الأوكراني سيرهي كوريتسكي يقول إن هجوماً روسياً واسعاً ليلاً أصاب منشآت الطاقة في 6 مناطق، بينها كييف وخاركيف ودنيبروبيتروفسك، وأوقع 6 جرحى.",
+   "source": {
+    "name": "Censor.net",
+    "url": "https://censor.net/en/news/4037032/russia-has-attacked-energy-sector-and-civilian-infrastructure-in-six-regions-of-ukraine-koretskyi"
+   }
+  },
+  {
+   "id": "20261204-0858-sarov-nuclear-institute-5-dead",
+   "time": "2026-12-04T08:58:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "A 'serious' incident at Russia's nuclear weapons research institute in Sarov kills 5 people during scheduled work on 3 December; authorities tell Reuters there is no threat to the population.",
+   "ar": "حادث «خطير» في معهد الأبحاث النووية الروسي في ساروف يقتل 5 أشخاص خلال أعمال مقرّرة في 3 كانون الأول، والسلطات تقول لرويترز إنه لا خطر على السكان.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/breaking-5-dead-after-serious-incident-at-russian-nuclear-research-facility/"
+   }
+  },
+  {
+   "id": "20261204-0856-irgc-three-tankers-mines",
+   "time": "2026-12-04T08:56:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards navy says 3 oil tankers exploded and caught fire after hitting mines in the Strait of Hormuz since last night, and 2 others turned back, per IRIB.",
+   "ar": "بحرية الحرس الثوري الإيراني تقول إن 3 ناقلات نفط انفجرت واشتعلت فيها النيران بعد اصطدامها بألغام في مضيق هرمز منذ ليل أمس، وإن ناقلتين أخريين عادتا أدراجهما، بحسب التلفزيون الإيراني.",
+   "source": {
+    "name": "IRIB via Newsquawk",
+    "url": "https://www.newsquawk.com/headlines/irgc-navy-says-three-oil-tankers-have-exploded-and-caught-fire-after-hitting-naval-mines-in-the-strait-of-hormuz-since-last-night-while-two-others-turned-back-to-the-gulf-irib-reports"
+   }
+  },
+  {
+   "id": "20261204-0835-rezaei-hormuz-closed-conditions",
+   "time": "2026-12-04T08:35:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iranian official Mohsen Rezaei says Trump 'lacks the courage to admit defeat' and that Hormuz stays closed until Iran's 7 conditions are met, per Gulf News and Al Jazeera.",
+   "ar": "المسؤول الإيراني محسن رضائي يقول إن ترامب «يفتقر إلى الشجاعة للاعتراف بالهزيمة» وإن مضيق هرمز سيبقى مغلقاً حتى تلبية شروط إيران السبعة، بحسب «غلف نيوز» و«الجزيرة».",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828"
+   }
+  },
   {
    "id": "20261204-0825-kafr-qasim-terror-indictment",
    "time": "2026-12-04T08:25:00Z",
@@ -59,6 +107,18 @@
    "source": {
     "name": "Kaohoon International",
     "url": "https://www.kaohooninternational.com/markets/596094"
+   }
+  },
+  {
+   "id": "20261204-0607-trump-israel-iran-strikes-sense",
+   "time": "2026-12-04T06:07:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump tells NewsNation that renewed Israeli strikes on Iran once Israel forms a new government 'would certainly make sense', calling Netanyahu and Eisenkot 'both good men'.",
+   "ar": "ترامب يقول لشبكة «نيوز نيشن» إن استئناف الضربات الإسرائيلية على إيران بعد تشكيل حكومة إسرائيلية جديدة «سيكون منطقياً بالتأكيد»، واصفاً نتنياهو وآيزنكوت بأنهما «رجلان جيدان».",
+   "source": {
+    "name": "NewsNation",
+    "url": "https://www.newsnationnow.com/politics/trump-israel-strikes-iran-make-sense/"
    }
   },
   {
@@ -1729,66 +1789,6 @@
    "source": {
     "name": "Reuters via The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/trump-says-turkey-has-agreed-to-get-rid-of-russian-missile-defense-systems-paving-way-for-f-35/"
-   }
-  },
-  {
-   "id": "20261201-1701-trump-end-iran-war",
-   "time": "2026-12-01T17:01:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump says the US is 'not looking for an agreement in any way, shape or form' with Iran, and that any US strike would target the suspected Pickaxe Mountain nuclear site.",
-   "ar": "ترامب يقول إن الولايات المتحدة «لا تسعى إلى اتفاق بأي شكل من الأشكال» مع إيران، وإن أي ضربة أميركية ستستهدف موقع «جبل بيكاكس» النووي المشتبه به.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
-   }
-  },
-  {
-   "id": "20261201-1634-hezbollah-supporters-block-beirut-roads",
-   "time": "2026-12-01T16:34:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Hezbollah supporters block main roads in Beirut and its southern suburbs with burning tyres and bins on Tuesday evening; most roads reopen later as protests ebb, per Beirut 24.",
-   "ar": "مناصرو حزب الله يقطعون طرقاً رئيسية في بيروت والضاحية الجنوبية بالإطارات والمستوعبات المشتعلة مساء الثلاثاء، ثم يُعاد فتح معظمها مع تراجع التحركات، بحسب «بيروت 24».",
-   "source": {
-    "name": "Arab News",
-    "url": "https://www.arabnews.com/middle-east/hezbollahs-mobilization-fails-to-stop-government-sending-explosives-case-to-judicial-council-3014769"
-   }
-  },
-  {
-   "id": "20261201-1626-cabinet-refers-explosives-judicial-council",
-   "time": "2026-12-01T16:26:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Lebanon's cabinet refers the Dahr al-Baidar case of 13 people accused of smuggling explosives for Hezbollah to the Judicial Council, as Hezbollah's 2 ministers walk out.",
-   "ar": "مجلس الوزراء اللبناني يحيل ملف ضهر البيدر المتعلق بـ13 متهماً بتهريب متفجرات لحزب الله إلى المجلس العدلي، فيما ينسحب وزيرا الحزب من الجلسة.",
-   "source": {
-    "name": "Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324133-cabinet-refers-dahr-al-baidar-case-to-judicial-council-as-hezbollah-ministers-walk-out"
-   }
-  },
-  {
-   "id": "20261201-1623-trump-eisenkot-same-wavelength",
-   "time": "2026-12-01T16:23:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump tells reporters at the White House he and Gadi Eisenkot are 'on the same wavelength' on Iran after their first call, adding 'you cannot let Iran have a nuclear weapon.'",
-   "ar": "ترامب يقول للصحافيين في البيت الأبيض إنه وغادي آيزنكوت «على الموجة نفسها» بشأن إيران بعد أول اتصال بينهما، مضيفاً: «لا يمكن السماح لإيران بامتلاك سلاح نووي».",
-   "source": {
-    "name": "AP",
-    "url": "https://www.yahoo.com/news/politics/articles/trump-says-israeli-opposition-leader-164510940.html"
-   }
-  },
-  {
-   "id": "20261201-1602-brent-jumps-hormuz-mines",
-   "time": "2026-12-01T16:02:00Z",
-   "theater": "markets",
-   "status": "reported",
-   "en": "Brent crude jumps 4.7% to $94.67 a barrel and WTI 4.9% to $86.45 after Iran's Guards say 3 tankers hit mines in the Strait of Hormuz, per The National.",
-   "ar": "خام برنت يقفز 4.7% إلى 94.67 دولاراً للبرميل وخام غرب تكساس 4.9% إلى 86.45 دولاراً بعد إعلان الحرس الثوري اصطدام 3 ناقلات بألغام في مضيق هرمز، بحسب «ذا ناشونال».",
-   "source": {
-    "name": "The National",
-    "url": "https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/"
    }
   }
  ]
