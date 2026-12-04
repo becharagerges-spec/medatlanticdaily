@@ -132,7 +132,7 @@ body.ar .vgo{font-family:var(--f-ar);font-size:14px}
 <script>
 (function(){
 var L="en";try{L=localStorage.getItem("ma_bk_lang")||"en";}catch(e){}
-var F="all";try{F=localStorage.getItem("ma_kj_th")||"all";}catch(e){}
+var F="all";try{localStorage.removeItem("ma_kj_th");}catch(e){}
 var TH={lebanon:["Lebanon","لبنان"],usa:["United States","الولايات المتحدة"],israel:["Israel","إسرائيل"],saudi:["Saudi Arabia","السعودية"],iraq:["Iraq","العراق"],iran:["Iran","إيران"],mideast:["Middle East","الشرق الأوسط"],gulf:["The Gulf","الخليج"],europe:["Europe","أوروبا"],russia:["Russia","روسيا"],ukraine:["Ukraine","أوكرانيا"],africa:["Africa","أفريقيا"],china:["China","الصين"],markets:["Markets","الأسواق"],world:["World","العالم"]};
 var CF={high:["High confidence","ثقة عالية"],moderate:["Moderate confidence","ثقة متوسطة"],low:["Low confidence","ثقة منخفضة"]};
 var HU={lebanon:145,usa:222,israel:198,saudi:165,iraq:28,iran:0,mideast:42,gulf:185,europe:255,russia:285,ukraine:52,africa:15,china:340,markets:110,world:210};
@@ -183,7 +183,7 @@ x.onload=function(){if(x.status==200){try{data=JSON.parse(x.responseText);}catch
 x.onerror=function(){if(!data)document.getElementById("meta").textContent=L=="ar"?"تعذّر التحميل، أعد المحاولة لاحقاً.":"Could not load the page; try again shortly.";};x.send();}
 document.getElementById("lang").onclick=function(){L=L=="ar"?"en":"ar";try{localStorage.setItem("ma_bk_lang",L);}catch(e){}render();};
 document.getElementById("fbar").onclick=function(ev){var b=ev.target;while(b&&b!=this&&!(b.getAttribute&&b.getAttribute("data-th")))b=b.parentNode;if(!b||b==this)return;
-F=b.getAttribute("data-th");try{localStorage.setItem("ma_kj_th",F);}catch(e){}render();window.scrollTo(0,0);};
+F=b.getAttribute("data-th");render();window.scrollTo(0,0);};
 statics();load();setInterval(load,600000);
 })();
 </script>
