@@ -182,7 +182,7 @@ h+='<div class="kh">'+esc(tx(x.title))+'</div><p class="ka">'+esc(tx(x.summary))
 if(tx(x.why))h+='<div class="kw"><b>'+(L=="ar"?"لماذا يهمّ:":"Why it matters:")+"</b>"+esc(tx(x.why))+"</div>";
 var m=x.moments||[];if(m.length&&u){h+='<div class="mom"><span class="sl">'+(L=="ar"?"أبرز اللحظات — اضغط للمشاهدة من اللحظة نفسها:":"Key moments — tap to watch from that moment:")+"</span><ul>";
 for(var i=0;i<m.length;i++){var t=secs(m[i].at);h+='<li><a href="'+esc(at(u,t))+'" target="_blank" rel="noopener"><span class="vts"><svg width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>'+stamp(t)+'</span><span class="mtx">'+esc(tx(m[i]))+'</span><span class="mgo" aria-hidden="true">›</span></a></li>';}h+="</ul></div>";}
-if(u)h+='<a class="dgo" href="'+esc(u)+'" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>'+(L=="ar"?"شاهِد الفيلم الوثائقي":"Watch the documentary")+"</a>";
+if(u)h+='<a class="dgo" href="'+esc(u)+'" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>'+(L=="ar"?"شاهِد الوثائقي كاملاً":"Watch full documentary")+"</a>";
 return h;}
 function render(){statics();var list=document.getElementById("list"),meta=document.getElementById("meta"),fb=document.getElementById("fbar");
 if(!data||!data.items)return;
