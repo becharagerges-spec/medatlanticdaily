@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>MedAtlantic Daily · Key Judgments</title>
-<meta name="description" content="Key Judgments from the MedAtlantic Desk: daily analysis and conclusions drawn from what leading broadcasters, newspapers and think tanks said on camera.">
+<title>MedAtlantic Daily · On Air</title>
+<meta name="description" content="On Air from the MedAtlantic Desk: what leaders, officials and experts said on camera, and what it means.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MedAtlantic Daily">
-<meta property="og:title" content="MedAtlantic Daily · Key Judgments">
-<meta property="og:description" content="Daily analysis and conclusions from the MedAtlantic Desk, drawn from leading broadcasters and think tanks.">
+<meta property="og:title" content="MedAtlantic Daily · On Air">
+<meta property="og:description" content="What leaders and experts said on camera, and what it means: the MedAtlantic Desk's reading, three times a day.">
 <meta property="og:url" content="https://www.medatlanticdaily.com/judgments/">
 <meta name="twitter:card" content="summary">
 <style>
@@ -92,15 +92,38 @@ body.ar .thn{font-family:var(--f-ar);font-size:16px}
 .thn i{width:10px;height:10px;border-radius:50%;background:currentColor;flex:none}
 .fc .d{width:8px;height:8px;border-radius:50%;background:hsl(var(--th,210) var(--ths) var(--thl));flex:none}
 .fc.on .d{background:currentColor}
+
+/* On Air video cards: a broadcast strip per source video, the quoted line set as a caption with its timestamp,
+and a button that opens the video at that exact second */
+.vids{margin-top:12px;display:grid;gap:8px}
+.vcard{border-radius:12px;background:var(--card-2);border:1px solid var(--hair);padding:10px 12px;display:grid;gap:6px;min-width:0}
+.vhead{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font:600 12.5px/1.2 var(--f-ui);color:var(--ink-3)}
+body.ar .vhead{font-family:var(--f-ar);font-size:13px}
+.vplay{width:24px;height:24px;border-radius:6px;display:grid;place-items:center;background:#C2413A;color:#fff;flex:none}
+.vch{color:var(--ink);font-weight:700}
+.vti{font:600 14.5px/1.4 var(--f-ui);color:var(--ink-2)}
+body.ar .vti{font-family:var(--f-ar);font-size:15px;line-height:1.7}
+.vcap{display:block;padding:8px 10px;border-radius:8px;background:rgba(0,0,0,.78);color:#fff;font:500 14.5px/1.5 var(--f-ui)}
+body.ar .vcap{font-family:var(--f-ar);font-size:15.5px;line-height:1.8}
+.vcap q{quotes:"\201C" "\201D"}
+body.ar .vcap q{quotes:"\00AB" "\00BB"}
+.vdt{direction:ltr;unicode-bidi:isolate}
+.vcap .vts{display:inline-block;margin-inline-end:8px;padding:1px 6px;border-radius:4px;background:#C2413A;color:#fff;font:700 11.5px/1.4 var(--f-ui);font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}
+.vcap .vwho{display:block;margin-top:4px;font-size:12.5px;color:rgba(255,255,255,.78)}
+.vgo{justify-self:start;display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 13px;border-radius:999px;background:#1A5DAB;color:#fff!important;text-decoration:none!important;font:700 13.5px/1 var(--f-ui);-webkit-tap-highlight-color:transparent}
+body.ar .vgo{font-family:var(--f-ar);font-size:14px}
+.vgo:active{transform:scale(.96)}.vgo:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.vgo .vts2{font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate;opacity:.9}
+@media (prefers-color-scheme:dark){.vcap{background:rgba(0,0,0,.55)}}
 </style>
 </head>
 <body>
 <header><div class="top">
-<a class="brand" href="/"><b>MedAtlantic Daily</b><span data-en="Key Judgments" data-ar="الخلاصات والتقديرات">Key Judgments</span></a>
+<a class="brand" href="/"><b>MedAtlantic Daily</b><span data-en="On Air" data-ar="على الهواء">On Air</span></a>
 <button class="lang" id="lang" type="button">عربي</button>
 </div><div class="fbar" id="fbar" role="group" aria-label="Filter by theater"></div></header>
 <div class="wrap">
-<p class="intro" data-en="Daily analysis and conclusions from the MedAtlantic Desk, drawn from what leading broadcasters, newspapers and think tanks said on camera. Each judgment names the videos it rests on; what a speaker said is attributed to that speaker, and our conclusion is marked as ours." data-ar="تحليل يومي وخلاصات من مكتب ميدأتلانتيك، مستخلصة مما قالته كبرى المحطات والصحف ومراكز الأبحاث أمام الكاميرا. يذكر كل تقدير المقاطع التي يستند إليها؛ ويُنسب كلام كل متحدث إليه، وتُعرض خلاصتنا على أنها خلاصتنا.">Daily analysis and conclusions from the MedAtlantic Desk, drawn from what leading broadcasters, newspapers and think tanks said on camera. Each judgment names the videos it rests on; what a speaker said is attributed to that speaker, and our conclusion is marked as ours.</p>
+<p class="intro" data-en="What leaders, officials and experts said on camera, and what it means. Each item quotes the speaker, gives the MedAtlantic Desk's reading, and takes you to the exact moment in the video." data-ar="ما قاله القادة والمسؤولون والخبراء أمام الكاميرا، وماذا يعني. يقتبس كل بند كلام المتحدّث، ويقدّم قراءة مكتب ميدأتلانتيك، وينقلك إلى اللحظة نفسها في المقطع.">What leaders, officials and experts said on camera, and what it means. Each item quotes the speaker, gives the MedAtlantic Desk's reading, and takes you to the exact moment in the video.</p>
 <div class="meta" id="meta" data-en="Loading…" data-ar="جارٍ التحميل…">Loading…</div>
 <noscript><p class="empty">This page needs JavaScript to show the latest judgments. The full report is on the main page.</p></noscript>
 <div id="list"></div>
@@ -126,16 +149,21 @@ function statics(){document.body.className=L=="ar"?"ar":"";document.documentElem
 var n=document.querySelectorAll("[data-en]");for(var i=0;i<n.length;i++)n[i].textContent=n[i].getAttribute("data-"+L);
 document.getElementById("fbar").setAttribute("aria-label",L=="ar"?"تصفية حسب الساحة":"Filter by theater");}
 function chip(k,name,n){return '<button type="button" class="fc'+(F==k?" on":"")+'" data-th="'+esc(k)+'" aria-pressed="'+(F==k?"true":"false")+'"'+(HU[k]!=null?' style="--th:'+HU[k]+'"':"")+">"+(HU[k]!=null?'<b class="d" aria-hidden="true"></b>':"")+esc(name)+"<i>"+n+"</i></button>";}
-function basis(b){if(!b||!b.length)return"";var h='<div class="kb"><span class="sl">'+(L=="ar"?"يستند إلى:":"Based on:")+"</span><ul>";
-for(var i=0;i<b.length;i++){var x=b[i],t=esc(x.channel||"")+" — "+esc(tx(x.title))+(x.date?" ("+esc(x.date)+")":"");
-var who=x.speaker?esc(tx(x.speaker))+": ":"",q=tx(x.quote)?" <q>"+esc(tx(x.quote))+"</q>":"";
-h+="<li>"+(safe(x.url)?'<a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+t+"</a>":t)+(who||q?"<br>"+who+q:"")+"</li>";}
-return h+"</ul></div>";}
+function secs(a){if(a==null||a==="")return 0;if(typeof a=="number")return Math.max(0,Math.floor(a));var p=String(a).split(":").map(Number);if(p.some(isNaN))return 0;var t=0;for(var i=0;i<p.length;i++)t=t*60+p[i];return t;}
+function stamp(t){var h=Math.floor(t/3600),m=Math.floor(t%3600/60),x=t%60;return(h?h+":"+("0"+m).slice(-2):m)+":"+("0"+x).slice(-2);}
+function at(u,t){if(!t)return u;return u+(u.indexOf("?")>=0?"&":"?")+"t="+t+"s";}
+function basis(b){if(!b||!b.length)return"";var h='<div class="vids">';
+for(var i=0;i<b.length;i++){var x=b[i],t=secs(x.at),ok=safe(x.url),who=tx(x.speaker),q=tx(x.quote);
+h+='<div class="vcard"><div class="vhead"><span class="vplay" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span><span class="vch">'+esc(x.channel||"")+'</span>'+(x.date?'<span class="vdt">'+esc(x.date)+"</span>":"")+(x.length?'<span class="vdt">'+esc(x.length)+"</span>":"")+"</div>"
++'<div class="vti">'+esc(tx(x.title))+"</div>"
++(q?'<div class="vcap">'+(t?'<span class="vts">'+stamp(t)+"</span>":"")+"<q>"+esc(q)+"</q>"+(who?'<span class="vwho">'+esc(who)+"</span>":"")+"</div>":(who?'<div class="vcap"><span class="vwho">'+esc(who)+"</span></div>":""))
++(ok?'<a class="vgo" href="'+esc(at(x.url,t))+'" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>'+(t?(L=="ar"?"شاهِد اللحظة ":"Watch the moment ")+'<span class="vts2">'+stamp(t)+"</span>":(L=="ar"?"شاهِد المقطع":"Watch the video"))+"</a>":"")+"</div>";}
+return h+"</div>";}
 function render(){statics();var list=document.getElementById("list"),meta=document.getElementById("meta"),fb=document.getElementById("fbar");
 if(!data||!data.items)return;
 var it=data.items.slice().sort(function(a,b){return a.time<b.time?1:-1;});
 meta.hidden=true;meta.textContent="";
-if(!it.length){fb.innerHTML="";list.innerHTML='<p class="empty">'+(L=="ar"?"تُنشر الخلاصات الأولى بعد جولة الرصد المقبلة.":"The first judgments publish after the next monitoring round.")+"</p>";return;}
+if(!it.length){fb.innerHTML="";list.innerHTML='<p class="empty">'+(L=="ar"?"تُنشر البنود التالية بعد جولة الرصد المقبلة.":"The next items publish after the next monitoring round.")+"</p>";return;}
 var cnt={},tot=0,ord=[],i,k0;
 for(i=0;i<it.length;i++){if(!riy(it[i].time))continue;tot++;k0=it[i].theater;if(k0)cnt[k0]=(cnt[k0]||0)+1;}
 for(k0 in TH)if(cnt[k0])ord.push(k0);
@@ -151,8 +179,8 @@ h+='<li class="kj" style="--th:'+(HU[x.theater]==null?210:HU[x.theater])+'"><div
 +(tx(x.watch)?'<div class="kw"><b>'+(L=="ar"?"ما يجب رصده:":"What to watch:")+"</b>"+esc(tx(x.watch))+"</div>":"")+basis(x.basis)+"</li>";}
 if(cur)h+="</ol>";list.innerHTML=h;}
 function load(){var x=new XMLHttpRequest();x.open("GET","feed.json?v="+Date.now(),true);
-x.onload=function(){if(x.status==200){try{data=JSON.parse(x.responseText);}catch(e){}}render();if(!data)document.getElementById("meta").textContent=L=="ar"?"تعذّر التحميل، أعد المحاولة لاحقاً.":"Could not load the judgments; try again shortly.";};
-x.onerror=function(){if(!data)document.getElementById("meta").textContent=L=="ar"?"تعذّر التحميل، أعد المحاولة لاحقاً.":"Could not load the judgments; try again shortly.";};x.send();}
+x.onload=function(){if(x.status==200){try{data=JSON.parse(x.responseText);}catch(e){}}render();if(!data)document.getElementById("meta").textContent=L=="ar"?"تعذّر التحميل، أعد المحاولة لاحقاً.":"Could not load the page; try again shortly.";};
+x.onerror=function(){if(!data)document.getElementById("meta").textContent=L=="ar"?"تعذّر التحميل، أعد المحاولة لاحقاً.":"Could not load the page; try again shortly.";};x.send();}
 document.getElementById("lang").onclick=function(){L=L=="ar"?"en":"ar";try{localStorage.setItem("ma_bk_lang",L);}catch(e){}render();};
 document.getElementById("fbar").onclick=function(ev){var b=ev.target;while(b&&b!=this&&!(b.getAttribute&&b.getAttribute("data-th")))b=b.parentNode;if(!b||b==this)return;
 F=b.getAttribute("data-th");try{localStorage.setItem("ma_kj_th",F);}catch(e){}render();window.scrollTo(0,0);};
