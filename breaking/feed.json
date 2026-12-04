@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-04T11:08:31Z",
+ "updated": "2026-12-04T12:08:43Z",
  "items": [
+  {
+   "id": "20261204-1125-lebanon-safa-cut-hand",
+   "time": "2026-12-04T11:25:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "As Hezbollah's 'Friday of Anger' sit-ins begin after noon prayers, senior official Wafiq Safa says 'the hand that reaches out' to its members 'we will cut off', per Euronews Arabic.",
+   "ar": "مع انطلاق اعتصامات «جمعة الغضب» بعد صلاة الظهر، المسؤول في حزب الله وفيق صفا يقول إن «اليد التي ستمتد» على عناصر الحزب «سنقطعها»، بحسب «يورونيوز عربية».",
+   "source": {
+    "name": "Euronews Arabic",
+    "url": "https://arabic.euronews.com/2026/12/04/lebanon-friday-of-anger-protests-hezbollah-official-warning"
+   }
+  },
+  {
+   "id": "20261204-1053-lebanon-airport-road-blocked",
+   "time": "2026-12-04T10:53:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah supporters block Beirut's airport road with burning tyres and trucks and close the Shweifat road; security forces use tear gas to reopen an airport entrance, per Al-Siyasa.",
+   "ar": "مناصرو حزب الله يقطعون طريق المطار في بيروت بالإطارات المشتعلة والشاحنات ويغلقون طريق الشويفات، والقوى الأمنية تستخدم الغاز المسيل للدموع لفتح أحد مداخل المطار، بحسب «السياسة».",
+   "source": {
+    "name": "Al-Siyasa",
+    "url": "https://elsiyasa.com/article/438769"
+   }
+  },
   {
    "id": "20261204-1039-qabalan-salim-salam-road",
    "time": "2026-12-04T10:39:00Z",
@@ -119,6 +143,18 @@
    "source": {
     "name": "The National",
     "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/"
+   }
+  },
+  {
+   "id": "20261204-0718-iran-sharif-pezeshkian-eco",
+   "time": "2026-12-04T07:18:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Pakistani Prime Minister Shehbaz Sharif, whose country mediates between Washington and Tehran, meets President Masoud Pezeshkian in Tehran on the sidelines of the ECO summit.",
+   "ar": "رئيس الوزراء الباكستاني شهباز شريف، الذي تتوسط بلاده بين واشنطن وطهران، يلتقي الرئيس مسعود بزشكيان في طهران على هامش قمة منظمة التعاون الاقتصادي.",
+   "source": {
+    "name": "Dawn",
+    "url": "https://www.dawn.com/news/2048980/pm-shehbaz-holds-bilateral-meeting-with-iranian-president-on-sidelines-of-eco-meeting-in-tehran"
    }
   },
   {
@@ -1753,42 +1789,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/in-message-to-right-wing-protesters-at-knesset-netanyahu-warns-eisenkot-government-backed-by-arabs-will-lead-to-end-of-jewish-state/"
-   }
-  },
-  {
-   "id": "20261201-1859-trump-eisenkot-chemical-threat",
-   "time": "2026-12-01T18:59:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Trump told Gadi Eisenkot in their call he does not think Iran's chemical weapons threat is immediate and wants to meet him once a government is formed, Channel 12 reports.",
-   "ar": "ترامب قال لغادي آيزنكوت في اتصالهما إنه لا يرى أن تهديد السلاح الكيميائي الإيراني وشيك، وإنه يريد لقاءه فور تشكيل الحكومة، بحسب «القناة 12».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/trump-to-eisenkot-i-dont-think-iran-chemical-weapons-threat-is-immediate-i-look-forward-to-meeting-you-soon/"
-   }
-  },
-  {
-   "id": "20261201-1818-eisenkot-bloc-leaders-meet",
-   "time": "2026-12-01T18:18:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "The five leaders of Eisenkot's coalition bloc meet on Tuesday evening, and Channel 12 says a new Israeli government could be announced tonight, while Ynet says within 24 hours.",
-   "ar": "قادة الكتلة الخمسة المؤتلفة مع آيزنكوت يجتمعون مساء الثلاثاء، و«القناة 12» تقول إن الحكومة الإسرائيلية الجديدة قد تُعلن الليلة، فيما يقول «واينت» خلال 24 ساعة.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-bloc-leaders-to-meet-this-evening-could-announce-government-in-next-24-hours-reports/"
-   }
-  },
-  {
-   "id": "20261201-1741-police-team-church-attacks",
-   "time": "2026-12-01T17:41:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israeli police set up a special team, with the Shin Bet involved, to investigate the overnight attacks on 3 Palestinian churches in the West Bank.",
-   "ar": "الشرطة الإسرائيلية تشكّل فريقاً خاصاً، بمشاركة الشاباك، للتحقيق في الاعتداءات الليلية على 3 كنائس فلسطينية في الضفة الغربية.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/police-special-team-set-up-to-investigate-extremist-attack-on-palestinian-churches/"
    }
   }
  ]
