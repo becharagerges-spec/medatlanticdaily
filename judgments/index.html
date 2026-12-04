@@ -131,10 +131,35 @@ body.ar .mom .mgo{transform:scaleX(-1)}
 @media (prefers-color-scheme:dark){.mom a{border-color:rgba(110,165,230,.45);background:rgba(110,165,230,.10)}.mom a:hover{background:rgba(110,165,230,.18);border-color:#6EA5E6}.mom .mgo{color:#6EA5E6}}
 @media (prefers-color-scheme:dark){.vcap{background:rgba(0,0,0,.55)}}
 </style>
+<style id="ma-nav-v1">
+.tl{display:flex;align-items:center;gap:12px;min-width:0}
+.tback{flex:none;display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:var(--ink);color:var(--ground);text-decoration:none;box-shadow:0 6px 16px -8px rgba(0,0,0,.55);-webkit-tap-highlight-color:transparent;transition:transform .15s ease,filter .15s ease}
+.tback svg{width:26px;height:26px}
+.tback:hover{filter:brightness(1.15)}.tback:active{transform:scale(.93)}
+.tback:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+body.ar .tback svg{transform:scaleX(-1)}
+.wrap{padding-bottom:120px}
+.mnav{position:fixed;left:50%;transform:translateX(-50%);bottom:max(14px,calc(env(safe-area-inset-bottom,0px) + 8px));z-index:6;display:flex;gap:8px;width:min(calc(100% - 24px),520px);padding:7px;border-radius:22px;background:var(--card);border:1px solid var(--hair);box-shadow:0 16px 34px -14px rgba(0,0,0,.45),0 2px 6px rgba(0,0,0,.12)}
+.mn{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;height:58px;padding:0 6px;border-radius:16px;color:#fff!important;text-decoration:none!important;font:700 13px/1.1 var(--f-ui);text-align:center;white-space:nowrap;-webkit-tap-highlight-color:transparent;transition:transform .15s ease,filter .15s ease}
+.mn svg{width:22px;height:22px;flex:none}
+.mn span{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+body.ar .mn{font-family:var(--f-ar);font-size:13.5px}
+.mn:hover{filter:brightness(1.1)}.mn:active{transform:scale(.95)}
+.mn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.mn-main{background:#2B2A27}
+.mn-air{background:#1A5DAB}
+.mn-doc{background:#1F7A45}
+.mn-brk{background:#C2413A}
+@media (prefers-color-scheme:dark){.mn-main{background:#4A4945}.tback{color:#171614}}
+@media (prefers-reduced-motion:reduce){.mn,.tback{transition:none}}
+@media (max-width:360px){.mnav{gap:5px;padding:5px}.mn{font-size:11px;padding:0 2px;letter-spacing:-.01em}body.ar .mn{font-size:12px}.tback{width:40px;height:40px}.tback svg{width:22px;height:22px}.tl{gap:9px}.brand b{font-size:17px}}
+.brand span{color:#1A5DAB}
+@media (prefers-color-scheme:dark){.brand span{color:#8AB4F8}}
+</style>
 </head>
 <body>
 <header><div class="top">
-<a class="brand" href="/"><b>MedAtlantic Daily</b><span data-en="On Air" data-ar="على الهواء">On Air</span></a>
+<div class="tl"><a class="tback" id="tback" href="/" aria-label="Back" title="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="brand" href="/"><b>MedAtlantic Daily</b><span data-en="On Air" data-ar="على الهواء">On Air</span></a></div>
 <button class="lang" id="lang" type="button">عربي</button>
 </div><div class="fbar" id="fbar" role="group" aria-label="Filter by theater"></div></header>
 <div class="wrap">
@@ -143,7 +168,8 @@ body.ar .mom .mgo{transform:scaleX(-1)}
 <noscript><p class="empty">This page needs JavaScript to show the latest judgments. The full report is on the main page.</p></noscript>
 <div id="list"></div>
 </div>
-<a class="back" href="/" aria-label="Back to the main page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-en="Main page" data-ar="الصفحة الرئيسية">Main page</span></a>
+<nav class="mnav" aria-label="MedAtlantic Daily pages"><a class="mn mn-main" href="/" aria-label="Main page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11 12 4l8.5 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 9.5V20h4.5v-5.5h3V20H18V9.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span data-en="Main page" data-ar="الصفحة الرئيسية">Main page</span></a><a class="mn mn-doc" href="/documentaries/" aria-label="Documentaries"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 9.5l4 2.5-4 2.5z" fill="currentColor"/></svg><span data-en="Documentaries" data-ar="وثائقيات">Documentaries</span></a><a class="mn mn-brk" href="/breaking/" aria-label="Breaking news"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="M6.3 6.3a8 8 0 0 0 0 11.4M17.7 6.3a8 8 0 0 1 0 11.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span data-en="Breaking" data-ar="عاجل">Breaking</span></a></nav>
+<script>(function(){var b=document.getElementById("tback");if(!b)return;b.onclick=function(e){var r="";try{r=document.referrer?new URL(document.referrer).host:"";}catch(x){}if(r&&r==location.host&&history.length>1){e.preventDefault();history.back();}};})();</script>
 <script>
 (function(){
 var L="en";try{L=localStorage.getItem("ma_bk_lang")||"en";}catch(e){}
