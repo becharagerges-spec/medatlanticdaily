@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-04T15:09:11Z",
+ "updated": "2026-12-04T16:09:59Z",
  "items": [
+  {
+   "id": "20261204-1545-pezeshkian-ready-dialogue",
+   "time": "2026-12-04T15:45:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iranian President Masoud Pezeshkian tells an ECO summit in Tehran that Iran is still ready for dialogue and welcomes proposals, though those claiming to favour talks attacked it three times.",
+   "ar": "الرئيس الإيراني مسعود بزشكيان يقول أمام قمة منظمة التعاون الاقتصادي في طهران إن إيران لا تزال مستعدة للحوار وترحّب بالمقترحات، رغم أن من يدّعون تأييد التفاوض هاجموها ثلاث مرات.",
+   "source": {
+    "name": "Reuters",
+    "url": "https://www.yahoo.com/news/articles/iranian-president-says-iran-ready-154510266.html"
+   }
+  },
+  {
+   "id": "20261204-1544-army-arrests-13-attacks-troops",
+   "time": "2026-12-04T15:44:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Lebanon's army says it arrested 13 people, Lebanese, Syrian and Palestinian, for throwing grenades, firing and hurling Molotov cocktails at troops near the Grand Serail, wounding 5 soldiers.",
+   "ar": "الجيش اللبناني يعلن توقيف 13 شخصاً من اللبنانيين والسوريين والفلسطينيين بتهمة رمي قنابل يدوية وإطلاق النار وقذف زجاجات حارقة على العسكريين قرب السراي الحكومي، ما أدى إلى إصابة 5 عسكريين.",
+   "source": {
+    "name": "Lebanese Army via LBCI",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/971074/lebanese-army-arrests-13-over-attacks-on-troops-during-protests/en"
+   }
+  },
+  {
+   "id": "20261204-1524-idf-syria-buffer-gunmen",
+   "time": "2026-12-04T15:24:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israel's army says 6 armed men entered its security zone in southern Syria, downing a drone and lightly damaging a helicopter; Defence Minister Israel Katz says at least 4 were killed.",
+   "ar": "الجيش الإسرائيلي يقول إن 6 مسلحين دخلوا منطقته الأمنية في جنوب سوريا وأسقطوا مسيّرة وألحقوا أضراراً طفيفة بمروحية، ووزير الدفاع يسرائيل كاتس يقول إن 4 منهم على الأقل قُتلوا.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/idf-says-6-gunmen-entered-south-syria-buffer-zone-at-least-4-killed"
+   }
+  },
+  {
+   "id": "20261204-1512-syria-truce-buffer-incident",
+   "time": "2026-12-04T15:12:00Z",
+   "theater": "mideast",
+   "status": "reported",
+   "en": "A Syrian foreign ministry source tells SANA that Damascus is committed to security along the disengagement line with Israel, as Daraa authorities investigate the armed group behind the buffer-zone incident.",
+   "ar": "مصدر في وزارة الخارجية السورية يقول لـ«سانا» إن دمشق ملتزمة بحفظ الأمن على خط فضّ الاشتباك مع إسرائيل، فيما تحقّق سلطات درعا مع المجموعة المسلحة وراء حادثة المنطقة العازلة.",
+   "source": {
+    "name": "SANA via Daily Sabah",
+    "url": "https://www.dailysabah.com/world/mid-east/syria-vows-to-uphold-israel-truce-after-buffer-zone-incident"
+   }
+  },
   {
    "id": "20261204-1430-wall-street-open-nvidia-filing",
    "time": "2026-12-04T14:30:00Z",
@@ -1743,53 +1791,6 @@
    "source": {
     "name": "Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
-   }
-  },
-  {
-   "id": "20261201-2307-house-permitting-overhaul",
-   "time": "2026-12-01T23:07:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US House passes a sweeping overhaul of federal permitting for major energy and infrastructure projects, shortening start-up timelines and requiring data centres to pay for the energy they use.",
-   "ar": "مجلس النواب الأميركي يقرّ إصلاحاً شاملاً لنظام التراخيص الفدرالية لمشاريع الطاقة والبنى التحتية الكبرى، يقصّر مهل إطلاقها ويُلزم مراكز البيانات بدفع كلفة الطاقة التي تستهلكها.",
-   "source": {
-    "name": "AP",
-    "url": "https://apnews.com/article/permitting-bill-house-power-grid-data-centers-83383dc30f5eabd8d75fd65d8d228cb7"
-   }
-  },
-  {
-   "id": "20261201-2228-raf-molesworth-chemical-package",
-   "time": "2026-12-01T22:28:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "Britain's Defence Ministry says tests showed a suspicious package at RAF Molesworth, a base hosting US and NATO intelligence work, posed no explosive or chemical threat; the base remains operational.",
-   "ar": "وزارة الدفاع البريطانية تقول إن الفحوص أظهرت أن طرداً مشبوهاً في قاعدة مولزوورث، التي تستضيف عمليات استخبارات أميركية وأطلسية، لم يشكّل أي خطر متفجّر أو كيميائي، والقاعدة تعمل بشكل طبيعي.",
-   "source": {
-    "name": "ITV News",
-    "url": "https://www.itv.com/news/anglia/2026-12-02/suspicious-package-found-at-raf-base-did-not-pose-threat"
-   }
-  },
-  {
-   "id": "20261201-2137-macron-2032-comeback",
-   "time": "2026-12-01T21:37:00Z",
-   "theater": "europe",
-   "status": "reported",
-   "en": "French President Macron, due to leave office in May, tells Politico he will decide later whether to seek the presidency again when he can run in 2032.",
-   "ar": "الرئيس الفرنسي ماكرون، الذي يغادر منصبه في أيار، يقول لـ«بوليتيكو» إنه سيقرّر لاحقاً ما إذا كان سيترشح مجدداً للرئاسة حين يحق له ذلك عام 2032.",
-   "source": {
-    "name": "Politico"
-   }
-  },
-  {
-   "id": "20261201-2127-trump-backs-iraq-zaidi",
-   "time": "2026-12-01T21:27:00Z",
-   "theater": "iraq",
-   "status": "confirmed",
-   "en": "After a call with Iraqi Prime Minister Ali al-Zaidi, Trump backs his push to stop oil smuggling and bring all weapons under the state's exclusive control; al-Zaidi thanks him.",
-   "ar": "بعد اتصال مع رئيس الوزراء العراقي علي الزيدي، ترامب يدعم مساعيه لوقف تهريب النفط وحصر كل السلاح بيد الدولة، والزيدي يشكره.",
-   "source": {
-    "name": "Iran International",
-    "url": "https://www.iranintl.com/en/liveblog/202611214578"
    }
   }
  ]
