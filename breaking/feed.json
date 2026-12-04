@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-04T14:08:09Z",
+ "updated": "2026-12-04T15:09:11Z",
  "items": [
+  {
+   "id": "20261204-1430-wall-street-open-nvidia-filing",
+   "time": "2026-12-04T14:30:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Wall Street opens lower after the November jobs loss: the Nasdaq falls 1.59% and the S&P 500 0.73%, led by Nvidia on a report it is delaying its quarterly filing.",
+   "ar": "وول ستريت تفتتح على تراجع بعد خسارة وظائف تشرين الثاني: ناسداك يهبط 1.59% وإس أند بي 500 بنسبة 0.73%، بقيادة إنفيديا إثر تقرير عن تأجيلها إفصاحها الفصلي.",
+   "source": {
+    "name": "Reuters via MarketScreener",
+    "url": "https://www.marketscreener.com/news/nasdaq-s-p-500-open-lower-as-nvidia-falls-on-report-of-delayed-quarterly-filing-ce7851d2dd8cff2c"
+   }
+  },
+  {
+   "id": "20261204-1420-eisenkot-emergency-government",
+   "time": "2026-12-04T14:20:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Gadi Eisenkot says that if he fails to form a broad coalition next week he will put a national emergency government of the change parties to a Knesset vote, or return to voters.",
+   "ar": "غادي آيزنكوت يعلن أنه إذا فشل في تشكيل ائتلاف واسع الأسبوع المقبل فسيطرح على الكنيست حكومة طوارئ وطنية من أحزاب التغيير، أو يعود إلى الناخبين.",
+   "source": {
+    "name": "Anadolu Agency",
+    "url": "https://www.aa.com.tr/en/middle-east/israel-s-eisenkot-says-he-ll-propose-emergency-government-if-broad-coalition-bid-fails/4148081"
+   }
+  },
+  {
+   "id": "20261204-1400-abramovich-putin-channel",
+   "time": "2026-12-04T14:00:00Z",
+   "theater": "europe",
+   "status": "reported",
+   "en": "Norway, Finland and other European countries have used Roman Abramovich as an intermediary to open communications with Vladimir Putin, Bloomberg reports, citing sources.",
+   "ar": "النروج وفنلندا ودول أوروبية أخرى استعانت برومان أبراموفيتش وسيطاً لفتح قنوات تواصل مع فلاديمير بوتين، بحسب «بلومبرغ» نقلاً عن مصادر.",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/europeans-are-using-roman-abramovich-to-reach-out-to-putin"
+   }
+  },
   {
    "id": "20261204-1336-us-payrolls-minus-6000",
    "time": "2026-12-04T13:36:00Z",
@@ -11,6 +47,18 @@
    "source": {
     "name": "Bloomberg",
     "url": "https://www.bloomberg.com/news/live-blog/2026-12-04/us-employment-report-for-november-live-updates"
+   }
+  },
+  {
+   "id": "20261204-1333-trump-huang-nothing-criminal",
+   "time": "2026-12-04T13:33:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump tells reporters at the White House he saw 'nothing criminal' in Nvidia CEO Jensen Huang's Senate testimony and hopes he stays, saying Congress should let him return to work.",
+   "ar": "ترامب يقول للصحافيين في البيت الأبيض إنه لم يرَ «شيئاً جرمياً» في شهادة رئيس إنفيديا جنسن هوانغ أمام مجلس الشيوخ ويأمل بقاءه، داعياً الكونغرس إلى إعادته إلى عمله.",
+   "source": {
+    "name": "Forbes",
+    "url": "https://www.forbes.com/sites/conormurray/2026/12/04/trump-saw-nothing-criminal-at-jensen-huang-hearing-says-he-should-certainly-stay-ceo/"
    }
   },
   {
@@ -306,11 +354,11 @@
    "time": "2026-12-04T03:14:00Z",
    "theater": "russia",
    "status": "reported",
-   "en": "Drones attack Russia's Nizhny Novgorod region, with fire reported at the Sverdlov explosives plant in Dzerzhinsk and blasts near an army arsenal in Yuganets, per ASTRA; no official confirmation.",
-   "ar": "مسيّرات تهاجم منطقة نيجني نوفغورود الروسية، مع تقارير عن حريق في مصنع سفيردلوف للمتفجرات في دزيرجينسك وانفجارات قرب ترسانة للجيش في يوغانيتس، بحسب «أسترا»؛ دون تأكيد رسمي.",
+   "en": "Zelensky says Ukraine struck the Sverdlov explosives plant in Dzerzhinsk, an aerial-bomb arsenal in Nizhny Novgorod region and Temryuk port overnight; the regional governor says 2 industrial sites were damaged.",
+   "ar": "زيلينسكي يقول إن أوكرانيا ضربت ليلاً مصنع سفيردلوف للمتفجرات في دزيرجينسك وترسانة قنابل جوية في منطقة نيجني نوفغورود ومرفأ تيمريوك؛ والحاكم المحلي يفيد بتضرر منشأتين صناعيتين.",
    "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/fires-explosions-reported-in-russias-nizhny-novgorod-oblast-amid-drone-attack/"
+    "name": "Reuters via Arab News",
+    "url": "https://www.arabnews.pk/world/zelensky-says-ukraine-hit-russian-explosives-maker-other-military-targets-3008988"
    }
   },
   {
@@ -1742,53 +1790,6 @@
    "source": {
     "name": "Iran International",
     "url": "https://www.iranintl.com/en/liveblog/202611214578"
-   }
-  },
-  {
-   "id": "20261201-2125-saudi-qatar-defence-agreement",
-   "time": "2026-12-01T21:25:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi Defence Minister Prince Khalid bin Salman announces a defence cooperation agreement with Qatar after meeting Qatari defence minister Sheikh Saoud bin Abdulrahman, without disclosing its terms.",
-   "ar": "وزير الدفاع السعودي الأمير خالد بن سلمان يعلن اتفاقية تعاون دفاعي مع قطر بعد لقائه وزير الدولة القطري لشؤون الدفاع الشيخ سعود بن عبدالرحمن، من دون كشف بنودها.",
-   "source": {
-    "name": "Anadolu Agency",
-    "url": "https://www.aa.com.tr/en/world/saudi-arabia-qatar-sign-defense-cooperation-agreement/4144662"
-   }
-  },
-  {
-   "id": "20261201-2119-vatican-west-bank-churches",
-   "time": "2026-12-01T21:19:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Vatican Secretary of State Cardinal Pietro Parolin condemns Israeli settler arson attacks on West Bank churches as part of a broader pattern of hostility toward Palestinians and Christians.",
-   "ar": "أمين سرّ دولة الفاتيكان الكاردينال بيترو بارولين يدين هجمات المستوطنين الإسرائيليين وإحراقهم كنائس في الضفة الغربية، معتبراً إياها جزءاً من نمط عداء أوسع ضد الفلسطينيين والمسيحيين.",
-   "source": {
-    "name": "Reuters via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/vatican-condemns-israeli-extremist-attacks-on-west-bank-churches/"
-   }
-  },
-  {
-   "id": "20261201-2058-rubio-ukraine-interceptors",
-   "time": "2026-12-01T20:58:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Secretary of State Rubio says Ukraine's shortage of air-defence interceptors is a valid concern and there 'may be some news soon' on how the United States could help.",
-   "ar": "وزير الخارجية الأميركي روبيو يقول إن نقص صواريخ الاعتراض لدى أوكرانيا مصدر قلق مشروع، وإنه «قد تكون هناك أخبار قريباً» عن كيفية مساعدة الولايات المتحدة.",
-   "source": {
-    "name": "US State Department",
-    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-24/"
-   }
-  },
-  {
-   "id": "20261201-2058-lutnick-senate-banking",
-   "time": "2026-12-01T20:58:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "Senator John Kennedy says Commerce Secretary Lutnick will no longer testify to the Senate Banking Committee on Nvidia and export controls, and he will vote to subpoena him, per Politico.",
-   "ar": "السيناتور الجمهوري جون كينيدي يقول إن وزير التجارة لوتنيك لم يعد مستعداً للإدلاء بشهادته أمام لجنة المصارف في مجلس الشيوخ بشأن إنفيديا وضوابط التصدير، وإنه سيصوّت لاستدعائه، بحسب «بوليتيكو».",
-   "source": {
-    "name": "Politico"
    }
   }
  ]
