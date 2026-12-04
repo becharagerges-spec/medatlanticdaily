@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-04T06:08:49Z",
+ "updated": "2026-12-04T07:08:21Z",
  "items": [
+  {
+   "id": "20261204-0628-kospi-nikkei-ai-reversal",
+   "time": "2026-12-04T06:28:00Z",
+   "theater": "markets",
+   "status": "reported",
+   "en": "South Korea's Kospi erases an early gain of almost 3% and falls nearly 5%, while Japan's Nikkei drops about 3% and SoftBank about 8%, on a report of stalling AI revenue (per Kaohoon International).",
+   "ar": "مؤشر «كوسبي» الكوري الجنوبي يمحو مكسباً مبكراً بنحو 3% ويهبط قرابة 5%، فيما يتراجع «نيكاي» الياباني نحو 3% وسهم «سوفت بنك» نحو 8%، إثر تقرير عن تعثّر إيرادات الذكاء الاصطناعي (بحسب «كاهون إنترناشونال»).",
+   "source": {
+    "name": "Kaohoon International",
+    "url": "https://www.kaohooninternational.com/markets/596094"
+   }
+  },
+  {
+   "id": "20261204-0604-ukraine-71-drones-overnight",
+   "time": "2026-12-04T06:04:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukraine's air force says Russia launched 71 attack drones overnight, 51 of them jet-powered Shaheds; 44 were downed, with hits recorded at 12 locations.",
+   "ar": "سلاح الجو الأوكراني يعلن أن روسيا أطلقت ليلاً 71 مسيّرة هجومية، بينها 51 من طراز «شاهد» النفاثة؛ أُسقطت 44 منها وسُجّلت إصابات في 12 موقعاً.",
+   "source": {
+    "name": "Ukrainian Air Force via UA.NEWS",
+    "url": "https://ua.news/en/war-vs-rf/rosiia-atakuvala-ukrayinu-71-bezpilotnikom-ppo-zneshkodila-bilshist"
+   }
+  },
+  {
+   "id": "20261204-0553-kropyvnytskyi-strike",
+   "time": "2026-12-04T05:53:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "A Russian morning strike on Kropyvnytskyi damages several civilian facilities and businesses, with no casualties reported, says Kirovohrad regional head Andrii Raikovych.",
+   "ar": "ضربة روسية صباحية على كروبيفنيتسكي تُلحق أضراراً بعدة منشآت مدنية ومؤسسات تجارية من دون إصابات، بحسب رئيس إدارة كيروفوهراد الإقليمية أندريه رايكوفيتش.",
+   "source": {
+    "name": "LB.ua",
+    "url": "https://en.lb.ua/news/2026/12/04/52734_russia_strikes_kropyvnytskyi.html"
+   }
+  },
   {
    "id": "20261204-0449-rbi-hikes-50bp-to-6pct",
    "time": "2026-12-04T04:49:00Z",
@@ -1752,42 +1788,6 @@
    "source": {
     "name": "Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
-   }
-  },
-  {
-   "id": "20261201-1354-cabinet-baabda-explosives-referral",
-   "time": "2026-12-01T13:54:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Lebanon's cabinet meets in Baabda under President Aoun with Amal and Hezbollah ministers attending, as it weighs referring the Dahr al-Baidar explosives case to the Judicial Council, per Daily Beirut.",
-   "ar": "مجلس الوزراء اللبناني ينعقد في بعبدا برئاسة الرئيس عون بحضور وزراء أمل وحزب الله، للبحث في إحالة ملف متفجرات ضهر البيدر إلى المجلس العدلي، بحسب «دايلي بيروت».",
-   "source": {
-    "name": "Daily Beirut",
-    "url": "https://dailybeirut.com/%D9%84%D8%A8%D9%86%D8%A7%D9%86/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%85%D9%86%D8%B9%D9%82%D8%AF-%D9%81%D9%8A-%D8%A8%D8%B9%D8%A8%D8%AF%D8%A7-%D8%A8%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D9%86-%D9%85%D8%B9-%D8%AA%D8%AD%D8%B1%D9%83-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87/"
-   }
-  },
-  {
-   "id": "20261201-1349-uk-summons-russia-kyiv-residence",
-   "time": "2026-12-01T13:49:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "Britain summons Russia's chargé d'affaires in London after drone fragments damage the UK ambassador's residence in Kyiv; Ukraine says Tuesday's Russian attacks killed 6 people, 5 in Kyiv.",
-   "ar": "بريطانيا تستدعي القائم بالأعمال الروسي في لندن بعد أن أصابت شظايا مسيّرة مقر إقامة السفير البريطاني في كييف؛ وأوكرانيا تقول إن الهجمات الروسية الثلاثاء قتلت 6 أشخاص، 5 منهم في كييف.",
-   "source": {
-    "name": "AP via Arab News",
-    "url": "https://www.arabnews.com/world/uk-summons-russian-diplomat-after-british-diplomatic-residence-in-kyiv-damaged-by-drone-fragments-3014767"
-   }
-  },
-  {
-   "id": "20261201-1348-nato-no-intercept-ukraine",
-   "time": "2026-12-01T13:48:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "NATO Secretary General Mark Rutte says there is no consensus among allies to shoot down Russian missiles or drones over Ukraine, while extra deployments to defend NATO territory are being considered.",
-   "ar": "الأمين العام لحلف الناتو مارك روته يقول إنه لا إجماع بين الحلفاء على إسقاط الصواريخ والمسيّرات الروسية فوق أوكرانيا، فيما يُدرس نشر قوات إضافية للدفاع عن أراضي الحلف.",
-   "source": {
-    "name": "dpa",
-    "url": "https://www.yahoo.com/news/world/articles/rutte-nato-wont-intercept-russian-134841694.html"
    }
   }
  ]
