@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-04T16:09:59Z",
+ "updated": "2026-12-04T17:08:39Z",
  "items": [
+  {
+   "id": "20261204-1701-hezbollah-continuous-confrontation",
+   "time": "2026-12-04T17:01:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah MP Hussein Hajj Hassan says the protests will escalate to include roadblocks, as official Wafiq Safa says the party has entered 'continuous confrontation' with the authorities, per Asharq Al-Awsat.",
+   "ar": "النائب في حزب الله حسين الحاج حسن يقول إن الاحتجاجات ستتصاعد لتشمل قطع الطرق، فيما يقول المسؤول وفيق صفا إن الحزب دخل مرحلة «المواجهة المستمرة» مع السلطة، بحسب «الشرق الأوسط».",
+   "source": {
+    "name": "Asharq Al-Awsat",
+    "url": "https://english.aawsat.com/arab-world/5349066-hezbollah-escalates-confrontation-beirut-vows-%E2%80%98continuous-protests%E2%80%99"
+   }
+  },
   {
    "id": "20261204-1545-pezeshkian-ready-dialogue",
    "time": "2026-12-04T15:45:00Z",
@@ -54,11 +66,11 @@
    "time": "2026-12-04T14:30:00Z",
    "theater": "markets",
    "status": "confirmed",
-   "en": "Wall Street opens lower after the November jobs loss: the Nasdaq falls 1.59% and the S&P 500 0.73%, led by Nvidia on a report it is delaying its quarterly filing.",
-   "ar": "وول ستريت تفتتح على تراجع بعد خسارة وظائف تشرين الثاني: ناسداك يهبط 1.59% وإس أند بي 500 بنسبة 0.73%، بقيادة إنفيديا إثر تقرير عن تأجيلها إفصاحها الفصلي.",
+   "en": "Wall Street slides after the November jobs loss: the Nasdaq falls 2.5% and the S&P 500 1.3% in early trade, as Nvidia drops 8.8% on a report it is delaying its quarterly filing.",
+   "ar": "وول ستريت تتراجع بعد خسارة وظائف تشرين الثاني: ناسداك يهبط 2.5% وإس أند بي 500 بنسبة 1.3% في التداولات الأولى، فيما تهوي إنفيديا 8.8% إثر تقرير عن تأجيلها إفصاحها الفصلي.",
    "source": {
-    "name": "Reuters via MarketScreener",
-    "url": "https://www.marketscreener.com/news/nasdaq-s-p-500-open-lower-as-nvidia-falls-on-report-of-delayed-quarterly-filing-ce7851d2dd8cff2c"
+    "name": "S Ziņas",
+    "url": "https://szinas.com/en/ekonomika/us-stocks-slide-nasdaq-down-2-5-percent-nvidia-down-8-8-percent/"
    }
   },
   {
@@ -83,6 +95,18 @@
    "source": {
     "name": "Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-04/europeans-are-using-roman-abramovich-to-reach-out-to-putin"
+   }
+  },
+  {
+   "id": "20261204-1350-aoun-call-protesters-safety",
+   "time": "2026-12-04T13:50:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "President Joseph Aoun, in calls with Defence Minister Michel Menassa, Interior Minister Ahmad Hajjar and army chief Rudolf Haykal, stresses protecting protesters and preventing attacks on people and public property, per MTV.",
+   "ar": "الرئيس جوزاف عون يشدّد، في اتصالات مع وزير الدفاع ميشال منسى ووزير الداخلية أحمد الحجار وقائد الجيش رودولف هيكل، على ضمان سلامة المتظاهرين ومنع التعدّيات على الأشخاص والأملاك العامة، بحسب «إم تي في».",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/news/1764963"
    }
   },
   {
@@ -119,6 +143,18 @@
    "source": {
     "name": "Al Arabiya via Israel National News",
     "url": "https://www.israelnationalnews.com/news/437863"
+   }
+  },
+  {
+   "id": "20261204-1201-imo-carbon-price-no-deal",
+   "time": "2026-12-04T12:01:00Z",
+   "theater": "world",
+   "status": "confirmed",
+   "en": "UN shipping agency talks in London end without a deal on a carbon price for shipping, pushing any levy to 2029 at the earliest, after opposition from the US and Saudi Arabia.",
+   "ar": "محادثات المنظمة البحرية الدولية في لندن تنتهي من دون اتفاق على تسعير الكربون في الشحن البحري، ما يرجئ أي ضريبة إلى 2029 في أقرب تقدير، بعد معارضة أميركية وسعودية.",
+   "source": {
+    "name": "Reuters",
+    "url": "https://www.yahoo.com/news/articles/un-shipping-agency-talks-end-111142413.html"
    }
   },
   {
@@ -1755,42 +1791,6 @@
    "ar": "وزارة التجارة الصينية ترفض التحذير الأميركي بشأن الأعمال في الصين وتصفه بـ«التدخل الخبيث»، مؤكدة أن قوانينها الجديدة دفاعية ولا تستهدف أي دولة، وتحمّل «التنمّر الأحادي» الأميركي مسؤولية المخاطر.",
    "source": {
     "name": "Xinhua"
-   }
-  },
-  {
-   "id": "20261202-0001-house-epstein-records-bill",
-   "time": "2026-12-02T00:01:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US House overwhelmingly passes a bill to compel the release of more Jeffrey Epstein records by letting state attorneys general and Epstein's victims sue the federal government.",
-   "ar": "مجلس النواب الأميركي يقرّ بأغلبية ساحقة مشروع قانون يُلزم بالإفراج عن مزيد من ملفات جيفري إبستين، عبر السماح للمدّعين العامين في الولايات وضحايا إبستين بمقاضاة الحكومة الفدرالية.",
-   "source": {
-    "name": "AP",
-    "url": "https://apnews.com/article/epstein-justice-department-house-massie-3cf9436482317216df9a326aef3ee575"
-   }
-  },
-  {
-   "id": "20261201-2339-poland-intercepts-russian-il20",
-   "time": "2026-12-01T23:39:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "Two Polish fighter jets intercepted a Russian Il-20 reconnaissance plane flying without a transponder over the Baltic Sea, Polish Defence Minister Wladyslaw Kosiniak-Kamysz says.",
-   "ar": "مقاتلتان بولنديتان اعترضتا طائرة استطلاع روسية من طراز Il-20 كانت تحلّق فوق بحر البلطيق من دون جهاز إرسال، بحسب وزير الدفاع البولندي فلاديسلاف كوسينياك-كاميش.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/polish-jets-intercept-russian-plane-amid-heightened-tensions-with-moscow/"
-   }
-  },
-  {
-   "id": "20261201-2310-warren-buffett-dies",
-   "time": "2026-12-01T23:10:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Warren Buffett, the investor who built Berkshire Hathaway into one of the world's largest companies, has died aged 96, Berkshire Hathaway says.",
-   "ar": "وفاة المستثمر وارن بافيت، الذي جعل من «بيركشاير هاثاواي» إحدى أكبر الشركات في العالم، عن 96 عاماً، بحسب «بيركشاير هاثاواي».",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
    }
   }
  ]
