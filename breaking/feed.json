@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-04T13:08:45Z",
+ "updated": "2026-12-04T14:08:09Z",
  "items": [
+  {
+   "id": "20261204-1336-us-payrolls-minus-6000",
+   "time": "2026-12-04T13:36:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US economy unexpectedly loses 6,000 jobs in November, defying forecasts of a gain, while the unemployment rate dips to 4%.",
+   "ar": "الاقتصاد الأميركي يخسر 6,000 وظيفة بشكل غير متوقع في تشرين الثاني، خلافاً لتوقعات بزيادتها، فيما يتراجع معدل البطالة إلى 4%.",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/live-blog/2026-12-04/us-employment-report-for-november-live-updates"
+   }
+  },
+  {
+   "id": "20261204-1239-lebanon-gunfire-serail-arrests",
+   "time": "2026-12-04T12:39:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Gunfire is reported near Beirut's Grand Serail as Hezbollah supporters approach on the 'day of rage'; the army arrests 3 supporters and sends reinforcements, per Al Arabiya.",
+   "ar": "أنباء عن إطلاق نار قرب السراي الحكومي في بيروت مع اقتراب مناصري حزب الله في «يوم الغضب»، والجيش يوقف 3 منهم ويرسل تعزيزات، بحسب «العربية».",
+   "source": {
+    "name": "Al Arabiya via Israel National News",
+    "url": "https://www.israelnationalnews.com/news/437863"
+   }
+  },
   {
    "id": "20261204-1152-lebanon-berri-pressure",
    "time": "2026-12-04T11:52:00Z",
@@ -1765,30 +1789,6 @@
    "ar": "السيناتور الجمهوري جون كينيدي يقول إن وزير التجارة لوتنيك لم يعد مستعداً للإدلاء بشهادته أمام لجنة المصارف في مجلس الشيوخ بشأن إنفيديا وضوابط التصدير، وإنه سيصوّت لاستدعائه، بحسب «بوليتيكو».",
    "source": {
     "name": "Politico"
-   }
-  },
-  {
-   "id": "20261201-2042-khan-younis-hamas-aerial-deputy",
-   "time": "2026-12-01T20:42:00Z",
-   "theater": "mideast",
-   "status": "reported",
-   "en": "The Israeli army says a strike in Khan Younis killed Mohammed al-Satri, whom it calls deputy head of Hamas's aerial force, and says the strike was allowed under the ceasefire.",
-   "ar": "الجيش الإسرائيلي يقول إن غارة في خان يونس قتلت محمد الستري، الذي يصفه بنائب قائد القوة الجوية في حماس، ويؤكد أن الغارة جائزة بموجب وقف إطلاق النار.",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-gaza-strike-kills-deputy-commander-of-hamass-aerial-force/"
-   }
-  },
-  {
-   "id": "20261201-2034-lebanese-soldier-killed-airport-road",
-   "time": "2026-12-01T20:34:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "A Lebanese soldier dies after being run over on Beirut's Airport Road during Hezbollah supporters' road blockades, the army says; the driver is arrested, and a military source tells LBCI he was not among the protesters.",
-   "ar": "وفاة جندي في الجيش اللبناني بعد أن دهسته سيارة على طريق المطار في بيروت خلال قطع مناصري حزب الله للطرقات، بحسب الجيش؛ توقيف السائق، ومصدر عسكري يقول لـLBCI إنه لم يكن من المحتجّين.",
-   "source": {
-    "name": "LBCI",
-    "url": "https://www.lbcgroup.tv/news/lebanon-news/970611/lebanese-army-soldier-dies-after-being-run-over-on-airport-road-driver/en"
    }
   }
  ]
