@@ -110,10 +110,25 @@ body.ar .vcap q{quotes:"\00AB" "\00BB"}
 .vdt{direction:ltr;unicode-bidi:isolate}
 .vcap .vts{display:inline-block;margin-inline-end:8px;padding:1px 6px;border-radius:4px;background:#C2413A;color:#fff;font:700 11.5px/1.4 var(--f-ui);font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}
 .vcap .vwho{display:block;margin-top:4px;font-size:12.5px;color:rgba(255,255,255,.78)}
-.vgo{justify-self:start;display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 13px;border-radius:999px;background:#1A5DAB;color:#fff!important;text-decoration:none!important;font:700 13.5px/1 var(--f-ui);-webkit-tap-highlight-color:transparent}
-body.ar .vgo{font-family:var(--f-ar);font-size:14px}
+.vgo{justify-self:start;margin-top:4px;display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 18px;border-radius:999px;background:#1A5DAB;color:#fff!important;text-decoration:none!important;font:700 15px/1 var(--f-ui);-webkit-tap-highlight-color:transparent}
+body.ar .vgo{font-family:var(--f-ar);font-size:15.5px}
+body.ar .vgo svg{transform:scaleX(-1)}
 .vgo:active{transform:scale(.96)}.vgo:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-.vgo .vts2{font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate;opacity:.9}
+.mom{font-size:14.5px}
+.mom .sl{display:block;color:var(--ink-3);font-weight:650;margin-bottom:6px;font-size:13.5px}
+.mom a{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:12px;border:1px solid rgba(26,93,171,.40);background:rgba(26,93,171,.07);color:var(--ink);text-decoration:none;line-height:1.45;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s ease,border-color .15s ease,transform .1s ease}
+.mom a:hover{background:rgba(26,93,171,.14);border-color:#1A5DAB}
+.mom a:active{transform:scale(.985)}
+.mom a:focus-visible{outline:2px solid #1A5DAB;outline-offset:2px}
+.mom .vts{flex:none;display:inline-flex;align-items:center;gap:5px;padding:4px 9px 4px 7px;border-radius:999px;background:#1A5DAB;color:#fff;font:700 12px/1 var(--f-ui);font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}
+.mom .mtx{flex:1;min-width:0}
+.mom q{quotes:"\201C" "\201D"}
+body.ar .mom q{quotes:"\00AB" "\00BB"}
+body.ar .mom{font-family:var(--f-ar);font-size:15.5px}
+.mom .vwho{display:block;margin-top:3px;font-size:12.5px;color:var(--ink-3)}
+.mom .mgo{flex:none;color:#1A5DAB;font-size:20px;line-height:1;font-weight:700}
+body.ar .mom .mgo{transform:scaleX(-1)}
+@media (prefers-color-scheme:dark){.mom a{border-color:rgba(110,165,230,.45);background:rgba(110,165,230,.10)}.mom a:hover{background:rgba(110,165,230,.18);border-color:#6EA5E6}.mom .mgo{color:#6EA5E6}}
 @media (prefers-color-scheme:dark){.vcap{background:rgba(0,0,0,.55)}}
 </style>
 </head>
@@ -155,9 +170,12 @@ function at(u,t){if(!t)return u;return u+(u.indexOf("?")>=0?"&":"?")+"t="+t+"s";
 function basis(b){if(!b||!b.length)return"";var h='<div class="vids">';
 for(var i=0;i<b.length;i++){var x=b[i],t=secs(x.at),ok=safe(x.url),who=tx(x.speaker),q=tx(x.quote);
 h+='<div class="vcard"><div class="vhead"><span class="vplay" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span><span class="vch">'+esc(x.channel||"")+'</span>'+(x.date?'<span class="vdt">'+esc(x.date)+"</span>":"")+(x.length?'<span class="vdt">'+esc(x.length)+"</span>":"")+"</div>"
-+'<div class="vti">'+esc(tx(x.title))+"</div>"
-+(q?'<div class="vcap">'+(t?'<span class="vts">'+stamp(t)+"</span>":"")+"<q>"+esc(q)+"</q>"+(who?'<span class="vwho">'+esc(who)+"</span>":"")+"</div>":(who?'<div class="vcap"><span class="vwho">'+esc(who)+"</span></div>":""))
-+(ok?'<a class="vgo" href="'+esc(at(x.url,t))+'" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>'+(t?(L=="ar"?"شاهِد اللحظة ":"Watch the moment ")+'<span class="vts2">'+stamp(t)+"</span>":(L=="ar"?"شاهِد المقطع":"Watch the video"))+"</a>":"")+"</div>";}
++'<div class="vti">'+esc(tx(x.title))+"</div>";
+var body=(q?"<q>"+esc(q)+"</q>":"")+(who?'<span class="vwho">'+esc(who)+"</span>":"");
+if(ok&&t&&body){h+='<div class="mom"><span class="sl">'+(L=="ar"?"اللحظة — اضغط للمشاهدة من اللحظة نفسها:":"Key moment — tap to watch from that moment:")+'</span><a href="'+esc(at(x.url,t))+'" target="_blank" rel="noopener"><span class="vts"><svg width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>'+stamp(t)+'</span><span class="mtx">'+body+'</span><span class="mgo" aria-hidden="true">›</span></a></div>';}
+else if(body){h+='<div class="vcap">'+body+"</div>";}
+if(ok)h+='<a class="vgo" href="'+esc(x.url)+'" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>'+(L=="ar"?"شاهِد الفيديو كاملاً":"Watch full video")+"</a>";
+h+="</div>";}
 return h+"</div>";}
 function render(){statics();var list=document.getElementById("list"),meta=document.getElementById("meta"),fb=document.getElementById("fbar");
 if(!data||!data.items)return;
