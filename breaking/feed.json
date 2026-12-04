@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-04T00:08:18Z",
+ "updated": "2026-12-04T03:10:28Z",
  "items": [
+  {
+   "id": "20261204-0205-kospi-bull-market",
+   "time": "2026-12-04T02:05:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "South Korea's Kospi rises 2.6%, more than 20% above its 25 November low and into a technical bull market, as SK Hynix and Samsung Electronics each gain over 4%.",
+   "ar": "مؤشر «كوسبي» الكوري الجنوبي يرتفع 2.6% ليتجاوز أدنى مستوياته في 25 تشرين الثاني بأكثر من 20% ويدخل سوقاً صاعدة، مع صعود «إس كيه هاينكس» و«سامسونغ» أكثر من 4% لكلٍّ منهما.",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-stocks-rise-20-in-seven-sessions-as-chipmakers-climb"
+   }
+  },
+  {
+   "id": "20261204-0046-huang-q-clearance-revoked",
+   "time": "2026-12-04T00:46:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "Nvidia CEO Jensen Huang held a Q clearance giving access to US nuclear secrets from 2019 until it was recently revoked, CNN reports, citing sources.",
+   "ar": "الرئيس التنفيذي لـ«إنفيديا» جنسن هوانغ كان يحمل تصريحاً أمنياً من فئة «Q» يتيح الاطلاع على الأسرار النووية الأميركية منذ 2019 إلى أن أُلغي مؤخراً، بحسب «سي إن إن» نقلاً عن مصادر.",
+   "source": {
+    "name": "CNN",
+    "url": "https://www.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019"
+   }
+  },
+  {
+   "id": "20261204-0014-coalition-cruise-missile-riyadh",
+   "time": "2026-12-04T00:14:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "The Saudi-led coalition says its air defences intercepted and destroyed another Houthi cruise missile fired toward the Riyadh region, vowing a 'firm response' to attacks on civilians.",
+   "ar": "التحالف بقيادة السعودية يقول إن دفاعاته الجوية اعترضت ودمّرت صاروخ كروز حوثياً جديداً أُطلق باتجاه منطقة الرياض، متوعّداً بـ«رد حازم» على استهداف المدنيين.",
+   "source": {
+    "name": "Saudi Press Agency via Newsquawk",
+    "url": "https://www.newsquawk.com/headlines/saudi-led-coalition-intercepts-houthi-cruise-missile-aimed-at-riyadh-province"
+   }
+  },
   {
    "id": "20261203-2138-utj-shas-draft-deal",
    "time": "2026-12-03T21:38:00Z",
@@ -58,6 +94,18 @@
    "source": {
     "name": "Euronews",
     "url": "https://www.euronews.com/2026/12/03/berlin-summons-russian-envoy-and-pledges-more-missiles-to-ukraine"
+   }
+  },
+  {
+   "id": "20261203-2008-trump-signs-permitting-law",
+   "time": "2026-12-03T20:08:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump signs the Bipartisan American Affordability and Jobs Act into law, speeding approvals for pipelines, power plants and transmission lines and limiting lawsuits to 150 days after approval.",
+   "ar": "ترامب يوقّع قانون «الأميركي الحزبي المشترك للقدرة على تحمّل الكلفة والوظائف»، فيسرّع ترخيص خطوط الأنابيب ومحطات الكهرباء وخطوط النقل ويحصر الطعون بـ150 يوماً بعد الموافقة.",
+   "source": {
+    "name": "The White House",
+    "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/"
    }
   },
   {
@@ -130,6 +178,18 @@
    "source": {
     "name": "The New Arab",
     "url": "https://www.newarab.com/news/houthis-say-saudi-officers-killed-new-wave-attacks"
+   }
+  },
+  {
+   "id": "20261203-1651-russia-summons-uk-france-transcript",
+   "time": "2026-12-03T16:51:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "Russia summons the British and French ambassadors over a purported transcript of a Burnham–Macron call on Ukraine, which London and Paris call a fake; Moscow promises 'practical decisions'.",
+   "ar": "روسيا تستدعي السفيرين البريطاني والفرنسي بشأن نصّ مزعوم لاتصال بين بورنهام وماكرون حول أوكرانيا، تصفه لندن وباريس بالمزوّر، وموسكو تتوعّد بـ«قرارات عملية».",
+   "source": {
+    "name": "Reuters via Internazionale",
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/03/russia-summons-uk-and-french-ambassadors-over-alleged-burnham-macron-call"
    }
   },
   {
@@ -1728,65 +1788,6 @@
    "source": {
     "name": "Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-warned-funds-against-heavy-selling-after-stock-market-rout"
-   }
-  },
-  {
-   "id": "20261201-0912-un-israel-lebanon-crimes",
-   "time": "2026-12-01T09:12:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "The UN human rights office says it has 'reasonable grounds to believe' Israel committed war crimes and crimes against humanity in Lebanon since March.",
-   "ar": "مكتب الأمم المتحدة لحقوق الإنسان يقول إن لديه «أسباباً معقولة للاعتقاد» بأن إسرائيل ارتكبت جرائم حرب وجرائم ضد الإنسانية في لبنان منذ آذار.",
-   "source": {
-    "name": "AP"
-   }
-  },
-  {
-   "id": "20261201-0907-saudi-opec-cohesion",
-   "time": "2026-12-01T09:07:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi Energy Minister Prince Abdulaziz bin Salman tells CNBC OPEC is not breaking up and its cohesion is essential to market stability, after reports Iraq may leave.",
-   "ar": "وزير الطاقة السعودي الأمير عبد العزيز بن سلمان يقول لـ«سي إن بي سي» إن أوبك لن تتفكك وإن تماسكها أساسي لاستقرار السوق، بعد تقارير عن احتمال انسحاب العراق.",
-   "source": {
-    "name": "CNBC via The National",
-    "url": "https://www.thenationalnews.com/business/energy/2026/12/01/opec-is-not-breaking-up-says-saudi-energy-minister-after-reports-of-iraq-leaving/"
-   }
-  },
-  {
-   "id": "20261201-0850-lagarde-wef-chair",
-   "time": "2026-12-01T08:50:00Z",
-   "theater": "europe",
-   "status": "reported",
-   "en": "ECB President Christine Lagarde is set to be appointed chair of the World Economic Forum this week after a rule change at a Friday meeting, Bloomberg reports.",
-   "ar": "رئيسة البنك المركزي الأوروبي كريستين لاغارد على وشك تعيينها رئيسة للمنتدى الاقتصادي العالمي هذا الأسبوع بعد تعديل في القواعد خلال اجتماع الجمعة، بحسب «بلومبرغ».",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/lagarde-set-to-take-wef-helm-after-rule-change-at-friday-meeting"
-   }
-  },
-  {
-   "id": "20261201-0819-turkey-s400-f35",
-   "time": "2026-12-01T08:19:00Z",
-   "theater": "europe",
-   "status": "reported",
-   "en": "Turkish Defence Minister Yaşar Güler says Ankara is ready to give up ownership of its Russian S-400 systems to return to the US F-35 programme, after meeting Hegseth in Washington.",
-   "ar": "وزير الدفاع التركي يشار غولر يقول إن أنقرة مستعدة للتخلي عن ملكية منظومات «إس-400» الروسية للعودة إلى برنامج «إف-35» الأميركي، بعد لقائه هيغسيث في واشنطن.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/turkey-says-it-s-ready-to-give-up-russian-missiles-for-f-35-jets"
-   }
-  },
-  {
-   "id": "20261201-0810-huckabee-settler-churches",
-   "time": "2026-12-01T08:10:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "US Ambassador Mike Huckabee calls the settlers who attacked 3 West Bank churches overnight 'Israeli terrorists' and urges Israel to arrest those responsible.",
-   "ar": "السفير الأميركي مايك هاكابي يصف المستوطنين الذين هاجموا 3 كنائس في الضفة الغربية ليلاً بـ«الإرهابيين الإسرائيليين» ويدعو إسرائيل إلى اعتقال المسؤولين.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/huckabee-says-israeli-terrorists-who-carried-out-despicable-attacks-on-west-bank-churches-must-face-consequences/"
    }
   }
  ]
