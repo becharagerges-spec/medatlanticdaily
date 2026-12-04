@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:08:37Z",
+ "updated": "2026-12-04T05:08:30Z",
  "items": [
   {
    "id": "20261204-0320-nasdaq-futures-ai-revenue-miss",
@@ -14,6 +14,18 @@
    }
   },
   {
+   "id": "20261204-0314-sverdlov-plant-drone-attack",
+   "time": "2026-12-04T03:14:00Z",
+   "theater": "russia",
+   "status": "reported",
+   "en": "Drones attack Russia's Nizhny Novgorod region, with fire reported at the Sverdlov explosives plant in Dzerzhinsk and blasts near an army arsenal in Yuganets, per ASTRA; no official confirmation.",
+   "ar": "مسيّرات تهاجم منطقة نيجني نوفغورود الروسية، مع تقارير عن حريق في مصنع سفيردلوف للمتفجرات في دزيرجينسك وانفجارات قرب ترسانة للجيش في يوغانيتس، بحسب «أسترا»؛ دون تأكيد رسمي.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/fires-explosions-reported-in-russias-nizhny-novgorod-oblast-amid-drone-attack/"
+   }
+  },
+  {
    "id": "20261204-0205-kospi-bull-market",
    "time": "2026-12-04T02:05:00Z",
    "theater": "markets",
@@ -23,6 +35,18 @@
    "source": {
     "name": "Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-stocks-rise-20-in-seven-sessions-as-chipmakers-climb"
+   }
+  },
+  {
+   "id": "20261204-0200-star-helena-blockade-run",
+   "time": "2026-12-04T02:00:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "The Iran-linked bulk carrier Star Helena leaves Bandar Khomeini, transits Hormuz and heads through the Gulf of Oman toward Brazil, testing the US blockade, per MarineTraffic data cited by Gulf News.",
+   "ar": "ناقلة البضائع «ستار هيلينا» المرتبطة بإيران تغادر بندر الخميني وتعبر هرمز متجهة عبر خليج عُمان إلى البرازيل، في اختبار للحصار الأميركي، بحسب بيانات «مارين ترافيك» التي نقلتها «غلف نيوز».",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828"
    }
   },
   {
@@ -83,6 +107,18 @@
    "source": {
     "name": "US State Department",
     "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/8th-meeting-of-u-s-eu-dialogue-on-china/"
+   }
+  },
+  {
+   "id": "20261203-2128-trump-warsh-cut-rates",
+   "time": "2026-12-03T21:28:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump says Fed Chair Kevin Warsh phoned him to praise the economy and urges a rate cut, though markets price a quarter-point hike at the Fed's 8–9 December meeting.",
+   "ar": "ترامب يقول إن رئيس الاحتياطي الفدرالي كيفن وارش اتصل به مشيداً بالاقتصاد ويطالب بخفض الفائدة، فيما ترجّح الأسواق رفعها ربع نقطة في اجتماع 8–9 كانون الأول.",
+   "source": {
+    "name": "Fox Business",
+    "url": "https://www.foxbusiness.com/politics/trump-dismisses-feds-inflation-yips-says-strong-economy-demands-lower-rates"
    }
   },
   {
@@ -1752,42 +1788,6 @@
    "source": {
     "name": "AP via KDH News",
     "url": "https://kdhnews.com/news/politics/netanyahu-backed-off-from-striking-iran-after-failing-to-get-us-support-officials-say/article_0b8a1fbd-98e7-5cc7-a803-4c37721d173a.html"
-   }
-  },
-  {
-   "id": "20261201-1139-xi-kim-talks-beijing",
-   "time": "2026-12-01T11:39:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "Xi Jinping holds a welcome ceremony for Kim Jong Un at Beijing's Great Hall of the People, followed by about 2 hours of talks, Chinese state broadcaster CCTV reports.",
-   "ar": "شي جين بينغ يقيم مراسم استقبال لكيم جونغ أون في قاعة الشعب الكبرى في بكين، تلتها محادثات استمرت نحو ساعتين، بحسب التلفزيون الصيني الرسمي CCTV.",
-   "source": {
-    "name": "CCTV via ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-01/kim-jong-un-visits-china-for-first-state-visit/107449288"
-   }
-  },
-  {
-   "id": "20261201-1113-hezbollah-sitin-explosives-case",
-   "time": "2026-12-01T11:13:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Large crowds of Hezbollah supporters gather at Galerie Semaan and head toward the road to Baabda Palace, protesting a cabinet item referring the Dahr al-Baidar explosives case to the Judicial Council.",
-   "ar": "حشود كبيرة من مناصري حزب الله تتجمع عند غاليري سمعان وتتجه نحو الطريق المؤدي إلى قصر بعبدا، احتجاجاً على بند إحالة ملف متفجرات ضهر البيدر إلى المجلس العدلي في جلسة مجلس الوزراء.",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/en/news/1763734"
-   }
-  },
-  {
-   "id": "20261201-1046-nuseirat-strike",
-   "time": "2026-12-01T10:46:00Z",
-   "theater": "mideast",
-   "status": "reported",
-   "en": "An Israeli airstrike west of Gaza's Nuseirat camp kills at least 1 person and wounds many others, a source at Al-Awda Hospital tells Al Jazeera.",
-   "ar": "غارة إسرائيلية غرب مخيم النصيرات في غزة تقتل شخصاً واحداً على الأقل وتصيب كثيرين، بحسب مصدر في مستشفى العودة لقناة الجزيرة.",
-   "source": {
-    "name": "Al Jazeera via Middle East Eye",
-    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-air-strike-kills-one-near-gazas-nuseirat-camp"
    }
   }
  ]
