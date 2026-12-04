@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-04T05:08:30Z",
+ "updated": "2026-12-04T06:08:49Z",
  "items": [
+  {
+   "id": "20261204-0449-rbi-hikes-50bp-to-6pct",
+   "time": "2026-12-04T04:49:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "The Reserve Bank of India raises its repo rate by 50 basis points to 6%, double the expected 25-point hike, and lifts its growth forecast to 7.5%.",
+   "ar": "بنك الاحتياطي الهندي يرفع سعر إعادة الشراء 50 نقطة أساس إلى 6%، أي ضعف الزيادة المتوقعة البالغة 25 نقطة، ويرفع توقعاته للنمو إلى 7.5%.",
+   "source": {
+    "name": "The Week",
+    "url": "https://www.theweek.in/news/biz-tech/2026/12/04/rbi-raises-repo-rate-to-6-percent-dec.html"
+   }
+  },
   {
    "id": "20261204-0320-nasdaq-futures-ai-revenue-miss",
    "time": "2026-12-04T03:20:00Z",
@@ -59,6 +71,18 @@
    "source": {
     "name": "The New York Times via Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-pushing-trump-to-approve-military-op-that-would-see-thousands-of-iranian-civilians-killed-report/"
+   }
+  },
+  {
+   "id": "20261204-0054-temryuk-port-drone-attack",
+   "time": "2026-12-04T00:54:00Z",
+   "theater": "russia",
+   "status": "reported",
+   "en": "Explosions are reported at Russia's Temryuk port in Krasnodar Krai, a major liquefied petroleum gas export hub, during a Ukrainian drone attack, per ASTRA.",
+   "ar": "انفجارات في مرفأ تيمريوك الروسي في إقليم كراسنودار، أحد أبرز مراكز تصدير الغاز البترولي المسال، خلال هجوم بمسيّرات أوكرانية، بحسب «أسترا».",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/explosions-reported-at-temryuk-port-amid-ukrainian-drone-attack/"
    }
   },
   {
@@ -1764,30 +1788,6 @@
    "source": {
     "name": "dpa",
     "url": "https://www.yahoo.com/news/world/articles/rutte-nato-wont-intercept-russian-134841694.html"
-   }
-  },
-  {
-   "id": "20261201-1237-eisenkot-bennett-coalition-deal",
-   "time": "2026-12-01T12:37:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Gadi Eisenkot's Yashar party says it has reached a coalition agreement with Naftali Bennett's B'Yachad, a major step toward forming Israel's next government.",
-   "ar": "حزب «يشار» بزعامة غادي آيزنكوت يعلن التوصل إلى اتفاق ائتلافي مع حزب «بياحد» بزعامة نفتالي بينيت، في خطوة كبيرة نحو تشكيل الحكومة الإسرائيلية المقبلة.",
-   "source": {
-    "name": "AFP via Arab News",
-    "url": "https://www.arabnews.com/middle-east/israels-eisenkot-agrees-coalition-deal-with-key-partners-bennett-lapid-3014753"
-   }
-  },
-  {
-   "id": "20261201-1222-netanyahu-backed-off-iran-strike",
-   "time": "2026-12-01T12:22:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Netanyahu backed off a planned strike on Iran this week after failing to win US support, two regional officials tell AP; his office calls the report 'fake news'.",
-   "ar": "نتنياهو تراجع عن ضربة كان يخطط لها ضد إيران هذا الأسبوع بعدما فشل في نيل دعم أميركي، بحسب مسؤولَين إقليميين لوكالة «أسوشيتد برس»؛ ومكتبه يصف التقرير بأنه «أخبار كاذبة».",
-   "source": {
-    "name": "AP via KDH News",
-    "url": "https://kdhnews.com/news/politics/netanyahu-backed-off-from-striking-iran-after-failing-to-get-us-support-officials-say/article_0b8a1fbd-98e7-5cc7-a803-4c37721d173a.html"
    }
   }
  ]
