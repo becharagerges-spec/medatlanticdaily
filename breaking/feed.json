@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-04T19:07:50Z",
+ "updated": "2026-12-04T20:08:41Z",
  "items": [
+  {
+   "id": "20261204-1930-scotus-hasan-execution",
+   "time": "2026-12-04T19:30:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US Supreme Court refuses to halt the firing-squad execution of Fort Hood gunman Nidal Hasan, who killed 13 in 2009; the military's first execution since 1961 is set for Saturday.",
+   "ar": "المحكمة العليا الأميركية ترفض وقف إعدام منفّذ هجوم فورت هود نضال حسن رمياً بالرصاص، بعدما قتل 13 شخصاً عام 2009؛ وأول إعدام عسكري منذ 1961 مقرّر السبت.",
+   "source": {
+    "name": "AP"
+   }
+  },
   {
    "id": "20261204-1839-bolton-sentenced-6-months",
    "time": "2026-12-04T18:39:00Z",
@@ -226,6 +237,18 @@
    "source": {
     "name": "JNS",
     "url": "https://www.jns.org/news/israel-news/netanyahu-offers-oct-7-inquiry-judicial-reform-freeze-in-renewed-unity-appeal"
+   }
+  },
+  {
+   "id": "20261204-1103-iran-hackers-us-jails",
+   "time": "2026-12-04T11:03:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "An Iran-linked hacking group breached technology providers serving US jails, stole data and sent bomb threats through inmates' tablets; officials in Texas, Iowa and Oklahoma confirm the threats, Reuters reports.",
+   "ar": "مجموعة قراصنة مرتبطة بإيران اخترقت شركات تقنية تخدم سجوناً أميركية وسرقت بيانات وأرسلت تهديدات بالتفجير عبر أجهزة السجناء اللوحية؛ ومسؤولون في تكساس وأيوا وأوكلاهوما يؤكدون التهديدات، بحسب رويترز.",
+   "source": {
+    "name": "Reuters via Iran International",
+    "url": "https://www.iranintl.com/en/202612045507"
    }
   },
   {
@@ -1768,29 +1791,6 @@
    "source": {
     "name": "GCC General Secretariat via Beirut 24",
     "url": "https://www.beirut24.org/2026/12/02/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A-%D9%86%D8%AF%D8%B9%D9%85-%D9%83%D8%A7%D9%81%D8%A9-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7/"
-   }
-  },
-  {
-   "id": "20261202-0256-lithuania-kaliningrad-troops",
-   "time": "2026-12-02T02:56:00Z",
-   "theater": "europe",
-   "status": "reported",
-   "en": "Lithuanian President Gitanas Nauseda says Lithuania will deploy more military units to its border with Russia's Kaliningrad region over possible Russian provocations, per the Kyiv Independent.",
-   "ar": "الرئيس الليتواني غيتاناس ناوسيدا يقول إن ليتوانيا ستنشر وحدات عسكرية إضافية على حدودها مع منطقة كالينينغراد الروسية تحسّباً لاستفزازات روسية محتملة، بحسب «كييف إندبندنت».",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/lithuania-to-reinforce-troops-along-russias-kaliningrad-border-amid-threat-of-provocations/"
-   }
-  },
-  {
-   "id": "20261202-0153-lutnick-will-testify",
-   "time": "2026-12-02T01:53:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "Commerce Secretary Lutnick agrees to a closed-door interview under oath with the Senate Banking Committee on 17 December over Nvidia chip exports, Chairman Tim Scott's office says, per Politico.",
-   "ar": "وزير التجارة الأميركي لوتنيك يوافق على مقابلة مغلقة تحت القسم مع لجنة المصارف في مجلس الشيوخ في 17 كانون الأول بشأن صادرات رقائق إنفيديا، بحسب مكتب رئيس اللجنة تيم سكوت («بوليتيكو»).",
-   "source": {
-    "name": "Politico"
    }
   }
  ]
