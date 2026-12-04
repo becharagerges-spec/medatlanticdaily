@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-04T03:10:28Z",
+ "updated": "2026-12-04T04:08:37Z",
  "items": [
+  {
+   "id": "20261204-0320-nasdaq-futures-ai-revenue-miss",
+   "time": "2026-12-04T03:20:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Nasdaq 100 futures fall 1.4% and bitcoin drops 3.4% to $51,857 after a Wall Street Journal report that Sam Altman's AI company is behind its fourth-quarter revenue target.",
+   "ar": "عقود ناسداك 100 الآجلة تتراجع 1.4% والبيتكوين يهبط 3.4% إلى 51,857 دولاراً بعد تقرير لـ«وول ستريت جورنال» عن تأخّر شركة سام ألتمان للذكاء الاصطناعي عن هدف إيرادات الربع الرابع.",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates"
+   }
+  },
   {
    "id": "20261204-0205-kospi-bull-market",
    "time": "2026-12-04T02:05:00Z",
@@ -11,6 +23,18 @@
    "source": {
     "name": "Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-stocks-rise-20-in-seven-sessions-as-chipmakers-climb"
+   }
+  },
+  {
+   "id": "20261204-0127-netanyahu-iran-op-civilians",
+   "time": "2026-12-04T01:27:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "New York Times reporter Jonathan Swan says Netanyahu is pressing Trump to approve a new Iran operation hitting energy and civilian infrastructure that would kill thousands of civilians; Vance opposes another round.",
+   "ar": "مراسل «نيويورك تايمز» جوناثان سوان يقول إنّ نتنياهو يضغط على ترامب للموافقة على عملية جديدة ضد إيران تستهدف منشآت الطاقة والبنى المدنية وتقتل آلاف المدنيين، فيما يعارض فانس جولة جديدة.",
+   "source": {
+    "name": "The New York Times via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-pushing-trump-to-approve-military-op-that-would-see-thousands-of-iranian-civilians-killed-report/"
    }
   },
   {
@@ -1764,30 +1788,6 @@
    "source": {
     "name": "Al Jazeera via Middle East Eye",
     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-air-strike-kills-one-near-gazas-nuseirat-camp"
-   }
-  },
-  {
-   "id": "20261201-0952-kyiv-daytime-strike",
-   "time": "2026-12-01T09:52:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "The death toll from a rare daytime Russian missile and drone attack on Kyiv and other Ukrainian cities rises to 6, with dozens wounded, Ukrainian authorities say.",
-   "ar": "ارتفاع حصيلة الهجوم الروسي النهاري النادر بالصواريخ والمسيّرات على كييف ومدن أوكرانية أخرى إلى 6 قتلى وعشرات الجرحى، بحسب السلطات الأوكرانية.",
-   "source": {
-    "name": "AP via CTV News",
-    "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/russian-aerial-attack-on-kyiv-and-other-areas-of-ukraine-kills-6-wounds-dozens-others/"
-   }
-  },
-  {
-   "id": "20261201-0951-china-funds-selling",
-   "time": "2026-12-01T09:51:00Z",
-   "theater": "markets",
-   "status": "reported",
-   "en": "Chinese authorities warned investment funds against heavy selling after a stock market rout, Bloomberg reports.",
-   "ar": "السلطات الصينية حذّرت صناديق الاستثمار من البيع المكثّف بعد انهيار في سوق الأسهم، بحسب «بلومبرغ».",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-warned-funds-against-heavy-selling-after-stock-market-rout"
    }
   }
  ]
