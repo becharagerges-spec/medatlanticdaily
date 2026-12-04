@@ -1,4 +1,5 @@
-<!doctype html><html lang="en"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><style id="ma-breaking-btn-v4">
+<!doctype html><html lang="en"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><meta name="ma-site-tool" content="v2.3">
+<style id="ma-breaking-btn-v4">
 @view-transition{navigation:auto}
 .mabk-top{position:absolute;right:0;top:50%;transform:translateY(-50%);display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px 0 14px;font-size:14px!important;border-radius:999px;background:#C2413A;color:#fff!important;font:700 13px/1 var(--f-ui);letter-spacing:.02em;text-decoration:none!important;box-shadow:0 6px 16px -8px rgba(194,65,58,.8);-webkit-tap-highlight-color:transparent;z-index:2}
 #l-ar:checked ~ .page .mabk-top{font-family:var(--f-ar);font-size:14px;letter-spacing:0}
@@ -61,6 +62,14 @@ and a second round button sits in the bottom bar after On Air */
 @media (max-width:364px){.dock .btn:not(.mabk-dock):not(.makj-dock),.dock .nv>label{width:38px}.dock .bl{font-size:9.5px}.dock .btn.makj-dock,html.js .dockwrap.mini .dock .btn.makj-dock{width:38px;height:38px}.dock .btn.mabk-dock,html.js .dockwrap.mini .dock .btn.mabk-dock{min-width:80px}}
 @media (max-width:340px){.dock .btn:not(.mabk-dock):not(.makj-dock),.dock .nv>label{width:35px}.dock .btn.mabk-dock,html.js .dockwrap.mini .dock .btn.mabk-dock{min-width:74px}}
 @media (prefers-reduced-motion: reduce){.madoc-band,.madoc-dock{animation-duration:3s}}
+/* v2.2: a banner title is never broken inside a word (Bechara: "The Documentaries word should be one word and not cut in half"):
+the title stays on one line and shrinks with the screen and with the reader's text size; the arrow and icon give way first */
+.mapair .makj-bt b{white-space:nowrap;overflow-wrap:normal;word-break:keep-all;hyphens:none}
+.mapair .makj-bt small{overflow-wrap:normal;word-break:keep-all;hyphens:none}
+@media (max-width:560px){.mapair .makj-go{display:none}.mapair .makj-band{padding:10px 9px;gap:8px}.mapair .makj-bi{width:30px;height:30px}.mapair .makj-bi svg{width:18px;height:18px}.mapair .makj-bt b,#l-ar:checked ~ .page .mapair .makj-bt b{font-size:clamp(12.5px,3.9vw,16px)}.mapair .makj-bt small{font-size:clamp(10.5px,3vw,12.5px)}}
+@media (max-width:380px){.mapair .makj-bi{display:none}.mapair .makj-band{padding:10px 10px}}
+#fs-l:checked ~ .page .mapair .makj-bt b,#fs-xl:checked ~ .page .mapair .makj-bt b{font-size:clamp(11.5px,3.4vw,16px)}
+#fs-xl:checked ~ .page .mapair .makj-bi{display:none}
 
 /* v1.7: Key Judgments banner under the markets strip; v1.8: the strategic picture moves up right under it (no empty band) */
 .makj-band + .brief,.makj-band + section{margin-top:6px!important;padding-top:14px!important}
