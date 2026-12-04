@@ -1,6 +1,99 @@
 {
- "updated": "2026-12-03T19:54:03Z",
+ "updated": "2026-12-04T00:19:07Z",
  "items": [
+  {
+   "id": "20261204-R1-china-taiwan-taichung-kmt",
+   "time": "2026-12-04T00:20:00Z",
+   "round": "R1",
+   "theater": "china",
+   "confidence": "moderate",
+   "head": {
+    "en": "The Democratic Progressive Party's unexpected win in Taichung is likely to unsettle the Nationalists' 2028 presidential nomination, and with it the party Beijing counts on for a softer cross-strait line.",
+    "ar": "يُرجَّح أن يربك فوز الحزب الديمقراطي التقدمي غير المتوقع في تايتشونغ معركة ترشيح حزب الكومينتانغ للرئاسة عام 2028، ومعه الحزب الذي تعوّل عليه بكين لخطّ أكثر ليونة عبر المضيق."
+   },
+   "text": {
+    "en": "In a CSIS ChinaPower conversation, New York Times chief China correspondent Chris Buckley said the result is \"going to reverberate\", that a leading Nationalist figure \"lost in her own backyard, so to speak\", and that this \"can have consequences not just for Taiwanese politics\". He tied it to the Nationalists' next presidential nomination and to cross-strait and U.S.-Taiwan relations; he predicted neither the nominee nor the outcome. Our assessment: a defeat in a Nationalist stronghold weakens the candidates who argue for closer engagement with Beijing and gives the party's internal contest a reason to stretch into 2027; Beijing loses a predictable partner in the interval. The alternative reading is that the loss stays local and the nomination is settled on other grounds.",
+    "ar": "قال كبير مراسلي «نيويورك تايمز» في الصين، كريس باكلي، في حوار نظّمه برنامج «تشاينا باور» في مركز الدراسات الاستراتيجية والدولية، إنّ النتيجة «سيكون لها صدى»، وإنّ شخصية بارزة في الكومينتانغ «خسرت في عقر دارها إن صحّ التعبير»، وإنّ ذلك «قد تكون له تبعات لا تقتصر على السياسة التايوانية». وربط ذلك بترشيح الحزب للرئاسة المقبلة وبالعلاقات عبر المضيق والعلاقات الأميركية التايوانية، من دون أن يتوقّع هوية المرشح أو النتيجة. تقديرنا: هزيمة في معقل للكومينتانغ تُضعف المرشحين الداعين إلى تقارب أكبر مع بكين، وتمنح المنافسة الداخلية في الحزب سبباً للامتداد إلى عام 2027، فتخسر بكين في هذه الفترة شريكاً يمكن توقّع سلوكه. القراءة البديلة أن تبقى الخسارة محلية ويُحسم الترشيح لاعتبارات أخرى."
+   },
+   "watch": {
+    "en": "Statements from Nationalist leaders on the timing and rules of the 2028 nomination, and Beijing's official reaction to the local results.",
+    "ar": "تصريحات قادة الكومينتانغ بشأن توقيت ترشيح 2028 وقواعده، وردّ فعل بكين الرسمي على نتائج الانتخابات المحلية."
+   },
+   "basis": [
+    {
+     "channel": "Center for Strategic & International Studies",
+     "title": {
+      "en": "Taiwan's 2026 Local Election Dynamics: A Conversation with Chris Buckley and Shelley Rigger",
+      "ar": "ديناميات الانتخابات المحلية في تايوان 2026: حوار مع كريس باكلي وشيلي ريغر"
+     },
+     "date": "3 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=BZahytMYg70",
+     "speaker": {
+      "en": "Chris Buckley, New York Times chief China correspondent",
+      "ar": "كريس باكلي، كبير مراسلي نيويورك تايمز في الصين"
+     },
+     "quote": {
+      "en": "that can have consequences not just for Taiwanese politics",
+      "ar": "قد تكون له تبعات لا تقتصر على السياسة التايوانية"
+     }
+    }
+   ]
+  },
+  {
+   "id": "20261204-R1-usa-nvidia-senate-scrutiny",
+   "time": "2026-12-04T00:20:00Z",
+   "round": "R1",
+   "theater": "usa",
+   "confidence": "low",
+   "head": {
+    "en": "Senate scrutiny of Nvidia has widened from chip smuggling to the company's dealings with federal regulators and Jensen Huang's calls with the White House, which keeps its China sales under political review.",
+    "ar": "اتّسع تدقيق مجلس الشيوخ في «إنفيديا» من تهريب الرقائق إلى تعاملات الشركة مع الجهات الرقابية الاتحادية واتصالات جنسن هوانغ بالبيت الأبيض، ما يُبقي مبيعاتها إلى الصين تحت المراجعة السياسية."
+   },
+   "text": {
+    "en": "At a Senate hearing shown by PBS NewsHour, Senator Elizabeth Warren asked Huang whether he had been personally questioned by federal authorities. He said he did not recall being questioned, that \"my books and records are preserved at the moment\" and that \"we have conversations with the SEC\". In a clip shown by NBC News, Senator Mark Warner asked about the 11 days Huang was out as chief executive; Huang said President Trump called him twice and that he had one call with Vice President Vance. Neither exchange establishes wrongdoing. Our assessment: senators from both parties now hold three lines of inquiry into one company, so any easing of chip sales to China is likely to face hearings and holds.",
+    "ar": "في جلسة لمجلس الشيوخ بثّها برنامج «بي بي إس نيوز آور»، سألت السيناتورة إليزابيث وارن هوانغ عمّا إذا كانت السلطات الاتحادية قد استجوبته شخصياً. فقال إنه لا يتذكّر أنه استُجوب، وإنّ «دفاتري وسجلاتي محفوظة في الوقت الحالي»، وإنّ «لدينا محادثات مع هيئة الأوراق المالية والبورصات». وفي مقطع بثّته «إن بي سي نيوز»، سأل السيناتور مارك وارنر عن الأيام الأحد عشر التي غاب فيها هوانغ عن رئاسة الشركة التنفيذية، فقال هوانغ إنّ الرئيس ترامب اتصل به مرتين وإنه أجرى اتصالاً واحداً مع نائب الرئيس فانس. ولا يثبت أيّ من التبادلين مخالفة. تقديرنا: بات لدى أعضاء من الحزبين ثلاثة خطوط تحقيق في شركة واحدة، لذا يُرجَّح أن يواجه أيّ تخفيف لمبيعات الرقائق إلى الصين جلسات استماع وعرقلة في المجلس."
+   },
+   "watch": {
+    "en": "Any Senate committee request for Nvidia documents, or a Commerce Department decision on chip export licences for China.",
+    "ar": "أيّ طلب من لجنة في مجلس الشيوخ للحصول على وثائق «إنفيديا»، أو قرار من وزارة التجارة بشأن تراخيص تصدير الرقائق إلى الصين."
+   },
+   "basis": [
+    {
+     "channel": "PBS NewsHour",
+     "title": {
+      "en": "WATCH: Sen. Warren asks Jensen Huang if Nvidia has been questioned by DOJ",
+      "ar": "شاهد: السيناتورة وارن تسأل جنسن هوانغ إن كانت وزارة العدل قد استجوبت إنفيديا"
+     },
+     "date": "3 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=7-e7cMN3ALM",
+     "speaker": {
+      "en": "Jensen Huang, Nvidia chief executive",
+      "ar": "جنسن هوانغ، الرئيس التنفيذي لإنفيديا"
+     },
+     "quote": {
+      "en": "We have conversations with the SEC.",
+      "ar": "لدينا محادثات مع هيئة الأوراق المالية والبورصات."
+     }
+    },
+    {
+     "channel": "NBC News",
+     "title": {
+      "en": "Warner questions Jensen Huang about his calls with Trump while not Nvidia's CEO",
+      "ar": "وارنر يسأل جنسن هوانغ عن اتصالاته بترامب حين لم يكن الرئيس التنفيذي لإنفيديا"
+     },
+     "date": "3 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=MWCxVnO6zco",
+     "speaker": {
+      "en": "Jensen Huang, Nvidia chief executive",
+      "ar": "جنسن هوانغ، الرئيس التنفيذي لإنفيديا"
+     },
+     "quote": {
+      "en": "I had one call with the Vice President.",
+      "ar": "أجريت اتصالاً واحداً مع نائب الرئيس."
+     }
+    }
+   ]
+  },
   {
    "id": "20261203-R3-israel-eisenkot-mandate",
    "time": "2026-12-03T19:55:00Z",
