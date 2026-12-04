@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-04T07:08:21Z",
+ "updated": "2026-12-04T08:10:23Z",
  "items": [
+  {
+   "id": "20261204-0745-brent-slips-after-2-5pct-drop",
+   "time": "2026-12-04T07:45:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Brent crude slips 0.9% to $92.07 a barrel on Friday after a 2.5% drop on Thursday to $92.94, as US crude stocks rise 3.3 million barrels.",
+   "ar": "خام برنت يتراجع 0.9% إلى 92.07 دولاراً للبرميل يوم الجمعة بعد هبوطه 2.5% يوم الخميس إلى 92.94 دولاراً، مع ارتفاع مخزونات الخام الأميركية 3.3 ملايين برميل.",
+   "source": {
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/"
+   }
+  },
   {
    "id": "20261204-0628-kospi-nikkei-ai-reversal",
    "time": "2026-12-04T06:28:00Z",
@@ -205,6 +217,18 @@
    }
   },
   {
+   "id": "20261203-2057-rubio-russia-not-serious",
+   "time": "2026-12-03T20:57:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "Secretary of State Rubio told NATO counterparts that Russia is not serious about a Ukraine peace deal, contradicting Trump's more optimistic envoys, Bloomberg and the Wall Street Journal report, citing people familiar.",
+   "ar": "وزير الخارجية الأميركي روبيو أبلغ نظراءه في الناتو أن روسيا ليست جادة في التوصل إلى اتفاق سلام في أوكرانيا، خلافاً لتفاؤل مبعوثي ترامب، بحسب «بلومبرغ» و«وول ستريت جورنال» نقلاً عن مطّلعين.",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/rubio-told-nato-allies-russia-isn-t-serious-about-ukraine-peace"
+   }
+  },
+  {
    "id": "20261203-2047-germany-iris-t-summons-russia",
    "time": "2026-12-03T20:47:00Z",
    "theater": "europe",
@@ -233,11 +257,11 @@
    "time": "2026-12-03T19:59:00Z",
    "theater": "lebanon",
    "status": "reported",
-   "en": "Hezbollah supporters rally for a third straight night in Beirut, blocking Salim Salam road and burning tyres on the old airport road, as the army deploys heavily, per Daily Beirut.",
-   "ar": "مناصرو حزب الله يتظاهرون لليلة الثالثة على التوالي في بيروت، فيقطعون طريق سليم سلام ويحرقون الإطارات على طريق المطار القديمة، فيما ينتشر الجيش بكثافة، بحسب «ديلي بيروت».",
+   "en": "Hezbollah supporters protest a third night near Beirut's Grand Serail, clashing with troops past midnight; the army fires tear gas and briefly closes roads into Ain el-Remmaneh and Hadath, per NNA.",
+   "ar": "مناصرو حزب الله يتظاهرون لليلة الثالثة قرب السراي الحكومي في بيروت ويشتبكون مع الجيش حتى ما بعد منتصف الليل؛ والجيش يطلق الغاز المسيل للدموع ويقفل مؤقتاً مداخل عين الرمانة والحدث، بحسب الوكالة الوطنية.",
    "source": {
-    "name": "Daily Beirut",
-    "url": "https://dailybeirut.com/en/lebanon-news/new-moves-hezbollah-supporters-eve-friday-popular-anger/"
+    "name": "NNA via Al-Araby Al-Jadeed",
+    "url": "https://www.alaraby.co.uk/politics/%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%AD%D8%B4%D8%AF-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%87-%D9%81%D9%8A-%D8%AC%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%BA%D8%B6%D8%A8-%D8%A8%D8%B9%D8%AF-%D9%84%D9%8A%D9%84%D8%A9-%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA"
    }
   },
   {
@@ -1764,30 +1788,6 @@
    "source": {
     "name": "Safir al-Shamal",
     "url": "https://safiralchamal.com/2026/12/01/745648/"
-   }
-  },
-  {
-   "id": "20261201-1535-irgc-counter-us-blockade",
-   "time": "2026-12-01T15:35:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "A Revolutionary Guards navy official, Ali Mohammadi, tells Fars Iran will soon implement plans to counter the US naval blockade, possibly targeting US interests in the Arabian Sea and Gulf of Oman.",
-   "ar": "مسؤول في بحرية الحرس الثوري، علي محمدي، يقول لوكالة فارس إن إيران ستنفّذ قريباً خططاً لمواجهة الحصار البحري الأميركي، قد تشمل استهداف مصالح أميركية في بحر العرب وخليج عُمان.",
-   "source": {
-    "name": "Reuters via Investing.com",
-    "url": "https://www.investing.com/news/commodities-news/iran-will-soon-carry-out-plans-to-counter-us-blockade-guards-navy-official-says-5059143"
-   }
-  },
-  {
-   "id": "20261201-1438-huang-congress-spy",
-   "time": "2026-12-01T14:38:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Nvidia CEO Jensen Huang concedes to House lawmakers for the first time that Nvidia AI chips were diverted to China, reversing earlier denials; Nvidia shares fall.",
-   "ar": "الرئيس التنفيذي لإنفيديا جنسن هوانغ يقرّ للمرة الأولى أمام نواب أميركيين بأن رقائق إنفيديا للذكاء الاصطناعي هُرّبت إلى الصين، متراجعاً عن نفي سابق؛ وأسهم الشركة تتراجع.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
    }
   }
  ]
