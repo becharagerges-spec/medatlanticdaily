@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-04T20:08:41Z",
+ "updated": "2026-12-04T22:13:04Z",
  "items": [
+  {
+   "id": "20261204-2203-nvidia-delays-10q",
+   "time": "2026-12-04T22:03:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Nvidia delays its quarterly 10-Q filing for the quarter ended 25 October while it reviews its disclosures and chip exports to Taiwan, Bloomberg reports.",
+   "ar": "إنفيديا تؤجّل تقديم تقريرها الفصلي 10-Q عن الربع المنتهي في 25 تشرين الأول ريثما تراجع إفصاحاتها وصادرات رقائقها إلى تايوان، بحسب «بلومبرغ».",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
+   }
+  },
   {
    "id": "20261204-1930-scotus-hasan-execution",
    "time": "2026-12-04T19:30:00Z",
@@ -10,6 +22,54 @@
    "ar": "المحكمة العليا الأميركية ترفض وقف إعدام منفّذ هجوم فورت هود نضال حسن رمياً بالرصاص، بعدما قتل 13 شخصاً عام 2009؛ وأول إعدام عسكري منذ 1961 مقرّر السبت.",
    "source": {
     "name": "AP"
+   }
+  },
+  {
+   "id": "20261204-1929-vance-qatar-uae-iran",
+   "time": "2026-12-04T19:29:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "Vice President JD Vance, with Bessent, Witkoff and Kushner, met senior Qatari and Emirati officials at the White House to coordinate messages to Iran, Axios reports citing 2 US sources.",
+   "ar": "نائب الرئيس الأميركي جي دي فانس التقى، مع بيسنت وويتكوف وكوشنر، مسؤولين قطريين وإماراتيين كباراً في البيت الأبيض لتنسيق الرسائل إلى إيران، بحسب «أكسيوس» نقلاً عن مصدرين أميركيين.",
+   "source": {
+    "name": "Axios via Ynet",
+    "url": "https://www.ynetnews.com/article/2qt297h4b"
+   }
+  },
+  {
+   "id": "20261204-1920-kyiv-ballistic-2-dead",
+   "time": "2026-12-04T19:20:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "A Russian ballistic missile and drone attack on Kyiv on Friday evening kills at least 2 people and wounds 12, Mayor Vitali Klitschko and the city military administration say.",
+   "ar": "هجوم روسي بالصواريخ الباليستية والمسيّرات على كييف مساء الجمعة يقتل شخصين على الأقل ويجرح 12، بحسب رئيس البلدية فيتالي كليتشكو والإدارة العسكرية للمدينة.",
+   "source": {
+    "name": "Kyiv Post",
+    "url": "https://www.kyivpost.com/post/92114"
+   }
+  },
+  {
+   "id": "20261204-1913-lebanon-army-rockets-wadi-khaled",
+   "time": "2026-12-04T19:13:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Lebanon's army seizes 9 Fagot and OG-9 rocket projectiles smuggled from Syria through an illegal crossing in the Shiba–Wadi Khaled area of the north, and army intelligence pursues those involved.",
+   "ar": "الجيش اللبناني يضبط 9 مقذوفات صاروخية من نوعَي «فاغوت» و«OG-9» مهرّبة من سوريا عبر معبر غير شرعي في منطقة الشيبيه–وادي خالد شمالاً، ومخابرات الجيش تلاحق المتورطين.",
+   "source": {
+    "name": "IMLebanon",
+    "url": "https://www.imlebanon.org/2026/12/04/shipment-of-missiles/"
+   }
+  },
+  {
+   "id": "20261204-1840-eisenkot-security-chiefs-iran",
+   "time": "2026-12-04T18:40:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Gadi Eisenkot met Mossad chief Roman Gofman, army chief Eyal Zamir, intelligence chief Shlomi Binder and Defence Minister Israel Katz for a briefing apparently on Iran, Channel 12 reports.",
+   "ar": "غادي آيزنكوت التقى رئيس الموساد رومان غوفمان ورئيس الأركان إيال زامير ورئيس الاستخبارات العسكرية شلومي بيندر ووزير الدفاع يسرائيل كاتس في إحاطة تتمحور على ما يبدو حول إيران، بحسب «القناة 12».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/report-eisenkot-meets-top-security-chiefs-for-briefing-apparently-focused-on-iran"
    }
   },
   {
@@ -1731,66 +1791,6 @@
    "source": {
     "name": "Middle East Eye",
     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-armed-forces-say-houthi-sites-targetted-marib"
-   }
-  },
-  {
-   "id": "20261202-0645-tibon-benbarak-posts",
-   "time": "2026-12-02T06:45:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Noam Tibon is set to be environmental protection minister and Ram Ben-Barak deputy foreign minister in Eisenkot's planned government, per The Jerusalem Post.",
-   "ar": "نوعام تيبون مرشّح لتولّي وزارة حماية البيئة ورام بن باراك منصب نائب وزير الخارجية في الحكومة التي يعتزم آيزنكوت تشكيلها، بحسب «جيروزاليم بوست».",
-   "source": {
-    "name": "The Jerusalem Post",
-    "url": "https://www.jpost.com/israel-election-2026/2026-12-02/live-updates-916805"
-   }
-  },
-  {
-   "id": "20261202-0520-operation-milestone-outposts",
-   "time": "2026-12-02T05:20:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israel's army says security forces have dismantled 8 illegal settler outposts in the West Bank's Shiloh Valley and detained 8 suspects in Operation Milestone, launched overnight after arson attacks on churches.",
-   "ar": "الجيش الإسرائيلي يعلن أن القوات الأمنية فكّكت 8 بؤر استيطانية غير قانونية في وادي شيلو بالضفة الغربية واعتقلت 8 مشتبهين في عملية «ميلستون» التي انطلقت ليلاً بعد إحراق كنائس.",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-8-outposts-dismantled-so-far-in-west-bank-operation/"
-   }
-  },
-  {
-   "id": "20261202-0451-houthi-media-saudi-strikes-sanaa-hodeidah",
-   "time": "2026-12-02T04:51:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Houthi media Al Masirah and Saba say Saudi strikes hit several Houthi-held cities early Wednesday, including Sanaa and Hodeidah; the Saudi-led coalition has not confirmed the operations, per AFP.",
-   "ar": "إعلام الحوثيين («المسيرة» و«سبأ») يقول إن غارات سعودية استهدفت فجر الأربعاء مدناً عدة خاضعة لسيطرتهم بينها صنعاء والحديدة، فيما لم يؤكد التحالف بقيادة السعودية العمليات، بحسب وكالة الصحافة الفرنسية.",
-   "source": {
-    "name": "AFP via France 24",
-    "url": "https://www.france24.com/en/middle-east/20261202-live-saudi-arabia-strikes-cities-across-yemen-houthi-media-reports"
-   }
-  },
-  {
-   "id": "20261202-0424-eisenkot-lieberman-acting-pm",
-   "time": "2026-12-02T04:24:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Gadi Eisenkot is expected to appoint Avigdor Lieberman acting prime minister and defence minister in his planned government, Israel's N12 reports.",
-   "ar": "غادي آيزنكوت يُتوقَّع أن يعيّن أفيغدور ليبرمان قائماً بأعمال رئيس الحكومة ووزيراً للدفاع في حكومته المرتقبة، بحسب القناة الإسرائيلية N12.",
-   "source": {
-    "name": "N12 via i24NEWS",
-    "url": "https://www.i24news.tv/en/news/international/artc-eisenkot-expected-to-appoint-lieberman-acting-pm-and-defense-minister-reviving-long-vacant-post-report-live-blog"
-   }
-  },
-  {
-   "id": "20261202-0354-gcc-backs-lebanon-government",
-   "time": "2026-12-02T03:54:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "The Gulf Cooperation Council's secretary-general says Gulf states fully support all measures the Lebanese government takes to protect Lebanon's security and sovereignty and extend state control over its territory.",
-   "ar": "الأمين العام لمجلس التعاون الخليجي يؤكد دعم دول المجلس الكامل لكل الإجراءات التي تتخذها الحكومة اللبنانية لحماية أمن لبنان وسيادته وبسط سلطة الدولة على كامل أراضيه.",
-   "source": {
-    "name": "GCC General Secretariat via Beirut 24",
-    "url": "https://www.beirut24.org/2026/12/02/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A-%D9%86%D8%AF%D8%B9%D9%85-%D9%83%D8%A7%D9%81%D8%A9-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7/"
    }
   }
  ]
