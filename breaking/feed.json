@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-05T00:08:16Z",
+ "updated": "2026-12-05T03:08:26Z",
  "items": [
+  {
+   "id": "20261205-0143-eisenkot-declare-government",
+   "time": "2026-12-05T01:43:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Gadi Eisenkot plans to declare by Sunday, before his mandate expires, that he can form a government even without a Haredi draft deal, Israel's Channel 12 reports.",
+   "ar": "غادي آيزنكوت يعتزم الإعلان قبل انتهاء تكليفه يوم الأحد أنه قادر على تشكيل حكومة حتى من دون اتفاق مع الحريديم على التجنيد، بحسب القناة 12 الإسرائيلية.",
+   "source": {
+    "name": "Channel 12 via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-planning-to-declare-he-can-form-govt-even-if-no-haredi-draft-deal-reached/"
+   }
+  },
   {
    "id": "20261204-2317-f16-down-hormuz-pilot-rescued",
    "time": "2026-12-04T23:17:00Z",
@@ -11,6 +23,18 @@
    "source": {
     "name": "CBS News",
     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+   }
+  },
+  {
+   "id": "20261204-2259-coalition-ballistic-missile-riyadh",
+   "time": "2026-12-04T22:59:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says its air defences intercepted and destroyed a Houthi ballistic missile fired toward the Riyadh region early Saturday, the third straight night of attacks on the capital.",
+   "ar": "التحالف بقيادة السعودية يعلن أن دفاعاته الجوية اعترضت ودمّرت صاروخاً باليستياً أطلقه الحوثيون باتجاه منطقة الرياض فجر السبت، في ثالث ليلة متتالية من الهجمات على العاصمة.",
+   "source": {
+    "name": "AFP via Malay Mail",
+    "url": "https://www.malaymail.com/news/world/2026/12/05/saudi-arabia-says-it-intercepts-houthi-missile-targeting-riyadh/246008"
    }
   },
   {
@@ -59,6 +83,18 @@
    "source": {
     "name": "AP via WQDR",
     "url": "https://www.947qdr.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+   }
+  },
+  {
+   "id": "20261204-2043-oil-settles-lower-friday",
+   "time": "2026-12-04T20:43:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Oil settles lower on Friday: Brent falls 1.4% to $91.63 a barrel and US crude 1.4% to $83.15, ending the week down.",
+   "ar": "النفط يغلق على انخفاض يوم الجمعة: برنت يتراجع 1.4% إلى 91.63 دولاراً للبرميل والخام الأميركي 1.4% إلى 83.15 دولاراً، منهياً الأسبوع على خسارة.",
+   "source": {
+    "name": "Bloomberg via Rigzone",
+    "url": "https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/"
    }
   },
   {
@@ -1755,42 +1791,6 @@
    "source": {
     "name": "The Wall Street Journal via Iran International",
     "url": "https://www.iranintl.com/en/202612024006"
-   }
-  },
-  {
-   "id": "20261202-0812-hezbollah-decision-of-discord",
-   "time": "2026-12-02T08:12:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Hezbollah calls the cabinet's referral of the Dahr al-Baidar explosives case to the Judicial Council a 'decision of discord' serving US-Israeli aims, and holds the government responsible.",
-   "ar": "حزب الله يصف إحالة الحكومة ملف متفجرات ضهر البيدر إلى المجلس العدلي بـ«قرار الفتنة» الذي يخدم أهدافاً أميركية-إسرائيلية، ويحمّل السلطة المسؤولية.",
-   "source": {
-    "name": "Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324147-hezbollah-says-lebanon-govt-move-on-explosives-case-a-decision-of-discord"
-   }
-  },
-  {
-   "id": "20261202-0811-uae-quits-sudan-quad",
-   "time": "2026-12-02T08:11:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "The UAE foreign ministry says the Emirates is withdrawing from the US-Egypt-Saudi-UAE Quad on Sudan with immediate effect, will join no talks on Sudan's future and will limit itself to humanitarian work.",
-   "ar": "وزارة الخارجية الإماراتية تعلن انسحاب الإمارات بأثر فوري من المجموعة الرباعية بشأن السودان، وعدم المشاركة في أي مباحثات حول مستقبله، والاكتفاء بالعمل الإنساني.",
-   "source": {
-    "name": "Al-Ain",
-    "url": "https://al-ain.com/article/1796199061"
-   }
-  },
-  {
-   "id": "20261202-0743-russia-852-drones",
-   "time": "2026-12-02T07:43:00Z",
-   "theater": "russia",
-   "status": "confirmed",
-   "en": "Russia's Defence Ministry says it downed 852 Ukrainian drones overnight over 13 regions and Crimea, one of the war's largest attacks; Bryansk's governor says a drone killed 3 in a car.",
-   "ar": "وزارة الدفاع الروسية تقول إنها أسقطت 852 مسيّرة أوكرانية ليلاً فوق 13 منطقة والقرم، في أحد أكبر الهجمات منذ بدء الحرب، ومحافظ بريانسك يقول إن مسيّرة قتلت 3 أشخاص في سيارة.",
-   "source": {
-    "name": "AFP via 24 News HD",
-    "url": "https://www.24newshd.tv/02-Dec-2026/russia-says-shot-852-drones-massive-ukraine-strike"
    }
   }
  ]
