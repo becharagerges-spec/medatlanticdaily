@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-05T13:07:56Z",
+ "updated": "2026-12-05T14:08:14Z",
  "items": [
+  {
+   "id": "20261205-1406-saudi-iran-fms-doha",
+   "time": "2026-12-05T14:06:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi Foreign Minister Prince Faisal bin Farhan meets Iran's Abbas Araghchi at the Doha Forum to discuss regional developments and settling outstanding issues through dialogue, the Saudi Press Agency says.",
+   "ar": "وزير الخارجية السعودي الأمير فيصل بن فرحان يلتقي نظيره الإيراني عباس عراقجي على هامش منتدى الدوحة لبحث التطورات الإقليمية وحلّ القضايا العالقة بالحوار، وفق وكالة الأنباء السعودية.",
+   "source": {
+    "name": "SPA via Arab News",
+    "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-iran-fms-discuss-diplomatic-efforts-to-resolve-regional-tensions-at-doha-forum-3015339"
+   }
+  },
   {
    "id": "20261205-1231-coalition-raids-sanaa-injured",
    "time": "2026-12-05T12:31:00Z",
@@ -42,11 +54,11 @@
    "time": "2026-12-05T11:30:00Z",
    "theater": "lebanon",
    "status": "confirmed",
-   "en": "Hezbollah chief Naim Qassem says Lebanon's government bowed to US dictates serving Israel, calls the Dahr al-Baidar case referral to the Judicial Council a US request, and says the army seeks no clash.",
-   "ar": "الأمين العام لحزب الله نعيم قاسم يقول إن السلطة في لبنان خضعت لإملاءات أميركية لمصلحة إسرائيل، ويصف إحالة ملف ضهر البيدر إلى المجلس العدلي بطلب أميركي، ويؤكد أن الجيش لا يريد التصادم.",
+   "en": "Hezbollah chief Naim Qassem says protests will continue, demands the government drop the Dahr al-Baidar referral to the Judicial Council and free detainees or lose its legitimacy, and says the army seeks no clash.",
+   "ar": "الأمين العام لحزب الله نعيم قاسم يعلن استمرار التحركات، ويطالب الحكومة بالتراجع عن إحالة ملف ضهر البيدر إلى المجلس العدلي والإفراج عن الموقوفين وإلا فقدت شرعيتها، ويؤكد أن الجيش لا يريد التصادم.",
    "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/en/news/1765255"
+    "name": "Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324236-qassem-vows-to-continue-protests-against-government-decisions"
    }
   },
   {
@@ -196,11 +208,11 @@
    "time": "2026-12-05T03:10:00Z",
    "theater": "world",
    "status": "confirmed",
-   "en": "Separatist gunmen attack Barrick's Reko Diq copper-gold project in Pakistan's Balochistan and take at least 30 people hostage, including Australians, as security forces launch a rescue operation; the BLF claims it.",
-   "ar": "مسلحون انفصاليون يهاجمون مشروع ريكو ديك للنحاس والذهب التابع لشركة باريك في بلوشستان الباكستانية ويحتجزون 30 شخصاً على الأقل بينهم أستراليون، وقوات الأمن تطلق عملية تحرير؛ و«جبهة تحرير بلوشستان» تتبنى الهجوم.",
+   "en": "Balochistan's chief minister says the separatist attack on Barrick's Reko Diq mine in Pakistan killed 5 people and 3 militants; about two dozen hostages, including foreigners, remain held and over 950 were secured.",
+   "ar": "رئيس حكومة بلوشستان يقول إن الهجوم الانفصالي على منجم ريكو ديك التابع لباريك في باكستان أوقع 5 قتلى و3 مسلحين، ولا يزال نحو 24 رهينة بينهم أجانب محتجزين فيما أُمّن أكثر من 950 شخصاً.",
    "source": {
-    "name": "AFP via The Federal",
-    "url": "https://thefederal.com/category/international/militants-take-at-least-30-hostage-in-attack-on-pakistans-reko-diq-mining-project-265052"
+    "name": "Arab News",
+    "url": "https://www.arabnews.com/world/pakistan-says-5-killed-as-militants-attack-gold-mine-in-southwest-seize-foreign-hostages-3015292"
    }
   },
   {
@@ -1780,18 +1792,6 @@
    "source": {
     "name": "US State Department",
     "url": "https://x.com/TravelGov/status/2128158449108451519"
-   }
-  },
-  {
-   "id": "20261202-1554-coalition-jazan-missile",
-   "time": "2026-12-02T15:54:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The Saudi-led coalition says it intercepted and destroyed a Houthi ballistic missile aimed at Jazan, after downing Houthi drones aimed at the Riyadh, southern and western regions earlier on Wednesday.",
-   "ar": "التحالف بقيادة السعودية يعلن اعتراض صاروخ باليستي حوثي وتدميره كان يستهدف جازان، بعد إسقاط مسيّرات حوثية استهدفت مناطق الرياض والجنوب والغرب في وقت سابق الأربعاء.",
-   "source": {
-    "name": "Arab News",
-    "url": "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-houthi-drone-targeting-riyadh-ballistic-missile-targeting-jazan-3014898"
    }
   }
  ]
