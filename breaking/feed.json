@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-05T16:07:57Z",
+ "updated": "2026-12-05T17:07:39Z",
  "items": [
+  {
+   "id": "20261205-1644-lebanon-airport-road-rubber-bullets",
+   "time": "2026-12-05T16:44:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Rubber bullets are fired at Hezbollah supporters on Beirut's airport road after some threw stones and fireworks at security forces, Lebanon's National News Agency says; gunfire was also heard.",
+   "ar": "إطلاق رصاص مطاطي باتجاه مناصري حزب الله على طريق مطار بيروت بعدما رشق بعضهم القوى الأمنية بالحجارة والمفرقعات، بحسب الوكالة الوطنية للإعلام، وسُمع إطلاق نار في المنطقة.",
+   "source": {
+    "name": "National News Agency via Beirut 24",
+    "url": "https://www.beirut24.org/2026/12/05/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%B1%D8%B5%D8%A7%D8%B5-%D9%85%D8%B7%D8%A7%D8%B7%D9%8A-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D9%85%D8%AD%D8%AA%D8%AC%D9%8A%D9%86-%D8%B9%D9%84%D9%89-%D8%B7%D8%B1%D9%8A/"
+   }
+  },
   {
    "id": "20261205-1422-araghchi-lebanon-interim-deal",
    "time": "2026-12-05T14:22:00Z",
@@ -35,6 +47,18 @@
    "source": {
     "name": "SPA via Arab News",
     "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-iran-fms-discuss-diplomatic-efforts-to-resolve-regional-tensions-at-doha-forum-3015339"
+   }
+  },
+  {
+   "id": "20261205-1357-saudi-coalition-decisive-response-houthis",
+   "time": "2026-12-05T13:57:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition in Yemen announces a 'decisive military response' to Houthi attacks on civilians and civilian infrastructure in Saudi Arabia, after strikes on Farasan island.",
+   "ar": "التحالف بقيادة السعودية في اليمن يعلن «رداً عسكرياً حازماً» على هجمات الحوثيين على المدنيين والبنى التحتية المدنية في السعودية، بعد الضربات على جزيرة فرسان.",
+   "source": {
+    "name": "Reuters via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-in-yemen-announces-decisive-military-response-to-houthi-attacks/"
    }
   },
   {
@@ -173,11 +197,11 @@
    "time": "2026-12-05T08:00:00Z",
    "theater": "ukraine",
    "status": "confirmed",
-   "en": "Zelensky says Russia's overnight attack with ballistic missiles, 25 Kh-101 cruise missiles and 123 drones killed 4 people in Kyiv and Kaniv; all 25 cruise missiles were shot down.",
-   "ar": "زيلينسكي يقول إن الهجوم الروسي الليلي بصواريخ باليستية و25 صاروخ كروز «خ-101» و123 مسيّرة قتل 4 أشخاص في كييف وكانيف، وأُسقطت صواريخ الكروز الـ25 كلها.",
+   "en": "Russian attacks overnight and on Saturday kill at least 12 people across Ukraine, including 4 in Zaporizhzhia; Kyiv says the Kaniv hydroelectric dam was a main target and closes it to traffic.",
+   "ar": "الهجمات الروسية ليلاً ويوم السبت تقتل 12 شخصاً على الأقل في أنحاء أوكرانيا، بينهم 4 في زابوريجيا، وكييف تقول إن سدّ كانيف الكهرمائي كان هدفاً رئيسياً وتغلقه أمام السير.",
    "source": {
-    "name": "Censor.NET",
-    "url": "https://censor.net/en/news/4037197/russia-attacked-ukraine-with-123-drones-and-25-missiles-four-people-have-been-killed-zelenskyy"
+    "name": "Reuters via Business Recorder",
+    "url": "https://www.brecorder.com/news/40452216/twelve-killed-by-russian-attacks-on-ukraine-key-dam-targeted"
    }
   },
   {
@@ -1768,30 +1792,6 @@
    "source": {
     "name": "US State Department",
     "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-25/"
-   }
-  },
-  {
-   "id": "20261202-1832-ukraine-daily-toll-24",
-   "time": "2026-12-02T18:32:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Russian attacks over the past day killed 33 people and injured 124 across Ukraine, including 10 dead in Kyiv, local authorities say, up from an earlier toll of 24.",
-   "ar": "الهجمات الروسية خلال اليوم الماضي قتلت 33 شخصاً وأصابت 124 في أنحاء أوكرانيا، بينهم 10 قتلى في كييف، بحسب السلطات المحلية، بعد حصيلة سابقة بلغت 24 قتيلاً.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russian-attacks-kill-33-injure-124-across-ukraine-over-past-day-after-massive-daytime-attack-hits-kyiv/"
-   }
-  },
-  {
-   "id": "20261202-1822-beirut-hezbollah-rallies-serail",
-   "time": "2026-12-02T18:22:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Hezbollah supporters rally in Beirut for a second night and clash with the army at the Grand Serail, throwing stones, fireworks and Molotov cocktails; troops fire tear gas.",
-   "ar": "مناصرو حزب الله يجوبون بيروت لليلة الثانية ويشتبكون مع الجيش عند السراي الحكومي، فيرشقونه بالحجارة والمفرقعات وزجاجات المولوتوف، والجيش يرد بالغاز المسيل للدموع.",
-   "source": {
-    "name": "Xinhua via The Star",
-    "url": "https://www.thestar.com.my/news/world/2026/12/03/clashes-continue-as-hezbollah-supporters-protest-over-explosives-case"
    }
   }
  ]
