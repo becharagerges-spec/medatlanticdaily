@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>MedAtlantic Daily · Opinions</title>
-<meta name="description" content="Opinions from MedAtlantic Daily: opinion pieces on Lebanon, the region and the world, organised by date, with a portfolio for every writer.">
+<title>MedAtlantic Daily · Opinions & Analysis</title>
+<meta name="description" content="Opinions & Analysis from MedAtlantic Daily: the day's most significant opinion pieces and analysis from Lebanon, Israel, the United States, Iraq, Saudi Arabia and the UAE, with a portfolio for every writer.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MedAtlantic Daily">
-<meta property="og:title" content="MedAtlantic Daily · Opinions">
-<meta property="og:description" content="Opinions from MedAtlantic Daily: opinion pieces on Lebanon, the region and the world, organised by date, with a portfolio for every writer.">
+<meta property="og:title" content="MedAtlantic Daily · Opinions & Analysis">
+<meta property="og:description" content="Opinions & Analysis from MedAtlantic Daily: the day's most significant opinion pieces and analysis from Lebanon, Israel, the United States, Iraq, Saudi Arabia and the UAE, with a portfolio for every writer.">
 <meta property="og:url" content="https://www.medatlanticdaily.com/opinions/">
 <meta name="twitter:card" content="summary">
 <style>
@@ -195,6 +195,26 @@ body.ar .mbk-go{transform:scaleX(-1)}
 @media (max-width:360px){.tback{width:40px;height:40px}.tback svg{width:22px;height:22px}.tl{gap:9px}.brand b{font-size:17px}.mb-brk{min-width:100px;padding-inline:11px}.mbk-go{display:none}.mb-air{width:42px;height:42px}}
 </style>
 <style id="ma-op-v1">
+/* Opinions & Analysis (v2.0, 5 Dec 2026): type, theater, outlet, summaries */
+.ty{display:inline-flex;align-items:center;padding:3px 9px;border-radius:999px;font:800 11px/1 var(--f-ui);letter-spacing:.12em;text-transform:uppercase;color:#fff;background:#8A5A12}
+.ty.analysis{background:#1A5DAB}
+body.ar .ty{font-family:var(--f-ar);letter-spacing:0;font-size:12.5px;padding:4px 10px}
+.kick .thn{font-size:13px;letter-spacing:.02em;text-transform:none}
+body.ar .kick .thn{font-size:14px}
+.out{font-weight:700;color:var(--ink)}
+.byl.small{font-size:13.5px;color:var(--ink-3);font-weight:600}
+.fbar2{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:2px 0 8px;margin-top:6px}
+.fbar2::-webkit-scrollbar{display:none}
+.sumh{margin-top:18px;font:800 12.5px/1.2 var(--f-ui);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);padding-bottom:8px;border-bottom:2px solid var(--ink)}
+body.ar .sumh{font-family:var(--f-ar);letter-spacing:0;font-size:14.5px}
+.sumh small{display:block;margin-top:5px;font:500 13px/1.4 var(--f-ui);letter-spacing:0;text-transform:none;color:var(--ink-3)}
+body.ar .sumh small{font-family:var(--f-ar);font-size:13.5px}
+.txt.sum p:first-child::first-letter{float:none;font:inherit;margin:0}
+.ot{margin:12px 0 0;font-size:14px;color:var(--ink-3)}
+.q{margin:6px 0 18px;padding:12px 16px;border-inline-start:4px solid #8A5A12;background:var(--card-2);border-radius:0 12px 12px 0;font:italic 500 17px/1.6 Georgia,"Times New Roman",serif;color:var(--ink)}
+.q[dir=rtl]{border-radius:12px 0 0 12px;font:600 17.5px/1.8 var(--f-ar);font-style:normal}
+.rbtn.big{margin-top:6px;height:50px;padding:0 22px;font-size:15.5px;background:#8A5A12}
+.rbtn svg{flex:none}
 /* Opinions and Writers (v1.0, 5 Dec 2026) */
 .crumbs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:16px 0 0;font:600 13px/1.3 var(--f-ui);color:var(--ink-3)}
 body.ar .crumbs{font-family:var(--f-ar);font-size:14px}
@@ -265,7 +285,7 @@ body.ar .whead h1{font-family:var(--f-ar);letter-spacing:0;line-height:1.45}
 </head>
 <body>
 <header><div class="top">
-<div class="tl"><a class="tback" id="tback" href="/" aria-label="Back" title="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="brand" href="/"><b>MedAtlantic Daily</b><span data-en="Opinions" data-ar="آراء">Opinions</span></a></div>
+<div class="tl"><a class="tback" id="tback" href="/" aria-label="Back" title="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="brand" href="/"><b>MedAtlantic Daily</b><span data-en="Opinions & Analysis" data-ar="آراء وتحليلات">Opinions & Analysis</span></a></div>
 <button class="lang" id="lang" type="button">عربي</button>
 </div></header>
 <div class="wrap" id="app"><p class="meta" data-en="Loading…" data-ar="جارٍ التحميل…">Loading…</p></div>
@@ -278,60 +298,86 @@ body.ar .whead h1{font-family:var(--f-ar);letter-spacing:0;line-height:1.45}
 var MODE="op",FEED="/opinions/feed.json";
 var L="en";try{L=localStorage.getItem("ma_bk_lang")||((navigator.language||"").toLowerCase().indexOf("ar")===0?"ar":"en");}catch(e){}
 var data=null,qs={};location.search.replace(/^\?/,"").split("&").forEach(function(p){if(!p)return;var k=p.split("=");qs[decodeURIComponent(k[0])]=decodeURIComponent((k[1]||"").replace(/\+/g," "));});
+var FT=qs.t||"all",FH=qs.th||"all";
 var MON=[["January","February","March","April","May","June","July","August","September","October","November","December"],["كانون الثاني","شباط","آذار","نيسان","أيار","حزيران","تموز","آب","أيلول","تشرين الأول","تشرين الثاني","كانون الأول"]];
 var DAYS=[["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],["الأحد","الإثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"]];
+var TH={lebanon:["Lebanon","لبنان",4],israel:["Israel","إسرائيل",215],usa:["United States","الولايات المتحدة",225],iraq:["Iraq","العراق",28],saudi:["Saudi Arabia","السعودية",140],uae:["UAE","الإمارات",160],gulf:["The Gulf","الخليج",185],iran:["Iran","إيران",110],syria:["Syria","سوريا",350],mideast:["Middle East","الشرق الأوسط",38],europe:["Europe","أوروبا",250],russia:["Russia","روسيا",300],ukraine:["Ukraine","أوكرانيا",52],china:["China","الصين",0],world:["World","العالم",200]};
+var TY={opinion:["Opinion","رأي"],analysis:["Analysis","تحليل"]};
+var LN={en:["English","الإنكليزية"],ar:["Arabic","العربية"],he:["Hebrew","العبرية"],fr:["French","الفرنسية"]};
 var ARROW='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+var OUT='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 var SHARE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12.5V19a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>';
 function A(){return L=="ar"?1:0;}
 function tr(en,ar){return L=="ar"?ar:en;}
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
-function pick(o,lang){if(!o)return["",""];if(o[lang||L])return[o[lang||L],lang||L];var k=Object.keys(o)[0];return[o[k],k];}
+function pick(o,lang){if(!o)return["",""];if(typeof o=="string")return[o,""];if(o[lang||L])return[o[lang||L],lang||L];for(var k in o)if(o[k])return[o[k],k];return["",""];}
 function dLabel(iso){var p=iso.split("-"),y=+p[0],m=+p[1],d=+p[2],w=new Date(Date.UTC(y,m-1,d)).getUTCDay();return L=="ar"?DAYS[1][w]+" "+d+" "+MON[1][m-1]+" "+y:DAYS[0][w]+", "+d+" "+MON[0][m-1]+" "+y;}
 function W(slug){var ws=(data&&data.writers)||[];for(var i=0;i<ws.length;i++)if(ws[i].slug==slug)return ws[i];return{slug:slug,name:{en:slug},role:{}};}
 function wname(w){return pick(w.name)[0];}
 function wrole(w){return pick(w.role)[0]||"";}
 function initials(w){var n=(w.name&&w.name.en)||wname(w);var p=n.split(/\s+/).filter(Boolean);return((p[0]||"?")[0]+(p.length>1?p[p.length-1][0]:"")).toUpperCase();}
-function dirOf(lang){return lang=="ar"?"rtl":"ltr";}
-function excerpt(x){var b=pick(x.body),t=(b[0]||[]).join(" ").split(/\s+/);var n=b[1]=="ar"?38:45;return t.slice(0,n).join(" ")+(t.length>n?"…":"");}
-function langTag(x){if(x.body&&x.body[L])return"";return'<span class="lg">'+(x.lang=="en"?tr("In English","بالإنكليزية"):tr("In Arabic","بالعربية"))+"</span>";}
+function dirOf(lang){return(lang=="ar"||lang=="he")?"rtl":"ltr";}
+function typ(x){return x.type=="analysis"?"analysis":"opinion";}
+function outlet(x){return x.outlet?pick(x.outlet)[0]:"";}
+function isFull(x){return !!(x.body&&(x.body.en||x.body.ar));}
+function words(t,n){t=String(t||"").split(/\s+/);return t.slice(0,n).join(" ")+(t.length>n?"…":"");}
+function excerpt(x){if(x.summary){var s=pick(x.summary);return[words(s[0],L=="ar"?40:46),s[1]];}var b=pick(x.body);return[words((b[0]||[]).join(" "),L=="ar"?38:45),b[1]];}
+function langTag(x){if(isFull(x)){if(x.body[L])return"";}else if(x.lang==L||!x.lang)return"";var k=x.lang||"en";return'<span class="lg">'+tr("Original in ","الأصل بـ")+(LN[k]?LN[k][A()]:k)+"</span>";}
 function aUrl(x){return"/opinions/?a="+encodeURIComponent(x.slug);}
 function wUrl(s){return"/writers/?w="+encodeURIComponent(s);}
-function card(x,showWriter){var t=pick(x.title),w=W(x.writer);
-return'<article class="op"><div class="kick">'+tr("Opinion","رأي")+langTag(x)+'</div><h2 dir="'+dirOf(t[1])+'"><a href="'+aUrl(x)+'">'+esc(t[0])+'</a></h2>'+
-(showWriter!==false?'<div class="byl"><span class="av" aria-hidden="true">'+esc(initials(w))+'</span><span><a href="'+wUrl(w.slug)+'">'+esc(wname(w))+"</a>"+(wrole(w)?" · "+esc(wrole(w)):"")+"</span></div>":"")+
-'<p class="exc" dir="'+dirOf(pick(x.body)[1])+'">'+esc(excerpt(x))+'</p><div class="btns"><a class="rbtn" href="'+aUrl(x)+'">'+tr("Read the full article","اقرأ المقال كاملاً")+ARROW+"</a></div></article>";}
+function thTag(x){var t=TH[x.theater];return t?'<span class="thn" style="--th:'+t[2]+'"><i aria-hidden="true"></i>'+esc(t[A()])+"</span>":"";}
+function kick(x){return'<div class="kick"><span class="ty '+typ(x)+'">'+TY[typ(x)][A()]+"</span>"+thTag(x)+langTag(x)+"</div>";}
+function byline(x,w){var o=outlet(x);return'<span><a href="'+wUrl(w.slug)+'">'+esc(wname(w))+"</a>"+(o?' · <b class="out">'+esc(o)+"</b>":(wrole(w)?" · "+esc(wrole(w)):""))+"</span>";}
+function card(x,showWriter){var t=pick(x.title),w=W(x.writer),e=excerpt(x);
+return'<article class="op">'+kick(x)+'<h2 dir="'+dirOf(t[1])+'"><a href="'+aUrl(x)+'">'+esc(t[0])+'</a></h2>'+
+(showWriter!==false?'<div class="byl"><span class="av" aria-hidden="true">'+esc(initials(w))+"</span>"+byline(x,w)+"</div>":(outlet(x)?'<div class="byl small">'+esc(outlet(x))+"</div>":""))+
+'<p class="exc" dir="'+dirOf(e[1])+'">'+esc(e[0])+'</p><div class="btns"><a class="rbtn" href="'+aUrl(x)+'">'+(isFull(x)?tr("Read the full article","اقرأ المقال كاملاً"):tr("Read the summary","اقرأ الملخّص"))+ARROW+"</a>"+
+(x.url?'<a class="rbtn alt" href="'+esc(x.url)+'" target="_blank" rel="noopener">'+tr("Original at ","الأصل في ")+esc(outlet(x))+OUT+"</a>":"")+"</div></article>";}
 function byDate(items,showWriter){var h="",cur="";for(var i=0;i<items.length;i++){var x=items[i];if(x.date!=cur){if(cur)h+="</div>";h+='<div class="day">'+esc(dLabel(x.date))+"</div><div>";cur=x.date;}h+=card(x,showWriter);}if(cur)h+="</div>";return h;}
 function items(){return((data&&data.items)||[]).slice().sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:(a.id<b.id?1:-1);});}
 function setTitle(t){document.title="MedAtlantic Daily · "+t;}
 function statics(){document.body.className=L=="ar"?"ar":"";document.documentElement.lang=L;document.documentElement.dir=L=="ar"?"rtl":"ltr";document.getElementById("lang").textContent=L=="ar"?"EN":"عربي";
 var n=document.querySelectorAll("[data-en]");for(var i=0;i<n.length;i++)n[i].textContent=n[i].getAttribute("data-"+L);}
-function tabs(on){var it=items(),ws=(data&&data.writers)||[];return'<nav class="tabs" aria-label="'+tr("Sections","الأقسام")+'"><a href="/opinions/"'+(on=="op"?' class="on" aria-current="page"':"")+">"+tr("Opinions","آراء")+" <i>"+it.length+'</i></a><a href="/writers/"'+(on=="wr"?' class="on" aria-current="page"':"")+">"+tr("Writers","الكتّاب")+" <i>"+ws.length+"</i></a></nav>";}
-function library(){setTitle(tr("Opinions","آراء"));var it=items();
-return tabs("op")+'<p class="intro">'+tr("Opinion pieces published by MedAtlantic Daily, newest first, under the date each was published. Open any piece to read it in full, or open a writer's portfolio for everything they have written here.","مقالات الرأي التي تنشرها MedAtlantic Daily، الأحدث أولاً، كلّ منها تحت تاريخ نشره. افتح أي مقال لقراءته كاملاً، أو افتح ملف الكاتب لقراءة كل ما كتبه هنا.")+"</p>"+
-(it.length?byDate(it):'<p class="empty">'+tr("The first pieces are on their way.","المقالات الأولى قيد النشر.")+"</p>");}
+function tabs(on){var it=items(),ws=(data&&data.writers)||[];return'<nav class="tabs" aria-label="'+tr("Sections","الأقسام")+'"><a href="/opinions/"'+(on=="op"?' class="on" aria-current="page"':"")+">"+tr("Opinions & Analysis","آراء وتحليلات")+" <i>"+it.length+'</i></a><a href="/writers/"'+(on=="wr"?' class="on" aria-current="page"':"")+">"+tr("Writers","الكتّاب")+" <i>"+ws.length+"</i></a></nav>";}
+function chips(it){var c={all:it.length,opinion:0,analysis:0},th={},i,h="";for(i=0;i<it.length;i++){c[typ(it[i])]++;if(it[i].theater)th[it[i].theater]=(th[it[i].theater]||0)+1;}
+function ch(k,v,label,n,hue){var on=(k=="t"?FT:FH)==v;return'<button type="button" class="fc'+(on?" on":"")+'" data-k="'+k+'" data-v="'+v+'" aria-pressed="'+on+'"'+(hue!=null?' style="--th:'+hue+'"':"")+">"+(hue!=null?'<b class="d" aria-hidden="true"></b>':"")+esc(label)+"<i>"+n+"</i></button>";}
+h+='<div class="fbar2" role="group" aria-label="'+tr("Filter","تصفية")+'">'+ch("t","all",tr("All","الكل"),c.all)+ch("t","opinion",TY.opinion[A()],c.opinion)+ch("t","analysis",TY.analysis[A()],c.analysis)+"</div>";
+var ks=[];for(var k in TH)if(th[k])ks.push(k);if(ks.length>1){h+='<div class="fbar2" role="group" aria-label="'+tr("Theater","الساحة")+'">'+ch("th","all",tr("All theaters","كل الساحات"),it.length);for(i=0;i<ks.length;i++)h+=ch("th",ks[i],TH[ks[i]][A()],th[ks[i]],TH[ks[i]][2]);h+="</div>";}
+return h;}
+function library(){setTitle(tr("Opinions & Analysis","آراء وتحليلات"));var all=items(),it=all.filter(function(x){return(FT=="all"||typ(x)==FT)&&(FH=="all"||x.theater==FH);});
+return tabs("op")+'<p class="intro">'+tr("The day's most significant opinion pieces and analysis from Lebanon, Israel, the United States, Iraq, Saudi Arabia, the UAE and beyond, newest first, under the date each was published. Every piece names its writer and outlet; open it for a faithful summary in English and Arabic and a link to the original, or open the writer's portfolio.","أبرز مقالات الرأي والتحليلات من لبنان وإسرائيل والولايات المتحدة والعراق والسعودية والإمارات وغيرها، الأحدث أولاً، كلّ منها تحت تاريخ نشره. يحمل كل مقال اسم كاتبه ووسيلته؛ افتحه لقراءة ملخّص أمين بالعربية والإنكليزية ورابط إلى الأصل، أو افتح ملف الكاتب.")+"</p>"+chips(all)+
+(it.length?byDate(it):'<p class="empty">'+tr("No pieces match this filter yet.","لا مقالات ضمن هذا التصنيف بعد.")+"</p>");}
 function article(slug){var it=items(),x=null,i;for(i=0;i<it.length;i++)if(it[i].slug==slug)x=it[i];
-if(!x){setTitle(tr("Opinions","آراء"));return tabs("op")+'<p class="empty">'+tr("This piece could not be found.","تعذّر العثور على هذا المقال.")+' <a href="/opinions/">'+tr("Back to Opinions","العودة إلى الآراء")+"</a></p>";}
-var t=pick(x.title),b=pick(x.body),w=W(x.writer),ps=b[0]||[],h="";setTitle(t[0]);
-for(i=0;i<ps.length;i++)h+="<p>"+esc(ps[i])+"</p>";
+if(!x){setTitle(tr("Opinions & Analysis","آراء وتحليلات"));return tabs("op")+'<p class="empty">'+tr("This piece could not be found.","تعذّر العثور على هذا المقال.")+' <a href="/opinions/">'+tr("Back to Opinions & Analysis","العودة إلى آراء وتحليلات")+"</a></p>";}
+var t=pick(x.title),w=W(x.writer),h="",full=isFull(x);setTitle(t[0]);
+var o=outlet(x),meta=esc(wrole(w))+(wrole(w)&&o?" · ":"")+(o?esc(o):"")+((wrole(w)||o)?" · ":"")+esc(dLabel(x.date));
+if(full){var b=pick(x.body),ps=b[0]||[];for(i=0;i<ps.length;i++)h+="<p>"+esc(ps[i])+"</p>";
+h=(b[1]!=L?'<p class="note">'+tr("This piece is shown in its original language.","يُعرض هذا المقال بلغته الأصلية.")+"</p>":"")+'<div class="txt" dir="'+dirOf(b[1])+'" lang="'+b[1]+'">'+h+'<div class="sig">'+esc(pick(w.name,b[1])[0])+"<small>"+esc(pick(w.role,b[1])[0]||"")+"</small></div></div>";}
+else{var s=pick(x.summary),sp=String(s[0]).split(/\n+/);for(i=0;i<sp.length;i++)if(sp[i].trim())h+="<p>"+esc(sp[i])+"</p>";
+var q=x.quote&&x.quote.text?'<blockquote class="q" dir="'+dirOf(x.quote.lang||x.lang)+'">“'+esc(x.quote.text)+'”</blockquote>':"";
+var ot=(x.orig_title&&x.lang&&x.lang!=L&&x.lang!="en"&&x.lang!="ar")?'<p class="ot">'+tr("Original title","العنوان الأصلي")+' ('+(LN[x.lang]?LN[x.lang][A()]:x.lang)+'): <span dir="'+dirOf(x.lang)+'">'+esc(x.orig_title)+"</span></p>":"";
+h='<div class="sumh">'+tr("Summary","ملخّص")+'<small>'+tr("A faithful summary of the writer's argument, with nothing added.","ملخّص أمين لحجّة الكاتب، من دون أي إضافة.")+"</small></div>"+ot+'<div class="txt sum" dir="'+dirOf(s[1])+'" lang="'+s[1]+'">'+h+"</div>"+q+
+(x.url?'<a class="rbtn big" href="'+esc(x.url)+'" target="_blank" rel="noopener">'+tr("Read the full article at ","اقرأ المقال كاملاً في ")+esc(o)+OUT+"</a>":"");}
 var others=it.filter(function(y){return y.writer==x.writer&&y.slug!=x.slug;}).slice(0,5),more="";
 if(others.length){more='<section class="more"><h3>'+tr("More by ","المزيد من ")+esc(wname(w))+"</h3>"+others.map(function(y){return card(y,false);}).join("")+"</section>";}
-return'<div class="crumbs"><a href="/opinions/">'+tr("Opinions","آراء")+'</a><span aria-hidden="true">›</span><span>'+esc(dLabel(x.date))+"</span></div>"+
-'<article class="art"><div class="kick">'+tr("Opinion","رأي")+langTag(x)+'</div><h1 dir="'+dirOf(t[1])+'">'+esc(t[0])+"</h1>"+
-'<div class="byl"><span class="av" aria-hidden="true">'+esc(initials(w))+'</span><span class="w"><a href="'+wUrl(w.slug)+'">'+esc(wname(w))+"</a><small>"+esc(wrole(w))+(wrole(w)?" · ":"")+esc(dLabel(x.date))+"</small></span></div>"+
-(b[1]!=L?'<p class="note">'+tr("This piece was published in Arabic; it is shown in its original language.","نُشر هذا المقال بالإنكليزية، ويُعرض بلغته الأصلية.")+"</p>":"")+
-'<div class="txt" dir="'+dirOf(b[1])+'" lang="'+b[1]+'">'+h+'<div class="sig">'+esc(pick(w.name,b[1])[0])+"<small>"+esc(pick(w.role,b[1])[0]||"")+"</small></div></div>"+
-'<div class="btns" style="margin-top:22px"><a class="rbtn" href="'+wUrl(w.slug)+'">'+tr("Writer's portfolio","ملف الكاتب")+ARROW+'</a><button type="button" class="rbtn alt" id="share">'+SHARE+tr("Share","مشاركة")+'</button><a class="rbtn alt" href="/opinions/">'+tr("All opinions","كل الآراء")+"</a></div></article>"+more;}
+return'<div class="crumbs"><a href="/opinions/">'+tr("Opinions & Analysis","آراء وتحليلات")+'</a><span aria-hidden="true">›</span><span>'+esc(dLabel(x.date))+"</span></div>"+
+'<article class="art">'+kick(x)+'<h1 dir="'+dirOf(t[1])+'">'+esc(t[0])+"</h1>"+
+'<div class="byl"><span class="av" aria-hidden="true">'+esc(initials(w))+'</span><span class="w"><a href="'+wUrl(w.slug)+'">'+esc(wname(w))+"</a><small>"+meta+"</small></span></div>"+h+
+'<div class="btns" style="margin-top:22px"><a class="rbtn" href="'+wUrl(w.slug)+'">'+tr("Writer's portfolio","ملف الكاتب")+ARROW+'</a><button type="button" class="rbtn alt" id="share">'+SHARE+tr("Share","مشاركة")+'</button><a class="rbtn alt" href="/opinions/">'+tr("All pieces","كل المقالات")+"</a></div></article>"+more;}
+function wOutlets(w,mine){var o={},r=[];for(var i=0;i<mine.length;i++){var n=outlet(mine[i]);if(n&&!o[n]){o[n]=1;r.push(n);}}return r;}
+function count(n){return n+" "+(L=="ar"?(n==1?"مقال":"مقالات"):(n==1?"piece":"pieces"));}
 function writers(){setTitle(tr("Writers","الكتّاب"));var ws=((data&&data.writers)||[]).slice(),it=items(),h="";
-ws.sort(function(a,b){var la=it.filter(function(x){return x.writer==a.slug;})[0],lb=it.filter(function(x){return x.writer==b.slug;})[0];return(la?la.date:"")<(lb?lb.date:"")?1:-1;});
-for(var i=0;i<ws.length;i++){var w=ws[i],mine=it.filter(function(x){return x.writer==w.slug;}),lt=mine[0];
-h+='<div class="wcard"><div class="top2"><span class="av big" aria-hidden="true">'+esc(initials(w))+"</span><div><b>"+esc(wname(w))+"</b><small>"+esc(wrole(w))+"</small><small>"+mine.length+" "+(L=="ar"?(mine.length==1?"مقال":"مقالات"):(mine.length==1?"piece":"pieces"))+"</small></div></div>"+
+var last={};for(var j=it.length-1;j>=0;j--)last[it[j].writer]=it[j];
+ws.sort(function(a,b){var la=last[a.slug],lb=last[b.slug];return(la?la.date:"")<(lb?lb.date:"")?1:-1;});
+for(var i=0;i<ws.length;i++){var w=ws[i],mine=it.filter(function(x){return x.writer==w.slug;}),lt=mine[0],os=wOutlets(w,mine);
+h+='<div class="wcard"><div class="top2"><span class="av big" aria-hidden="true">'+esc(initials(w))+"</span><div><b>"+esc(wname(w))+"</b><small>"+esc(wrole(w)||os.join(" · "))+"</small><small>"+count(mine.length)+(wrole(w)&&os.length?" · "+esc(os.join(" · ")):"")+"</small></div></div>"+
 (lt?'<div class="lt"><span>'+tr("Latest","الأحدث")+"</span>"+esc(pick(lt.title)[0])+"</div>":"")+'<div class="btns"><a class="rbtn" href="'+wUrl(w.slug)+'">'+tr("Open portfolio","افتح الملف")+ARROW+"</a></div></div>";}
-return tabs("wr")+'<p class="intro">'+tr("Everyone who has written for MedAtlantic Daily. Open a writer's portfolio to see every piece they have published here, by date.","كل من كتب لـ MedAtlantic Daily. افتح ملف أي كاتب لترى كل ما نشره هنا حسب التاريخ.")+"</p>"+(ws.length?'<div class="wgrid">'+h+"</div>":'<p class="empty">'+tr("No writers yet.","لا كتّاب بعد.")+"</p>");}
+return tabs("wr")+'<p class="intro">'+tr("Every writer whose work appears in Opinions & Analysis. Open a writer's portfolio to see every piece of theirs on the site, by date, with the outlet that published it.","كل كاتب تظهر أعماله في آراء وتحليلات. افتح ملف أي كاتب لترى كل مقالاته على الموقع حسب التاريخ، مع الوسيلة التي نشرتها.")+"</p>"+(ws.length?'<div class="wgrid">'+h+"</div>":'<p class="empty">'+tr("No writers yet.","لا كتّاب بعد.")+"</p>");}
 function portfolio(slug){var ws=(data&&data.writers)||[],w=null,i;for(i=0;i<ws.length;i++)if(ws[i].slug==slug)w=ws[i];
 if(!w){setTitle(tr("Writers","الكتّاب"));return tabs("wr")+'<p class="empty">'+tr("This writer could not be found.","تعذّر العثور على هذا الكاتب.")+' <a href="/writers/">'+tr("All writers","كل الكتّاب")+"</a></p>";}
-var mine=items().filter(function(x){return x.writer==w.slug;});setTitle(wname(w));
+var mine=items().filter(function(x){return x.writer==w.slug;}),os=wOutlets(w,mine);setTitle(wname(w));
 return'<div class="crumbs"><a href="/writers/">'+tr("Writers","الكتّاب")+'</a><span aria-hidden="true">›</span><span>'+esc(wname(w))+"</span></div>"+
-'<div class="whead"><span class="av big" aria-hidden="true">'+esc(initials(w))+"</span><div><h1>"+esc(wname(w))+"</h1><small>"+esc(wrole(w))+(wrole(w)?" · ":"")+mine.length+" "+(L=="ar"?(mine.length==1?"مقال":"مقالات"):(mine.length==1?"piece":"pieces"))+"</small></div></div>"+
+'<div class="whead"><span class="av big" aria-hidden="true">'+esc(initials(w))+"</span><div><h1>"+esc(wname(w))+"</h1><small>"+esc(wrole(w))+(wrole(w)?" · ":"")+count(mine.length)+(os.length?" · "+esc(os.join(" · ")):"")+"</small></div></div>"+
 (mine.length?byDate(mine,false):'<p class="empty">'+tr("No pieces yet.","لا مقالات بعد.")+"</p>");}
 function render(){statics();var app=document.getElementById("app"),h;
 if(!data){return;}
@@ -340,6 +386,8 @@ app.innerHTML=h;var sh=document.getElementById("share");if(sh)sh.onclick=functio
 if(navigator.share){navigator.share({title:t,url:u}).catch(function(){});return;}
 var done=function(){var to=document.getElementById("toast");to.textContent=tr("Link copied","تم نسخ الرابط");to.hidden=false;setTimeout(function(){to.hidden=true;},2200);};
 try{navigator.clipboard.writeText(u).then(done,function(){prompt("",u);});}catch(e){prompt("",u);}};}
+document.getElementById("app").onclick=function(ev){var b=ev.target;while(b&&b!=this&&!(b.getAttribute&&b.getAttribute("data-k")))b=b.parentNode;if(!b||b==this)return;
+if(b.getAttribute("data-k")=="t")FT=b.getAttribute("data-v");else FH=b.getAttribute("data-v");render();};
 function load(){var x=new XMLHttpRequest();x.open("GET",FEED+"?v="+Date.now(),true);
 x.onload=function(){if(x.status==200){try{data=JSON.parse(x.responseText);}catch(e){}}if(data)render();else fail();};x.onerror=fail;x.send();}
 function fail(){statics();document.getElementById("app").innerHTML='<p class="empty">'+tr("Could not load the page; try again shortly.","تعذّر التحميل، أعد المحاولة لاحقاً.")+"</p>";}

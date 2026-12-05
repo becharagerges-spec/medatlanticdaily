@@ -22,8 +22,8 @@
     pastErr: ["Past editions could not be listed right now.", "تعذّر عرض الأعداد السابقة الآن."],
     more: ["Show all", "عرض الكل"],
     lang: ["Language", "اللغة"],
-    opH: ["Opinions", "آراء"], opTag: ["Opinion pieces and their writers", "مقالات الرأي وكتّابها"], latest: ["Latest piece", "أحدث مقال"],
-    readL: ["Read the article", "اقرأ المقال"], allOp: ["All opinions", "كل الآراء"], allWr: ["Writers", "الكتّاب"], opEmpty: ["New pieces are on their way.", "مقالات جديدة قيد النشر."], top: ["Back to top", "العودة إلى الأعلى"]
+    opH: ["Opinions & Analysis", "آراء وتحليلات"], opTag: ["The day's significant pieces and their writers", "أبرز مقالات اليوم وكتّابها"], latest: ["Latest piece", "أحدث مقال"],
+    readL: ["Read the article", "اقرأ المقال"], allOp: ["All pieces", "كل المقالات"], allWr: ["Writers", "الكتّاب"], opEmpty: ["New pieces are on their way.", "مقالات جديدة قيد النشر."], top: ["Back to top", "العودة إلى الأعلى"]
   };
   var MON = [["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
              ["كانون الثاني","شباط","آذار","نيسان","أيار","حزيران","تموز","آب","أيلول","تشرين الأول","تشرين الثاني","كانون الأول"]];
