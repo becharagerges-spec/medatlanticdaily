@@ -1,6 +1,402 @@
 {
- "updated": "2026-12-05T09:20:45Z",
+ "updated": "2026-12-05T17:21:39Z",
  "items": [
+  {
+   "id": "20261205-R3-lebanon-doha-arms-and-services",
+   "time": "2026-12-05T17:21:39Z",
+   "round": "R3",
+   "theater": "lebanon",
+   "confidence": "moderate",
+   "head": {
+    "en": "At the Doha Forum, Lebanon's government side presented Hezbollah's disarmament as a Lebanese task tied to winning citizens through services, signalling that Beirut wants foreign backing for its own timetable, not an imposed one.",
+    "ar": "في منتدى الدوحة، قدّم الجانب الحكومي اللبناني نزع سلاح «حزب الله» مهمةً لبنانية مرتبطة بكسب المواطنين عبر الخدمات، في إشارة إلى أن بيروت تريد دعماً خارجياً لجدولها الزمني لا جدولاً مفروضاً."
+   },
+   "text": {
+    "en": "At the 'Lebanon's Next Chapter' panel, Social Affairs Minister Haneen Sayed said \"the state must own the decision\" on war and peace, but warned that a state that monopolizes arms and is absent from family life wins the legal argument and loses citizens. Fadi Nicholas Nassar of the Middle East Institute said the state did not fall apart when it referred the explosives case this week, and that \"the disarmament of Hezbollah is the Lebanese responsibility\". A minister on the panel called the arms monopoly \"part of our plan\", moving gradually. Our assessment: Beirut is asking donors to fund state services as the instrument of disarmament, while keeping the pace in its own hands. The alternative reading: 'gradually' leaves the street room to slow the referral.",
+    "ar": "في جلسة «الفصل التالي للبنان»، قالت وزيرة الشؤون الاجتماعية حنين السيد إن «على الدولة أن تملك القرار» في الحرب والسلم، لكنها حذّرت من أن دولة تحتكر السلاح وتغيب عن حياة العائلات تربح الحجة القانونية وتخسر المواطنين. وقال فادي نيكولاس نصار من معهد الشرق الأوسط إن الدولة لم تنهَر حين أحالت ملف المتفجرات هذا الأسبوع، وإن «نزع سلاح حزب الله مسؤولية لبنانية». ووصف وزير في الجلسة حصر السلاح بأنه «جزء من خطتنا» يتقدّم تدريجياً. تقديرنا: تطلب بيروت من المانحين تمويل خدمات الدولة أداةً لنزع السلاح، مع إبقاء الإيقاع بيدها. والقراءة البديلة: «التدرّج» يترك للشارع هامشاً لإبطاء الإحالة."
+   },
+   "watch": {
+    "en": "Whether the military judge's 8 December session goes ahead, and whether the cabinet issues the Beirut weapons-free directive Nassar called for.",
+    "ar": "هل تنعقد جلسة القاضية العسكرية في 8 كانون الأول، وهل يُصدر مجلس الوزراء قرار بيروت منزوعة السلاح الذي دعا إليه نصار."
+   },
+   "basis": [
+    {
+     "channel": "DWS News",
+     "title": {
+      "en": "Full panel: Lebanese officials debate banking reform, sovereignty and Hezbollah at Doha Forum",
+      "ar": "الجلسة كاملة: مسؤولون لبنانيون يناقشون الإصلاح المصرفي والسيادة و«حزب الله» في منتدى الدوحة"
+     },
+     "date": "5 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=XMO7cTl1z04",
+     "speaker": {
+      "en": "Haneen Sayed, Lebanon's Minister of Social Affairs",
+      "ar": "حنين السيد، وزيرة الشؤون الاجتماعية في لبنان"
+     },
+     "quote": {
+      "en": "The state must own the decision in peace.",
+      "ar": "«على الدولة أن تملك القرار في السلم»."
+     },
+     "at": "06:37",
+     "length": "47:20"
+    },
+    {
+     "channel": "DWS News",
+     "title": {
+      "en": "Full panel: Lebanese officials debate banking reform, sovereignty and Hezbollah at Doha Forum",
+      "ar": "الجلسة كاملة: مسؤولون لبنانيون يناقشون الإصلاح المصرفي والسيادة و«حزب الله» في منتدى الدوحة"
+     },
+     "date": "5 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=XMO7cTl1z04",
+     "speaker": {
+      "en": "Fadi Nicholas Nassar, Senior Fellow, Middle East Institute",
+      "ar": "فادي نيكولاس نصار، باحث أول في معهد الشرق الأوسط"
+     },
+     "quote": {
+      "en": "First and foremost, the disarmament of Hezbollah is the Lebanese responsibility.",
+      "ar": "«أولاً وقبل كل شيء، نزع سلاح حزب الله مسؤولية لبنانية»."
+     },
+     "at": "39:31",
+     "length": "47:20"
+    }
+   ]
+  },
+  {
+   "id": "20261205-R3-lebanon-bdl-depositors-excuse",
+   "time": "2026-12-05T17:21:39Z",
+   "round": "R3",
+   "theater": "lebanon",
+   "confidence": "moderate",
+   "head": {
+    "en": "Central bank governor Karim Souaid is arguing that Lebanon's financial recovery need not wait for Hezbollah's disarmament, which sets up the gap law and depositor repayments as a separate track from the arms file.",
+    "ar": "يحاجج حاكم مصرف لبنان كريم سعيد بأن التعافي المالي لا ينبغي أن ينتظر نزع سلاح «حزب الله»، ما يجعل قانون الفجوة وردّ الودائع مساراً منفصلاً عن ملف السلاح."
+   },
+   "text": {
+    "en": "On the same Doha Forum panel, Governor Karim Souaid said Lebanon \"would have paid $8.1 billion back to\" depositors by the end of this year, cited almost $6 billion in fresh deposits and almost $11 billion in foreign-currency reserves apart from gold, and said Hezbollah \"has been used as an excuse, not just as a cause\". The figures are his. Our assessment: by naming Hezbollah an excuse, Souaid shifts the blame for stalled reform onto the political class and tells lenders and the IMF that banking steps can move now. The alternative reading: the figures are a governor defending his record, and repayment pace still depends on the gap law parliament has not settled.",
+    "ar": "في الجلسة نفسها في منتدى الدوحة، قال الحاكم كريم سعيد إن لبنان «سيكون قد أعاد 8.1 مليارات دولار» إلى المودعين بحلول نهاية هذا العام، وتحدّث عن نحو 6 مليارات دولار من الودائع الجديدة ونحو 11 مليار دولار من احتياطي العملات الأجنبية عدا الذهب، وقال إن «حزب الله» «استُخدم ذريعةً، لا سبباً فقط». الأرقام أرقامه. تقديرنا: بوصفه «حزب الله» ذريعة، ينقل سعيد مسؤولية تعثّر الإصلاح إلى الطبقة السياسية ويبلغ المقرضين وصندوق النقد أن الخطوات المصرفية ممكنة الآن. والقراءة البديلة: الأرقام دفاع حاكم عن سجلّه، ووتيرة الردّ مرهونة بقانون الفجوة الذي لم يحسمه البرلمان."
+   },
+   "watch": {
+    "en": "The next IMF statement on Lebanon and any parliamentary session on the financial gap law.",
+    "ar": "البيان المقبل لصندوق النقد الدولي بشأن لبنان، وأي جلسة نيابية لقانون الفجوة المالية."
+   },
+   "basis": [
+    {
+     "channel": "DWS News",
+     "title": {
+      "en": "Full panel: Lebanese officials debate banking reform, sovereignty and Hezbollah at Doha Forum",
+      "ar": "الجلسة كاملة: مسؤولون لبنانيون يناقشون الإصلاح المصرفي والسيادة و«حزب الله» في منتدى الدوحة"
+     },
+     "date": "5 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=XMO7cTl1z04",
+     "speaker": {
+      "en": "Karim Souaid, Governor of Banque du Liban",
+      "ar": "كريم سعيد، حاكم مصرف لبنان"
+     },
+     "quote": {
+      "en": "Lebanon has paid, by the end of this year, it would have paid $8.1 billion back to",
+      "ar": "«لبنان دفع، بحلول نهاية هذا العام سيكون قد أعاد 8.1 مليارات دولار إلى»"
+     },
+     "at": "40:28",
+     "length": "47:20"
+    }
+   ]
+  },
+  {
+   "id": "20261205-R3-lebanon-qassem-half-claim-contested",
+   "time": "2026-12-05T17:21:39Z",
+   "round": "R3",
+   "theater": "lebanon",
+   "confidence": "moderate",
+   "head": {
+    "en": "Shia and secular critics are contesting Naim Qassem's claim that half of Lebanon backs 'the resistance', turning his speech into an argument over who speaks for the Shia rather than a show of strength.",
+    "ar": "يطعن منتقدون شيعة وعلمانيون في قول نعيم قاسم إن نصف لبنان يؤيد «المقاومة»، فيتحوّل خطابه إلى سجال حول من يتكلّم باسم الشيعة بدل أن يكون استعراض قوة."
+   },
+   "text": {
+    "en": "Speaking to Al Hadath, Jad al-Akhawi, head of the Coalition of Lebanese Democrats, said Qassem's line that half the Lebanese people is with the resistance is \"not accurate\", as is his claim to speak for all Shia, and asked who is really making strife. On the same channel, journalist Hanna Saleh asked \"where is this half of the people?\" and said Qassem wants Lebanon to be an arena serving Iranian interests, while the army carries out its task of restricting arms to the state. Both are opinions. Our assessment: the more Qassem claims a majority, the more each road closure is measured against it, which raises the cost of a small turnout. The alternative reading: critics on one channel do not show what Shia voters think.",
+    "ar": "قال جاد الأخوي، رئيس ائتلاف الديمقراطيين اللبنانيين، لقناة الحدث إن قول قاسم إن نصف الشعب اللبناني مع المقاومة «مش دقيق»، وكذلك ادعاؤه تمثيل كل الشيعة، وسأل: من يصنع الفتنة؟ وعلى القناة نفسها سأل الكاتب الصحافي حنا صالح: «أين هو نصف الشعب؟»، وقال إن قاسم يريد لبنان ساحة في خدمة المصالح الإيرانية، فيما يقوم الجيش بمهمة حصر السلاح. هذه آراء. تقديرنا: كلما ادّعى قاسم الأكثرية، قيس كل قطع طريق عليها، ما يرفع كلفة أي حشد ضعيف. والقراءة البديلة: منتقدون على قناة واحدة لا يُظهرون رأي الناخبين الشيعة."
+   },
+   "watch": {
+    "en": "The size and spread of the next Hezbollah street call, and whether Amal's base stays home again.",
+    "ar": "حجم الدعوة المقبلة لـ«حزب الله» إلى الشارع وانتشارها، وهل تبقى قاعدة «أمل» في منازلها مجدداً."
+   },
+   "basis": [
+    {
+     "channel": "Al Hadath",
+     "title": {
+      "en": "'Lebanese Democrats': Hezbollah does not represent the whole Shia community",
+      "ar": "\"الديمقراطيين اللبنانيين\": حزب الله لا يمثل كل الطائفة الشيعية"
+     },
+     "date": "5 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=xn3tIYLI300",
+     "speaker": {
+      "en": "Jad al-Akhawi, head of the Coalition of Lebanese Democrats",
+      "ar": "جاد الأخوي، رئيس ائتلاف الديمقراطيين اللبنانيين"
+     },
+     "quote": {
+      "en": "Half the Lebanese people is with the resistance — this talk is not accurate.",
+      "ar": "«نص الشعب اللبناني هو مع المقاومة مش دقيقة هالكلام»"
+     },
+     "at": "01:15",
+     "length": "3:57"
+    },
+    {
+     "channel": "Al Hadath",
+     "title": {
+      "en": "Journalist: Naim Qassem wants to keep Lebanon an arena of conflicts serving Iran's interests",
+      "ar": "صحافي: نعيم قاسم يريد إبقاء لبنان ساحة للصراعات خدمة لمصالح إيران"
+     },
+     "date": "5 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=jf0VurxQqsY",
+     "speaker": {
+      "en": "Hanna Saleh, journalist and writer",
+      "ar": "حنا صالح، كاتب صحافي"
+     },
+     "quote": {
+      "en": "Where is this 'half of the people'?",
+      "ar": "«أين هو نصف الشعب»"
+     },
+     "at": "05:07",
+     "length": "9:17"
+    }
+   ]
+  },
+  {
+   "id": "20261205-R3-lebanon-berri-red-lines-test",
+   "time": "2026-12-05T17:21:39Z",
+   "round": "R3",
+   "theater": "lebanon",
+   "confidence": "moderate",
+   "head": {
+    "en": "Commentators now read Speaker Berri as drawing red lines around the army and civil peace; if he holds them, Hezbollah's street campaign stays confined to its own base.",
+    "ar": "يقرأ معلّقون الآن رئيس المجلس نبيه بري على أنه يرسم خطوطاً حمراء حول الجيش والسلم الأهلي؛ وإذا ثبت عليها، يبقى تحرّك «حزب الله» في الشارع محصوراً بقاعدته."
+   },
+   "text": {
+    "en": "On Annahar's 'From Beirut', deputy editor-in-chief Nabil Bou Monsef, as the speaker appears to be, said Berri \"seems to be drawing some red lines now\" and is described as protecting civil peace, a claim he said must be proven, and that change in the Shia community must come from within. On Al Hadath, Jad al-Akhawi read the Speaker's line that the army is a red line as distance from Hezbollah. Amal's absence from the cabinet walkout is already known; what the speakers add is the army as the line. Our assessment: Berri is protecting the army as the referee, which limits Hezbollah to protest without confrontation. The alternative reading: his red lines also shield the Shia community from isolation.",
+    "ar": "في برنامج «من بيروت» على النهار، قال نائب رئيس التحرير نبيل بومنصف، على ما يبدو أنه المتكلّم، إن بري «يبدو أنه راسم بعض الخطوط الحمر الآن» ويوصف بأنه يحمي السلم الأهلي، وهو أمر قال إنه يحتاج إلى إثبات، وإن التغيير في الطائفة الشيعية يجب أن يأتي من الداخل. وعلى الحدث، قرأ جاد الأخوي قول رئيس المجلس إن الجيش خط أحمر ابتعاداً عن «حزب الله». بقاء «أمل» خارج انسحاب وزيرَي الحزب معروف؛ ما يضيفه المتكلمون هو الجيش خطاً فاصلاً. تقديرنا: يحمي بري الجيش بوصفه حَكَماً، ما يحصر «حزب الله» بالاحتجاج من دون مواجهة. والقراءة البديلة: خطوطه الحمر تحمي الطائفة أيضاً من العزل."
+   },
+   "watch": {
+    "en": "Any statement from Berri's office on the army or the 8 December session, and whether Amal joins a future march.",
+    "ar": "أي بيان من مكتب بري بشأن الجيش أو جلسة 8 كانون الأول، وهل تشارك «أمل» في أي مسيرة مقبلة."
+   },
+   "basis": [
+    {
+     "channel": "Annahar",
+     "title": {
+      "en": "Lebanon... and the broad red line",
+      "ar": "لبنان… والخط الأحمر العريض"
+     },
+     "date": "5 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=b-TIjyttvh4",
+     "speaker": {
+      "en": "Nabil Bou Monsef, deputy editor-in-chief of An-Nahar (as the speaker appears to be)",
+      "ar": "نبيل بومنصف، نائب رئيس تحرير النهار (على ما يبدو)"
+     },
+     "quote": {
+      "en": "Nabih Berri, it seems, is drawing some red lines now",
+      "ar": "«نبيه بره يبدوه يبدو أنه راسم بعض دخلوط الحمر الآن»"
+     },
+     "at": "08:05",
+     "length": "26:10"
+    },
+    {
+     "channel": "Al Hadath",
+     "title": {
+      "en": "'Lebanese Democrats': Hezbollah does not represent the whole Shia community",
+      "ar": "\"الديمقراطيين اللبنانيين\": حزب الله لا يمثل كل الطائفة الشيعية"
+     },
+     "date": "5 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=xn3tIYLI300",
+     "speaker": {
+      "en": "Jad al-Akhawi, head of the Coalition of Lebanese Democrats",
+      "ar": "جاد الأخوي، رئيس ائتلاف الديمقراطيين اللبنانيين"
+     },
+     "quote": {
+      "en": "The Amal Movement has not taken part in the marches it organised",
+      "ar": "«حركة أمل لم تشارك في المسيرات التي عملها»"
+     },
+     "at": "03:44",
+     "length": "3:57"
+    }
+   ]
+  },
+  {
+   "id": "20261205-R3-lebanon-street-tied-to-decision",
+   "time": "2026-12-05T17:21:39Z",
+   "round": "R3",
+   "theater": "lebanon",
+   "confidence": "moderate",
+   "head": {
+    "en": "Hezbollah's street moves are likely to continue for as long as the cabinet keeps the referral unchanged, and the security situation has already kept the Speaker and the Prime Minister away from a state visit's talks.",
+    "ar": "يُرجَّح أن تستمر تحرّكات «حزب الله» في الشارع ما دام مجلس الوزراء يُبقي الإحالة على حالها، وقد حال الوضع الأمني بالفعل دون مشاركة رئيسَي المجلس والحكومة في محادثات زيارة دولة."
+   },
+   "text": {
+    "en": "LBCI's morning bulletin on 'Nharkom Said' reported that the security situation prevented the Speaker of Parliament and the Prime Minister from taking part in King Philippe's talks in Baabda. Guest Ali al-Amin, editor-in-chief of Janoubia, said the absence of change is \"an indicator that Hezbollah will continue to move\", seen from the party's perspective. Our assessment: Hezbollah has tied its street campaign to one variable, the cabinet's decision, so each week the referral stands extends the disruption, and its cost is already visible in diplomacy. The alternative reading: a campaign with a single demand can also end quickly if a face-saving procedural step is offered.",
+    "ar": "أفادت نشرة «نهاركم سعيد» على LBCI بأن الأوضاع الأمنية حالت دون مشاركة رئيسَي مجلس النواب والحكومة في مباحثات الملك فيليب في بعبدا. وقال الضيف علي الأمين، رئيس تحرير موقع «جنوبية»، إن عدم التغيير «مؤشر على أنه حزب الله سيستمر في التحرك»، من منظور الحزب. تقديرنا: ربط «حزب الله» تحرّكه في الشارع بمتغيّر واحد هو قرار مجلس الوزراء، فكل أسبوع تبقى فيه الإحالة يمدّد التعطيل، وكلفته ظاهرة في الدبلوماسية. والقراءة البديلة: تحرّك بمطلب واحد قد ينتهي سريعاً أيضاً إذا عُرضت خطوة إجرائية تحفظ ماء الوجه."
+   },
+   "watch": {
+    "en": "Whether the cabinet's next session touches the referral, and road closures around the 8 December hearing.",
+    "ar": "هل تتناول الجلسة المقبلة لمجلس الوزراء الإحالة، وقطع الطرقات حول جلسة 8 كانون الأول."
+   },
+   "basis": [
+    {
+     "channel": "LBCI Lebanon",
+     "title": {
+      "en": "Nharkom Said, 5 December 2026: the course of Hezbollah's moves against the government",
+      "ar": "نهاركم سعيد 5 كانون الأول 2026 - مسار تحرّكات حزب الله ضدّ الحكومة"
+     },
+     "date": "5 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=9dgn3XGcjwY",
+     "speaker": {
+      "en": "Ali al-Amin, editor-in-chief of Janoubia (as the speaker appears to be)",
+      "ar": "علي الأمين، رئيس تحرير موقع جنوبية (على ما يبدو)"
+     },
+     "quote": {
+      "en": "and so this is an indicator that Hezbollah will continue to move",
+      "ar": "«في تغيير وبالتالي هذا مؤشر على أنه حزب الله سيستمر في التحرك»"
+     },
+     "at": "11:56",
+     "length": "1:24:01"
+    },
+    {
+     "channel": "LBCI Lebanon",
+     "title": {
+      "en": "Nharkom Said, 5 December 2026: the course of Hezbollah's moves against the government",
+      "ar": "نهاركم سعيد 5 كانون الأول 2026 - مسار تحرّكات حزب الله ضدّ الحكومة"
+     },
+     "date": "5 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=9dgn3XGcjwY",
+     "speaker": {
+      "en": "LBCI news bulletin",
+      "ar": "نشرة أخبار LBCI"
+     },
+     "quote": {
+      "en": "The security situation prevented the Speaker of Parliament and the Prime Minister from taking part in the King's talks in Baabda",
+      "ar": "«الأوضاع الأمنية حالت دون مشاركة رئيسي مجلس النواب والحكومة في مباحثات الملك في بعبده»"
+     },
+     "at": "06:30",
+     "length": "1:24:01"
+    }
+   ]
+  },
+  {
+   "id": "20261205-R3-iran-mi6-hormuz-restart-warning",
+   "time": "2026-12-05T17:21:39Z",
+   "round": "R3",
+   "theater": "iran",
+   "confidence": "moderate",
+   "head": {
+    "en": "Britain's intelligence chief has publicly named Iran's grip on Hormuz as the most likely trigger of renewed war, which puts London behind a settlement that links freedom of navigation to the nuclear file.",
+    "ar": "سمّت رئيسة الاستخبارات البريطانية علناً قبضة إيران على هرمز أرجح شرارة لعودة الحرب، ما يضع لندن خلف تسوية تربط حرية الملاحة بالملف النووي."
+   },
+   "text": {
+    "en": "In a Doha Forum clip carried by Iran International English, MI6 chief Blaise Metreweli said \"a diplomatic settlement is the only way to restore freedom of navigation in the strait\", that the Iranian regime remains focused on \"holding the Strait of Hormuz hostage\", and that \"it is precisely this assertive activity that could restart the war\". These are her assessments. Our assessment: by speaking in public, the head of a secret service is preparing allied opinion that Hormuz, not the nuclear programme alone, is the threshold for force, while offering Tehran a negotiated exit. The alternative reading: London is positioning itself as a mediator, which Iran has courted.",
+    "ar": "في مقطع من منتدى الدوحة بثّته إيران إنترناشونال الإنجليزية، قالت رئيسة جهاز MI6 بليز ميتريويلي إن «التسوية الدبلوماسية هي السبيل الوحيد لاستعادة حرية الملاحة في المضيق»، وإن النظام الإيراني لا يزال منصبّاً على «احتجاز مضيق هرمز رهينة»، وإن «هذا النشاط الهجومي تحديداً قد يعيد إشعال الحرب». هذه تقديراتها. تقديرنا: بكلامها العلني، تهيّئ رئيسة جهاز سرّي رأي الحلفاء لاعتبار هرمز، لا البرنامج النووي وحده، عتبة استخدام القوة، مع عرض مخرج تفاوضي على طهران. والقراءة البديلة: تتموضع لندن وسيطاً، وهو دور سعت إليه إيران."
+   },
+   "watch": {
+    "en": "Any Iranian reply at the Doha Forum, and the next UKMTO notice of an attack near Hormuz.",
+    "ar": "أي رد إيراني في منتدى الدوحة، والإشعار المقبل من UKMTO عن هجوم قرب هرمز."
+   },
+   "basis": [
+    {
+     "channel": "Iran International English",
+     "title": {
+      "en": "Iran's hold on Hormuz could restart the war, MI6 chief says",
+      "ar": "رئيسة MI6: قبضة إيران على هرمز قد تعيد إشعال الحرب"
+     },
+     "date": "5 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=ARuhnzlZlKk",
+     "speaker": {
+      "en": "Blaise Metreweli, Chief of Britain's Secret Intelligence Service (MI6)",
+      "ar": "بليز ميتريويلي، رئيسة جهاز الاستخبارات السرية البريطاني (MI6)"
+     },
+     "quote": {
+      "en": "It is precisely this assertive activity that could restart the war.",
+      "ar": "«هذا النشاط الهجومي تحديداً هو ما قد يعيد إشعال الحرب»."
+     },
+     "at": "00:23",
+     "length": "0:44"
+    }
+   ]
+  },
+  {
+   "id": "20261205-R3-iran-protest-anniversary-fear",
+   "time": "2026-12-05T17:21:39Z",
+   "round": "R3",
+   "theater": "iran",
+   "confidence": "low",
+   "head": {
+    "en": "Iran's security establishment is preparing for renewed protests around the anniversary of last winter's uprising, with a currency collapse and inflation above 90 percent, as one analyst cites them, as the triggers.",
+    "ar": "تستعد المؤسسة الأمنية الإيرانية لاحتجاجات متجددة في ذكرى انتفاضة الشتاء الماضي، مع انهيار العملة وتضخّم يتجاوز 90 في المئة، بحسب أرقام يذكرها أحد المحللين، محرّكاً لها."
+   },
+   "text": {
+    "en": "Iran International reported that an unnamed member of parliament's National Security Commission said he attended a Supreme National Security Council session examining the protests. Paris-based analyst Iman Aghayari said the dollar has gone from about 120,000 to about 300,000 tomans in a year and point-to-point inflation from about 50 to above 90 by official statistics, and that the session shows \"the majority of the people are dissatisfied\" in the regime's own reading. The figures and reading are his. Our assessment: a council session on protests means Tehran is planning containment ahead of the anniversary, while the blockade squeezes prices. The alternative reading: the signal is for deterrence, aimed at keeping people home.",
+    "ar": "أفادت إيران إنترناشونال بأن عضواً لم تُسمِّه في لجنة الأمن القومي في البرلمان قال إنه حضر جلسة للمجلس الأعلى للأمن القومي لبحث الاحتجاجات. وقال المحلل إيمان آقاياري من باريس إن الدولار ارتفع من نحو 120 ألف تومان إلى نحو 300 ألف خلال عام، وإن التضخم السنوي ارتفع من نحو 50 إلى أكثر من 90 بحسب الأرقام الرسمية، وإن الجلسة تُظهر أن «أكثرية الناس غير راضين» في قراءة النظام نفسه. الأرقام والقراءة له. تقديرنا: جلسة مجلس الأمن القومي حول الاحتجاجات تعني أن طهران تخطّط للاحتواء قبل الذكرى، فيما يضغط الحصار على الأسعار. والقراءة البديلة: الإشارة للردع، لإبقاء الناس في بيوتهم."
+   },
+   "watch": {
+    "en": "The rial's open-market rate and any official call or ban around the anniversary dates.",
+    "ar": "سعر الريال في السوق الحرة، وأي دعوة أو حظر رسمي حول مواعيد الذكرى."
+   },
+   "basis": [
+    {
+     "channel": "Iran International",
+     "title": {
+      "en": "Iman Aghayari: all the Islamic Republic's security bodies fear a new round of protests in Iran",
+      "ar": "إيمان آقاياري: كل الأجهزة الأمنية في الجمهورية الإسلامية قلقة من جولة احتجاجات جديدة في إيران"
+     },
+     "date": "5 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=Fd_iL62aLXc",
+     "speaker": {
+      "en": "Iman Aghayari, political analyst",
+      "ar": "إيمان آقاياري، محلل سياسي"
+     },
+     "quote": {
+      "en": "In fact these remarks show that in the deeper layers of the Islamic Republic its reading is that the majority of the people are dissatisfied",
+      "ar": "«في الواقع هذه التصريحات دليل على أن قراءة الطبقات الأعمق في الجمهورية الإسلامية هي أن أكثرية الناس غير راضين»"
+     },
+     "at": "02:58",
+     "length": "4:35"
+    }
+   ]
+  },
+  {
+   "id": "20261205-R3-iraq-barzani-clip-distraction",
+   "time": "2026-12-05T17:21:39Z",
+   "round": "R3",
+   "theater": "iraq",
+   "confidence": "low",
+   "head": {
+    "en": "After Baghdad's national dialogue, the fight between Baghdad and Erbil has shifted to a disputed clip of Masoud Barzani's speech, which guests on Rudaw say is being used to pull Prime Minister al-Zaidi into a new front.",
+    "ar": "بعد الحوار الوطني في بغداد، انتقل الخلاف بين بغداد وأربيل إلى مقطع متنازَع عليه من خطاب مسعود بارزاني، يقول ضيوف على روداو إنه يُستخدم لجرّ رئيس الوزراء الزيدي إلى جبهة جديدة."
+   },
+   "text": {
+    "en": "On Rudaw Arabic, a first guest, not named in the transcribed audio, said some political forces were looking for any means to open another front to distract al-Zaidi after the dialogue. A second guest, addressed as Mohammed al-Mousawi, said Barzani's speech held \"very positive positions\" on al-Zaidi's anti-corruption strategy but that a clip was cut and presented out of context, and cited Foreign Minister Fuad Hussein's review of the speech. Their roles are unverified. Our assessment: whoever circulated the clip is testing whether al-Zaidi's weapons and corruption drive can be turned into a Kurdish quarrel. The alternative reading: Erbil's allies are defending Barzani after a real misstep.",
+    "ar": "على روداو عربية، قال ضيف أول لم يُذكر اسمه في المقطع المفرَّغ إن بعض القوى السياسية تبحث عن أي وسيلة لفتح جبهة أخرى لإشغال الزيدي بعد الحوار. وقال ضيف ثانٍ خوطب باسم محمد الموسوي إن خطاب بارزاني تضمّن «مواقف إيجابية جداً» من استراتيجية الزيدي في محاربة الفساد، لكن مقطعاً اجتُزئ وقُدّم على غير حقيقته، وأشار إلى مراجعة وزير الخارجية فؤاد حسين للخطاب. صفتاهما غير مؤكدتين. تقديرنا: من نشر المقطع يختبر إمكان تحويل حملة الزيدي على السلاح والفساد إلى خلاف كردي. والقراءة البديلة: حلفاء أربيل يدافعون عن بارزاني بعد زلّة فعلية."
+   },
+   "watch": {
+    "en": "Nechirvan Barzani's 7 December meeting with Macron and any statement from al-Zaidi's office on the speech.",
+    "ar": "لقاء نيجيرفان بارزاني مع ماكرون في 7 كانون الأول، وأي بيان من مكتب الزيدي بشأن الخطاب."
+   },
+   "basis": [
+    {
+     "channel": "Rudaw Arabic",
+     "title": {
+      "en": "The Kurdistan Region took a national stance on oil exports during the Hormuz crisis",
+      "ar": "كان لإقليم كوردستان موقف وطني بشأن تصدير النفط خلال أزمة مضيق هرمز"
+     },
+     "date": "5 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=0XHv8UxoJeU",
+     "speaker": {
+      "en": "Guest addressed as Mohammed al-Mousawi (role not given)",
+      "ar": "ضيف خوطب باسم محمد الموسوي (صفته غير مذكورة)"
+     },
+     "quote": {
+      "en": "very positive positions regarding Prime Minister Ali al-Zaidi's strategy of fighting corruption, but a certain clip was cut out, reinterpreted and presented other than it really was",
+      "ar": "«مواقف إيجابية جدا فيما يتعلق باستراتيجية رئيس الوزراء على الزيدي في محاربة الفساد لكنه جر اجتزاء مقطع معين واجره تأويله وتقديم على غير حقيقته»"
+     },
+     "at": "06:59",
+     "length": "11:18"
+    }
+   ]
+  },
   {
    "id": "20261205-R2-iran-trump-waiting-leverage",
    "theater": "iran",
