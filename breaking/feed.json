@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:07:34Z",
+ "updated": "2026-12-05T16:07:57Z",
  "items": [
   {
    "id": "20261205-1422-araghchi-lebanon-interim-deal",
@@ -14,6 +14,18 @@
    }
   },
   {
+   "id": "20261205-1416-lebanon-salim-salam-ring-bridge",
+   "time": "2026-12-05T14:16:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah supporters gather at Bechara El Khoury and close Beirut's Salim Salam road, as the army deploys at Khandaq al-Ghamiq to stop them reaching the Ring bridge, per MTV.",
+   "ar": "مناصرو حزب الله يتجمّعون في منطقة بشارة الخوري ويقطعون طريق سليم سلام في بيروت، والجيش ينتشر عند مدخل الخندق الغميق لمنعهم من الوصول إلى جسر الرينغ، بحسب MTV.",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/news/1765288"
+   }
+  },
+  {
    "id": "20261205-1406-saudi-iran-fms-doha",
    "time": "2026-12-05T14:06:00Z",
    "theater": "saudi",
@@ -23,6 +35,30 @@
    "source": {
     "name": "SPA via Arab News",
     "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-iran-fms-discuss-diplomatic-efforts-to-resolve-regional-tensions-at-doha-forum-3015339"
+   }
+  },
+  {
+   "id": "20261205-1334-lebanon-hajjar-public-order",
+   "time": "2026-12-05T13:34:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Interior Minister Ahmad Hajjar says security forces will act firmly, under the law, against any breach of public order, while respecting the right to peaceful protest.",
+   "ar": "وزير الداخلية أحمد الحجّار يقول إن القوى الأمنية ستتعامل بحزم، وفقاً للقانون، مع أي إخلال بالنظام العام، مع احترام حق التظاهر السلمي.",
+   "source": {
+    "name": "IMLebanon",
+    "url": "https://www.imlebanon.org/2026/12/05/ahmad-hajjar676565544/"
+   }
+  },
+  {
+   "id": "20261205-1314-sharaa-israel-new-government",
+   "time": "2026-12-05T13:14:00Z",
+   "theater": "mideast",
+   "status": "confirmed",
+   "en": "Syrian President Ahmed al-Sharaa tells the Doha Forum that Syria will deal positively with a security deal if Israel's next government 'takes up a sound path'.",
+   "ar": "الرئيس السوري أحمد الشرع يقول في منتدى الدوحة إن سوريا ستتعامل إيجاباً مع اتفاق أمني إذا «سلكت» الحكومة الإسرائيلية المقبلة «مساراً سليماً».",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/syrias-sharaa-urges-next-israeli-govt-to-correct-mistakes-of-outgoing-coalition/"
    }
   },
   {
@@ -1756,42 +1792,6 @@
    "source": {
     "name": "Xinhua via The Star",
     "url": "https://www.thestar.com.my/news/world/2026/12/03/clashes-continue-as-hezbollah-supporters-protest-over-explosives-case"
-   }
-  },
-  {
-   "id": "20261202-1754-eisenkot-netanyahu-meeting",
-   "time": "2026-12-02T17:54:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Gadi Eisenkot says he met Netanyahu again on Tuesday night and that the prime minister 'does not want unity', refusing to discuss core issues, per Times of Israel.",
-   "ar": "غادي آيزنكوت يقول إنه التقى نتنياهو مجدداً ليل الثلاثاء وإن رئيس الحكومة «لا يريد الوحدة» ويرفض البحث في القضايا الجوهرية، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-reveals-meeting-with-pm-last-night-accuses-him-of-not-genuinely-seeking-unity-govt/"
-   }
-  },
-  {
-   "id": "20261202-1745-uk-arrests-iran-intelligence",
-   "time": "2026-12-02T17:45:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "British counterterrorism police arrest 2 people on suspicion of assisting Iranian intelligence, the latest in a series of UK national security cases linked to Tehran.",
-   "ar": "شرطة مكافحة الإرهاب البريطانية توقف شخصين للاشتباه بمساعدتهما الاستخبارات الإيرانية، في أحدث قضية ضمن سلسلة قضايا أمن قومي في بريطانيا مرتبطة بطهران.",
-   "source": {
-    "name": "Iran International",
-    "url": "https://www.iranintl.com/en/202612026150"
-   }
-  },
-  {
-   "id": "20261202-1656-senate-epstein-bill",
-   "time": "2026-12-02T16:56:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US Senate passes by unanimous consent a bill forcing the Justice Department to release all Epstein records and justify redactions in writing, sending it to Trump.",
-   "ar": "مجلس الشيوخ الأميركي يقرّ بالإجماع مشروع قانون يُلزم وزارة العدل بنشر كل ملفات إبستين وتبرير أي حجب خطياً، ويحيله إلى ترامب.",
-   "source": {
-    "name": "The Hill",
-    "url": "https://thehill.com/homenews/senate/5611756-senate-epstein-files-bill/"
    }
   }
  ]
