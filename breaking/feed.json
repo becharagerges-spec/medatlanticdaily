@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-04T22:13:04Z",
+ "updated": "2026-12-05T00:08:16Z",
  "items": [
+  {
+   "id": "20261204-2317-f16-down-hormuz-pilot-rescued",
+   "time": "2026-12-04T23:17:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "A US F-16 goes down near the Strait of Hormuz and a drone boat helps rescue the pilot; a US official says a surface-to-air missile is the suspected cause.",
+   "ar": "سقوط مقاتلة أميركية من طراز F-16 قرب مضيق هرمز وزورق مسيّر يساعد في إنقاذ الطيار، ومسؤول أميركي يرجّح أن صاروخ أرض-جو أسقطها.",
+   "source": {
+    "name": "CBS News",
+    "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+   }
+  },
   {
    "id": "20261204-2203-nvidia-delays-10q",
    "time": "2026-12-04T22:03:00Z",
@@ -11,6 +23,54 @@
    "source": {
     "name": "Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
+   }
+  },
+  {
+   "id": "20261204-2134-iran-asks-uk-mediate-powell",
+   "time": "2026-12-04T21:34:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran has asked Britain, via national security adviser Jonathan Powell, to help break the deadlock in its talks with Washington, The Telegraph reports; Downing Street denies receiving a formal request.",
+   "ar": "إيران طلبت من بريطانيا، عبر مستشار الأمن القومي جوناثان باول، المساعدة في كسر الجمود في محادثاتها مع واشنطن، بحسب «ذا تلغراف»، فيما تنفي داونينغ ستريت تلقي طلب رسمي.",
+   "source": {
+    "name": "The Telegraph via Yle",
+    "url": "https://yle.fi/a/7-10109932"
+   }
+  },
+  {
+   "id": "20261204-2126-haykal-meets-hezbollah-mp-fadlallah",
+   "time": "2026-12-04T21:26:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Lebanon's army says its commander Rodolphe Haykal met Hezbollah MP Hassan Fadlallah to keep the protests peaceful and stop attacks on security forces, after 5 soldiers were wounded.",
+   "ar": "الجيش اللبناني يعلن أن قائده العماد رودولف هيكل التقى النائب عن حزب الله حسن فضل الله للحفاظ على سلمية الاحتجاجات ووقف الاعتداءات على القوى الأمنية، بعد إصابة 5 عسكريين.",
+   "source": {
+    "name": "Lebanese Army via Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-army-chief-meets-hezbollah-lawmaker-amid-fourth-day-tense"
+   }
+  },
+  {
+   "id": "20261204-2100-wall-street-close-nvidia-78",
+   "time": "2026-12-04T21:00:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Wall Street closes sharply lower: the Nasdaq falls 2.4%, the S&P 500 1.5% and the Dow 0.8%, as Nvidia sinks 7.8% amid doubts over AI profits.",
+   "ar": "وول ستريت تغلق على تراجع حاد: ناسداك يهبط 2.4% وستاندرد آند بورز 500 بنسبة 1.5% وداو جونز 0.8%، فيما يتراجع سهم إنفيديا 7.8% وسط شكوك في أرباح الذكاء الاصطناعي.",
+   "source": {
+    "name": "AP via WQDR",
+    "url": "https://www.947qdr.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+   }
+  },
+  {
+   "id": "20261204-2020-irgc-tanker-explosion-sts-hormuz",
+   "time": "2026-12-04T20:20:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards say a tanker exploded east of Hormuz during a ship-to-ship oil transfer, warning no oil will leave the region until the US blockade ends.",
+   "ar": "الحرس الثوري الإيراني يعلن انفجار ناقلة نفط شرق مضيق هرمز خلال نقل نفط بين سفينتين على «مسار غير قانوني»، محذراً من أن أي نفط لن يغادر المنطقة قبل رفع الحصار الأميركي.",
+   "source": {
+    "name": "TASS",
+    "url": "https://tass.com/world/2229979"
    }
   },
   {
@@ -1731,66 +1791,6 @@
    "source": {
     "name": "AFP via 24 News HD",
     "url": "https://www.24newshd.tv/02-Dec-2026/russia-says-shot-852-drones-massive-ukraine-strike"
-   }
-  },
-  {
-   "id": "20261202-0724-irgc-two-tankers-khasab-east-hormuz",
-   "time": "2026-12-02T07:24:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards navy says 2 more tankers hit mines overnight and caught fire, one near Oman's Khasab port and one in eastern Hormuz; no independent confirmation.",
-   "ar": "بحرية الحرس الثوري الإيراني تقول إن ناقلتين إضافيتين اصطدمتا بألغام ليلاً واشتعلت فيهما النيران، إحداهما قرب ميناء خصب العُماني والأخرى في شرق مضيق هرمز، من دون تأكيد مستقل.",
-   "source": {
-    "name": "Middle East Eye",
-    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-oil-tankers-ablaze-after-hitting-naval-mines-hormuz"
-   }
-  },
-  {
-   "id": "20261202-0711-ukraine-77-drones-57-downed",
-   "time": "2026-12-02T07:11:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukraine's air force says Russia launched 77 drones overnight, 52 of them jet-powered Shaheds; 57 were downed, 12 locations were hit and up to 10 drones were still airborne.",
-   "ar": "سلاح الجو الأوكراني يقول إن روسيا أطلقت 77 مسيّرة ليلاً، بينها 52 من طراز «شاهد» النفاثة؛ أُسقطت 57 منها وأُصيب 12 موقعاً، ولا تزال حتى 10 مسيّرات في الجو.",
-   "source": {
-    "name": "Interfax-Ukraine",
-    "url": "https://en.interfax.com.ua/news/general/1245630.html"
-   }
-  },
-  {
-   "id": "20261202-0704-uk-sanctions-rassvet-crypto",
-   "time": "2026-12-02T07:04:00Z",
-   "theater": "russia",
-   "status": "confirmed",
-   "en": "Britain adopts 17 new sanctions listings targeting Rassvet, Russia's answer to Starlink, its parent Bureau 1440 and Moscow's use of cryptocurrency to evade restrictions.",
-   "ar": "بريطانيا تفرض 17 إدراجاً جديداً على قوائم العقوبات تستهدف «راسفيت»، البديل الروسي لـ«ستارلينك»، والشركة الأم «بيورو 1440»، واستخدام موسكو العملات المشفّرة للالتفاف على القيود.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/new-uk-sanctions-follow-russia-into-outer-space-in-bid-to-thwart-moscows-answer-to-starlink/"
-   }
-  },
-  {
-   "id": "20261202-0654-houthis-claim-israeli-drone-saada",
-   "time": "2026-12-02T06:54:00Z",
-   "theater": "mideast",
-   "status": "reported",
-   "en": "The Houthis' military spokesman claims the group shot down an Israeli drone 'carrying out hostile activities' over Yemen's Saada governorate; Israel has not commented.",
-   "ar": "المتحدث العسكري باسم الحوثيين يزعم إسقاط مسيّرة إسرائيلية «كانت تنفّذ مهام عدائية» في أجواء محافظة صعدة اليمنية، ولا تعليق إسرائيلياً.",
-   "source": {
-    "name": "Middle East Eye",
-    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-downing-israeli-drone-over-yemens-saada"
-   }
-  },
-  {
-   "id": "20261202-0651-yemen-forces-marib-houthi-sites",
-   "time": "2026-12-02T06:51:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Yemen's government armed forces say they destroyed Houthi warehouses, headquarters and supply lines in Marib governorate; the Houthis have not commented.",
-   "ar": "القوات المسلحة التابعة للحكومة اليمنية تقول إنها دمّرت مخازن ومقارّ وخطوط إمداد للحوثيين في محافظة مأرب، من دون تعليق من الحوثيين.",
-   "source": {
-    "name": "Middle East Eye",
-    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-armed-forces-say-houthi-sites-targetted-marib"
    }
   }
  ]
