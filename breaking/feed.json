@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-05T10:07:48Z",
+ "updated": "2026-12-05T11:08:07Z",
  "items": [
+  {
+   "id": "20261205-1031-hezbollah-roadblocks-after-qassem",
+   "time": "2026-12-05T10:31:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah calls on supporters to gather and block roads after Naim Qassem's 2 pm speech on Saturday, and to rally at 6:30 pm on Beirut's airport road, per Beirut 24.",
+   "ar": "حزب الله يدعو مناصريه إلى التجمّع وقطع الطرقات بعد كلمة نعيم قاسم عند الثانية بعد ظهر السبت، وإلى التجمّع عند السادسة والنصف مساءً على طريق مطار بيروت، بحسب «بيروت 24».",
+   "source": {
+    "name": "Beirut 24",
+    "url": "https://www.beirut24.org/2026/12/05/%D8%B9%D8%A7%D8%AC%D9%84-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8-%D9%8A%D8%AF%D8%B9%D9%88-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%8A%D9%87-%D9%84%D9%84%D8%AA%D8%AC%D9%85%D9%91%D8%B9-%D9%88%D9%82%D8%B7%D8%B9-%D8%A7/"
+   }
+  },
+  {
+   "id": "20261205-0918-hasan-kansas-court-denies",
+   "time": "2026-12-05T09:18:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "A federal court in Kansas denies Fort Hood gunman Nidal Hasan's last emergency bid to stop his firing-squad execution set for Saturday; his lawyers immediately appeal.",
+   "ar": "محكمة فدرالية في كانساس ترفض آخر طلب طارئ قدّمه منفّذ هجوم فورت هود نضال حسن لوقف إعدامه رمياً بالرصاص المقرّر السبت، ومحاموه يستأنفون فوراً.",
+   "source": {
+    "name": "AP"
+   }
+  },
+  {
+   "id": "20261205-0905-houthi-missile-farasan-pier",
+   "time": "2026-12-05T09:05:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says a Houthi ballistic missile struck a pier at Saudi Arabia's Farasan Port, causing limited damage and no casualties, and warns that such attacks will be answered.",
+   "ar": "التحالف بقيادة السعودية يعلن أن صاروخاً باليستياً حوثياً أصاب رصيفاً في ميناء فرسان السعودي، مخلّفاً أضراراً محدودة من دون إصابات، ويحذّر من أن هذه الهجمات ستُقابَل بالرد.",
+   "source": {
+    "name": "Saudi-led coalition statement via Sabq",
+    "url": "https://sabq.org/en/article/coalition-houthi-ballistic-missile-targets-pier-at-farasan-port"
+   }
+  },
   {
    "id": "20261205-0800-ukraine-air-defence-25-kh101-92-drones",
    "time": "2026-12-05T08:00:00Z",
@@ -89,11 +124,11 @@
    "time": "2026-12-05T01:52:00Z",
    "theater": "gulf",
    "status": "confirmed",
-   "en": "UKMTO says an unknown projectile struck a tanker east of the UAE's Fujairah on Saturday, starting a fire that has since been put out, with no environmental damage.",
-   "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إن مقذوفاً مجهولاً أصاب ناقلة شرق الفجيرة الإماراتية يوم السبت وأشعل حريقاً أُخمد لاحقاً، من دون أضرار بيئية.",
+   "en": "UKMTO says an unknown projectile struck the tanker MT Desh Viraat east of the UAE's Fujairah on Saturday, starting a fire since put out; India says all 33 Indian crew are safe.",
+   "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إن مقذوفاً مجهولاً أصاب الناقلة «ديش فيرات» شرق الفجيرة الإماراتية يوم السبت وأشعل حريقاً أُخمد لاحقاً، والهند تؤكد سلامة أفراد طاقمها الهنود الـ33.",
    "source": {
-    "name": "Middle East Eye",
-    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-hit-unknown-projectile-uae-coast-crew-injured"
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/world/gulf/saudi/middle-east-war-riyadh-targeted-for-third-straight-night-us-fighter-jet-crashes-near-iran-1.500771926"
    }
   },
   {
@@ -118,6 +153,18 @@
    "source": {
     "name": "UNN",
     "url": "https://unn.ua/en/news/night-attack-on-kyiv-5-people-injured-so-far"
+   }
+  },
+  {
+   "id": "20261205-0111-trump-blockade-iran-30bn",
+   "time": "2026-12-05T01:11:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Trump tells the Reagan National Defense Forum the US blockade has cut Iran's seaborne oil exports to zero and cost Tehran over $30 billion, adding 'we're waiting for them'.",
+   "ar": "ترامب يقول أمام منتدى ريغان للدفاع الوطني إن الحصار الأميركي أوقف صادرات النفط الإيرانية بحراً كلياً وكلّف طهران أكثر من 30 مليار دولار، مضيفاً «نحن ننتظرهم».",
+   "source": {
+    "name": "US Department of War",
+    "url": "https://www.war.gov/News/News-Stories/Article/Article/4669438/trump-highlights-military-successes-during-defense-forum/"
    }
   },
   {
@@ -1744,54 +1791,6 @@
    "source": {
     "name": "BBC",
     "url": "https://www.yahoo.com/news/world/articles/eu-force-boards-suspected-russian-135158379.html"
-   }
-  },
-  {
-   "id": "20261202-1320-kahana-arab-backed-government",
-   "time": "2026-12-02T13:20:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Knesset Speaker Matan Kahana has privately said he would struggle to back a government relying on Joint List votes, complicating Eisenkot's coalition bid before Sunday's deadline, per The Jerusalem Post.",
-   "ar": "رئيس الكنيست متان كهانا قال في مجالس مغلقة إنه سيجد صعوبة في دعم حكومة تعتمد على أصوات القائمة المشتركة، ما يعقّد مسعى آيزنكوت قبل مهلة الأحد، وفق «جيروزاليم بوست».",
-   "source": {
-    "name": "The Jerusalem Post",
-    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916867"
-   }
-  },
-  {
-   "id": "20261202-1303-eu-scrap-gas-storage-target",
-   "time": "2026-12-02T13:03:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "The European Commission proposes scrapping the EU's mandatory 90% gas storage target, replacing fixed filling obligations with supply standards and safeguards for critical industries.",
-   "ar": "المفوضية الأوروبية تقترح إلغاء الهدف الإلزامي لملء مخزونات الغاز بنسبة 90% في الاتحاد الأوروبي، واستبدال موجبات الملء الثابتة بمعايير إمداد وضمانات للصناعات الحيوية.",
-   "source": {
-    "name": "Euronews",
-    "url": "https://www.euronews.com/2026/12/02/eu-to-scrap-mandatory-gas-storage-targets-in-energy-security-overhaul"
-   }
-  },
-  {
-   "id": "20261202-1234-kyiv-daytime-drone-attack",
-   "time": "2026-12-02T12:34:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Russian drone strikes on Kyiv and its suburbs kill 8 people, hit the historic centre near the National Opera and damage the German embassy, Zelensky says; at least 17 die nationwide (AFP).",
-   "ar": "ضربات المسيّرات الروسية على كييف وضواحيها تقتل 8 أشخاص وتصيب الوسط التاريخي قرب الأوبرا الوطنية وتُلحق أضراراً بالسفارة الألمانية، بحسب زيلينسكي؛ وحصيلة القتلى في أنحاء أوكرانيا 17 على الأقل («فرانس برس»).",
-   "source": {
-    "name": "AFP via Yahoo News",
-    "url": "https://sg.news.yahoo.com/russian-strikes-ukraine-leave-17-164658518.html"
-   }
-  },
-  {
-   "id": "20261202-1226-katz-eisenkot-minority-gov-iran",
-   "time": "2026-12-02T12:26:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Defence Minister Israel Katz says Eisenkot's bloc is rushing to form a minority government backed by Arab parties to prevent a possible joint US-Israeli strike on Iran.",
-   "ar": "وزير الدفاع الإسرائيلي يسرائيل كاتس يقول إن كتلة آيزنكوت تسارع إلى تشكيل حكومة أقلية مدعومة من الأحزاب العربية لمنع ضربة أميركية-إسرائيلية مشتركة محتملة على إيران.",
-   "source": {
-    "name": "The Jerusalem Post",
-    "url": "https://www.jpost.com/israel-news/defense-news/article-916862"
    }
   }
  ]
