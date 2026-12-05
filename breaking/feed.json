@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:08:26Z",
+ "updated": "2026-12-05T04:08:07Z",
  "items": [
   {
    "id": "20261205-0143-eisenkot-declare-government",
@@ -14,15 +14,27 @@
    }
   },
   {
+   "id": "20261205-0114-kyiv-ballistic-night-5-injured",
+   "time": "2026-12-05T01:14:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "A Russian ballistic missile attack on Kyiv overnight injures 5 people, 4 of whom are taken to hospital, Mayor Vitali Klitschko says.",
+   "ar": "هجوم روسي بصواريخ باليستية على كييف ليلاً يوقع 5 جرحى نُقل 4 منهم إلى المستشفى، بحسب رئيس البلدية فيتالي كليتشكو.",
+   "source": {
+    "name": "UNN",
+    "url": "https://unn.ua/en/news/night-attack-on-kyiv-5-people-injured-so-far"
+   }
+  },
+  {
    "id": "20261204-2317-f16-down-hormuz-pilot-rescued",
    "time": "2026-12-04T23:17:00Z",
    "theater": "iran",
    "status": "confirmed",
-   "en": "A US F-16 goes down near the Strait of Hormuz and a drone boat helps rescue the pilot; a US official says a surface-to-air missile is the suspected cause.",
-   "ar": "سقوط مقاتلة أميركية من طراز F-16 قرب مضيق هرمز وزورق مسيّر يساعد في إنقاذ الطيار، ومسؤول أميركي يرجّح أن صاروخ أرض-جو أسقطها.",
+   "en": "A US F-16 goes down near the Strait of Hormuz and its pilot is rescued in 'great shape', Trump says; the Pentagon believes an Iranian surface-to-air missile hit it, per the Washington Post.",
+   "ar": "سقوط مقاتلة أميركية من طراز F-16 قرب مضيق هرمز وإنقاذ طيارها، وترامب يقول إنه «بحالة ممتازة»، والبنتاغون يعتقد أن صاروخ أرض-جو إيرانياً أصابها، بحسب «واشنطن بوست».",
    "source": {
-    "name": "CBS News",
-    "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+    "name": "The Washington Post via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/trump-says-f-16-pilot-in-great-shape-after-crash-near-hormuz-us-said-to-believe-iran-responsible/"
    }
   },
   {
@@ -35,6 +47,18 @@
    "source": {
     "name": "AFP via Malay Mail",
     "url": "https://www.malaymail.com/news/world/2026/12/05/saudi-arabia-says-it-intercepts-houthi-missile-targeting-riyadh/246008"
+   }
+  },
+  {
+   "id": "20261204-2238-holler-resigns-state-dept",
+   "time": "2026-12-04T22:38:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Dan Holler, the State Department counselor and Rubio aide who led the US delegation in Israel-Lebanon talks, will resign once a replacement is found, likely in January, AP reports.",
+   "ar": "دان هولر، مستشار وزارة الخارجية الأميركية ومساعد روبيو الذي ترأّس الوفد الأميركي في المحادثات الإسرائيلية-اللبنانية، سيستقيل فور تعيين بديل، على الأرجح في كانون الثاني، بحسب «أسوشيتد برس».",
+   "source": {
+    "name": "AP",
+    "url": "https://www.clickondetroit.com/news/politics/2026/12/04/top-rubio-aide-becomes-the-latest-senior-official-to-leave-us-state-department/"
    }
   },
   {
@@ -1767,30 +1791,6 @@
    "ar": "الرئيس جوزاف عون يقول إن حق التظاهر السلمي مكفول ويشيد بجهود الجيش بعد قطع أنصار حزب الله للطرقات، وفق «نهارنت».",
    "source": {
     "name": "Naharnet"
-   }
-  },
-  {
-   "id": "20261202-0911-arrow-4-first-flight-test",
-   "time": "2026-12-02T09:11:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israel's Defence Ministry and Israel Aerospace Industries say they completed the first flight test of the Arrow 4 anti-ballistic missile, which is set to replace the Arrow 2.",
-   "ar": "وزارة الدفاع الإسرائيلية وشركة الصناعات الجوية تعلنان إنجاز أول تجربة طيران لصاروخ «حيتس 4» المضاد للصواريخ الباليستية، والمعدّ ليحلّ محلّ «حيتس 2».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/in-major-technological-leap-israel-completes-successful-flight-test-for-arrow-4-air-defense-system"
-   }
-  },
-  {
-   "id": "20261202-0841-russia-helps-iran-icbm",
-   "time": "2026-12-02T08:41:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Russian state engineers are helping Iran develop components for intercontinental ballistic missiles, including RD-250 engine technology, The Wall Street Journal reports, citing Western officials.",
-   "ar": "مهندسون روس من شركات حكومية يساعدون إيران على تطوير مكوّنات لصواريخ باليستية عابرة للقارات، بينها تقنية محرّك RD-250، بحسب «وول ستريت جورنال» نقلاً عن مسؤولين غربيين.",
-   "source": {
-    "name": "The Wall Street Journal via Iran International",
-    "url": "https://www.iranintl.com/en/202612024006"
    }
   }
  ]
