@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-05T09:08:19Z",
+ "updated": "2026-12-05T10:07:48Z",
  "items": [
   {
    "id": "20261205-0800-ukraine-air-defence-25-kh101-92-drones",
    "time": "2026-12-05T08:00:00Z",
    "theater": "ukraine",
-   "status": "reported",
-   "en": "Ukraine's air defence says Russia fired ballistic missiles, 25 Kh-101 cruise missiles and 123 drones overnight; all 25 cruise missiles and 92 drones were downed, with hits at 36 targets.",
-   "ar": "الدفاع الجوي الأوكراني يقول إن روسيا أطلقت ليلاً صواريخ باليستية و25 صاروخ كروز من طراز Kh-101 و123 مسيّرة، أُسقطت صواريخ الكروز الـ25 كلها و92 مسيّرة، وسُجّلت إصابات في 36 هدفاً.",
+   "status": "confirmed",
+   "en": "Zelensky says Russia's overnight attack with ballistic missiles, 25 Kh-101 cruise missiles and 123 drones killed 4 people in Kyiv and Kaniv; all 25 cruise missiles were shot down.",
+   "ar": "زيلينسكي يقول إن الهجوم الروسي الليلي بصواريخ باليستية و25 صاروخ كروز «خ-101» و123 مسيّرة قتل 4 أشخاص في كييف وكانيف، وأُسقطت صواريخ الكروز الـ25 كلها.",
    "source": {
-    "name": "UA.NEWS",
-    "url": "https://ua.news/en/war-vs-rf/rosiiani-atakuvali-ukrayinu-5-grudnia-desiatkami-krilatikh-raket-kh-101-ta-iskanderami"
+    "name": "Censor.NET",
+    "url": "https://censor.net/en/news/4037197/russia-attacked-ukraine-with-123-drones-and-25-missiles-four-people-have-been-killed-zelenskyy"
    }
   },
   {
@@ -47,6 +47,18 @@
    "source": {
     "name": "Al Arabiya via Iran International",
     "url": "https://www.iranintl.com/en/202612059618"
+   }
+  },
+  {
+   "id": "20261205-0539-lebanon-protests-spread-bekaa",
+   "time": "2026-12-05T05:39:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah supporters' protests spread east to the Bekaa Valley on Friday evening, blocking roads including the Rayak–Baalbek highway at Temnine; some roads near Zahle and Chtaura later reopened, per The National.",
+   "ar": "احتجاجات مناصري حزب الله امتدّت شرقاً إلى البقاع مساء الجمعة، فقُطعت طرق بينها أوتوستراد رياق–بعلبك عند مفرق تمنين، وأُعيد فتح بعض الطرق قرب زحلة وشتورة، بحسب «ذا ناشونال».",
+   "source": {
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/05/lebanese-army-and-hezbollah-hold-talks-as-groups-unrest-spreads-east/"
    }
   },
   {
@@ -1780,18 +1792,6 @@
    "source": {
     "name": "The Jerusalem Post",
     "url": "https://www.jpost.com/israel-news/defense-news/article-916862"
-   }
-  },
-  {
-   "id": "20261202-1200-army-closes-roads-protest-calls",
-   "time": "2026-12-02T12:00:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "The Lebanese army closes roads in Tayouneh, old Sidon road to Hadath, Kfarchima, Choueifat and routes to Baabda Palace after social-media calls for protests, per the National News Agency.",
-   "ar": "الجيش اللبناني يقفل طرقات في الطيونة وطريق صيدا القديمة حتى الحدث وكفرشيما والشويفات والطرق المؤدية إلى قصر بعبدا بعد دعوات للتظاهر على مواقع التواصل، وفق الوكالة الوطنية للإعلام.",
-   "source": {
-    "name": "National News Agency via MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1764128"
    }
   }
  ]
