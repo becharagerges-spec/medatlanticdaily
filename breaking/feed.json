@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-05T05:07:41Z",
+ "updated": "2026-12-05T06:07:57Z",
  "items": [
+  {
+   "id": "20261205-0457-fujian-tunnel-fire-26-dead",
+   "time": "2026-12-05T04:57:00Z",
+   "theater": "china",
+   "status": "confirmed",
+   "en": "A truck fire in the Jikeng tunnel on the Shenyang–Haikou expressway in China's Fujian province kills 26 people and sends 4 to hospital, state broadcaster CCTV says.",
+   "ar": "حريق شاحنة في نفق جيكينغ على الطريق السريع شنيانغ–هايكو في مقاطعة فوجيان الصينية يقتل 26 شخصاً ويُدخل 4 إلى المستشفى، بحسب التلفزيون الرسمي «سي سي تي في».",
+   "source": {
+    "name": "Reuters via RTÉ",
+    "url": "https://www.rte.ie/news/world/2026/1205/1601781-truck-fire-china/"
+   }
+  },
   {
    "id": "20261205-0436-waltz-press-secretary",
    "time": "2026-12-05T04:36:00Z",
@@ -34,6 +46,18 @@
    "source": {
     "name": "UNN",
     "url": "https://unn.ua/en/news/night-attack-on-kyiv-5-people-injured-so-far"
+   }
+  },
+  {
+   "id": "20261204-2338-europe-ukraine-us-align-peace-talks",
+   "time": "2026-12-04T23:38:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "EU, NATO, E5 security advisers, Ukraine's negotiators and US envoys Kushner and Witkoff meet to align positions; the European Commission says they are 'fully prepared' for peace talks with Russia.",
+   "ar": "الاتحاد الأوروبي والناتو ومستشارو الأمن في دول الخمس الأوروبية والمفاوضون الأوكرانيون والمبعوثان الأميركيان كوشنر وويتكوف يجتمعون لتنسيق المواقف، والمفوضية الأوروبية تقول إنهم «جاهزون تماماً» لمحادثات سلام مع روسيا.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/"
    }
   },
   {
@@ -1768,30 +1792,6 @@
    "source": {
     "name": "Pentagon via Euronews",
     "url": "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says"
-   }
-  },
-  {
-   "id": "20261202-1015-rubio-nato-war-spreading",
-   "time": "2026-12-02T10:15:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "At NATO in Brussels, Secretary of State Rubio warns the threat of the Ukraine war spreading to other countries, including NATO members, has grown alarmingly in recent weeks.",
-   "ar": "في مقر الناتو في بروكسل، وزير الخارجية الأميركي روبيو يحذّر من أن خطر امتداد حرب أوكرانيا إلى دول أخرى، بينها أعضاء في الحلف، تصاعد بشكل مقلق في الأسابيع الأخيرة.",
-   "source": {
-    "name": "US State Department",
-    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-and-nato-secretary-general-mark-rutte-after-their-meeting-2/"
-   }
-  },
-  {
-   "id": "20261202-0950-kharkiv-bus-station-strike",
-   "time": "2026-12-02T09:50:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "A Russian missile strike on Kharkiv's central bus station kills at least 6 people and injures 13, Ukrainian Prime Minister Serhii Koretskyi says.",
-   "ar": "ضربة صاروخية روسية على محطة الحافلات المركزية في خاركيف تقتل 6 أشخاص على الأقل وتجرح 13، بحسب رئيس الوزراء الأوكراني سيرهي كوريتسكي.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/"
    }
   }
  ]
