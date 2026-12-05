@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-05T04:08:07Z",
+ "updated": "2026-12-05T05:07:41Z",
  "items": [
+  {
+   "id": "20261205-0436-waltz-press-secretary",
+   "time": "2026-12-05T04:36:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump names UN Ambassador Mike Waltz as the next White House press secretary, starting 1 January; the post has been vacant since mid-October.",
+   "ar": "ترامب يعيّن السفير لدى الأمم المتحدة مايك والتز متحدثاً باسم البيت الأبيض اعتباراً من 1 كانون الثاني، بعد شغور المنصب منذ منتصف تشرين الأول.",
+   "source": {
+    "name": "AP"
+   }
+  },
   {
    "id": "20261205-0143-eisenkot-declare-government",
    "time": "2026-12-05T01:43:00Z",
@@ -119,6 +130,18 @@
    "source": {
     "name": "Bloomberg via Rigzone",
     "url": "https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/"
+   }
+  },
+  {
+   "id": "20261204-2041-china-hackers-cia-fbi",
+   "time": "2026-12-04T20:41:00Z",
+   "theater": "china",
+   "status": "reported",
+   "en": "China-linked hackers using an advanced AI tool were likely behind recent breaches of US government networks, including CIA and FBI systems, the New York Times reports, citing US officials.",
+   "ar": "قراصنة مرتبطون بالصين استخدموا أداة متطورة بالذكاء الاصطناعي يُرجَّح أنهم وراء اختراقات أخيرة لشبكات حكومية أميركية بينها أنظمة «سي آي إي» و«إف بي آي»، وفق «نيويورك تايمز» نقلاً عن مسؤولين أميركيين.",
+   "source": {
+    "name": "The New York Times via Reuters",
+    "url": "https://www.yahoo.com/news/us/articles/chinese-linked-hackers-said-hacked-204155000.html"
    }
   },
   {
@@ -1769,28 +1792,6 @@
    "source": {
     "name": "Kyiv Independent",
     "url": "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/"
-   }
-  },
-  {
-   "id": "20261202-0942-iran-embassy-foreign-pressure",
-   "time": "2026-12-02T09:42:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Iran's embassy in Beirut says Lebanese decisions should be taken 'away from foreign pressure', a day after the cabinet referred the Dahr al-Baidar explosives case to the Judicial Council, per Naharnet.",
-   "ar": "السفارة الإيرانية في بيروت تقول إن القرارات اللبنانية يجب أن تُتّخذ «بعيداً عن الضغوط الخارجية»، غداة إحالة الحكومة ملف متفجرات ضهر البيدر إلى المجلس العدلي، وفق «نهارنت».",
-   "source": {
-    "name": "Naharnet"
-   }
-  },
-  {
-   "id": "20261202-0935-aoun-peaceful-protest-army",
-   "time": "2026-12-02T09:35:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "President Joseph Aoun says the right to peaceful protest is guaranteed and praises the army's efforts after Hezbollah supporters' road blockades, per Naharnet.",
-   "ar": "الرئيس جوزاف عون يقول إن حق التظاهر السلمي مكفول ويشيد بجهود الجيش بعد قطع أنصار حزب الله للطرقات، وفق «نهارنت».",
-   "source": {
-    "name": "Naharnet"
    }
   }
  ]
