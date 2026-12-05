@@ -21,7 +21,9 @@
     past: ["Past editions", "الأعداد السابقة"], arch: ["Archive", "الأرشيف"], pastLoad: ["Loading…", "جارٍ التحميل…"],
     pastErr: ["Past editions could not be listed right now.", "تعذّر عرض الأعداد السابقة الآن."],
     more: ["Show all", "عرض الكل"],
-    lang: ["Language", "اللغة"], top: ["Back to top", "العودة إلى الأعلى"]
+    lang: ["Language", "اللغة"],
+    opH: ["Opinions", "آراء"], opTag: ["Opinion pieces and their writers", "مقالات الرأي وكتّابها"], latest: ["Latest piece", "أحدث مقال"],
+    readL: ["Read the article", "اقرأ المقال"], allOp: ["All opinions", "كل الآراء"], allWr: ["Writers", "الكتّاب"], opEmpty: ["New pieces are on their way.", "مقالات جديدة قيد النشر."], top: ["Back to top", "العودة إلى الأعلى"]
   };
   var MON = [["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
              ["كانون الثاني","شباط","آذار","نيسان","أيار","حزيران","تموز","آب","أيلول","تشرين الأول","تشرين الثاني","كانون الأول"]];
@@ -109,6 +111,30 @@
     ".mam-lang button{flex:1;height:42px;border-radius:999px;border:1px solid var(--mm-hair);background:var(--mm-bg);color:var(--mm-ink);font:650 15px/1 var(--f-ui,sans-serif);cursor:pointer}",
     ".mam-lang button.mam-arb{font-family:var(--f-ar,sans-serif);font-size:16px}",
     ".mam-lang button[aria-pressed=true]{background:var(--mm-ink);color:var(--mm-ground);border-color:var(--mm-ink)}",
+    ".mam-opx{margin:12px 6px 4px;border-radius:18px;overflow:hidden;background:linear-gradient(160deg,#3A2A0E 0%,#6B4E16 55%,#8A6420 100%);color:#FBF6EC;box-shadow:0 14px 28px -16px rgba(60,40,10,.75)}",
+    ".mam-opx a{color:inherit!important;text-decoration:none!important}",
+    ".mam-opx .ox-h{display:flex;align-items:center;gap:10px;padding:14px 16px 4px}",
+    ".mam-opx .ox-ic{flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:rgba(255,255,255,.16)}",
+    ".mam-opx .ox-h b{display:block;font:800 19px/1.15 var(--f-ui,sans-serif);letter-spacing:-.01em}",
+    "#ma-menu.mam-ar .mam-opx .ox-h b{font-family:var(--f-ar,sans-serif);font-size:20px}",
+    ".mam-opx .ox-h small{display:block;font-size:12.5px;opacity:.8;margin-top:2px}",
+    ".mam-opx .ox-l{display:block;margin:10px 12px 0;padding:12px 13px;border-radius:13px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14)}",
+    ".mam-opx .ox-l:hover{background:rgba(255,255,255,.16)}",
+    ".mam-opx .ox-k{font:700 10.5px/1 var(--f-ui,sans-serif);letter-spacing:.14em;text-transform:uppercase;opacity:.75}",
+    "#ma-menu.mam-ar .mam-opx .ox-k{font-family:var(--f-ar,sans-serif);letter-spacing:0;font-size:12px}",
+    ".mam-opx .ox-t{display:block;margin-top:6px;font:700 16.5px/1.35 Georgia,'Times New Roman',serif}",
+    ".mam-opx .ox-t[dir=rtl]{font:700 17px/1.6 var(--f-ar,sans-serif)}",
+    ".mam-opx .ox-w{display:flex;align-items:center;gap:8px;margin-top:9px;font-size:13px;opacity:.9}",
+    ".mam-opx .ox-av{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:#FBF6EC;color:#4A3610;font:800 10.5px/1 var(--f-ui,sans-serif)}",
+    ".mam-opx .ox-e{padding:10px 13px;margin:10px 12px 0;font-size:13.5px;opacity:.85}",
+    ".mam-opx .ox-b{display:flex;gap:8px;padding:12px}",
+    ".mam-opx .ox-b a{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:40px;padding:0 10px;border-radius:999px;font:700 13.5px/1 var(--f-ui,sans-serif);white-space:nowrap}",
+    "#ma-menu.mam-ar .mam-opx .ox-b a{font-family:var(--f-ar,sans-serif);font-size:14.5px}",
+    ".mam-opx .ox-b .p{background:#FBF6EC;color:#3A2A0E!important}",
+    ".mam-opx .ox-b .s{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22)}",
+    ".mam-opx .ox-b a:hover{filter:brightness(1.06)}",
+    ".mam-opx.on{outline:3px solid var(--mm-ink);outline-offset:2px}",
+    ".mam-opx a:focus-visible{outline:2px solid #FBF6EC;outline-offset:2px}",
     ".mam-foot{padding:14px 18px 18px;border-top:1px solid var(--mm-hair);color:var(--mm-ink3);font-size:12.5px}",
     "html.mam-lock,html.mam-lock body{overflow:hidden!important}",
     "@media print{#ma-menu{display:none!important}}",
@@ -116,7 +142,29 @@
     "@media (max-width:420px){.mam-tab{width:32px;padding:10px 0 12px}.mam-tab:hover{width:34px}.mam-tab .mam-tl{font-size:11px}}"
   ].join("\n");
 
-  var root, panel, tab, shade, lastFocus = null, pastOpen = false, pastAll = false, pastList = null, pastErr = false;
+  var root, panel, tab, shade, lastFocus = null, pastOpen = false, pastAll = false, pastList = null, pastErr = false, opFeed = null, opTried = false;
+  function loadOp() {
+    if (opTried) return; opTried = true;
+    var x = new XMLHttpRequest(); x.open("GET", "/opinions/feed.json?v=" + Math.floor(Date.now() / 600000), true);
+    x.onload = function () { try { if (x.status === 200) { opFeed = JSON.parse(x.responseText); render(); } } catch (e) {} };
+    x.send();
+  }
+  function pk(o, L) { if (!o) return ["", ""]; if (o[L]) return [o[L], L]; for (var k in o) if (o[k]) return [o[k], k]; return ["", ""]; }
+  function opHtml() {
+    var L = lang(), it = (opFeed && opFeed.items) || [], x = null, i;
+    for (i = 0; i < it.length; i++) if (!x || it[i].date > x.date || (it[i].date === x.date && it[i].id > x.id)) x = it[i];
+    var inner = "";
+    if (x) {
+      var w = null, ws = opFeed.writers || [];
+      for (i = 0; i < ws.length; i++) if (ws[i].slug === x.writer) w = ws[i];
+      var tt = pk(x.title, L), wn = w ? pk(w.name, L)[0] : "", en = (w && w.name && w.name.en) || wn, ini = en.split(/\s+/).filter(Boolean);
+      ini = ((ini[0] || "?")[0] + (ini.length > 1 ? ini[ini.length - 1][0] : "")).toUpperCase();
+      inner = '<a class="ox-l" href="/opinions/?a=' + encodeURIComponent(x.slug) + '"><span class="ox-k">' + t("latest") + " · " + esc(fmtDate(x.date)) + '</span><span class="ox-t" dir="' + (tt[1] === "ar" ? "rtl" : "ltr") + '">' + esc(tt[0]) + "</span>" +
+        (wn ? '<span class="ox-w"><span class="ox-av" aria-hidden="true">' + esc(ini) + "</span>" + esc(wn) + "</span>" : "") + "</a>";
+    } else if (opFeed) inner = '<div class="ox-e">' + t("opEmpty") + "</div>";
+    return '<section class="mam-opx' + (here("/opinions/") || here("/writers/") ? " on" : "") + '" aria-label="' + t("opH") + '"><a class="ox-h" href="/opinions/"><span class="ox-ic">' + ICON.op + '</span><span><b>' + t("opH") + "</b><small>" + t("opTag") + "</small></span></a>" + inner +
+      '<div class="ox-b"><a class="p" href="/opinions/">' + t("allOp") + '</a><a class="s" href="/writers/">' + ICON.wr + t("allWr") + "</a></div></section>";
+  }
 
   function sectionsHtml() {
     if (!isHome) return "";
@@ -171,10 +219,11 @@
     panel.innerHTML =
       '<div class="mam-head"><a class="mam-brand" href="/"><b>MedAtlantic Daily</b><span>' + t("menu") + '</span></a><button type="button" class="mam-x" data-mam-close="1" aria-label="' + t("close") + '">' + ICON.x + "</button></div>" +
       '<nav class="mam-body" aria-label="' + t("menu") + '">' +
+      opHtml() +
       '<div class="mam-h">' + t("today") + "</div>" + link("/", "home", "", "main", "mainS") + sectionsHtml() +
       '<div class="mam-h">' + t("pages") + "</div>" +
       link("/breaking/", "brk", "brk", "brk", "brkS") + link("/judgments/", "air", "air", "air", "airS") + link("/documentaries/", "doc", "doc", "doc", "docS") +
-      link("/opinions/", "op", "op", "op", "opS") + link("/writers/", "wr", "wr", "wr", "wrS") +
+
       '<div class="mam-h">' + t("arch") + '</div><button type="button" class="mam-a mam-acc" data-mam-past="1" aria-expanded="' + (pastOpen ? "true" : "false") + '" aria-controls="mam-past"><span class="mam-i">' + ICON.cal + '</span><span class="mam-t"><b>' + t("past") + "</b></span>" + ICON.chev + "</button>" +
       '<div class="mam-past' + (pastOpen ? " open" : "") + '" id="mam-past">' + (pastOpen ? pastHtml() : "") + "</div>" +
       '<div class="mam-h">' + t("lang") + '</div><div class="mam-lang" role="group" aria-label="' + t("lang") + '"><button type="button" data-mam-lang="en" aria-pressed="' + (L === "en") + '">English</button><button type="button" class="mam-arb" lang="ar" data-mam-lang="ar" aria-pressed="' + (L === "ar") + '">العربية</button></div>' +
@@ -228,7 +277,7 @@
     root.innerHTML = '<button type="button" class="mam-tab" aria-expanded="false" aria-controls="mam-panel">' + ICON.menu + '<span class="mam-tl"></span></button><div class="mam-shade" data-mam-close="1"></div><div class="mam-panel" id="mam-panel" role="dialog" aria-modal="true" aria-hidden="true" inert></div>';
     (d.querySelector(".page") || d.body).appendChild(root);
     tab = root.querySelector(".mam-tab"); shade = root.querySelector(".mam-shade"); panel = root.querySelector(".mam-panel");
-    render();
+    render(); loadOp();
     tab.addEventListener("click", open);
     shade.addEventListener("click", close);
     panel.addEventListener("click", onClick);
@@ -249,6 +298,22 @@
       if (sx == null) return; var dx = e.changedTouches[0].clientX - sx; sx = null;
       if ((lang() === "ar" && dx > 70) || (lang() !== "ar" && dx < -70)) close();
     }, { passive: true });
+    /* open with a finger swipe from the screen edge: from the left edge toward the right in English, from the right
+       edge toward the left in Arabic (also when the swipe starts on the tab itself) */
+    var es = null;
+    d.addEventListener("touchstart", function (e) {
+      es = null; if (root.classList.contains("mam-open") || e.touches.length !== 1) return;
+      var x = e.touches[0].clientX, W = window.innerWidth || H.clientWidth, ar = lang() === "ar", EDGE = 28;
+      var onTab = tab.contains(e.target);
+      if (onTab || (!ar && x <= EDGE) || (ar && x >= W - EDGE)) es = { x: x, y: e.touches[0].clientY, ar: ar, t: Date.now() };
+    }, { passive: true });
+    d.addEventListener("touchmove", function (e) {
+      if (!es) return;
+      var dx = e.touches[0].clientX - es.x, dy = e.touches[0].clientY - es.y;
+      if (Math.abs(dy) > 40 && Math.abs(dy) > Math.abs(dx)) { es = null; return; }
+      if ((es.ar ? -dx : dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.5) { es = null; open(); }
+    }, { passive: true });
+    d.addEventListener("touchend", function () { es = null; }, { passive: true });
     /* tuck the tab while scrolling down, show it on scroll up, at the top and at the end of the page */
     var lastY = window.scrollY, acc = 0, tick = false;
     function spy() {

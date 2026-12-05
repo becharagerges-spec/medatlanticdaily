@@ -292,14 +292,14 @@ function wname(w){return pick(w.name)[0];}
 function wrole(w){return pick(w.role)[0]||"";}
 function initials(w){var n=(w.name&&w.name.en)||wname(w);var p=n.split(/\s+/).filter(Boolean);return((p[0]||"?")[0]+(p.length>1?p[p.length-1][0]:"")).toUpperCase();}
 function dirOf(lang){return lang=="ar"?"rtl":"ltr";}
-function excerpt(x){var b=pick(x.body,x.lang),t=(b[0]||[]).join(" ").split(/\s+/);var n=b[1]=="ar"?38:45;return t.slice(0,n).join(" ")+(t.length>n?"…":"");}
-function langTag(x){if(x.lang==L)return"";return'<span class="lg">'+(x.lang=="en"?tr("In English","بالإنكليزية"):tr("In Arabic","بالعربية"))+"</span>";}
+function excerpt(x){var b=pick(x.body),t=(b[0]||[]).join(" ").split(/\s+/);var n=b[1]=="ar"?38:45;return t.slice(0,n).join(" ")+(t.length>n?"…":"");}
+function langTag(x){if(x.body&&x.body[L])return"";return'<span class="lg">'+(x.lang=="en"?tr("In English","بالإنكليزية"):tr("In Arabic","بالعربية"))+"</span>";}
 function aUrl(x){return"/opinions/?a="+encodeURIComponent(x.slug);}
 function wUrl(s){return"/writers/?w="+encodeURIComponent(s);}
 function card(x,showWriter){var t=pick(x.title),w=W(x.writer);
 return'<article class="op"><div class="kick">'+tr("Opinion","رأي")+langTag(x)+'</div><h2 dir="'+dirOf(t[1])+'"><a href="'+aUrl(x)+'">'+esc(t[0])+'</a></h2>'+
 (showWriter!==false?'<div class="byl"><span class="av" aria-hidden="true">'+esc(initials(w))+'</span><span><a href="'+wUrl(w.slug)+'">'+esc(wname(w))+"</a>"+(wrole(w)?" · "+esc(wrole(w)):"")+"</span></div>":"")+
-'<p class="exc" dir="'+dirOf(pick(x.body,x.lang)[1])+'">'+esc(excerpt(x))+'</p><div class="btns"><a class="rbtn" href="'+aUrl(x)+'">'+tr("Read the full article","اقرأ المقال كاملاً")+ARROW+"</a></div></article>";}
+'<p class="exc" dir="'+dirOf(pick(x.body)[1])+'">'+esc(excerpt(x))+'</p><div class="btns"><a class="rbtn" href="'+aUrl(x)+'">'+tr("Read the full article","اقرأ المقال كاملاً")+ARROW+"</a></div></article>";}
 function byDate(items,showWriter){var h="",cur="";for(var i=0;i<items.length;i++){var x=items[i];if(x.date!=cur){if(cur)h+="</div>";h+='<div class="day">'+esc(dLabel(x.date))+"</div><div>";cur=x.date;}h+=card(x,showWriter);}if(cur)h+="</div>";return h;}
 function items(){return((data&&data.items)||[]).slice().sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:(a.id<b.id?1:-1);});}
 function setTitle(t){document.title="MedAtlantic Daily · "+t;}
@@ -311,7 +311,7 @@ return tabs("op")+'<p class="intro">'+tr("Opinion pieces published by MedAtlanti
 (it.length?byDate(it):'<p class="empty">'+tr("The first pieces are on their way.","المقالات الأولى قيد النشر.")+"</p>");}
 function article(slug){var it=items(),x=null,i;for(i=0;i<it.length;i++)if(it[i].slug==slug)x=it[i];
 if(!x){setTitle(tr("Opinions","آراء"));return tabs("op")+'<p class="empty">'+tr("This piece could not be found.","تعذّر العثور على هذا المقال.")+' <a href="/opinions/">'+tr("Back to Opinions","العودة إلى الآراء")+"</a></p>";}
-var t=pick(x.title),b=pick(x.body,x.lang),w=W(x.writer),ps=b[0]||[],h="";setTitle(t[0]);
+var t=pick(x.title),b=pick(x.body),w=W(x.writer),ps=b[0]||[],h="";setTitle(t[0]);
 for(i=0;i<ps.length;i++)h+="<p>"+esc(ps[i])+"</p>";
 var others=it.filter(function(y){return y.writer==x.writer&&y.slug!=x.slug;}).slice(0,5),more="";
 if(others.length){more='<section class="more"><h3>'+tr("More by ","المزيد من ")+esc(wname(w))+"</h3>"+others.map(function(y){return card(y,false);}).join("")+"</section>";}
