@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-05T19:09:01Z",
+ "updated": "2026-12-05T20:07:59Z",
  "items": [
+  {
+   "id": "20261205-1931-hasan-executed-fort-hood",
+   "time": "2026-12-05T19:31:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Fort Hood gunman Nidal Hasan, who killed 13 people in 2009, is executed by firing squad at Fort Hood, the US military's first execution since 1961.",
+   "ar": "إعدام نضال حسن، منفّذ هجوم فورت هود الذي قتل 13 شخصاً عام 2009، رمياً بالرصاص في القاعدة نفسها، في أول إعدام ينفّذه الجيش الأميركي منذ 1961.",
+   "source": {
+    "name": "AP via OPB",
+    "url": "https://www.opb.org/article/2026/12/05/nidal-hasan-fort-hood-execution/"
+   }
+  },
+  {
+   "id": "20261205-1919-irgc-five-tankers-fire-hormuz",
+   "time": "2026-12-05T19:19:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards navy says 5 tankers exploded and caught fire east of Hormuz during ship-to-ship crude transfers on a route it bans; it names no vessels.",
+   "ar": "بحرية الحرس الثوري الإيراني تقول إن 5 ناقلات نفط انفجرت واشتعلت فيها النيران شرق مضيق هرمز خلال نقل خام من سفينة إلى أخرى على مسار تحظره، من دون تسمية السفن.",
+   "source": {
+    "name": "AFP via Arab News",
+    "url": "https://www.arabnews.com/middle-east/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-3015317"
+   }
+  },
+  {
+   "id": "20261205-1851-salam-80-security-injured",
+   "time": "2026-12-05T18:51:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "PM Nawaf Salam says more than 60 soldiers and over 20 security personnel have been injured in Hezbollah supporters' protests, calling the attacks 'acts of war', not peaceful protest.",
+   "ar": "رئيس الحكومة نواف سلام يعلن إصابة أكثر من 60 عسكرياً وما يزيد على 20 عنصراً أمنياً في احتجاجات مناصري حزب الله، واصفاً الاعتداءات بأنها «أعمال حرب» لا احتجاج سلمي.",
+   "source": {
+    "name": "LBCI",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/971253/pm-salam-condemns-attacks-on-security-forces-says-more-than-80-personn/en"
+   }
+  },
   {
    "id": "20261205-1723-icg-drc-frn-uvira",
    "time": "2026-12-05T17:23:00Z",
@@ -1757,42 +1793,6 @@
    "source": {
     "name": "US State Department",
     "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-with-andrea-mitchell-of-nbc-news/"
-   }
-  },
-  {
-   "id": "20261203-0024-nvidia-counsel-contradicted-huang",
-   "time": "2026-12-03T00:24:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "US lawmakers say Nvidia's general counsel 'absolutely' contradicted parts of CEO Jensen Huang's testimony to Congress, Bloomberg reports.",
-   "ar": "نواب أميركيون يقولون إن المستشار القانوني العام لشركة «إنفيديا» ناقض «بالتأكيد» أجزاء من شهادة رئيسها التنفيذي جنسن هوانغ أمام الكونغرس، بحسب «بلومبرغ».",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/live-blog/2026-12-02/jensen-huang-at-nvidia-gtc-event-live-updates"
-   }
-  },
-  {
-   "id": "20261203-0019-trump-hegseth-replacement-wapo",
-   "time": "2026-12-03T00:19:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "The Washington Post reports Trump asked allies who could replace Defense Secretary Hegseth; Trump calls the report 'false' and says he is 'very happy' with Hegseth's work.",
-   "ar": "«واشنطن بوست» تفيد بأن ترامب سأل حلفاءه عمّن يمكن أن يخلف وزير الدفاع هيغسيث؛ وترامب يصف التقرير بأنه «كاذب» ويقول إنه «سعيد جداً» بأداء هيغسيث.",
-   "source": {
-    "name": "The Washington Post",
-    "url": "https://www.washingtonpost.com/national-security/2026/12/02/trump-has-asked-allies-about-who-could-replace-hegseth-pentagon/"
-   }
-  },
-  {
-   "id": "20261202-2300-houthi-missile-riyadh-olaya-tower",
-   "time": "2026-12-02T23:00:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi air defences destroy a Houthi cruise missile fired at Riyadh; debris hits an office tower in the central Olaya district and injures 4 people, the coalition and Civil Defense say.",
-   "ar": "الدفاعات الجوية السعودية تدمّر صاروخ كروز أطلقه الحوثيون نحو الرياض، وشظاياه تصيب برجاً مكتبياً في حي العليا وسط المدينة وتجرح 4 أشخاص، بحسب التحالف والدفاع المدني.",
-   "source": {
-    "name": "Saudi Civil Defense via Gulf News",
-    "url": "https://gulfnews.com/world/gulf/saudi/middle-east-conflict-us-iran-tensions-rise-as-intercepted-houthi-missile-debris-injures-four-in-riyadh-1.500769566"
    }
   }
  ]
