@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-05T12:08:31Z",
+ "updated": "2026-12-05T13:07:56Z",
  "items": [
+  {
+   "id": "20261205-1231-coalition-raids-sanaa-injured",
+   "time": "2026-12-05T12:31:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Houthi-affiliated media say Saudi-led coalition air raids on Sanaa injured 12 people in Azal district and killed 1 at a soap factory in Bani al-Harith, per Al Jazeera.",
+   "ar": "وسائل إعلام تابعة للحوثيين تقول إن غارات التحالف بقيادة السعودية على صنعاء أصابت 12 شخصاً في مديرية آزال وقتلت شخصاً في مصنع صابون في بني الحارث، بحسب «الجزيرة».",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"
+   }
+  },
+  {
+   "id": "20261205-1159-qatar-pm-doha-forum-iran",
+   "time": "2026-12-05T11:59:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "Qatar's Prime Minister tells the Doha Forum that Qatar, Pakistan and other mediators are trying everything to end the Iran war; talks have progressed but there is no agreement yet.",
+   "ar": "رئيس وزراء قطر يقول في منتدى الدوحة إن قطر وباكستان ووسطاء آخرين يبذلون كل ما في وسعهم لإنهاء الحرب على إيران، وإن المحادثات تقدّمت لكن لا اتفاق حتى الآن.",
+   "source": {
+    "name": "Euronews",
+    "url": "https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens"
+   }
+  },
+  {
+   "id": "20261205-1150-naftogaz-sites-hit",
+   "time": "2026-12-05T11:50:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Naftogaz says Russian strikes hit its gas production sites in Dnipropetrovsk and Kharkiv regions and oil and gas facilities in Kirovohrad, starting fires; one site was struck twice, with no staff hurt.",
+   "ar": "«نفتوغاز» تقول إن ضربات روسية أصابت مواقع لإنتاج الغاز في منطقتي دنيبروبيتروفسك وخاركيف ومنشآت نفط وغاز في كيروفوهراد وأشعلت حرائق، وقد ضُرب أحد المواقع مرتين من دون إصابات بين العاملين.",
+   "source": {
+    "name": "Naftogaz via LB.ua",
+    "url": "https://en.lb.ua/news/2026/12/05/52996_russia_launches_large-scale.html"
+   }
+  },
+  {
+   "id": "20261205-1130-qassem-speech-us-dictates",
+   "time": "2026-12-05T11:30:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Hezbollah chief Naim Qassem says Lebanon's government bowed to US dictates serving Israel, calls the Dahr al-Baidar case referral to the Judicial Council a US request, and says the army seeks no clash.",
+   "ar": "الأمين العام لحزب الله نعيم قاسم يقول إن السلطة في لبنان خضعت لإملاءات أميركية لمصلحة إسرائيل، ويصف إحالة ملف ضهر البيدر إلى المجلس العدلي بطلب أميركي، ويؤكد أن الجيش لا يريد التصادم.",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/en/news/1765255"
+   }
+  },
+  {
+   "id": "20261205-1123-army-reinforces-airport-road",
+   "time": "2026-12-05T11:23:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Lebanon's army sends reinforcements and armoured vehicles to Beirut airport road and its entrances ahead of Hezbollah-called protests after Qassem's speech, per Beirut 24.",
+   "ar": "الجيش اللبناني يرسل تعزيزات وآليات مدرّعة إلى طريق مطار بيروت ومداخله قبيل تحرّكات دعا إليها حزب الله بعد كلمة قاسم، بحسب «بيروت 24».",
+   "source": {
+    "name": "Beirut 24",
+    "url": "https://www.beirut24.org/2026/12/05/%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2%D8%A7%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D9%91%D8%A9-%D9%83%D8%A8%D9%8A%D8%B1%D8%A9-%D9%84%D9%84%D8%AC%D9%8A%D8%B4-%D8%A8%D8%A7%D8%AA%D9%91%D8%AC%D8%A7%D9%87-%D9%85/"
+   }
+  },
   {
    "id": "20261205-1031-hezbollah-roadblocks-after-qassem",
    "time": "2026-12-05T10:31:00Z",
@@ -1732,66 +1792,6 @@
    "source": {
     "name": "Arab News",
     "url": "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-houthi-drone-targeting-riyadh-ballistic-missile-targeting-jazan-3014898"
-   }
-  },
-  {
-   "id": "20261202-1521-treasury-100-days-iran-oil-halt",
-   "time": "2026-12-02T15:21:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "The US Treasury says its 100-day 'Operation Economic Outcast' has sanctioned more than 280 Iran-linked targets and that Iran has loaded no oil onto ships since 25 August.",
-   "ar": "وزارة الخزانة الأميركية تقول إن حملة «المنبوذ الاقتصادي» فرضت خلال 100 يوم عقوبات على أكثر من 280 جهة مرتبطة بإيران، وإن إيران لم تحمّل أي نفط على السفن منذ 25 آب.",
-   "source": {
-    "name": "US Treasury via Rudaw",
-    "url": "https://www.rudaw.net/english/categories/world/1080422"
-   }
-  },
-  {
-   "id": "20261202-1453-mauritania-migrant-boat",
-   "time": "2026-12-02T14:53:00Z",
-   "theater": "africa",
-   "status": "confirmed",
-   "en": "More than 100 people are feared dead after a migrant boat from Senegal carrying about 176 people reached Mauritania after six days without food or water, the UN migration agency says.",
-   "ar": "أكثر من 100 شخص يُخشى أنهم لقوا حتفهم بعدما وصل قارب مهاجرين من السنغال يقلّ نحو 176 شخصاً إلى موريتانيا إثر ستة أيام بلا طعام أو ماء، بحسب منظمة الهجرة الدولية.",
-   "source": {
-    "name": "AFP via Arab News",
-    "url": "https://www.arabnews.com/world/more-than-100-feared-dead-on-migrant-boat-off-mauritania-iom-3014926"
-   }
-  },
-  {
-   "id": "20261202-1413-turk-urges-curbs-lebanon",
-   "time": "2026-12-02T14:13:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "UN rights chief Volker Türk urges states in Geneva to curb Israeli and Hezbollah violations in Lebanon and to make military aid conditional on international law, Reuters reports.",
-   "ar": "المفوّض السامي لحقوق الإنسان فولكر تورك يدعو الدول في جنيف إلى كبح انتهاكات إسرائيل وحزب الله في لبنان وربط المساعدات العسكرية باحترام القانون الدولي، وفق «رويترز».",
-   "source": {
-    "name": "Reuters via The Jerusalem Post",
-    "url": "https://www.jpost.com/middle-east/article-916868"
-   }
-  },
-  {
-   "id": "20261202-1405-lng-tanker-glasgow-hormuz",
-   "time": "2026-12-02T14:05:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "An unknown projectile strikes the Liberian-flagged LNG tanker Glasgow leaving the Strait of Hormuz, UKMTO says; India's shipping minister says all crew, including 2 Indians, are safe.",
-   "ar": "مقذوف مجهول يصيب ناقلة الغاز المسال «غلاسكو» التي ترفع علم ليبيريا أثناء خروجها من مضيق هرمز، بحسب UKMTO، ووزير الشحن الهندي يؤكد سلامة الطاقم كله ومنهم هنديان.",
-   "source": {
-    "name": "Reuters via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/lng-tanker-said-hit-by-projectile-in-strait-of-hormuz/"
-   }
-  },
-  {
-   "id": "20261202-1404-saudi-sudan-after-uae-quad",
-   "time": "2026-12-02T14:04:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "A senior Saudi official calls the UAE's exit from the Sudan Quad 'a sovereign decision' and says Riyadh will keep working with all parties for peace in Sudan.",
-   "ar": "مسؤول سعودي رفيع يصف انسحاب الإمارات من الرباعية بشأن السودان بأنه «قرار سيادي»، ويؤكد أن الرياض ستواصل العمل مع جميع الأطراف من أجل السلام في السودان.",
-   "source": {
-    "name": "Reuters via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/saudi-arabia-to-pursue-sudan-peace-efforts-after-uae-quits-quad-senior-official-says/"
    }
   }
  ]
