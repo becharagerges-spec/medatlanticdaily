@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-06T13:08:07Z",
+ "updated": "2026-12-06T14:07:48Z",
  "items": [
+  {
+   "id": "20261206-1335-zelensky-weekly-strikes",
+   "time": "2026-12-06T13:35:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Zelensky says Russia used about 1,750 attack drones, more than 1,600 guided aerial bombs and 82 missiles against Ukraine over the past week.",
+   "ar": "زيلينسكي يقول إن روسيا استخدمت نحو 1,750 مسيّرة هجومية وأكثر من 1,600 قنبلة جوية موجّهة و82 صاروخاً ضد أوكرانيا خلال الأسبوع الماضي.",
+   "source": {
+    "name": "Volodymyr Zelensky, via h.ua",
+    "url": "https://en.h.ua/2026/12/06/russia-1750-drones-1600-bombs-82-missiles-ukraine-week"
+   }
+  },
+  {
+   "id": "20261206-1315-europe-ukraine-talks-framework",
+   "time": "2026-12-06T13:15:00Z",
+   "theater": "europe",
+   "status": "reported",
+   "en": "European national security advisers agree a Ukraine peace-talks framework that could ease Russia sanctions under a deal, with an EU snapback option, but officials say Putin has not engaged, per Politico Europe.",
+   "ar": "مستشارو الأمن القومي الأوروبيون يتفقون على إطار لمحادثات سلام أوكرانيا قد يخفّف العقوبات على روسيا ضمن اتفاق، مع آلية أوروبية لإعادة فرضها، لكن مسؤولين يقولون إن بوتين لم يتجاوب، بحسب «بوليتيكو أوروبا».",
+   "source": {
+    "name": "Politico Europe"
+   }
+  },
   {
    "id": "20261206-1240-hajjar-fireworks-ban",
    "time": "2026-12-06T12:40:00Z",
@@ -1734,30 +1757,6 @@
    "source": {
     "name": "Naharnet",
     "url": "https://www.naharnet.com/stories/en/324202-new-demos-expected-tonight-as-hezbollah-calls-for-friday-of-popular-anger"
-   }
-  },
-  {
-   "id": "20261203-1352-lebanon-israel-agent-arrest",
-   "time": "2026-12-03T13:52:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Lebanon's Internal Security Forces arrest a man from Yohmor in the south suspected of contacts with Israeli military intelligence Unit 504; a military judge orders him detained, per MTV.",
-   "ar": "شعبة المعلومات في قوى الأمن الداخلي توقف رجلاً من يحمر في الجنوب يُشتبه بتواصله مع الوحدة 504 في الاستخبارات العسكرية الإسرائيلية، وقاضي التحقيق العسكري يصدر مذكرة توقيف بحقه، بحسب «إم تي في».",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1764559"
-   }
-  },
-  {
-   "id": "20261203-1348-aoun-warns-street-unrest",
-   "time": "2026-12-03T13:48:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "President Joseph Aoun warns that street unrest hurts struggling Lebanese, saying 'the right to differ is sacred' but division is not allowed, per Naharnet.",
-   "ar": "الرئيس جوزاف عون يحذّر من أن الفوضى في الشارع تؤذي اللبنانيين المنهكين، قائلاً إن «حق الاختلاف مقدّس» أما الانقسام فممنوع، بحسب «نهارنت».",
-   "source": {
-    "name": "Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324196-aoun-warns-against-street-unrest-foreign-alignment"
    }
   }
  ]
