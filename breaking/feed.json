@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-06T12:07:30Z",
+ "updated": "2026-12-06T13:08:07Z",
  "items": [
+  {
+   "id": "20261206-1240-hajjar-fireworks-ban",
+   "time": "2026-12-06T12:40:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Interior Minister Ahmad Hajjar bans the sale of fireworks across Lebanon, citing exceptional circumstances, as Hezbollah supporters are called to 'Black Sunday' protests, per Euronews.",
+   "ar": "وزير الداخلية أحمد الحجار يمنع بيع المفرقعات النارية في مختلف المناطق اللبنانية بسبب الظروف الاستثنائية، تزامناً مع دعوات مناصري حزب الله إلى تحرّكات «الأحد الأسود»، بحسب «يورونيوز».",
+   "source": {
+    "name": "Euronews",
+    "url": "https://arabic.euronews.com/2026/12/06/lebanon-hezbollah-protests-beirut-aoun-hajjar-fireworks"
+   }
+  },
+  {
+   "id": "20261206-1231-ukraine-13-killed-62-injured",
+   "time": "2026-12-06T12:31:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "Ukrainian authorities say Russian attacks killed 13 people and injured 62 over the past day, including a drone strike on a crowd near a Christmas tree in central Zaporizhzhia.",
+   "ar": "السلطات الأوكرانية تقول إن الهجمات الروسية قتلت 13 شخصاً وأصابت 62 خلال اليوم الأخير، بينها ضربة مسيّرة على تجمّع قرب شجرة الميلاد وسط زابوريجيا.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/russian-attacks-kill-13-and-injure-62-over-past-day-as-drones-target-crowd-near-christmas-tree/"
+   }
+  },
   {
    "id": "20261206-1105-iran-army-tanker-mine-hormuz",
    "time": "2026-12-06T11:05:00Z",
@@ -83,6 +107,18 @@
    "source": {
     "name": "Censor.NET",
     "url": "https://censor.net/en/news/4037281/russian-forces-attacked-infrastructure-facility-in-kyiv-power-and-heating-are-being-restored-in"
+   }
+  },
+  {
+   "id": "20261206-0746-ratcliffe-no-iran-oil-export",
+   "time": "2026-12-06T07:46:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "CIA Director John Ratcliffe says there will be no Iranian oil to export by the end of December, per ANI.",
+   "ar": "مدير وكالة الاستخبارات المركزية الأميركية جون راتكليف يقول إنه لن يبقى نفط إيراني للتصدير بحلول نهاية كانون الأول، بحسب وكالة «ANI».",
+   "source": {
+    "name": "ANI",
+    "url": "https://aninews.in/news/world/us/there-will-be-no-iranian-oil-to-export-by-end-of-december-cia-director-john-ratcliffe20261206131624/"
    }
   },
   {
@@ -1722,18 +1758,6 @@
    "source": {
     "name": "Naharnet",
     "url": "https://www.naharnet.com/stories/en/324196-aoun-warns-against-street-unrest-foreign-alignment"
-   }
-  },
-  {
-   "id": "20261203-1250-berri-amal-will-not-quit",
-   "time": "2026-12-03T12:50:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Speaker Nabih Berri tells An-Nahar that Amal's ministers 'will not leave the government' and that he stands with the army, declining to call supporters into the streets.",
-   "ar": "رئيس مجلس النواب نبيه بري يقول لـ«النهار» إن وزراء حركة أمل «لن يخرجوا من الحكومة» وإنه يقف مع الجيش، من دون أن يدعو مناصريه إلى الشارع.",
-   "source": {
-    "name": "An-Nahar via Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324192-berri-rejects-street-escalation-vows-amal-ministers-will-not-quit"
    }
   }
  ]
