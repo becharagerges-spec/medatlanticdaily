@@ -1,4 +1,8 @@
-/* MedAtlantic Daily — side menu (v1.1, 6 Dec 2026: the tab never covers the page; see RAIL below. v1.0, 5 Dec 2026, Bechara's order: a side tab on every page that opens from the left in
+/* MedAtlantic Daily — side menu (v1.2, 6 Dec 2026, Bechara's order: on the edition page the side tab stays and only the main
+   headline moves out from under it (RAIL below); on every other page the side tab is gone and a "Menu" button in the bottom bar
+   opens the same drawer, and the bottom bar of every other page holds the same buttons in the same places: Main page, Menu,
+   On Air, Documentaries, Breaking (the page you are on is ringed). v1.1, 6 Dec 2026 (a gutter on every column) was withdrawn.
+   v1.0, 5 Dec 2026, Bechara's order: a side tab on every page that opens from the left in
    English and from the right in Arabic, holding every page of the site: the edition, its sections, Breaking, On Air,
    Documentaries, Opinions, Writers, past editions and the language switch). One file, loaded by every page with
    <script src="/assets/menu.js" defer></script>. It follows the page's own language (html lang="ar" on the main page,
@@ -7,32 +11,17 @@
   "use strict";
   if (window.__maMenu) return; window.__maMenu = 1;
   var d = document, H = d.documentElement;
-  /* v1.1 (6 Dec 2026, Bechara's order: the tab must never cover the page): the gutter. Every content column keeps a
-     margin on the tab's side (inline-start: left in English, right in Arabic) of --ma-rail = the closed tab's full width
-     (32px on phones up to 420px wide, 40px above, border included) + its 16px shadow + 12px. Centred columns whose free
-     margin is already that wide do not move. The tab itself is unchanged; the open drawer may still cover the page.
-     It is a margin rather than padding so that the sideways-scrolling chip rows (and the markets strip) are clipped
-     clear of the tab too: in padding their chips would slide back under it. The text lands where "padding + rail"
-     would put it. The site tool (sitebutton.py v2.6) writes the same block into the homepage <head> so it is there
-     from the first paint; this script always puts its own copy in that block, so this file is the one that counts. */
+  /* v1.2: the main headline of the edition page (with its small label above and its line below) starts beside the side tab:
+     --ma-rail = the closed tab's full width (32px on phones up to 420px wide, 40px above, border included) + its 16px shadow +
+     12px, measured from the screen edge; nothing else on the page moves. The site tool (sitebutton.py v2.7) writes the same
+     block into the homepage <head> so it is there from the first paint; this script always puts its own copy in that block. */
   var RAIL = [
-    "/* ma-rail v1 (6 Dec 2026, Bechara's order): the side MENU tab never covers the page. Every content column keeps a gutter on the tab's side (inline-start: the left in English, the right in Arabic) as wide as the closed tab, border and shadow included, plus 12px. Where a column is already centred with a free margin at least that wide, nothing moves. The open drawer may still cover the page. */",
+    "/* ma-rail v2 (6 Dec 2026, Bechara's order: only the main headline moves, nothing else on the page). On the edition page the main headline, with its small label above and its line below, starts beside the side MENU tab instead of under it: the closed tab's full width (border and shadow) plus 12px from the screen edge. Every other part of the page keeps its own margins. */",
     ":root{--ma-rail:calc(40px + 16px + 12px)}",
     "@media (max-width:420px){:root{--ma-rail:calc(32px + 16px + 12px)}}",
-    "@media screen{",
-    "html body>header>.fbar,html body>.wrap,html .page>.wrap{margin-inline-start:max(var(--ma-rail),(100% - 760px) / 2)!important}",
-    "html .page>.bar>.inner{margin-inline-start:max(var(--ma-rail),(100% - 1120px) / 2)!important}",
-    "html .ma-col{margin-inline-start:max(var(--ma-rail),(100% - var(--ma-colw,760px)) / 2)!important}",
-    "}",
-    "@media screen and (min-width:1100px){html .page>.wrap,html .page>.bar>.inner{margin-inline-start:max(var(--ma-rail),(100% - 1240px) / 2)!important}}",
-    "@media screen and (min-width:1360px){html .page>.wrap,html .page>.bar>.inner{margin-inline-start:max(var(--ma-rail),(100% - 1460px) / 2)!important}}",
-    "/* the narrower column on phones: the On Air and Documentaries banners drop their small icon (as the page already does on the smallest phones) so \"Documentaries\" stays whole, and where even that is not enough they stand one above the other; a countdown number never shrinks into its label; the Opinions and Writers tabs go onto two lines rather than push the page sideways */",
-    "@media screen and (max-width:460px){html .page .mapair .makj-bi{display:none}}",
-    "@media screen and (max-width:520px){html #fs-l:checked ~ .page .mapair .makj-bi{display:none}}",
-    "@media screen and (max-width:340px){html .page .mapair .makj-band{grid-column:1 / -1}}",
-    "@media screen and (max-width:360px){html #fs-l:checked ~ .page .mapair .makj-band{grid-column:1 / -1}}",
-    "@media screen and (max-width:480px){html #fs-xl:checked ~ .page .mapair .makj-band{grid-column:1 / -1}}",
-    "@media screen{html .page .clock .num{flex-shrink:0}html body>.wrap>.tabs{flex-wrap:wrap}}"
+    "@media screen and (max-width:719px){html .page #brief>.eyebrow,html .page #brief>h1,html .page #brief>.deck{margin-inline-start:calc(var(--ma-rail) - 16px)!important}}",
+    "@media screen and (min-width:720px) and (max-width:1099px){html .page #brief>.eyebrow,html .page #brief>h1,html .page #brief>.deck{margin-inline-start:max(0px,var(--ma-rail) - 24px - max(0px,(100vw - 760px) / 2))!important}}",
+    "@media screen and (min-width:1100px) and (max-width:1359px){html .page #brief>.eyebrow,html .page #brief>h1,html .page #brief>.deck{margin-inline-start:max(0px,var(--ma-rail) - 24px - max(0px,(100vw - 1240px) / 2))!important}}"
   ].join("\n");
   (function () {
     var s = d.getElementById("ma-rail");
@@ -83,6 +72,25 @@
     cal: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
     chev: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" class="mam-chev"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     up: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 19V6M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+  };
+
+  /* v1.2: the bottom bar of every page other than the edition page: Main page, Menu, On Air, Documentaries, Breaking, always
+     in this order and all present (the page you are on is ringed), sized so the five fit on every phone */
+  var STDCSS = [
+    ".mdock.mam-std .mb-main{width:auto;min-width:72px;padding-inline:5px}",
+    "@media (max-width:520px){.mdock.mam-std{gap:3px;padding:5px}.mdock.mam-std .mb-main{min-width:60px}.mdock.mam-std .mb-air{width:46px;height:46px;margin:0 1px}.mdock.mam-std .mb-brk{min-width:112px;margin:-2px 3px;padding-inline:12px 6px;gap:6px}.mdock.mam-std .mbk-l{font-size:15px}.mdock.mam-std .mbk-go{width:20px;height:20px;padding:4px}}",
+    "@media (max-width:400px){.mdock.mam-std .mb-main{min-width:56px}.mdock.mam-std .mb-air{width:44px;height:44px}.mdock.mam-std .mb-brk{min-width:100px;padding-inline:11px}.mdock.mam-std .mbk-go{display:none}body.ar .mdock.mam-std .mb-brk{min-width:88px}}",
+    "@media (max-width:360px){.mdock.mam-std .mb-main{min-width:50px}.mdock.mam-std .mb-air{width:40px;height:40px}.mdock.mam-std .mb-brk{min-width:88px;padding-inline:9px;gap:5px}.mdock.mam-std .mbk-l{font-size:14px}}",
+    "@media (max-width:330px){.mdock.mam-std .mbl{display:none}.mdock.mam-std .mb-main{min-width:44px;padding-inline:0}}",
+    ".mdockwrap.mini .mdock.mam-std .mb-main{width:48px;min-width:0;padding-inline:0}",
+    "@media (max-width:360px){.mdockwrap.mini .mdock.mam-std .mb-main{width:44px}}"
+  ].join("\n");
+  var BAR = {
+    main: '<a class="mb mb-main" href="/" aria-label="Main page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11 12 4l8.5 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 9.5V20h4.5v-5.5h3V20H18V9.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span class="mbl" data-en="Main page" data-ar="الصفحة الرئيسية">Main page</span></a>',
+    menu: '<button type="button" class="mb mb-main mb-menu" aria-controls="mam-panel" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span class="mbl" data-en="Menu" data-ar="القائمة">Menu</span></button>',
+    air: '<a class="mb mb-air" href="/judgments/" title="On Air" aria-label="On Air: what leaders and experts said on camera, and what it means"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8.3l5 2.7-5 2.7z" fill="currentColor"/><path d="M8.5 20.5h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>',
+    doc: '<a class="mb mb-air mb-doc" href="/documentaries/" title="Documentaries" aria-label="Documentaries: the week\'s best films"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 9.5l4 2.5-4 2.5z" fill="currentColor"/></svg></a>',
+    brk: '<a class="mb mb-brk" href="/breaking/" aria-label="Breaking news"><span class="mbk-dot" aria-hidden="true"></span><span class="mbk-l" data-en="Breaking" data-ar="عاجل">Breaking</span><svg class="mbk-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>'
   };
 
   var CSS = [
@@ -171,10 +179,16 @@
     "html.mam-lock,html.mam-lock body{overflow:hidden!important}",
     "@media print{#ma-menu{display:none!important}}",
     "@media (prefers-reduced-motion:reduce){.mam-panel,.mam-shade,.mam-tab,.mam-acc .mam-chev{transition:none}}",
-    "@media (max-width:420px){.mam-tab{width:32px;padding:10px 0 12px}.mam-tab:hover{width:34px}.mam-tab .mam-tl{font-size:11px}}"
+    "@media (max-width:420px){.mam-tab{width:32px;padding:10px 0 12px}.mam-tab:hover{width:34px}.mam-tab .mam-tl{font-size:11px}}",
+    /* v1.2: pages other than the edition page: no side tab; the Menu button sits in the bottom bar, which holds the same five buttons on every such page */
+    "#ma-menu.mam-nb .mam-tab{display:none!important}",
+    ".mdock.mam-std .mb-menu{border:0;margin:0;padding:0;background:transparent;font:inherit;cursor:pointer;-webkit-appearance:none;appearance:none}",
+    ".mdock.mam-std .mb-menu:active{background:var(--hair)}",
+    ".mdock.mam-std .mb[aria-current=page]{outline:2px solid var(--ink,#171614);outline-offset:2px}",
+    STDCSS
   ].join("\n");
 
-  var root, panel, tab, shade, lastFocus = null, pastOpen = false, pastAll = false, pastList = null, pastErr = false, opFeed = null, opTried = false;
+  var root, panel, tab, shade, menuBtn = null, lastFocus = null, pastOpen = false, pastAll = false, pastList = null, pastErr = false, opFeed = null, opTried = false;
   function loadOp() {
     if (opTried) return; opTried = true;
     var x = new XMLHttpRequest(); x.open("GET", "/opinions/feed.json?v=" + Math.floor(Date.now() / 600000), true);
@@ -245,7 +259,8 @@
   }
   function render() {
     var L = lang();
-    root.className = (L === "ar" ? "mam-ar" : "") + (root.classList.contains("mam-open") ? " mam-open" : "");
+    root.className = (L === "ar" ? "mam-ar" : "") + (isHome ? "" : " mam-nb") + (root.classList.contains("mam-open") ? " mam-open" : "");
+    barLabels();
     tab.setAttribute("aria-label", t("menu")); tab.querySelector(".mam-tl").textContent = t("menu");
     panel.setAttribute("aria-label", t("menu"));
     panel.innerHTML =
@@ -263,14 +278,32 @@
       "</nav>" +
       '<div class="mam-foot">© ' + new Date().getFullYear() + " MedAtlantic Daily</div>";
   }
+  /* v1.2: pages other than the edition page get the standard bottom bar, with the Menu button that opens the drawer */
+  function barLabels() {
+    if (!menuBtn) return;
+    var L = lang(), n = menuBtn.parentNode.querySelectorAll("[data-en]");
+    for (var i = 0; i < n.length; i++) n[i].textContent = n[i].getAttribute("data-" + L);
+    menuBtn.setAttribute("aria-label", t("menu"));
+  }
+  function stdBar() {
+    if (isHome) return;
+    var nav = d.querySelector(".mdockwrap .mdock"); if (!nav) return;
+    nav.innerHTML = BAR.main + BAR.menu + BAR.air + BAR.doc + BAR.brk;
+    nav.classList.add("mam-std");
+    var a = nav.querySelectorAll("a.mb");
+    for (var i = 0; i < a.length; i++) { var h = a[i].getAttribute("href"); if (h !== "/" && here(h)) a[i].setAttribute("aria-current", "page"); }
+    menuBtn = nav.querySelector(".mb-menu");
+    menuBtn.addEventListener("click", function (e) { e.preventDefault(); open(); });
+    barLabels();
+  }
   function open() {
     lastFocus = d.activeElement; root.classList.add("mam-open"); H.classList.add("mam-lock");
-    tab.setAttribute("aria-expanded", "true"); panel.removeAttribute("inert"); panel.setAttribute("aria-hidden", "false");
+    tab.setAttribute("aria-expanded", "true"); if (menuBtn) menuBtn.setAttribute("aria-expanded", "true"); panel.removeAttribute("inert"); panel.setAttribute("aria-hidden", "false");
     setTimeout(function () { var x = panel.querySelector(".mam-x"); if (x) x.focus(); }, 40);
   }
   function close() {
     root.classList.remove("mam-open"); H.classList.remove("mam-lock");
-    tab.setAttribute("aria-expanded", "false"); panel.setAttribute("inert", ""); panel.setAttribute("aria-hidden", "true");
+    tab.setAttribute("aria-expanded", "false"); if (menuBtn) menuBtn.setAttribute("aria-expanded", "false"); panel.setAttribute("inert", ""); panel.setAttribute("aria-hidden", "true");
     if (lastFocus && lastFocus.focus) try { lastFocus.focus(); } catch (e) {}
   }
   function setLang(L) {
@@ -309,7 +342,7 @@
     root.innerHTML = '<button type="button" class="mam-tab" aria-expanded="false" aria-controls="mam-panel">' + ICON.menu + '<span class="mam-tl"></span></button><div class="mam-shade" data-mam-close="1"></div><div class="mam-panel" id="mam-panel" role="dialog" aria-modal="true" aria-hidden="true" inert></div>';
     (d.querySelector(".page") || d.body).appendChild(root);
     tab = root.querySelector(".mam-tab"); shade = root.querySelector(".mam-shade"); panel = root.querySelector(".mam-panel");
-    render(); loadOp();
+    stdBar(); render(); loadOp();
     tab.addEventListener("click", open);
     shade.addEventListener("click", close);
     panel.addEventListener("click", onClick);
