@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-05T09:07:40Z",
+ "updated": "2026-12-06T05:21:20Z",
  "writers": [
+  {
+   "slug": "alon-ben-david",
+   "name": {
+    "en": "Alon Ben David",
+    "ar": "ألون بن دافيد"
+   },
+   "role": {
+    "en": "Military commentator, Channel 13 News",
+    "ar": "المعلّق العسكري في القناة 13"
+   }
+  },
+  {
+   "slug": "caitlin-doornbos",
+   "name": {
+    "en": "Caitlin Doornbos",
+    "ar": "كايتلين دورنبوس"
+   },
+   "role": {
+    "en": "Editor and founder, The Correspondent",
+    "ar": "محرّرة ومؤسِّسة «ذا كورسبوندنت»"
+   }
+  },
   {
    "slug": "charles-jabbour",
    "name": {
@@ -11,9 +33,300 @@
     "en": "Publisher and Editor-in-Chief",
     "ar": "ناشر ورئيس تحرير"
    }
+  },
+  {
+   "slug": "fuad-matar",
+   "name": {
+    "en": "Fuad Matar",
+    "ar": "فؤاد مطر"
+   },
+   "role": {}
+  },
+  {
+   "slug": "hamidreza-azizi",
+   "name": {
+    "en": "Hamidreza Azizi",
+    "ar": "حميد رضا عزيزي"
+   },
+   "role": {
+    "en": "Senior Iran analyst, International Crisis Group",
+    "ar": "كبير محلّلي الشأن الإيراني في مجموعة الأزمات الدولية"
+   }
+  },
+  {
+   "slug": "jomaa-bouklib",
+   "name": {
+    "en": "Jomaa Bouklib",
+    "ar": "جمعة بوكليب"
+   },
+   "role": {
+    "en": "Libyan writer and journalist",
+    "ar": "كاتب وصحافي ليبي"
+   }
+  },
+  {
+   "slug": "kelley-beaucar-vlahos",
+   "name": {
+    "en": "Kelley Beaucar Vlahos",
+    "ar": "كيلي بوكار فلاهوس"
+   },
+   "role": {
+    "en": "Editor-in-chief, Responsible Statecraft",
+    "ar": "رئيسة تحرير «ريسبونسبل ستيتكرافت»"
+   }
+  },
+  {
+   "slug": "nasser-zeidan",
+   "name": {
+    "en": "Nasser Zeidan",
+    "ar": "ناصر زيدان"
+   },
+   "role": {}
+  },
+  {
+   "slug": "pesach-wolicki",
+   "name": {
+    "en": "Pesach Wolicki",
+    "ar": "بيساح وولتسكي"
+   },
+   "role": {
+    "en": "Executive director and chief political analyst, Israel365 News",
+    "ar": "المدير التنفيذي وكبير المحلّلين السياسيين في «إسرائيل 365 نيوز»"
+   }
+  },
+  {
+   "slug": "radwan-al-sayyid",
+   "name": {
+    "en": "Radwan al-Sayyid",
+    "ar": "رضوان السيد"
+   },
+   "role": {
+    "en": "Professor of Islamic studies, Mohamed bin Zayed University for Humanities",
+    "ar": "أستاذ الدراسات الإسلامية في جامعة محمد بن زايد للعلوم الإنسانية"
+   }
+  },
+  {
+   "slug": "ron-ben-yishai",
+   "name": {
+    "en": "Ron Ben-Yishai",
+    "ar": "رون بن يشاي"
+   },
+   "role": {
+    "en": "Security analyst, ynet",
+    "ar": "محلّل الشؤون الأمنية في «واي نت»"
+   }
   }
  ],
  "items": [
+  {
+   "id": "20261206-radwan-al-sayyid-states-confronting-militias",
+   "slug": "radwan-al-sayyid-states-confronting-militias",
+   "date": "2026-12-06",
+   "writer": "radwan-al-sayyid",
+   "type": "opinion",
+   "theater": "iraq",
+   "lang": "ar",
+   "title": {
+    "en": "States confronting militias",
+    "ar": "الدول في مواجهة الميليشيات"
+   },
+   "outlet": {
+    "en": "Al-Ittihad",
+    "ar": "الاتحاد"
+   },
+   "url": "https://www.aletihad.ae/opinion/4710538/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7%D8%AA",
+   "summary": {
+    "en": "Radwan al-Sayyid writes that after the Iraqi government's crisis with Iran-aligned militias, the confrontation between Lebanon's government and its armed party has escalated again. In Iraq, government forces entered Jurf al-Sakhar to stop factions smuggling oil and seizing property, but Iranian mediation moved the fighters to another province and their disarmament was postponed. In Lebanon, the cabinet referred an armed group to the Judicial Council, prompting a walkout and street protests.\n\nHe notes that two years ago governments could not even mention militia weapons, but the region has changed since 2024, and public support for disarmament is strong in both countries. He acknowledges US pressure to eliminate Iran's militias but argues it appears to match the interests of Iraqis and Lebanese, so the governments are unlikely to retreat.\n\nSyrians, he writes, are rebuilding their state because they expelled the militias Iran brought in. Many experts believe the armies can disarm the militias but fear internal clashes, especially in Lebanon; still, he argues the step is unavoidable, or the national state will stay unstable.",
+    "ar": "يكتب رضوان السيد أنّه بعد أزمة الحكومة العراقية مع الميليشيات الموالية لإيران، عادت المواجهة بين الحكومة اللبنانية والحزب المسلّح إلى التصاعد. ففي العراق دخلت القوات الحكومية جرف الصخر لوقف تهريب الفصائل للنفط ووضع يدها على الأملاك، لكنّ الوساطة الإيرانية نقلت المسلّحين إلى محافظة أخرى وتأجّل نزع سلاحهم. وفي لبنان أحال مجلس الوزراء مجموعة مسلّحة إلى المجلس العدلي، فانسحب وزيرا الحزب وخرجت احتجاجات في الشارع.\n\nويلاحظ أنّ الحكومات لم تكن قبل عامين تجرؤ على ذكر سلاح الميليشيات، لكنّ المنطقة تغيّرت منذ 2024، والتأييد الشعبي لنزع السلاح قويّ في البلدين. ويقرّ بالضغط الأميركي لإزالة ميليشيات إيران، لكنه يرى أنه يتوافق على ما يبدو مع مصالح العراقيين واللبنانيين، فلا يُنتظر أن تتراجع الحكومات.\n\nويكتب أنّ السوريين يعيدون بناء دولتهم لأنهم طردوا الميليشيات التي جاءت بها إيران. ويجزم خبراء كثيرون بقدرة الجيوش على نزع السلاح لكنهم يخشون الاشتباك الداخلي، خصوصاً في لبنان؛ ومع ذلك يرى أنّ هذه الخطوة لا مفرّ منها، وإلّا بقيت بنى الدولة الوطنية مضطربة."
+   },
+   "quote": {
+    "text": "التجربة تبين استحالة إعادة بناء الدولة في كلٍ من العراق ولبنان إلاّ بإزالة الميليشيات التي شكّلت جيشاً في مواجهة الجيش الوطني",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261206-jomaa-bouklib-three-scenarios-end-2026",
+   "slug": "jomaa-bouklib-three-scenarios-end-2026",
+   "date": "2026-12-06",
+   "writer": "jomaa-bouklib",
+   "type": "opinion",
+   "theater": "mideast",
+   "lang": "ar",
+   "title": {
+    "en": "Three possible scenarios at the end of 2026",
+    "ar": "ثلاثة سيناريوهات محتملة في نهاية عام 2026"
+   },
+   "outlet": {
+    "en": "Asharq Al-Awsat",
+    "ar": "الشرق الأوسط"
+   },
+   "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D8%A3%D9%8A/5349533-%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88%D9%87%D8%A7%D8%AA-%D9%85%D8%AD%D8%AA%D9%85%D9%84%D8%A9-%D9%81%D9%8A-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%B9%D8%A7%D9%85-2026",
+   "summary": {
+    "en": "Jomaa Bouklib writes that the year may end with a more divided world, an economy burdened by the energy crisis and a Middle East open to unresolved outcomes, and that the confrontation that broke out on 28 February between the United States and Israel on one side and Iran on the other is the most consequential event of 2026.\n\nThe truce in place since April, first temporary and then extended indefinitely, remains fragile, with stalled talks, mutual accusations, mediation by Qatar and Pakistan and a continuing military build-up. Citing the 1968-1973 Paris talks over Vietnam, he argues that military force rarely wins substantive concessions without a political horizon acceptable to both sides, and that brinkmanship risks unintended escalation.\n\nHe adds that political changes in Washington and in Israel do not necessarily change their positions on Iran. He sets out three scenarios: the truce becomes a gateway to an accepted settlement; February's war proves a first phase of a longer conflict; or the stalled truce continues without a settlement, with all its costs.",
+    "ar": "يكتب جمعة بوكليب أنّ العام قد ينتهي على عالم أكثر انقساماً واقتصاد مثقل بأزمة الطاقة وشرق أوسط مفتوح على احتمالات لم تُحسم، وأنّ المواجهة التي اندلعت في 28 شباط/فبراير بين الولايات المتحدة وإسرائيل من جهة وإيران من جهة أخرى هي الحدث الأبرز في 2026.\n\nفالهدنة القائمة منذ نيسان/أبريل، التي وُصفت أولاً بالمؤقتة ثم مُدّدت إلى أجل غير مسمّى، تبقى هشّة، مع تعثّر المفاوضات وتبادل الاتهامات ووساطة قطرية وباكستانية واستمرار الحشد العسكري. ومستشهداً بمفاوضات باريس حول فيتنام بين 1968 و1973، يرى أنّ القوة العسكرية نادراً ما تنتزع تنازلات جوهرية من دون أفق سياسي مقبول من الطرفين، وأنّ سياسة حافة الهاوية تحمل خطر تصعيد غير مقصود.\n\nويضيف أنّ التحوّلات السياسية في واشنطن وإسرائيل لا تغيّر بالضرورة موقفهما من إيران. ويعرض ثلاثة سيناريوهات: أن تصبح الهدنة مدخلاً إلى تسوية يقبلها الجميع، أو أن تكون حرب شباط/فبراير مرحلة أولى من صراع أطول، أو أن تستمر الهدنة المتعثّرة من دون تسوية بكل أكلافها."
+   },
+   "quote": {
+    "text": "لذلك يجد العالم نفسَه في نهاية 2026 أمام معادلة صعبة محفوفة بالمخاطر؛ تتمثل في ثلاثة سيناريوهات.",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261206-fuad-matar-counsel-avoid-civil-strife-displacement",
+   "slug": "fuad-matar-counsel-avoid-civil-strife-displacement",
+   "date": "2026-12-06",
+   "writer": "fuad-matar",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "Counsel to avoid civil strife and displacement",
+    "ar": "النصح لتفادي الاحتراب والنزوح"
+   },
+   "outlet": {
+    "en": "Asharq Al-Awsat",
+    "ar": "الشرق الأوسط"
+   },
+   "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D8%A3%D9%8A/5349538-%D8%A7%D9%84%D9%86%D8%B5%D8%AD-%D9%84%D8%AA%D9%81%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D8%A8-%D9%88%D8%A7%D9%84%D9%86%D8%B2%D9%88%D8%AD",
+   "summary": {
+    "en": "Fuad Matar argues that without the 1989 Taif Agreement, Lebanon's condition would resemble the unresolved displacement of its southerners and the displacement in Yemen, where he says the Houthis use weapons supplied by their Iranian backers, while Sudan's displacement now exceeds both.\n\nHe contrasts this forced displacement with earlier Arab emigration to the Gulf, the Americas, Africa, Egypt and Libya, which brought education and money and allowed emigrants to support their families at home. Political currents, he writes, then drew maps for countries that damaged stable states, Lebanon among them, where Taif, a Saudi effort, was taking root.\n\nHe recalls King Fahd's Taif-era words that Lebanon must not become an arena where brothers fight and that political dialogue is the best way to contain conflict, and his maxim contrasting the tools of war (suspicion, discord, hatred, destruction) with those of peace (trust, cooperation, reconstruction). That counsel, he argues, is needed in Yemen, Sudan and Iraq, including between Baghdad and the Kurdistan Region. A homeland, he concludes, is one, and cannot survive being contested by an official side and an imported faction.",
+    "ar": "يرى فؤاد مطر أنّه لولا اتفاق الطائف (1989) لكانت حال لبنان كحال نزوح أبناء جنوبه الذي لم يُحسم، وكحال النزوح اليمني في ظلّ سلاح زوّدت به المرجعية الإيرانية الحوثي، فيما يتفوّق النزوح السوداني اليوم عليهما بالأرقام.\n\nويقارن هذا النزوح القسري بهجرات عربية سابقة إلى الخليج والأميركتين وأفريقيا ومصر وليبيا، أثمرت مكاسب علمية ومالية ومكّنت المهاجرين من مساندة أهلهم. ثم يكتب أنّ تيارات سياسية رسمت للأوطان خرائط ألحقت الأذى بدول مستقرة، ومنها لبنان الذي كانت مضامين الطائف، وهي جهد سعودي، تشقّ طريقها إلى الثبات فيه.\n\nويستعيد كلمة الملك فهد بن عبد العزيز زمن الطائف بأنّ لبنان لا يجوز أن يتحوّل إلى معترك يتقاتل فيه الأشقاء وأنّ الحوار السياسي أفضل السبل لاحتواء النزاع، ونصيحته التي تقابل عدّة الحرب (الشك والتنابذ والبغضاء والتخريب) بعدّة السلم (الثقة والتعاون والتعمير). ويرى أنّ اليمن والسودان والعراق، بما في ذلك العلاقة بين بغداد وإقليم كردستان، تحتاج إلى هذا النصح. ويخلص إلى أنّ الوطن واحد ولا يحتمل أن يتنازعه طرف رسمي وطيف مستورد."
+   },
+   "quote": {
+    "text": "خلاصة القول إنّ الوطن واحد وليس اثنين يتنازعانه طرفٌ رسميٌّ وطيفٌ مستورَد",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261205-ron-ben-yishai-postponing-strike-iran",
+   "slug": "ron-ben-yishai-postponing-strike-iran",
+   "date": "2026-12-05",
+   "writer": "ron-ben-yishai",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "Postponing the strike in Iran will improve its chances of success",
+    "ar": "تأجيل الضربة على إيران سيحسّن فرص نجاحها"
+   },
+   "outlet": {
+    "en": "ynet",
+    "ar": "واي نت"
+   },
+   "url": "https://www.ynet.co.il/news/article/sy0n40cy7g",
+   "summary": {
+    "en": "Ron Ben-Yishai writes that the debate over attacking Iran, normally held behind closed doors, is now being conducted in public, and that the question is not whether to strike but when, whether Israel can act without the United States, and what it would do without President Trump's approval. He says his information passed the military censor and comes from senior Israeli defence officials and US media.\n\nHe argues that Iran remains dangerous: its leadership has grown more extreme, it is said to have resumed nuclear work and still holds enriched uranium, and it could build up some 4,000 missiles. But the threat is not immediate, because production is slow and the blockade and sanctions constrain it, so there is time. The aim, he writes, is the regime's fall, and Israeli assessments see a reasonable chance of an uprising.\n\nA strike should therefore be fully coordinated with the United States, which would take on targets such as underground missile sites; acting alone would achieve little and bring blame for escalation. Waiting until next spring or summer would allow stockpiling, better intelligence and better weather.",
+    "ar": "يكتب رون بن يشاي أنّ النقاش حول ضرب إيران، الذي يجري عادةً في الغرف المغلقة، بات علنياً، وأنّ السؤال ليس هل تُضرب إيران بل متى، وهل تستطيع إسرائيل التحرّك من دون الولايات المتحدة، وماذا تفعل من دون موافقة الرئيس ترامب. ويقول إنّ معلوماته أجازتها الرقابة العسكرية وتستند إلى كبار المسؤولين الأمنيين الإسرائيليين وإلى الإعلام الأميركي.\n\nويرى أنّ إيران ما زالت خطرة: قيادتها ازدادت تشدّداً، ويُقال إنها عادت إلى العمل النووي ولا تزال تحتفظ باليورانيوم المخصّب، وقد تراكم نحو 4,000 صاروخ. لكنّ الخطر ليس داهماً، لأنّ الإنتاج بطيء والحصار والعقوبات يقيّدانه، ما يعني أنّ الوقت متاح. والهدف برأيه سقوط النظام، إذ ترى التقديرات الإسرائيلية فرصة معقولة لانتفاضة.\n\nلذلك يجب أن تُنسَّق الضربة كلياً مع الولايات المتحدة التي تتولّى أهدافاً كمدن الصواريخ تحت الأرض، أمّا التحرّك المنفرد فلن يحقّق الكثير وسيُحمّل إسرائيل مسؤولية التصعيد. والانتظار حتى الربيع أو الصيف المقبل يتيح تكديس السلاح وتحسين الاستخبارات والاستفادة من الطقس."
+   },
+   "orig_title": "דחיית התקיפה באיראן תשפר את הסיכויים להצלחתה",
+   "quote": {
+    "text": "אם נפעל לבד לא נשיג תוצאה משמעותית וישראל תואשם שהיא גרמה להסלמה ולחורבן כלכלי של מדינות האזור.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261205-pesach-wolicki-israel-called-washington-bluff-hamas",
+   "slug": "pesach-wolicki-israel-called-washington-bluff-hamas",
+   "date": "2026-12-05",
+   "writer": "pesach-wolicki",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "en",
+   "title": {
+    "en": "Israel called Washington's bluff on Hamas disarmament, now the next move is Trump's",
+    "ar": "إسرائيل كشفت خدعة واشنطن بشأن نزع سلاح حماس، والخطوة التالية الآن لترامب"
+   },
+   "outlet": {
+    "en": "The Jerusalem Post",
+    "ar": "جيروزاليم بوست"
+   },
+   "url": "https://www.jpost.com/opinion/article-916957",
+   "summary": {
+    "en": "Pesach Wolicki writes that Israel's security cabinet approved a pilot deployment of the International Stabilization Force in Gaza with a single mission, disarming Hamas, and no reconstruction before that is done; troops from Morocco and Uganda are expected in January.\n\nMost coverage called the vote a concession forced by Washington, and he grants the pressure was real. But he argues Israel did not surrender: it agreed to exactly what its critics demanded and so exposed the gap at the heart of the plan. President Trump's 20-point plan sets the goal of a Gaza without Hamas but is vague on who disarms it, and officials gave conflicting answers in October 2025, with no party willing to do the job. UN Security Council Resolution 2803 gave that role to the force, and Israel is holding the plan to it.\n\nHe doubts the force will succeed, since Hamas has rearmed and contributing governments do not want to fight. If it fails, the argument that Israel is the obstacle collapses; Israel has said yes, and the next move belongs to the Board of Peace.",
+    "ar": "يكتب بيساح وولتسكي أنّ المجلس الوزاري الأمني الإسرائيلي وافق على نشر تجريبي لقوة الاستقرار الدولية في غزة بمهمة واحدة هي نزع سلاح حماس، ومن دون إعادة إعمار قبل إنجازها، على أن تصل قوات من المغرب وأوغندا في كانون الثاني/يناير.\n\nومعظم التغطيات رأت في القرار تنازلاً فرضته واشنطن، وهو يقرّ بأنّ الضغط كان حقيقياً. لكنه يرى أنّ إسرائيل لم تستسلم: فقد وافقت على ما طالب به منتقدوها تحديداً، فكشفت الثغرة في قلب الخطة. فخطة الرئيس ترامب ذات النقاط العشرين تحدّد هدف غزة بلا حماس لكنها تبقى غامضة بشأن من ينزع سلاحها، وقد أعطى المسؤولون أجوبة متضاربة في تشرين الأول/أكتوبر 2025 ولم يقبل أيّ طرف بالمهمة. وقرار مجلس الأمن 2803 أوكلها إلى القوة، وإسرائيل تُلزم الخطة به.\n\nويشكّك في نجاح القوة لأنّ حماس أعادت تسليح نفسها والدول المشاركة لا تريد القتال. فإن فشلت سقطت حجّة أنّ إسرائيل هي العقبة؛ إسرائيل قالت نعم، والخطوة التالية لمجلس السلام."
+   },
+   "quote": {
+    "text": "It agreed to exactly what its critics demanded, and in doing so it exposed the hole at the center of the whole enterprise.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261205-nasser-zeidan-failure-regional-security-system",
+   "slug": "nasser-zeidan-failure-regional-security-system",
+   "date": "2026-12-05",
+   "writer": "nasser-zeidan",
+   "type": "opinion",
+   "theater": "mideast",
+   "lang": "ar",
+   "title": {
+    "en": "The failure of the regional security system",
+    "ar": "فشل النظام الأمني الإقليمي"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/opinion/372491/%D9%81%D8%B4%D9%84-%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A",
+   "summary": {
+    "en": "Nasser Zeidan argues that the pillars of the security system relied on in the Arab region have failed to deliver the stability sought. The growth and prosperity of the Gulf states in recent years, he writes, came not from the protection promises the West, and especially the United States, spoke of, but from local effort and advanced Arab pragmatism that developed relations with the world's competing poles.\n\nHe raises the subject in light of the war Israel and the United States waged on Iran and the parallel tensions in Yemen, Iraq, Lebanon, Syria and Palestine. Arab states, particularly in the Gulf, paid the war's bill with no positive return and still suffer its effects, while those who started it seek to use it to extend their regional influence.\n\nThe faltering system, built on foreign bases and Western fleets in regional waters, did not protect these states and was no answer to Iranian expansion, he argues; it helped create conditions for that expansion and a hostility with some neighbours that may not have been necessary, which Tehran used to justify its interference. The region, he concludes, needs a new security system based first on its own capabilities.",
+    "ar": "يرى ناصر زيدان أنّ ركائز النظام الأمني الذي اعتُمد في المنطقة العربية فشلت في توفير الاستقرار المنشود. فالنمو والازدهار اللذان شهدتهما دول الخليج في السنوات الماضية لم يكونا وليد الأوهام الحمائية التي أفاض الغرب، ولا سيما الولايات المتحدة، في الحديث عنها، بل ثمرة جهود محلية وبراغماتية عربية متقدمة طوّرت العلاقات مع مختلف الأقطاب في العالم.\n\nويطرح المسألة في ضوء الحرب التي شنّتها إسرائيل والولايات المتحدة على إيران والتوترات الموازية في اليمن والعراق ولبنان وسوريا وفلسطين. فالدول العربية، وخصوصاً الخليجية، دفعت فاتورة الحرب من دون أيّ مردود إيجابي ولا تزال تعاني تداعياتها، بينما تسعى الجهات التي بدأتها إلى استثمارها لتعزيز نفوذها الإقليمي.\n\nويرى أنّ النظام المتداعي، القائم على القواعد العسكرية الأجنبية والأساطيل الغربية في المياه الإقليمية، لم يحمِ هذه الدول ولم يكن رداً على التمدد الإيراني، بل وفّر ظروفاً لهذا التمدد وأنتج عداءً مع بعض الجيران ربما لم يكن ضرورياً، استغلّته طهران لتبرير تدخّلها. ويخلص إلى أنّ المنطقة تحتاج إلى نظام أمني إقليمي جديد يعتمد على القدرات الذاتية بالدرجة الأولى."
+   },
+   "quote": {
+    "text": "يمكن التأكيد أن ركائز النظام الأمني الذي كان معتمداً في المنطقة العربية قد فشلت في توفير استقرار المنشود",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261205-kelley-beaucar-vlahos-downed-f-16-80-us-aircraft",
+   "slug": "kelley-beaucar-vlahos-downed-f-16-80-us-aircraft",
+   "date": "2026-12-05",
+   "writer": "kelley-beaucar-vlahos",
+   "type": "opinion",
+   "theater": "usa",
+   "lang": "en",
+   "title": {
+    "en": "Downed F-16 adds to more than 80 US aircraft damaged, destroyed",
+    "ar": "إسقاط طائرة إف-16 يُضاف إلى أكثر من 80 طائرة أميركية تضرّرت أو دُمّرت"
+   },
+   "outlet": {
+    "en": "Responsible Statecraft",
+    "ar": "ريسبونسبل ستيتكرافت"
+   },
+   "url": "https://responsiblestatecraft.org/f-16-us-aircraft-desroyed-iran/",
+   "summary": {
+    "en": "Kelley Beaucar Vlahos writes that the F-16 that went down near the Strait of Hormuz on Friday, its pilot rescued, is the latest casualty of a nearly ten-month war against an adversary the administration has repeatedly called defeated. President Trump said the cause, including possible friendly fire, is under investigation.\n\nShe argues that US munitions, regional radars and sensors, and aircraft are in poor shape. She cites an undated Congressional Research Service list of 81 aircraft destroyed or damaged between 28 February and 17 September, which the service says may be revised, and Iranian and open-source reports that put the total higher without official confirmation. She recalls an F-15 shot down over Iran in April, an Iranian strike in September that damaged aircraft at a base in Jordan, and a fall in the MQ-9 Reaper fleet.\n\nWith Congress discussing defunding the war, and an F-16 costing more than $80 million, she urges Congress to act, arguing that the facts do not match the administration's claims.",
+    "ar": "تكتب كيلي بوكار فلاهوس أنّ طائرة إف-16 التي سقطت قرب مضيق هرمز يوم الجمعة، ونجا طيّارها، هي أحدث خسائر حرب مستمرة منذ قرابة عشرة أشهر ضد خصم وصفته الإدارة مراراً بأنه هُزم. وقال الرئيس ترامب إنّ السبب، بما في ذلك احتمال النيران الصديقة، قيد التحقيق.\n\nوترى أنّ الذخائر الأميركية والرادارات وأجهزة الاستشعار في المنطقة والطائرات في حال سيئة. وتستند إلى قائمة غير مؤرّخة لخدمة أبحاث الكونغرس تضمّ 81 طائرة دُمّرت أو تضرّرت بين 28 شباط/فبراير و17 أيلول/سبتمبر، تقول الخدمة إنها قابلة للتعديل، وإلى تقارير إيرانية ومفتوحة المصدر ترفع الحصيلة من دون تأكيد رسمي. وتذكّر بإسقاط طائرة إف-15 فوق إيران في نيسان/أبريل، وبضربة إيرانية في أيلول/سبتمبر ألحقت أضراراً بطائرات في قاعدة في الأردن، وبتراجع أسطول طائرات «إم كيو-9».\n\nومع بحث الكونغرس في وقف تمويل الحرب، وكلفة طائرة إف-16 التي تتجاوز 80 مليون دولار، تدعو الكونغرس إلى التحرّك، معتبرةً أنّ الوقائع لا تطابق ما تدّعيه الإدارة."
+   },
+   "quote": {
+    "text": "It's worse than you think.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261205-hamidreza-azizi-tehran-games-khamenei-rezaei",
+   "slug": "hamidreza-azizi-tehran-games-khamenei-rezaei",
+   "date": "2026-12-05",
+   "writer": "hamidreza-azizi",
+   "type": "analysis",
+   "theater": "iran",
+   "lang": "en",
+   "title": {
+    "en": "Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran",
+    "ar": "ألعاب طهران: خامنئي ورضائي وإعادة تشكيل السلطة في إيران"
+   },
+   "outlet": {
+    "en": "TIME",
+    "ar": "تايم"
+   },
+   "url": "https://time.com/article/2026/12/05/mojtaba-khamenei-mohsen-rezaei-ghalibaf-power-politics-iran/",
+   "summary": {
+    "en": "Hamidreza Azizi argues that the new face of the Islamic Republic is an old one: Mohsen Rezaei, the former Revolutionary Guards commander whom Mojtaba Khamenei chose in August to head the Supreme National Security Council, has become the leader's representative on war and peace. Rezaei has said Hormuz will stay closed until Washington accepts Iran's seven conditions, received a letter from Vice President Vance through Qatari mediators and carried a message to Moscow.\n\nAzizi traces Rezaei's career, from Khomeini's circle and 16 years leading the Guards to failed presidential bids and ceremonial posts under Ali Khamenei, who was wary of him, and says the war's toll on the leadership opened his path. He describes how the pragmatic camp around Speaker Ghalibaf, which negotiated the June memorandum, lost ground to hardliners closer to Mojtaba.\n\nHe explains that wartime turned the council's consensus model into the norm, so its secretariat matters greatly. If the war ends, Mojtaba may pull power into his own office, but even that path runs through institutions the war has strengthened.",
+    "ar": "يرى حميد رضا عزيزي أنّ الوجه الجديد للجمهورية الإسلامية وجهٌ قديم: محسن رضائي، القائد السابق للحرس الثوري الذي اختاره مجتبى خامنئي في آب/أغسطس لرئاسة المجلس الأعلى للأمن القومي، صار ممثّل المرشد في شؤون الحرب والسلم. فقد أعلن أنّ هرمز سيبقى مغلقاً حتى تقبل واشنطن شروط إيران السبعة، وتسلّم رسالة من نائب الرئيس فانس عبر الوسطاء القطريين، وحمل رسالة إلى موسكو.\n\nويتتبّع عزيزي مسيرة رضائي، من محيط الخميني و16 عاماً على رأس الحرس إلى ترشّحات رئاسية فاشلة ومناصب شكلية في عهد علي خامنئي الذي كان يتوجّس منه، ويقول إنّ ما ألحقته الحرب بالقيادة فتح له الطريق. ويصف كيف خسر المعسكر البراغماتي حول رئيس البرلمان قاليباف، الذي فاوض على مذكرة حزيران/يونيو، أمام متشدّدين أقرب إلى مجتبى.\n\nويشرح أنّ الحرب جعلت نموذج التوافق داخل المجلس هو القاعدة، فباتت أمانته العامة بالغة الأهمية. وإذا انتهت الحرب فقد يجمع مجتبى السلطة في مكتبه، لكنّ هذا المسار نفسه يمرّ عبر مؤسسات عزّزتها الحرب."
+   },
+   "quote": {
+    "text": "The new face of the Islamic Republic of Iran is an old one.",
+    "lang": "en"
+   }
+  },
   {
    "id": "20261205-charles-jabbour-armys-morale-undermined",
    "slug": "charles-jabbour-armys-morale-undermined",
@@ -59,6 +372,59 @@
    "type": "opinion",
    "theater": "lebanon",
    "permission": "Full text provided by Bechara Gerges for publication on 5 December 2026"
+  },
+  {
+   "id": "20261205-caitlin-doornbos-qatar-big-bet-energy-power-play",
+   "slug": "caitlin-doornbos-qatar-big-bet-energy-power-play",
+   "date": "2026-12-05",
+   "writer": "caitlin-doornbos",
+   "type": "analysis",
+   "theater": "gulf",
+   "lang": "en",
+   "title": {
+    "en": "Qatar's big bet: Turning the Iran war into an energy power play",
+    "ar": "رهان قطر الكبير: تحويل حرب إيران إلى ورقة نفوذ في سوق الطاقة"
+   },
+   "outlet": {
+    "en": "The Correspondent",
+    "ar": "ذا كورسبوندنت"
+   },
+   "url": "https://correspondent.news/articles/qatars-big-bet-turning-the-iran-war",
+   "summary": {
+    "en": "Writing from the Doha Forum, Caitlin Doornbos says a central theme is the Gulf's wish to be seen as central to regional stability through security, mediation and economic resilience, after a conflict that has taken a heavy toll.\n\nShe relays Energy Minister and QatarEnergy chief Saad Sherida Al-Kaabi's account: three facilities were bombed, including two LNG trains that account for roughly 17% of production, with repairs expected to run to mid-to-late 2029; the closure of Hormuz has cost Qatar billions of dollars; and he calls for an international agreement to keep energy infrastructure out of wars.\n\nRather than simply absorbing the blow, she argues, Doha is seeking a bigger global energy role: Qatar has become the largest buyer of American LNG, expects a portfolio of 25 to 30 million tons sourced outside Qatar, and is building a fleet of about 200 LNG ships. In her view this is more than business; it is a small country reaching major global significance, and the Gulf wants to be indispensable in the post-war order.",
+    "ar": "من منتدى الدوحة، تكتب كايتلين دورنبوس أنّ أحد المحاور الأساسية هو رغبة الخليج في أن يُنظر إليه كركيزة للاستقرار الإقليمي عبر الأمن والوساطة والصمود الاقتصادي، بعد صراع كلّف المنطقة غالياً.\n\nوتنقل رواية وزير الطاقة والرئيس التنفيذي لـ«قطر للطاقة» سعد شريدة الكعبي: قُصفت ثلاث منشآت، بينها خطّا إنتاج للغاز المسال يمثّلان نحو 17% من الإنتاج، ويُتوقّع أن يستمر إصلاحهما حتى منتصف 2029 أو أواخره؛ وكلّف إغلاق هرمز قطر مليارات الدولارات؛ ويدعو إلى اتفاق دولي يُبقي منشآت الطاقة خارج الحروب.\n\nوترى أنّ الدوحة، بدل الاكتفاء بامتصاص الضربة، تسعى إلى دور أكبر في سوق الطاقة العالمية: فقطر باتت أكبر مشترٍ للغاز الأميركي المسال، وتتوقّع محفظة من 25 إلى 30 مليون طن من خارج قطر، وتبني أسطولاً من نحو 200 ناقلة. وبرأيها، الأمر أكثر من تجارة؛ إنه بلد صغير يبلغ مكانة عالمية كبرى، والخليج يريد أن يكون لاعباً لا غنى عنه في نظام ما بعد الحرب."
+   },
+   "quote": {
+    "text": "This is more than mere business; it’s about a tiny country reaching major global significance.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261205-alon-ben-david-distress-career-army-exposed",
+   "slug": "alon-ben-david-distress-career-army-exposed",
+   "date": "2026-12-05",
+   "writer": "alon-ben-david",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "Behind the uniform: the distress in the career army is exposed",
+    "ar": "خلف البزّة العسكرية: انكشاف ضائقة الجيش الدائم"
+   },
+   "outlet": {
+    "en": "Maariv",
+    "ar": "معاريف"
+   },
+   "url": "https://www.maariv.co.il/news/opinions/article-1395197",
+   "summary": {
+    "en": "Alon Ben David argues that the Israeli army needs deep change, and that without political decisions to end the fighting in some arenas its crisis will only worsen. Although every front except Iran is relatively calm, the army still runs on a war footing, with headquarters staffed by reservists and commanders left with no time for anything else.\n\nIn Gaza, Lebanon and Syria, where the work has become routine security, career officers and their families are reconsidering whether to stay, and the career army appears to be at the start of a crisis. More than three years of war have worn down equipment, professionalism, norms and discipline.\n\nHe writes that the trauma of 7 October blocks any discussion of risk management, yet Israel cannot keep 50,000 reservists mobilised every day for years at a cost of some NIS 20 billion a year. A new government, he concludes, has two tools: wider conscription and closing some arenas, which would begin the army's rehabilitation without ignoring threats.",
+    "ar": "يرى ألون بن دافيد أنّ الجيش الإسرائيلي يحتاج إلى تغيير عميق، وأنّ أزمته ستتفاقم ما لم تُتّخذ قرارات سياسية بإنهاء القتال في بعض الساحات. فرغم الهدوء النسبي على كل الجبهات باستثناء إيران، لا يزال الجيش يعمل بإيقاع الحرب، بقيادات مأهولة بالاحتياط وقادة لا يجدون وقتاً لأيّ أمر آخر.\n\nوفي غزة ولبنان وسوريا، حيث بات العمل أمناً جارياً، يعيد ضباط الخدمة الدائمة وعائلاتهم التفكير في البقاء، ويبدو الجيش الدائم في بداية أزمة. فأكثر من ثلاث سنوات من الحرب أنهكت العتاد والمهنية والأعراف والانضباط.\n\nويكتب أنّ صدمة السابع من أكتوبر تمنع أيّ نقاش في إدارة المخاطر، غير أنّ إسرائيل لا تستطيع إبقاء 50 ألف جندي احتياط في الخدمة يومياً لسنوات بكلفة تقارب 20 مليار شيكل سنوياً. ويخلص إلى أنّ أمام أيّ حكومة جديدة أداتين: توسيع التجنيد وإغلاق بعض الساحات، بما يطلق تعافي الجيش من دون تجاهل التهديدات."
+   },
+   "orig_title": "מאחורי המדים: המצוקה בצבא הקבע נחשפת",
+   "quote": {
+    "text": "צה\"ל משווע בימים האלה לכניסתה של ממשלה שתתחיל לשרוק לסיום המלחמה, בזירות שבהן אפשר להכריז על סיומה, ולמעבר לבט\"ש.",
+    "lang": "he"
+   }
   }
  ]
 }
