@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-06T14:07:48Z",
+ "updated": "2026-12-06T15:08:32Z",
  "items": [
+  {
+   "id": "20261206-1359-salam-defence-ministry-rally-state",
+   "time": "2026-12-06T13:59:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "PM Nawaf Salam, visiting the Defence Ministry, says gunfire and masked faces are not legitimate protest and 'there is no option but to rally around the state'.",
+   "ar": "رئيس الحكومة نواف سلام، خلال زيارته وزارة الدفاع، يقول إن إطلاق النار وتغطية الوجوه ليسا من أشكال الاحتجاج المشروع و«لا خيار إلا الالتفاف حول الدولة».",
+   "source": {
+    "name": "LBCI",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/971347/salam-rejects-rioting-fireworks-and-attacks-on-security-forces/en"
+   }
+  },
   {
    "id": "20261206-1335-zelensky-weekly-strikes",
    "time": "2026-12-06T13:35:00Z",
@@ -49,6 +61,18 @@
    }
   },
   {
+   "id": "20261206-1154-hezbollah-reopens-airport-road",
+   "time": "2026-12-06T11:54:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah suspends protests and road closures on Beirut's airport road for the coming days, per party sources cited by LBCI, after an official's audio message ordered the road reopened, per MTV.",
+   "ar": "حزب الله يعلّق التظاهرات وقطع الطرق على طريق مطار بيروت للأيام المقبلة، بحسب مصادره لـ«إل بي سي آي»، بعد رسالة صوتية لمسؤول فيه طلبت إعادة فتح الطريق، وفق «إم تي في».",
+   "source": {
+    "name": "LBCI",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/971352/hezbollah-suspends-protests-and-road-closures-along-beirut-airport-roa/en"
+   }
+  },
+  {
    "id": "20261206-1105-iran-army-tanker-mine-hormuz",
    "time": "2026-12-06T11:05:00Z",
    "theater": "iran",
@@ -58,6 +82,18 @@
    "source": {
     "name": "ANI",
     "url": "https://www.tribuneindia.com/news/iran/tanker-struck-naval-mine-after-ignoring-warnings-catches-fire-in-strait-of-hormuz-irgc"
+   }
+  },
+  {
+   "id": "20261206-1058-fayyad-denies-storming-ministries",
+   "time": "2026-12-06T10:58:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Hezbollah MP Ali Fayyad denies saying protests aim to storm ministries or change the regime, saying the goal is peaceful pressure to reverse the March 2 decision.",
+   "ar": "النائب في حزب الله علي فياض ينفي قوله إن التحركات تهدف إلى اقتحام الوزارات أو تغيير النظام، مؤكداً أن الهدف ضغط شعبي سلمي للتراجع عن قرار 2 آذار.",
+   "source": {
+    "name": "Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324243-hezbollah-mp-denies-calling-for-storming-ministries-or-regime-change"
    }
   },
   {
@@ -1733,30 +1769,6 @@
    "source": {
     "name": "Reuters via The Moscow Times",
     "url": "https://www.themoscowtimes.com/2026/12/03/eu-ministers-agree-to-further-tighten-visa-restrictions-for-russians-a812445"
-   }
-  },
-  {
-   "id": "20261203-1438-houthi-strike-syrian-officers",
-   "time": "2026-12-03T14:38:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Syrian officials tell Reuters a Houthi strike killed 4 senior Syrian officers, including the navy commander, in Saudi Arabia; a Houthi official tells AFP they targeted a camp housing Syrian troops.",
-   "ar": "مسؤولون سوريون يقولون لـ«رويترز» إن ضربة حوثية قتلت 4 ضباط سوريين كبار، بينهم قائد القوى البحرية، في السعودية؛ ومسؤول حوثي يقول لـ«فرانس برس» إنهم استهدفوا معسكراً يضم جنوداً سوريين.",
-   "source": {
-    "name": "Reuters via ThePrint",
-    "url": "https://theprint.in/world/houthi-strike-kills-syrian-officers-deployed-in-saudi-mission-syrian-officials-say/3117052/"
-   }
-  },
-  {
-   "id": "20261203-1411-hezbollah-friday-popular-anger",
-   "time": "2026-12-03T14:11:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Hezbollah calls a 'Friday of Popular Anger', with sit-ins outside mosques across Lebanon after noon prayers on 4 December, to protest the explosives case's referral to the Judicial Council.",
-   "ar": "حزب الله يدعو إلى «جمعة الغضب الشعبي» باعتصامات أمام المساجد في مختلف المناطق اللبنانية بعد صلاة الظهر في 4 كانون الأول، احتجاجاً على إحالة ملف المتفجرات إلى المجلس العدلي.",
-   "source": {
-    "name": "Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324202-new-demos-expected-tonight-as-hezbollah-calls-for-friday-of-popular-anger"
    }
   }
  ]
