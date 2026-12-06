@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-06T11:08:10Z",
+ "updated": "2026-12-06T12:07:30Z",
  "items": [
+  {
+   "id": "20261206-1105-iran-army-tanker-mine-hormuz",
+   "time": "2026-12-06T11:05:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's armed forces say a tanker that switched off its tracking systems and ignored warnings struck a naval mine and caught fire in the eastern Strait of Hormuz (ISNA, IRNA).",
+   "ar": "القوات المسلحة الإيرانية تقول إن ناقلة نفط أطفأت أنظمة التتبّع وتجاهلت التحذيرات اصطدمت بلغم بحري واشتعلت فيها النيران شرق مضيق هرمز (إسنا، إرنا).",
+   "source": {
+    "name": "ANI",
+    "url": "https://www.tribuneindia.com/news/iran/tanker-struck-naval-mine-after-ignoring-warnings-catches-fire-in-strait-of-hormuz-irgc"
+   }
+  },
   {
    "id": "20261206-1033-schumer-retire-2028",
    "time": "2026-12-06T10:33:00Z",
@@ -107,6 +119,18 @@
    "source": {
     "name": "AFP via Asharq Al-Awsat",
     "url": "https://english.aawsat.com/arab-world/5349610-lebanons-aoun-warns-against-escalation-after-pro-hezbollah-protests"
+   }
+  },
+  {
+   "id": "20261206-0542-qalibaf-calls-berri",
+   "time": "2026-12-06T05:42:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Iran's parliament says Speaker Mohammad Bagher Qalibaf phoned Speaker Nabih Berri to back the joint decisions of Hezbollah and Amal; Berri said their ties will remain strategic.",
+   "ar": "البرلمان الإيراني يعلن أن رئيسه محمد باقر قاليباف اتصل برئيس مجلس النواب نبيه بري داعماً القرارات المشتركة لحزب الله وحركة أمل، وبري يؤكد أن العلاقة بينهما ستبقى استراتيجية.",
+   "source": {
+    "name": "Lebanon24",
+    "url": "https://www.lebanon24.com/news/lebanon/1603798/%D9%82%D8%A7%D9%84%D9%8A%D8%A8%D8%A7%D9%81-%D8%A7%D8%AA%D8%B5%D9%84-%D8%A8%D8%A8%D8%B1%D9%8A-%D9%88%D9%87%D8%B0%D8%A7-%D9%85%D8%A7-%D9%82%D8%A7%D9%84%D9%87-%D8%B9%D9%86-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%88%D8%AD%D8%B1%D9%83%D8%A9-%D8%A3%D9%85%D9%84"
    }
   },
   {
@@ -1710,30 +1734,6 @@
    "source": {
     "name": "An-Nahar via Naharnet",
     "url": "https://www.naharnet.com/stories/en/324192-berri-rejects-street-escalation-vows-amal-ministers-will-not-quit"
-   }
-  },
-  {
-   "id": "20261203-1148-yashar-utj-draft-framework",
-   "time": "2026-12-03T11:48:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "United Torah Judaism reviews a draft framework agreed overnight with Eisenkot's Yashar party, keeping yeshiva exemptions, before seeking rabbis' approval; Eisenkot eyes a Monday swearing-in, per Channel 12.",
-   "ar": "حزب «يهدوت هتوراه» يدرس إطاراً للتجنيد اتُّفق عليه ليلاً مع حزب «ياشار» بزعامة آيزنكوت ويُبقي إعفاءات طلاب المدارس الدينية، قبل عرضه على الحاخامات؛ وآيزنكوت يتطلّع إلى أداء اليمين الاثنين، بحسب «القناة 12».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/utj-to-review-idf-draft-deal-consult-with-rabbis-as-eisenkot-eyes-monday-swearing-in-report"
-   }
-  },
-  {
-   "id": "20261203-1142-isf-500-troops-rafah",
-   "time": "2026-12-03T11:42:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "The commander of the International Stabilization Force for Gaza, US Maj. Gen. Jasper Jeffers, says it aims to deploy up to 500 armed troops in Rafah within 60 days.",
-   "ar": "قائد قوة الاستقرار الدولية في غزة، اللواء الأميركي جاسبر جيفرز، يقول إن القوة تسعى إلى نشر ما يصل إلى 500 جندي مسلّح في رفح خلال 60 يوماً.",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/gaza-force-chief-says-500-troops-to-deploy-to-rafah-will-eventually-facilitate-demilitarization"
    }
   }
  ]
