@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-06T08:07:35Z",
+ "updated": "2026-12-06T09:07:09Z",
  "items": [
+  {
+   "id": "20261206-0821-kyiv-infrastructure-hit",
+   "time": "2026-12-06T08:21:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "Kyiv Mayor Vitali Klitschko says a Russian attack hit an infrastructure facility in the capital, and crews are restoring heating and power to parts of the city.",
+   "ar": "رئيس بلدية كييف فيتالي كليتشكو يقول إن هجوماً روسياً أصاب منشأة بنى تحتية في العاصمة، وإن الفرق تعمل على إعادة التدفئة والكهرباء إلى أجزاء من المدينة.",
+   "source": {
+    "name": "Censor.NET",
+    "url": "https://censor.net/en/news/4037281/russian-forces-attacked-infrastructure-facility-in-kyiv-power-and-heating-are-being-restored-in"
+   }
+  },
   {
    "id": "20261206-0700-eisenkot-to-notify-herzog",
    "time": "2026-12-06T07:00:00Z",
@@ -11,6 +23,18 @@
    "source": {
     "name": "The Jerusalem Post",
     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230"
+   }
+  },
+  {
+   "id": "20261206-0631-aoun-warns-escalation",
+   "time": "2026-12-06T06:31:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "President Joseph Aoun urges all sides to stop any action that escalates tensions, saying protest is legitimate but cannot come at the expense of Lebanon's security and stability.",
+   "ar": "الرئيس جوزاف عون يدعو جميع المعنيين إلى وقف أي خطوة تصعّد التوتر، مؤكداً أن التعبير عن الرأي مشروع لكن لا يجوز أن يكون على حساب أمن لبنان واستقراره.",
+   "source": {
+    "name": "AFP via Asharq Al-Awsat",
+    "url": "https://english.aawsat.com/arab-world/5349610-lebanons-aoun-warns-against-escalation-after-pro-hezbollah-protests"
    }
   },
   {
@@ -1710,30 +1734,6 @@
    "source": {
     "name": "The Jerusalem Post",
     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916973"
-   }
-  },
-  {
-   "id": "20261203-0903-irgc-tanker-mine-southern-route",
-   "time": "2026-12-03T09:03:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards navy says an unnamed tanker exploded and caught fire after hitting a sea mine on the 'unauthorised' southern route through Hormuz; no independent confirmation.",
-   "ar": "بحرية الحرس الثوري الإيراني تقول إن ناقلة لم تُسمَّ انفجرت واشتعلت فيها النيران بعد اصطدامها بلغم بحري على المسار الجنوبي «غير المرخّص» في هرمز، من دون تأكيد مستقل.",
-   "source": {
-    "name": "Asharq Al-Awsat",
-    "url": "https://english.aawsat.com/world/5348529-irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz"
-   }
-  },
-  {
-   "id": "20261203-0810-bennett-weighs-quitting",
-   "time": "2026-12-03T08:10:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Naftali Bennett says he is staying in politics after all 6 other members of his faction broke away to negotiate directly with Eisenkot: 'I'm staying.'",
-   "ar": "نفتالي بينيت يعلن بقاءه في السياسة بعد انشقاق النواب الستة الآخرين في كتلته للتفاوض مباشرة مع آيزنكوت، قائلاً: «أنا باقٍ».",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/bennett-says-he-is-staying-in-politics-after-being-isolated-by-his-own-faction/"
    }
   }
  ]
