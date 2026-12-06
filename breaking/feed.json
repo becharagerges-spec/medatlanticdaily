@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-06T16:08:29Z",
+ "updated": "2026-12-06T17:07:47Z",
  "items": [
   {
    "id": "20261206-1539-faisaliah-tower-hit-riyadh",
    "time": "2026-12-06T15:39:00Z",
    "theater": "saudi",
    "status": "confirmed",
-   "en": "A drone strikes Riyadh's Faisaliah Tower a day after Houthi threats to hit it; the Saudi-led coalition says an office tower was hit by a projectile with no initial injuries.",
-   "ar": "مسيّرة تضرب برج الفيصلية في الرياض بعد يوم من تهديد الحوثيين باستهدافه، والتحالف بقيادة السعودية يقول إن برجاً مكتبياً أُصيب بمقذوف من دون إصابات بحسب التقديرات الأولية.",
+   "en": "The Houthis claim a strike on Riyadh's Faisaliah Tower as retaliation for Saudi-led strikes on Sanaa; the coalition says an office tower was hit by a projectile, with no injuries reported.",
+   "ar": "الحوثيون يتبنّون ضرب برج الفيصلية في الرياض ردّاً على غارات التحالف بقيادة السعودية على صنعاء، والتحالف يقول إن برجاً مكتبياً أُصيب بمقذوف من دون الإبلاغ عن إصابات.",
    "source": {
-    "name": "AP via WSOC-TV",
-    "url": "https://www.wsoctv.com/news/world/skyscraper-saudi/QOP6WU37PM4UBNFQ3FO36L5KXI/"
+    "name": "AP via KSAT",
+    "url": "https://www.ksat.com/news/world/2026/12/06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis/"
    }
   },
   {
@@ -23,6 +23,18 @@
    "source": {
     "name": "LBCI",
     "url": "https://www.lbcgroup.tv/news/lebanon-news/971347/salam-rejects-rioting-fireworks-and-attacks-on-security-forces/en"
+   }
+  },
+  {
+   "id": "20261206-1357-eisenkot-delays-announcement",
+   "time": "2026-12-06T13:57:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Gadi Eisenkot postpones telling President Herzog he has formed a government, planned for 3 pm, to the evening over last-minute gaps with ultra-Orthodox parties, per Ynet.",
+   "ar": "غادي آيزنكوت يرجئ إبلاغ الرئيس هرتسوغ بتشكيل الحكومة، الذي كان مقرراً عند الثالثة بعد الظهر، إلى المساء بسبب خلافات اللحظة الأخيرة مع الأحزاب الحريدية، بحسب «واي نت».",
+   "source": {
+    "name": "Ynet",
+    "url": "https://www.ynetnews.com/article/hyghwjmxql"
    }
   },
   {
@@ -1721,30 +1733,6 @@
    "source": {
     "name": "AFP via The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/france-indicts-former-syrian-general-over-2013-chemical-weapons-attacks/"
-   }
-  },
-  {
-   "id": "20261203-1656-houthis-claim-four-saudi-attacks",
-   "time": "2026-12-03T16:56:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Houthi spokesman Yahya Saree claims strikes on Riyadh's King Khalid airport, an East-West pipeline pumping station, Jazan's Shuqaiq power plant and 2 Saudi army camps; the claims are unverified.",
-   "ar": "المتحدث باسم الحوثيين يحيى سريع يزعم استهداف مطار الملك خالد في الرياض ومحطة ضخ على خط أنابيب شرق-غرب ومحطة الشقيق للكهرباء في جازان ومعسكرين للجيش السعودي، من دون تأكيد مستقل.",
-   "source": {
-    "name": "The New Arab",
-    "url": "https://www.newarab.com/news/houthis-say-saudi-officers-killed-new-wave-attacks"
-   }
-  },
-  {
-   "id": "20261203-1651-russia-summons-uk-france-transcript",
-   "time": "2026-12-03T16:51:00Z",
-   "theater": "russia",
-   "status": "confirmed",
-   "en": "Russia summons the British and French ambassadors over a purported transcript of a Burnham–Macron call on Ukraine, which London and Paris call a fake; Moscow promises 'practical decisions'.",
-   "ar": "روسيا تستدعي السفيرين البريطاني والفرنسي بشأن نصّ مزعوم لاتصال بين بورنهام وماكرون حول أوكرانيا، تصفه لندن وباريس بالمزوّر، وموسكو تتوعّد بـ«قرارات عملية».",
-   "source": {
-    "name": "Reuters via Internazionale",
-    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/03/russia-summons-uk-and-french-ambassadors-over-alleged-burnham-macron-call"
    }
   }
  ]
