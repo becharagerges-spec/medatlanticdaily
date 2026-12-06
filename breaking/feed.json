@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-06T06:07:56Z",
+ "updated": "2026-12-06T07:07:31Z",
  "items": [
+  {
+   "id": "20261206-0700-eisenkot-to-notify-herzog",
+   "time": "2026-12-06T07:00:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Gadi Eisenkot is expected to tell President Herzog on Sunday, or by Monday morning at the latest, that he has formed a government, with or without United Torah Judaism, per The Jerusalem Post.",
+   "ar": "يُتوقّع أن يبلغ غادي آيزنكوت الرئيس هرتسوغ الأحد، أو صباح الاثنين كحدّ أقصى، بأنه شكّل حكومة، بمشاركة «يهدوت هتوراه» أو من دونها، بحسب «جيروزاليم بوست».",
+   "source": {
+    "name": "The Jerusalem Post",
+    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230"
+   }
+  },
+  {
+   "id": "20261206-0540-ukraine-117-of-127-drones",
+   "time": "2026-12-06T05:40:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukraine's Air Force says Russia launched 127 drones overnight and air defences downed or suppressed 117, with hits recorded at 6 locations.",
+   "ar": "سلاح الجو الأوكراني يعلن أن روسيا أطلقت 127 مسيّرة ليلاً، وأن الدفاعات الجوية أسقطت أو عطّلت 117 منها، فيما سُجّلت إصابات في 6 مواقع.",
+   "source": {
+    "name": "Ukrainian Air Force via LB.ua",
+    "url": "https://en.lb.ua/news/2026/12/06/53068_air_defences_destroy_117_127.html"
+   }
+  },
   {
    "id": "20261206-0419-israel-strikes-hamas-chief-sabih",
    "time": "2026-12-06T04:19:00Z",
@@ -1733,42 +1757,6 @@
    "source": {
     "name": "Israel Hayom",
     "url": "https://www.israelhayom.com/2026/12/03/bennett-isolated-as-six-mks-defy-him-pursue-coalition-talks"
-   }
-  },
-  {
-   "id": "20261203-0650-kyiv-oasis-mall-strike",
-   "time": "2026-12-03T06:50:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "A Russian strike on the Oasis shopping centre in Kyiv's Obolon district kills at least 4 people and injures 12, Mayor Vitali Klitschko says, on a third straight day of daytime attacks.",
-   "ar": "ضربة روسية على مركز «أواسيس» التجاري في حي أوبولون في كييف تقتل 4 أشخاص على الأقل وتجرح 12، بحسب رئيس البلدية فيتالي كليتشكو، في ثالث يوم توالياً من الهجمات النهارية.",
-   "source": {
-    "name": "The Kyiv Independent",
-    "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
-   }
-  },
-  {
-   "id": "20261203-0637-hormuz-flows-48pct-cargo-split",
-   "time": "2026-12-03T06:37:00Z",
-   "theater": "markets",
-   "status": "reported",
-   "en": "Oil flows through Hormuz ran at about 48% of pre-war levels in the week to Tuesday, as shipowners increasingly split Gulf cargoes between tankers to limit exposure to Iranian attacks, per the Financial Times.",
-   "ar": "تدفقات النفط عبر مضيق هرمز بلغت نحو 48% من مستويات ما قبل الحرب في الأسبوع المنتهي الثلاثاء، فيما يلجأ مالكو السفن أكثر إلى تقسيم الشحنات الخليجية بين ناقلات عدة لتقليص التعرض للهجمات الإيرانية، بحسب «فايننشال تايمز».",
-   "source": {
-    "name": "Financial Times via Iran International",
-    "url": "https://www.iranintl.com/en/liveblog/202612032147"
-   }
-  },
-  {
-   "id": "20261203-0622-saudi-un-houthi-concrete-measures",
-   "time": "2026-12-03T06:22:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi Arabia tells the UN Security Council it expects 'concrete measures' to end Houthi attacks on its territory, including on civilians, holy sites and economic facilities, envoy Faris Al-Otaibi says.",
-   "ar": "السعودية تبلغ مجلس الأمن أنها تنتظر «إجراءات ملموسة» لوقف هجمات الحوثيين على أراضيها، بما فيها المدنيون والأماكن المقدسة والمنشآت الاقتصادية، وفق القائم بالأعمال فارس العتيبي.",
-   "source": {
-    "name": "Asharq Al-Awsat",
-    "url": "https://english.aawsat.com/gulf/5348472-saudi-arabia-condemns-continued-houthi-attacks-its-territory-calls-concrete-security"
    }
   }
  ]
