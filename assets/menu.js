@@ -1,4 +1,4 @@
-/* MedAtlantic Daily — side menu (v1.0, 5 Dec 2026, Bechara's order: a side tab on every page that opens from the left in
+/* MedAtlantic Daily — side menu (v1.1, 6 Dec 2026: the tab never covers the page; see RAIL below. v1.0, 5 Dec 2026, Bechara's order: a side tab on every page that opens from the left in
    English and from the right in Arabic, holding every page of the site: the edition, its sections, Breaking, On Air,
    Documentaries, Opinions, Writers, past editions and the language switch). One file, loaded by every page with
    <script src="/assets/menu.js" defer></script>. It follows the page's own language (html lang="ar" on the main page,
@@ -7,6 +7,38 @@
   "use strict";
   if (window.__maMenu) return; window.__maMenu = 1;
   var d = document, H = d.documentElement;
+  /* v1.1 (6 Dec 2026, Bechara's order: the tab must never cover the page): the gutter. Every content column keeps a
+     margin on the tab's side (inline-start: left in English, right in Arabic) of --ma-rail = the closed tab's full width
+     (32px on phones up to 420px wide, 40px above, border included) + its 16px shadow + 12px. Centred columns whose free
+     margin is already that wide do not move. The tab itself is unchanged; the open drawer may still cover the page.
+     It is a margin rather than padding so that the sideways-scrolling chip rows (and the markets strip) are clipped
+     clear of the tab too: in padding their chips would slide back under it. The text lands where "padding + rail"
+     would put it. The site tool (sitebutton.py v2.6) writes the same block into the homepage <head> so it is there
+     from the first paint; this script always puts its own copy in that block, so this file is the one that counts. */
+  var RAIL = [
+    "/* ma-rail v1 (6 Dec 2026, Bechara's order): the side MENU tab never covers the page. Every content column keeps a gutter on the tab's side (inline-start: the left in English, the right in Arabic) as wide as the closed tab, border and shadow included, plus 12px. Where a column is already centred with a free margin at least that wide, nothing moves. The open drawer may still cover the page. */",
+    ":root{--ma-rail:calc(40px + 16px + 12px)}",
+    "@media (max-width:420px){:root{--ma-rail:calc(32px + 16px + 12px)}}",
+    "@media screen{",
+    "html body>header>.fbar,html body>.wrap,html .page>.wrap{margin-inline-start:max(var(--ma-rail),(100% - 760px) / 2)!important}",
+    "html .page>.bar>.inner{margin-inline-start:max(var(--ma-rail),(100% - 1120px) / 2)!important}",
+    "html .ma-col{margin-inline-start:max(var(--ma-rail),(100% - var(--ma-colw,760px)) / 2)!important}",
+    "}",
+    "@media screen and (min-width:1100px){html .page>.wrap,html .page>.bar>.inner{margin-inline-start:max(var(--ma-rail),(100% - 1240px) / 2)!important}}",
+    "@media screen and (min-width:1360px){html .page>.wrap,html .page>.bar>.inner{margin-inline-start:max(var(--ma-rail),(100% - 1460px) / 2)!important}}",
+    "/* the narrower column on phones: the On Air and Documentaries banners drop their small icon (as the page already does on the smallest phones) so \"Documentaries\" stays whole, and where even that is not enough they stand one above the other; a countdown number never shrinks into its label; the Opinions and Writers tabs go onto two lines rather than push the page sideways */",
+    "@media screen and (max-width:460px){html .page .mapair .makj-bi{display:none}}",
+    "@media screen and (max-width:520px){html #fs-l:checked ~ .page .mapair .makj-bi{display:none}}",
+    "@media screen and (max-width:340px){html .page .mapair .makj-band{grid-column:1 / -1}}",
+    "@media screen and (max-width:360px){html #fs-l:checked ~ .page .mapair .makj-band{grid-column:1 / -1}}",
+    "@media screen and (max-width:480px){html #fs-xl:checked ~ .page .mapair .makj-band{grid-column:1 / -1}}",
+    "@media screen{html .page .clock .num{flex-shrink:0}html body>.wrap>.tabs{flex-wrap:wrap}}"
+  ].join("\n");
+  (function () {
+    var s = d.getElementById("ma-rail");
+    if (!s) { s = d.createElement("style"); s.id = "ma-rail"; (d.head || H).appendChild(s); }
+    if (s.textContent !== RAIL) s.textContent = RAIL;
+  })();
   var REPO = "https://api.github.com/repos/becharagerges-spec/medatlanticdaily/contents/archive";
   var T = {
     menu: ["Menu", "القائمة"], close: ["Close menu", "إغلاق القائمة"],
