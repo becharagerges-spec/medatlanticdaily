@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-06T09:07:09Z",
+ "updated": "2026-12-06T10:07:59Z",
  "items": [
+  {
+   "id": "20261206-0950-iraq-embassy-beirut-advisory",
+   "time": "2026-12-06T09:50:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Iraq's embassy in Beirut urges Iraqi nationals in Lebanon to avoid gatherings and follow Lebanese instructions as Hezbollah-led protests escalate.",
+   "ar": "سفارة العراق في بيروت تدعو الرعايا العراقيين في لبنان إلى تجنّب التجمّعات والالتزام بتعليمات السلطات اللبنانية مع تصاعد الاحتجاجات التي يقودها حزب الله.",
+   "source": {
+    "name": "964 Media",
+    "url": "https://964media.com/743769/"
+   }
+  },
+  {
+   "id": "20261206-0938-zaporizhzhia-5-killed-40-injured",
+   "time": "2026-12-06T09:38:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Russian strikes on Ukraine's Zaporizhzhia region kill 5 people and injure 40 in a day, with 724 strikes on 57 settlements, regional official Ivan Fedorov says.",
+   "ar": "الضربات الروسية على منطقة زابوريجيا الأوكرانية تقتل 5 أشخاص وتصيب 40 خلال يوم، مع 724 ضربة على 57 بلدة، بحسب المسؤول الإقليمي إيفان فيدوروف.",
+   "source": {
+    "name": "Euronews",
+    "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine"
+   }
+  },
+  {
+   "id": "20261206-0843-zelensky-875-sqkm",
+   "time": "2026-12-06T08:43:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "Zelensky says Ukrainian troops retook 875 square kilometres and 37 settlements in three regions, and promotes commander-in-chief Mykhailo Drapaty to lieutenant general.",
+   "ar": "زيلينسكي يقول إن القوات الأوكرانية استعادت 875 كيلومتراً مربعاً و37 بلدة في ثلاث مناطق، ويرقّي القائد العام ميخايلو دراباتي إلى رتبة فريق.",
+   "source": {
+    "name": "Kyiv Post",
+    "url": "https://www.kyivpost.com/post/92184"
+   }
+  },
   {
    "id": "20261206-0821-kyiv-infrastructure-hit",
    "time": "2026-12-06T08:21:00Z",
@@ -23,6 +59,18 @@
    "source": {
     "name": "The Jerusalem Post",
     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230"
+   }
+  },
+  {
+   "id": "20261206-0645-israel-6-held-iran-spying",
+   "time": "2026-12-06T06:45:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israel Police and Shin Bet say 6 Israelis in their 20s, including a soldier, were detained for photographing sites in Eilat, Ashdod and Netanya for Iranian handlers.",
+   "ar": "الشرطة الإسرائيلية والشاباك يعلنان توقيف 6 إسرائيليين في العشرينات، بينهم جندي، بتهمة تصوير مواقع في إيلات وأسدود ونتانيا لصالح مشغّلين إيرانيين.",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/6-israelis-including-soldier-arrested-for-allegedly-spying-for-iran-in-exchange-for-cryptocurrency/"
    }
   },
   {
@@ -90,11 +138,11 @@
    "time": "2026-12-06T00:57:00Z",
    "theater": "saudi",
    "status": "confirmed",
-   "en": "The Saudi-led coalition says its air defences intercepted and destroyed 2 Houthi drones fired toward the Riyadh area on Sunday, spokesman Turki al-Maliki announces.",
-   "ar": "التحالف بقيادة السعودية يعلن أن دفاعاته الجوية اعترضت ودمّرت مسيّرتين أطلقهما الحوثيون باتجاه منطقة الرياض يوم الأحد، بحسب المتحدث تركي المالكي.",
+   "en": "The Saudi-led coalition says its air defences intercepted and destroyed 3 Houthi drones fired toward the Riyadh region on Sunday in separate interceptions, spokesman Turki al-Maliki announces.",
+   "ar": "التحالف بقيادة السعودية يعلن أن دفاعاته الجوية اعترضت ودمّرت 3 مسيّرات أطلقها الحوثيون باتجاه منطقة الرياض يوم الأحد في عمليات اعتراض منفصلة، بحسب المتحدث تركي المالكي.",
    "source": {
-    "name": "Arab News",
-    "url": "https://www.arabnews.com/saudi-arabia/coalition-air-defenses-destroy-houthi-drones-targeting-riyadh-3015404"
+    "name": "Saudi-led coalition via The Siasat Daily",
+    "url": "https://www.siasat.com/saudi-arabia-shoots-down-third-houthi-drone-targeting-riyadh-3594493/"
    }
   },
   {
@@ -1710,30 +1758,6 @@
    "source": {
     "name": "AFP via Insider Paper",
     "url": "https://insiderpaper.com/kremlin-warns-poland-against-downing-russian-missiles-over-ukraine/"
-   }
-  },
-  {
-   "id": "20261203-1006-bitcoin-two-year-low",
-   "time": "2026-12-03T10:06:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Bitcoin falls more than 11% to below $52,300, a two-year low, on fears that AI could break cryptographic security.",
-   "ar": "البيتكوين يهبط أكثر من 11% إلى ما دون 52,300 دولار، أدنى مستوى منذ عامين، وسط مخاوف من قدرة الذكاء الاصطناعي على كسر الحماية التشفيرية.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-falls-toward-56-000-as-crypto-remains-under-pressure"
-   }
-  },
-  {
-   "id": "20261203-0940-liberman-likud-oust-netanyahu",
-   "time": "2026-12-03T09:40:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Avigdor Liberman urges Likud lawmakers to 'immediately oust Netanyahu' and form a unity government; Defense Minister Israel Katz rejects the call, saying Netanyahu agreed to rotate as alternate prime minister.",
-   "ar": "أفيغدور ليبرمان يدعو نواب الليكود إلى «إطاحة نتنياهو فوراً» وتشكيل حكومة وحدة؛ ووزير الدفاع يسرائيل كاتس يرفض الدعوة قائلاً إن نتنياهو وافق على التناوب بصفة رئيس حكومة بديل.",
-   "source": {
-    "name": "The Jerusalem Post",
-    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916973"
    }
   }
  ]
