@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-06T04:07:48Z",
+ "updated": "2026-12-06T06:07:56Z",
  "items": [
+  {
+   "id": "20261206-0419-israel-strikes-hamas-chief-sabih",
+   "time": "2026-12-06T04:19:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israel's army and Shin Bet say they struck Hamas military wing chief Nafez Sabih overnight in a Gaza City apartment; his fate is unclear, and Palestinian sources report 3 killed.",
+   "ar": "الجيش الإسرائيلي و«الشاباك» يعلنان استهداف قائد الجناح العسكري لحماس نافذ صبيح ليلاً في شقة بمدينة غزة؛ ومصيره لا يزال مجهولاً، فيما تفيد مصادر فلسطينية بمقتل 3 أشخاص.",
+   "source": {
+    "name": "Ynet",
+    "url": "https://www.ynetnews.com/article/rjeegwge7g"
+   }
+  },
   {
    "id": "20261206-0254-haykal-hezbollah-red-line",
    "time": "2026-12-06T02:54:00Z",
@@ -30,11 +42,11 @@
    "time": "2026-12-06T00:57:00Z",
    "theater": "saudi",
    "status": "confirmed",
-   "en": "The Saudi-led coalition says its air defences intercepted and destroyed a Houthi drone fired toward the Riyadh region, spokesman Turki al-Maliki announces.",
-   "ar": "التحالف بقيادة السعودية يعلن أن دفاعاته الجوية اعترضت ودمّرت مسيّرة أطلقها الحوثيون باتجاه منطقة الرياض، بحسب المتحدث تركي المالكي.",
+   "en": "The Saudi-led coalition says its air defences intercepted and destroyed 2 Houthi drones fired toward the Riyadh area on Sunday, spokesman Turki al-Maliki announces.",
+   "ar": "التحالف بقيادة السعودية يعلن أن دفاعاته الجوية اعترضت ودمّرت مسيّرتين أطلقهما الحوثيون باتجاه منطقة الرياض يوم الأحد، بحسب المتحدث تركي المالكي.",
    "source": {
-    "name": "Saudi-led coalition via Middle East Eye",
-    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-air-defences-intercept-houthi-drone-over-riyadh"
+    "name": "Arab News",
+    "url": "https://www.arabnews.com/saudi-arabia/coalition-air-defenses-destroy-houthi-drones-targeting-riyadh-3015404"
    }
   },
   {
@@ -1757,42 +1769,6 @@
    "source": {
     "name": "Asharq Al-Awsat",
     "url": "https://english.aawsat.com/gulf/5348472-saudi-arabia-condemns-continued-houthi-attacks-its-territory-calls-concrete-security"
-   }
-  },
-  {
-   "id": "20261203-0603-russia-claims-918-drones",
-   "time": "2026-12-03T06:03:00Z",
-   "theater": "russia",
-   "status": "confirmed",
-   "en": "Russia's defence ministry says it shot down 918 Ukrainian drones overnight over more than 20 Russian regions and annexed Crimea; Rostov's governor says suburban trains were disrupted, AFP reports.",
-   "ar": "وزارة الدفاع الروسية تقول إنها أسقطت 918 مسيّرة أوكرانية ليلاً فوق أكثر من 20 منطقة روسية والقرم المضمومة، وحاكم روستوف يعلن تعطّل قطارات الضواحي، بحسب وكالة الصحافة الفرنسية.",
-   "source": {
-    "name": "AFP via Arab News",
-    "url": "https://www.arabnews.pk/world/russia-says-shot-down-918-ukrainian-drones-overnight-into-thursday-army-3008833"
-   }
-  },
-  {
-   "id": "20261203-0600-ukraine-88-drones-76-downed",
-   "time": "2026-12-03T06:00:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukraine's air force says Russia launched 88 drones overnight, 36 of them jet-powered Shaheds; 76 were downed or suppressed and hits were recorded at 11 locations.",
-   "ar": "سلاح الجو الأوكراني يعلن أن روسيا أطلقت 88 مسيّرة ليلاً، بينها 36 «شاهد» نفاثة؛ أُسقطت أو حُيّدت 76 منها وسُجّلت إصابات في 11 موقعاً.",
-   "source": {
-    "name": "UNN",
-    "url": "https://unn.ua/en/news/russia-attacked-ukraine-with-88-drones-air-defense-neutralized-80percent-of-the-jet-powered-ones"
-   }
-  },
-  {
-   "id": "20261203-0600-iran-army-akraminia-warns-us-allies",
-   "time": "2026-12-03T06:00:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iranian army spokesman Mohammad Akraminia says Iran's forces are better prepared for another war and would answer any new attack with significant damage to US allies, per Iran International.",
-   "ar": "المتحدث باسم الجيش الإيراني محمد أكرمي‌نيا يقول إن القوات الإيرانية باتت أكثر استعداداً لحرب جديدة، وسترد على أي هجوم بإلحاق أضرار كبيرة بحلفاء الولايات المتحدة، بحسب «إيران إنترناشونال».",
-   "source": {
-    "name": "Iran International",
-    "url": "https://www.iranintl.com/en/liveblog/202612032147"
    }
   }
  ]
