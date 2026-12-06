@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-06T17:07:47Z",
+ "updated": "2026-12-06T18:08:18Z",
  "items": [
+  {
+   "id": "20261206-1701-zelensky-uk-visit",
+   "time": "2026-12-06T17:01:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Zelensky arrives in the United Kingdom on an unannounced visit, saying his team is working on 'very important joint decisions' with London, a day before a Crimea Platform summit there.",
+   "ar": "زيلينسكي يصل إلى المملكة المتحدة في زيارة غير معلنة، ويقول إن فريقه يعمل على «قرارات مشتركة مهمة جداً» مع لندن، قبل يوم من قمة منصة القرم فيها.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/zelensky-arrives-in-uk-for-surprise-visit-teases-important-joint-decisions-with-london/"
+   }
+  },
   {
    "id": "20261206-1539-faisaliah-tower-hit-riyadh",
    "time": "2026-12-06T15:39:00Z",
@@ -269,11 +281,11 @@
    "time": "2026-12-06T04:19:00Z",
    "theater": "israel",
    "status": "confirmed",
-   "en": "Netanyahu and Katz say Israel killed Hamas military chief Nafez Sabih in an overnight Gaza City strike; a hospital source says at least 4 died; Hamas has not commented.",
-   "ar": "نتنياهو وكاتس يعلنان أن إسرائيل قتلت القائد العسكري لحماس نافذ صبيح بغارة ليلية على مدينة غزة؛ ومصدر طبي يفيد بمقتل 4 على الأقل، ولم تعلّق حماس.",
+   "en": "Hamas confirms Israel killed its military chief Nafez Sabih and three other commanders in an overnight Gaza City strike; Gaza's Health Ministry says 6 Palestinians died, including 2 children.",
+   "ar": "حماس تؤكد أن إسرائيل قتلت قائدها العسكري نافذ صبيح وثلاثة قادة آخرين بغارة ليلية على مدينة غزة، ووزارة الصحة في غزة تفيد بمقتل 6 فلسطينيين بينهم طفلان.",
    "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
+    "name": "AP",
+    "url": "https://www.opb.org/article/2026/12/06/israeli-strike-kills-hamas-military-chief-in-gaza/"
    }
   },
   {
@@ -771,11 +783,11 @@
    "time": "2026-12-05T03:10:00Z",
    "theater": "world",
    "status": "confirmed",
-   "en": "Balochistan's chief minister says the separatist attack on Barrick's Reko Diq mine in Pakistan killed 5 people and 3 militants; about two dozen hostages, including foreigners, remain held and over 950 were secured.",
-   "ar": "رئيس حكومة بلوشستان يقول إن الهجوم الانفصالي على منجم ريكو ديك التابع لباريك في باكستان أوقع 5 قتلى و3 مسلحين، ولا يزال نحو 24 رهينة بينهم أجانب محتجزين فيما أُمّن أكثر من 950 شخصاً.",
+   "en": "Barrick suspends all operations at Pakistan's Reko Diq mine after separatist gunmen killed 8 hostages, including an Australian and 2 South Africans; security forces killed all 7 attackers.",
+   "ar": "باريك تعلّق كل عملياتها في منجم ريكو ديك في باكستان بعد مقتل 8 رهائن على يد مسلحين انفصاليين بينهم أسترالي وجنوب أفريقيان، وقوات الأمن تقتل المهاجمين السبعة.",
    "source": {
-    "name": "Arab News",
-    "url": "https://www.arabnews.com/world/pakistan-says-5-killed-as-militants-attack-gold-mine-in-southwest-seize-foreign-hostages-3015292"
+    "name": "AP",
+    "url": "https://www.opb.org/article/2026/12/06/canada-s-barrick-suspends-pakistan-mining-operations-after-militants-kill-8/"
    }
   },
   {
@@ -1709,30 +1721,6 @@
    "source": {
     "name": "Channel 12 via The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/after-split-from-bennett-byachad-rebels-said-to-pledge-support-for-any-eisenkot-led-government/"
-   }
-  },
-  {
-   "id": "20261203-1725-centcom-blockade-163-vessels",
-   "time": "2026-12-03T17:25:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "US Central Command says its naval blockade of Iran has now redirected 163 vessels, up from nearly 150 on 11 November.",
-   "ar": "القيادة المركزية الأميركية تعلن أن حصارها البحري على إيران حوّل مسار 163 سفينة حتى الآن، بعدما كان العدد نحو 150 في 11 تشرين الثاني.",
-   "source": {
-    "name": "CENTCOM via CBS News",
-    "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
-   }
-  },
-  {
-   "id": "20261203-1715-france-charges-bassam-hassan",
-   "time": "2026-12-03T17:15:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "French prosecutors charge former Syrian general Bassam al-Hassan with complicity in crimes against humanity and war crimes over the 2013 chemical attacks, a day after Lebanon extradited him.",
-   "ar": "النيابة العامة الفرنسية توجّه إلى اللواء السوري السابق بسام الحسن تهمة التواطؤ في جرائم ضد الإنسانية وجرائم حرب بسبب الهجمات الكيميائية عام 2013، غداة تسليمه من لبنان.",
-   "source": {
-    "name": "AFP via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/france-indicts-former-syrian-general-over-2013-chemical-weapons-attacks/"
    }
   }
  ]
