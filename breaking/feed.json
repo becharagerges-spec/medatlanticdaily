@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-07T15:09:47Z",
+ "updated": "2026-12-07T17:08:48Z",
  "items": [
+  {
+   "id": "20261207-1524-hezbollah-downtown-beirut-convoy",
+   "time": "2026-12-07T15:24:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Hezbollah supporters block the road by Martyrs' Square in downtown Beirut on Monday evening as a car convoy sets off from Jiyeh; the army sends commandos downtown.",
+   "ar": "مناصرو حزب الله يقطعون الطريق قرب ساحة الشهداء في وسط بيروت مساء الإثنين مع انطلاق مسيرة سيارات من الجية، والجيش يدفع بفوج المغاوير إلى وسط العاصمة.",
+   "source": {
+    "name": "An-Nahar",
+    "url": "https://www.annahar.com/lebanon/373241/%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%81%D9%8A-%D9%8A%D9%88%D9%85%D9%87%D8%A7-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9-%D8%A5%D9%82%D9%81%D8%A7%D9%84-%D9%88%D8%B3%D8%B7-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%88%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84"
+   }
+  },
+  {
+   "id": "20261207-1509-ukmto-tanker-projectile-hormuz",
+   "time": "2026-12-07T15:09:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "UKMTO says an unknown projectile struck a tanker inside the Strait of Hormuz, with all crew safe; Iran's navy claims an oil tanker caught fire after hitting a mine there.",
+   "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إن مقذوفاً مجهولاً أصاب ناقلة داخل مضيق هرمز وطاقمها بخير، فيما تزعم البحرية الإيرانية أن ناقلة نفط اشتعلت بعد اصطدامها بلغم هناك.",
+   "source": {
+    "name": "Reuters via Arab News",
+    "url": "https://www.arabnews.com/middle-east/iran-says-oil-tanker-hit-mine-in-hormuz-ukmto-reports-tanker-struck-by-unknown-projectile-3015566"
+   }
+  },
   {
    "id": "20261207-1442-nvidia-falls-7pct-open",
    "time": "2026-12-07T14:42:00Z",
@@ -14,6 +38,18 @@
    }
   },
   {
+   "id": "20261207-1314-uk-storm-shadow-ukraine",
+   "time": "2026-12-07T13:14:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "UK Prime Minister Andy Burnham says Britain will send Ukraine a significant new package of Storm Shadow long-range missiles from January, during Zelensky's visit to London.",
+   "ar": "رئيس الوزراء البريطاني آندي بيرنهام يعلن أن بريطانيا سترسل إلى أوكرانيا دفعة كبيرة جديدة من صواريخ «ستورم شادو» البعيدة المدى اعتباراً من كانون الثاني، خلال زيارة زيلينسكي إلى لندن.",
+   "source": {
+    "name": "AP via PBS NewsHour",
+    "url": "https://www.pbs.org/newshour/world/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-says-during-zelenskyy-visit"
+   }
+  },
+  {
    "id": "20261207-1218-judicial-council-dahr-baidar-judge",
    "time": "2026-12-07T12:18:00Z",
    "theater": "lebanon",
@@ -23,6 +59,18 @@
    "source": {
     "name": "MTV Lebanon",
     "url": "https://www.mtv.com.lb/en/news/1765848"
+   }
+  },
+  {
+   "id": "20261207-1206-hezbollah-mp-phased-plan",
+   "time": "2026-12-07T12:06:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah MP Hassan Ezzeddine says the group has a phased plan to pressure the government into reversing its decisions, after a meeting with the army commander he calls positive.",
+   "ar": "النائب عن حزب الله حسن عز الدين يقول إن الحزب لديه خطة متدرّجة للضغط على الحكومة كي تتراجع عن قراراتها، بعد لقاء وصفه بالإيجابي مع قائد الجيش.",
+   "source": {
+    "name": "Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324262-hezbollah-mp-says-group-has-clear-phased-plan-to-force-government-to-back-down"
    }
   },
   {
@@ -1565,66 +1613,6 @@
    "source": {
     "name": "US State Department",
     "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/trump-administration-takes-home-major-wins-at-international-maritime-organization-ensures-no-global-carbon-tax/"
-   }
-  },
-  {
-   "id": "20261204-1701-hezbollah-continuous-confrontation",
-   "time": "2026-12-04T17:01:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Hezbollah MP Hussein Hajj Hassan says the protests will escalate to include roadblocks, as official Wafiq Safa says the party has entered 'continuous confrontation' with the authorities, per Asharq Al-Awsat.",
-   "ar": "النائب في حزب الله حسين الحاج حسن يقول إن الاحتجاجات ستتصاعد لتشمل قطع الطرق، فيما يقول المسؤول وفيق صفا إن الحزب دخل مرحلة «المواجهة المستمرة» مع السلطة، بحسب «الشرق الأوسط».",
-   "source": {
-    "name": "Asharq Al-Awsat",
-    "url": "https://english.aawsat.com/arab-world/5349066-hezbollah-escalates-confrontation-beirut-vows-%E2%80%98continuous-protests%E2%80%99"
-   }
-  },
-  {
-   "id": "20261204-1545-pezeshkian-ready-dialogue",
-   "time": "2026-12-04T15:45:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iranian President Masoud Pezeshkian tells an ECO summit in Tehran that Iran is still ready for dialogue and welcomes proposals, though those claiming to favour talks attacked it three times.",
-   "ar": "الرئيس الإيراني مسعود بزشكيان يقول أمام قمة منظمة التعاون الاقتصادي في طهران إن إيران لا تزال مستعدة للحوار وترحّب بالمقترحات، رغم أن من يدّعون تأييد التفاوض هاجموها ثلاث مرات.",
-   "source": {
-    "name": "Reuters",
-    "url": "https://www.yahoo.com/news/articles/iranian-president-says-iran-ready-154510266.html"
-   }
-  },
-  {
-   "id": "20261204-1544-army-arrests-13-attacks-troops",
-   "time": "2026-12-04T15:44:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Lebanon's army says it arrested 13 people, Lebanese, Syrian and Palestinian, for throwing grenades, firing and hurling Molotov cocktails at troops near the Grand Serail, wounding 5 soldiers.",
-   "ar": "الجيش اللبناني يعلن توقيف 13 شخصاً من اللبنانيين والسوريين والفلسطينيين بتهمة رمي قنابل يدوية وإطلاق النار وقذف زجاجات حارقة على العسكريين قرب السراي الحكومي، ما أدى إلى إصابة 5 عسكريين.",
-   "source": {
-    "name": "Lebanese Army via LBCI",
-    "url": "https://www.lbcgroup.tv/news/lebanon-news/971074/lebanese-army-arrests-13-over-attacks-on-troops-during-protests/en"
-   }
-  },
-  {
-   "id": "20261204-1524-idf-syria-buffer-gunmen",
-   "time": "2026-12-04T15:24:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israel's army says 6 armed men entered its security zone in southern Syria, downing a drone and lightly damaging a helicopter; Defence Minister Israel Katz says at least 4 were killed.",
-   "ar": "الجيش الإسرائيلي يقول إن 6 مسلحين دخلوا منطقته الأمنية في جنوب سوريا وأسقطوا مسيّرة وألحقوا أضراراً طفيفة بمروحية، ووزير الدفاع يسرائيل كاتس يقول إن 4 منهم على الأقل قُتلوا.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/idf-says-6-gunmen-entered-south-syria-buffer-zone-at-least-4-killed"
-   }
-  },
-  {
-   "id": "20261204-1512-syria-truce-buffer-incident",
-   "time": "2026-12-04T15:12:00Z",
-   "theater": "mideast",
-   "status": "reported",
-   "en": "A Syrian foreign ministry source tells SANA that Damascus is committed to security along the disengagement line with Israel, as Daraa authorities investigate the armed group behind the buffer-zone incident.",
-   "ar": "مصدر في وزارة الخارجية السورية يقول لـ«سانا» إن دمشق ملتزمة بحفظ الأمن على خط فضّ الاشتباك مع إسرائيل، فيما تحقّق سلطات درعا مع المجموعة المسلحة وراء حادثة المنطقة العازلة.",
-   "source": {
-    "name": "SANA via Daily Sabah",
-    "url": "https://www.dailysabah.com/world/mid-east/syria-vows-to-uphold-israel-truce-after-buffer-zone-incident"
    }
   }
  ]
