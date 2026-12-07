@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:08:10Z",
+ "updated": "2026-12-07T22:08:06Z",
  "items": [
   {
    "id": "20261207-1937-trump-shutdown-troops-ukraine",
@@ -193,6 +193,18 @@
    }
   },
   {
+   "id": "20261207-1345-state-dept-hezbollah-impediment",
+   "time": "2026-12-07T13:45:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "US State Department spokesperson Tommy Pigott says Washington backs a sovereign Lebanese government over all of Lebanon, calls Hezbollah 'the impediment to peace' and blames it for fake quotes attributed to Ambassador Issa.",
+   "ar": "المتحدث باسم الخارجية الأميركية تومي بيغوت يؤكد دعم واشنطن لحكومة لبنانية ذات سيادة على كامل لبنان، ويصف حزب الله بـ«العائق أمام السلام» ويحمّله تلفيق تصريحات نُسبت إلى السفير عيسى.",
+   "source": {
+    "name": "US State Department via This Is Beirut",
+    "url": "https://thisisbeirut.com.lb/news/politics/us-state-department-spokesperson-hezbollah-remains-the-impediment-to-peace-in-lebanon"
+   }
+  },
+  {
    "id": "20261207-1314-uk-storm-shadow-ukraine",
    "time": "2026-12-07T13:14:00Z",
    "theater": "ukraine",
@@ -214,6 +226,18 @@
    "source": {
     "name": "MTV Lebanon",
     "url": "https://www.mtv.com.lb/en/news/1765848"
+   }
+  },
+  {
+   "id": "20261207-1209-vance-f16-not-major-combat",
+   "time": "2026-12-07T12:09:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Vice President JD Vance says the US F-16 crash near the Strait of Hormuz reflects increased activity in the region, but the US is 'not in a phase of major combat operations'.",
+   "ar": "نائب الرئيس الأميركي جي دي فانس يقول إن تحطّم مقاتلة إف-16 الأميركية قرب مضيق هرمز يعكس تزايد النشاط في المنطقة، لكن الولايات المتحدة «ليست في مرحلة عمليات قتالية كبرى».",
+   "source": {
+    "name": "Reuters via LBCI",
+    "url": "https://www.lbcgroup.tv/news/world-news/971545/vance-us-fighter-jet-crash-near-strait-of-hormuz-reflects-increased-ac/en"
    }
   },
   {
@@ -1590,90 +1614,6 @@
    "source": {
     "name": "AP",
     "url": "https://www.clickondetroit.com/news/politics/2026/12/04/top-rubio-aide-becomes-the-latest-senior-official-to-leave-us-state-department/"
-   }
-  },
-  {
-   "id": "20261204-2203-nvidia-delays-10q",
-   "time": "2026-12-04T22:03:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Nvidia delays its quarterly 10-Q filing for the quarter ended 25 October while it reviews its disclosures and chip exports to Taiwan, Bloomberg reports.",
-   "ar": "إنفيديا تؤجّل تقديم تقريرها الفصلي 10-Q عن الربع المنتهي في 25 تشرين الأول ريثما تراجع إفصاحاتها وصادرات رقائقها إلى تايوان، بحسب «بلومبرغ».",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
-   }
-  },
-  {
-   "id": "20261204-2134-iran-asks-uk-mediate-powell",
-   "time": "2026-12-04T21:34:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran has asked Britain, via national security adviser Jonathan Powell, to help break the deadlock in its talks with Washington, The Telegraph reports; Downing Street denies receiving a formal request.",
-   "ar": "إيران طلبت من بريطانيا، عبر مستشار الأمن القومي جوناثان باول، المساعدة في كسر الجمود في محادثاتها مع واشنطن، بحسب «ذا تلغراف»، فيما تنفي داونينغ ستريت تلقي طلب رسمي.",
-   "source": {
-    "name": "The Telegraph via Yle",
-    "url": "https://yle.fi/a/7-10109932"
-   }
-  },
-  {
-   "id": "20261204-2126-haykal-meets-hezbollah-mp-fadlallah",
-   "time": "2026-12-04T21:26:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Lebanon's army says its commander Rodolphe Haykal met Hezbollah MP Hassan Fadlallah to keep the protests peaceful and stop attacks on security forces, after 5 soldiers were wounded.",
-   "ar": "الجيش اللبناني يعلن أن قائده العماد رودولف هيكل التقى النائب عن حزب الله حسن فضل الله للحفاظ على سلمية الاحتجاجات ووقف الاعتداءات على القوى الأمنية، بعد إصابة 5 عسكريين.",
-   "source": {
-    "name": "Lebanese Army via Middle East Eye",
-    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-army-chief-meets-hezbollah-lawmaker-amid-fourth-day-tense"
-   }
-  },
-  {
-   "id": "20261204-2100-wall-street-close-nvidia-78",
-   "time": "2026-12-04T21:00:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Wall Street closes sharply lower: the Nasdaq falls 2.4%, the S&P 500 1.5% and the Dow 0.8%, as Nvidia sinks 7.8% amid doubts over AI profits.",
-   "ar": "وول ستريت تغلق على تراجع حاد: ناسداك يهبط 2.4% وستاندرد آند بورز 500 بنسبة 1.5% وداو جونز 0.8%، فيما يتراجع سهم إنفيديا 7.8% وسط شكوك في أرباح الذكاء الاصطناعي.",
-   "source": {
-    "name": "AP via WQDR",
-    "url": "https://www.947qdr.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
-   }
-  },
-  {
-   "id": "20261204-2043-oil-settles-lower-friday",
-   "time": "2026-12-04T20:43:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Oil settles lower on Friday: Brent falls 1.4% to $91.63 a barrel and US crude 1.4% to $83.15, ending the week down.",
-   "ar": "النفط يغلق على انخفاض يوم الجمعة: برنت يتراجع 1.4% إلى 91.63 دولاراً للبرميل والخام الأميركي 1.4% إلى 83.15 دولاراً، منهياً الأسبوع على خسارة.",
-   "source": {
-    "name": "Bloomberg via Rigzone",
-    "url": "https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/"
-   }
-  },
-  {
-   "id": "20261204-2041-china-hackers-cia-fbi",
-   "time": "2026-12-04T20:41:00Z",
-   "theater": "china",
-   "status": "reported",
-   "en": "China-linked hackers using an advanced AI tool were likely behind recent breaches of US government networks, including CIA and FBI systems, the New York Times reports, citing US officials.",
-   "ar": "قراصنة مرتبطون بالصين استخدموا أداة متطورة بالذكاء الاصطناعي يُرجَّح أنهم وراء اختراقات أخيرة لشبكات حكومية أميركية بينها أنظمة «سي آي إي» و«إف بي آي»، وفق «نيويورك تايمز» نقلاً عن مسؤولين أميركيين.",
-   "source": {
-    "name": "The New York Times via Reuters",
-    "url": "https://www.yahoo.com/news/us/articles/chinese-linked-hackers-said-hacked-204155000.html"
-   }
-  },
-  {
-   "id": "20261204-2020-irgc-tanker-explosion-sts-hormuz",
-   "time": "2026-12-04T20:20:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards say a tanker exploded east of Hormuz during a ship-to-ship oil transfer, warning no oil will leave the region until the US blockade ends.",
-   "ar": "الحرس الثوري الإيراني يعلن انفجار ناقلة نفط شرق مضيق هرمز خلال نقل نفط بين سفينتين على «مسار غير قانوني»، محذراً من أن أي نفط لن يغادر المنطقة قبل رفع الحصار الأميركي.",
-   "source": {
-    "name": "TASS",
-    "url": "https://tass.com/world/2229979"
    }
   }
  ]
