@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-07T17:08:48Z",
+ "updated": "2026-12-07T18:08:28Z",
  "items": [
+  {
+   "id": "20261207-1719-gur-rebbe-utj-talks",
+   "time": "2026-12-07T17:19:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Gur Hasidic leader Rabbi Yaakov Aryeh Alter allows United Torah Judaism to continue coalition talks with Eisenkot's Yashar; Haredi education and religion-state issues remain unresolved, per Kan.",
+   "ar": "زعيم حسيدية غور الحاخام يعقوب أرييه ألتر يسمح ليهدوت هتوراة بمواصلة مفاوضات الائتلاف مع حزب «ياشار» بقيادة آيزنكوت، فيما تبقى قضايا التعليم الحريدي والدين والدولة عالقة، بحسب «كان».",
+   "source": {
+    "name": "Kan via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/gur-hasidic-leader-gives-utj-go-ahead-to-continue-coalition-talks/"
+   }
+  },
+  {
+   "id": "20261207-1700-hernandez-de-cos-ecb-bonds",
+   "time": "2026-12-07T17:00:00Z",
+   "theater": "europe",
+   "status": "reported",
+   "en": "Incoming ECB president Pablo Hernández de Cos vows to 'act decisively' in case of bond market turmoil, saying the inflation fight must not yield to indebted governments' financing needs, per the FT.",
+   "ar": "رئيس البنك المركزي الأوروبي المقبل بابلو هرنانديث دي كوس يتعهّد «التحرك بحزم» في حال اضطراب أسواق السندات، مؤكداً أن مكافحة التضخم لا تخضع لحاجات تمويل الحكومات المثقلة بالديون، بحسب «فايننشال تايمز».",
+   "source": {
+    "name": "Financial Times"
+   }
+  },
+  {
+   "id": "20261207-1647-army-commandos-downtown-beirut",
+   "time": "2026-12-07T16:47:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Lebanon's army deploys its Commando Regiment in downtown Beirut, from Saifi to Martyrs' Square, after Hezbollah supporters gathered there and closed the square with iron barriers.",
+   "ar": "الجيش اللبناني ينشر فوج المغاوير في وسط بيروت، من الصيفي حتى ساحة الشهداء، بعد تجمّع مناصري حزب الله فيها وإقفالهم الساحة بعوائق حديدية.",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/en/news/1765946"
+   }
+  },
   {
    "id": "20261207-1524-hezbollah-downtown-beirut-convoy",
    "time": "2026-12-07T15:24:00Z",
@@ -26,6 +61,18 @@
    }
   },
   {
+   "id": "20261207-1459-abbas-sharaa-jordan",
+   "time": "2026-12-07T14:59:00Z",
+   "theater": "mideast",
+   "status": "confirmed",
+   "en": "Palestinian President Mahmoud Abbas meets Syrian President Ahmed al-Sharaa on the sidelines of a conference in Jordan, Syria's state agency SANA says, without giving details of their talks.",
+   "ar": "الرئيس الفلسطيني محمود عباس يلتقي الرئيس السوري أحمد الشرع على هامش مؤتمر في الأردن، بحسب وكالة «سانا» الرسمية، من دون تفاصيل عن المحادثات.",
+   "source": {
+    "name": "SANA via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/palestinian-authority-president-meets-syrian-leader-in-jordan/"
+   }
+  },
+  {
    "id": "20261207-1442-nvidia-falls-7pct-open",
    "time": "2026-12-07T14:42:00Z",
    "theater": "markets",
@@ -35,6 +82,30 @@
    "source": {
     "name": "JBizNews",
     "url": "https://jbiznews.com/stocks-open-mostly-lower-chip-stocks-slide-nvidia-falls-dec-7/"
+   }
+  },
+  {
+   "id": "20261207-1437-icc-states-us-sanctions",
+   "time": "2026-12-07T14:37:00Z",
+   "theater": "world",
+   "status": "confirmed",
+   "en": "The ICC's 125 member states unanimously adopt terms for diplomatic contacts with the US to mitigate or delay US sanctions, without accepting demands to limit probes of political or military leaders.",
+   "ar": "الدول الـ125 الأعضاء في المحكمة الجنائية الدولية تقرّ بالإجماع شروط اتصالات دبلوماسية مع واشنطن لتخفيف العقوبات الأميركية أو إرجائها، من دون قبول مطالب تقييد التحقيق مع قادة سياسيين أو عسكريين.",
+   "source": {
+    "name": "Reuters via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/icc-states-adopt-resolution-trying-to-mitigate-or-delay-us-sanctions/"
+   }
+  },
+  {
+   "id": "20261207-1357-eslami-no-nuclear-talks",
+   "time": "2026-12-07T13:57:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iran's nuclear chief Mohammad Eslami says on state TV that Supreme Leader Mojtaba Khamenei has so far given no permission for nuclear negotiations.",
+   "ar": "رئيس منظمة الطاقة الذرية الإيرانية محمد إسلامي يقول عبر التلفزيون الرسمي إن المرشد مجتبى خامنئي لم يأذن حتى الآن بأي مفاوضات نووية.",
+   "source": {
+    "name": "AFP via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/iran-nuclear-chief-says-supreme-leader-does-not-allow-nuclear-talks/"
    }
   },
   {
@@ -1601,18 +1672,6 @@
    "source": {
     "name": "France 24",
     "url": "https://www.france24.com/en/middle-east/20261204-iran-revolutionary-guards-irgc-starlink-military-use"
-   }
-  },
-  {
-   "id": "20261204-1732-state-imo-no-carbon-tax",
-   "time": "2026-12-04T17:32:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US State Department says Washington and its coalition ensured the UN shipping agency adopted no global carbon tax this week, and that any deal in 2027 talks must exclude one.",
-   "ar": "وزارة الخارجية الأميركية تقول إن واشنطن وتحالفها ضمنا ألّا تُقرّ المنظمة البحرية الدولية أي ضريبة كربون عالمية على الشحن هذا الأسبوع، وإن أي اتفاق في محادثات 2027 يجب أن يستثنيها.",
-   "source": {
-    "name": "US State Department",
-    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/trump-administration-takes-home-major-wins-at-international-maritime-organization-ensures-no-global-carbon-tax/"
    }
   }
  ]
