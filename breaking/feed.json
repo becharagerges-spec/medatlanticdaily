@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-07T19:06:58Z",
+ "updated": "2026-12-07T20:08:10Z",
  "items": [
+  {
+   "id": "20261207-1937-trump-shutdown-troops-ukraine",
+   "time": "2026-12-07T19:37:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump says on Truth Social that if Democrats force a government shutdown, the US will move troops from Asia and Europe and halt foreign aid, including to Ukraine; funding expires 11 December.",
+   "ar": "ترامب يقول على «تروث سوشال» إنه إذا فرض الديمقراطيون إغلاقاً حكومياً فستسحب واشنطن قوات من آسيا وأوروبا وتوقف المساعدات الخارجية بما فيها لأوكرانيا؛ التمويل ينتهي في 11 كانون الأول.",
+   "source": {
+    "name": "USA Today",
+    "url": "https://www.yahoo.com/news/politics/articles/trump-threatens-troop-withdrawals-ending-193735037.html"
+   }
+  },
   {
    "id": "20261207-1904-abbas-board-of-peace-gaza",
    "time": "2026-12-07T19:04:00Z",
@@ -23,6 +35,18 @@
    "source": {
     "name": "Channel 12 via The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/report-trump-refused-to-accept-phone-call-from-netanyahu-last-week/"
+   }
+  },
+  {
+   "id": "20261207-1842-beirut-ring-bridge-teargas",
+   "time": "2026-12-07T18:42:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah supporters block Beirut's Ring Bridge with rocks and burning tyres and throw fireworks at security forces, who respond with tear gas as riot police deploy, per MTV Lebanon.",
+   "ar": "مناصرو حزب الله يقطعون جسر الرينغ في بيروت بالحجارة والإطارات المشتعلة ويرمون المفرقعات على القوى الأمنية التي ترد بالغاز المسيل للدموع مع انتشار مكافحة الشغب، بحسب «إم تي في».",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/en/news/1765996"
    }
   },
   {
@@ -118,6 +142,18 @@
    "source": {
     "name": "SANA via The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/palestinian-authority-president-meets-syrian-leader-in-jordan/"
+   }
+  },
+  {
+   "id": "20261207-1456-shoigu-beijing-wangyi",
+   "time": "2026-12-07T14:56:00Z",
+   "theater": "china",
+   "status": "confirmed",
+   "en": "China's Foreign Ministry says Russian Security Council Secretary Sergei Shoigu has arrived in Beijing to hold the 21st round of China-Russia strategic security consultations with Wang Yi.",
+   "ar": "الخارجية الصينية تعلن وصول أمين مجلس الأمن الروسي سيرغي شويغو إلى بكين لعقد الجولة الحادية والعشرين من المشاورات الأمنية الاستراتيجية الصينية-الروسية مع وانغ يي.",
+   "source": {
+    "name": "Chinese Foreign Ministry",
+    "url": "https://www.fmprc.gov.cn/eng/xw/wsrc/202612/t20261207_12074613.html"
    }
   },
   {
@@ -1638,53 +1674,6 @@
    "source": {
     "name": "TASS",
     "url": "https://tass.com/world/2229979"
-   }
-  },
-  {
-   "id": "20261204-1930-scotus-hasan-execution",
-   "time": "2026-12-04T19:30:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US Supreme Court refuses to halt the firing-squad execution of Fort Hood gunman Nidal Hasan, who killed 13 in 2009; the military's first execution since 1961 is set for Saturday.",
-   "ar": "المحكمة العليا الأميركية ترفض وقف إعدام منفّذ هجوم فورت هود نضال حسن رمياً بالرصاص، بعدما قتل 13 شخصاً عام 2009؛ وأول إعدام عسكري منذ 1961 مقرّر السبت.",
-   "source": {
-    "name": "AP"
-   }
-  },
-  {
-   "id": "20261204-1929-vance-qatar-uae-iran",
-   "time": "2026-12-04T19:29:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "Vice President JD Vance, with Bessent, Witkoff and Kushner, met senior Qatari and Emirati officials at the White House to coordinate messages to Iran, Axios reports citing 2 US sources.",
-   "ar": "نائب الرئيس الأميركي جي دي فانس التقى، مع بيسنت وويتكوف وكوشنر، مسؤولين قطريين وإماراتيين كباراً في البيت الأبيض لتنسيق الرسائل إلى إيران، بحسب «أكسيوس» نقلاً عن مصدرين أميركيين.",
-   "source": {
-    "name": "Axios via Ynet",
-    "url": "https://www.ynetnews.com/article/2qt297h4b"
-   }
-  },
-  {
-   "id": "20261204-1920-kyiv-ballistic-2-dead",
-   "time": "2026-12-04T19:20:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "A Russian ballistic missile and drone attack on Kyiv on Friday evening kills at least 2 people and wounds 12, Mayor Vitali Klitschko and the city military administration say.",
-   "ar": "هجوم روسي بالصواريخ الباليستية والمسيّرات على كييف مساء الجمعة يقتل شخصين على الأقل ويجرح 12، بحسب رئيس البلدية فيتالي كليتشكو والإدارة العسكرية للمدينة.",
-   "source": {
-    "name": "Kyiv Post",
-    "url": "https://www.kyivpost.com/post/92114"
-   }
-  },
-  {
-   "id": "20261204-1913-lebanon-army-rockets-wadi-khaled",
-   "time": "2026-12-04T19:13:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Lebanon's army seizes 9 Fagot and OG-9 rocket projectiles smuggled from Syria through an illegal crossing in the Shiba–Wadi Khaled area of the north, and army intelligence pursues those involved.",
-   "ar": "الجيش اللبناني يضبط 9 مقذوفات صاروخية من نوعَي «فاغوت» و«OG-9» مهرّبة من سوريا عبر معبر غير شرعي في منطقة الشيبيه–وادي خالد شمالاً، ومخابرات الجيش تلاحق المتورطين.",
-   "source": {
-    "name": "IMLebanon",
-    "url": "https://www.imlebanon.org/2026/12/04/shipment-of-missiles/"
    }
   }
  ]
