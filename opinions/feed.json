@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-06T05:21:20Z",
+ "updated": "2026-12-07T05:21:31Z",
  "writers": [
+  {
+   "slug": "abdullah-bin-bijad-al-otaibi",
+   "name": {
+    "en": "Abdullah bin Bijad Al-Otaibi",
+    "ar": "عبدالله بن بجاد العتيبي"
+   },
+   "role": {}
+  },
   {
    "slug": "alon-ben-david",
    "name": {
@@ -13,6 +21,14 @@
    }
   },
   {
+   "slug": "ben-caspit",
+   "name": {
+    "en": "Ben Caspit",
+    "ar": "بن كسبيت"
+   },
+   "role": {}
+  },
+  {
    "slug": "caitlin-doornbos",
    "name": {
     "en": "Caitlin Doornbos",
@@ -21,6 +37,17 @@
    "role": {
     "en": "Editor and founder, The Correspondent",
     "ar": "محرّرة ومؤسِّسة «ذا كورسبوندنت»"
+   }
+  },
+  {
+   "slug": "carmit-valensi",
+   "name": {
+    "en": "Carmit Valensi",
+    "ar": "كرميت فالنسي"
+   },
+   "role": {
+    "en": "Senior researcher and head of the Syria program, INSS",
+    "ar": "باحثة أولى ورئيسة برنامج سوريا في معهد دراسات الأمن القومي"
    }
   },
   {
@@ -35,12 +62,34 @@
    }
   },
   {
+   "slug": "fahad-al-mehairi",
+   "name": {
+    "en": "Fahad Al Mehairi",
+    "ar": "فهد المهيري"
+   },
+   "role": {
+    "en": "Principal Researcher and Director General of Trends Barometer, Trends Group",
+    "ar": "باحث رئيسي ومدير عام «تريندز بارومتر» في مجموعة تريندز"
+   }
+  },
+  {
    "slug": "fuad-matar",
    "name": {
     "en": "Fuad Matar",
     "ar": "فؤاد مطر"
    },
    "role": {}
+  },
+  {
+   "slug": "haaretz-editorial",
+   "name": {
+    "en": "Haaretz Editorial",
+    "ar": "افتتاحية هآرتس"
+   },
+   "role": {
+    "en": "Unsigned editorial",
+    "ar": "افتتاحية غير موقّعة"
+   }
   },
   {
    "slug": "hamidreza-azizi",
@@ -51,6 +100,17 @@
    "role": {
     "en": "Senior Iran analyst, International Crisis Group",
     "ar": "كبير محلّلي الشأن الإيراني في مجموعة الأزمات الدولية"
+   }
+  },
+  {
+   "slug": "ibrahim-hamidi",
+   "name": {
+    "en": "Ibrahim Hamidi",
+    "ar": "إبراهيم حميدي"
+   },
+   "role": {
+    "en": "Editor-in-Chief, Al Majalla",
+    "ar": "رئيس تحرير «المجلة»"
    }
   },
   {
@@ -74,6 +134,33 @@
     "en": "Editor-in-chief, Responsible Statecraft",
     "ar": "رئيسة تحرير «ريسبونسبل ستيتكرافت»"
    }
+  },
+  {
+   "slug": "ksenia-svetlova",
+   "name": {
+    "en": "Ksenia Svetlova",
+    "ar": "كسينيا سفيتلوفا"
+   },
+   "role": {}
+  },
+  {
+   "slug": "luke-nicastro",
+   "name": {
+    "en": "Luke Nicastro",
+    "ar": "لوك نيكاسترو"
+   },
+   "role": {
+    "en": "Senior Editor, The American Conservative",
+    "ar": "محرر أول في «ذي أميركان كونسرفاتيف»"
+   }
+  },
+  {
+   "slug": "nabil-boumonsef",
+   "name": {
+    "en": "Nabil Boumonsef",
+    "ar": "نبيل بومنصف"
+   },
+   "role": {}
   },
   {
    "slug": "nasser-zeidan",
@@ -106,6 +193,14 @@
    }
   },
   {
+   "slug": "raghida-dergham",
+   "name": {
+    "en": "Raghida Dergham",
+    "ar": "راغدة درغام"
+   },
+   "role": {}
+  },
+  {
    "slug": "ron-ben-yishai",
    "name": {
     "en": "Ron Ben-Yishai",
@@ -118,6 +213,81 @@
   }
  ],
  "items": [
+  {
+   "id": "20261207-nabil-boumonsef-february-6-failed-so-far",
+   "slug": "nabil-boumonsef-february-6-failed-so-far",
+   "date": "2026-12-07",
+   "writer": "nabil-boumonsef",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "February 6 has failed... so far!",
+    "ar": "6 شباط فاشلة… حتى اللحظة!"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/annahar-writers/372772/6-%D8%B4%D8%A8%D8%A7%D8%B7-%D9%81%D8%A7%D8%B4%D9%84%D8%A9-%D8%AD%D8%AA%D9%89-%D8%A7%D9%84%D9%84%D8%AD%D8%B8%D8%A9",
+   "summary": {
+    "en": "Nabil Boumonsef argues that Hezbollah is building on a plan for a historic leap that would overturn the National Pact, the state, the Taif Accord and the constitution, imposing a coup-like reality through intimidation and sabotage. The atmosphere, he writes, recalls the strife of 7 May 2008, but the greater danger is that the party is sliding into a suicidal experiment that cannot succeed, even if it drowns Beirut and wide areas of Lebanon.\n\nHe sees a recurring pattern: Hezbollah jumps from a war it provokes with Israel into an internal war that serves its regional role, once Syrian-Iranian and now purely Iranian. Comparing the moment to the uprising of 6 February 1984, he argues that Lebanon and the region have changed so radically that a repeat is impossible.\n\nAfter Israel's killing of its leadership, and especially since the war it started on 2 March in support of Iran, he writes, the party has lost the \"resistance\" label: its military wing is legally banned and its groups act as gangs attacking property, the army and the security forces. Naim Qassem's latest speech, announcing an \"existential confrontation\", in effect abandoned that label in his own words; he praised Amal and the army, yet attacks on the army grew. Boumonsef asks who now leads these gangs.",
+    "ar": "يرى نبيل بومنصف أن حزب الله يبني حسابات جديدة على مخطط لقفزة تاريخية تنقلب على الميثاق الوطني والدولة واتفاق الطائف والدستور، وتفرض واقعاً انقلابياً بالترهيب والتخريب. ويكتب أن الأجواء تستحضر فتنة 7 أيار 2008، لكن الخطر الأكبر أن الحزب ينزلق إلى تجربة انتحارية لا يمكن أن تنجح حتى لو أغرق بيروت ومناطق واسعة من لبنان.\n\nويرصد نمطاً متكرراً: قفز الحزب من حرب يفتعلها مع إسرائيل إلى حرب داخلية تخدم دوره الإقليمي، السوري الإيراني سابقاً والإيراني الصرف اليوم. ويقارن اللحظة بانتفاضة 6 شباط 1984، معتبراً أن لبنان والمنطقة تغيّرا جذرياً بما يجعل تكرارها مستحيلاً.\n\nويكتب أن الحزب، بعد اغتيال إسرائيل قياداته، ولا سيما منذ الحرب التي بدأها في 2 آذار دعماً لإيران، فقد صفة «المقاومة» رسمياً: فجناحه العسكري محظور قانونياً، ومجموعاته تتصرف كعصابات تعتدي على الأملاك العامة والخاصة وتواجه الجيش والقوى الأمنية. ويرى أن خطاب الشيخ نعيم قاسم الأخير، بإعلانه «مواجهة وجودية»، أسقط هذه التسمية بلسانه، وأنه امتدح «أمل» والجيش ثم ازدادت الاعتداءات على الجيش. ويتساءل بومنصف عمّن يقود هذه العصابات اليوم."
+   }
+  },
+  {
+   "id": "20261207-haaretz-editorial-eisenkot-first-task-show-zini-door",
+   "slug": "haaretz-editorial-eisenkot-first-task-show-zini-door",
+   "date": "2026-12-07",
+   "writer": "haaretz-editorial",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "Eisenkot's first task: show Zini the door",
+    "ar": "المهمة الأولى لآيزنكوت: أن يُري زيني باب الخروج"
+   },
+   "outlet": {
+    "en": "Haaretz",
+    "ar": "هآرتس"
+   },
+   "url": "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-07/ty-article-opinion/000001a2-4c42-dee8-a5be-eceede1b0000",
+   "summary": {
+    "en": "Haaretz's editorial says that more than a year after Shin Bet head David Zini took office, the warnings given before his appointment have proved justified. It cites his attempt to challenge the election results through an unprecedented investigation in which he sought to question five MKs from the Arab parties and listen in on them for days, which it says alone justifies his immediate dismissal, and says almost all senior Shin Bet officials gave in to him and his deputy.\n\nIt argues that Jewish terror in the West Bank and beyond has grown since he took office, from arson of Palestinian homes to the burning of mosques, churches and monasteries. It blames first Central Command chief Avi Bluth, who it says worked with Bezalel Smotrich to set up more than 150 outposts called \"farms\", and then Zini, who it says has restricted the Shin Bet's Jewish division, avoided approving action against far-right activists, seen the division's head leave after disputes over Jewish terror, appointed army officers without intelligence experience to key posts, and refused to call the events \"Jewish terror\".\n\nNoting that Gadi Eisenkot announced the previous evening that he had succeeded in forming a government, it concludes that his first task is to show Zini the door.",
+    "ar": "تقول افتتاحية «هآرتس» إنه بعد أكثر من عام على تولّي رئيس الشاباك دافيد زيني منصبه، تبيّن أن التحذيرات التي سبقت تعيينه كانت في محلّها. وتستشهد بمحاولته الطعن في نتائج الانتخابات عبر تحقيق غير مسبوق سعى فيه إلى استجواب خمسة نواب من الأحزاب العربية والتنصّت عليهم أياماً طويلة، وترى أن ذلك وحده يكفي لإقالته فوراً، وتقول إن معظم كبار مسؤولي الجهاز رضخوا له ولنائبه.\n\nوترى أن الإرهاب اليهودي في الضفة الغربية وخارجها ازداد منذ تولّيه المنصب، من إحراق منازل فلسطينيين إلى إحراق مساجد وكنائس وأديرة. وتحمّل المسؤولية أولاً لقائد المنطقة الوسطى آفي بلوط، الذي تقول إنه تعاون مع بتسلئيل سموتريتش في إقامة أكثر من 150 بؤرة سُمّيت «مزارع»، ثم لزيني الذي تقول إنه قيّد عمل الشعبة اليهودية في الشاباك وامتنع عن إقرار إجراءات ضد ناشطي اليمين المتطرف، وغادر رئيس الشعبة منصبه إثر خلافات معه حول الإرهاب اليهودي، وعيّن ضباطاً من الجيش بلا خبرة استخبارية في مناصب أساسية، ورفض تسمية الأحداث «إرهاباً يهودياً».\n\nومع إعلان غادي آيزنكوت مساء أمس أنه نجح في تشكيل حكومة، تخلص إلى أن مهمته الأولى أن يُري زيني باب الخروج."
+   },
+   "orig_title": "המשימה הראשונה של איזנקוט: להראות לזיני את הדלת החוצה",
+   "quote": {
+    "text": "שב\"כ פוליטי, שמתעלם מהטרור היהודי ושרואה בערבים אזרחי ישראל אויב ובהצבעתם מעשה שאינו לגיטימי — אינו יכול להתקיים בישראל אפילו עוד דקה אחת.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261206-raghida-dergham-iraq-oil-break-blockade-burning-lebanon",
+   "slug": "raghida-dergham-iraq-oil-break-blockade-burning-lebanon",
+   "date": "2026-12-06",
+   "writer": "raghida-dergham",
+   "type": "analysis",
+   "theater": "iraq",
+   "lang": "ar",
+   "title": {
+    "en": "Iraq's oil to break the blockade, and burning Lebanon in revenge for strangling Iran",
+    "ar": "نفط العراق لفكّ الحصار وإحراق لبنان انتقاماً من خنق إيران"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/annahar-writers/372598/%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%84%D9%81%D9%83-%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%B1-%D9%88%D8%A5%D8%AD%D8%B1%D8%A7%D9%82-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%85%D8%A7-%D9%85%D9%86-%D8%AE%D9%86%D9%82-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+   "summary": {
+    "en": "Raghida Dergham argues that Iraq and Lebanon carry very different weight in Iran's strategic calculations, even though Tehran aims to undermine normal statehood in both and has tasked the Revolutionary Guard and its proxies with draining state authority in Beirut and Baghdad.\n\nIraq, she writes, is Iran's last line of defence: it hosts seven Quds Force bases alongside the camps of Iraqi factions, and is the main gathering point for Iran's allies, including the Houthis, Hezbollah and officers of the ousted Assad regime. Weakening the Guard is possible in Lebanon, the front line with Israel where conditions do not favour Iran, but harder in Iraq, where Iran is deeply embedded and its allies hold levers of the state.\n\nThe common thread, she argues, is Tehran's strategy of breaking the US naval blockade of its ports and the economic squeeze by activating its proxies: in Iraq the Guard seeks to seize oil, money and sovereign decision to evade the blockade and sanctions, while in Lebanon it wants to use Hezbollah to set the country alight in revenge. With its finances depleted and wary of direct US action, she writes, the Guard sees stirring Lebanon as its best option, and may push Hezbollah toward civil war although most Lebanese Shia reject it.",
+    "ar": "ترى راغدة درغام أنه لا مقارنة بين موقع العراق وموقع لبنان في حسابات إيران الاستراتيجية، رغم عزم طهران على تدمير منطق الدولة الطبيعية في البلدين وتكليفها الحرس الثوري ووكلاءه استنزاف السلطة في بيروت وبغداد.\n\nوتكتب أن العراق هو خط الدفاع الأخير لإيران، إذ يضم سبع قواعد لفيلق القدس إلى جانب معسكرات الفصائل العراقية، ويشكّل التجمع الأهم لحلفائها، ومنهم الحوثيون وحزب الله وضباط نظام الأسد المخلوع. وإضعاف الحرس ممكن في لبنان، خط المواجهة مع إسرائيل حيث الظروف لا تخدم إيران، لكنه أصعب في العراق حيث تتغلغل طهران ويمسك حلفاؤها ببعض مفاصل الدولة.\n\nوترى أن القاسم المشترك هو استراتيجية طهران لفك الحصار البحري الأميركي عن موانئها وخرق الخنق الاقتصادي عبر تفعيل أذرعها: ففي العراق يريد الحرس مصادرة النفط والمال والقرار السيادي للالتفاف على الحصار والعقوبات، وفي لبنان يريد استخدام حزب الله لإحراق البلد انتقاماً. وتكتب أن الحرس، مع نضوب موارده وتجنّبه استفزاز عمل عسكري أميركي مباشر، يرى في تحريك لبنان خياره الأفضل، وقد يدفع الحزب نحو حرب أهلية رغم رفض معظم الشيعة اللبنانيين لها."
+   },
+   "quote": {
+    "text": "القاسم المشترك اليوم هو اعتماد طهران استراتيجية فك الحصار البحري الأميركي عن الموانئ الإيرانية وخرق عملية الخنق الاقتصادي عبر تفعيل الأذرع",
+    "lang": "ar"
+   }
+  },
   {
    "id": "20261206-radwan-al-sayyid-states-confronting-militias",
    "slug": "radwan-al-sayyid-states-confronting-militias",
@@ -142,6 +312,55 @@
    "quote": {
     "text": "التجربة تبين استحالة إعادة بناء الدولة في كلٍ من العراق ولبنان إلاّ بإزالة الميليشيات التي شكّلت جيشاً في مواجهة الجيش الوطني",
     "lang": "ar"
+   }
+  },
+  {
+   "id": "20261206-luke-nicastro-democrats-prepare-cave-iran",
+   "slug": "luke-nicastro-democrats-prepare-cave-iran",
+   "date": "2026-12-06",
+   "writer": "luke-nicastro",
+   "type": "opinion",
+   "theater": "usa",
+   "lang": "en",
+   "title": {
+    "en": "The Democrats prepare to cave on Iran",
+    "ar": "الديمقراطيون يستعدّون للتراجع في ملف إيران"
+   },
+   "outlet": {
+    "en": "The American Conservative",
+    "ar": "ذي أميركان كونسرفاتيف"
+   },
+   "url": "https://www.theamericanconservative.com/the-democrats-prepare-to-cave-on-iran/",
+   "summary": {
+    "en": "Luke Nicastro argues that the pledges made after the midterms by Senate Democratic leader Chuck Schumer and House Democratic leader Hakeem Jeffries to end the Iran war quickly, with Schumer invoking Congress's power of the purse, sound hollow, and that recent events vindicate those who doubted them.\n\nThe 11 December government-funding deadline, he writes, gives Democrats real leverage, since any spending package needs 60 Senate votes, and some antiwar progressives want them to block it unless it actually ends the war. But reporting shows Democrats cool to a shutdown fight: Senator Peter Welch opposes one as ineffective, and Representative Rosa DeLauro says war-funding cuts must wait until after 3 January.\n\nHe examines the amendment by Senators Kaine, Duckworth and Merkley barring funds for operations against Iran, including the naval blockade, noting that its self-defence exception leaves the White House room to keep fighting. The blockade is the crucial provision, he argues: an act of war, a main pressure tool and a reason to keep American troops at risk, so the war cannot end without ending it. With Republicans reportedly ready to accept a softened version in exchange for more Pentagon money, he expects the incoming Democratic Congress to be about as effective at stopping the war as the Republican one was.",
+    "ar": "يرى لوك نيكاسترو أن تعهّدات زعيم الديمقراطيين في مجلس الشيوخ تشاك شومر وزعيمهم في مجلس النواب حكيم جيفريز بعد الانتخابات النصفية بإنهاء حرب إيران سريعاً، مع تلويح شومر بسلطة الكونغرس على الإنفاق، تبدو جوفاء، وأن الأحداث الأخيرة أنصفت من شكّكوا فيها.\n\nويكتب أن موعد تمويل الحكومة في 11 كانون الأول يمنح الديمقراطيين ورقة ضغط حقيقية، إذ تحتاج أي حزمة إنفاق إلى 60 صوتاً في مجلس الشيوخ، ويريد بعض التقدميين المناهضين للحرب أن يعطّلوها ما لم تُنهِ الحرب فعلاً. لكن التقارير تُظهر فتوراً ديمقراطياً تجاه معركة الإغلاق: فالسيناتور بيتر ويلش يعارضها لعدم جدواها، والنائبة روزا ديلورو تقول إن خفض تمويل الحرب ينتظر ما بعد 3 كانون الثاني.\n\nويتناول تعديل الشيوخ كين ودكوورث وميركلي الذي يحظر تمويل العمليات ضد إيران بما فيها الحصار البحري، ملاحظاً أن استثناء الدفاع عن النفس يترك للبيت الأبيض مجالاً لمواصلة القتال. ويرى أن الحصار هو البند الحاسم: عمل حربي وأداة ضغط رئيسية وسبب لإبقاء الجنود الأميركيين في دائرة الخطر، فلا نهاية للحرب من دون إنهائه. ومع استعداد الجمهوريين على ما يُذكر لقبول صيغة مخففة مقابل مزيد من أموال البنتاغون، يتوقع أن يكون الكونغرس الديمقراطي المقبل بفاعلية الكونغرس الجمهوري نفسها في وقف الحرب."
+   }
+  },
+  {
+   "id": "20261206-ksenia-svetlova-hezbollah-sets-beirut-ablaze-future-tehran",
+   "slug": "ksenia-svetlova-hezbollah-sets-beirut-ablaze-future-tehran",
+   "date": "2026-12-06",
+   "writer": "ksenia-svetlova",
+   "type": "analysis",
+   "theater": "lebanon",
+   "lang": "he",
+   "title": {
+    "en": "Hezbollah sets Beirut ablaze, but its future will be decided in Tehran",
+    "ar": "حزب الله يُشعل بيروت، لكن مستقبله سيُحسم في طهران"
+   },
+   "outlet": {
+    "en": "Haaretz",
+    "ar": "هآرتس"
+   },
+   "url": "https://www.haaretz.co.il/news/2026-12-06/ty-article/000001a2-4c54-dbb4-a5bf-fc5e19c50000",
+   "summary": {
+    "en": "Ksenia Svetlova writes that thousands of Hezbollah supporters took to Beirut's streets at the weekend, clashing with security forces and blocking main roads, while Secretary-General Naim Qassem announced a movement to defend Hezbollah's presence and vowed open-ended strikes and protests against what the party calls the \"tutelage\" government. President Joseph Aoun urged restraint but insisted on restoring the state's monopoly on arms. She traces the unrest to the government's referral of the Dahr al-Baydar explosives-truck case to the Judicial Council.\n\nContrasting this with May 2008, she argues the situation has changed: a weakened Hezbollah, with Syria transformed and Israel readier to act, is not rushing to fire first but is trying to control the flames to reach goals ranging from toppling the Salam government to moving the case to another court or changing its judges. The decision, she says, is being weighed in Tehran as well as Dahiyeh, and decision-making may have moved there since Nasrallah's killing.\n\nShe finds the government's options limited: a Beirut military-zone proposal, an April decision it could not enforce, an unclear US pledge, silence from Saudi Arabia and Turkey, and Israeli force Beirut may not want to lean on. She asks whether Aoun's government will hold its line or compromise as Saad Hariri did in 2008.",
+    "ar": "تكتب كسينيا سفيتلوفا أن آلاف مناصري حزب الله نزلوا إلى شوارع بيروت في عطلة نهاية الأسبوع واشتبكوا مع القوى الأمنية وقطعوا طرقاً رئيسية، فيما أعلن الأمين العام نعيم قاسم تأسيس حركة للدفاع عن وجود الحزب وتعهّد بمواجهة ما يسمّيه «حكومة الوصاية» بالإضرابات والتظاهرات ومن دون سقف زمني. ودعا الرئيس جوزاف عون إلى ضبط النفس مؤكداً عزمه على حصر السلاح بيد الدولة. وتردّ الاضطرابات إلى قرار الحكومة إحالة ملف شاحنة متفجرات ضهر البيدر إلى المجلس العدلي.\n\nوتقارن ما يجري بأحداث أيار 2008، معتبرة أن الوضع تغيّر: فالحزب، وقد ضعف وتبدّلت سوريا وازداد استعداد إسرائيل للتحرك، لا يستعجل إطلاق الرصاصة الأولى، بل يحاول التحكم بارتفاع النيران لبلوغ أهداف تتراوح بين إسقاط حكومة سلام ونقل الملف إلى مرجع قضائي آخر أو تغيير القضاة. وترى أن القرار يُدرس في طهران كما في الضاحية، وربما انتقل مركز القرار إليها بعد اغتيال نصر الله.\n\nوتجد خيارات الحكومة محدودة: اقتراح إعلان بيروت منطقة عسكرية، وقرار نيسان الذي لم تستطع تنفيذه، ووعد أميركي غير واضح، وصمت السعودية وتركيا، وقوة إسرائيلية قد لا ترغب بيروت في الاتكاء عليها. وتتساءل هل تتمسك حكومة عون بخطها أم تساوم كما فعل سعد الحريري عام 2008."
+   },
+   "orig_title": "חיזבאללה מבעיר את ביירות, אך עתידו ייקבע בטהראן",
+   "quote": {
+    "text": "ההחלטה הזאת נדונה היום לא רק ברובע דאחיה, בפרברים הדרומיים של ביירות, אלא גם בטהראן.",
+    "lang": "he"
    }
   },
   {
@@ -171,6 +390,32 @@
    }
   },
   {
+   "id": "20261206-ibrahim-hamidi-weaker-iran-four-arab-capitals",
+   "slug": "ibrahim-hamidi-weaker-iran-four-arab-capitals",
+   "date": "2026-12-06",
+   "writer": "ibrahim-hamidi",
+   "type": "analysis",
+   "theater": "mideast",
+   "lang": "en",
+   "title": {
+    "en": "A weaker Iran and the four Arab capitals",
+    "ar": "إيران أضعف والعواصم العربية الأربع"
+   },
+   "outlet": {
+    "en": "Al Majalla",
+    "ar": "المجلة"
+   },
+   "url": "https://en.majalla.com/node/334614/opinion/weaker-iran-and-four-arab-capitals",
+   "summary": {
+    "en": "Ibrahim Hamidi argues that Iran's more aggressive behaviour through its proxies is a sign of weakness, driven by the same motive that first fuelled its regional expansion: protecting the regime. Its influence abroad is shrinking as pressure at home grows. Of the four Arab capitals Tehran once counted, Baghdad, Damascus, Beirut and Sanaa, one has left its orbit, two are shifting, and one is being used as leverage.\n\nUS measures, including the naval blockade and pressure on land routes and neighbouring states, are squeezing Tehran, whose domestic needs now outweigh its ability to fund allies. In Syria, the fall of Assad cost Iran a four-decade ally and its Iraq-Lebanon supply corridor. In Iraq, he writes, Prime Minister Ali al-Zaidi is pursuing anti-corruption efforts, a state monopoly on arms and tighter border control, with the challenge coming from within the Shiite establishment. In Lebanon, Prime Minister Nawaf Salam's decisions have angered Hezbollah, which has answered with street protests, but the balance of power has shifted and cracks are forming in its alliance with Amal. In Yemen, the Houthis matter more to Tehran but face government advances and airstrikes.\n\nIran's challenge, he concludes, has changed from dictating outcomes to defending the leverage it has left.",
+    "ar": "يرى إبراهيم حميدي أن تصاعد سلوك إيران العدواني عبر وكلائها علامة ضعف، يحرّكه الدافع نفسه الذي غذّى توسّعها الإقليمي أصلاً: حماية النظام. فنفوذها في الخارج يتقلّص فيما يتزايد الضغط في الداخل. ومن العواصم العربية الأربع التي تباهت بها طهران، بغداد ودمشق وبيروت وصنعاء، خرجت واحدة من فلكها، واثنتان تتحوّلان، وتُستخدم الرابعة ورقةً للضغط.\n\nويكتب أن الإجراءات الأميركية، ومنها الحصار البحري والضغط على الطرق البرية ودول الجوار، تضيّق الخناق على طهران التي باتت حاجاتها الداخلية تفوق قدرتها على تمويل حلفائها. وفي سوريا خسرت إيران بسقوط الأسد حليف أربعة عقود وممرّ الإمداد بين العراق ولبنان. وفي العراق يمضي رئيس الوزراء علي الزيدي في مكافحة الفساد وحصر السلاح بيد الدولة وضبط الحدود، فيما يأتي التحدي من داخل المؤسسة الشيعية. وفي لبنان أغضبت قرارات رئيس الحكومة نواف سلام حزب الله الذي ردّ بالاحتجاجات في الشارع، لكن ميزان القوى تغيّر وبدأت التصدعات تظهر في تحالفه مع «أمل». وفي اليمن ازدادت أهمية الحوثيين لطهران لكنهم يواجهون تقدّم الحكومة والغارات الجوية.\n\nويخلص إلى أن تحدي إيران تحوّل من فرض النتائج إلى الدفاع عمّا تبقّى لها من أوراق."
+   },
+   "quote": {
+    "text": "Now it is using whatever leverage it has left to prevent that influence from further shrinking.",
+    "lang": "en"
+   }
+  },
+  {
    "id": "20261206-fuad-matar-counsel-avoid-civil-strife-displacement",
    "slug": "fuad-matar-counsel-avoid-civil-strife-displacement",
    "date": "2026-12-06",
@@ -193,6 +438,108 @@
    },
    "quote": {
     "text": "خلاصة القول إنّ الوطن واحد وليس اثنين يتنازعانه طرفٌ رسميٌّ وطيفٌ مستورَد",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261206-fahad-al-mehairi-exiting-mediation-framework-not-peace",
+   "slug": "fahad-al-mehairi-exiting-mediation-framework-not-peace",
+   "date": "2026-12-06",
+   "writer": "fahad-al-mehairi",
+   "type": "opinion",
+   "theater": "uae",
+   "lang": "ar",
+   "title": {
+    "en": "Exiting a mediation framework, not the responsibility for peace",
+    "ar": "الخروج من إطار وساطة لا من مسؤولية السلام"
+   },
+   "outlet": {
+    "en": "Al-Ittihad",
+    "ar": "الاتحاد"
+   },
+   "url": "https://www.aletihad.ae/opinion/4710646/%D8%A7%D9%84%D8%AE%D8%B1%D9%88%D8%AC-%D9%85%D9%86-%D8%A5%D8%B7%D8%A7%D8%B1-%D9%88%D8%B3%D8%A7%D8%B7%D8%A9-%D9%84%D8%A7-%D9%85%D9%86-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85",
+   "summary": {
+    "en": "Fahad Al Mehairi argues that the UAE's decision to leave the Quad group on ending the war in Sudan is not a retreat from its responsibility for peace but a deliberate refusal to stay on a path that has failed to reach its goals. Real diplomacy, he writes, must produce tangible results: ending the war, protecting civilians and enabling a civilian political transition.\n\nHe presents the stance as an extension of a long-standing Emirati doctrine that crises should be solved at their roots rather than merely managed. Regional and international efforts have not ended the conflict, he argues, not for lack of statements, meetings or roadmaps but because of weak political will, conflicting interests and one party's attempt to impose its will without a constitutional or popular mandate, while civilians bear the heaviest cost.\n\nSince joining the Quad, he writes, the UAE has called for an immediate, unconditional ceasefire, guaranteed humanitarian access and a transition to an independent civilian government; its humanitarian support continues, and leaving the group does not close the door on its mediation. Sudan, he concludes, needs an effective international framework that protects civilians and supports a transition free from the control of armed factions.",
+    "ar": "يرى فهد المهيري أن قرار الإمارات الانسحاب من المجموعة الرباعية المعنية بإنهاء الحرب في السودان ليس تراجعاً عن مسؤوليتها تجاه السلام، بل رفض مدروس للبقاء في مسار لم يبلغ أهدافه. ويكتب أن الدبلوماسية الحقيقية يجب أن تُنتج نتائج ملموسة: إنهاء الحرب وحماية المدنيين وتمكين انتقال سياسي مدني.\n\nويقدّم الموقف امتداداً لعقيدة دبلوماسية إماراتية راسخة ترى أن الأزمات تُحلّ من جذورها لا أن تُدار فحسب. ويرى أن الجهود الإقليمية والدولية لم تُنهِ النزاع، لا لنقص في البيانات أو الاجتماعات أو خرائط الطريق، بل لضعف الإرادة السياسية وتضارب المصالح وسعي طرف إلى فرض إرادته من دون تفويض دستوري أو شعبي، فيما يدفع المدنيون الثمن الأكبر.\n\nويكتب أن الإمارات دعت منذ انضمامها إلى الرباعية إلى وقف فوري وغير مشروط لإطلاق النار، وضمان وصول المساعدات، والانتقال إلى حكومة مدنية مستقلة، وأن دعمها الإنساني مستمر، وأن الخروج من المجموعة لا يغلق باب وساطتها. ويخلص إلى أن السودان يحتاج إلى إطار دولي فعّال يحمي المدنيين ويدعم انتقالاً متحرراً من سيطرة الفصائل المسلحة."
+   }
+  },
+  {
+   "id": "20261206-carmit-valensi-israeli-trap-southern-syria",
+   "slug": "carmit-valensi-israeli-trap-southern-syria",
+   "date": "2026-12-06",
+   "writer": "carmit-valensi",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "The Israeli trap in southern Syria",
+    "ar": "الفخ الإسرائيلي في جنوب سوريا"
+   },
+   "outlet": {
+    "en": "ynet",
+    "ar": "واي نت"
+   },
+   "url": "https://www.ynet.co.il/news/article/bk97zgmlml",
+   "summary": {
+    "en": "Carmit Valensi writes that Friday's clash in southern Syria, in which a six-member armed cell said to be planning an attack on Israel was killed, is among the most serious incidents there since Assad fell about two years ago. Israel has pointed to possible Iranian direction, but she says Syrian sources point mainly to jihadist fighters, some from Central Asia, reportedly motivated by solidarity with the Palestinians in Gaza.\n\nShe notes that Damascus opened an investigation, informed the Americans, tightened security and reportedly sought arrangements letting its forces operate near the border. This, she argues, is not a fundamental change in Syria's stance toward Israel, but fits a pattern of avoiding escalation. Even if al-Sharaa wants calm, his control over armed groups is limited, and both jihadist opponents of his line and Iran-linked actors have reasons to drag the two sides into conflict.\n\nThe Israeli dilemma, she writes, is that Israel demands Syria take responsibility for security while its own presence limits Syrian forces near the border and breeds local resentment. Without calling for immediate withdrawal, she proposes negotiated security arrangements, a US-backed communication channel and a gradual, conditional Israeli withdrawal, and asks whether Israel's presence serves stability or has become an end in itself.",
+    "ar": "تكتب كرميت فالنسي أن اشتباك يوم الجمعة في جنوب سوريا، الذي قُتلت فيه خلية مسلّحة من ستة أفراد قيل إنها كانت تخطط لهجوم على إسرائيل، من أخطر الحوادث هناك منذ سقوط الأسد قبل نحو عامين. وفيما ألمحت إسرائيل إلى توجيه إيراني محتمل، تقول إن مصادر سورية تشير أساساً إلى مقاتلين جهاديين، بعضهم من آسيا الوسطى، دفعهم على ما يُذكر التضامن مع الفلسطينيين في غزة.\n\nوتلاحظ أن دمشق فتحت تحقيقاً وأبلغت الأميركيين وشدّدت الإجراءات الأمنية، وسعت بحسب التقارير إلى ترتيبات تسمح لقواتها بالعمل قرب الحدود. وترى أن ذلك لا يعني تحوّلاً جوهرياً في موقف سوريا من إسرائيل، بل ينسجم مع نهج تجنّب التصعيد. فحتى لو أراد الشرع الهدوء، تبقى سيطرته على الجماعات المسلحة محدودة، ولدى خصومه الجهاديين والجهات المرتبطة بإيران دوافع لجرّ الطرفين إلى المواجهة.\n\nوتكتب أن المأزق الإسرائيلي هو أن إسرائيل تطالب سوريا بتحمّل مسؤولية الأمن فيما يحدّ وجودها العسكري من انتشار القوات السورية قرب الحدود ويولّد نقمة محلية. ومن دون الدعوة إلى انسحاب فوري، تقترح ترتيبات أمنية متفاوضاً عليها وقناة اتصال بدعم أميركي وانسحاباً إسرائيلياً تدريجياً ومشروطاً، متسائلة هل يخدم الوجود الإسرائيلي الاستقرار أم صار غاية بحد ذاته."
+   },
+   "orig_title": "המלכוד הישראלי בדרום סוריה",
+   "quote": {
+    "text": "ישראל עלולה למצוא עצמה תורמת להיווצרותו של איום שביקשה למנוע מלכתחילה.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261206-ben-caspit-netanyahu-offered-eisenkot-dream-deal",
+   "slug": "ben-caspit-netanyahu-offered-eisenkot-dream-deal",
+   "date": "2026-12-06",
+   "writer": "ben-caspit",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "Netanyahu offered Eisenkot a dream deal, but he saw through the scheme at once and called an emergency meeting",
+    "ar": "نتنياهو عرض على آيزنكوت صفقة أحلام، لكنه فهم الحيلة فوراً ودعا إلى اجتماع طارئ"
+   },
+   "outlet": {
+    "en": "Maariv",
+    "ar": "معاريف"
+   },
+   "url": "https://www.maariv.co.il/news/opinions/article-1395664",
+   "summary": {
+    "en": "Ben Caspit recounts that when Gadi Eisenkot convened the change-bloc leaders on Monday, all of them except Naftali Bennett saw Benjamin Netanyahu's unity-government offer as fake, and some proposed that Eisenkot declare he had formed a government and finish talks with the Haredi parties from a position of strength.\n\nSoon after, he writes, Netanyahu summoned Eisenkot to an urgent meeting and reportedly proposed staying prime minister for a few weeks while legal arrangements were made, after which Eisenkot would become alternate prime minister and defence minister. Eisenkot saw the scheme and pressed on substance, the draft law and a state commission of inquiry; Netanyahu replied that he was coordinating with Bennett. Briefed in Herzliya, almost all the bloc leaders concluded Netanyahu was stalling and decided to exhaust the Haredi talks and, failing that, announce success at the end of the mandate.\n\nCaspit argues that Bennett, not his partners, is the one who rebelled: his MKs were not frightened of sitting with the Joint List, and his own proposal lacks equal burden-sharing, a central campaign promise, while Eisenkot's plan fulfils the core promise of replacing Netanyahu. If it succeeds, he concludes, Israel would have its first prime minister of Mizrahi, Moroccan-born background.",
+    "ar": "يروي بن كسبيت أن غادي آيزنكوت حين جمع قادة كتلة التغيير يوم الاثنين، رأى جميعهم باستثناء نفتالي بينيت أن عرض بنيامين نتنياهو لحكومة وحدة عرضٌ زائف، واقترح بعضهم أن يعلن آيزنكوت نجاحه في تشكيل الحكومة ثم يستكمل المفاوضات مع الأحزاب الحريدية من موقع قوة.\n\nويكتب أن نتنياهو استدعى آيزنكوت بعد ذلك بقليل إلى اجتماع عاجل، وعرض عليه بحسب الرواية أن يبقى رئيساً للحكومة بضعة أسابيع ريثما تُنجز ترتيبات قانونية، ثم يصبح آيزنكوت رئيس حكومة بديلاً ووزيراً للدفاع. لكن آيزنكوت فهم الحيلة وتمسّك بالجوهر: قانون التجنيد ولجنة تحقيق رسمية، فردّ نتنياهو بأنه ينسّق مع بينيت. وبعد إطلاعهم على ما جرى في هرتسليا، خلص معظم قادة الكتلة إلى أن نتنياهو يماطل، وقرّروا استنفاد المفاوضات مع الحريديم، وإن فشلت إعلان النجاح في نهاية التكليف.\n\nويرى كسبيت أن بينيت، لا شركاءه، هو من تمرّد: فنوّابه لم يكونوا خائفين من الجلوس مع القائمة المشتركة، واقتراحه يخلو من المساواة في العبء، وهو وعد انتخابي أساسي، فيما تحقّق خطة آيزنكوت الوعد الجوهري باستبدال نتنياهو. ويخلص إلى أنها إن نجحت فسيكون لإسرائيل أول رئيس حكومة من أصول شرقية مغربية."
+   },
+   "orig_title": "נתניהו הציע לאיזנקוט עסקת חלומות אבל אז הוא הבין ישר את הקומבינה והזמין ישיבת חירום",
+   "quote": {
+    "text": "בנט הוא זה שמרד.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261206-abdullah-bin-bijad-al-otaibi-militias-that-do-not-die",
+   "slug": "abdullah-bin-bijad-al-otaibi-militias-that-do-not-die",
+   "date": "2026-12-06",
+   "writer": "abdullah-bin-bijad-al-otaibi",
+   "type": "opinion",
+   "theater": "mideast",
+   "lang": "ar",
+   "title": {
+    "en": "The militias that do not die",
+    "ar": "الميليشيات التي لا تموت"
+   },
+   "outlet": {
+    "en": "Al-Ittihad",
+    "ar": "الاتحاد"
+   },
+   "url": "https://www.aletihad.ae/opinion/4710642/%D8%A7%D9%84%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%8A-%D9%84%D8%A7-%D8%AA%D9%85%D9%88%D8%AA",
+   "summary": {
+    "en": "Abdullah bin Bijad Al-Otaibi asks how violent groups, terrorist organisations and armed militias survive for years or decades without the world finding a real solution. His first answer is the shared interests of several great powers, some backing these groups and others their rivals, so that their damage in Arab and Islamic countries comes to seem an unavoidable fate. His second is that once an ideology is built and its movement organised, it cannot vanish overnight; history shows, he argues, that talk of an ideology's end is wishful thinking rather than analysis.\n\nHe names the Muslim Brotherhood, the Sururi current, al-Qaeda, ISIS and the sectarian militias of Iraq, Syria, Lebanon and Yemen, and argues that the powerful axes that see these groups as expressions of their strategy spend billions on them while sacrificing the rights of peoples.\n\nDespite heavy Israeli blows and the Lebanese state's insistence on a monopoly of arms, he writes, Hezbollah, on outside orders, keeps sending out protests and widening clashes, and Hamas likewise stalls on disarmament. Such groups, he concludes, cannot accept their own defeat because their ideologies block rational reasoning, and many states misread and mishandle them.",
+    "ar": "يتساءل عبدالله بن بجاد العتيبي كيف يمكن لجماعة عنفية أو تنظيم إرهابي أو ميليشيا مسلحة أن تستمر سنوات وعقوداً دون أن يجد لها العالم حلاً حقيقياً. وجوابه الأول هو المصالح المشتركة بين عدد من الدول العظمى، يدعم بعضها هذه الجماعات ويدعم بعضها خصومها، فيبدو فسادها في الدول العربية والإسلامية قدراً لا مفرّ منه. وجوابه الثاني أن الأيديولوجيات حين يكتمل بناؤها وتتماسك جماعاتها لا تختفي بين عشية وضحاها، إذ يشهد التاريخ أن أحاديث النهايات وهم رغبوي لا تحليل.\n\nويسمّي جماعة «الإخوان» والسرورية و«القاعدة» و«داعش» والميليشيات الطائفية في العراق وسوريا ولبنان واليمن، ويرى أن المحاور القوية التي تعدّ هذه التكتلات تجلياً لاستراتيجيتها تنفق المليارات عليها وتتنازل عن حقوق الشعوب.\n\nويكتب أن ميليشيا حزب الله، رغم الضربات الإسرائيلية القاسية وإصرار الدولة اللبنانية على احتكار السلاح، تصرّ بأوامر خارجية على إنزال المظاهرات وتوسيع الاشتباكات، وأن «حماس» بدورها تماطل في نزع سلاحها. ويخلص إلى أن هذه الجماعات لا تستطيع الاعتراف بهزيمتها لأن أيديولوجياتها تحجب العقل، وأن دولاً كثيرة تسيء فهمها والتعامل معها."
+   },
+   "quote": {
+    "text": "إن الأيديولوجيات حين يكتمل بناؤها وتتماسك جماعتها أو يشتد تنظيمها أو تستحكم ميليشياتها لا يمكن أن تختفي بين عشيةٍ وضحاها",
     "lang": "ar"
    }
   },
