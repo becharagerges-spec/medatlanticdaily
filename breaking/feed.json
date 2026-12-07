@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:08:33Z",
+ "updated": "2026-12-07T04:07:51Z",
  "items": [
   {
    "id": "20261207-0046-kioxia-buyback-shares-surge",
@@ -50,6 +50,18 @@
    }
   },
   {
+   "id": "20261206-2158-farasan-power-plant-houthi",
+   "time": "2026-12-06T21:58:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says the Houthis attacked the power generation plant on Saudi Arabia's Farasan Island, with no injuries reported.",
+   "ar": "التحالف بقيادة السعودية يعلن أن الحوثيين استهدفوا محطة توليد الكهرباء في جزيرة فرسان السعودية، من دون تسجيل إصابات.",
+   "source": {
+    "name": "Saudi Press Agency",
+    "url": "https://www.spa.gov.sa/en/N2744920"
+   }
+  },
+  {
    "id": "20261206-2102-houthis-15-killed-128-strikes",
    "time": "2026-12-06T21:02:00Z",
    "theater": "saudi",
@@ -71,6 +83,18 @@
    "source": {
     "name": "The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/liberman-i-expect-united-torah-judaism-to-join-coalition-tomorrow/"
+   }
+  },
+  {
+   "id": "20261206-2009-iraq-jurf-handover-deadline",
+   "time": "2026-12-06T20:09:00Z",
+   "theater": "iraq",
+   "status": "confirmed",
+   "en": "Iraq's government spokesman Haider al-Aboudi says all units deployed in Jurf al-Nasr will be replaced by 15 December, and the PMF must leave Al-Awja within a week.",
+   "ar": "المتحدث باسم الحكومة العراقية حيدر العبودي يعلن استبدال كل الوحدات المنتشرة في جرف النصر بحلول 15 كانون الأول، وانسحاب الحشد الشعبي من العوجة خلال أسبوع.",
+   "source": {
+    "name": "Shafaq News",
+    "url": "https://shafaq.com/en/Iraq/Iraq-sets-Dec-15-deadline-for-Jurf-Al-Nasr-troop-handover"
    }
   },
   {
@@ -1637,42 +1661,6 @@
    "source": {
     "name": "The Week",
     "url": "https://www.theweek.in/news/biz-tech/2026/12/04/rbi-raises-repo-rate-to-6-percent-dec.html"
-   }
-  },
-  {
-   "id": "20261204-0320-nasdaq-futures-ai-revenue-miss",
-   "time": "2026-12-04T03:20:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Nasdaq 100 futures fall 1.4% and bitcoin drops 3.4% to $51,857 after a Wall Street Journal report that Sam Altman's AI company is behind its fourth-quarter revenue target.",
-   "ar": "عقود ناسداك 100 الآجلة تتراجع 1.4% والبيتكوين يهبط 3.4% إلى 51,857 دولاراً بعد تقرير لـ«وول ستريت جورنال» عن تأخّر شركة سام ألتمان للذكاء الاصطناعي عن هدف إيرادات الربع الرابع.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates"
-   }
-  },
-  {
-   "id": "20261204-0317-lebanon-bassil-protests",
-   "time": "2026-12-04T03:17:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Free Patriotic Movement leader Gebran Bassil urges Hezbollah to halt street protests at least through the holidays and asks the government to delay naming a judicial investigator, per LBCI.",
-   "ar": "رئيس التيار الوطني الحر جبران باسيل يدعو حزب الله إلى وقف التحركات في الشارع أقلّه خلال فترة الأعياد، ويطلب من الحكومة إرجاء تعيين محقق عدلي، بحسب LBCI.",
-   "source": {
-    "name": "LBCI",
-    "url": "https://www.lbcgroup.tv/news/lebanon-news/970990/bassil-urges-hezbollah-to-suspend-street-protests-calls-on-government/en"
-   }
-  },
-  {
-   "id": "20261204-0314-sverdlov-plant-drone-attack",
-   "time": "2026-12-04T03:14:00Z",
-   "theater": "russia",
-   "status": "reported",
-   "en": "Zelensky says Ukraine struck the Sverdlov explosives plant in Dzerzhinsk, an aerial-bomb arsenal in Nizhny Novgorod region and Temryuk port overnight; the regional governor says 2 industrial sites were damaged.",
-   "ar": "زيلينسكي يقول إن أوكرانيا ضربت ليلاً مصنع سفيردلوف للمتفجرات في دزيرجينسك وترسانة قنابل جوية في منطقة نيجني نوفغورود ومرفأ تيمريوك؛ والحاكم المحلي يفيد بتضرر منشأتين صناعيتين.",
-   "source": {
-    "name": "Reuters via Arab News",
-    "url": "https://www.arabnews.pk/world/zelensky-says-ukraine-hit-russian-explosives-maker-other-military-targets-3008988"
    }
   }
  ]
