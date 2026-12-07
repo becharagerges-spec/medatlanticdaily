@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-07T11:07:32Z",
+ "updated": "2026-12-07T12:08:30Z",
  "items": [
+  {
+   "id": "20261207-1155-tesla-spacex-talks-end",
+   "time": "2026-12-07T11:55:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Tesla ends talks on a combination with SpaceX after the two companies failed to agree on terms including valuation, and dissolves its special committee, a regulatory filing shows.",
+   "ar": "تسلا تُنهي المحادثات بشأن الاندماج مع سبيس إكس بعد تعذّر الاتفاق على الشروط ومنها التقييم، وتحلّ لجنتها الخاصة، بحسب إفصاح تنظيمي.",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-terminates-talks-with-spacex-on-combination"
+   }
+  },
+  {
+   "id": "20261207-1153-salim-salam-reopened",
+   "time": "2026-12-07T11:53:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah supporters block Beirut's Salim Salam road with rubbish containers and the army reopens it, per MTV Lebanon.",
+   "ar": "مناصرو حزب الله يقطعون طريق سليم سلام في بيروت بمستوعبات النفايات والجيش يعيد فتحها، بحسب «إم تي في».",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/en/news/1765841"
+   }
+  },
+  {
+   "id": "20261207-1146-knesset-eisenkot-clock",
+   "time": "2026-12-07T11:46:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Knesset Speaker Matan Kahana formally informs the plenum that Gadi Eisenkot will present a government, starting a seven-day clock; the swearing-in session must be held by 14 December.",
+   "ar": "رئيس الكنيست متان كاهانا يُبلغ الهيئة العامة رسمياً بأن غادي آيزنكوت سيعرض حكومة، ما يُطلق مهلة سبعة أيام؛ وجلسة أداء اليمين يجب أن تُعقد بحلول 14 كانون الأول.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/"
+   }
+  },
+  {
+   "id": "20261207-1143-baabda-security-meeting",
+   "time": "2026-12-07T11:43:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "President Joseph Aoun holds a security meeting at Baabda Palace with the defence minister and the army commander on the latest security developments, per MTV Lebanon.",
+   "ar": "الرئيس جوزاف عون يعقد اجتماعاً أمنياً في قصر بعبدا مع وزير الدفاع وقائد الجيش لبحث آخر التطورات الأمنية، بحسب «إم تي في».",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/en/news/1765836"
+   }
+  },
   {
    "id": "20261207-1050-lebanon-army-commandos-airport-road",
    "time": "2026-12-07T10:50:00Z",
@@ -34,6 +82,18 @@
    "ar": "رئيس مكتب الرئاسة الأوكرانية كيريلو بودانوف يقول إن أكثر من 1000 أسير حرب قد يُبادَلون مع روسيا بحلول نهاية الأسبوع (أسوشيتد برس).",
    "source": {
     "name": "AP via KRMG",
+    "url": "https://krmg.com/2026/12/07/russia-plans-to-increase-hybrid-attacks-against-europe-zelenskyy-says-on-uk-visit/"
+   }
+  },
+  {
+   "id": "20261207-0925-zelensky-hybrid-london",
+   "time": "2026-12-07T09:25:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Zelensky, visiting the UK, says Russia plans more hybrid attacks on financial systems in London and other European centres, before meeting Prime Minister Andy Burnham.",
+   "ar": "زيلينسكي يقول خلال زيارته بريطانيا إن روسيا تخطط لمزيد من الهجمات الهجينة على الأنظمة المالية في لندن ومراكز أوروبية أخرى، قبل لقائه رئيس الوزراء آندي بورنهام.",
+   "source": {
+    "name": "AP",
     "url": "https://krmg.com/2026/12/07/russia-plans-to-increase-hybrid-attacks-against-europe-zelenskyy-says-on-uk-visit/"
    }
   },
@@ -1553,42 +1613,6 @@
    "source": {
     "name": "Al Arabiya via Israel National News",
     "url": "https://www.israelnationalnews.com/news/437863"
-   }
-  },
-  {
-   "id": "20261204-1201-imo-carbon-price-no-deal",
-   "time": "2026-12-04T12:01:00Z",
-   "theater": "world",
-   "status": "confirmed",
-   "en": "UN shipping agency talks in London end without a deal on a carbon price for shipping, pushing any levy to 2029 at the earliest, after opposition from the US and Saudi Arabia.",
-   "ar": "محادثات المنظمة البحرية الدولية في لندن تنتهي من دون اتفاق على تسعير الكربون في الشحن البحري، ما يرجئ أي ضريبة إلى 2029 في أقرب تقدير، بعد معارضة أميركية وسعودية.",
-   "source": {
-    "name": "Reuters",
-    "url": "https://www.yahoo.com/news/articles/un-shipping-agency-talks-end-111142413.html"
-   }
-  },
-  {
-   "id": "20261204-1152-lebanon-berri-pressure",
-   "time": "2026-12-04T11:52:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Four sources tell Reuters that Saudi Arabia and the US have stepped up efforts to split Speaker Nabih Berri's Amal from Hezbollah, with 2 citing a threat of US sanctions.",
-   "ar": "أربعة مصادر تقول لرويترز إن السعودية والولايات المتحدة كثّفتا مساعيهما لفصل حركة أمل بزعامة الرئيس نبيه بري عن حزب الله، ومصدران يتحدثان عن تهديد بعقوبات أميركية.",
-   "source": {
-    "name": "Reuters",
-    "url": "https://www.yahoo.com/news/world/articles/top-ally-distances-himself-lebanons-115205685.html"
-   }
-  },
-  {
-   "id": "20261204-1125-lebanon-safa-cut-hand",
-   "time": "2026-12-04T11:25:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "As Hezbollah's 'Friday of Anger' sit-ins begin after noon prayers, senior official Wafiq Safa says 'the hand that reaches out' to its members 'we will cut off', per Euronews Arabic.",
-   "ar": "مع انطلاق اعتصامات «جمعة الغضب» بعد صلاة الظهر، المسؤول في حزب الله وفيق صفا يقول إن «اليد التي ستمتد» على عناصر الحزب «سنقطعها»، بحسب «يورونيوز عربية».",
-   "source": {
-    "name": "Euronews Arabic",
-    "url": "https://arabic.euronews.com/2026/12/04/lebanon-friday-of-anger-protests-hezbollah-official-warning"
    }
   }
  ]
