@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-07T04:07:51Z",
+ "updated": "2026-12-07T05:08:03Z",
  "items": [
+  {
+   "id": "20261207-0440-araghchi-hormuz-two-day-plan",
+   "time": "2026-12-07T04:40:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Foreign Minister Abbas Araghchi tells Al Araby TV that Iran will 'quickly' reopen the Strait of Hormuz if the US implements its 7 demands, under a plan cut from 7 days to 2.",
+   "ar": "وزير الخارجية الإيراني عباس عراقجي يقول لقناة «العربي» إن إيران ستعيد فتح مضيق هرمز «بسرعة» إذا نفّذت واشنطن مطالبها السبعة، وفق خطة قُلّصت من 7 أيام إلى يومين.",
+   "source": {
+    "name": "Al Araby TV via ANI",
+    "url": "https://www.tribuneindia.com/news/world/iran-fm-araghchi-says-tehran-ready-to-reopen-strait-of-hormuz-if-us-implements-demands"
+   }
+  },
+  {
+   "id": "20261207-0223-taiwan-stocks-fall-4pct",
+   "time": "2026-12-07T02:23:00Z",
+   "theater": "markets",
+   "status": "reported",
+   "en": "Taiwan stocks fall more than 4% and South Korea's Kospi about 2% on Monday as an AI-led selloff and a surprise drop in US jobs spill into Asia, per investingLive.",
+   "ar": "أسهم تايوان تهبط أكثر من 4% ومؤشر كوسبي الكوري نحو 2% يوم الاثنين، مع امتداد موجة بيع أسهم الذكاء الاصطناعي وتراجع مفاجئ في الوظائف الأميركية إلى آسيا، بحسب «إنفستينغ لايف».",
+   "source": {
+    "name": "investingLive",
+    "url": "https://investinglive.com/stock-market-update/asian-stocks-slide-as-friday-s-ai-rout-and-surprise-us-jobs-drop-spill-over-taiwan-down-4/"
+   }
+  },
   {
    "id": "20261207-0046-kioxia-buyback-shares-surge",
    "time": "2026-12-07T00:46:00Z",
@@ -292,11 +316,11 @@
    "time": "2026-12-06T11:05:00Z",
    "theater": "iran",
    "status": "reported",
-   "en": "Iran's armed forces say a tanker that switched off its tracking systems and ignored warnings struck a naval mine and caught fire in the eastern Strait of Hormuz (ISNA, IRNA).",
-   "ar": "القوات المسلحة الإيرانية تقول إن ناقلة نفط أطفأت أنظمة التتبّع وتجاهلت التحذيرات اصطدمت بلغم بحري واشتعلت فيها النيران شرق مضيق هرمز (إسنا، إرنا).",
+   "en": "Iran's army and Revolutionary Guards, in separate statements, say two tankers struck mines and caught fire in the Strait of Hormuz and the Sea of Oman; they name no vessels and report no casualties.",
+   "ar": "الجيش الإيراني والحرس الثوري يقولان، في بيانين منفصلين، إن ناقلتين اصطدمتا بألغام واشتعلت فيهما النيران في مضيق هرمز وبحر عُمان، من دون تسمية السفينتين أو الإبلاغ عن إصابات.",
    "source": {
-    "name": "ANI",
-    "url": "https://www.tribuneindia.com/news/iran/tanker-struck-naval-mine-after-ignoring-warnings-catches-fire-in-strait-of-hormuz-irgc"
+    "name": "AFP via GMA News",
+    "url": "https://www.gmanetwork.com/news/topstories/world/1011856/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz/story/"
    }
   },
   {
@@ -1649,18 +1673,6 @@
    "source": {
     "name": "Meduza",
     "url": "https://meduza.io/en/news/2026/12/04/witkoff-and-kushner-hold-talks-with-the-national-security-advisers-of-britain-germany-and-france-on-ending-the-war-in-ukraine"
-   }
-  },
-  {
-   "id": "20261204-0449-rbi-hikes-50bp-to-6pct",
-   "time": "2026-12-04T04:49:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "The Reserve Bank of India raises its repo rate by 50 basis points to 6%, double the expected 25-point hike, and lifts its growth forecast to 7.5%.",
-   "ar": "بنك الاحتياطي الهندي يرفع سعر إعادة الشراء 50 نقطة أساس إلى 6%، أي ضعف الزيادة المتوقعة البالغة 25 نقطة، ويرفع توقعاته للنمو إلى 7.5%.",
-   "source": {
-    "name": "The Week",
-    "url": "https://www.theweek.in/news/biz-tech/2026/12/04/rbi-raises-repo-rate-to-6-percent-dec.html"
    }
   }
  ]
