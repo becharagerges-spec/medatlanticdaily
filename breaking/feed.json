@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-07T05:08:03Z",
+ "updated": "2026-12-07T06:08:30Z",
  "items": [
+  {
+   "id": "20261207-0500-hazmieh-bekaa-roads-blocked",
+   "time": "2026-12-07T05:00:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Hezbollah supporters burn tyres on Beirut's Hazmieh bridge and block the Machghara–Aytanit road and the Rayak–Baalbek highway on Monday morning, the seventh straight day of protests.",
+   "ar": "مناصرو حزب الله يحرقون الإطارات على جسر الحازمية ويقطعون طريق مشغرة–عيتنيت وأوتوستراد رياق–بعلبك صباح الإثنين، في اليوم السابع على التوالي للاحتجاجات.",
+   "source": {
+    "name": "Daily Beirut",
+    "url": "https://dailybeirut.com/en/lebanon-news/day-seven-hezbollah-supporters-block-roads/"
+   }
+  },
   {
    "id": "20261207-0440-araghchi-hormuz-two-day-plan",
    "time": "2026-12-07T04:40:00Z",
@@ -23,6 +35,18 @@
    "source": {
     "name": "investingLive",
     "url": "https://investinglive.com/stock-market-update/asian-stocks-slide-as-friday-s-ai-rout-and-surprise-us-jobs-drop-spill-over-taiwan-down-4/"
+   }
+  },
+  {
+   "id": "20261207-0054-centcom-disables-focas-tanker",
+   "time": "2026-12-07T00:54:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "CENTCOM says a US aircraft disabled the Angola-flagged tanker Focas in the Gulf of Oman for defying the blockade on Iran; 166 ships have been redirected and 7 disabled since July.",
+   "ar": "القيادة المركزية الأميركية تعلن أن طائرة أميركية عطّلت ناقلة النفط «فوكاس» التي ترفع علم أنغولا في خليج عُمان لخرقها الحصار على إيران؛ وقد حُوّلت 166 سفينة وعُطّلت 7 منذ تموز.",
+   "source": {
+    "name": "UPI",
+    "url": "https://www.upi.com/Top_News/US/2026/12/06/iran-gulf-of-oman-angola/8661796604156"
    }
   },
   {
@@ -1625,54 +1649,6 @@
    "source": {
     "name": "Kaohoon International",
     "url": "https://www.kaohooninternational.com/markets/596094"
-   }
-  },
-  {
-   "id": "20261204-0607-trump-israel-iran-strikes-sense",
-   "time": "2026-12-04T06:07:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump tells NewsNation that renewed Israeli strikes on Iran once Israel forms a new government 'would certainly make sense', calling Netanyahu and Eisenkot 'both good men'.",
-   "ar": "ترامب يقول لشبكة «نيوز نيشن» إن استئناف الضربات الإسرائيلية على إيران بعد تشكيل حكومة إسرائيلية جديدة «سيكون منطقياً بالتأكيد»، واصفاً نتنياهو وآيزنكوت بأنهما «رجلان جيدان».",
-   "source": {
-    "name": "NewsNation",
-    "url": "https://www.newsnationnow.com/politics/trump-israel-strikes-iran-make-sense/"
-   }
-  },
-  {
-   "id": "20261204-0604-ukraine-71-drones-overnight",
-   "time": "2026-12-04T06:04:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukraine's air force says Russia launched 71 attack drones overnight, 51 of them jet-powered Shaheds; 44 were downed, with hits recorded at 12 locations.",
-   "ar": "سلاح الجو الأوكراني يعلن أن روسيا أطلقت ليلاً 71 مسيّرة هجومية، بينها 51 من طراز «شاهد» النفاثة؛ أُسقطت 44 منها وسُجّلت إصابات في 12 موقعاً.",
-   "source": {
-    "name": "Ukrainian Air Force via UA.NEWS",
-    "url": "https://ua.news/en/war-vs-rf/rosiia-atakuvala-ukrayinu-71-bezpilotnikom-ppo-zneshkodila-bilshist"
-   }
-  },
-  {
-   "id": "20261204-0553-kropyvnytskyi-strike",
-   "time": "2026-12-04T05:53:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "A Russian morning strike on Kropyvnytskyi damages several civilian facilities and businesses, with no casualties reported, says Kirovohrad regional head Andrii Raikovych.",
-   "ar": "ضربة روسية صباحية على كروبيفنيتسكي تُلحق أضراراً بعدة منشآت مدنية ومؤسسات تجارية من دون إصابات، بحسب رئيس إدارة كيروفوهراد الإقليمية أندريه رايكوفيتش.",
-   "source": {
-    "name": "LB.ua",
-    "url": "https://en.lb.ua/news/2026/12/04/52734_russia_strikes_kropyvnytskyi.html"
-   }
-  },
-  {
-   "id": "20261204-0517-usa-witkoff-europe-nsa",
-   "time": "2026-12-04T05:17:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "US envoys Steve Witkoff and Jared Kushner meet the national security advisers of Britain, Germany and France in Washington on ending the Ukraine war, calling the talks productive.",
-   "ar": "المبعوثان الأميركيان ستيف ويتكوف وجاريد كوشنر يلتقيان مستشاري الأمن القومي في بريطانيا وألمانيا وفرنسا في واشنطن بشأن إنهاء حرب أوكرانيا، ويصفان المحادثات بالمثمرة.",
-   "source": {
-    "name": "Meduza",
-    "url": "https://meduza.io/en/news/2026/12/04/witkoff-and-kushner-hold-talks-with-the-national-security-advisers-of-britain-germany-and-france-on-ending-the-war-in-ukraine"
    }
   }
  ]
