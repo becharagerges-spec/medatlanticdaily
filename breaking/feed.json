@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:09:16Z",
+ "updated": "2026-12-07T14:08:40Z",
  "items": [
   {
    "id": "20261207-1218-judicial-council-dahr-baidar-judge",
@@ -86,6 +86,18 @@
    }
   },
   {
+   "id": "20261207-1140-eisenkot-mossad-shinbet",
+   "time": "2026-12-07T11:40:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Gadi Eisenkot plans to replace Mossad chief Roman Gofman and Shin Bet chief David Zini, calling them 'not suited for their roles', per the Jerusalem Post; his spokesperson denies working on it.",
+   "ar": "غادي آيزنكوت يعتزم استبدال رئيس الموساد رومان غوفمان ورئيس الشاباك دافيد زيني معتبراً أنهما «غير مناسبَين لمنصبيهما»، بحسب «جيروزاليم بوست»؛ والمتحدث باسمه ينفي العمل على ذلك.",
+   "source": {
+    "name": "The Jerusalem Post",
+    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917387"
+   }
+  },
+  {
    "id": "20261207-1050-lebanon-army-commandos-airport-road",
    "time": "2026-12-07T10:50:00Z",
    "theater": "lebanon",
@@ -143,6 +155,18 @@
    "source": {
     "name": "AP",
     "url": "https://krmg.com/2026/12/07/russia-plans-to-increase-hybrid-attacks-against-europe-zelenskyy-says-on-uk-visit/"
+   }
+  },
+  {
+   "id": "20261207-0856-houthis-saudi-strikes-8-killed",
+   "time": "2026-12-07T08:56:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Houthi media say Saudi-led air strikes killed 8 people on Monday: 2 at a Sanaa market, 3 at a Taiz water plant and 3 from one family in Dhaleh.",
+   "ar": "إعلام الحوثيين يقول إن غارات التحالف بقيادة السعودية قتلت 8 أشخاص الإثنين: 2 في سوق بصنعاء، و3 في محطة مياه بتعز، و3 من عائلة واحدة في الضالع.",
+   "source": {
+    "name": "AFP via Naharnet",
+    "url": "https://naharnet.com/stories/en/324247-yemen-s-houthis-say-saudi-strikes-kill-8-after-riyadh-skyscraper-hit"
    }
   },
   {
@@ -1613,54 +1637,6 @@
    "source": {
     "name": "Anadolu Agency",
     "url": "https://www.aa.com.tr/en/middle-east/israel-s-eisenkot-says-he-ll-propose-emergency-government-if-broad-coalition-bid-fails/4148081"
-   }
-  },
-  {
-   "id": "20261204-1400-abramovich-putin-channel",
-   "time": "2026-12-04T14:00:00Z",
-   "theater": "europe",
-   "status": "reported",
-   "en": "Norway, Finland and other European countries have used Roman Abramovich as an intermediary to open communications with Vladimir Putin, Bloomberg reports, citing sources.",
-   "ar": "النروج وفنلندا ودول أوروبية أخرى استعانت برومان أبراموفيتش وسيطاً لفتح قنوات تواصل مع فلاديمير بوتين، بحسب «بلومبرغ» نقلاً عن مصادر.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/europeans-are-using-roman-abramovich-to-reach-out-to-putin"
-   }
-  },
-  {
-   "id": "20261204-1350-aoun-call-protesters-safety",
-   "time": "2026-12-04T13:50:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "President Joseph Aoun, in calls with Defence Minister Michel Menassa, Interior Minister Ahmad Hajjar and army chief Rudolf Haykal, stresses protecting protesters and preventing attacks on people and public property, per MTV.",
-   "ar": "الرئيس جوزاف عون يشدّد، في اتصالات مع وزير الدفاع ميشال منسى ووزير الداخلية أحمد الحجار وقائد الجيش رودولف هيكل، على ضمان سلامة المتظاهرين ومنع التعدّيات على الأشخاص والأملاك العامة، بحسب «إم تي في».",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1764963"
-   }
-  },
-  {
-   "id": "20261204-1336-us-payrolls-minus-6000",
-   "time": "2026-12-04T13:36:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US economy unexpectedly loses 6,000 jobs in November, defying forecasts of a gain, while the unemployment rate dips to 4%.",
-   "ar": "الاقتصاد الأميركي يخسر 6,000 وظيفة بشكل غير متوقع في تشرين الثاني، خلافاً لتوقعات بزيادتها، فيما يتراجع معدل البطالة إلى 4%.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/live-blog/2026-12-04/us-employment-report-for-november-live-updates"
-   }
-  },
-  {
-   "id": "20261204-1333-trump-huang-nothing-criminal",
-   "time": "2026-12-04T13:33:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump tells reporters at the White House he saw 'nothing criminal' in Nvidia CEO Jensen Huang's Senate testimony and hopes he stays, saying Congress should let him return to work.",
-   "ar": "ترامب يقول للصحافيين في البيت الأبيض إنه لم يرَ «شيئاً جرمياً» في شهادة رئيس إنفيديا جنسن هوانغ أمام مجلس الشيوخ ويأمل بقاءه، داعياً الكونغرس إلى إعادته إلى عمله.",
-   "source": {
-    "name": "Forbes",
-    "url": "https://www.forbes.com/sites/conormurray/2026/12/04/trump-saw-nothing-criminal-at-jensen-huang-hearing-says-he-should-certainly-stay-ceo/"
    }
   }
  ]
