@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-07T18:08:28Z",
+ "updated": "2026-12-07T19:06:58Z",
  "items": [
+  {
+   "id": "20261207-1904-abbas-board-of-peace-gaza",
+   "time": "2026-12-07T19:04:00Z",
+   "theater": "mideast",
+   "status": "reported",
+   "en": "Palestinian President Mahmoud Abbas tells Al Arabiya that the Board of Peace has 'not lifted a finger' for Gaza and has failed to fulfil its role.",
+   "ar": "الرئيس الفلسطيني محمود عباس يقول لقناة «العربية» إن «مجلس السلام» لم «يحرّك ساكناً» من أجل غزة وأخفق في أداء دوره.",
+   "source": {
+    "name": "Al Arabiya via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/pas-abbas-says-board-of-peace-has-not-lifted-a-finger-regarding-gaza/"
+   }
+  },
+  {
+   "id": "20261207-1845-trump-refused-netanyahu-call",
+   "time": "2026-12-07T18:45:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "Trump refused a phone call from Netanyahu last week and has no plans to resume fighting with Iran soon, Israel's Channel 12 reports, citing White House officials.",
+   "ar": "ترامب رفض الأسبوع الماضي اتصالاً هاتفياً من نتنياهو ولا يخطط لاستئناف القتال مع إيران قريباً، بحسب القناة 12 الإسرائيلية نقلاً عن مسؤولين في البيت الأبيض.",
+   "source": {
+    "name": "Channel 12 via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/report-trump-refused-to-accept-phone-call-from-netanyahu-last-week/"
+   }
+  },
+  {
+   "id": "20261207-1822-eisenkot-peretz-netanyahu-vote",
+   "time": "2026-12-07T18:22:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Gadi Eisenkot meets Yashar MK Elyasaf Peretz, who reportedly intends to vote against his minority government, as Netanyahu urges lawmakers to oppose it; the vote is not expected before Thursday.",
+   "ar": "غادي آيزنكوت يلتقي النائب في «ياشار» إلياساف بيرتس الذي يُقال إنه ينوي التصويت ضد حكومة الأقلية، فيما يحثّ نتنياهو النواب على معارضتها؛ ولا يُتوقع التصويت قبل الخميس.",
+   "source": {
+    "name": "Channel 12 via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-meets-mk-weighing-vote-against-government-as-netanyahu-urges-lawmakers-opposition/"
+   }
+  },
+  {
+   "id": "20261207-1812-irgc-three-tankers-mines",
+   "time": "2026-12-07T18:12:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards navy says three more tankers hit naval mines and caught fire in the Strait of Hormuz after using 'unauthorized channels'; Reuters could not verify the claim.",
+   "ar": "بحرية الحرس الثوري الإيراني تقول إن ثلاث ناقلات أخرى اصطدمت بألغام بحرية واشتعلت فيها النيران في مضيق هرمز بعد سلوكها «ممرات غير مرخّصة»، ولم تتمكن رويترز من التحقق من ذلك.",
+   "source": {
+    "name": "Reuters via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz/"
+   }
+  },
   {
    "id": "20261207-1719-gur-rebbe-utj-talks",
    "time": "2026-12-07T17:19:00Z",
@@ -1637,41 +1685,6 @@
    "source": {
     "name": "IMLebanon",
     "url": "https://www.imlebanon.org/2026/12/04/shipment-of-missiles/"
-   }
-  },
-  {
-   "id": "20261204-1840-eisenkot-security-chiefs-iran",
-   "time": "2026-12-04T18:40:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Gadi Eisenkot met Mossad chief Roman Gofman, army chief Eyal Zamir, intelligence chief Shlomi Binder and Defence Minister Israel Katz for a briefing apparently on Iran, Channel 12 reports.",
-   "ar": "غادي آيزنكوت التقى رئيس الموساد رومان غوفمان ورئيس الأركان إيال زامير ورئيس الاستخبارات العسكرية شلومي بيندر ووزير الدفاع يسرائيل كاتس في إحاطة تتمحور على ما يبدو حول إيران، بحسب «القناة 12».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/report-eisenkot-meets-top-security-chiefs-for-briefing-apparently-focused-on-iran"
-   }
-  },
-  {
-   "id": "20261204-1839-bolton-sentenced-6-months",
-   "time": "2026-12-04T18:39:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "A US federal judge sentences former national security adviser John Bolton to 6 months in prison for sending classified information to his wife and daughter; prosecutors had sought 5 years.",
-   "ar": "قاضٍ فدرالي أميركي يحكم على مستشار الأمن القومي السابق جون بولتون بالسجن 6 أشهر لإرساله معلومات سرية إلى زوجته وابنته، فيما طلب الادعاء السجن 5 سنوات.",
-   "source": {
-    "name": "AP"
-   }
-  },
-  {
-   "id": "20261204-1810-irgc-starlink-photo",
-   "time": "2026-12-04T18:10:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "France 24 says a photo posted by accounts close to Iran's Revolutionary Guards shows the IRGC using Starlink satellite terminals within its military ranks.",
-   "ar": "«فرانس 24» تقول إن صورة نشرتها حسابات مقرّبة من الحرس الثوري الإيراني تُظهر استخدام الحرس محطات «ستارلينك» للاتصال بالأقمار الاصطناعية داخل صفوفه العسكرية.",
-   "source": {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/middle-east/20261204-iran-revolutionary-guards-irgc-starlink-military-use"
    }
   }
  ]
