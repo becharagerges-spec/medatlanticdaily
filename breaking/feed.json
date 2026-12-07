@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-07T06:08:30Z",
+ "updated": "2026-12-07T07:08:23Z",
  "items": [
+  {
+   "id": "20261207-0600-ukraine-88-of-114-drones-kryvyi-rih",
+   "time": "2026-12-07T06:00:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukraine's Air Force says Russia launched 114 drones overnight and 88 were downed or suppressed; a drone strike on a Kryvyi Rih apartment block killed 1 and injured 6.",
+   "ar": "سلاح الجو الأوكراني يعلن أن روسيا أطلقت 114 مسيّرة ليلاً أُسقطت أو عُطّلت 88 منها، فيما قتلت مسيّرة شخصاً وجرحت 6 في مبنى سكني بكريفي ريه.",
+   "source": {
+    "name": "Kyiv Post",
+    "url": "https://www.kyivpost.com/post/92222"
+   }
+  },
+  {
+   "id": "20261207-0501-schumer-israel-reset",
+   "time": "2026-12-07T05:01:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Incoming Senate Majority Leader Chuck Schumer says Israel's new government is 'a real opportunity' for the US and Democrats to readjust ties, adding that Netanyahu 'hurt Israel'.",
+   "ar": "زعيم الغالبية المقبل في مجلس الشيوخ تشاك شومر يقول إن الحكومة الإسرائيلية الجديدة «فرصة حقيقية» لأميركا والديمقراطيين لإعادة ضبط العلاقة، مضيفاً أن نتنياهو «أضرّ بإسرائيل».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/schumer-new-israeli-government-presents-opportunity-for-us-to-readjust-ties-with-israel/"
+   }
+  },
   {
    "id": "20261207-0500-hazmieh-bekaa-roads-blocked",
    "time": "2026-12-07T05:00:00Z",
@@ -1637,18 +1661,6 @@
    "source": {
     "name": "Dawn",
     "url": "https://www.dawn.com/news/2048980/pm-shehbaz-holds-bilateral-meeting-with-iranian-president-on-sidelines-of-eco-meeting-in-tehran"
-   }
-  },
-  {
-   "id": "20261204-0628-kospi-nikkei-ai-reversal",
-   "time": "2026-12-04T06:28:00Z",
-   "theater": "markets",
-   "status": "reported",
-   "en": "South Korea's Kospi erases an early gain of almost 3% and falls nearly 5%, while Japan's Nikkei drops about 3% and SoftBank about 8%, on a report of stalling AI revenue (per Kaohoon International).",
-   "ar": "مؤشر «كوسبي» الكوري الجنوبي يمحو مكسباً مبكراً بنحو 3% ويهبط قرابة 5%، فيما يتراجع «نيكاي» الياباني نحو 3% وسهم «سوفت بنك» نحو 8%، إثر تقرير عن تعثّر إيرادات الذكاء الاصطناعي (بحسب «كاهون إنترناشونال»).",
-   "source": {
-    "name": "Kaohoon International",
-    "url": "https://www.kaohooninternational.com/markets/596094"
    }
   }
  ]
