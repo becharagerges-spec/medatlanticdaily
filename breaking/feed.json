@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-06T22:07:59Z",
+ "updated": "2026-12-07T00:08:04Z",
  "items": [
+  {
+   "id": "20261206-2330-doj-probe-alice-huang",
+   "time": "2026-12-06T23:30:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "The FBI is investigating Alice Huang, a Chinese national linked to Nvidia CEO Jensen Huang, over possibly acting as an undisclosed foreign agent, CBS News reports, citing sources; she has not been charged.",
+   "ar": "مكتب التحقيقات الفدرالي يحقق مع أليس هوانغ، المواطنة الصينية المرتبطة برئيس «إنفيديا» جنسن هوانغ، بشبهة العمل عميلةً أجنبية غير مصرَّح عنها، بحسب «سي بي إس نيوز» نقلاً عن مصادر، ولم تُوجَّه إليها تهمة.",
+   "source": {
+    "name": "CBS News",
+    "url": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/"
+   }
+  },
+  {
+   "id": "20261206-2205-lebanon-protests-tear-gas-86-injured",
+   "time": "2026-12-06T22:05:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Security forces fire tear gas at Hezbollah supporters in Choueifat as protests reach Tyre, Baalbek and Hermel on a sixth day; PM Salam says 86 soldiers and over 25 police were injured, per NNA.",
+   "ar": "القوى الأمنية تطلق الغاز المسيّل للدموع على مناصري حزب الله في الشويفات مع امتداد الاحتجاجات إلى صور وبعلبك والهرمل في يومها السادس، ورئيس الحكومة سلام يقول إن 86 عسكرياً وأكثر من 25 عنصراً أمنياً أُصيبوا، بحسب الوكالة الوطنية.",
+   "source": {
+    "name": "Xinhua",
+    "url": "https://english.news.cn/20261207/c71b3d8912d5444faec01ba813190519/c.html"
+   }
+  },
+  {
+   "id": "20261206-2102-houthis-15-killed-128-strikes",
+   "time": "2026-12-06T21:02:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "The Houthis say Saudi-led strikes killed 15 people, including 6 children and 3 women, and wounded 55 in 48 hours, and claim 128 air and missile strikes on Sanaa and six provinces in a day.",
+   "ar": "الحوثيون يقولون إن الضربات بقيادة السعودية قتلت 15 شخصاً بينهم 6 أطفال و3 نساء وأصابت 55 خلال 48 ساعة، ويزعمون تنفيذ 128 غارة وضربة صاروخية على صنعاء وست محافظات في يوم واحد.",
+   "source": {
+    "name": "Xinhua",
+    "url": "https://english.news.cn/20261207/54bb38125dcd41fd8dd5282bcc4b46e2/c.html"
+   }
+  },
   {
    "id": "20261206-2037-liberman-expects-utj-join",
    "time": "2026-12-06T20:37:00Z",
