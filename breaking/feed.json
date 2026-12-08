@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-08T17:07:48Z",
+ "updated": "2026-12-08T18:08:33Z",
  "items": [
+  {
+   "id": "20261208-1718-netanyahu-knesset-protest",
+   "time": "2026-12-08T17:18:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Netanyahu calls on supporters to protest outside the Knesset on Wednesday evening against what he calls Eisenkot's 'government of destruction', says he will attend, per Times of Israel.",
+   "ar": "نتنياهو يدعو أنصاره إلى التظاهر أمام الكنيست مساء الأربعاء ضد ما يسمّيه «حكومة الخراب» برئاسة آيزنكوت، ويقول إنه سيشارك، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-urges-supporters-to-protest-against-government-of-destruction-outside-knesset-tomorrow-night/"
+   }
+  },
   {
    "id": "20261208-1610-megaspeed-indictment",
    "time": "2026-12-08T16:10:00Z",
@@ -76,12 +88,12 @@
    "id": "20261208-1328-aoun-problem-is-weapons",
    "time": "2026-12-08T13:28:00Z",
    "theater": "lebanon",
-   "status": "reported",
-   "en": "President Aoun tells MPs Michel Moawad and Ashraf Rifi he has no problem with Hezbollah as a political party, only with its weapons, and that the explosives-case referral will not be reversed, per MTV.",
-   "ar": "الرئيس عون يقول للنائبين ميشال معوّض وأشرف ريفي إن لا مشكلة مع «حزب الله» كحزب سياسي بل مع سلاحه، وإن قرار إحالة قضية المتفجّرات لن يُتراجع عنه، بحسب MTV.",
+   "status": "confirmed",
+   "en": "President Aoun says there is 'no going back' on referring the Hezbollah explosives case to the Judicial Council, and that the state's problem is Hezbollah's weapons, not the party itself.",
+   "ar": "الرئيس عون يقول إن «لا عودة إلى الوراء» عن إحالة قضية متفجرات «حزب الله» إلى المجلس العدلي، وإن مشكلة الدولة مع سلاح الحزب لا مع الحزب نفسه.",
    "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1766302"
+    "name": "AFP via Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324302-aoun-says-no-going-back-on-referring-hezbollah-explosives-case-to-judicial-council"
    }
   },
   {
@@ -120,6 +132,18 @@
    }
   },
   {
+   "id": "20261208-1159-protesters-military-judge",
+   "time": "2026-12-08T11:59:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Lebanon refers 32 detained protesters to a military investigating judge on charges of wounding army and security personnel with hand grenades and incendiary devices during the Hezbollah protests.",
+   "ar": "لبنان يحيل 32 موقوفاً من المحتجّين إلى قاضي التحقيق العسكري بتهمة إصابة عناصر من الجيش والقوى الأمنية بقنابل يدوية وعبوات حارقة خلال احتجاجات «حزب الله».",
+   "source": {
+    "name": "AFP via Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324291-32-detained-protesters-referred-to-military-judge-over-attacks-on-security-forces"
+   }
+  },
+  {
    "id": "20261208-1138-iran-holiday-fuel-flu",
    "time": "2026-12-08T11:38:00Z",
    "theater": "iran",
@@ -153,6 +177,18 @@
    "source": {
     "name": "Naharnet",
     "url": "https://www.naharnet.com/stories/en/324287-aoun-signs-decree-referring-dahr-al-baidar-case-to-judicial-council"
+   }
+  },
+  {
+   "id": "20261208-1040-araghchi-no-fatwa",
+   "time": "2026-12-08T10:40:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iranian Foreign Minister Abbas Araghchi says Khamenei's fatwa banning nuclear weapons is no longer in effect after his killing, and that Hormuz would reopen at once if the US takes initial steps.",
+   "ar": "وزير الخارجية الإيراني عباس عراقجي يقول إن فتوى خامنئي بتحريم السلاح النووي لم تعد سارية بعد اغتياله، وإن مضيق هرمز يُفتح فوراً إذا اتخذت واشنطن خطوات أولى.",
+   "source": {
+    "name": "Israel Hayom",
+    "url": "https://www.israelhayom.com/2026/12/08/araghchi-iran-truce-plan-nuclear-fatwa/"
    }
   },
   {
@@ -1566,30 +1602,6 @@
    "source": {
     "name": "LBCI",
     "url": "https://www.lbcgroup.tv/news/lebanon-news/971253/pm-salam-condemns-attacks-on-security-forces-says-more-than-80-personn/en"
-   }
-  },
-  {
-   "id": "20261205-1723-icg-drc-frn-uvira",
-   "time": "2026-12-05T17:23:00Z",
-   "theater": "africa",
-   "status": "confirmed",
-   "en": "The US, EU and 9 Western states condemn the FRN offensive in eastern Congo, urge it to halt its advance on Uvira and call on Rwanda to withdraw its forces.",
-   "ar": "الولايات المتحدة والاتحاد الأوروبي و9 دول غربية تدين هجوم «جبهة إعادة تأسيس الأمة» في شرق الكونغو، وتطالبها بوقف تقدّمها نحو أوفيرا، وتدعو رواندا إلى سحب قواتها.",
-   "source": {
-    "name": "US State Department",
-    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-from-the-international-contact-group-for-the-great-lakes-region/"
-   }
-  },
-  {
-   "id": "20261205-1717-beirut-zuqaq-blat-clashes",
-   "time": "2026-12-05T17:17:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Protesters and security forces clash back and forth near Beirut's Zuqaq al-Blat district on the fifth day of Hezbollah-backed protests, Lebanon's National News Agency reports.",
-   "ar": "عمليات كرّ وفرّ بين المحتجين والقوى الأمنية في محيط زقاق البلاط في بيروت، في اليوم الخامس لاحتجاجات مناصري حزب الله، بحسب الوكالة الوطنية للإعلام.",
-   "source": {
-    "name": "National News Agency via Beirut 24",
-    "url": "https://www.beirut24.org/2026/12/05/%D8%A7%D9%84%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D9%83%D8%B1-%D9%88%D9%81%D8%B1-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AD/"
    }
   }
  ]
