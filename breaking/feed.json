@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-08T20:07:50Z",
+ "updated": "2026-12-08T22:07:42Z",
  "items": [
+  {
+   "id": "20261208-2053-usa-ndaa-israel-provision",
+   "time": "2026-12-08T20:53:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "US lawmakers remove a provision creating a US-Israel defence technology initiative from the defence bill after pushback from progressive Democrats and some Republicans, per The Washington Post.",
+   "ar": "مشرّعون أميركيون يحذفون من قانون الدفاع بنداً يُنشئ مبادرة أميركية-إسرائيلية للتكنولوجيا الدفاعية، بعد اعتراض ديمقراطيين تقدميين وعدد من الجمهوريين («واشنطن بوست»).",
+   "source": {
+    "name": "The Washington Post via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/report-us-lawmakers-poised-to-reject-effort-to-expand-security-cooperation-with-israel"
+   }
+  },
+  {
+   "id": "20261208-2017-iran-rejects-qatar-tanker-claim",
+   "time": "2026-12-08T20:17:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "An Iranian source quoted by IRGC-affiliated Tasnim calls Qatar's accusation that Iran attacked its LNG tanker Umm Slal 'unacceptable', per Iran International.",
+   "ar": "مصدر إيراني نقلت عنه وكالة «تسنيم» المقربة من الحرس الثوري يصف اتهام قطر لإيران بمهاجمة ناقلة الغاز المسال «أم صلال» بأنه «غير مقبول» («إيران إنترناشونال»).",
+   "source": {
+    "name": "Iran International",
+    "url": "https://iranintl.com/en/202612089386"
+   }
+  },
+  {
+   "id": "20261208-1941-lebanon-public-sector-no-strike",
+   "time": "2026-12-08T19:41:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Lebanon's Public Sector League head Raed Hamadeh says public institutions will not strike on Wednesday, per Lebanon Debate.",
+   "ar": "رئيس رابطة القطاع العام في لبنان رائد حمادة يؤكد أن لا إضراب في مؤسسات القطاع العام يوم الأربعاء («ليبانون ديبايت»).",
+   "source": {
+    "name": "Lebanon Debate"
+   }
+  },
   {
    "id": "20261208-1937-cheung-leaves-white-house",
    "time": "2026-12-08T19:37:00Z",
@@ -10,6 +45,18 @@
    "ar": "مدير الاتصالات في البيت الأبيض ستيفن تشيونغ يعلن أنه سيغادر منصبه مطلع العام الجديد، في أحدث حلقة من سلسلة مغادرات كبار فريق ترامب.",
    "source": {
     "name": "Politico"
+   }
+  },
+  {
+   "id": "20261208-1933-israel-swearing-in-thursday",
+   "time": "2026-12-08T19:33:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Gadi Eisenkot's change bloc expects his government to be sworn in on Thursday, 10 December, at 13:30, per Ynet.",
+   "ar": "كتلة التغيير بقيادة غادي آيزنكوت تتوقع أداء حكومته اليمين الدستورية يوم الخميس 10 كانون الأول عند الساعة 13:30 («يديعوت أحرونوت»).",
+   "source": {
+    "name": "Ynet via JFeed",
+    "url": "https://www.jfeed.com/news-israel/eisenkot-government-swearing-in-thursday-3"
    }
   },
   {
@@ -64,11 +111,11 @@
    "time": "2026-12-08T17:40:00Z",
    "theater": "lebanon",
    "status": "confirmed",
-   "en": "A statement attributed to Hezbollah calling a general shutdown across Lebanon on Wednesday circulates widely; Hezbollah's media relations office later denies issuing any such statement, per MTV and Beirut 24.",
-   "ar": "بيان منسوب إلى حزب الله يدعو إلى إقفال عام في لبنان يوم الأربعاء ينتشر على نطاق واسع، ثم تنفي العلاقات الإعلامية في الحزب إصدار أي بيان بهذا الشأن، بحسب «إم تي في» و«بيروت 24».",
+   "en": "Hezbollah calls a general shutdown across Lebanon and mass demonstrations from 9am (07:00 GMT) on Wednesday against the authorities, after its media office had earlier denied a similar circulated statement, per AFP.",
+   "ar": "حزب الله يدعو إلى إقفال عام في كل المناطق اللبنانية وتظاهرات شعبية حاشدة اعتباراً من التاسعة صباح الأربعاء ضد السلطة، بعدما نفى مكتبه الإعلامي في وقت سابق بياناً مماثلاً جرى تداوله (فرانس برس).",
    "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1766493"
+    "name": "AFP via Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324305-hezbollah-calls-for-general-shutdown-and-mass-demos-on-wednesday-morning"
    }
   },
   {
@@ -1659,30 +1706,6 @@
    "source": {
     "name": "Kyiv Independent",
     "url": "https://kyivindependent.com/ukrainian-missiles-drones-target-russian-chemical-plant-in-tver-oblast/"
-   }
-  },
-  {
-   "id": "20261205-2145-byachad-join-yashar-27",
-   "time": "2026-12-05T21:45:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "All 6 B'Yachad MKs join Gadi Eisenkot's Yashar party, lifting it to 27 seats, level with Netanyahu's Likud, a day before Eisenkot's mandate to form a government expires.",
-   "ar": "نواب «بياحد» الستة ينضمون إلى حزب «يشار» بقيادة غادي آيزنكوت، فيرتفع إلى 27 مقعداً متساوياً مع «الليكود» بزعامة نتنياهو، قبل يوم من انتهاء تكليف آيزنكوت تشكيل الحكومة.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/all-six-members-of-bennetts-byachad-to-join-yashar-bringing-it-even-with-likud/"
-   }
-  },
-  {
-   "id": "20261205-2113-houthis-8-killed-saada-hodeidah",
-   "time": "2026-12-05T21:13:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Houthis say Saudi-led strikes on Saturday killed at least 8 people, including 4 children and 2 women in Saada, and injured 10; Houthi spokesman Saree claims 91 strikes in 24 hours.",
-   "ar": "الحوثيون يقولون إن غارات التحالف بقيادة السعودية يوم السبت قتلت 8 أشخاص على الأقل، بينهم 4 أطفال وامرأتان في صعدة، وأصابت 10؛ والمتحدث يحيى سريع يتحدث عن 91 غارة خلال 24 ساعة.",
-   "source": {
-    "name": "Xinhua",
-    "url": "https://english.news.cn/20261206/0e013a9481c04b74969c441e05b5973b/c.html"
    }
   }
  ]
