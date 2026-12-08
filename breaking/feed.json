@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-08T15:08:01Z",
+ "updated": "2026-12-08T16:08:27Z",
  "items": [
+  {
+   "id": "20261208-1529-megaspeed-china-mss",
+   "time": "2026-12-08T15:29:00Z",
+   "theater": "china",
+   "status": "reported",
+   "en": "US intelligence shows several executives at Megaspeed, an Nvidia customer, were in contact with China's Ministry of State Security, not only Alice Huang, the New York Times reports.",
+   "ar": "الاستخبارات الأميركية تُظهر أن عدداً من مديري شركة «ميغاسبيد»، أحد زبائن «إنفيديا»، كانوا على تواصل مع وزارة أمن الدولة الصينية، لا أليس هوانغ وحدها، بحسب «نيويورك تايمز».",
+   "source": {
+    "name": "The New York Times"
+   }
+  },
   {
    "id": "20261208-1438-us-sanctions-baranskyi-network",
    "time": "2026-12-08T14:38:00Z",
@@ -118,6 +129,18 @@
    "source": {
     "name": "Naharnet",
     "url": "https://www.naharnet.com/stories/en/324287-aoun-signs-decree-referring-dahr-al-baidar-case-to-judicial-council"
+   }
+  },
+  {
+   "id": "20261208-0950-chikli-trump-eisenkot-delay",
+   "time": "2026-12-08T09:50:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Likud minister Amichai Chikli claims Trump asked Gadi Eisenkot to delay his government's swearing-in by one to two weeks for a joint strike on Iran; Eisenkot's Yashar party calls it 'a complete lie'.",
+   "ar": "الوزير الليكودي عميحاي شيكلي يزعم أن ترامب طلب من غادي آيزنكوت تأجيل أداء حكومته اليمين أسبوعاً أو اثنين لتنفيذ ضربة مشتركة على إيران، وحزب «يشار» يصف ذلك بـ«الكذب المحض».",
+   "source": {
+    "name": "The Jerusalem Post",
+    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917483"
    }
   },
   {
@@ -425,8 +448,8 @@
    "time": "2026-12-07T18:45:00Z",
    "theater": "usa",
    "status": "reported",
-   "en": "Trump refused a phone call from Netanyahu last week and has no plans to resume fighting with Iran soon, Israel's Channel 12 reports, citing White House officials.",
-   "ar": "ترامب رفض الأسبوع الماضي اتصالاً هاتفياً من نتنياهو ولا يخطط لاستئناف القتال مع إيران قريباً، بحسب القناة 12 الإسرائيلية نقلاً عن مسؤولين في البيت الأبيض.",
+   "en": "Israel's Channel 12 reports Trump refused a call from Netanyahu last week; the White House denies it, and a senior adviser says Netanyahu seems to be 'trying to cook up a war'.",
+   "ar": "القناة 12 الإسرائيلية تفيد بأن ترامب رفض اتصالاً من نتنياهو الأسبوع الماضي، والبيت الأبيض ينفي، ومستشار كبير يقول إن نتنياهو يبدو أنه «يحاول افتعال حرب».",
    "source": {
     "name": "Channel 12 via The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/report-trump-refused-to-accept-phone-call-from-netanyahu-last-week/"
@@ -1567,54 +1590,6 @@
    "source": {
     "name": "National News Agency via Beirut 24",
     "url": "https://www.beirut24.org/2026/12/05/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%B1%D8%B5%D8%A7%D8%B5-%D9%85%D8%B7%D8%A7%D8%B7%D9%8A-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D9%85%D8%AD%D8%AA%D8%AC%D9%8A%D9%86-%D8%B9%D9%84%D9%89-%D8%B7%D8%B1%D9%8A/"
-   }
-  },
-  {
-   "id": "20261205-1602-eisenkot-herzliya-talks",
-   "time": "2026-12-05T16:02:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Gadi Eisenkot holds talks with United Torah Judaism at a Herzliya hotel and may declare tonight that he can form a government, a day before his mandate expires, Channel 12 reports.",
-   "ar": "غادي آيزنكوت يجري محادثات مع حزب «يهدوت هتوراه» في فندق بهرتسليا، وقد يعلن الليلة قدرته على تشكيل حكومة قبل يوم من انتهاء تكليفه، بحسب القناة 12.",
-   "source": {
-    "name": "Channel 12 via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-reportedly-arrives-at-herzliya-hotel-for-coalition-talks-may-declare-government-tonight"
-   }
-  },
-  {
-   "id": "20261205-1545-coalition-strikes-sabaha-sanaa",
-   "time": "2026-12-05T15:45:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Houthi-affiliated media say air strikes hit the Yemen Petroleum Company's Sabaha station in Sanaa, after the Saudi-led coalition urged civilians to evacuate the site.",
-   "ar": "وسائل إعلام تابعة للحوثيين تقول إن غارات جوية استهدفت محطة الصباحة التابعة لشركة النفط اليمنية في صنعاء، بعد دعوة التحالف بقيادة السعودية المدنيين إلى إخلائها.",
-   "source": {
-    "name": "Euronews Arabic",
-    "url": "https://arabic.euronews.com/2026/12/05/coalition-launches-military-response-against-houthis-as-airstrikes-target-sanaa-houthis-t"
-   }
-  },
-  {
-   "id": "20261205-1515-araghchi-nuclear-doctrine",
-   "time": "2026-12-05T15:15:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Foreign Minister Abbas Araghchi tells the Doha Forum the fatwa banning nuclear weapons 'belonged to the late supreme leader' and that Iran is debating changing its nuclear doctrine.",
-   "ar": "وزير الخارجية الإيراني عباس عراقجي يقول في منتدى الدوحة إن فتوى تحريم السلاح النووي «تعود إلى المرشد الراحل»، وإن في إيران نقاشاً حول تغيير عقيدتها النووية.",
-   "source": {
-    "name": "The National",
-    "url": "https://www.thenationalnews.com/news/mena/2026/12/05/irans-araghchi-hints-at-possible-shift-in-nuclear-doctrine-and-warns-of-very-dangerous-situation/"
-   }
-  },
-  {
-   "id": "20261205-1509-houthis-threaten-faisaliah-aramco",
-   "time": "2026-12-05T15:09:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Houthi spokesman Yahya Saree threatens to strike Riyadh's Al Faisaliah Tower and Aramco headquarters if the coalition hits Sanaa, and declares Saudi airspace unsafe except over Mecca and Medina.",
-   "ar": "المتحدث باسم الحوثيين يحيى سريع يهدد بضرب برج الفيصلية ومقر أرامكو في الرياض إذا قصف التحالف صنعاء، ويعلن الأجواء السعودية غير آمنة باستثناء مكة والمدينة.",
-   "source": {
-    "name": "Anadolu Agency",
-    "url": "https://www.aa.com.tr/en/middle-east/houthis-warn-airlines-over-saudi-airspace-threaten-strikes-on-riyadh-sites/4148998"
    }
   }
  ]
