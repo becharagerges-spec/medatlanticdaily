@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-08T03:07:07Z",
+ "updated": "2026-12-08T04:07:44Z",
  "items": [
+  {
+   "id": "20261208-0049-democrats-funding-iran-war",
+   "time": "2026-12-08T00:49:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "Democrats are using government funding talks to press for an end to the Iran war ahead of Friday's deadline, as some Republicans resist the .5 trillion Pentagon request, per the Wall Street Journal.",
+   "ar": "الديمقراطيون يستخدمون مفاوضات تمويل الحكومة للضغط من أجل إنهاء الحرب على إيران قبل مهلة الجمعة، فيما يعارض بعض الجمهوريين طلب البنتاغون البالغ 1.5 تريليون دولار، بحسب «وول ستريت جورنال».",
+   "source": {
+    "name": "The Wall Street Journal via Gulf News",
+    "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
+   }
+  },
+  {
+   "id": "20261208-0040-us-denies-joint-iran-strike",
+   "time": "2026-12-08T00:40:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "US officials tell Axios there is no plan for a joint US-Israeli strike on Iran this week, rejecting Defence Minister Israel Katz's claim against Gadi Eisenkot.",
+   "ar": "مسؤولون أميركيون يقولون لموقع «أكسيوس» إنه لا خطة لضربة أميركية-إسرائيلية مشتركة على إيران هذا الأسبوع، نافين ادعاء وزير الدفاع يسرائيل كاتس ضد غادي آيزنكوت.",
+   "source": {
+    "name": "Axios",
+    "url": "https://www.axios.com/2026/12/07/netanyahu-defense-minister-falsely-claims-iran-attack"
+   }
+  },
+  {
+   "id": "20261207-2257-lavrov-araghchi-call",
+   "time": "2026-12-07T22:57:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Russian Foreign Minister Sergey Lavrov and Iranian Foreign Minister Abbas Araghchi hold a phone call, with Moscow reaffirming its support for diplomacy, Russia's Foreign Ministry says.",
+   "ar": "وزير الخارجية الروسي سيرغي لافروف ونظيره الإيراني عباس عراقجي يجريان اتصالاً هاتفياً، وموسكو تؤكد مجدداً دعمها للمسار الدبلوماسي، بحسب الخارجية الروسية.",
+   "source": {
+    "name": "Russian Foreign Ministry via Gulf News",
+    "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
+   }
+  },
   {
    "id": "20261207-2245-bessent-iran-oil-income",
    "time": "2026-12-07T22:45:00Z",
@@ -23,6 +59,18 @@
    "source": {
     "name": "Reuters via AOL",
     "url": "https://www.aol.com/articles/us-state-department-payment-tool-221615000.html"
+   }
+  },
+  {
+   "id": "20261207-2115-coalition-missile-riyadh",
+   "time": "2026-12-07T21:15:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says its air defences intercepted and destroyed a Houthi ballistic missile fired toward Riyadh late on Monday, spokesman Turki al-Maliki announces.",
+   "ar": "التحالف بقيادة السعودية يعلن أن دفاعاته الجوية اعترضت ودمّرت صاروخاً بالستياً أطلقه الحوثيون باتجاه الرياض ليل الإثنين، بحسب المتحدث تركي المالكي.",
+   "source": {
+    "name": "Saudi Press Agency via Gulf News",
+    "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
    }
   },
   {
@@ -1542,18 +1590,6 @@
    "ar": "ترامب يعيّن السفير لدى الأمم المتحدة مايك والتز متحدثاً باسم البيت الأبيض اعتباراً من 1 كانون الثاني، بعد شغور المنصب منذ منتصف تشرين الأول.",
    "source": {
     "name": "AP"
-   }
-  },
-  {
-   "id": "20261205-0310-reko-diq-hostages",
-   "time": "2026-12-05T03:10:00Z",
-   "theater": "world",
-   "status": "confirmed",
-   "en": "Barrick suspends all operations at Pakistan's Reko Diq mine after separatist gunmen killed 8 hostages, including an Australian and 2 South Africans; security forces killed all 7 attackers.",
-   "ar": "باريك تعلّق كل عملياتها في منجم ريكو ديك في باكستان بعد مقتل 8 رهائن على يد مسلحين انفصاليين بينهم أسترالي وجنوب أفريقيان، وقوات الأمن تقتل المهاجمين السبعة.",
-   "source": {
-    "name": "AP",
-    "url": "https://www.opb.org/article/2026/12/06/canada-s-barrick-suspends-pakistan-mining-operations-after-militants-kill-8/"
    }
   }
  ]
