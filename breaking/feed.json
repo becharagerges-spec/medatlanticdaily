@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-08T05:08:05Z",
+ "updated": "2026-12-08T07:07:33Z",
  "items": [
+  {
+   "id": "20261208-0651-russia-kryvyi-rih-pivdennyi",
+   "time": "2026-12-08T06:51:00Z",
+   "theater": "russia",
+   "status": "reported",
+   "en": "Russia's defence ministry says its forces hit a mining and processing plant in Kryvyi Rih and a cargo ship in Ukraine's Pivdennyi port, claiming both served military purposes.",
+   "ar": "وزارة الدفاع الروسية تقول إن قواتها أصابت منشأة تعدين ومعالجة في كريفي ريه وسفينة شحن في ميناء بيفدينّي الأوكراني، مدّعيةً أن كليهما يُستخدم لأغراض عسكرية.",
+   "source": {
+    "name": "Reuters via Business Recorder",
+    "url": "https://www.brecorder.com/news/40452601/russia-hits-mining-facility-in-ukraines-kryvyi-rih-defence-ministry-says"
+   }
+  },
+  {
+   "id": "20261208-0436-australia-arrest-china-spy",
+   "time": "2026-12-08T04:36:00Z",
+   "theater": "china",
+   "status": "confirmed",
+   "en": "Australian Federal Police arrest a 40-year-old Sydney accountant accused of working for China's Ministry of State Security; he faces foreign interference charges carrying up to 20 years.",
+   "ar": "الشرطة الفدرالية الأسترالية توقف محاسباً من سيدني يبلغ 40 عاماً بتهمة العمل لصالح وزارة أمن الدولة الصينية، ويواجه تهم تدخّل أجنبي تصل عقوبتها إلى 20 عاماً.",
+   "source": {
+    "name": "Reuters via The Jerusalem Post",
+    "url": "https://www.jpost.com/international/article-917463"
+   }
+  },
   {
    "id": "20261208-0430-yemen-govt-taiz-airstrikes",
    "time": "2026-12-08T04:30:00Z",
@@ -11,6 +35,18 @@
    "source": {
     "name": "Al Jazeera",
     "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+   }
+  },
+  {
+   "id": "20261208-0347-chernihiv-285000-no-power",
+   "time": "2026-12-08T03:47:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "About 285,000 customers in Ukraine's Chernihiv region lose power after a strike on an electricity facility, halting all trolleybus routes in the city of Chernihiv.",
+   "ar": "نحو 285 ألف مشترك في منطقة تشيرنيهيف الأوكرانية يُحرمون من الكهرباء إثر ضربة على منشأة لإمداد الطاقة، ما أوقف كل خطوط الترولي باص في مدينة تشيرنيهيف.",
+   "source": {
+    "name": "Chernihiv City Council via UNN",
+    "url": "https://unn.ua/en/news/in-the-chernihiv-region-around-285000-subscribers-were-left-without-electricity-trolleybuses-stopped-operating-in-the-regional-center"
    }
   },
   {
@@ -1615,18 +1651,6 @@
    "source": {
     "name": "Al Arabiya via Iran International",
     "url": "https://www.iranintl.com/en/202612059618"
-   }
-  },
-  {
-   "id": "20261205-0539-lebanon-protests-spread-bekaa",
-   "time": "2026-12-05T05:39:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Hezbollah supporters' protests spread east to the Bekaa Valley on Friday evening, blocking roads including the Rayak–Baalbek highway at Temnine; some roads near Zahle and Chtaura later reopened, per The National.",
-   "ar": "احتجاجات مناصري حزب الله امتدّت شرقاً إلى البقاع مساء الجمعة، فقُطعت طرق بينها أوتوستراد رياق–بعلبك عند مفرق تمنين، وأُعيد فتح بعض الطرق قرب زحلة وشتورة، بحسب «ذا ناشونال».",
-   "source": {
-    "name": "The National",
-    "url": "https://www.thenationalnews.com/news/mena/2026/12/05/lebanese-army-and-hezbollah-hold-talks-as-groups-unrest-spreads-east/"
    }
   }
  ]
