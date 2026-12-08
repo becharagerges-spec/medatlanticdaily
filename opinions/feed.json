@@ -1,11 +1,27 @@
 {
- "updated": "2026-12-07T05:21:31Z",
+ "updated": "2026-12-08T05:22:07Z",
  "writers": [
   {
    "slug": "abdullah-bin-bijad-al-otaibi",
    "name": {
     "en": "Abdullah bin Bijad Al-Otaibi",
     "ar": "عبدالله بن بجاد العتيبي"
+   },
+   "role": {}
+  },
+  {
+   "slug": "ahmad-mahmoud-ajaj",
+   "name": {
+    "en": "Ahmad Mahmoud Ajaj",
+    "ar": "أحمد محمود عجاج"
+   },
+   "role": {}
+  },
+  {
+   "slug": "ali-hamadeh",
+   "name": {
+    "en": "Ali Hamadeh",
+    "ar": "علي حمادة"
    },
    "role": {}
   },
@@ -19,6 +35,14 @@
     "en": "Military commentator, Channel 13 News",
     "ar": "المعلّق العسكري في القناة 13"
    }
+  },
+  {
+   "slug": "amichai-attali",
+   "name": {
+    "en": "Amichai Attali",
+    "ar": "عميحاي عطالي"
+   },
+   "role": {}
   },
   {
    "slug": "ben-caspit",
@@ -62,6 +86,25 @@
    }
   },
   {
+   "slug": "eden-barzoabi",
+   "name": {
+    "en": "Eden Barzoabi",
+    "ar": "عيدن برزوابي"
+   },
+   "role": {}
+  },
+  {
+   "slug": "elizabeth-tsurkov",
+   "name": {
+    "en": "Elizabeth Tsurkov",
+    "ar": "إليزابيث تسوركوف"
+   },
+   "role": {
+    "en": "Doctoral candidate, Department of Politics, Princeton University",
+    "ar": "مرشحة لنيل الدكتوراه في قسم السياسة بجامعة برينستون"
+   }
+  },
+  {
    "slug": "fahad-al-mehairi",
    "name": {
     "en": "Fahad Al Mehairi",
@@ -77,6 +120,14 @@
    "name": {
     "en": "Fuad Matar",
     "ar": "فؤاد مطر"
+   },
+   "role": {}
+  },
+  {
+   "slug": "gershon-baskin",
+   "name": {
+    "en": "Gershon Baskin",
+    "ar": "غيرشون باسكين"
    },
    "role": {}
   },
@@ -155,6 +206,14 @@
    }
   },
   {
+   "slug": "mohammed-faisal-al-dosari",
+   "name": {
+    "en": "Mohammed Faisal Al-Dosari",
+    "ar": "محمد فيصل الدوسري"
+   },
+   "role": {}
+  },
+  {
    "slug": "nabil-boumonsef",
    "name": {
     "en": "Nabil Boumonsef",
@@ -210,9 +269,211 @@
     "en": "Security analyst, ynet",
     "ar": "محلّل الشؤون الأمنية في «واي نت»"
    }
+  },
+  {
+   "slug": "sam-menassa",
+   "name": {
+    "en": "Sam Menassa",
+    "ar": "سام منسى"
+   },
+   "role": {}
+  },
+  {
+   "slug": "seth-mandel",
+   "name": {
+    "en": "Seth Mandel",
+    "ar": "سيث ماندل"
+   },
+   "role": {}
+  },
+  {
+   "slug": "tamer-badawi",
+   "name": {
+    "en": "Tamer Badawi",
+    "ar": "تامر بدوي"
+   },
+   "role": {
+    "en": "Geopolitical risk analyst specialising in Iraq; Associate Fellow, RUSI",
+    "ar": "محلل مخاطر جيوسياسية متخصص في العراق، وزميل مشارك في المعهد الملكي للخدمات المتحدة (روسي)"
+   }
   }
  ],
  "items": [
+  {
+   "id": "20261208-mohammed-faisal-al-dosari-lana-nusseibeh-advance-changes-un-race",
+   "slug": "mohammed-faisal-al-dosari-lana-nusseibeh-advance-changes-un-race",
+   "date": "2026-12-08",
+   "writer": "mohammed-faisal-al-dosari",
+   "type": "opinion",
+   "theater": "uae",
+   "lang": "ar",
+   "title": {
+    "en": "Lana Nusseibeh... an advance that changes the calculations of the UN race",
+    "ar": "لانا نسيبة... تقدّم يغيّر حسابات سباق الأمم المتّحدة"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/annahar-writers/372904/%D9%84%D8%A7%D9%86%D8%A7-%D9%86%D8%B3%D9%8A%D8%A8%D8%A9-%D8%AA%D9%82%D8%AF%D9%85-%D9%8A%D8%BA%D9%8A%D8%B1-%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D8%B3%D8%A8%D8%A7%D9%82-%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9",
+   "summary": {
+    "en": "Mohammed Faisal Al-Dosari writes that the Emirati candidate Lana Nusseibeh has advanced in the race for UN Secretary-General: in the Security Council's tenth straw poll her encouraging votes rose from seven to eight and permanent-member objections fell from three to one, with two permanent members backing her and two moving from opposition to abstention. He sees this as improving the chances of agreement, though she still needs more support and must resolve the remaining objection before a formal recommendation.\n\nHe compares her with Costa Rica's Rebeca Grynspan, who leads with eleven encouraging votes but faces two permanent-member objections, and cites prediction-market odds favouring Nusseibeh. Time is pressing: after ten rounds without consensus, Ecuador's María Fernanda Espinosa withdrew, the eleventh round was postponed, and António Guterres's term ends on 31 December.\n\nNoting that Latin American and Caribbean states insist on their turn under geographic rotation, Al-Dosari argues that negotiating experience, the ability to manage great-power divisions and political acceptability should weigh more than geography, and that Nusseibeh's record in Council negotiations supports her case. Her progress, he adds, is a source of pride in the UAE whatever the outcome, and the Council must turn the shift into consensus before the year ends.",
+    "ar": "يكتب محمد فيصل الدوسري أنّ المرشّحة الإماراتية لانا نسيبة تقدّمت في سباق الأمانة العامة للأمم المتحدة: ففي الاقتراع التمهيدي العاشر في مجلس الأمن ارتفعت أصوات التشجيع لها من سبعة إلى ثمانية، وتراجعت اعتراضات الدول الدائمة العضوية من ثلاثة إلى واحد، إذ تؤيّدها دولتان دائمتان وانتقلت دولتان من المعارضة إلى الامتناع. ويرى في ذلك تحسّناً لفرص التوافق، وإن كانت لا تزال تحتاج إلى مزيد من التأييد وإلى معالجة الاعتراض المتبقّي قبل التوصية الرسمية.\n\nويقارنها بالكوستاريكية ريبيكا غرينسبان التي تتصدّر بأحد عشر صوت تشجيع لكنها تواجه اعتراض دولتين دائمتين، مستشهداً بتقديرات أسواق التوقّعات التي ترجّح نسيبة. والوقت يضغط: فبعد عشر جولات بلا توافق انسحبت الإكوادورية ماريا فرناندا إسبينوزا، وأُرجئت الجولة الحادية عشرة، وتنتهي ولاية أنطونيو غوتيريش في 31 كانون الأول.\n\nوإذ يشير إلى تمسّك دول أميركا اللاتينية والكاريبي بدورها وفق مبدأ التناوب الجغرافي، يرى الدوسري أنّ الخبرة التفاوضية والقدرة على إدارة انقسامات القوى الكبرى والمقبولية السياسية يجب أن تتقدّم على الجغرافيا، وأنّ سجلّ نسيبة في مفاوضات المجلس يدعم ملفّها. ويضيف أنّ تقدّمها مصدر فخر في الإمارات أياً تكن النتيجة، وأنّ على المجلس تحويل هذا التحوّل إلى توافق قبل نهاية العام."
+   }
+  },
+  {
+   "id": "20261208-amichai-attali-it-can-still-be-stopped",
+   "slug": "amichai-attali-it-can-still-be-stopped",
+   "date": "2026-12-08",
+   "writer": "amichai-attali",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "It can still be stopped",
+    "ar": "لا يزال بالإمكان الكبح"
+   },
+   "outlet": {
+    "en": "Yedioth Ahronoth (ynet)",
+    "ar": "يديعوت أحرونوت (واي نت)"
+   },
+   "url": "https://www.ynet.co.il/news/article/yokra14983180",
+   "summary": {
+    "en": "Amichai Attali argues that Israel has no option but a unity government, and that any other government, including the one Gadi Eisenkot is rushing to form, would be a social, economic and security disaster.\n\nCiting Naftali Bennett's first full account in an interview, he writes that the sides had come closer than ever to a government serving the broadest national interest rather than small, extortionate groups. According to Bennett, he and Netanyahu had agreed on a rotation with Eisenkot first and an immediate handover, a consensual judicial reform and an agreed commission of inquiry, and were moving towards a coalition in which the Haredi parties could not impose their positions. Eisenkot, Attali says, did not let those contacts mature.\n\nHe calls the government Eisenkot is heading for politically fragile and morally intolerable: dependent on Haredi parties whose rabbis will not urge draft evaders to enlist, and on cooperation with Arab-party lawmakers. The Zionist middle that serves and pays, he argues, has never been prioritised. A cross-bloc partnership built on agreements over the judiciary, conscription and the inquiry, with safeguards and a fitting role for Netanyahu, is in his view the only way out. He urges Eisenkot to draft a detailed unity proposal.",
+    "ar": "يرى عميحاي عطالي أنّ لا خيار أمام إسرائيل سوى حكومة وحدة، وأنّ أي حكومة أخرى، بما فيها تلك التي يندفع غادي آيزنكوت إلى تشكيلها، ستكون كارثة اجتماعية واقتصادية وأمنية.\n\nواستناداً إلى رواية نفتالي بينيت الكاملة الأولى في مقابلة، يكتب أنّ الطرفين اقتربا أكثر من أي وقت مضى من حكومة تخدم المصلحة الوطنية الأوسع لا مجموعات صغيرة مبتزّة. فبحسب بينيت، اتفق مع نتنياهو على تناوب يبدأه آيزنكوت مع تسليم فوري، وعلى إصلاح قضائي توافقي ولجنة تحقيق متفق عليها، وكانا يتجهان نحو ائتلاف لا تستطيع فيه الأحزاب الحريدية فرض مواقفها. ويقول عطالي إنّ آيزنكوت لم يترك هذه الاتصالات تنضج.\n\nويصف الحكومة التي يتجه إليها آيزنكوت بأنها هشّة سياسياً ولا تُحتمل أخلاقياً: تعتمد على أحزاب حريدية لا يدعو حاخاماتها المتهرّبين من الخدمة إلى التجنّد، وعلى التعاون مع نواب الأحزاب العربية. ويرى أنّ الوسط الصهيوني الذي يخدم ويدفع لم يُعطَ الأولوية يوماً، وأنّ شراكة عابرة للكتل تقوم على تفاهمات حول القضاء والتجنيد ولجنة التحقيق، مع ضمانات ودور لائق لنتنياهو، هي المخرج الوحيد. ويدعو آيزنكوت إلى صياغة اقتراح وحدة مفصّل."
+   },
+   "orig_title": "אפשר עדיין לבלום",
+   "quote": {
+    "text": "ישראל חייבת ממשלת אחדות.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261208-ali-hamadeh-hezbollah-coup-attempt",
+   "slug": "ali-hamadeh-hezbollah-coup-attempt",
+   "date": "2026-12-08",
+   "writer": "ali-hamadeh",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "Hezbollah: the coup attempt!",
+    "ar": "«حزب الله»: محاولة الانقلاب!"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/annahar-writers/373227/%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8",
+   "summary": {
+    "en": "Ali Hamadeh argues that what Hezbollah has done in the streets over the past week can no longer be called protest: it amounts to a clear assault on the Lebanese state and its institutions, above all the army, the Internal Security Forces and the other security agencies. These institutions, he writes, embody legitimacy and are the opposite of Hezbollah in nature, role and strategy; the party cannot tolerate a state that is not subordinate to it, as it was over the past two decades, and it presents itself as part of the state and outside it at once.\n\nHe describes Lebanon's condition as a kind of disobedience aimed at exhausting the state and its security bodies to prolong an abnormal situation that has lasted for decades. More alarming, he argues, is the message sent through the street: any challenge to the party's nature, role and weapons pushes it towards an existential confrontation in which it would bring down everything around it, even at the cost of setting a large Lebanese community against others who reject its project at home and abroad.",
+    "ar": "يرى علي حمادة أنّ ما يقوم به «حزب الله» في الشارع منذ أسبوع لم يعد احتجاجاً، بل عدوان موصوف على الدولة اللبنانية ومؤسساتها، وفي مقدّمها الجيش وقوى الأمن الداخلي وسائر الأجهزة الأمنية. فهذه المؤسسات، كما يكتب، تجسّد الشرعية وتشكّل نقيض الحزب في طبيعته ودوره واستراتيجيته، والحزب لا يحتمل دولة لا تكون تابعة له كما كانت في العقدين الماضيين، وهو يقدّم نفسه جزءاً من الدولة وخارجها في آن.\n\nويصف الواقع اللبناني الراهن بأنه أشبه بعصيان يهدف إلى إجهاد الدولة وأجهزتها الأمنية لإطالة أمد حالة شاذة مستمرة منذ عقود. والأخطر برأيه هو الرسالة التي يوجّهها الحزب عبر الشارع: أنّ أي مساس بطبيعته ودوره وسلاحه يدفعه إلى مواجهة وجودية يهدم فيها كل ما حوله، ولو كان الثمن وضع طائفة لبنانية كبرى في مواجهة مكوّنات أخرى ترفض مشروعه في الداخل والخارج."
+   },
+   "quote": {
+    "text": "فالحزب المذكور يشكل حالة طاردة لفكرة الدولة الممثلة للشعب على أرضه.",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261208-ahmad-mahmoud-ajaj-iran-between-no-war-no-peace-british-mediation",
+   "slug": "ahmad-mahmoud-ajaj-iran-between-no-war-no-peace-british-mediation",
+   "date": "2026-12-08",
+   "writer": "ahmad-mahmoud-ajaj",
+   "type": "opinion",
+   "theater": "iran",
+   "lang": "ar",
+   "title": {
+    "en": "Iran between no-war, no-peace and British mediation",
+    "ar": "إيران بين حالة اللاحرب واللاسلم أو الوساطة البريطانية"
+   },
+   "outlet": {
+    "en": "Asharq Al-Awsat",
+    "ar": "الشرق الأوسط"
+   },
+   "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D8%A3%D9%8A/5350263-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A8%D9%8A%D9%86-%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%84%D8%A7%D8%AD%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D9%84%D8%A7%D8%B3%D9%84%D9%85-%D8%A3%D9%88-%D8%A7%D9%84%D9%88%D8%B3%D8%A7%D8%B7%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A9",
+   "summary": {
+    "en": "Ahmad Mahmoud Ajaj opens with Khomeini's return to Iran under slogans against the 'Great Satan' and 'Little Satan', and argues that the region now understands what exporting that revolution meant, as Iranian missiles have struck Gulf states. Having lost senior commanders and nuclear facilities and facing a naval blockade, Iran, he writes, is stuck between no war and no peace, a state that is economically and morally corrosive; the new supreme leader, Mojtaba Khamenei, reportedly wants it changed, at the risk of a confrontation with the United States that Iran would likely lose.\n\nHe reads Iran's seven demands as an opening bargaining position rather than a final one. Citing a Daily Telegraph report that Tehran wants a British mediator with real weight, such as national security adviser Jonathan Powell, rather than the message-carrying roles of Qatar, Pakistan and Oman, he sees logic in the choice: Powell's Northern Ireland experience, Britain's knowledge of the nuclear file, its Security Council veto and its ability to rally Europe. Iran may also be trying to counter a developing US-Russia understanding over Ukraine.\n\nThe envisaged deal would put the nuclear programme under strict monitoring in exchange for gradual sanctions relief. Success is uncertain, he concludes, but Iran's leaders fear slow strangulation and know Europe, China and Russia will not accept closing Hormuz or an Iranian bomb.",
+    "ar": "يستهلّ أحمد محمود عجاج مقاله بعودة الخميني إلى إيران تحت شعارات «الشيطان الأكبر» و«الشيطان الأصغر»، معتبراً أنّ المنطقة باتت تدرك معنى تصدير تلك الثورة بعدما ضربت الصواريخ الإيرانية دول الخليج. ويكتب أنّ إيران، بعد خسارتها قادة كباراً ومنشآت نووية ووقوعها تحت حصار بحري، عالقة بين اللاحرب واللاسلم، وهي حالة منهِكة اقتصادياً ومعنوياً، وأنّ المرشد الجديد مجتبى خامنئي يريد، بحسب ما يُنقل، تغييرها، ولو بخطر مواجهة مع الولايات المتحدة يُرجَّح أن تخسرها إيران.\n\nويقرأ مطالب إيران السبعة موقفاً تفاوضياً افتتاحياً لا نهائياً. واستناداً إلى تقرير لصحيفة «ديلي تلغراف» عن رغبة طهران في وسيط بريطاني ذي وزن فعلي، كمستشار الأمن القومي جوناثان باول، بدل أدوار نقل الرسائل التي أدّتها قطر وباكستان وعُمان، يرى منطقاً في هذا الخيار: خبرة باول في إيرلندا الشمالية، ومعرفة بريطانيا بالملف النووي، وحق النقض في مجلس الأمن، وقدرتها على حشد أوروبا. وقد تسعى إيران أيضاً إلى مواجهة تفاهم أميركي روسي يتبلور حول أوكرانيا.\n\nوالصفقة المتصوّرة تضع البرنامج النووي تحت رقابة صارمة مقابل رفع تدريجي للعقوبات. ويخلص إلى أنّ النجاح غير مضمون، لكنّ قادة إيران يخشون الخنق البطيء ويعرفون أنّ أوروبا والصين وروسيا لن تقبل إغلاق هرمز أو حصول إيران على السلاح النووي."
+   },
+   "quote": {
+    "text": "لا أحد يجزم بنجاح الوساطة، لكنّ قادة إيران يستشعرون خطورة الحصار الخانق على نظامهم",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261207-tamer-badawi-how-iran-adapts-increasingly-hostile-iraq",
+   "slug": "tamer-badawi-how-iran-adapts-increasingly-hostile-iraq",
+   "date": "2026-12-07",
+   "writer": "tamer-badawi",
+   "type": "analysis",
+   "theater": "iraq",
+   "lang": "en",
+   "title": {
+    "en": "How Iran adapts to an increasingly hostile Iraq",
+    "ar": "كيف تتكيّف إيران مع عراق يزداد عداءً لها"
+   },
+   "outlet": {
+    "en": "War on the Rocks",
+    "ar": "وور أون ذا روكس"
+   },
+   "url": "https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq/",
+   "summary": {
+    "en": "Tamer Badawi argues that Iran's influence in Iraq is shrinking in visible ways but that Tehran still holds the strategic upper hand. Since the war on Iran began in February 2026, Baghdad has pressed Iran-backed militias to disarm, seizing weapons, detaining fighters and entering areas they once controlled, splitting the factions. He contends this is not a structural Iranian retreat: Tehran is giving up the appearance of leverage to keep its substance.\n\nIraq, he writes, is one of the few places where Iran can ease sanctions pressure, so borders and smuggling are central, and the border is its main vulnerability. Tehran keeps Iraq's Shiite parties cohesive even at some cost to its economic access. If pressure grows, it can cut gas and oil flows, stir unrest, open new smuggling routes and hide militia activity behind front groups. He notes that the state's entry into Jurf al-Sakhr came through an Iranian-brokered deal that left Kata'ib Hezbollah in place, and that the judiciary's shift towards Washington may be tolerated to protect the wider system.\n\nIran, he argues, appears to be waiting for the pressure to ease after the Trump administration. The test is whether militia disarmament by mid-2027 and border control are achieved, and whether reforms become embedded in law rather than in individual leaders.",
+    "ar": "يرى تامر بدوي أنّ نفوذ إيران في العراق يتراجع في مظاهره، لكنّ طهران لا تزال تملك اليد العليا استراتيجياً. فمنذ بدء الحرب على إيران في شباط 2026، تضغط بغداد على الفصائل المدعومة من إيران لنزع سلاحها، فتصادر أسلحة وتوقف مقاتلين وتدخل مناطق كانت تسيطر عليها، ما قسم الفصائل. لكنّه يرى أنّ ذلك ليس تراجعاً إيرانياً بنيوياً: فطهران تتخلّى عن مظهر النفوذ لتحافظ على جوهره.\n\nويكتب أنّ العراق من الأماكن القليلة التي تخفّف فيها إيران ضغط العقوبات، فالحدود والتهريب أساسيان، والحدود هي نقطة ضعفها الرئيسية. وتحرص طهران على تماسك القوى الشيعية العراقية ولو على حساب بعض نفاذها الاقتصادي. وإذا اشتدّ الضغط، يمكنها قطع إمدادات الغاز والنفط وإثارة الاضطرابات وفتح طرق تهريب جديدة وإخفاء نشاط الفصائل خلف واجهات. ويشير إلى أنّ دخول الدولة جرف الصخر تمّ بصفقة رعتها إيران أبقت «كتائب حزب الله» في مكانها، وأنّ تحوّل القضاء نحو واشنطن قد يُحتمل لحماية المنظومة الأوسع.\n\nويرى أنّ إيران تبدو بانتظار تراجع الضغط بعد إدارة ترامب، وأنّ المعيار هو تحقيق نزع سلاح الفصائل بحلول منتصف 2027 وضبط الحدود، وترسيخ الإصلاحات في القانون لا في أشخاص القادة."
+   },
+   "quote": {
+    "text": "Tehran is willing to give up the appearance of leverage to protect the substance of its influence.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261207-seth-mandel-cedar-revolution-history-books",
+   "slug": "seth-mandel-cedar-revolution-history-books",
+   "date": "2026-12-07",
+   "writer": "seth-mandel",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "en",
+   "title": {
+    "en": "A Cedar Revolution for the history books",
+    "ar": "ثورة أرز تستحق أن تدخل كتب التاريخ"
+   },
+   "outlet": {
+    "en": "Commentary",
+    "ar": "كومنتري"
+   },
+   "url": "https://www.commentary.org/seth-mandel/a-cedar-revolution-for-the-history-books/",
+   "summary": {
+    "en": "Seth Mandel argues that while attention is on Israel's coalition politics, Lebanon may be passing through an even more significant moment: Hezbollah has sent its supporters into the streets because it has lost its leverage over the government. If that becomes the new status quo, he writes, the Levant will be closer than ever to being free of Iran. He credits the US-led pressure campaign under President Trump and Secretary of State Marco Rubio.\n\nThe protests, he says, were triggered by the referral to court of the case of 13 men arrested in October smuggling explosives for Hezbollah, which he calls an unprecedented step and which Rubio praised. Hezbollah threatened retaliation, and the protests have continued, with nearly 100 security personnel injured and major roads around Beirut blocked during the holiday season.\n\nMandel recounts how Washington worked to keep President Joseph Aoun in the Western camp, including a cease-fire that tied Israeli withdrawal to Hezbollah's disarmament, while Iran backed the group's rearmament and some Democratic members of Congress voiced support for its position. He sees US pressure widening a rift among Shiite factions, citing Speaker Nabih Berri's signalled break over the smuggling case, and concludes that Trump, Rubio and Aoun must keep up the pressure.",
+    "ar": "يرى سيث ماندل أنّه فيما ينصبّ الاهتمام على السياسة الائتلافية في إسرائيل، قد يكون لبنان يمرّ بلحظة أهم: فقد أنزل «حزب الله» أنصاره إلى الشارع لأنه فقد نفوذه على الحكومة. وإذا صار ذلك هو الواقع الجديد، يكتب، فإنّ المشرق سيكون أقرب من أي وقت مضى إلى التحرّر من إيران. ويعزو ذلك إلى حملة الضغط التي تقودها الولايات المتحدة بقيادة الرئيس ترامب ووزير الخارجية ماركو روبيو.\n\nويقول إنّ الاحتجاجات انطلقت بعد إحالة قضية 13 رجلاً أوقفوا في تشرين الأول أثناء تهريب متفجرات للحزب إلى القضاء، وهي خطوة يصفها بغير المسبوقة وقد أشاد بها روبيو. وهدّد الحزب بالردّ، واستمرت الاحتجاجات مع إصابة نحو مئة من عناصر القوى الأمنية وقطع طرق رئيسية حول بيروت في موسم الأعياد.\n\nويستعرض ماندل كيف عملت واشنطن على إبقاء الرئيس جوزاف عون في المعسكر الغربي، بما في ذلك وقف لإطلاق النار ربط الانسحاب الإسرائيلي بنزع سلاح الحزب، فيما دعمت إيران إعادة تسلّحه وأبدى بعض الديمقراطيين في الكونغرس تأييداً لموقفه. ويرى أنّ الضغط الأميركي يوسّع الشرخ بين القوى الشيعية، مستشهداً بإشارة رئيس المجلس نبيه بري إلى قطيعة بشأن قضية التهريب، ويخلص إلى أنّ على ترامب وروبيو وعون مواصلة الضغط."
+   },
+   "quote": {
+    "text": "Hezbollah used to effect change from the inside, but it’s now looking on from the perimeter.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261207-sam-menassa-dahr-al-baidar-explosives-test-rule-law",
+   "slug": "sam-menassa-dahr-al-baidar-explosives-test-rule-law",
+   "date": "2026-12-07",
+   "writer": "sam-menassa",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "en",
+   "title": {
+    "en": "The Dahr al-Baidar explosives: a test of the rule of law",
+    "ar": "متفجرات ضهر البيدر: اختبار لسيادة القانون"
+   },
+   "outlet": {
+    "en": "Asharq Al-Awsat",
+    "ar": "الشرق الأوسط"
+   },
+   "url": "https://english.aawsat.com/opinion/5350009-dahr-al-baidar-explosives-test-rule-law",
+   "summary": {
+    "en": "Sam Menassa reads the government's 1 December decision to refer the Dahr al-Baidar explosives case to the Judicial Council, taken despite Hezbollah's threats, its ministers' walkout and road-blocking by its supporters, as proof that the state can act on a file tied to Hezbollah's weapons. Hezbollah may object in cabinet and protest peacefully, he writes, but blocking roads punishes citizens, did not stop the decision and left the party looking isolated.\n\nThe real test, he argues, is whether the judicial process is completed. He points to two stalled cases: the Hariri assassination verdicts, issued in absentia and never enforced, and the Beirut port investigation, still without an indictment after six years. He asks how the state can enforce its March ban on Hezbollah's military activity if the group keeps acting on its own, and says the core issue is who decides on war and who pays for it.\n\nHe links the problem to the political, religious and financial protections around the weapons, and calls for pluralism within the Shiite community, public services delivered as a right, and oversight of Hezbollah's finances. The case, he concludes, could help confine weapons to the state, but only if the courts finish their work and their verdicts are enforced.",
+    "ar": "يقرأ سام منسى قرار الحكومة في الأول من كانون الأول إحالة ملف متفجرات ضهر البيدر إلى المجلس العدلي، رغم تهديدات «حزب الله» وانسحاب وزيريه وقطع أنصاره الطرقات، دليلاً على أنّ الدولة قادرة على التحرّك في ملف مرتبط بسلاح الحزب. ويكتب أنّ للحزب أن يعترض في مجلس الوزراء وأن يحتجّ سلمياً، لكنّ قطع الطرقات يعاقب المواطنين ولم يوقف القرار وأظهر الحزب معزولاً.\n\nويرى أنّ الاختبار الحقيقي هو استكمال المسار القضائي، مذكّراً بملفين معلّقين: أحكام اغتيال الحريري التي صدرت غيابياً ولم تُنفَّذ، وتحقيق مرفأ بيروت الذي لا يزال بلا قرار اتهامي بعد ست سنوات. ويسأل كيف تطبّق الدولة حظرها في آذار للنشاط العسكري للحزب إذا ظلّ يتصرّف منفرداً، معتبراً أنّ جوهر المسألة هو من يقرّر الحرب ومن يدفع ثمنها.\n\nويربط المشكلة بالحمايات السياسية والدينية والمالية التي تحيط بالسلاح، داعياً إلى التعددية داخل الطائفة الشيعية، وتقديم الخدمات العامة بوصفها حقاً، ومراقبة مالية الحزب. ويخلص إلى أنّ الملف قد يساعد على حصر السلاح بالدولة، شرط أن ينهي القضاء عمله وأن تُنفَّذ أحكامه."
+   }
+  },
   {
    "id": "20261207-nabil-boumonsef-february-6-failed-so-far",
    "slug": "nabil-boumonsef-february-6-failed-so-far",
@@ -260,6 +521,85 @@
    "quote": {
     "text": "שב\"כ פוליטי, שמתעלם מהטרור היהודי ושרואה בערבים אזרחי ישראל אויב ובהצבעתם מעשה שאינו לגיטימי — אינו יכול להתקיים בישראל אפילו עוד דקה אחת.",
     "lang": "he"
+   }
+  },
+  {
+   "id": "20261207-gershon-baskin-disarming-gaza-why-not-start-deir-al-balah",
+   "slug": "gershon-baskin-disarming-gaza-why-not-start-deir-al-balah",
+   "date": "2026-12-07",
+   "writer": "gershon-baskin",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "Disarming Gaza: why not start in Deir al-Balah?",
+    "ar": "نزع سلاح غزة: لماذا لا نبدأ من دير البلح؟"
+   },
+   "outlet": {
+    "en": "Maariv",
+    "ar": "معاريف"
+   },
+   "url": "https://www.maariv.co.il/news/opinions/article-1396129",
+   "summary": {
+    "en": "Gershon Baskin writes that, while the international community struggles to agree on a plan to disarm Gaza, senior figures in Hamas's political leadership inside the Strip proposed to him, in recent conversations, starting disarmament in Deir al-Balah: governing and security powers would pass to the municipality and weapons would be handed over under international supervision. He stresses this is not an agreement and not a commitment by Hamas as a whole, but argues it deserves serious examination.\n\nInstead of making every step conditional on full disarmament first, which he says may entrench the conditions that block it, Baskin proposes beginning where progress is possible. Deir al-Balah, he writes, has an elected municipal council not controlled by Hamas that is ready to take responsibility for administration and policing. Weapons would go not to Israel but to a body under the municipality supervised by the stabilisation force, with independent verification and no parallel security apparatus left behind.\n\nIsrael, he argues, needs guarantees that weapons and infrastructure will not return; Palestinians need guarantees that disarmament brings real change in movement, aid and reconstruction. If it works, other towns may follow. The destination must be clear, he concludes; the path can be gradual, and Hamas's promises should be tested on the ground.",
+    "ar": "يكتب غيرشون باسكين أنّه، فيما يعجز المجتمع الدولي عن الاتفاق على خطة لنزع سلاح غزة، اقترح عليه قياديون في القيادة السياسية لحماس داخل القطاع، في محادثات أخيرة، البدء بنزع السلاح من دير البلح: تُنقل صلاحيات الحكم والأمن إلى البلدية ويُسلَّم السلاح تحت إشراف دولي. ويشدّد على أنّ ذلك ليس اتفاقاً ولا التزاماً من حماس ككل، لكنّه يرى أنّه يستحق الدرس الجدي.\n\nوبدل ربط كل خطوة بنزع السلاح الكامل أولاً، وهو ما قد يكرّس برأيه الظروف التي تعيقه، يقترح باسكين البدء حيث التقدّم ممكن. فدير البلح، كما يكتب، فيها مجلس بلدي منتخب لا تسيطر عليه حماس ومستعدّ لتولّي الإدارة والشرطة. ولا يُسلَّم السلاح لإسرائيل بل لهيئة تابعة للبلدية بإشراف قوة الاستقرار، مع تحقّق مستقل ومن دون أي جهاز أمني موازٍ.\n\nويرى أنّ إسرائيل تحتاج ضمانات بعدم عودة السلاح والبنى التحتية، وأنّ الفلسطينيين يحتاجون ضمانات بأنّ نزع السلاح يجلب تغييراً فعلياً في الحركة والمساعدات وإعادة الإعمار. وإذا نجحت التجربة فقد تلحق بها بلدات أخرى. ويخلص إلى أنّ الهدف يجب أن يكون واضحاً، والطريق يمكن أن يكون تدريجياً، وأنّ وعود حماس يجب أن تُختبر على الأرض."
+   },
+   "orig_title": "פירוז עזה: מדוע לא להתחיל בדיר אל-בלח?",
+   "quote": {
+    "text": "היעד חייב להיות ברור. הדרך להשגתו יכולה להיות הדרגתית.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261207-elizabeth-tsurkov-figurehead-turns-reformer",
+   "slug": "elizabeth-tsurkov-figurehead-turns-reformer",
+   "date": "2026-12-07",
+   "writer": "elizabeth-tsurkov",
+   "type": "analysis",
+   "theater": "iraq",
+   "lang": "en",
+   "title": {
+    "en": "A figurehead turns reformer",
+    "ar": "رجل الواجهة يتحوّل إلى مُصلح"
+   },
+   "outlet": {
+    "en": "New Lines Magazine",
+    "ar": "مجلة نيو لاينز"
+   },
+   "url": "https://newlinesmag.com/spotlight/a-figurehead-turns-reformer/",
+   "summary": {
+    "en": "Elizabeth Tsurkov writes that crowds across Iraq backed Prime Minister Ali al-Zaidi's reform drive on 4 December, but that structural obstacles remain and are already slowing him. Al-Zaidi, 41, a banker with no parliamentary base, was a compromise pick of the Iran-aligned Coordination Framework, whose parties wanted a weak manager, and was endorsed by judiciary chief Faeq Zaydan, who under US pressure and after the war with Iran turned against the militias. Washington backed al-Zaidi after Mohammed Shia al-Sudani refused to confront militias that attacked Gulf, American and Kurdish targets.\n\nAl-Zaidi also draws on the Sadrist Current and on Asaeb Ahl al-Haqq. With these alliances, she writes, he has dismissed officials tied to corruption and oil smuggling, moved against Kataib Hezbollah at Jurf al-Sakhar, where an Iran-brokered deal left the group in place, imposed federal control over Kurdistan's border crossings and oilfields, and ordered the return of displaced Sunnis, beginning in al-Awja.\n\nTsurkov argues that these moves are largely symbolic: deep militia influence, Iranian efforts to block Iraqi sovereignty and entrenched corruption make substantive change very difficult, and the June 2027 deadline for folding the militias into the state is unlikely to be met. Gradual reform under sustained US pressure and targeted sanctions, she concludes, is more likely to last.",
+    "ar": "تكتب إليزابيث تسوركوف أنّ حشوداً في أنحاء العراق أيّدت في 4 كانون الأول مسعى رئيس الحكومة علي الزيدي الإصلاحي، لكنّ العوائق البنيوية باقية وبدأت تبطئه. فالزيدي، 41 عاماً، مصرفي بلا قاعدة برلمانية، جاء مرشّح تسوية لـ«الإطار التنسيقي» المتحالف مع إيران الذي أرادت أحزابه مديراً ضعيفاً، وحظي بتأييد رئيس مجلس القضاء فائق زيدان الذي انقلب على الفصائل تحت الضغط الأميركي وبعد الحرب مع إيران. ودعمت واشنطن الزيدي بعدما رفض محمد شياع السوداني مواجهة فصائل هاجمت أهدافاً خليجية وأميركية وكردية.\n\nويستند الزيدي أيضاً إلى التيار الصدري و«عصائب أهل الحق». وبهذه التحالفات، كما تكتب، أقال مسؤولين مرتبطين بالفساد وتهريب النفط، وتحرّك ضد «كتائب حزب الله» في جرف الصخر حيث أبقتها صفقة رعتها إيران في مكانها، وفرض سيطرة اتحادية على منافذ كردستان الحدودية وحقولها النفطية، وأمر بعودة النازحين السنّة بدءاً من العوجة.\n\nوترى تسوركوف أنّ هذه الخطوات رمزية إلى حدّ بعيد: فنفوذ الفصائل العميق ومساعي إيران لمنع السيادة العراقية والفساد المتجذّر تجعل التغيير الجوهري صعباً جداً، ومهلة حزيران 2027 لدمج الفصائل في الدولة لن تُحترم على الأرجح. وتخلص إلى أنّ إصلاحاً تدريجياً تحت ضغط أميركي متواصل وعقوبات موجّهة أرجح أن يدوم."
+   },
+   "quote": {
+    "text": "The June 2027 deadline adopted by the U.S. and al-Zaidi for fully incorporating the militias into the Iraqi state is unlikely to be met.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261207-eden-barzoabi-eisenkot-path-power-arab-parties-survival-utj",
+   "slug": "eden-barzoabi-eisenkot-path-power-arab-parties-survival-utj",
+   "date": "2026-12-07",
+   "writer": "eden-barzoabi",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "en",
+   "title": {
+    "en": "Eisenkot's path to power runs through Arab parties, his survival through UTJ",
+    "ar": "طريق آيزنكوت إلى السلطة يمرّ عبر الأحزاب العربية، وبقاؤه عبر «يهدوت هتوراه»"
+   },
+   "outlet": {
+    "en": "The Jerusalem Post",
+    "ar": "جيروزاليم بوست"
+   },
+   "url": "https://www.jpost.com/opinion/article-917433",
+   "summary": {
+    "en": "Eden Barzoabi writes that Gadi Eisenkot's announcement, just before his mandate expired, that he can form a government is another setback for Netanyahu but not yet the end of his hold on power. Ousting him depends on two different blocs. Eisenkot's core of Yashar, the Democrats, Yisrael Beytenu and Yesh Atid holds 47 seats and needs the Arab-led parties to reach a majority: Ra'am is expected to vote for him and the Joint List to abstain or support him. Long-term stability, however, depends on the Haredi parties.\n\nThat, he argues, explains both the change camp's turn towards Shas and United Torah Judaism and Netanyahu's strategy of attacking the Arab parties while working to keep UTJ out. With Ra'am, Eisenkot can pass a narrow government even if UTJ votes against; the swearing-in was delayed to Thursday to let Haredi talks continue, which Barzoabi calls a courtesy, since a sitting prime minister holds far more leverage than a rival.\n\nHis central reading is a sequence: Eisenkot governs narrowly, brings in UTJ through a conscription compromise, then draws in a weakened Shas, cutting Netanyahu off from the partners behind his past comebacks, at the cost of some of Eisenkot's own voters. Whether Netanyahu leaves politics, he concludes, depends on that offer.",
+    "ar": "يكتب عيدن برزوابي أنّ إعلان غادي آيزنكوت، قبيل انتهاء تكليفه، قدرته على تشكيل حكومة هو انتكاسة جديدة لنتنياهو لكنه ليس بعد نهاية قبضته على السلطة. فإزاحته تتوقف على كتلتين مختلفتين: نواة آيزنكوت من «ياشار» و«الديمقراطيين» و«إسرائيل بيتنا» و«يش عتيد» تملك 47 مقعداً وتحتاج إلى الأحزاب العربية لبلوغ الأغلبية، إذ يُتوقَّع أن تصوّت «القائمة العربية الموحدة» لصالحه وأن تمتنع «القائمة المشتركة» أو تؤيّده. أمّا الاستقرار على المدى الطويل فرهن بالأحزاب الحريدية.\n\nويرى أنّ ذلك يفسّر انعطاف معسكر التغيير نحو «شاس» و«يهدوت هتوراه»، كما يفسّر استراتيجية نتنياهو في مهاجمة الأحزاب العربية والعمل على إبقاء «يهدوت هتوراه» خارج الائتلاف. فمع «الموحدة» يستطيع آيزنكوت تمرير حكومة ضيقة حتى لو صوّتت «يهدوت هتوراه» ضدها، وقد أُرجئ أداء اليمين إلى الخميس لإفساح المجال للمحادثات مع الحريديم، وهو ما يعتبره برزوابي مجاملة، لأنّ رئيس الحكومة الممسك بالسلطة يملك نفوذاً يفوق نفوذ أي منافس.\n\nوقراءته المركزية تسلسل: يحكم آيزنكوت بأغلبية ضيقة، ثم يضمّ «يهدوت هتوراه» عبر تسوية على التجنيد، ثم يستقطب «شاس» المُضعَفة، فيقطع نتنياهو عن الشركاء الذين صنعوا عوداته السابقة، ولو على حساب بعض ناخبي آيزنكوت. ويخلص إلى أنّ خروج نتنياهو من السياسة يتوقف على هذا العرض."
+   },
+   "quote": {
+    "text": "That delay is a courtesy, not a concession.",
+    "lang": "en"
    }
   },
   {
