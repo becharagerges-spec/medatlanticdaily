@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-08T19:08:11Z",
+ "updated": "2026-12-08T20:07:50Z",
  "items": [
+  {
+   "id": "20261208-1937-cheung-leaves-white-house",
+   "time": "2026-12-08T19:37:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "White House communications director Steven Cheung announces he will leave his post at the start of the new year, the latest in a string of senior departures from Trump's team.",
+   "ar": "مدير الاتصالات في البيت الأبيض ستيفن تشيونغ يعلن أنه سيغادر منصبه مطلع العام الجديد، في أحدث حلقة من سلسلة مغادرات كبار فريق ترامب.",
+   "source": {
+    "name": "Politico"
+   }
+  },
+  {
+   "id": "20261208-1908-eu-centrists-pact-2029",
+   "time": "2026-12-08T19:08:00Z",
+   "theater": "europe",
+   "status": "reported",
+   "en": "The European Parliament's centrist groups, EPP, S&D and Renew, sign an agreement to work together until 2029 and make a new EU-wide digital tax a condition for approving the long-term budget, per Politico Europe.",
+   "ar": "الكتل الوسطية في البرلمان الأوروبي، حزب الشعب الأوروبي والاشتراكيون والديمقراطيون و«تجديد أوروبا»، توقّع اتفاقاً للعمل معاً حتى 2029 وتشترط ضريبة رقمية أوروبية جديدة لإقرار الموازنة الطويلة الأمد، بحسب «بوليتيكو أوروبا».",
+   "source": {
+    "name": "Politico Europe"
+   }
+  },
+  {
+   "id": "20261208-1903-eisenkot-cabinet-shape",
+   "time": "2026-12-08T19:03:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Eisenkot's cabinet takes shape with Avigdor Liberman expected at Defence, Yair Lapid at Foreign Affairs and Yaakov Asher at Interior, as talks with United Torah Judaism continue, per Channel 12.",
+   "ar": "حكومة آيزنكوت تتبلور مع توقّع تولّي أفيغدور ليبرمان الدفاع ويائير لابيد الخارجية ويعقوب آشر الداخلية، فيما تستمر المفاوضات مع «يهدوت هتوراه»، بحسب القناة 12.",
+   "source": {
+    "name": "Channel 12 via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkots-cabinet-takes-shape-as-utj-talks-continue/"
+   }
+  },
   {
    "id": "20261208-1848-israel-tropper-resigns",
    "time": "2026-12-08T18:48:00Z",
@@ -30,11 +64,11 @@
    "time": "2026-12-08T17:40:00Z",
    "theater": "lebanon",
    "status": "confirmed",
-   "en": "Hezbollah calls a general shutdown across Lebanon and popular protests from 9 am on Wednesday, including a gathering outside the Grand Serail, after President Aoun referred the Dahr al-Baidar explosives case to the Judicial Council.",
-   "ar": "حزب الله يدعو إلى إقفال عام في كل المناطق اللبنانية وتحركات شعبية اعتباراً من التاسعة صباح الأربعاء، بينها تجمّع أمام السراي الحكومي، بعد إحالة الرئيس عون ملف متفجرات ضهر البيدر إلى المجلس العدلي.",
+   "en": "A statement attributed to Hezbollah calling a general shutdown across Lebanon on Wednesday circulates widely; Hezbollah's media relations office later denies issuing any such statement, per MTV and Beirut 24.",
+   "ar": "بيان منسوب إلى حزب الله يدعو إلى إقفال عام في لبنان يوم الأربعاء ينتشر على نطاق واسع، ثم تنفي العلاقات الإعلامية في الحزب إصدار أي بيان بهذا الشأن، بحسب «إم تي في» و«بيروت 24».",
    "source": {
-    "name": "Masrawy",
-    "url": "https://www.masrawy.com/news/news_publicaffairs/details/2026/12/8/3091111/%D8%A8%D8%B3%D8%A8%D8%A8-%D8%B6%D9%87%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%AF%D8%B1-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%87-%D8%A5%D9%84%D9%89-%D8%A5%D9%82%D9%81%D8%A7%D9%84-%D8%B9%D8%A7%D9%85-%D9%81%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%BA%D8%AF%D8%A7-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1"
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/news/1766493"
    }
   },
   {
@@ -167,6 +201,18 @@
    }
   },
   {
+   "id": "20261208-1243-irgc-tanker-mine-khasab",
+   "time": "2026-12-08T12:43:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards navy says a tanker on an 'unauthorized' route exploded and caught fire after hitting mines north of Oman's Khasab port on Tuesday; it names no vessel, per Xinhua.",
+   "ar": "بحرية الحرس الثوري الإيراني تقول إن ناقلة سلكت مساراً «غير مرخّص» انفجرت واشتعلت بعد اصطدامها بألغام شمال ميناء خصب العُماني الثلاثاء، من دون تسمية السفينة، بحسب «شينخوا».",
+   "source": {
+    "name": "Xinhua",
+    "url": "https://english.news.cn/20261208/8e4ba74c174f451eba642747f05efd15/c.html"
+   }
+  },
+  {
    "id": "20261208-1203-houthi-drone-khamis-mushait",
    "time": "2026-12-08T12:03:00Z",
    "theater": "saudi",
@@ -236,6 +282,18 @@
    "source": {
     "name": "Naharnet",
     "url": "https://www.naharnet.com/stories/en/324287-aoun-signs-decree-referring-dahr-al-baidar-case-to-judicial-council"
+   }
+  },
+  {
+   "id": "20261208-1050-berri-warns-aoun",
+   "time": "2026-12-08T10:50:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Speaker Nabih Berri phones President Aoun to warn that referring the Dahr al-Baidar explosives case to the Judicial Council endangers national unity and civil peace, and urges him to correct course.",
+   "ar": "رئيس مجلس النواب نبيه بري يتصل بالرئيس عون محذّراً من أن إحالة ملف متفجّرات ضهر البيدر إلى المجلس العدلي تهدّد الوحدة الوطنية والسلم الأهلي، ويدعوه إلى تصحيح المسار.",
+   "source": {
+    "name": "LBCI",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/971673/berri-urges-aoun-to-address-fallout-from-cabinet-decision-on-dahr-al-b/en"
    }
   },
   {
@@ -1625,30 +1683,6 @@
    "source": {
     "name": "Xinhua",
     "url": "https://english.news.cn/20261206/0e013a9481c04b74969c441e05b5973b/c.html"
-   }
-  },
-  {
-   "id": "20261205-1931-hasan-executed-fort-hood",
-   "time": "2026-12-05T19:31:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Fort Hood gunman Nidal Hasan, who killed 13 people in 2009, is executed by firing squad at Fort Hood, the US military's first execution since 1961.",
-   "ar": "إعدام نضال حسن، منفّذ هجوم فورت هود الذي قتل 13 شخصاً عام 2009، رمياً بالرصاص في القاعدة نفسها، في أول إعدام ينفّذه الجيش الأميركي منذ 1961.",
-   "source": {
-    "name": "AP via OPB",
-    "url": "https://www.opb.org/article/2026/12/05/nidal-hasan-fort-hood-execution/"
-   }
-  },
-  {
-   "id": "20261205-1919-irgc-five-tankers-fire-hormuz",
-   "time": "2026-12-05T19:19:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards navy says 5 tankers exploded and caught fire east of Hormuz during ship-to-ship crude transfers on a route it bans; it names no vessels.",
-   "ar": "بحرية الحرس الثوري الإيراني تقول إن 5 ناقلات نفط انفجرت واشتعلت فيها النيران شرق مضيق هرمز خلال نقل خام من سفينة إلى أخرى على مسار تحظره، من دون تسمية السفن.",
-   "source": {
-    "name": "AFP via Arab News",
-    "url": "https://www.arabnews.com/middle-east/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-3015317"
    }
   }
  ]
