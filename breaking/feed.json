@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-08T04:07:44Z",
+ "updated": "2026-12-08T05:08:05Z",
  "items": [
+  {
+   "id": "20261208-0430-yemen-govt-taiz-airstrikes",
+   "time": "2026-12-08T04:30:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Yemeni government forces say warplanes carried out 23 air strikes in Taiz on Monday, killing more than 100 Houthi fighters; the claim is not independently confirmed (per Al Jazeera).",
+   "ar": "القوات الحكومية اليمنية تقول إن الطائرات الحربية نفّذت 23 غارة على تعز يوم الإثنين وقتلت أكثر من 100 مقاتل حوثي، من دون تأكيد مستقل («الجزيرة»).",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+   }
+  },
+  {
+   "id": "20261208-0244-china-november-exports",
+   "time": "2026-12-08T02:44:00Z",
+   "theater": "china",
+   "status": "confirmed",
+   "en": "China's November exports rise 30.2% year on year and imports 41.8%, pushing the trade surplus for the first 11 months of 2026 to a record $1.16 trillion.",
+   "ar": "صادرات الصين ترتفع 30.2% على أساس سنوي في تشرين الثاني والواردات 41.8%، ما يرفع الفائض التجاري في الأشهر الـ11 الأولى من 2026 إلى مستوى قياسي بلغ 1.16 تريليون دولار.",
+   "source": {
+    "name": "AP via ABC News",
+    "url": "https://abcnews.com/Business/wireStory/chinas-trade-surplus-edges-closer-years-record-november-138743614"
+   }
+  },
+  {
+   "id": "20261208-0145-trump-no-need-deal-iran",
+   "time": "2026-12-08T01:45:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump says at the Kennedy Center Honors that Iran is 'at the end of the road' and 'we don't need to deal with Iran anymore. They have no oil.'",
+   "ar": "ترامب يقول على هامش حفل تكريمات مركز كينيدي إن إيران «في نهاية الطريق» و«لم نعد بحاجة إلى التعامل مع إيران، فليس لديها نفط».",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+   }
+  },
   {
    "id": "20261208-0049-democrats-funding-iran-war",
    "time": "2026-12-08T00:49:00Z",
@@ -23,6 +59,30 @@
    "source": {
     "name": "Axios",
     "url": "https://www.axios.com/2026/12/07/netanyahu-defense-minister-falsely-claims-iran-attack"
+   }
+  },
+  {
+   "id": "20261207-2319-us-delists-8-iran-tankers",
+   "time": "2026-12-07T23:19:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "The US Treasury removes 8 Iran-linked tankers from its sanctions list, apparently clearing the way for the ageing ships to be scrapped, Reuters reports.",
+   "ar": "وزارة الخزانة الأميركية تشطب 8 ناقلات مرتبطة بإيران من لائحة العقوبات، في خطوة تبدو تمهيداً لتفكيك هذه السفن القديمة، بحسب رويترز.",
+   "source": {
+    "name": "Reuters via Al-Monitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/us-removes-8-iran-linked-tankers-sanctions-list-appearing-clear-way-scrapping"
+   }
+  },
+  {
+   "id": "20261207-2316-unsc-iran-nuclear-meeting",
+   "time": "2026-12-07T23:16:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "The UN Security Council votes 11–2 to hold a meeting on Iran's nuclear programme over Chinese and Russian objections; Iran boycotts the session and sends a letter rejecting it.",
+   "ar": "مجلس الأمن الدولي يصوّت بـ11 صوتاً مقابل 2 على عقد جلسة بشأن البرنامج النووي الإيراني رغم اعتراض الصين وروسيا، وإيران تقاطع الجلسة وتبعث برسالة ترفضها.",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
    }
   },
   {
@@ -1567,29 +1627,6 @@
    "source": {
     "name": "The National",
     "url": "https://www.thenationalnews.com/news/mena/2026/12/05/lebanese-army-and-hezbollah-hold-talks-as-groups-unrest-spreads-east/"
-   }
-  },
-  {
-   "id": "20261205-0457-fujian-tunnel-fire-26-dead",
-   "time": "2026-12-05T04:57:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "A truck fire in the Jikeng tunnel on the Shenyang–Haikou expressway in China's Fujian province kills 26 people and sends 4 to hospital, state broadcaster CCTV says.",
-   "ar": "حريق شاحنة في نفق جيكينغ على الطريق السريع شنيانغ–هايكو في مقاطعة فوجيان الصينية يقتل 26 شخصاً ويُدخل 4 إلى المستشفى، بحسب التلفزيون الرسمي «سي سي تي في».",
-   "source": {
-    "name": "Reuters via RTÉ",
-    "url": "https://www.rte.ie/news/world/2026/1205/1601781-truck-fire-china/"
-   }
-  },
-  {
-   "id": "20261205-0436-waltz-press-secretary",
-   "time": "2026-12-05T04:36:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump names UN Ambassador Mike Waltz as the next White House press secretary, starting 1 January; the post has been vacant since mid-October.",
-   "ar": "ترامب يعيّن السفير لدى الأمم المتحدة مايك والتز متحدثاً باسم البيت الأبيض اعتباراً من 1 كانون الثاني، بعد شغور المنصب منذ منتصف تشرين الأول.",
-   "source": {
-    "name": "AP"
    }
   }
  ]
