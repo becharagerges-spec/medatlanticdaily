@@ -1,15 +1,40 @@
 {
- "updated": "2026-12-08T11:07:11Z",
+ "updated": "2026-12-08T12:07:58Z",
  "items": [
+  {
+   "id": "20261208-1203-houthi-drone-khamis-mushait",
+   "time": "2026-12-08T12:03:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says a Houthi drone hit a gas station in Khamis Mushait, injuring 4 people, and that another drone heading to western Saudi Arabia was intercepted.",
+   "ar": "التحالف بقيادة السعودية يعلن أن مسيّرة حوثية أصابت محطة وقود في خميس مشيط ما أدى إلى إصابة 4 أشخاص، وأنه اعترض مسيّرة أخرى كانت متجهة نحو غرب المملكة.",
+   "source": {
+    "name": "Reuters via Devdiscourse",
+    "url": "https://www.devdiscourse.com/article/international/4018294-houthi-drone-targets-saudi-gas-station-four-people-reported-injured-coalition-says"
+   }
+  },
+  {
+   "id": "20261208-1100-aoun-decree-dahr-baidar",
+   "time": "2026-12-08T11:00:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "President Joseph Aoun signs the decree referring the Dahr al-Baidar explosives case to the Judicial Council, a week after the cabinet approved it despite Hezbollah protests.",
+   "ar": "الرئيس جوزاف عون يوقّع مرسوم إحالة ملف متفجرات ضهر البيدر إلى المجلس العدلي، بعد أسبوع على إقرار الحكومة الإحالة رغم احتجاجات حزب الله.",
+   "source": {
+    "name": "Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324287-aoun-signs-decree-referring-dahr-al-baidar-case-to-judicial-council"
+   }
+  },
   {
    "id": "20261208-0940-saxony-anhalt-afd-vote",
    "time": "2026-12-08T09:40:00Z",
    "theater": "europe",
    "status": "confirmed",
-   "en": "AfD's Ulrich Siegmund fails to win an absolute majority in the first vote for Saxony-Anhalt's governor, blocking for now the first far-right state government since the Nazi era, AP reports.",
-   "ar": "مرشّح «البديل من أجل ألمانيا» أولريش زيغموند يفشل في نيل الغالبية المطلقة في الجولة الأولى لانتخاب رئيس حكومة ولاية ساكسونيا-أنهالت، ما يحول مؤقتاً دون أول حكومة ولاية لليمين المتطرف منذ الحقبة النازية («أسوشييتد برس»).",
+   "en": "AfD's Ulrich Siegmund is elected premier of Saxony-Anhalt on the second ballot with 44 of 89 votes, the first far-right state government in Germany since the Nazi era, AFP reports.",
+   "ar": "مرشّح «البديل من أجل ألمانيا» أولريش زيغموند يُنتخب رئيساً لحكومة ولاية ساكسونيا-أنهالت في الجولة الثانية بـ44 صوتاً من 89، في أول حكومة ولاية لليمين المتطرف في ألمانيا منذ الحقبة النازية («فرانس برس»).",
    "source": {
-    "name": "AP"
+    "name": "AFP via RTÉ",
+    "url": "https://www.rte.ie/news/world/2026/1208/1602118-germany-politics/"
    }
   },
   {
@@ -1579,66 +1604,6 @@
    "source": {
     "name": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"
-   }
-  },
-  {
-   "id": "20261205-1159-qatar-pm-doha-forum-iran",
-   "time": "2026-12-05T11:59:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "Qatar's Prime Minister tells the Doha Forum that Qatar, Pakistan and other mediators are trying everything to end the Iran war; talks have progressed but there is no agreement yet.",
-   "ar": "رئيس وزراء قطر يقول في منتدى الدوحة إن قطر وباكستان ووسطاء آخرين يبذلون كل ما في وسعهم لإنهاء الحرب على إيران، وإن المحادثات تقدّمت لكن لا اتفاق حتى الآن.",
-   "source": {
-    "name": "Euronews",
-    "url": "https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens"
-   }
-  },
-  {
-   "id": "20261205-1154-salam-boot-taif-treason",
-   "time": "2026-12-05T11:54:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "PM Nawaf Salam says a photo of protesters raising a military boot over the Taif Agreement is a threat of strife, and that anyone who takes pride in it commits 'high treason'.",
-   "ar": "رئيس الحكومة نواف سلام يقول إن صورة لمتظاهرين يرفعون حذاءً عسكرياً فوق اتفاق الطائف تهديد بالفتنة، وإن من يتباهى بها يرتكب «الخيانة العظمى».",
-   "source": {
-    "name": "LBCI",
-    "url": "https://www.lbcgroup.tv/news/breaking-news/971232/سلام-أخطر-ما-رأيته-اليوم-صورة-يظهر-فيها-متظاهرون-يرفعون-حذاءً-عسكرياً/ar"
-   }
-  },
-  {
-   "id": "20261205-1150-naftogaz-sites-hit",
-   "time": "2026-12-05T11:50:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Naftogaz says Russian strikes hit its gas production sites in Dnipropetrovsk and Kharkiv regions and oil and gas facilities in Kirovohrad, starting fires; one site was struck twice, with no staff hurt.",
-   "ar": "«نفتوغاز» تقول إن ضربات روسية أصابت مواقع لإنتاج الغاز في منطقتي دنيبروبيتروفسك وخاركيف ومنشآت نفط وغاز في كيروفوهراد وأشعلت حرائق، وقد ضُرب أحد المواقع مرتين من دون إصابات بين العاملين.",
-   "source": {
-    "name": "Naftogaz via LB.ua",
-    "url": "https://en.lb.ua/news/2026/12/05/52996_russia_launches_large-scale.html"
-   }
-  },
-  {
-   "id": "20261205-1130-qassem-speech-us-dictates",
-   "time": "2026-12-05T11:30:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Hezbollah chief Naim Qassem says protests will continue, demands the government drop the Dahr al-Baidar referral to the Judicial Council and free detainees or lose its legitimacy, and says the army seeks no clash.",
-   "ar": "الأمين العام لحزب الله نعيم قاسم يعلن استمرار التحركات، ويطالب الحكومة بالتراجع عن إحالة ملف ضهر البيدر إلى المجلس العدلي والإفراج عن الموقوفين وإلا فقدت شرعيتها، ويؤكد أن الجيش لا يريد التصادم.",
-   "source": {
-    "name": "Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324236-qassem-vows-to-continue-protests-against-government-decisions"
-   }
-  },
-  {
-   "id": "20261205-1123-army-reinforces-airport-road",
-   "time": "2026-12-05T11:23:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Lebanon's army sends reinforcements and armoured vehicles to Beirut airport road and its entrances ahead of Hezbollah-called protests after Qassem's speech, per Beirut 24.",
-   "ar": "الجيش اللبناني يرسل تعزيزات وآليات مدرّعة إلى طريق مطار بيروت ومداخله قبيل تحرّكات دعا إليها حزب الله بعد كلمة قاسم، بحسب «بيروت 24».",
-   "source": {
-    "name": "Beirut 24",
-    "url": "https://www.beirut24.org/2026/12/05/%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2%D8%A7%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D9%91%D8%A9-%D9%83%D8%A8%D9%8A%D8%B1%D8%A9-%D9%84%D9%84%D8%AC%D9%8A%D8%B4-%D8%A8%D8%A7%D8%AA%D9%91%D8%AC%D8%A7%D9%87-%D9%85/"
    }
   }
  ]
