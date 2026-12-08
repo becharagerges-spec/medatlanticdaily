@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-07T22:08:06Z",
+ "updated": "2026-12-08T00:08:27Z",
  "items": [
+  {
+   "id": "20261207-2245-bessent-iran-oil-income",
+   "time": "2026-12-07T22:45:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "US Treasury Secretary Scott Bessent says on X that Iran will lose all of its oil income by the end of December, for the first time in 47 years.",
+   "ar": "وزير الخزانة الأميركي سكوت بيسنت يقول عبر «إكس» إن إيران ستخسر كامل عائداتها النفطية بحلول نهاية كانون الأول، للمرة الأولى منذ 47 عاماً.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/iran-will-lose-all-oil-income-by-end-of-the-month-us-treasury-secretary"
+   }
+  },
+  {
+   "id": "20261207-2216-state-dept-shifts-hack",
+   "time": "2026-12-07T22:16:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US State Department shut down SHIFTS, the payment system its embassies use for payroll and housing, after a breach about two weeks ago, NBC reports; an official says the flaw was patched.",
+   "ar": "وزارة الخارجية الأميركية أوقفت نظام الدفع SHIFTS الذي تعتمده سفاراتها للرواتب والسكن إثر اختراق قبل نحو أسبوعين، بحسب «إن بي سي»؛ ومسؤول يقول إن الثغرة سُدّت.",
+   "source": {
+    "name": "Reuters via AOL",
+    "url": "https://www.aol.com/articles/us-state-department-payment-tool-221615000.html"
+   }
+  },
   {
    "id": "20261207-1937-trump-shutdown-troops-ukraine",
    "time": "2026-12-07T19:37:00Z",
@@ -269,8 +293,8 @@
    "time": "2026-12-07T11:55:00Z",
    "theater": "markets",
    "status": "confirmed",
-   "en": "Tesla ends talks on a combination with SpaceX after the two companies failed to agree on terms including valuation, and dissolves its special committee, a regulatory filing shows.",
-   "ar": "تسلا تُنهي المحادثات بشأن الاندماج مع سبيس إكس بعد تعذّر الاتفاق على الشروط ومنها التقييم، وتحلّ لجنتها الخاصة، بحسب إفصاح تنظيمي.",
+   "en": "Tesla ends talks on a combination with SpaceX after failing to agree on terms including valuation; Tesla shares close down 10.4% and the S&P 500 falls 1%.",
+   "ar": "تسلا تُنهي محادثات الاندماج مع سبيس إكس بعد تعذّر الاتفاق على الشروط ومنها التقييم؛ وسهم تسلا يُغلق متراجعاً 10.4% ومؤشر S&P 500 يهبط 1%.",
    "source": {
     "name": "Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-terminates-talks-with-spacex-on-combination"
@@ -1566,54 +1590,6 @@
    "source": {
     "name": "US Department of War",
     "url": "https://www.war.gov/News/News-Stories/Article/Article/4669438/trump-highlights-military-successes-during-defense-forum/"
-   }
-  },
-  {
-   "id": "20261204-2338-europe-ukraine-us-align-peace-talks",
-   "time": "2026-12-04T23:38:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "EU, NATO, E5 security advisers, Ukraine's negotiators and US envoys Kushner and Witkoff meet to align positions; the European Commission says they are 'fully prepared' for peace talks with Russia.",
-   "ar": "الاتحاد الأوروبي والناتو ومستشارو الأمن في دول الخمس الأوروبية والمفاوضون الأوكرانيون والمبعوثان الأميركيان كوشنر وويتكوف يجتمعون لتنسيق المواقف، والمفوضية الأوروبية تقول إنهم «جاهزون تماماً» لمحادثات سلام مع روسيا.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/"
-   }
-  },
-  {
-   "id": "20261204-2317-f16-down-hormuz-pilot-rescued",
-   "time": "2026-12-04T23:17:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "CENTCOM says the US F-16 that went down near the Strait of Hormuz on 4 December was downed by 'incorrect targeting' from another US aircraft; the pilot ejected and is in good condition.",
-   "ar": "القيادة المركزية الأميركية تقول إن مقاتلة F-16 الأميركية التي سقطت قرب مضيق هرمز في 4 كانون الأول أُسقطت بـ«استهداف خاطئ» من طائرة أميركية أخرى، وإن الطيار قفز منها وحالته جيدة.",
-   "source": {
-    "name": "AP",
-    "url": "https://abc7.com/post/us-military-says-f16-went-down-mideast-incorrect-targeting-by-another-american-aircraft/20125750/"
-   }
-  },
-  {
-   "id": "20261204-2259-coalition-ballistic-missile-riyadh",
-   "time": "2026-12-04T22:59:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The Saudi-led coalition says its air defences intercepted and destroyed a Houthi ballistic missile and a drone fired toward the Riyadh region early Saturday, the third straight night of attacks on the capital.",
-   "ar": "التحالف بقيادة السعودية يعلن أن دفاعاته الجوية اعترضت ودمّرت صاروخاً باليستياً وطائرة مسيّرة أطلقهما الحوثيون باتجاه منطقة الرياض فجر السبت، في ثالث ليلة متتالية من الهجمات على العاصمة.",
-   "source": {
-    "name": "Arab News",
-    "url": "https://www.arabnews.com/saudi-arabia/air-defenses-down-houthi-missile-drone-targeting-riyadh-3015302"
-   }
-  },
-  {
-   "id": "20261204-2238-holler-resigns-state-dept",
-   "time": "2026-12-04T22:38:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Dan Holler, the State Department counselor and Rubio aide who led the US delegation in Israel-Lebanon talks, will resign once a replacement is found, likely in January, AP reports.",
-   "ar": "دان هولر، مستشار وزارة الخارجية الأميركية ومساعد روبيو الذي ترأّس الوفد الأميركي في المحادثات الإسرائيلية-اللبنانية، سيستقيل فور تعيين بديل، على الأرجح في كانون الثاني، بحسب «أسوشيتد برس».",
-   "source": {
-    "name": "AP",
-    "url": "https://www.clickondetroit.com/news/politics/2026/12/04/top-rubio-aide-becomes-the-latest-senior-official-to-leave-us-state-department/"
    }
   }
  ]
