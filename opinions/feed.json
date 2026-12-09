@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-08T05:22:07Z",
+ "updated": "2026-12-09T05:20:05Z",
  "writers": [
+  {
+   "slug": "abdel-moneim-said",
+   "name": {
+    "en": "Abdel Moneim Said",
+    "ar": "عبد المنعم سعيد"
+   },
+   "role": {}
+  },
   {
    "slug": "abdullah-bin-bijad-al-otaibi",
    "name": {
@@ -45,6 +53,25 @@
    "role": {}
   },
   {
+   "slug": "andrew-tabler",
+   "name": {
+    "en": "Andrew Tabler",
+    "ar": "أندرو تابلر"
+   },
+   "role": {}
+  },
+  {
+   "slug": "arik-rudnitzky",
+   "name": {
+    "en": "Arik Rudnitzky",
+    "ar": "أريك رودنيتسكي"
+   },
+   "role": {
+    "en": "Director of the Konrad Adenauer Program for Jewish-Arab Cooperation, Moshe Dayan Center, Tel Aviv University",
+    "ar": "مدير برنامج كونراد أديناور للتعاون اليهودي العربي، مركز موشيه دايان، جامعة تل أبيب"
+   }
+  },
+  {
    "slug": "ben-caspit",
    "name": {
     "en": "Ben Caspit",
@@ -83,6 +110,17 @@
    "role": {
     "en": "Publisher and Editor-in-Chief",
     "ar": "ناشر ورئيس تحرير"
+   }
+  },
+  {
+   "slug": "diyar-amin",
+   "name": {
+    "en": "Diyar Amin",
+    "ar": "ديار أمين"
+   },
+   "role": {
+    "en": "PhD in International Relations, University of Kent",
+    "ar": "دكتوراه في العلاقات الدولية من جامعة كنت"
    }
   },
   {
@@ -165,6 +203,14 @@
    }
   },
   {
+   "slug": "jad-fayad",
+   "name": {
+    "en": "Jad H. Fayad",
+    "ar": "جاد ح. فياض"
+   },
+   "role": {}
+  },
+  {
    "slug": "jomaa-bouklib",
    "name": {
     "en": "Jomaa Bouklib",
@@ -206,6 +252,14 @@
    }
   },
   {
+   "slug": "mohamed-fahmy",
+   "name": {
+    "en": "Mohamed Fahmy",
+    "ar": "محمد فهمي"
+   },
+   "role": {}
+  },
+  {
    "slug": "mohammed-faisal-al-dosari",
    "name": {
     "en": "Mohammed Faisal Al-Dosari",
@@ -228,6 +282,17 @@
     "ar": "ناصر زيدان"
    },
    "role": {}
+  },
+  {
+   "slug": "nawal-al-hosany",
+   "name": {
+    "en": "Nawal Al-Hosany",
+    "ar": "نوال الحوسني"
+   },
+   "role": {
+    "en": "Permanent Representative of the UAE to the International Renewable Energy Agency (IRENA)",
+    "ar": "المندوبة الدائمة لدولة الإمارات لدى الوكالة الدولية للطاقة المتجددة (إيرينا)"
+   }
   },
   {
    "slug": "pesach-wolicki",
@@ -258,6 +323,17 @@
     "ar": "راغدة درغام"
    },
    "role": {}
+  },
+  {
+   "slug": "raz-zimmt",
+   "name": {
+    "en": "Raz Zimmt",
+    "ar": "راز تسيمت"
+   },
+   "role": {
+    "en": "Director of the Iran and the Shiite Axis programme, Institute for National Security Studies (INSS)",
+    "ar": "مدير برنامج إيران والمحور الشيعي في معهد دراسات الأمن القومي (INSS)"
+   }
   },
   {
    "slug": "ron-ben-yishai",
@@ -296,9 +372,152 @@
     "en": "Geopolitical risk analyst specialising in Iraq; Associate Fellow, RUSI",
     "ar": "محلل مخاطر جيوسياسية متخصص في العراق، وزميل مشارك في المعهد الملكي للخدمات المتحدة (روسي)"
    }
+  },
+  {
+   "slug": "trita-parsi-rawan-abhari",
+   "name": {
+    "en": "Trita Parsi and Rawan Abhari",
+    "ar": "تريتا بارسي وروان أبهاري"
+   },
+   "role": {
+    "en": "Executive Vice President and Advocacy Associate, Quincy Institute for Responsible Statecraft",
+    "ar": "نائب الرئيس التنفيذي ومساعدة المناصرة في معهد كوينسي لفن الحكم المسؤول"
+   }
   }
  ],
  "items": [
+  {
+   "id": "20261209-raz-zimmt-tehran-they-are-trying-learn-how-read-eisenkot",
+   "slug": "raz-zimmt-tehran-they-are-trying-learn-how-read-eisenkot",
+   "date": "2026-12-09",
+   "writer": "raz-zimmt",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "In Tehran, they are trying to learn how to read Eisenkot",
+    "ar": "في طهران يحاولون تعلّم كيفية قراءة آيزنكوت"
+   },
+   "outlet": {
+    "en": "Yedioth Ahronoth (ynet)",
+    "ar": "يديعوت أحرونوت (واي نت)"
+   },
+   "url": "https://www.ynet.co.il/news/article/sjumi6rg7l",
+   "summary": {
+    "en": "Raz Zimmt writes that Iranian Foreign Minister Abbas Araghchi, asked at a Doha forum on 5 December whether an Israeli government without Netanyahu would change anything for Iran, said he did not think so and that Tehran does not care who runs Israel; among Iranian commentators, however, he finds a more complex debate over whether an Eisenkot-led government would lower the risk of another confrontation or make it easier for Israel to rally support against Iran. He sets out the positions: commentator Hassan Hanizadeh sees Eisenkot as an experienced soldier less inclined to initiate military moves; Mahdi Mohammadi, adviser to the parliament speaker, argues the change removes an obstacle to a strike and credits Eisenkot and Trump with broader agreement than Trump had with Netanyahu; the hardline site Mashregh says the decisive shift to direct confrontation has already happened, so restoring deterrence remains a strategic need, while noting Eisenkot sets a higher bar for a strike and prefers to contain the nuclear programme over time. Rahman Ghahremanpour, in Etemad, says the key question is Eisenkot's influence on Trump, given his thinner diplomatic experience and a more fragile coalition; Ahmad Zeidabadi says Eisenkot helps Iran only if a comprehensive deal with Washington is negotiated, and in a war could be more dangerous because he could rally wider support. Zimmt concludes that both camps urge lower expectations: Eisenkot may change how Israel coordinates with Washington and its threshold for force, but whether the conflict moves to a settlement or another round will be decided mainly in Tehran and Washington, less in Jerusalem.",
+    "ar": "يكتب راز تسيمت أن وزير الخارجية الإيراني عباس عراقجي، حين سُئل في منتدى الدوحة في 5 كانون الأول/ديسمبر عمّا إذا كانت حكومة إسرائيلية من دون نتنياهو ستغيّر شيئاً بالنسبة إلى إيران، أجاب بأنه لا يعتقد ذلك وأن طهران لا يهمّها من يدير إسرائيل؛ لكنه يرصد بين المعلّقين الإيرانيين نقاشاً أكثر تعقيداً حول ما إذا كانت حكومة برئاسة آيزنكوت ستخفّض خطر مواجهة جديدة أم ستسهّل على إسرائيل حشد التأييد ضد إيران. ويعرض المواقف: المعلّق حسن هاني‌زاده يرى في آيزنكوت عسكرياً متمرّساً أقل ميلاً إلى المبادرة بخطوات عسكرية، وبالتالي تهديداً أصغر؛ ومهدي محمدي، مستشار رئيس البرلمان، يرى أن التغيير يزيل عقبة أمام ضربة وينسب إلى آيزنكوت وترامب توافقاً أوسع مما كان بين ترامب ونتنياهو؛ وموقع «مشرق» المتشدد يقول إن التحول الحاسم إلى المواجهة المباشرة قد حدث، فيبقى ترميم الردع حاجة استراتيجية، مع إقراره بأن آيزنكوت يضع عتبة أعلى للضربة ويفضّل احتواء البرنامج النووي على المدى الطويل. ويقول رحمن قهرمان‌پور في صحيفة «اعتماد» إن السؤال الحاسم هو مدى تأثير آيزنكوت على ترامب، نظراً إلى خبرته الدبلوماسية الأقل وائتلافه الأكثر هشاشة؛ ويرى أحمد زيدآبادي أن آيزنكوت يفيد إيران فقط إذا جرى التفاوض على اتفاق شامل مع واشنطن، وأنه قد يكون في حال الحرب أخطر لأنه قادر على حشد تأييد أوسع. ويخلص تسيمت إلى أن المعسكرين يدعوان إلى خفض التوقعات: قد يغيّر آيزنكوت طريقة تنسيق إسرائيل مع واشنطن وعتبتها لاستخدام القوة، لكن ما إذا كان الصراع سيتجه إلى تسوية أو إلى جولة قتال جديدة سيُحسم أساساً في طهران وواشنطن، وبدرجة أقل في القدس."
+   },
+   "orig_title": "בטהרן מנסים ללמוד איך לקרוא את איזנקוט",
+   "quote": {
+    "text": "אבל בשבועות ובחודשים הקרובים, השאלה אם העימות יתקדם להסדרה או יידרדר לסבב לחימה נוסף תוכרע בעיקר בהחלטות שיתקבלו בטהרן ובוושינגטון, ופחות בירושלים.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261209-haaretz-editorial-deal-with-sanctions-threat",
+   "slug": "haaretz-editorial-deal-with-sanctions-threat",
+   "date": "2026-12-09",
+   "writer": "haaretz-editorial",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "Deal with the sanctions threat",
+    "ar": "معالجة تهديد العقوبات"
+   },
+   "outlet": {
+    "en": "Haaretz",
+    "ar": "هآرتس"
+   },
+   "url": "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-09/ty-article-opinion/000001a2-56c2-d3eb-a3af-56f73a4d0000",
+   "summary": {
+    "en": "Haaretz's editorial says the new government's list of immediate tasks after it is sworn in includes an urgent one: removing the sanctions threats to Israel's economy and banking system. Britain, it writes, is leading a move to sanction settlement products and any business, from construction firms to banks, that serves building in the E1 area near Ma'ale Adumim. It blames Finance Minister Bezalel Smotrich, who it says sees E1 building as the key to eliminating the possibility of a Palestinian state; Europeans, troubled by the plan, by growing Jewish terror in the West Bank and by the humanitarian situation in Gaza, see sanctions as a last resort. Britain heads a group of 12 countries, and, citing the Jewish People Policy Institute, the editorial says 93 national sanctions are in force, half of them financial, led by Spain, the US, Turkey, Belgium and Britain. Many Israelis shrug them off, it says, but sanctions on banks could paralyse businesses and force layoffs. It quotes Bank of Israel Governor Amir Yaron warning that sanctions seeping into the banking system would be most severe and that any government will have to deal with it immediately, and says outgoing Prime Minister Benjamin Netanyahu belittled the threats, even proposing a crypto 'bypass economy'. The next government, it concludes, must act at once to cancel the E1 building plan and deal with rampant Jewish terror in the West Bank, a task that leaves it no hundred days' grace.",
+    "ar": "تقول افتتاحية «هآرتس» إن قائمة المهام الفورية للحكومة الجديدة بعد أدائها اليمين تتضمن مهمة عاجلة: إزالة تهديدات العقوبات عن الاقتصاد الإسرائيلي والنظام المصرفي. وتكتب أن بريطانيا تقود تحركاً لفرض عقوبات على منتجات المستوطنات وعلى أي جهة تجارية، من شركات البناء إلى المصارف، تقدّم خدمات للبناء في المنطقة E1 قرب معاليه أدوميم. وتحمّل المسؤولية لوزير المالية بتسلئيل سموتريتش، الذي ترى أنه يعدّ البناء في E1 مفتاحاً لإلغاء إمكانية قيام دولة فلسطينية؛ أما الأوروبيون، القلقون من الخطة ومن الإرهاب اليهودي المتصاعد في الضفة الغربية ومن الوضع الإنساني في غزة، فيرون في العقوبات ملاذاً أخيراً. وتقول إن بريطانيا تترأس مجموعة من 12 دولة، ونقلاً عن معهد سياسات الشعب اليهودي، إن 93 عقوبة وطنية سارية حالياً، نصفها مالية، تتصدرها إسبانيا والولايات المتحدة وتركيا وبلجيكا وبريطانيا. وتضيف أن كثيراً من الإسرائيليين لا يكترثون لها، لكن العقوبات على المصارف قد تشلّ الشركات وتجبرها على تسريح العمال. وتنقل عن محافظ بنك إسرائيل أمير يارون تحذيره من أن تسرّب العقوبات إلى النظام المصرفي سيكون بالغ الخطورة وأن أي حكومة ستضطر إلى معالجته فوراً، وتقول إن رئيس الوزراء المنتهية ولايته بنيامين نتنياهو استخفّ بهذه التهديدات، بل اقترح «اقتصاد التفاف» قائماً على العملات المشفّرة. وتخلص إلى أن على الحكومة المقبلة أن تتحرك فوراً لإلغاء خطة البناء في E1 ومعالجة الإرهاب اليهودي المستشري في الضفة، وهي مهمة لا تترك لها مئة يوم من السماح."
+   },
+   "orig_title": "לטפל באיום הסנקציות",
+   "quote": {
+    "text": "זו משימה דחופה וחשובה, שלא מותירה לממשלה החדשה מאה ימי חסד.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261209-abdel-moneim-said-test-four-half-arab-nation-states",
+   "slug": "abdel-moneim-said-test-four-half-arab-nation-states",
+   "date": "2026-12-09",
+   "writer": "abdel-moneim-said",
+   "type": "opinion",
+   "theater": "mideast",
+   "lang": "ar",
+   "title": {
+    "en": "A test for four and a half Arab nation-states?",
+    "ar": "اختبار أربع دول وطنية عربية ونصف؟"
+   },
+   "outlet": {
+    "en": "Asharq Al-Awsat",
+    "ar": "الشرق الأوسط"
+   },
+   "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D8%A3%D9%8A/5350676-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A3%D8%B1%D8%A8%D8%B9-%D8%AF%D9%88%D9%84-%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D9%86%D8%B5%D9%81%D8%9F",
+   "summary": {
+    "en": "Dr. Abdel Moneim Said argues that Iraq, Lebanon, Yemen, Sudan, and the Palestinian Authority are undergoing a severe test of national identity and political legitimacy centered on the duality of arms between recognized authorities and militias. He states that legitimate governments are now asserting their monopoly over weapons while militias invoke 'resistance' to maintain veto power over war and peace decisions—citing armed factions in Iraq, Hezbollah's 'blocking third' in Lebanon, the Houthis in Sanaa, the RSF in Sudan, and Hamas's split with the PA. Said notes that the agreed international and regional formula requires militias to disarm and become political parties within a national framework. He contrasts cohesive Arab nation-states—the six Gulf states, Egypt, Jordan, Morocco, Algeria, and Tunisia—with post-Arab Spring states fractured by sectarian and armed divisions. Framing the nation-state as the core defense against Israeli and Iranian regional projects, he argues that militia evasion of disarmament harms Arab states, pointing to Houthi attacks on Saudi Arabia and Israeli expansion enabled by Hezbollah and Hamas. He concludes by calling on the Arab League and cohesive Arab states to strip militias of political, moral, and religious legitimacy, protect the Hormuz and Bab el-Mandeb straits, and back legitimate authorities and Palestinian elections.",
+    "ar": "يرى د. عبد المنعم سعيد أن العراق ولبنان واليمن والسودان والسلطة الوطنية الفلسطينية تمر باختبار قاسٍ لهويتها الوطنية وشرعيتها السياسية بسبب ازدواجية السلاح بين السلطة الشرعية والميليشيات التي تحتكر حق الفيتو على قرارات الحرب والسلام تحت شعار 'المقاومة'. ويستعرض حالة الفصائل المسلحة في العراق، و'الثلث المعطل' لـ'حزب الله' في لبنان، وسيطرة الحوثيين في صنعاء، وحرب 'قوات الدعم السريع' في السودان، وانقسام 'حماس' عن السلطة الفلسطينية. ويشير الكاتب إلى أن المعادلة الدولية والإقليمية المستقرة تقوم على تسليم الميليشيات سلاحها والتحول إلى أحزاب سياسية ضمن الإطار الوطني. ويقارن بين دول وطنية عربية متماسكة، تشمل دول الخليج الست ومصر والأردن والمغرب والجزائر وتونس، وبين دول مأزومة مزّقها السلاح والطائفية. ويؤكد سعيد أن الدولة الوطنية تمثل الاختبار الشامل لنظام عربي يواجه مشروعي إسرائيل وإيران، محذراً من أن المراوغة في تسليم السلاح تُوجَّه ضد دول عربية كاستهداف الحوثيين للسعودية، وتتيح لإسرائيل التوسع في فلسطين وسوريا ولبنان. ويخلص إلى دعوة الجامعة العربية والدول العربية المتماسكة لنزع الشرعية السياسية والأخلاقية والدينية عن الميليشيات، وحماية مضيقي هرمز وباب المندب، ودعم السلطات الشرعية وإجراء الانتخابات الفلسطينية."
+   },
+   "quote": {
+    "text": "القصة لدى الجميع هي ازدواجية حمل السلاح بين السلطة والميليشيات التي انتزعت من الشرعية المعترف بها دولياً الحق الشرعي في احتكار السلاح",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261208-trita-parsi-rawan-abhari-democrats-will-own-war-if-they-cave-defunding",
+   "slug": "trita-parsi-rawan-abhari-democrats-will-own-war-if-they-cave-defunding",
+   "date": "2026-12-08",
+   "writer": "trita-parsi-rawan-abhari",
+   "type": "opinion",
+   "theater": "usa",
+   "lang": "en",
+   "title": {
+    "en": "Democrats will own war if they cave on defunding, ending blockade",
+    "ar": "الديمقراطيون سيتحمّلون مسؤولية الحرب إذا تراجعوا عن وقف تمويلها وإنهاء الحصار"
+   },
+   "outlet": {
+    "en": "Responsible Statecraft",
+    "ar": "ريسبونسيبل ستيتكرافت"
+   },
+   "url": "https://responsiblestatecraft.org/iran-funding-continuing-resolution/",
+   "summary": {
+    "en": "Trita Parsi and Rawan Abhari write that Congress must pass a funding bill before 11 December, and that the central question is whether Democrats will use their leverage to defund the war on Iran. What separates real defunding from a symbolic one, they argue, is language covering the US naval and air blockade of Iran: the Duckworth-Kaine amendment defines the use of force to include a blockade and bars funding for military action against Iran without congressional authorisation.\n\nCiting the UN Charter, UN Resolution 3314 and the Pentagon's own Law of War Manual, they argue that a blockade is an act of war, not an alternative to it, and that it provokes Iranian counterattacks in the Strait of Hormuz. They contrast a broad Senate deal being negotiated with the White House, which could carry explicit limits, with a narrower House Republican stopgap with no Iran restrictions, which Representative DeLauro has endorsed. If the House bill passes, they say, Democrats will struggle to argue the war is Trump's alone and will have forgone the mandate voters gave them, with polling showing 80% of Democrats want the war ended. Recalling how administrations blamed Congress over Vietnam, they conclude that Democrats should fear history's judgment of continuing the war more than blame for ending it.",
+    "ar": "يكتب تريتا بارسي وروان أبهاري أن على الكونغرس إقرار قانون تمويل قبل 11 كانون الأول، وأن السؤال المركزي هو ما إذا كان الديمقراطيون سيستخدمون ورقة الضغط التي بأيديهم لوقف تمويل الحرب على إيران. ويريان أن ما يفصل بين وقف تمويل حقيقي وآخر رمزي هو النص الذي يشمل الحصار البحري والجوي الأميركي على إيران: فتعديل داكوورث–كين يعرّف استخدام القوة بأنه يشمل الحصار، ويحظر تمويل أي عمل عسكري ضد إيران من دون تفويض من الكونغرس.\n\nويستندان إلى ميثاق الأمم المتحدة وقرار الجمعية العامة 3314 ودليل قانون الحرب الصادر عن البنتاغون نفسه للقول إن الحصار عمل حربي لا بديل من الحرب، وإنه يستدرج هجمات إيرانية مضادة في مضيق هرمز. ويقارنان بين صفقة واسعة في مجلس الشيوخ يجري التفاوض عليها مع البيت الأبيض ويمكن أن تتضمن قيوداً صريحة، ومشروع تمويل مؤقت أضيق يطرحه الجمهوريون في مجلس النواب بلا أي قيود على الحرب، وقد أيّدته النائبة ديلاورو. وإذا أُقرّ مشروع مجلس النواب، يقولان، سيصعب على الديمقراطيين القول إن الحرب حرب ترامب وحده، وسيكونون قد فرّطوا بالتفويض الذي منحهم إياه الناخبون، فيما تُظهر الاستطلاعات أن 80% من الديمقراطيين يريدون إنهاء الحرب فوراً. ويستعيدان كيف حمّلت الإدارات الكونغرس مسؤولية فشلها في فيتنام، ليخلصا إلى أن على الديمقراطيين أن يخشوا حكم التاريخ على إطالة الحرب أكثر من اللوم على إنهائها."
+   },
+   "quote": {
+    "text": "The blockade is therefore not an alternative to war. It is a means of waging it.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261208-nawal-al-hosany-what-water-finance-can-learn-from-energy-transition",
+   "slug": "nawal-al-hosany-what-water-finance-can-learn-from-energy-transition",
+   "date": "2026-12-08",
+   "writer": "nawal-al-hosany",
+   "type": "opinion",
+   "theater": "uae",
+   "lang": "en",
+   "title": {
+    "en": "What water finance can learn from the energy transition",
+    "ar": "ما الذي يمكن أن يتعلّمه تمويل المياه من التحوّل في قطاع الطاقة"
+   },
+   "outlet": {
+    "en": "The National",
+    "ar": "ذا ناشونال"
+   },
+   "url": "https://www.thenationalnews.com/opinion/comment/2026/12/08/water-security-finance-projects-energy-transition-un-conference-abu-dhabi/",
+   "summary": {
+    "en": "Dr Nawal Al-Hosany argues that water security faces a $131 billion to $141 billion annual investment gap because projects with high social returns often struggle to repay commercial loans at tariffs families can afford. Drawing on lessons from clean power, she writes that governments and investors need comparable lifecycle cost metrics—starting with electricity costs and reliability for desalination-dependent countries—and concessional finance to fund feasibility studies, operator training, and leak repairs, citing the $2 billion Abu Dhabi Global Water Platform. Al-Hosany stresses that reliability also means emergency preparedness, pointing to the March Iranian drone attack that damaged a desalination plant in Bahrain and highlighting the UAE's strategic underground storage of desalinated water in Liwa's natural aquifer. She recommends joint water-and-electricity utility exercises and expanded UN-Water tracking of lifetime costs, power use, and household service reliability, concluding that Abu Dhabi Finance Week and the UN Water Conference offer an opportunity to align funding with measurable outcomes for families, farmers, and clinics.",
+    "ar": "ترى د. نوال الحوسني أن قطاع المياه يواجه فجوة تمويلية سنوية تتراوح بين 131 و141 مليار دولار لأن المشاريع ذات العائد الاجتماعي المرتفع غالباً ما تعجز عن سداد القروض التجارية بتعريفات ميسورة للأسر. وتستخلص من تجربة الطاقة النظيفة حاجة الحكومات والمستثمرين إلى قياس كلفة الخدمة الموثوقة على مدى عمر المشروع—بدءاً من كلفة الكهرباء وموثوقيتها في الدول المعتمدة على التحلية—وإلى التمويل الميسّر لتمويل دراسات الجدوى وتدريب المشغلين وإصلاح التسربات، مشيرةً إلى منصة أبوظبي العالمية للمياه الهادفة إلى تعبئة ملياري دولار. وتشدد الحوسني على أن الموثوقية تشمل الاستعداد للطوارئ، مذكّرةً بالهجوم الإيراني بالمسيّرات في مارس الذي ألحق أضراراً بمحطة تحلية في البحرين، ومبرزةً تخزين الإمارات للمياه المحلاة في الخزان الجوفي الطبيعي في ليوا. وتوصي بإجراء تمارين مشتركة بين مرافق المياه والكهرباء وتوسيع رصد 'الأمم المتحدة للمياه' للكلفة والاعتمادية، خالصةً إلى أن أسبوع أبوظبي المالي ومؤتمر الأمم المتحدة للمياه يتيحان ربط التمويل بنتائج ملموسة للأسر والمزارعين والعيادات."
+   },
+   "quote": {
+    "text": "A project can make children healthier and help local businesses stay open, yet still generate too little revenue to repay a commercial loan at tariffs families can afford",
+    "lang": "en"
+   }
+  },
   {
    "id": "20261208-mohammed-faisal-al-dosari-lana-nusseibeh-advance-changes-un-race",
    "slug": "mohammed-faisal-al-dosari-lana-nusseibeh-advance-changes-un-race",
@@ -319,6 +538,137 @@
    "summary": {
     "en": "Mohammed Faisal Al-Dosari writes that the Emirati candidate Lana Nusseibeh has advanced in the race for UN Secretary-General: in the Security Council's tenth straw poll her encouraging votes rose from seven to eight and permanent-member objections fell from three to one, with two permanent members backing her and two moving from opposition to abstention. He sees this as improving the chances of agreement, though she still needs more support and must resolve the remaining objection before a formal recommendation.\n\nHe compares her with Costa Rica's Rebeca Grynspan, who leads with eleven encouraging votes but faces two permanent-member objections, and cites prediction-market odds favouring Nusseibeh. Time is pressing: after ten rounds without consensus, Ecuador's María Fernanda Espinosa withdrew, the eleventh round was postponed, and António Guterres's term ends on 31 December.\n\nNoting that Latin American and Caribbean states insist on their turn under geographic rotation, Al-Dosari argues that negotiating experience, the ability to manage great-power divisions and political acceptability should weigh more than geography, and that Nusseibeh's record in Council negotiations supports her case. Her progress, he adds, is a source of pride in the UAE whatever the outcome, and the Council must turn the shift into consensus before the year ends.",
     "ar": "يكتب محمد فيصل الدوسري أنّ المرشّحة الإماراتية لانا نسيبة تقدّمت في سباق الأمانة العامة للأمم المتحدة: ففي الاقتراع التمهيدي العاشر في مجلس الأمن ارتفعت أصوات التشجيع لها من سبعة إلى ثمانية، وتراجعت اعتراضات الدول الدائمة العضوية من ثلاثة إلى واحد، إذ تؤيّدها دولتان دائمتان وانتقلت دولتان من المعارضة إلى الامتناع. ويرى في ذلك تحسّناً لفرص التوافق، وإن كانت لا تزال تحتاج إلى مزيد من التأييد وإلى معالجة الاعتراض المتبقّي قبل التوصية الرسمية.\n\nويقارنها بالكوستاريكية ريبيكا غرينسبان التي تتصدّر بأحد عشر صوت تشجيع لكنها تواجه اعتراض دولتين دائمتين، مستشهداً بتقديرات أسواق التوقّعات التي ترجّح نسيبة. والوقت يضغط: فبعد عشر جولات بلا توافق انسحبت الإكوادورية ماريا فرناندا إسبينوزا، وأُرجئت الجولة الحادية عشرة، وتنتهي ولاية أنطونيو غوتيريش في 31 كانون الأول.\n\nوإذ يشير إلى تمسّك دول أميركا اللاتينية والكاريبي بدورها وفق مبدأ التناوب الجغرافي، يرى الدوسري أنّ الخبرة التفاوضية والقدرة على إدارة انقسامات القوى الكبرى والمقبولية السياسية يجب أن تتقدّم على الجغرافيا، وأنّ سجلّ نسيبة في مفاوضات المجلس يدعم ملفّها. ويضيف أنّ تقدّمها مصدر فخر في الإمارات أياً تكن النتيجة، وأنّ على المجلس تحويل هذا التحوّل إلى توافق قبل نهاية العام."
+   }
+  },
+  {
+   "id": "20261208-mohamed-fahmy-lebanons-chaos-escalates-as-hezbollah-eyes-comeback",
+   "slug": "mohamed-fahmy-lebanons-chaos-escalates-as-hezbollah-eyes-comeback",
+   "date": "2026-12-08",
+   "writer": "mohamed-fahmy",
+   "type": "analysis",
+   "theater": "lebanon",
+   "lang": "en",
+   "title": {
+    "en": "Lebanon’s Chaos Escalates as Hezbollah Eyes a Comeback",
+    "ar": "فوضى لبنان تتصاعد فيما يتطلّع حزب الله إلى العودة"
+   },
+   "outlet": {
+    "en": "The New York Sun",
+    "ar": "نيويورك صن"
+   },
+   "url": "https://www.nysun.com/article/lebanons-chaos-escalates-as-hezbollah-eyes-a-comeback",
+   "summary": {
+    "en": "Mohamed Fahmy argues that a week of deadly clashes between Hezbollah supporters and the Lebanese army, set off by the prosecution of a truckload of explosives Hezbollah says was meant for use against Israel, threatens to derail the US-brokered Trilateral Framework Agreement, which ties restored state authority and Hezbollah's disarmament to a phased Israeli withdrawal. Drawing on footage and remote interviews, he describes blocked highways, burning tyres and attacks on soldiers, noting that an army sergeant was killed on 1 December and that, according to Information Minister Paul Morcos, more than 115 soldiers and police officers have been injured. He notes Tehran's insistence that any regional ceasefire cover Lebanon, retraces the case from the 5 October seizure of 780 kg of explosives to the cabinet's 1 December referral to the Judicial Council, and links Prime Minister Nawaf Salam's concern to Lebanon's history of political assassinations, while noting that no evidence of a domestic target has been made public. Historian Dan Naor tells him the army needs a rare national consensus to act and that he expects Israel to stay in Lebanon for a long time. FDD's Hussain Abdul-Hussain says Hezbollah reads the US midterms as weakening Washington's commitment, that President Aoun's signature on the referral will be decisive, and urges sanctions threats against Speaker Berri. Fahmy also notes the rift between Hezbollah and Amal, and concludes that the question for Washington and Israel is whether Beirut can enforce the agreement.",
+    "ar": "يرى محمد فهمي أن أسبوعاً من الاشتباكات الدامية بين مناصري حزب الله والجيش اللبناني، أشعلته ملاحقة قضية شاحنة متفجرات يقول الحزب إنها كانت معدّة للاستخدام ضد إسرائيل، يهدّد بإفشال «اتفاق الإطار الثلاثي» الذي رعته واشنطن، والذي يربط استعادة سلطة الدولة ونزع سلاح الحزب بانسحاب إسرائيلي على مراحل. ويصف، استناداً إلى مقاطع مصوّرة ومقابلات عن بُعد، قطع الطرق الرئيسية وإحراق الإطارات والاعتداء على الجنود، مشيراً إلى مقتل رقيب في الجيش في 1 كانون الأول، وإلى إصابة أكثر من 115 عسكرياً وعنصراً أمنياً بحسب وزير الإعلام بول مرقص. ويشير إلى إصرار طهران على أن يشمل أي وقف إقليمي لإطلاق النار لبنان، ويستعيد مسار القضية من ضبط 780 كيلوغراماً من المتفجرات في 5 تشرين الأول إلى إحالة الحكومة الملف إلى المجلس العدلي في 1 كانون الأول، ويربط قلق رئيس الحكومة نواف سلام بتاريخ الاغتيالات السياسية في لبنان، مع الإشارة إلى أنه لم يُعلن أي دليل على هدف داخلي. وينقل عن المؤرخ دان نؤور أن الجيش يحتاج إلى إجماع وطني نادر ليتحرك، وأنه يتوقع بقاء إسرائيل في لبنان طويلاً. ويقول حسين عبد الحسين من مؤسسة الدفاع عن الديمقراطيات إن الحزب يقرأ الانتخابات النصفية الأميركية على أنها إضعاف لالتزام واشنطن، وإن توقيع الرئيس عون على الإحالة سيكون حاسماً، داعياً إلى التلويح بعقوبات على رئيس المجلس نبيه بري. ويلفت فهمي إلى الشرخ بين الحزب وحركة أمل، ويخلص إلى أن السؤال أمام واشنطن وإسرائيل هو ما إذا كانت بيروت قادرة على تنفيذ الاتفاق."
+   },
+   "quote": {
+    "text": "For Washington and Israel, the unfolding crisis presents a fundamental question: whether Beirut can enforce the terms of an agreement designed to prevent another devastating war.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261208-jad-fayad-hezbollah-s-killing-zone-three-options-sweetest-which",
+   "slug": "jad-fayad-hezbollah-s-killing-zone-three-options-sweetest-which",
+   "date": "2026-12-08",
+   "writer": "jad-fayad",
+   "type": "analysis",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "Hezbollah's 'killing zone'... and three options, the sweetest of which is bitter",
+    "ar": "منطقة 'حزب الله' القاتلة... وخيارات ثلاثة أحلاها مر!"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/annahar-writers/373647/%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D9%88%D8%AE%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AB%D9%84%D8%A7%D8%AB-%D8%A3%D8%AD%D9%84%D8%A7%D9%87%D8%A7-%D9%85%D8%B1",
+   "summary": {
+    "en": "Jad H. Fayad argues that Hezbollah has entered a 'killing zone' between three unpalatable options: it cannot withdraw from the streets without achieving results, it does not want to escalate into non-peaceful actions with unpredictable consequences, and it cannot remain static while draining its energy. He writes that Hezbollah counted on the government and its constituent parties fearing civil peace and offering a settlement—such as reversing the Judicial Council referral or halting efforts to besiege the party—in exchange for pulling protesters off the streets, but the government held firm. Fayad contends that retreating would weaken Hezbollah before the government and its own base, while standing still further exhausts members already worn down by wars and displacement. Escalating toward civil disobedience or riots, he adds, would trigger uncontrollable clashes, invite Israeli exploitation in the south, and provoke counter-violence from other groups, particularly Sunni groups, at a time when Hezbollah faces the fallout of the Syrian war, two wars with Israel, and declining Iranian regional influence. Linking US pressure on Iran to pressure on Lebanon, Fayad concludes that Hezbollah's leaders view political concessions as suicide and are operating on the principle that the tighter the noose grows, the higher the level of chaos rises.",
+    "ar": "يرى جاد ح. فياض أن 'حزب الله' وصل إلى 'المنطقة القاتلة' أمام ثلاثة خيارات أحلاها مر: لا يمكنه الانسحاب من الشارع من دون نتيجة، ولا يريد التصعيد إلى تحركات غير سلمية ذات نتائج غير مضمونة، ولا يستطيع المراوحة واستنزاف طاقته من دون مردود سياسي. ويشير الكاتب إلى أن الحزب عوّل على خوف الحكومة وأحزابها من تهديد السلم الأهلي لتقديم تسوية، مثل التراجع عن الإحالة إلى المجلس العدلي أو تقديم ضمانات بعدم تصعيد سياسة محاصرته، لكن الحكومة أصرّت على موقفها. ويعتبر فياض أن التراجع سيضعف الحزب أمام الحكومة وبيئته، فيما تزيد المراوحة استنزاف عناصره المنهكين أصلاً من الحروب والنزوح. أما التصعيد نحو العصيان المدني أو الشغب، فيرى الكاتب أنه سيقود إلى مواجهات خارجة عن السيطرة، وسيمنح إسرائيل ثغرة تستفيد منها في الجنوب، ويدفع أطرافاً أخرى ولا سيما مجموعات سنّية نحو عنف مضاد، في وقت يعاني الحزب تبعات حرب سوريا وحربين مع إسرائيل وتراجع نفوذ إيران. ويربط فياض بين الضغوط الأميركية على إيران والضغوط على لبنان، خالصاً إلى أن الحزب يرى في التسليم بالخناق السياسي انتحاراً ويسير على مبدأ 'كلما ضاق الخناق، زاد منسوب الفوضى'."
+   },
+   "quote": {
+    "text": "كلما ضاق الخناق، زاد منسوب الفوضى",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261208-diyar-amin-iraqs-unfulfilled-federal-promise-baghdaderbil-relations",
+   "slug": "diyar-amin-iraqs-unfulfilled-federal-promise-baghdaderbil-relations",
+   "date": "2026-12-08",
+   "writer": "diyar-amin",
+   "type": "analysis",
+   "theater": "iraq",
+   "lang": "en",
+   "title": {
+    "en": "Iraq’s Unfulfilled Federal Promise: Baghdad–Erbil Relations",
+    "ar": "الوعد الفدرالي غير المُنجَز في العراق: العلاقات بين بغداد وأربيل"
+   },
+   "outlet": {
+    "en": "University of Kent, Conflict Analysis Research Centre",
+    "ar": "جامعة كنت، مركز أبحاث تحليل النزاعات"
+   },
+   "url": "https://research.kent.ac.uk/conflict-analysis/2026/12/08/iraqs-unfulfilled-federal-promise-baghdad-erbil-relations/",
+   "summary": {
+    "en": "Diyar Amin argues that the main problem in Baghdad–Erbil relations is not federalism itself but the incomplete, selective and increasingly centralising implementation of Iraq's 2005 constitution. Reading Articles 1, 13, 115, 117 and 121, he contends that the Kurdistan Region is a constitutional partner with residual powers, not an administrative extension of federal ministries, yet relations have rested on temporary deals, and the Federation Council of Article 65 was never created. On oil and gas, he argues that Article 111 settles ownership, not management, that Article 112 covers only 'present' fields and is cooperative, and that the Federal Supreme Court's February 2022 ruling against the Region's oil law gave that text little weight; he adds that the Court's February 2024 rulings on salaries and the Region's election law shift the balance, and that the Court still sits under pre-constitutional legislation because the Article 92 law was never passed. He calls Article 140 on Kirkuk and the disputed territories the clearest unfulfilled commitment, answers Baghdad's main arguments, and cites Alfred Stepan's 'holding-together' federalism, Belgium and Canada. He proposes six reforms, including full implementation of the constitution, the Federation Council, a federal oil and gas law, a law on the Court and a credible Article 140 process, and concludes that the choice is between a constitutional federal order and a centralised arrangement that risks reproducing old tensions.",
+    "ar": "يرى ديار أمين أن المشكلة الأساسية في العلاقة بين بغداد وأربيل ليست الفدرالية بحد ذاتها، بل التطبيق الناقص والانتقائي والمتزايد المركزية لدستور 2005. واستناداً إلى المواد 1 و13 و115 و117 و121، يقول إن إقليم كردستان شريك دستوري يملك الصلاحيات المتبقية، لا امتداد إداري للوزارات الاتحادية، غير أن العلاقة قامت على صفقات مؤقتة، ولم يُنشأ مجلس الاتحاد المنصوص عليه في المادة 65. وفي النفط والغاز، يرى أن المادة 111 تحسم الملكية لا الإدارة، وأن المادة 112 تقتصر على الحقول «الحالية» وتقوم على التعاون، وأن حكم المحكمة الاتحادية العليا في شباط 2022 ضد قانون النفط في الإقليم لم يعطِ هذا النص وزناً كافياً؛ ويضيف أن أحكام شباط 2024 بشأن الرواتب وقانون انتخابات الإقليم تغيّر التوازن، وأن المحكمة لا تزال تعمل بتشريع سابق للدستور لأن قانون المادة 92 لم يُقرّ. ويصف المادة 140 المتعلقة بكركوك والمناطق المتنازع عليها بأنها أوضح الالتزامات غير المنفذة، ويردّ على أبرز حجج بغداد، مستشهداً بمفهوم ألفريد ستيبان عن الفدرالية «الجامعة» وبتجربتي بلجيكا وكندا. ويقترح ست إصلاحات، منها التطبيق الكامل للدستور وإنشاء مجلس الاتحاد وقانون اتحادي للنفط والغاز وقانون للمحكمة ومسار موثوق للمادة 140، ويخلص إلى أن الخيار هو بين نظام فدرالي دستوري وترتيب مركزي يخاطر بإعادة إنتاج التوترات القديمة."
+   },
+   "quote": {
+    "text": "The Kurdistan Region is a constitutional partner, not an administrative extension of federal ministries.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261208-arik-rudnitzky-elections-26th-knesset-among-arab-public-israel-summary",
+   "slug": "arik-rudnitzky-elections-26th-knesset-among-arab-public-israel-summary",
+   "date": "2026-12-08",
+   "writer": "arik-rudnitzky",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "The elections to the 26th Knesset among the Arab public in Israel: summary and assessment",
+    "ar": "انتخابات الكنيست السادس والعشرين في أوساط الجمهور العربي في إسرائيل: خلاصة وتقييم"
+   },
+   "outlet": {
+    "en": "Moshe Dayan Center, Tel Aviv University",
+    "ar": "مركز موشيه دايان، جامعة تل أبيب"
+   },
+   "url": "https://dayan.org/he/content/6705",
+   "summary": {
+    "en": "Arik Rudnitzky, in the Dayan Center's Bayan quarterly, assesses the Arab vote in the 27 October 2026 elections to the 26th Knesset. He finds that the Joint List and Ra'am won a historic 19 seats between them: the Joint List 11 (Hadash 5, Ta'al 3, Balad 3, with Balad back in the Knesset) and Ra'am 8, now established as the largest Arab party. Turnout in Arab localities reached 78.4%, the highest in 30 years and, for the first time since 1973, above the national rate. Arab lists took 88% of the vote in Arab localities, continuing the near-disappearance of Jewish parties there, although about 93% of Druze voters chose Jewish lists. He notes that Ra'am's real strength in Jewish localities grew 2.2-fold, possibly a 'Segalovitz effect'. He attributes the turnout to three factors: constructive campaigns that tied the vote to influence (Ra'am seeking to join the government, the Joint List offering a blocking bloc against a right-wing government); Arab citizens' frustration with the outgoing right-wing government over crime and attempts to delegitimise their participation; and the absence of the election-boycott movement, which he calls decisive. He sets out two scenarios: Arab citizens become a 'third camp' and swing vote, keeping turnout high; or 2026 proves the exception, and turnout falls if Arab parties stay on the margins and cannot change laws such as the Kaminitz Law. Either way, he concludes, 2026 is a historic reference point.",
+    "ar": "يقيّم أريك رودنيتسكي، في فصلية «بيان» الصادرة عن مركز موشيه دايان، تصويت العرب في انتخابات الكنيست السادس والعشرين التي جرت في 27 أكتوبر 2026. ويخلص إلى أن القائمة المشتركة والقائمة العربية الموحدة (راعم) فازتا معاً بـ19 مقعداً في إنجاز تاريخي: 11 للمشتركة (5 لحداش و3 للعربية للتغيير و3 للتجمع، مع عودة التجمع إلى الكنيست) و8 لراعم التي ترسّخت كأكبر حزب عربي. وبلغت نسبة التصويت في البلدات العربية 78.4%، وهي الأعلى منذ 30 عاماً، وتجاوزت للمرة الأولى منذ 1973 النسبة العامة. ونالت القوائم العربية 88% من الأصوات في البلدات العربية، في استمرار لشبه اختفاء الأحزاب اليهودية منها، بينما صوّت نحو 93% من الدروز لقوائم يهودية. ويشير إلى أن القوة الفعلية لراعم في البلدات اليهودية تضاعفت 2.2 مرة، ربما بفعل «أثر سيغالوفيتش». ويعزو ارتفاع المشاركة إلى ثلاثة عوامل: حملات بنّاءة ربطت التصويت بالتأثير (سعي راعم إلى دخول الحكومة، وطرح المشتركة كتلة مانعة لحكومة يمين)؛ واستياء المواطنين العرب من حكومة اليمين المنتهية ولايتها بسبب الجريمة ومحاولات نزع شرعية مشاركتهم؛ وغياب حركة مقاطعة الانتخابات، وهو العامل الذي يعدّه حاسماً. ويطرح سيناريوهين: أن يصبح العرب «معسكراً ثالثاً» وبيضة قبان فتبقى المشاركة مرتفعة، أو أن تكون 2026 استثناءً فتتراجع المشاركة إذا بقيت الأحزاب العربية على الهامش وعجزت عن تغيير قوانين مثل قانون كامينيتس. ويخلص إلى أن انتخابات 2026 باتت نقطة مرجعية تاريخية."
+   },
+   "orig_title": "הבחירות לכנסת ה-26 בקרב הציבור הערבי בישראל: סיכום והערכה",
+   "quote": {
+    "text": "כך או כך, בחירות 2026 הפכו לציון דרך היסטורי בפוליטיקה הערבית אשר ישמש מעתה ואילך נקודת ייחוס ארכימדית להערכת משקלם הפוליטי של האזרחים הערבים בישראל.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261208-andrew-tabler-sharaa-must-succeed-where-assad-failed",
+   "slug": "andrew-tabler-sharaa-must-succeed-where-assad-failed",
+   "date": "2026-12-08",
+   "writer": "andrew-tabler",
+   "type": "analysis",
+   "theater": "syria",
+   "lang": "en",
+   "title": {
+    "en": "Sharaa must succeed where Assad failed",
+    "ar": "على الشرع أن ينجح حيث أخفق الأسد"
+   },
+   "outlet": {
+    "en": "Al Majalla",
+    "ar": "المجلة"
+   },
+   "url": "https://en.majalla.com/node/334657/politics/sharaa-must-succeed-where-assad-failed",
+   "summary": {
+    "en": "Andrew Tabler recalls his early years in Syria after Bashar al-Assad took power in 2000, when reform was promised, and says that visiting Damascus in July 2026 he found Ahmed al-Sharaa's reconstruction drive raising the same sense of déjà vu about economic reform. Sharaa, he writes, is more pragmatic than Assad and Syrians speak more freely under him, though his government is imperfect. Assad, despite Western and Arab investment efforts, kept his ties with Iran, Russia and North Korea, while falling oil revenue, layered regulation and cronyism left young people jobless and helped fuel the 2011 uprising.\n\nSharaa has reoriented Syria toward the West and the Arab states and away from Iran and Russia, and sanctions and the state-sponsor designation have been lifted; but sanctions relief, Tabler argues, has not by itself brought commercially viable investment. After nearly fourteen years of war, time is short, yet there is no public, comprehensive reconstruction plan explaining how priorities will be financed, sequenced and carried out. Some barriers are external, such as export controls and bank reconnection; most are domestic: corruption, outdated rules, weak property rights, dysfunctional courts and poor arbitration. Energy deals are mostly memoranda with unclear terms, and progress should be measured in output and jobs. Without real reform, he warns, Syria could swap Assad's crony capitalism for another version; Sharaa has succeeded abroad and must now succeed at home.",
+    "ar": "يستعيد أندرو تابلر سنواته الأولى في سوريا بعد تولّي بشار الأسد الحكم عام 2000، يوم وُعد السوريون بالإصلاح، ويقول إنه حين زار دمشق في تموز 2026 وجد في مسعى أحمد الشرع لإعادة الإعمار ما يوقظ الشعور نفسه بأن المشهد تكرّر في ما يخص الإصلاح الاقتصادي. ويكتب أن الشرع أكثر براغماتية من الأسد، وأن السوريين يتكلمون في عهده بحرية أكبر، وإن كانت حكومته غير كاملة. أما الأسد، فرغم المساعي الغربية والعربية لجذب الاستثمار، أبقى على علاقاته بإيران وروسيا وكوريا الشمالية، فيما ترك تراجع العائدات النفطية وتراكم القيود ومحسوبية المقرّبين الشبابَ بلا عمل، ما غذّى انتفاضة 2011.\n\nويرى تابلر أن الشرع أعاد توجيه سوريا نحو الغرب والدول العربية بعيداً من إيران وروسيا، فرُفعت العقوبات وأُلغي تصنيفها دولةً راعية للإرهاب، لكن رفع العقوبات لم يجلب وحده استثمارات مجدية تجارياً. فبعد قرابة أربعة عشر عاماً من الحرب، الوقت ضيّق، ولا توجد خطة علنية شاملة لإعادة الإعمار تشرح كيف تُموَّل الأولويات وتُرتَّب وتُنفَّذ. بعض العوائق خارجي، كقيود التصدير وإعادة ربط المصارف، وأغلبها داخلي: الفساد والقواعد البالية وضعف حقوق الملكية وخلل المحاكم وضعف التحكيم. وصفقات الطاقة في معظمها مذكرات تفاهم غامضة الشروط، والتقدم يُقاس بالإنتاج وفرص العمل. ويحذّر من أن سوريا قد تستبدل، من دون إصلاح فعلي، رأسمالية المحاسيب في عهد الأسد بنسخة أخرى منها؛ فالشرع نجح في الخارج وعليه الآن أن ينجح في الداخل."
+   },
+   "quote": {
+    "text": "Sharaa has already succeeded where Assad failed abroad.",
+    "lang": "en"
    }
   },
   {
