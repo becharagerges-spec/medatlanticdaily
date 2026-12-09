@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-09T18:07:52Z",
+ "updated": "2026-12-09T19:07:32Z",
  "items": [
+  {
+   "id": "20261209-1900-fed-hikes-quarter-point",
+   "time": "2026-12-09T19:00:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "The US Federal Reserve raises its key interest rate by a quarter point in a unanimous vote and pencils in a further 50 basis points of increases in 2027.",
+   "ar": "الاحتياطي الفدرالي الأميركي يرفع سعر الفائدة الرئيسي ربع نقطة بالإجماع، ويتوقّع زيادات إضافية بـ50 نقطة أساس خلال 2027.",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/live-blog/2026-12-09/fed-rate-decision-and-warsh-press-conference-live-updates"
+   }
+  },
+  {
+   "id": "20261209-1841-house-passes-funding-bill",
+   "time": "2026-12-09T18:41:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US House passes a Republican spending bill to avert a government shutdown, two days before funding lapses, while Senate Republican leaders pursue a competing plan.",
+   "ar": "مجلس النواب الأميركي يقرّ مشروع إنفاق جمهورياً لتفادي إغلاق الحكومة قبل يومين من انتهاء التمويل، فيما يسعى قادة الجمهوريين في مجلس الشيوخ إلى خطة منافسة.",
+   "source": {
+    "name": "Axios"
+   }
+  },
+  {
+   "id": "20261209-1821-chernihiv-17-injured",
+   "time": "2026-12-09T18:21:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "A Russian strike on a commercial building in central Chernihiv injures 17 people, including a 4-year-old child, Chernihiv police and regional officials say.",
+   "ar": "ضربة روسية على مبنى تجاري في وسط تشيرنيهيف تُصيب 17 شخصاً بينهم طفل في الرابعة، بحسب شرطة تشيرنيهيف والسلطات المحلية.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/russia-attacks-central-chernihiv-injurs-17-including-4-year-old-child/"
+   }
+  },
+  {
+   "id": "20261209-1813-macron-election-dates-talks",
+   "time": "2026-12-09T18:13:00Z",
+   "theater": "europe",
+   "status": "reported",
+   "en": "French President Emmanuel Macron orders consultations on a possible change to the dates of France's 2027 presidential election, government spokesman Mathieu Lefèvre says, per France 24.",
+   "ar": "الرئيس الفرنسي إيمانويل ماكرون يطلب مشاورات حول تعديل محتمل لموعد الانتخابات الرئاسية لعام 2027، بحسب المتحدث باسم الحكومة ماتيو لوفيفر («فرانس 24»).",
+   "source": {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/france/20261209-macron-asks-for-consultations-regarding-french-presidential-election-dates"
+   }
+  },
   {
    "id": "20261209-1740-houthi-sanaa-strikes-59",
    "time": "2026-12-09T17:40:00Z",
@@ -1741,42 +1788,6 @@
    "ar": "«القائمة المشتركة» تعرض أن يصوّت بعض نوابها لصالح حكومة آيزنكوت بدل الامتناع، في ظل تعثّر المفاوضات مع حزب «يهدوت هتوراه»، بحسب «جيروزاليم بوست».",
    "source": {
     "name": "The Jerusalem Post"
-   }
-  },
-  {
-   "id": "20261206-1926-eisenkot-forms-government",
-   "time": "2026-12-06T19:26:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Gadi Eisenkot tells President Herzog he has formed Israel's 38th government, hours before his mandate expired, and will put it to a Knesset confidence vote within 7 days, ending Netanyahu's tenure if approved.",
-   "ar": "غادي آيزنكوت يبلغ الرئيس هرتسوغ أنه شكّل الحكومة الإسرائيلية الثامنة والثلاثين قبل ساعات من انتهاء تكليفه، وسيعرضها على الكنيست لنيل الثقة خلال 7 أيام، ما ينهي ولاية نتنياهو إذا نالتها.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-herzog-he-has-formed-a-government-paving-way-for-netanyahus-ouster/"
-   }
-  },
-  {
-   "id": "20261206-1835-lebanon-evening-protests",
-   "time": "2026-12-06T18:35:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Hezbollah supporters burn tyres and block main roads in Beirut, including Salim Salam street, on Sunday evening in renewed protests over the explosives case referral, per AFP.",
-   "ar": "مناصرو حزب الله يحرقون الإطارات ويقطعون طرقاً رئيسية في بيروت، بينها طريق سليم سلام، مساء الأحد في احتجاجات متجددة على إحالة ملف المتفجرات، بحسب «فرانس برس».",
-   "source": {
-    "name": "AFP via Gulf Channels",
-    "url": "https://www.gulfchannels.com/656334/"
-   }
-  },
-  {
-   "id": "20261206-1818-gambia-barrow-third-term",
-   "time": "2026-12-06T18:18:00Z",
-   "theater": "africa",
-   "status": "confirmed",
-   "en": "Gambia's electoral commission declares President Adama Barrow winner of a third term with about 39% of the vote, ahead of Ousainou Darboe's 34%.",
-   "ar": "المفوضية الانتخابية في غامبيا تعلن فوز الرئيس أداما بارو بولاية ثالثة بنحو 39% من الأصوات، متقدماً على عثمان دربو الذي نال 34%.",
-   "source": {
-    "name": "AP",
-    "url": "https://www.news4jax.com/news/world/2026/12/06/president-adama-barrow-secures-controversial-third-term-in-gambias-election/"
    }
   }
  ]
