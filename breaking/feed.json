@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-09T12:08:38Z",
+ "updated": "2026-12-09T13:07:41Z",
  "items": [
+  {
+   "id": "20261209-1211-yashar-coalition-agreement",
+   "time": "2026-12-09T12:11:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Eisenkot's Yashar submits its coalition agreement to the Knesset, pledging a state inquiry into October 7 within two weeks and a military service Basic Law within 90 days.",
+   "ar": "حزب «يشار» بزعامة آيزنكوت يقدّم اتفاقه الائتلافي إلى الكنيست، متعهّداً بلجنة تحقيق رسمية في 7 تشرين الأول خلال أسبوعين وقانون أساس للخدمة العسكرية خلال 90 يوماً.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/ahead-of-vote-on-new-government-tomorrow-yashar-submits-coalition-agreement-pledging-haredi-draft-exemption-legislation-state-commission-of-inquiry"
+   }
+  },
   {
    "id": "20261209-1125-peskov-talks-early-2027",
    "time": "2026-12-09T11:25:00Z",
@@ -11,6 +23,18 @@
    "source": {
     "name": "Interfax via Kyiv Post",
     "url": "https://www.kyivpost.com/post/92475"
+   }
+  },
+  {
+   "id": "20261209-1113-khamenei-discord-message",
+   "time": "2026-12-09T11:13:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Supreme Leader Mojtaba Khamenei says in a written message on state TV that Israel and the US are trying to sow discord among Iran's ethnic groups.",
+   "ar": "المرشد الإيراني مجتبى خامنئي يقول في رسالة مكتوبة بثّها التلفزيون الرسمي إن إسرائيل والولايات المتحدة تسعيان إلى زرع الفتنة بين القوميات الإيرانية.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/in-written-message-khamenei-says-israel-us-trying-to-sow-discord-among-iranians/"
    }
   },
   {
@@ -95,6 +119,18 @@
    "source": {
     "name": "Beirut 24",
     "url": "https://www.beirut24.org/2026/12/09/%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%91%D9%83-%D9%84%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D9%8A%D9%88/"
+   }
+  },
+  {
+   "id": "20261209-0745-aoun-former-pms",
+   "time": "2026-12-09T07:45:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Former prime ministers Najib Mikati, Fouad Siniora and Tammam Salam meet President Aoun at Baabda, condemn attempted attacks on the Grand Serail and back the explosives case referral.",
+   "ar": "رؤساء الحكومات السابقون نجيب ميقاتي وفؤاد السنيورة وتمام سلام يلتقون الرئيس عون في بعبدا، ويدينون محاولات الاعتداء على السراي الحكومي ويؤيّدون إحالة ملف المتفجرات.",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests"
    }
   },
   {
@@ -1680,30 +1716,6 @@
    "ar": "مستشارو الأمن القومي الأوروبيون يتفقون على إطار لمحادثات سلام أوكرانيا قد يخفّف العقوبات على روسيا ضمن اتفاق، مع آلية أوروبية لإعادة فرضها، لكن مسؤولين يقولون إن بوتين لم يتجاوب، بحسب «بوليتيكو أوروبا».",
    "source": {
     "name": "Politico Europe"
-   }
-  },
-  {
-   "id": "20261206-1240-hajjar-fireworks-ban",
-   "time": "2026-12-06T12:40:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Interior Minister Ahmad Hajjar bans the sale of fireworks across Lebanon, citing exceptional circumstances, as Hezbollah supporters are called to 'Black Sunday' protests, per Euronews.",
-   "ar": "وزير الداخلية أحمد الحجار يمنع بيع المفرقعات النارية في مختلف المناطق اللبنانية بسبب الظروف الاستثنائية، تزامناً مع دعوات مناصري حزب الله إلى تحرّكات «الأحد الأسود»، بحسب «يورونيوز».",
-   "source": {
-    "name": "Euronews",
-    "url": "https://arabic.euronews.com/2026/12/06/lebanon-hezbollah-protests-beirut-aoun-hajjar-fireworks"
-   }
-  },
-  {
-   "id": "20261206-1231-ukraine-13-killed-62-injured",
-   "time": "2026-12-06T12:31:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Ukrainian authorities say Russian attacks killed 13 people and injured 62 over the past day, including a drone strike on a crowd near a Christmas tree in central Zaporizhzhia.",
-   "ar": "السلطات الأوكرانية تقول إن الهجمات الروسية قتلت 13 شخصاً وأصابت 62 خلال اليوم الأخير، بينها ضربة مسيّرة على تجمّع قرب شجرة الميلاد وسط زابوريجيا.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russian-attacks-kill-13-and-injure-62-over-past-day-as-drones-target-crowd-near-christmas-tree/"
    }
   }
  ]
