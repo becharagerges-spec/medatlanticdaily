@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-09T06:07:44Z",
+ "updated": "2026-12-09T07:07:04Z",
  "items": [
+  {
+   "id": "20261209-0702-zaporizhzhia-seven-injured",
+   "time": "2026-12-09T07:02:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Russian strikes injure 7 people in Zaporizhzhia, governor Mykhailo Semikin says; a drone attack sets a shopping mall ablaze in Chernivtsi, injuring 1 man.",
+   "ar": "ضربات روسية تصيب 7 أشخاص في زابوريجيا، بحسب الحاكم ميخايلو سيميكين؛ وهجوم بمسيّرات يُشعل حريقاً في مركز تجاري في تشيرنيفتسي ويصيب رجلاً.",
+   "source": {
+    "name": "Reuters via Daily Maverick",
+    "url": "https://www.dailymaverick.co.za/article/2026-12-09-russian-strikes-injure-seven-people-in-ukraines-zaporizhzhia-official-says/"
+   }
+  },
+  {
+   "id": "20261209-0702-russia-claims-zaporizhstal",
+   "time": "2026-12-09T07:02:00Z",
+   "theater": "russia",
+   "status": "reported",
+   "en": "Russia's defence ministry says its forces hit the Zaporizhstal steel plant and a locomotive in Zaporizhzhia, plus two industrial sites and a power substation in the Kyiv region.",
+   "ar": "وزارة الدفاع الروسية تقول إن قواتها أصابت مصنع «زابوريجستال» للصلب وقاطرة في زابوريجيا، إضافة إلى منشأتين صناعيتين ومحطة كهرباء فرعية في منطقة كييف.",
+   "source": {
+    "name": "Reuters via Daily Maverick",
+    "url": "https://www.dailymaverick.co.za/article/2026-12-09-russian-strikes-injure-seven-people-in-ukraines-zaporizhzhia-official-says/"
+   }
+  },
+  {
+   "id": "20261209-0653-ukraine-50-of-76-drones",
+   "time": "2026-12-09T06:53:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "Ukraine's Air Force says Russia launched 76 jet-powered Shahed drones and Iskander-M, S-400 and Zircon missiles overnight; 50 drones were downed, per preliminary data.",
+   "ar": "سلاح الجو الأوكراني يقول إن روسيا أطلقت ليلاً 76 مسيّرة «شاهد» نفاثة وصواريخ «إسكندر-إم» و«إس-400» و«زيركون»، وأُسقطت 50 مسيّرة وفق بيانات أولية.",
+   "source": {
+    "name": "Ukraine's Air Force via UA.News",
+    "url": "https://ua.news/en/war-vs-rf/rosiia-atakuvala-ukrayinu-balistichnimi-raketami-ta-dronami-ppo-zneshkodila-50-bezpilotnikiv"
+   }
+  },
   {
    "id": "20261209-0522-lebanon-120-security-injured",
    "time": "2026-12-09T05:22:00Z",
@@ -182,11 +218,11 @@
    "time": "2026-12-08T17:40:00Z",
    "theater": "lebanon",
    "status": "confirmed",
-   "en": "Hezbollah calls a general shutdown across Lebanon and mass demonstrations from 9am (07:00 GMT) on Wednesday against the authorities, after its media office had earlier denied a similar circulated statement, per AFP.",
-   "ar": "حزب الله يدعو إلى إقفال عام في كل المناطق اللبنانية وتظاهرات شعبية حاشدة اعتباراً من التاسعة صباح الأربعاء ضد السلطة، بعدما نفى مكتبه الإعلامي في وقت سابق بياناً مماثلاً جرى تداوله (فرانس برس).",
+   "en": "Hezbollah says it did not formally issue the call for a nationwide shutdown and mass protests from 9am Wednesday, but backs the protests; Beirut's southern suburbs schools and the Lebanese University close.",
+   "ar": "حزب الله يقول إنه لم يُصدر رسمياً الدعوة إلى إقفال عام وتظاهرات حاشدة من التاسعة صباح الأربعاء، لكنه يدعم التحركات؛ وإقفال مدارس الضاحية الجنوبية والجامعة اللبنانية.",
    "source": {
-    "name": "AFP via Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324305-hezbollah-calls-for-general-shutdown-and-mass-demos-on-wednesday-morning"
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/09/hezbollah-supporters-to-stage-nationwide-shutdown-as-lebanon-tensions-soar/"
    }
   },
   {
@@ -1657,42 +1693,6 @@
    "source": {
     "name": "ANI",
     "url": "https://aninews.in/news/world/us/there-will-be-no-iranian-oil-to-export-by-end-of-december-cia-director-john-ratcliffe20261206131624/"
-   }
-  },
-  {
-   "id": "20261206-0700-eisenkot-to-notify-herzog",
-   "time": "2026-12-06T07:00:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Gadi Eisenkot is expected to tell President Herzog on Sunday, or by Monday morning at the latest, that he has formed a government, with or without United Torah Judaism, per The Jerusalem Post.",
-   "ar": "يُتوقّع أن يبلغ غادي آيزنكوت الرئيس هرتسوغ الأحد، أو صباح الاثنين كحدّ أقصى، بأنه شكّل حكومة، بمشاركة «يهدوت هتوراه» أو من دونها، بحسب «جيروزاليم بوست».",
-   "source": {
-    "name": "The Jerusalem Post",
-    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230"
-   }
-  },
-  {
-   "id": "20261206-0645-israel-6-held-iran-spying",
-   "time": "2026-12-06T06:45:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israel Police and Shin Bet say 6 Israelis in their 20s, including a soldier, were detained for photographing sites in Eilat, Ashdod and Netanya for Iranian handlers.",
-   "ar": "الشرطة الإسرائيلية والشاباك يعلنان توقيف 6 إسرائيليين في العشرينات، بينهم جندي، بتهمة تصوير مواقع في إيلات وأسدود ونتانيا لصالح مشغّلين إيرانيين.",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/6-israelis-including-soldier-arrested-for-allegedly-spying-for-iran-in-exchange-for-cryptocurrency/"
-   }
-  },
-  {
-   "id": "20261206-0631-aoun-warns-escalation",
-   "time": "2026-12-06T06:31:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "President Joseph Aoun urges all sides to stop any action that escalates tensions, saying protest is legitimate but cannot come at the expense of Lebanon's security and stability.",
-   "ar": "الرئيس جوزاف عون يدعو جميع المعنيين إلى وقف أي خطوة تصعّد التوتر، مؤكداً أن التعبير عن الرأي مشروع لكن لا يجوز أن يكون على حساب أمن لبنان واستقراره.",
-   "source": {
-    "name": "AFP via Asharq Al-Awsat",
-    "url": "https://english.aawsat.com/arab-world/5349610-lebanons-aoun-warns-against-escalation-after-pro-hezbollah-protests"
    }
   }
  ]
