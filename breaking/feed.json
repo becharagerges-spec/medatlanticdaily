@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-09T20:07:38Z",
+ "updated": "2026-12-09T22:08:01Z",
  "items": [
+  {
+   "id": "20261209-2102-idf-syria-border-alert",
+   "time": "2026-12-09T21:02:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Israeli army says it reinforced its Syria border forces with an attack helicopter and standby troops after spotting suspicious movement in southern Syria, putting three Golan communities on alert.",
+   "ar": "الجيش الإسرائيلي يقول إنه عزّز قواته على الحدود مع سوريا بمروحية هجومية وقوات احتياط بعد رصد تحركات مشبوهة في جنوب سوريا، ووضع ثلاث بلدات في الجولان في حال تأهب.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-bolstering-forces-on-syria-border-searching-to-rule-out-an-infiltration/"
+   }
+  },
+  {
+   "id": "20261209-2053-beirut-serail-night-clashes",
+   "time": "2026-12-09T20:53:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah supporters throw incendiary devices and fireworks at riot police near Beirut's Grand Serail on the protests' ninth night, and police fire tear gas, per Anadolu.",
+   "ar": "مناصرو حزب الله يرمون عبوات حارقة ومفرقعات على قوى مكافحة الشغب قرب السراي الحكومي في بيروت في الليلة التاسعة للاحتجاجات، والقوى الأمنية تردّ بالغاز المسيل للدموع، بحسب «الأناضول».",
+   "source": {
+    "name": "Anadolu via Emirates 24",
+    "url": "https://emirates24.net/international/0912/148965/"
+   }
+  },
+  {
+   "id": "20261209-2003-jordan-terror-penalties",
+   "time": "2026-12-09T20:03:00Z",
+   "theater": "mideast",
+   "status": "confirmed",
+   "en": "Jordan's parliament approves amendments raising minimum sentences for some terror crimes from 5 to 10 years and from 10 to 15 years, after the October 23 Karak church attack.",
+   "ar": "البرلمان الأردني يقرّ تعديلات ترفع الحدّ الأدنى لعقوبات بعض جرائم الإرهاب من 5 إلى 10 سنوات ومن 10 إلى 15 سنة، بعد هجوم كنيسة الكرك في 23 تشرين الأول.",
+   "source": {
+    "name": "AFP via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/jordan-parliament-approves-toughening-penalties-in-terror-cases/"
+   }
+  },
+  {
+   "id": "20261209-1956-rubio-syria-israel-cooperation",
+   "time": "2026-12-09T19:56:00Z",
+   "theater": "mideast",
+   "status": "confirmed",
+   "en": "US Secretary of State Marco Rubio says Syria and Israel have quietly cooperated against common threats and that Washington is committed to a Syria-Israel peace agreement.",
+   "ar": "وزير الخارجية الأميركي ماركو روبيو يقول إن سوريا وإسرائيل تعاونتا بصمت في مواجهة تهديدات مشتركة، وإن واشنطن ملتزمة التوصل إلى اتفاق سلام سوري-إسرائيلي.",
+   "source": {
+    "name": "Reuters via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/rubio-says-quiet-cooperation-taking-place-between-syria-and-israel/"
+   }
+  },
+  {
+   "id": "20261209-1941-netanyahu-iran-regime",
+   "time": "2026-12-09T19:41:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Caretaker PM Netanyahu tells a Mossad ceremony that Iran's regime is 'limping' but standing, and says 'either we will bring down this regime, or it will bring us down', per Times of Israel.",
+   "ar": "رئيس الحكومة الانتقالية نتنياهو يقول في حفل للموساد إن النظام الإيراني «يعرج» لكنه قائم، مضيفاً: «إما أن نُسقط هذا النظام أو يُسقطنا»، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-iran-will-destroy-us-if-we-dont-topple-the-regime/"
+   }
+  },
+  {
+   "id": "20261209-1931-eisenkot-guidelines-iran",
+   "time": "2026-12-09T19:31:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Eisenkot's incoming government publishes guidelines that drop the goal of regime change in Iran, pledge to prevent its nuclear capability and promise to enforce the law on violent settlers, per Times of Israel.",
+   "ar": "حكومة آيزنكوت المقبلة تنشر خطوطها العريضة: لا هدف لتغيير النظام في إيران، بل منع قدرتها النووية، وتطبيق القانون على المستوطنين العنيفين، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/new-government-guidelines-lay-out-new-foreign-security-policy-no-call-for-iran-regime-change-crackdown-on-extremist-settlers/"
+   }
+  },
   {
    "id": "20261209-1900-fed-hikes-quarter-point",
    "time": "2026-12-09T19:00:00Z",
@@ -1717,78 +1789,6 @@
    "source": {
     "name": "Reuters via The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/2-said-killed-in-israeli-strike-on-gaza-target-reportedly-is-hamas-battalion-deputy-commander/"
-   }
-  },
-  {
-   "id": "20261206-2330-doj-probe-alice-huang",
-   "time": "2026-12-06T23:30:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "The FBI is investigating Alice Huang, a Chinese national linked to Nvidia CEO Jensen Huang, over possibly acting as an undisclosed foreign agent, CBS News reports, citing sources; she has not been charged.",
-   "ar": "مكتب التحقيقات الفدرالي يحقق مع أليس هوانغ، المواطنة الصينية المرتبطة برئيس «إنفيديا» جنسن هوانغ، بشبهة العمل عميلةً أجنبية غير مصرَّح عنها، بحسب «سي بي إس نيوز» نقلاً عن مصادر، ولم تُوجَّه إليها تهمة.",
-   "source": {
-    "name": "CBS News",
-    "url": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/"
-   }
-  },
-  {
-   "id": "20261206-2205-lebanon-protests-tear-gas-86-injured",
-   "time": "2026-12-06T22:05:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Security forces fire tear gas at Hezbollah supporters in Choueifat as protests reach Tyre, Baalbek and Hermel on a sixth day; PM Salam says 86 soldiers and over 25 police were injured, per NNA.",
-   "ar": "القوى الأمنية تطلق الغاز المسيّل للدموع على مناصري حزب الله في الشويفات مع امتداد الاحتجاجات إلى صور وبعلبك والهرمل في يومها السادس، ورئيس الحكومة سلام يقول إن 86 عسكرياً وأكثر من 25 عنصراً أمنياً أُصيبوا، بحسب الوكالة الوطنية.",
-   "source": {
-    "name": "Xinhua",
-    "url": "https://english.news.cn/20261207/c71b3d8912d5444faec01ba813190519/c.html"
-   }
-  },
-  {
-   "id": "20261206-2158-farasan-power-plant-houthi",
-   "time": "2026-12-06T21:58:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The Saudi-led coalition says the Houthis attacked the power generation plant on Saudi Arabia's Farasan Island, with no injuries reported.",
-   "ar": "التحالف بقيادة السعودية يعلن أن الحوثيين استهدفوا محطة توليد الكهرباء في جزيرة فرسان السعودية، من دون تسجيل إصابات.",
-   "source": {
-    "name": "Saudi Press Agency",
-    "url": "https://www.spa.gov.sa/en/N2744920"
-   }
-  },
-  {
-   "id": "20261206-2102-houthis-15-killed-128-strikes",
-   "time": "2026-12-06T21:02:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "The Houthis say Saudi-led strikes killed 15 people, including 6 children and 3 women, and wounded 55 in 48 hours, and claim 128 air and missile strikes on Sanaa and six provinces in a day.",
-   "ar": "الحوثيون يقولون إن الضربات بقيادة السعودية قتلت 15 شخصاً بينهم 6 أطفال و3 نساء وأصابت 55 خلال 48 ساعة، ويزعمون تنفيذ 128 غارة وضربة صاروخية على صنعاء وست محافظات في يوم واحد.",
-   "source": {
-    "name": "Xinhua",
-    "url": "https://english.news.cn/20261207/54bb38125dcd41fd8dd5282bcc4b46e2/c.html"
-   }
-  },
-  {
-   "id": "20261206-2037-liberman-expects-utj-join",
-   "time": "2026-12-06T20:37:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Yisrael Beytenu leader Avigdor Liberman says he expects United Torah Judaism to announce as early as Monday that it is joining Eisenkot's coalition, per The Times of Israel.",
-   "ar": "زعيم «إسرائيل بيتنا» أفيغدور ليبرمان يقول إنه يتوقع أن يعلن حزب «يهدوت هتوراه» انضمامه إلى ائتلاف آيزنكوت ابتداءً من الاثنين، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/liberman-i-expect-united-torah-judaism-to-join-coalition-tomorrow/"
-   }
-  },
-  {
-   "id": "20261206-2009-iraq-jurf-handover-deadline",
-   "time": "2026-12-06T20:09:00Z",
-   "theater": "iraq",
-   "status": "confirmed",
-   "en": "Iraq's government spokesman Haider al-Aboudi says all units deployed in Jurf al-Nasr will be replaced by 15 December, and the PMF must leave Al-Awja within a week.",
-   "ar": "المتحدث باسم الحكومة العراقية حيدر العبودي يعلن استبدال كل الوحدات المنتشرة في جرف النصر بحلول 15 كانون الأول، وانسحاب الحشد الشعبي من العوجة خلال أسبوع.",
-   "source": {
-    "name": "Shafaq News",
-    "url": "https://shafaq.com/en/Iraq/Iraq-sets-Dec-15-deadline-for-Jurf-Al-Nasr-troop-handover"
    }
   }
  ]
