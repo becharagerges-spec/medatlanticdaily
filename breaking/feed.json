@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-09T07:07:04Z",
+ "updated": "2026-12-09T08:07:48Z",
  "items": [
+  {
+   "id": "20261209-0740-lebanon-airport-road-blocked",
+   "time": "2026-12-09T07:40:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Hezbollah supporters block major roads in and around Beirut, including the airport road, with burning tyres and sand barricades, paralysing morning traffic; security forces reopen roads in the northern suburbs.",
+   "ar": "مناصرو حزب الله يقطعون طرقاً رئيسية في بيروت ومحيطها، بينها طريق المطار، بالإطارات المشتعلة وسواتر الرمل، ما يشلّ حركة السير صباحاً؛ والقوى الأمنية تعيد فتح الطرقات في الضواحي الشمالية.",
+   "source": {
+    "name": "AFP via Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324308-hezbollah-supporters-block-major-roads-in-and-around-beirut"
+   }
+  },
   {
    "id": "20261209-0702-zaporizhzhia-seven-injured",
    "time": "2026-12-09T07:02:00Z",
@@ -38,6 +50,18 @@
    }
   },
   {
+   "id": "20261209-0623-araghchi-baghdad-sanctions",
+   "time": "2026-12-09T06:23:00Z",
+   "theater": "iraq",
+   "status": "confirmed",
+   "en": "Visiting Baghdad, Iranian Foreign Minister Abbas Araghchi tells Iranian state TV he is confident Iraq will not yield to US pressure to tighten sanctions and a blockade on Iran.",
+   "ar": "وزير الخارجية الإيراني عباس عراقجي يقول للتلفزيون الإيراني الرسمي من بغداد إنه واثق من أن العراق لن يرضخ للضغوط الأميركية لتشديد العقوبات والحصار على إيران.",
+   "source": {
+    "name": "The Jerusalem Post",
+    "url": "https://www.jpost.com/middle-east/iran-news/article-917577"
+   }
+  },
+  {
    "id": "20261209-0522-lebanon-120-security-injured",
    "time": "2026-12-09T05:22:00Z",
    "theater": "lebanon",
@@ -47,6 +71,17 @@
    "source": {
     "name": "The National",
     "url": "https://www.thenationalnews.com/news/mena/2026/12/09/hezbollah-supporters-to-stage-nationwide-shutdown-as-lebanon-tensions-soar/"
+   }
+  },
+  {
+   "id": "20261209-0401-coalition-cruise-missile-drones",
+   "time": "2026-12-09T04:01:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says its air defences intercepted a Houthi cruise missile fired toward western Saudi Arabia and two drones launched toward the Riyadh region, spokesman Turki al-Maliki announces.",
+   "ar": "التحالف بقيادة السعودية يعلن أن دفاعاته الجوية اعترضت صاروخ كروز أطلقه الحوثيون باتجاه غرب المملكة ومسيّرتين باتجاه منطقة الرياض، بحسب المتحدث تركي المالكي.",
+   "source": {
+    "name": "Saudi Press Agency"
    }
   },
   {
@@ -158,12 +193,12 @@
    "id": "20261208-1933-israel-swearing-in-thursday",
    "time": "2026-12-08T19:33:00Z",
    "theater": "israel",
-   "status": "reported",
-   "en": "Gadi Eisenkot's change bloc expects his government to be sworn in on Thursday, 10 December, at 13:30, per Ynet.",
-   "ar": "كتلة التغيير بقيادة غادي آيزنكوت تتوقع أداء حكومته اليمين الدستورية يوم الخميس 10 كانون الأول عند الساعة 13:30 («يديعوت أحرونوت»).",
+   "status": "confirmed",
+   "en": "Knesset Speaker Matan Kahana sets the vote on Gadi Eisenkot's government for Thursday, 10 December, at 14:00, four days before the deadline.",
+   "ar": "رئيس الكنيست متان كهانا يحدّد موعد التصويت على حكومة غادي آيزنكوت يوم الخميس 10 كانون الأول عند الساعة 14:00، قبل أربعة أيام من انتهاء المهلة.",
    "source": {
-    "name": "Ynet via JFeed",
-    "url": "https://www.jfeed.com/news-israel/eisenkot-government-swearing-in-thursday-3"
+    "name": "AFP via Euronews",
+    "url": "https://www.euronews.com/2026/12/09/israeli-parliament-to-meet-on-thursday-to-vote-on-eisenkot-government"
    }
   },
   {
@@ -1681,18 +1716,6 @@
    "source": {
     "name": "Censor.NET",
     "url": "https://censor.net/en/news/4037281/russian-forces-attacked-infrastructure-facility-in-kyiv-power-and-heating-are-being-restored-in"
-   }
-  },
-  {
-   "id": "20261206-0746-ratcliffe-no-iran-oil-export",
-   "time": "2026-12-06T07:46:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "CIA Director John Ratcliffe says there will be no Iranian oil to export by the end of December, per ANI.",
-   "ar": "مدير وكالة الاستخبارات المركزية الأميركية جون راتكليف يقول إنه لن يبقى نفط إيراني للتصدير بحلول نهاية كانون الأول، بحسب وكالة «ANI».",
-   "source": {
-    "name": "ANI",
-    "url": "https://aninews.in/news/world/us/there-will-be-no-iranian-oil-to-export-by-end-of-december-cia-director-john-ratcliffe20261206131624/"
    }
   }
  ]
