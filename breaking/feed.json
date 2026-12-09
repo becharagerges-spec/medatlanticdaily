@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-09T16:08:05Z",
+ "updated": "2026-12-09T17:08:36Z",
  "items": [
+  {
+   "id": "20261209-1552-lebanon-thursday-shutdown-call",
+   "time": "2026-12-09T15:52:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "An unsigned call for a nationwide shutdown across Lebanon on Thursday at 9am circulates again, after Hezbollah disavowed a similar call, per Daily Beirut.",
+   "ar": "دعوة غير موقّعة إلى إقفال عام في كل المناطق اللبنانية يوم الخميس عند التاسعة صباحاً تُتداول مجدداً، بعدما تبرّأ حزب الله من دعوة مماثلة، بحسب «ديلي بيروت».",
+   "source": {
+    "name": "Daily Beirut",
+    "url": "https://dailybeirut.com/en/lebanon-news/again-circulation-call-general-shutdown-lebanon-thursday/"
+   }
+  },
+  {
+   "id": "20261209-1550-lebanon-army-77-arrests",
+   "time": "2026-12-09T15:50:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Lebanon's army says 77 people have been arrested for rioting since the pro-Hezbollah protests began and warns against further riots, road closures and provocations.",
+   "ar": "الجيش اللبناني يعلن توقيف 77 شخصاً بتهمة الشغب منذ بدء الاحتجاجات المؤيدة لحزب الله، ويحذّر من استمرار أعمال الشغب وقطع الطرق والاستفزازات.",
+   "source": {
+    "name": "Lebanese Army via This is Beirut",
+    "url": "https://thisisbeirut.com.lb/news/politics/the-lebanese-army-announces-that-77-hezbollah-rioters-have-been-arrested-warns-against-further-provocations"
+   }
+  },
   {
    "id": "20261209-1503-katz-urges-eisenkot-zones",
    "time": "2026-12-09T15:03:00Z",
@@ -23,6 +47,18 @@
    "source": {
     "name": "The Jerusalem Post",
     "url": "https://www.jpost.com/israel-election-2026/2026-12-09/live-updates-917567"
+   }
+  },
+  {
+   "id": "20261209-1429-lebanon-aoun-civil-peace",
+   "time": "2026-12-09T14:29:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "President Joseph Aoun says the pro-Hezbollah protests fall outside peaceful protest and that those behind them are 'threatening civil peace'.",
+   "ar": "الرئيس جوزاف عون يقول إن الاحتجاجات المؤيدة لحزب الله خرجت عن طابعها السلمي، وإن من يقف وراءها «يهدّد السلم الأهلي».",
+   "source": {
+    "name": "AFP via Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324325-aoun-warns-hezbollah-protests-threaten-civil-peace"
    }
   },
   {
@@ -107,6 +143,30 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/in-written-message-khamenei-says-israel-us-trying-to-sow-discord-among-iranians/"
+   }
+  },
+  {
+   "id": "20261209-1043-russia-gerasimov-zaporizhzhia",
+   "time": "2026-12-09T10:43:00Z",
+   "theater": "russia",
+   "status": "reported",
+   "en": "Russian army chief Valery Gerasimov tells Putin troops are under 2 km from Zaporizhzhia's outskirts and claims Orikhiv's capture; Putin vows to take the rest of the region. AP could not verify.",
+   "ar": "رئيس الأركان الروسي فاليري غيراسيموف يبلغ بوتين أن القوات على أقل من 2 كلم من أطراف زابوريجيا ويعلن السيطرة على أوريخيف؛ وبوتين يتعهّد بالسيطرة على باقي المقاطعة. لم تتحقق «أسوشيتد برس».",
+   "source": {
+    "name": "AP via KSAT",
+    "url": "https://www.ksat.com/news/world/2026/12/09/russian-military-claims-troops-are-closing-in-on-a-major-ukrainian-city-as-putin-vows-more-advances/"
+   }
+  },
+  {
+   "id": "20261209-1044-ukraine-kushner-prisoner-swap",
+   "time": "2026-12-09T10:43:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "US envoy Jared Kushner says he hopes to finalise a large-scale Russia-Ukraine prisoner exchange by Christmas; Russia's Sergei Ryabkov says there is no understanding on when talks resume.",
+   "ar": "المبعوث الأميركي جاريد كوشنر يأمل إنجاز تبادل واسع للأسرى بين روسيا وأوكرانيا قبل عيد الميلاد؛ ونائب وزير الخارجية الروسي سيرغي ريابكوف يقول إنه لا تفاهم على موعد استئناف المحادثات.",
+   "source": {
+    "name": "AP via ClickOrlando",
+    "url": "https://www.clickorlando.com/news/world/2026/12/09/russia-hammers-2-ukrainian-regions-as-us-mediators-seek-a-prisoner-swap-by-christmas/"
    }
   },
   {
@@ -1705,30 +1765,6 @@
    "source": {
     "name": "AP",
     "url": "https://www.news4jax.com/news/world/2026/12/06/president-adama-barrow-secures-controversial-third-term-in-gambias-election/"
-   }
-  },
-  {
-   "id": "20261206-1701-zelensky-uk-visit",
-   "time": "2026-12-06T17:01:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelensky arrives in the United Kingdom on an unannounced visit, saying his team is working on 'very important joint decisions' with London, a day before a Crimea Platform summit there.",
-   "ar": "زيلينسكي يصل إلى المملكة المتحدة في زيارة غير معلنة، ويقول إن فريقه يعمل على «قرارات مشتركة مهمة جداً» مع لندن، قبل يوم من قمة منصة القرم فيها.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/zelensky-arrives-in-uk-for-surprise-visit-teases-important-joint-decisions-with-london/"
-   }
-  },
-  {
-   "id": "20261206-1650-eisenkot-weighs-extension",
-   "time": "2026-12-06T16:50:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Gadi Eisenkot weighs asking President Herzog for up to 14 more days as four Yashar MKs oppose the Haredi draft framework and UTJ has not decided, per Ynet.",
-   "ar": "غادي آيزنكوت يدرس طلب مهلة إضافية حتى 14 يوماً من الرئيس هرتسوغ، إذ يعارض أربعة نواب من «يشار» إطار تجنيد الحريديم ولم تحسم «يهدوت هتوراه» موقفها، بحسب «واينت».",
-   "source": {
-    "name": "Ynet",
-    "url": "https://www.ynetnews.com/article/byhvxzmemg"
    }
   }
  ]
