@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-09T08:07:48Z",
+ "updated": "2026-12-09T09:07:24Z",
  "items": [
+  {
+   "id": "20261209-0836-zelensky-trump-ukraine-win",
+   "time": "2026-12-09T08:36:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Zelensky tells Politico the Trump administration does not want Ukraine to win, says some US decisions cost Ukrainian lives, and cites two to three months without US Patriot missiles.",
+   "ar": "زيلينسكي يقول لـ«بوليتيكو» إن إدارة ترامب لا تريد انتصار أوكرانيا، وإن بعض القرارات الأميركية كلّفت أرواحاً أوكرانية، مشيراً إلى شهرين أو ثلاثة من دون صواريخ «باتريوت» أميركية.",
+   "source": {
+    "name": "Politico Europe",
+    "url": "https://www.politico.eu/article/volodymyr-zelenskyy-donald-trump-ukraine/"
+   }
+  },
+  {
+   "id": "20261209-0830-hezbollah-ends-day-action",
+   "time": "2026-12-09T08:30:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah announces the end of the day's street action after road closures paralysed much of Lebanon until about 10am, calling it a pause rather than an end, per Beirut 24.",
+   "ar": "حزب الله يعلن انتهاء التحرّك لهذا اليوم بعدما شلّت قطع الطرقات معظم لبنان حتى نحو العاشرة صباحاً، معتبراً ذلك استراحة لا نهاية للاحتجاجات، بحسب «بيروت 24».",
+   "source": {
+    "name": "Beirut 24",
+    "url": "https://www.beirut24.org/2026/12/09/%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%91%D9%83-%D9%84%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D9%8A%D9%88/"
+   }
+  },
   {
    "id": "20261209-0740-lebanon-airport-road-blocked",
    "time": "2026-12-09T07:40:00Z",
@@ -94,6 +118,18 @@
    "source": {
     "name": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html"
+   }
+  },
+  {
+   "id": "20261209-0245-qatar-un-letters-umm-slal",
+   "time": "2026-12-09T02:45:00Z",
+   "theater": "gulf",
+   "status": "reported",
+   "en": "Qatar sends letters to UN chief Guterres and the Security Council president blaming Iran for the attack on its LNG tanker Umm Slal and reserving its right to respond, per Anadolu.",
+   "ar": "قطر توجّه رسالتين إلى الأمين العام للأمم المتحدة غوتيريش ورئيس مجلس الأمن تحمّل فيهما إيران مسؤولية الهجوم على ناقلة الغاز «أم صلال» وتحتفظ بحقها في الرد، بحسب «الأناضول».",
+   "source": {
+    "name": "Anadolu via tafs.uz",
+    "url": "https://tafs.uz/en/2026/12/09/qatar-sends-letters-to-un-over-umm-slal-lng-tanker-attack-blames-iran"
    }
   },
   {
@@ -1692,30 +1728,6 @@
    "source": {
     "name": "Euronews",
     "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine"
-   }
-  },
-  {
-   "id": "20261206-0843-zelensky-875-sqkm",
-   "time": "2026-12-06T08:43:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Zelensky says Ukrainian troops retook 875 square kilometres and 37 settlements in three regions, and promotes commander-in-chief Mykhailo Drapaty to lieutenant general.",
-   "ar": "زيلينسكي يقول إن القوات الأوكرانية استعادت 875 كيلومتراً مربعاً و37 بلدة في ثلاث مناطق، ويرقّي القائد العام ميخايلو دراباتي إلى رتبة فريق.",
-   "source": {
-    "name": "Kyiv Post",
-    "url": "https://www.kyivpost.com/post/92184"
-   }
-  },
-  {
-   "id": "20261206-0821-kyiv-infrastructure-hit",
-   "time": "2026-12-06T08:21:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Kyiv Mayor Vitali Klitschko says a Russian attack hit an infrastructure facility in the capital, and crews are restoring heating and power to parts of the city.",
-   "ar": "رئيس بلدية كييف فيتالي كليتشكو يقول إن هجوماً روسياً أصاب منشأة بنى تحتية في العاصمة، وإن الفرق تعمل على إعادة التدفئة والكهرباء إلى أجزاء من المدينة.",
-   "source": {
-    "name": "Censor.NET",
-    "url": "https://censor.net/en/news/4037281/russian-forces-attacked-infrastructure-facility-in-kyiv-power-and-heating-are-being-restored-in"
    }
   }
  ]
