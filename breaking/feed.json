@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-09T10:07:21Z",
+ "updated": "2026-12-09T11:07:40Z",
  "items": [
+  {
+   "id": "20261209-1008-iraq-hosts-gulf-iran-meeting",
+   "time": "2026-12-09T10:08:00Z",
+   "theater": "iraq",
+   "status": "confirmed",
+   "en": "Iraqi Foreign Minister Fuad Hussein, alongside Iran's Araghchi in Baghdad, says Iraq will host Gulf states, Iran and Iraq on regional security and proposes a regional mission to Tehran, then Washington, from January.",
+   "ar": "وزير الخارجية العراقي فؤاد حسين، إلى جانب عراقجي في بغداد، يعلن أن العراق سيستضيف اجتماعاً لدول الخليج وإيران والعراق حول الأمن الإقليمي، ويقترح وفداً إقليمياً يزور طهران ثم واشنطن اعتباراً من كانون الثاني.",
+   "source": {
+    "name": "AFP via Free Malaysia Today",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/09/iran-fm-urges-iraq-to-facilitate-trade-amid-us-pressure-to-close-border-crossings"
+   }
+  },
+  {
+   "id": "20261209-1001-chernivtsi-strike-fires",
+   "time": "2026-12-09T10:01:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "A Russian overnight attack on Chernivtsi Oblast, bordering Romania and Moldova, causes large fires at 6 sites including an Epicentr hypermarket; Russian attacks killed 4 and injured 41 across Ukraine in a day, local authorities say.",
+   "ar": "هجوم روسي ليلي على مقاطعة تشيرنيفتسي المحاذية لرومانيا ومولدوفا يتسبب بحرائق كبيرة في 6 مواقع بينها متجر «إيبيسنتر»؛ والهجمات الروسية قتلت 4 وجرحت 41 في أنحاء أوكرانيا خلال يوم، بحسب السلطات المحلية.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/russian-attacks-kill-4-injure-41-across-ukraine-over-past-day-as-chernivtsi-oblast-on-romanian-moldovan-borders-targeted/"
+   }
+  },
   {
    "id": "20261209-0917-army-reopens-beirut-roads",
    "time": "2026-12-09T09:17:00Z",
@@ -1680,54 +1704,6 @@
    "source": {
     "name": "AP",
     "url": "https://abcnews.com/International/wireStory/72-people-killed-gunmen-simultaneous-attacks-north-central-138700687"
-   }
-  },
-  {
-   "id": "20261206-1105-iran-army-tanker-mine-hormuz",
-   "time": "2026-12-06T11:05:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's army and Revolutionary Guards, in separate statements, say two tankers struck mines and caught fire in the Strait of Hormuz and the Sea of Oman; they name no vessels and report no casualties.",
-   "ar": "الجيش الإيراني والحرس الثوري يقولان، في بيانين منفصلين، إن ناقلتين اصطدمتا بألغام واشتعلت فيهما النيران في مضيق هرمز وبحر عُمان، من دون تسمية السفينتين أو الإبلاغ عن إصابات.",
-   "source": {
-    "name": "AFP via GMA News",
-    "url": "https://www.gmanetwork.com/news/topstories/world/1011856/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz/story/"
-   }
-  },
-  {
-   "id": "20261206-1058-fayyad-denies-storming-ministries",
-   "time": "2026-12-06T10:58:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Hezbollah MP Ali Fayyad denies saying protests aim to storm ministries or change the regime, saying the goal is peaceful pressure to reverse the March 2 decision.",
-   "ar": "النائب في حزب الله علي فياض ينفي قوله إن التحركات تهدف إلى اقتحام الوزارات أو تغيير النظام، مؤكداً أن الهدف ضغط شعبي سلمي للتراجع عن قرار 2 آذار.",
-   "source": {
-    "name": "Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324243-hezbollah-mp-denies-calling-for-storming-ministries-or-regime-change"
-   }
-  },
-  {
-   "id": "20261206-1033-schumer-retire-2028",
-   "time": "2026-12-06T10:33:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Senate Democratic leader Chuck Schumer says he will not seek re-election in 2028 and will retire, ending a nearly half-century political career.",
-   "ar": "زعيم الديمقراطيين في مجلس الشيوخ تشاك شومر يعلن أنه لن يترشح لولاية جديدة عام 2028 وسيتقاعد، منهياً مسيرة سياسية امتدت قرابة نصف قرن.",
-   "source": {
-    "name": "The New York Times via Axios",
-    "url": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028"
-   }
-  },
-  {
-   "id": "20261206-1011-army-black-sunday-measures",
-   "time": "2026-12-06T10:11:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Lebanon's army tightens security on roads to the Presidential Palace, Hadath, Kfar Shima, Shweifat and the southern suburbs' entrances before a Hezbollah supporters' 'Black Sunday' sit-in, per NNA.",
-   "ar": "الجيش اللبناني يشدّد إجراءاته على الطرق المؤدية إلى القصر الجمهوري والحدث وكفرشيما والشويفات ومداخل الضاحية الجنوبية قبيل اعتصام «الأحد الأسود» لمناصري حزب الله، وفق الوكالة الوطنية.",
-   "source": {
-    "name": "National News Agency via Al-Liwaa",
-    "url": "https://aliwaa.com.lb/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%84%D8%A8%D9%86%D8%A7%D9%86/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A7%D8%B3%D8%AA%D9%86%D9%81%D8%A7%D8%B1-%D8%A7%D9%85%D9%86%D9%8A-%D9%84%D9%84%D8%AC%D9%8A%D8%B4-%D9%82%D8%A8%D9%8A%D9%84-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%A7%D8%AD%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF"
    }
   }
  ]
