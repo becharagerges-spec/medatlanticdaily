@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-09T13:07:41Z",
+ "updated": "2026-12-09T14:08:38Z",
  "items": [
+  {
+   "id": "20261209-1348-utj-mks-not-signed",
+   "time": "2026-12-09T13:48:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "UTJ MKs Eliakim Stark and Meir Porush did not sign the party's coalition deal with Eisenkot's Yashar, Hebrew media report; Eisenkot would still have 59 votes against 50, per Times of Israel.",
+   "ar": "النائبان في «يهدوت هتوراه» إلياكيم ستارك ومئير بوروش لم يوقّعا اتفاق الائتلاف مع حزب «ياشار» بقيادة آيزنكوت، وفق الإعلام العبري؛ ويبقى لآيزنكوت 59 صوتاً مقابل 50، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/utjs-stark-and-porush-did-not-sign-coalition-agreement-with-yashar-reports/"
+   }
+  },
   {
    "id": "20261209-1211-yashar-coalition-agreement",
    "time": "2026-12-09T12:11:00Z",
@@ -14,6 +26,18 @@
    }
   },
   {
+   "id": "20261209-1158-iran-embassy-heed-berri",
+   "time": "2026-12-09T11:58:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Iran's embassy in Beirut urges Lebanon's government and presidency to heed Speaker Berri's warning over the Hezbollah explosives case, saying Lebanon is paying the price for US policies.",
+   "ar": "السفارة الإيرانية في بيروت تدعو الحكومة اللبنانية ورئاسة الجمهورية إلى الأخذ بتحذير الرئيس بري في قضية متفجرات حزب الله، معتبرةً أن لبنان يدفع ثمن السياسات الأميركية.",
+   "source": {
+    "name": "Naharnet",
+    "url": "https://www.naharnet.com/stories/324319-iran-embassy-urges-lebanon-govt-presidency-to-heed-berri-s-warning/print"
+   }
+  },
+  {
    "id": "20261209-1125-peskov-talks-early-2027",
    "time": "2026-12-09T11:25:00Z",
    "theater": "russia",
@@ -23,6 +47,18 @@
    "source": {
     "name": "Interfax via Kyiv Post",
     "url": "https://www.kyivpost.com/post/92475"
+   }
+  },
+  {
+   "id": "20261209-1125-rezaei-hezbollah-disarm-fail",
+   "time": "2026-12-09T11:25:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, says on X that efforts to disarm Hezbollah are 'destined to fail' as pro-Hezbollah protests continue in Lebanon.",
+   "ar": "أمين المجلس الأعلى للأمن القومي الإيراني محسن رضائي يقول على منصة إكس إن مساعي نزع سلاح حزب الله «محكوم عليها بالفشل»، فيما تتواصل الاحتجاجات المؤيدة للحزب في لبنان.",
+   "source": {
+    "name": "AFP via LBCI",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/971797/iran-security-chief-says-push-to-disarm-hezbollah-destined-to-fail/en"
    }
   },
   {
@@ -1669,53 +1705,6 @@
    "source": {
     "name": "AP via KSAT",
     "url": "https://www.ksat.com/news/world/2026/12/06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis/"
-   }
-  },
-  {
-   "id": "20261206-1359-salam-defence-ministry-rally-state",
-   "time": "2026-12-06T13:59:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "PM Nawaf Salam, visiting the Defence Ministry, says gunfire and masked faces are not legitimate protest and 'there is no option but to rally around the state'.",
-   "ar": "رئيس الحكومة نواف سلام، خلال زيارته وزارة الدفاع، يقول إن إطلاق النار وتغطية الوجوه ليسا من أشكال الاحتجاج المشروع و«لا خيار إلا الالتفاف حول الدولة».",
-   "source": {
-    "name": "LBCI",
-    "url": "https://www.lbcgroup.tv/news/lebanon-news/971347/salam-rejects-rioting-fireworks-and-attacks-on-security-forces/en"
-   }
-  },
-  {
-   "id": "20261206-1357-eisenkot-delays-announcement",
-   "time": "2026-12-06T13:57:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Gadi Eisenkot postpones telling President Herzog he has formed a government, planned for 3 pm, to the evening over last-minute gaps with ultra-Orthodox parties, per Ynet.",
-   "ar": "غادي آيزنكوت يرجئ إبلاغ الرئيس هرتسوغ بتشكيل الحكومة، الذي كان مقرراً عند الثالثة بعد الظهر، إلى المساء بسبب خلافات اللحظة الأخيرة مع الأحزاب الحريدية، بحسب «واي نت».",
-   "source": {
-    "name": "Ynet",
-    "url": "https://www.ynetnews.com/article/hyghwjmxql"
-   }
-  },
-  {
-   "id": "20261206-1335-zelensky-weekly-strikes",
-   "time": "2026-12-06T13:35:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelensky says Russia used about 1,750 attack drones, more than 1,600 guided aerial bombs and 82 missiles against Ukraine over the past week.",
-   "ar": "زيلينسكي يقول إن روسيا استخدمت نحو 1,750 مسيّرة هجومية وأكثر من 1,600 قنبلة جوية موجّهة و82 صاروخاً ضد أوكرانيا خلال الأسبوع الماضي.",
-   "source": {
-    "name": "Volodymyr Zelensky, via h.ua",
-    "url": "https://en.h.ua/2026/12/06/russia-1750-drones-1600-bombs-82-missiles-ukraine-week"
-   }
-  },
-  {
-   "id": "20261206-1315-europe-ukraine-talks-framework",
-   "time": "2026-12-06T13:15:00Z",
-   "theater": "europe",
-   "status": "reported",
-   "en": "European national security advisers agree a Ukraine peace-talks framework that could ease Russia sanctions under a deal, with an EU snapback option, but officials say Putin has not engaged, per Politico Europe.",
-   "ar": "مستشارو الأمن القومي الأوروبيون يتفقون على إطار لمحادثات سلام أوكرانيا قد يخفّف العقوبات على روسيا ضمن اتفاق، مع آلية أوروبية لإعادة فرضها، لكن مسؤولين يقولون إن بوتين لم يتجاوب، بحسب «بوليتيكو أوروبا».",
-   "source": {
-    "name": "Politico Europe"
    }
   }
  ]
