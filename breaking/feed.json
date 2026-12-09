@@ -1,16 +1,51 @@
 {
- "updated": "2026-12-09T00:07:54Z",
+ "updated": "2026-12-09T03:08:38Z",
  "items": [
+  {
+   "id": "20261209-0018-utj-deal-not-signed",
+   "time": "2026-12-09T00:18:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "United Torah Judaism MK Yitzhak Goldknopf says the party has still not signed a coalition deal with Eisenkot's Yashar after overnight talks in Herzliya, per The Times of Israel.",
+   "ar": "النائب عن «يهدوت هتوراه» يتسحاق غولدكنوبف يقول إن الحزب لم يوقّع بعد اتفاقاً ائتلافياً مع حزب «يَشار» بزعامة آيزنكوت بعد مفاوضات ليلية في هرتسليا («تايمز أوف إسرائيل»).",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://timesofisrael.com/liveblog_entry/leaving-coalition-talks-utjs-goldknopf-says-deal-with-yashar-still-not-signed"
+   }
+  },
   {
    "id": "20261208-2244-kingdom-tower-riyadh-hit",
    "time": "2026-12-08T22:44:00Z",
    "theater": "saudi",
    "status": "confirmed",
-   "en": "A fast-moving projectile hits the lower part of Riyadh's Kingdom Tower, sending up a plume of smoke, hours after the Houthis declared the skyscraper a 'legitimate target', an AFP journalist reports.",
-   "ar": "مقذوف سريع يصيب الجزء السفلي من برج المملكة في الرياض ويتصاعد منه عمود دخان، بعد ساعات من إعلان الحوثيين ناطحة السحاب «هدفاً مشروعاً»، بحسب صحافي في وكالة فرانس برس.",
+   "en": "A projectile hits Riyadh's Kingdom Tower; the Saudi-led coalition says it intercepted at least 2 ballistic missiles and one tower sustained material damage, with no injuries reported, per AFP.",
+   "ar": "مقذوف يصيب برج المملكة في الرياض، والتحالف بقيادة السعودية يقول إنه اعترض صاروخين باليستيين على الأقل وإن أحد الأبراج تعرّض لأضرار مادية، من دون الإبلاغ عن إصابات (فرانس برس).",
    "source": {
-    "name": "AFP via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/projectile-strikes-iconic-kingdom-tower-in-riyadh/"
+    "name": "AFP via Yahoo News",
+    "url": "https://sg.news.yahoo.com/houthis-hit-saudi-landmark-warning-014651222.html"
+   }
+  },
+  {
+   "id": "20261208-2216-sweden-patriot-poland",
+   "time": "2026-12-08T22:16:00Z",
+   "theater": "europe",
+   "status": "reported",
+   "en": "Sweden deploys a Patriot air defence system to Poland to protect a Ukrainian logistics hub, taking over from the Netherlands, per the Kyiv Independent.",
+   "ar": "السويد تنشر منظومة دفاع جوي من طراز «باتريوت» في بولندا لحماية مركز لوجستي أوكراني، خلفاً لهولندا، بحسب «كييف إندبندنت».",
+   "source": {
+    "name": "The Kyiv Independent"
+   }
+  },
+  {
+   "id": "20261208-2109-lebanon-airport-road-collision",
+   "time": "2026-12-08T21:09:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Lebanon's army says a civilian car crashed into military vehicles during protests on Beirut's airport road, injuring 3 soldiers, several security personnel and the driver; a judicial investigation is open.",
+   "ar": "الجيش اللبناني يعلن أن سيارة مدنية اصطدمت بآليات عسكرية خلال الاحتجاجات على طريق المطار في بيروت، ما أدى إلى إصابة 3 عسكريين وعدد من عناصر قوى الأمن والسائق، وفُتح تحقيق قضائي.",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/en/news/1766520"
    }
   },
   {
@@ -324,11 +359,11 @@
    "time": "2026-12-08T11:07:00Z",
    "theater": "ukraine",
    "status": "confirmed",
-   "en": "A Russian attack on a civilian infrastructure facility on the outskirts of Vinnytsia kills 3 people and injures 7, one critically, regional governor Nataliia Zabolotna says.",
-   "ar": "هجوم روسي على منشأة بنية تحتية مدنية في ضواحي فينيتسيا يقتل 3 أشخاص ويُصيب 7، أحدهم بحالة حرجة، بحسب حاكمة المنطقة ناتاليا زابولوتنا.",
+   "en": "A Russian strike on Vinnytsia kills 3 people and wounds 13, city head Natalia Zabolotna says.",
+   "ar": "ضربة روسية على فينيتسيا تقتل 3 أشخاص وتُصيب 13، بحسب رئيسة المدينة ناتاليا زابولوتنا.",
    "source": {
-    "name": "LB.ua",
-    "url": "https://en.lb.ua/news/2026/12/08/53450_russia_kills_three_people_near.html"
+    "name": "24 News HD",
+    "url": "https://www.24newshd.tv/09-Dec-2026/russian-attack-central-ukrainian-city-kills-three"
    }
   },
   {
@@ -1670,54 +1705,6 @@
    "source": {
     "name": "AP",
     "url": "https://www.opb.org/article/2026/12/06/israeli-strike-kills-hamas-military-chief-in-gaza/"
-   }
-  },
-  {
-   "id": "20261206-0254-haykal-hezbollah-red-line",
-   "time": "2026-12-06T02:54:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Army commander Rodolphe Haykal told a Hezbollah delegation seeking army protection for protesters that security is a red line and some protest activity is beyond Hezbollah's control, Al-Modon reports.",
-   "ar": "قائد الجيش رودولف هيكل أبلغ وفداً من حزب الله طلب حماية الجيش للمحتجين أن الأمن خط أحمر وأن بعض التحركات خرج عن سيطرة الحزب، بحسب «المدن».",
-   "source": {
-    "name": "Al-Modon via IMLebanon",
-    "url": "https://www.imlebanon.org/2026/12/06/hezbollah556545654/"
-   }
-  },
-  {
-   "id": "20261206-0108-utj-rabbis-weigh-eisenkot-offer",
-   "time": "2026-12-06T01:08:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "United Torah Judaism's negotiators present Gadi Eisenkot's latest coalition offer to Rabbi Moshe-Hillel Hirsch overnight; Eisenkot's mandate expires at 9:59 pm Sunday and he rules out seeking an extension.",
-   "ar": "مفاوضو «يهدوت هتوراه» يعرضون ليلاً أحدث عرض ائتلافي من غادي آيزنكوت على الحاخام موشيه هيلل هيرش؛ وتنتهي مهلة آيزنكوت عند 21:59 مساء الأحد وهو يستبعد طلب تمديدها.",
-   "source": {
-    "name": "AFP via Free Malaysia Today",
-    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/06/israel-s-ultra-orthodox-leaders-meet-on-eisenkot-coalition-proposal"
-   }
-  },
-  {
-   "id": "20261206-0057-coalition-drone-riyadh",
-   "time": "2026-12-06T00:57:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The Saudi-led coalition says its air defences intercepted and destroyed 3 Houthi drones fired toward the Riyadh region on Sunday in separate interceptions, spokesman Turki al-Maliki announces.",
-   "ar": "التحالف بقيادة السعودية يعلن أن دفاعاته الجوية اعترضت ودمّرت 3 مسيّرات أطلقها الحوثيون باتجاه منطقة الرياض يوم الأحد في عمليات اعتراض منفصلة، بحسب المتحدث تركي المالكي.",
-   "source": {
-    "name": "Saudi-led coalition via The Siasat Daily",
-    "url": "https://www.siasat.com/saudi-arabia-shoots-down-third-houthi-drone-targeting-riyadh-3594493/"
-   }
-  },
-  {
-   "id": "20261206-0041-redkino-tver-plant-strike",
-   "time": "2026-12-06T00:41:00Z",
-   "theater": "russia",
-   "status": "reported",
-   "en": "Ukrainian missiles and drones reportedly hit the sanctioned Redkino chemical plant in Russia's Tver region, 130 km north of Moscow, with at least 10 explosions, per Exilenova Plus.",
-   "ar": "صواريخ ومسيّرات أوكرانية تستهدف بحسب التقارير مصنع ريدكينو الكيميائي الخاضع للعقوبات في منطقة تفير الروسية، على بعد 130 كلم شمال موسكو، مع 10 انفجارات على الأقل، وفق «إكزيلنوفا بلس».",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/ukrainian-missiles-drones-target-russian-chemical-plant-in-tver-oblast/"
    }
   }
  ]
