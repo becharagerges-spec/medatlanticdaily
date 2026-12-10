@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-10T08:07:33Z",
+ "updated": "2026-12-10T09:08:58Z",
  "items": [
+  {
+   "id": "20261210-0700-north-korea-missiles",
+   "time": "2026-12-10T07:00:00Z",
+   "theater": "world",
+   "status": "confirmed",
+   "en": "North Korea fires multiple short-range ballistic missiles from the Pyongyang area toward the East Sea, its second launch in two days and 20th round this year, South Korea's Joint Chiefs of Staff say.",
+   "ar": "كوريا الشمالية تطلق عدة صواريخ باليستية قصيرة المدى من منطقة بيونغ يانغ باتجاه بحر الشرق، في ثاني عملية إطلاق خلال يومين والعشرين هذا العام، بحسب هيئة الأركان المشتركة الكورية الجنوبية.",
+   "source": {
+    "name": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261210/n-korea-fires-multiple-short-range-missiles-toward-east-sea-s-korean-military"
+   }
+  },
+  {
+   "id": "20261210-0659-tsmc-november-revenue",
+   "time": "2026-12-10T06:59:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "TSMC's November revenue rises 64% year on year to NT$561.9 billion, a sign of continued strong demand for AI chips.",
+   "ar": "إيرادات شركة TSMC التايوانية في تشرين الثاني ترتفع 64% على أساس سنوي إلى 561.9 مليار دولار تايواني، في مؤشر على استمرار الطلب القوي على رقائق الذكاء الاصطناعي.",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum"
+   }
+  },
   {
    "id": "20261210-0655-ukraine-81-of-105-drones",
    "time": "2026-12-10T06:55:00Z",
@@ -130,6 +154,18 @@
    "source": {
     "name": "US Senate",
     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00299.htm"
+   }
+  },
+  {
+   "id": "20261210-0032-lebanon-israel-military-talks",
+   "time": "2026-12-10T00:32:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "A new round of Lebanon-Israel military talks will be held virtually on Thursday at 4pm Riyadh time, with Brig. Gen. George Rizkallah heading Lebanon's delegation, per Asharq News.",
+   "ar": "جولة جديدة من المحادثات العسكرية اللبنانية-الإسرائيلية تُعقد افتراضياً الخميس عند الرابعة عصراً بتوقيت الرياض، ويرأس الوفد اللبناني العميد جورج رزق الله، بحسب «الشرق».",
+   "source": {
+    "name": "LBCI",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/971883/hiba-nasr-lebanon-israel-military-talks-set-for-thursday-at-4-pm-riyad/en"
    }
   },
   {
@@ -1751,42 +1787,6 @@
    "source": {
     "name": "Israel National News",
     "url": "https://www.israelnationalnews.com/flashes/699645"
-   }
-  },
-  {
-   "id": "20261207-1146-knesset-eisenkot-clock",
-   "time": "2026-12-07T11:46:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Knesset Speaker Matan Kahana formally informs the plenum that Gadi Eisenkot will present a government, starting a seven-day clock; the swearing-in session must be held by 14 December.",
-   "ar": "رئيس الكنيست متان كاهانا يُبلغ الهيئة العامة رسمياً بأن غادي آيزنكوت سيعرض حكومة، ما يُطلق مهلة سبعة أيام؛ وجلسة أداء اليمين يجب أن تُعقد بحلول 14 كانون الأول.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/"
-   }
-  },
-  {
-   "id": "20261207-1143-baabda-security-meeting",
-   "time": "2026-12-07T11:43:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "President Joseph Aoun holds a security meeting at Baabda Palace with the defence minister and the army commander on the latest security developments, per MTV Lebanon.",
-   "ar": "الرئيس جوزاف عون يعقد اجتماعاً أمنياً في قصر بعبدا مع وزير الدفاع وقائد الجيش لبحث آخر التطورات الأمنية، بحسب «إم تي في».",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/en/news/1765836"
-   }
-  },
-  {
-   "id": "20261207-1140-eisenkot-mossad-shinbet",
-   "time": "2026-12-07T11:40:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Gadi Eisenkot plans to replace Mossad chief Roman Gofman and Shin Bet chief David Zini, calling them 'not suited for their roles', per the Jerusalem Post; his spokesperson denies working on it.",
-   "ar": "غادي آيزنكوت يعتزم استبدال رئيس الموساد رومان غوفمان ورئيس الشاباك دافيد زيني معتبراً أنهما «غير مناسبَين لمنصبيهما»، بحسب «جيروزاليم بوست»؛ والمتحدث باسمه ينفي العمل على ذلك.",
-   "source": {
-    "name": "The Jerusalem Post",
-    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917387"
    }
   }
  ]
