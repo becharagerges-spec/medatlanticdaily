@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-10T18:07:47Z",
+ "updated": "2026-12-10T19:07:20Z",
  "items": [
+  {
+   "id": "20261210-1858-nvidia-chip-control",
+   "time": "2026-12-10T18:58:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Nvidia CEO Jensen Huang testifies that the company will control where its AI chips are used and keep ownership of them, to prevent future diversion.",
+   "ar": "الرئيس التنفيذي لـ«إنفيديا» جنسن هوانغ يقول في شهادته إن الشركة ستتحكّم بأماكن استخدام رقائق الذكاء الاصطناعي وتحتفظ بملكيتها لمنع تحويلها مستقبلاً.",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership"
+   }
+  },
+  {
+   "id": "20261210-1815-netanyahu-time-left",
+   "time": "2026-12-10T18:15:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Netanyahu, 77, tells the Knesset he does not know how much time he has left; his office denies he is ill, per The Times of Israel.",
+   "ar": "نتنياهو (77 عاماً) يقول أمام الكنيست إنه لا يعرف كم تبقّى له من الوقت، ومكتبه ينفي أنه مريض، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahus-office-denies-he-is-sick-after-he-says-he-doesnt-know-how-much-time-he-has-left/"
+   }
+  },
   {
    "id": "20261210-1748-raam-backs-eisenkot",
    "time": "2026-12-10T17:48:00Z",
@@ -1763,30 +1787,6 @@
    "source": {
     "name": "Saudi Press Agency via Gulf News",
     "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
-   }
-  },
-  {
-   "id": "20261207-2114-centcom-define-victory",
-   "time": "2026-12-07T21:14:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "CENTCOM commander Adm. Brad Cooper tasked his staff last week to define what the White House could call 'victory' in the Iran war, three officials tell CNN; CENTCOM declined to comment.",
-   "ar": "قائد القيادة المركزية الأميركية الأدميرال براد كوبر كلّف فريقه الأسبوع الماضي تحديد ما قد يعتبره البيت الأبيض «نصراً» في الحرب على إيران، بحسب ثلاثة مسؤولين لـCNN، فيما امتنعت القيادة عن التعليق.",
-   "source": {
-    "name": "CNN",
-    "url": "https://sg.news.yahoo.com/top-us-commander-asks-victory-211422625.html"
-   }
-  },
-  {
-   "id": "20261207-1937-trump-shutdown-troops-ukraine",
-   "time": "2026-12-07T19:37:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump says on Truth Social that if Democrats force a government shutdown, the US will move troops from Asia and Europe and halt foreign aid, including to Ukraine; funding expires 11 December.",
-   "ar": "ترامب يقول على «تروث سوشال» إنه إذا فرض الديمقراطيون إغلاقاً حكومياً فستسحب واشنطن قوات من آسيا وأوروبا وتوقف المساعدات الخارجية بما فيها لأوكرانيا؛ التمويل ينتهي في 11 كانون الأول.",
-   "source": {
-    "name": "USA Today",
-    "url": "https://www.yahoo.com/news/politics/articles/trump-threatens-troop-withdrawals-ending-193735037.html"
    }
   }
  ]
