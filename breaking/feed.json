@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-10T10:07:49Z",
+ "updated": "2026-12-10T11:07:47Z",
  "items": [
+  {
+   "id": "20261210-1030-bennett-vote-against-eisenkot",
+   "time": "2026-12-10T10:30:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Naftali Bennett says he will vote against Gadi Eisenkot's government in Thursday's confidence vote, accusing Yashar of abandoning reservists in its coalition deal with UTJ; about 58 MKs are expected in favour.",
+   "ar": "نفتالي بينيت يعلن أنه سيصوّت ضد حكومة غادي آيزنكوت في جلسة الثقة الخميس، متهماً «ياشار» بالتخلي عن جنود الاحتياط في اتفاقه مع «يهدوت هتوراه»؛ ونحو 58 نائباً متوقَّعون مع الحكومة.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/bennett-says-he-will-vote-against-eisenkot-government/"
+   }
+  },
+  {
+   "id": "20261210-1002-putin-donbas-then-decide",
+   "time": "2026-12-10T10:02:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "Asked when the war will end, Putin says Russia will 'see what to do next' once it completes its operation and takes the whole of Donbas.",
+   "ar": "بوتين، رداً على سؤال عن موعد انتهاء الحرب، يقول إن روسيا «سترى ما تفعله لاحقاً» بعد إنجاز عمليتها والسيطرة على كامل دونباس.",
+   "source": {
+    "name": "The Moscow Times",
+    "url": "https://www.themoscowtimes.com/2026/12/10/putin-holds-year-end-press-conference-and-call-in-show-follow-live-a812494"
+   }
+  },
   {
    "id": "20261210-0946-putin-kaliningrad-military",
    "time": "2026-12-10T09:46:00Z",
@@ -47,6 +71,30 @@
    "source": {
     "name": "NNA via L'Orient Today",
     "url": "https://today.lorientlejour.com/article/1557264/calm-morning-and-preventive-army-deployments-around-beirut-and-its-suburbs.html"
+   }
+  },
+  {
+   "id": "20261210-0912-israel-demolishes-haddatha-house",
+   "time": "2026-12-10T09:12:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Israeli army says it destroyed the house of former senior Hezbollah commander Mohammad Nehme Nasser in Haddatha, near Bint Jbeil in south Lebanon, after overnight shelling and demolitions in several villages.",
+   "ar": "الجيش الإسرائيلي يعلن أنه دمّر منزل القيادي السابق في حزب الله محمد نعمة ناصر في حداثا قرب بنت جبيل جنوب لبنان، بعد قصف وتفجيرات ليلية في عدة بلدات.",
+   "source": {
+    "name": "L'Orient Today",
+    "url": "https://today.lorientlejour.com/article/1557263/israeli-army-destroys-former-hezbollah-commanders-house-near-bint-jbeil.html"
+   }
+  },
+  {
+   "id": "20261210-0830-snb-holds-zero",
+   "time": "2026-12-10T08:30:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "The Swiss National Bank keeps its policy rate at 0% and says it is ready to intervene in currency markets; it forecasts inflation of 0.9% in 2027.",
+   "ar": "البنك الوطني السويسري يُبقي سعر الفائدة عند 0% ويؤكد استعداده للتدخل في سوق العملات، ويتوقع تضخماً بنسبة 0.9% في 2027.",
+   "source": {
+    "name": "Swiss National Bank",
+    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
    }
   },
   {
@@ -1739,54 +1787,6 @@
    "source": {
     "name": "US State Department via This Is Beirut",
     "url": "https://thisisbeirut.com.lb/news/politics/us-state-department-spokesperson-hezbollah-remains-the-impediment-to-peace-in-lebanon"
-   }
-  },
-  {
-   "id": "20261207-1314-uk-storm-shadow-ukraine",
-   "time": "2026-12-07T13:14:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "UK Prime Minister Andy Burnham says Britain will send Ukraine a significant new package of Storm Shadow long-range missiles from January, during Zelensky's visit to London.",
-   "ar": "رئيس الوزراء البريطاني آندي بيرنهام يعلن أن بريطانيا سترسل إلى أوكرانيا دفعة كبيرة جديدة من صواريخ «ستورم شادو» البعيدة المدى اعتباراً من كانون الثاني، خلال زيارة زيلينسكي إلى لندن.",
-   "source": {
-    "name": "AP via PBS NewsHour",
-    "url": "https://www.pbs.org/newshour/world/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-says-during-zelenskyy-visit"
-   }
-  },
-  {
-   "id": "20261207-1218-judicial-council-dahr-baidar-judge",
-   "time": "2026-12-07T12:18:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Lebanon's Higher Judicial Council meets with the cassation public prosecutor to appoint an investigating judge in the Dahr al-Baidar explosives case, with North Lebanon judge Naji al-Dahdah tipped, per MTV Lebanon.",
-   "ar": "مجلس القضاء الأعلى يجتمع بحضور النائب العام التمييزي لتعيين محقق عدلي في ملف متفجرات ضهر البيدر، والترجيحات تميل إلى قاضي التحقيق الأول في الشمال ناجي الدحداح، بحسب «إم تي في».",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/en/news/1765848"
-   }
-  },
-  {
-   "id": "20261207-1209-vance-f16-not-major-combat",
-   "time": "2026-12-07T12:09:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Vice President JD Vance says the US F-16 crash near the Strait of Hormuz reflects increased activity in the region, but the US is 'not in a phase of major combat operations'.",
-   "ar": "نائب الرئيس الأميركي جي دي فانس يقول إن تحطّم مقاتلة إف-16 الأميركية قرب مضيق هرمز يعكس تزايد النشاط في المنطقة، لكن الولايات المتحدة «ليست في مرحلة عمليات قتالية كبرى».",
-   "source": {
-    "name": "Reuters via LBCI",
-    "url": "https://www.lbcgroup.tv/news/world-news/971545/vance-us-fighter-jet-crash-near-strait-of-hormuz-reflects-increased-ac/en"
-   }
-  },
-  {
-   "id": "20261207-1206-hezbollah-mp-phased-plan",
-   "time": "2026-12-07T12:06:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Hezbollah MP Hassan Ezzeddine says the group has a phased plan to pressure the government into reversing its decisions, after a meeting with the army commander he calls positive.",
-   "ar": "النائب عن حزب الله حسن عز الدين يقول إن الحزب لديه خطة متدرّجة للضغط على الحكومة كي تتراجع عن قراراتها، بعد لقاء وصفه بالإيجابي مع قائد الجيش.",
-   "source": {
-    "name": "Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324262-hezbollah-mp-says-group-has-clear-phased-plan-to-force-government-to-back-down"
    }
   }
  ]
