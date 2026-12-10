@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-10T20:07:33Z",
+ "updated": "2026-12-10T22:07:51Z",
  "items": [
+  {
+   "id": "20261210-2100-wall-street-selloff",
+   "time": "2026-12-10T21:00:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "US stocks slump as inflation and Fed rate-hike fears return: the S&P 500 falls 2.9%, the Dow 1,587 points (3.1%) and the Nasdaq 3%.",
+   "ar": "الأسهم الأميركية تهوي مع عودة المخاوف من التضخم ورفع الفائدة: مؤشر «إس آند بي 500» يتراجع 2.9% و«داو جونز» 1,587 نقطة (3.1%) و«ناسداك» 3%.",
+   "source": {
+    "name": "AP via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
+   }
+  },
+  {
+   "id": "20261210-2021-eisenkot-sworn-in",
+   "time": "2026-12-10T20:21:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "The Knesset approves Gadi Eisenkot's government 58–50 with 12 abstentions, ousting Benjamin Netanyahu; Eisenkot's cabinet is sworn in, with Avigdor Liberman at Defence and Yair Lapid at Foreign Affairs.",
+   "ar": "الكنيست يمنح حكومة غادي آيزنكوت الثقة بـ58 صوتاً مقابل 50 وامتناع 12، منهياً عهد بنيامين نتنياهو؛ وأدّت الحكومة اليمين، مع أفيغدور ليبرمان للدفاع ويائير لابيد للخارجية.",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+   }
+  },
   {
    "id": "20261210-1929-von-der-leyen-no-third-term",
    "time": "2026-12-10T19:29:00Z",
@@ -11,6 +35,18 @@
    "source": {
     "name": "Politico Europe",
     "url": "https://www.politico.eu/article/von-der-leyen-rules-out-third-term-says-its-time-to-move-on-politico-28/"
+   }
+  },
+  {
+   "id": "20261210-1916-trump-warsh-fed",
+   "time": "2026-12-10T19:16:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump says he is 'disappointed' by the Fed's rate hike, that rates should be lower, and that Fed Chair Kevin Warsh 'doesn't want to take on the board'.",
+   "ar": "ترامب يقول إنه «خائب الأمل» من رفع الاحتياطي الفيدرالي للفائدة وإن المعدلات يجب أن تكون أدنى، وإن رئيس الفيدرالي كيفن وارش «لا يريد مواجهة المجلس».",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/trump-says-warsh-doesn-t-want-to-take-on-fed-board-over-rates"
    }
   },
   {
@@ -1751,42 +1787,6 @@
    "source": {
     "name": "Reuters via Al-Monitor",
     "url": "https://www.al-monitor.com/originals/2026/12/us-removes-8-iran-linked-tankers-sanctions-list-appearing-clear-way-scrapping"
-   }
-  },
-  {
-   "id": "20261207-2316-unsc-iran-nuclear-meeting",
-   "time": "2026-12-07T23:16:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "The UN Security Council votes 11–2 to hold a meeting on Iran's nuclear programme over Chinese and Russian objections; Iran boycotts the session and sends a letter rejecting it.",
-   "ar": "مجلس الأمن الدولي يصوّت بـ11 صوتاً مقابل 2 على عقد جلسة بشأن البرنامج النووي الإيراني رغم اعتراض الصين وروسيا، وإيران تقاطع الجلسة وتبعث برسالة ترفضها.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
-   }
-  },
-  {
-   "id": "20261207-2257-lavrov-araghchi-call",
-   "time": "2026-12-07T22:57:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Russian Foreign Minister Sergey Lavrov and Iranian Foreign Minister Abbas Araghchi hold a phone call, with Moscow reaffirming its support for diplomacy, Russia's Foreign Ministry says.",
-   "ar": "وزير الخارجية الروسي سيرغي لافروف ونظيره الإيراني عباس عراقجي يجريان اتصالاً هاتفياً، وموسكو تؤكد مجدداً دعمها للمسار الدبلوماسي، بحسب الخارجية الروسية.",
-   "source": {
-    "name": "Russian Foreign Ministry via Gulf News",
-    "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
-   }
-  },
-  {
-   "id": "20261207-2245-bessent-iran-oil-income",
-   "time": "2026-12-07T22:45:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "US Treasury Secretary Scott Bessent says on X that Iran will lose all of its oil income by the end of December, for the first time in 47 years.",
-   "ar": "وزير الخزانة الأميركي سكوت بيسنت يقول عبر «إكس» إن إيران ستخسر كامل عائداتها النفطية بحلول نهاية كانون الأول، للمرة الأولى منذ 47 عاماً.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/iran-will-lose-all-oil-income-by-end-of-the-month-us-treasury-secretary"
    }
   }
  ]
