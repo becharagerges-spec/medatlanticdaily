@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-10T00:08:26Z",
+ "updated": "2026-12-10T03:08:02Z",
  "items": [
+  {
+   "id": "20261210-0045-senate-funding-fails",
+   "time": "2026-12-10T00:45:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US Senate fails 45-50 to advance its year-end funding package, short of the 60 votes needed, leaving the House stopgap pending before funding lapses on 11 December.",
+   "ar": "مجلس الشيوخ الأميركي يُخفق بـ45 صوتاً مقابل 50 في تمرير حزمة التمويل لنهاية العام، دون الستين صوتاً المطلوبة، فيما يبقى التمويل المؤقت الذي أقرّه مجلس النواب معلّقاً قبل انتهاء التمويل في 11 كانون الأول.",
+   "source": {
+    "name": "US Senate",
+    "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00299.htm"
+   }
+  },
+  {
+   "id": "20261209-2350-japan-ppi-november",
+   "time": "2026-12-09T23:50:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Japan's November producer prices rise 7.7% year on year, up from 7.4% in October, and 0.6% on the month, Bank of Japan data show.",
+   "ar": "أسعار المنتجين في اليابان ترتفع 7.7% على أساس سنوي في تشرين الثاني، مقابل 7.4% في تشرين الأول، و0.6% على أساس شهري، بحسب بيانات بنك اليابان.",
+   "source": {
+    "name": "Bank of Japan",
+    "url": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf"
+   }
+  },
+  {
+   "id": "20261209-2240-nvidia-huang-salary",
+   "time": "2026-12-09T22:40:00Z",
+   "theater": "markets",
+   "status": "reported",
+   "en": "Nvidia cuts chief executive Jensen Huang's salary to $1 with no awards through 2028, Bloomberg reports, after the company delayed its quarterly filing.",
+   "ar": "«إنفيديا» تخفّض راتب رئيسها التنفيذي جنسن هوانغ إلى دولار واحد من دون مكافآت حتى 2028، بحسب «بلومبرغ»، بعد تأخيرها تقريرها الفصلي.",
+   "source": {
+    "name": "Bloomberg"
+   }
+  },
+  {
+   "id": "20261209-2105-gulf-banks-follow-fed",
+   "time": "2026-12-09T21:05:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "Gulf central banks follow the Fed: Saudi Arabia raises its repo rate 25 basis points to 4.75%, the UAE to 4.15%, and Kuwait its discount rate 50 points to 4.00%.",
+   "ar": "المصارف المركزية الخليجية تلحق بالاحتياطي الفيدرالي: السعودية ترفع سعر الريبو 25 نقطة أساس إلى 4.75%، والإمارات إلى 4.15%، والكويت سعر الخصم 50 نقطة إلى 4.00%.",
+   "source": {
+    "name": "Saudi Central Bank",
+    "url": "https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1180.aspx"
+   }
+  },
   {
    "id": "20261209-2102-idf-syria-border-alert",
    "time": "2026-12-09T21:02:00Z",
@@ -83,6 +130,18 @@
    "source": {
     "name": "Bloomberg",
     "url": "https://www.bloomberg.com/news/live-blog/2026-12-09/fed-rate-decision-and-warsh-press-conference-live-updates"
+   }
+  },
+  {
+   "id": "20261209-1851-peretz-vote-against-eisenkot",
+   "time": "2026-12-09T18:51:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Yashar MK Elyasaf Peretz tells Gadi Eisenkot he will vote against the government Eisenkot is forming, ahead of Thursday's Knesset confidence vote, per Jfeed.",
+   "ar": "النائب في «يشار» إلياساف بيرتس يبلغ غادي آيزنكوت أنه سيصوّت ضد الحكومة التي يشكّلها، قبيل تصويت الثقة في الكنيست الخميس، بحسب «جيفيد».",
+   "source": {
+    "name": "Jfeed",
+    "url": "https://www.jfeed.com/news-israel/elyasaf-peretz-vote-against-eisenkot-government"
    }
   },
   {
@@ -472,12 +531,12 @@
    "id": "20261209-0608-iraq-zaidi-kataib-jurf",
    "time": "2026-12-09T06:08:00Z",
    "theater": "iraq",
-   "status": "confirmed",
-   "en": "Iraqi Prime Minister Ali al-Zaidi drops his demand that Kataib Hezbollah leave Jurf al-Sakhar at once, letting about 2,000 fighters stay under army oversight during talks, Reuters reports.",
-   "ar": "رئيس الوزراء العراقي علي الزيدي يتراجع عن مطالبته «كتائب حزب الله» بمغادرة جرف الصخر فوراً، ويقبل بقاء نحو 2000 مقاتل تحت إشراف الجيش خلال المفاوضات، بحسب «رويترز».",
+   "status": "reported",
+   "en": "Reuters says Iraqi PM Ali al-Zaidi let about 2,000 Kataib Hezbollah fighters stay at Jurf al-Sakhar; Iraq's military denies it, saying the faction will not remain after 15 December.",
+   "ar": "«رويترز» تفيد بأن رئيس الوزراء العراقي علي الزيدي سمح لنحو 2000 مقاتل من كتائب حزب الله بالبقاء في جرف الصخر، والجيش العراقي ينفي ويؤكد أن الفصيل لن يبقى بعد 15 كانون الأول.",
    "source": {
     "name": "Reuters",
-    "url": "https://www.yahoo.com/news/articles/exclusive-iraqi-leader-zaidi-agrees-060854609.html"
+    "url": "https://www.reuters.com/world/middle-east/iraqi-leader-zaidi-agrees-let-iran-backed-militia-sit-tight-now-2026-12-09/"
    }
   },
   {
@@ -1729,54 +1788,6 @@
    "source": {
     "name": "Daily Beirut",
     "url": "https://dailybeirut.com/en/lebanon-news/day-seven-hezbollah-supporters-block-roads/"
-   }
-  },
-  {
-   "id": "20261207-0440-araghchi-hormuz-two-day-plan",
-   "time": "2026-12-07T04:40:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Foreign Minister Abbas Araghchi tells Al Araby TV that Iran will 'quickly' reopen the Strait of Hormuz if the US implements its 7 demands, under a plan cut from 7 days to 2.",
-   "ar": "وزير الخارجية الإيراني عباس عراقجي يقول لقناة «العربي» إن إيران ستعيد فتح مضيق هرمز «بسرعة» إذا نفّذت واشنطن مطالبها السبعة، وفق خطة قُلّصت من 7 أيام إلى يومين.",
-   "source": {
-    "name": "Al Araby TV via ANI",
-    "url": "https://www.tribuneindia.com/news/world/iran-fm-araghchi-says-tehran-ready-to-reopen-strait-of-hormuz-if-us-implements-demands"
-   }
-  },
-  {
-   "id": "20261207-0223-taiwan-stocks-fall-4pct",
-   "time": "2026-12-07T02:23:00Z",
-   "theater": "markets",
-   "status": "reported",
-   "en": "Taiwan stocks fall more than 4% and South Korea's Kospi about 2% on Monday as an AI-led selloff and a surprise drop in US jobs spill into Asia, per investingLive.",
-   "ar": "أسهم تايوان تهبط أكثر من 4% ومؤشر كوسبي الكوري نحو 2% يوم الاثنين، مع امتداد موجة بيع أسهم الذكاء الاصطناعي وتراجع مفاجئ في الوظائف الأميركية إلى آسيا، بحسب «إنفستينغ لايف».",
-   "source": {
-    "name": "investingLive",
-    "url": "https://investinglive.com/stock-market-update/asian-stocks-slide-as-friday-s-ai-rout-and-surprise-us-jobs-drop-spill-over-taiwan-down-4/"
-   }
-  },
-  {
-   "id": "20261207-0054-centcom-disables-focas-tanker",
-   "time": "2026-12-07T00:54:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "CENTCOM says a US aircraft disabled the Angola-flagged tanker Focas in the Gulf of Oman for defying the blockade on Iran; 166 ships have been redirected and 7 disabled since July.",
-   "ar": "القيادة المركزية الأميركية تعلن أن طائرة أميركية عطّلت ناقلة النفط «فوكاس» التي ترفع علم أنغولا في خليج عُمان لخرقها الحصار على إيران؛ وقد حُوّلت 166 سفينة وعُطّلت 7 منذ تموز.",
-   "source": {
-    "name": "UPI",
-    "url": "https://www.upi.com/Top_News/US/2026/12/06/iran-gulf-of-oman-angola/8661796604156"
-   }
-  },
-  {
-   "id": "20261207-0046-kioxia-buyback-shares-surge",
-   "time": "2026-12-07T00:46:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Japanese chipmaker Kioxia's shares surge as much as 12% after it announces a $14 billion buyback, following a fall of more than 70% from their June peak.",
-   "ar": "أسهم شركة الرقائق اليابانية كيوكسيا تقفز بما يصل إلى 12% بعد إعلانها إعادة شراء أسهم بقيمة 14 مليار دولار، إثر تراجعها بأكثر من 70% عن ذروتها في حزيران.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/kioxia-shares-poised-to-advance-after-14-billion-buyback-plans"
    }
   }
  ]
