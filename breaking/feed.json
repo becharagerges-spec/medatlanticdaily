@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-10T04:07:45Z",
+ "updated": "2026-12-10T05:08:09Z",
  "items": [
+  {
+   "id": "20261210-0336-colombia-president-drone",
+   "time": "2026-12-10T03:36:00Z",
+   "theater": "world",
+   "status": "confirmed",
+   "en": "Colombian President Abelardo de la Espriella says a drone targeted his helicopter in Pasto, killing a woman nearby, and orders 300 military police to patrol the city.",
+   "ar": "الرئيس الكولومبي أبيلاردو دي لا إسبرييا يقول إن مسيّرة استهدفت مروحيته في باستو وقتلت امرأة في المكان، ويأمر بنشر 300 عنصر من الشرطة العسكرية للقيام بدوريات في المدينة.",
+   "source": {
+    "name": "AFP via A News",
+    "url": "https://www.anews.com.tr/world/2026/12/10/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead"
+   }
+  },
   {
    "id": "20261210-0126-asia-markets-fed-rally",
    "time": "2026-12-10T01:26:00Z",
@@ -11,6 +23,18 @@
    "source": {
     "name": "Reuters via Yahoo Finance",
     "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-markets-stage-relief-rally-012629538.html"
+   }
+  },
+  {
+   "id": "20261210-0058-us-hormuz-shipowners",
+   "time": "2026-12-10T00:58:00Z",
+   "theater": "gulf",
+   "status": "reported",
+   "en": "US officials urge shipowners and traders to take more risk and raise oil shipments through the Strait of Hormuz despite Iranian attacks on more than 130 vessels this year, per the Financial Times.",
+   "ar": "مسؤولون أميركيون يحثّون مالكي السفن والتجّار على تحمّل مخاطر أكبر وزيادة شحنات النفط عبر مضيق هرمز رغم الهجمات الإيرانية على أكثر من 130 سفينة هذا العام، بحسب «فايننشال تايمز».",
+   "source": {
+    "name": "Financial Times via Iran International",
+    "url": "https://www.iranintl.com/en/202612104330"
    }
   },
   {
@@ -58,6 +82,18 @@
    "source": {
     "name": "The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/trump-teases-us-attack-on-irans-pickaxe-mountain-nuclear-site-at-white-house-hanukkah-party/"
+   }
+  },
+  {
+   "id": "20261209-2119-rubio-zelensky-ungrateful",
+   "time": "2026-12-09T21:19:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "US Secretary of State Marco Rubio calls Zelensky's criticism of President Trump 'an ungrateful statement', saying it does not change US policy on Ukraine.",
+   "ar": "وزير الخارجية الأميركي ماركو روبيو يصف انتقادات زيلينسكي للرئيس ترامب بأنها «تصريح ناكر للجميل»، ويقول إنها لا تغيّر السياسة الأميركية تجاه أوكرانيا.",
+   "source": {
+    "name": "US State Department",
+    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-26/"
    }
   },
   {
@@ -145,6 +181,18 @@
    }
   },
   {
+   "id": "20261209-1938-us-asked-no-moscow-strikes",
+   "time": "2026-12-09T19:38:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "A Ukrainian official says Washington asked Kyiv not to strike Moscow during FBI Director Kash Patel's unannounced 6–8 December visit there, per the Kyiv Independent.",
+   "ar": "مسؤول أوكراني يقول إن واشنطن طلبت من كييف عدم ضرب موسكو خلال زيارة مدير مكتب التحقيقات الفدرالي كاش باتيل غير المعلنة إليها بين 6 و8 كانون الأول، بحسب «كييف إندبندنت».",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/us-asked-ukraine-not-to-strike-moscow-during-fbi-director-kash-patels-unannounced-visit-to-moscow/"
+   }
+  },
+  {
    "id": "20261209-1931-eisenkot-guidelines-iran",
    "time": "2026-12-09T19:31:00Z",
    "theater": "israel",
@@ -195,9 +243,9 @@
    "id": "20261209-1821-chernihiv-17-injured",
    "time": "2026-12-09T18:21:00Z",
    "theater": "ukraine",
-   "status": "confirmed",
-   "en": "A Russian strike on a commercial building in central Chernihiv injures 17 people, including a 4-year-old child, Chernihiv police and regional officials say.",
-   "ar": "ضربة روسية على مبنى تجاري في وسط تشيرنيهيف تُصيب 17 شخصاً بينهم طفل في الرابعة، بحسب شرطة تشيرنيهيف والسلطات المحلية.",
+   "status": "reported",
+   "en": "The toll from Russia's strike on a shopping mall in central Chernihiv rises to 1 killed and 33 injured, 10 of them hospitalised, after rescuers recover a woman's body, per the Kyiv Independent.",
+   "ar": "حصيلة الضربة الروسية على مركز تجاري في وسط تشيرنيهيف ترتفع إلى قتيلة و33 جريحاً، 10 منهم في المستشفى، بعد انتشال جثة امرأة من تحت الأنقاض، بحسب «كييف إندبندنت».",
    "source": {
     "name": "Kyiv Independent",
     "url": "https://kyivindependent.com/russia-attacks-central-chernihiv-injurs-17-including-4-year-old-child/"
@@ -1740,54 +1788,6 @@
    "source": {
     "name": "Tasnim",
     "url": "https://tasnimnews.ir/en/news/2026/12/07/3767279/iran-has-no-interference-in-lebanon-s-affairs-spokesman"
-   }
-  },
-  {
-   "id": "20261207-0759-eisenkot-swearing-in-thursday",
-   "time": "2026-12-07T07:59:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Eisenkot's government will not be sworn in before Thursday as his bloc negotiates support from United Torah Judaism, per Channel 12 and Ynet.",
-   "ar": "حكومة آيزنكوت لن تؤدي اليمين قبل الخميس فيما تفاوض كتلته حزب «يهدوت هتوراه» على دعمها، بحسب «القناة 12» و«يديعوت أحرونوت».",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-government-wont-be-sworn-in-before-thursday-reports-say"
-   }
-  },
-  {
-   "id": "20261207-0729-irgc-mqm170-drones",
-   "time": "2026-12-07T07:29:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards claim they captured two more US MQM-170 reconnaissance drones intact over waters south of Qeshm Island in the Strait of Hormuz, per Tasnim.",
-   "ar": "الحرس الثوري الإيراني يعلن أنه استولى على طائرتين أميركيتين مسيّرتين أخريين للاستطلاع من طراز MQM-170 سليمتين فوق المياه جنوب جزيرة قشم في مضيق هرمز، وفق «تسنيم».",
-   "source": {
-    "name": "Tasnim",
-    "url": "https://www.tasnimnews.ir/en/news/2026/12/07/3767185/irgc-seizes-two-more-us-mqm-170-drones-in-strait-of-hormuz"
-   }
-  },
-  {
-   "id": "20261207-0600-ukraine-88-of-114-drones-kryvyi-rih",
-   "time": "2026-12-07T06:00:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukraine's Air Force says Russia launched 114 drones overnight and 88 were downed or suppressed; a drone strike on a Kryvyi Rih apartment block killed 1 and injured 6.",
-   "ar": "سلاح الجو الأوكراني يعلن أن روسيا أطلقت 114 مسيّرة ليلاً أُسقطت أو عُطّلت 88 منها، فيما قتلت مسيّرة شخصاً وجرحت 6 في مبنى سكني بكريفي ريه.",
-   "source": {
-    "name": "Kyiv Post",
-    "url": "https://www.kyivpost.com/post/92222"
-   }
-  },
-  {
-   "id": "20261207-0527-zaporizhzhia-11-injured-853-strikes",
-   "time": "2026-12-07T05:27:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Russian forces carried out 853 strikes on 55 settlements in Ukraine's Zaporizhzhia region over the past day, injuring 11 people, regional official Ivan Fedorov says.",
-   "ar": "القوات الروسية نفّذت 853 ضربة على 55 بلدة في منطقة زابوريجيا الأوكرانية خلال اليوم الماضي، ما أدى إلى إصابة 11 شخصاً، بحسب المسؤول المحلي إيفان فيودوروف.",
-   "source": {
-    "name": "LB.ua",
-    "url": "https://en.lb.ua/news/2026/12/07/53220_11_injured_russian_attacks.html"
    }
   }
  ]
