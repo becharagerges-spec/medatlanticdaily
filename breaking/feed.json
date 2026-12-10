@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-10T12:08:27Z",
+ "updated": "2026-12-10T13:07:21Z",
  "items": [
+  {
+   "id": "20261210-1247-costa-eu-budget-summit-2027",
+   "time": "2026-12-10T12:47:00Z",
+   "theater": "europe",
+   "status": "reported",
+   "en": "European Council President António Costa pushes the EU budget summit planned for 17 December into 2027 because of Spain's election, per Politico Europe.",
+   "ar": "رئيس المجلس الأوروبي أنطونيو كوستا يرجئ قمة موازنة الاتحاد الأوروبي المقرّرة في 17 كانون الأول إلى عام 2027 بسبب الانتخابات الإسبانية، بحسب «بوليتيكو أوروبا».",
+   "source": {
+    "name": "Politico Europe",
+    "url": "https://www.politico.eu/article/antonio-costa-pushes-eu-budget-summit-back-to-2027-due-to-spanish-election/"
+   }
+  },
+  {
+   "id": "20261210-1223-salam-postpones-cabinet",
+   "time": "2026-12-10T12:23:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Prime Minister Nawaf Salam postpones Thursday's 3 p.m. Cabinet session to next week, saying road closures in Beirut prevented several ministers from attending.",
+   "ar": "رئيس الحكومة نواف سلام يؤجّل جلسة مجلس الوزراء المقرّرة عند الثالثة من بعد ظهر الخميس إلى الأسبوع المقبل، قائلاً إن قطع الطرقات في بيروت حال دون حضور عدد من الوزراء.",
+   "source": {
+    "name": "This is Beirut",
+    "url": "https://thisisbeirut.com.lb/news/politics/lebanon-pm-nawaf-salam-postpones-cabinet-session-to-next-week-over-roadblocks"
+   }
+  },
   {
    "id": "20261210-1205-rifi-army-hezbollah-beirut",
    "time": "2026-12-10T12:05:00Z",
@@ -47,6 +71,18 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/bennett-says-he-will-vote-against-eisenkot-government/"
+   }
+  },
+  {
+   "id": "20261210-1014-meloni-lebanese-army-talks",
+   "time": "2026-12-10T10:14:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Italian Prime Minister Giorgia Meloni tells parliament Italy will keep supporting Lebanon's army after UNIFIL leaves and is ready to host renewed Israel-Lebanon negotiations.",
+   "ar": "رئيسة الحكومة الإيطالية جورجيا ميلوني تقول أمام البرلمان إن إيطاليا ستواصل دعم الجيش اللبناني بعد انسحاب اليونيفيل، وإنها مستعدة لاستضافة مفاوضات لبنانية-إسرائيلية جديدة.",
+   "source": {
+    "name": "Reuters via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/italys-meloni-urges-new-israeli-government-to-push-peace-talks-with-beirut-offers-support-for-lebanese-army/"
    }
   },
   {
@@ -1751,42 +1787,6 @@
    "source": {
     "name": "An-Nahar",
     "url": "https://www.annahar.com/lebanon/373241/%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%81%D9%8A-%D9%8A%D9%88%D9%85%D9%87%D8%A7-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9-%D8%A5%D9%82%D9%81%D8%A7%D9%84-%D9%88%D8%B3%D8%B7-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%88%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84"
-   }
-  },
-  {
-   "id": "20261207-1509-ukmto-tanker-projectile-hormuz",
-   "time": "2026-12-07T15:09:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "UKMTO says an unknown projectile struck a tanker inside the Strait of Hormuz, with all crew safe; Iran's navy claims an oil tanker caught fire after hitting a mine there.",
-   "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إن مقذوفاً مجهولاً أصاب ناقلة داخل مضيق هرمز وطاقمها بخير، فيما تزعم البحرية الإيرانية أن ناقلة نفط اشتعلت بعد اصطدامها بلغم هناك.",
-   "source": {
-    "name": "Reuters via Arab News",
-    "url": "https://www.arabnews.com/middle-east/iran-says-oil-tanker-hit-mine-in-hormuz-ukmto-reports-tanker-struck-by-unknown-projectile-3015566"
-   }
-  },
-  {
-   "id": "20261207-1459-abbas-sharaa-jordan",
-   "time": "2026-12-07T14:59:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "Palestinian President Mahmoud Abbas meets Syrian President Ahmed al-Sharaa on the sidelines of a conference in Jordan, Syria's state agency SANA says, without giving details of their talks.",
-   "ar": "الرئيس الفلسطيني محمود عباس يلتقي الرئيس السوري أحمد الشرع على هامش مؤتمر في الأردن، بحسب وكالة «سانا» الرسمية، من دون تفاصيل عن المحادثات.",
-   "source": {
-    "name": "SANA via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/palestinian-authority-president-meets-syrian-leader-in-jordan/"
-   }
-  },
-  {
-   "id": "20261207-1456-shoigu-beijing-wangyi",
-   "time": "2026-12-07T14:56:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "China's Foreign Ministry says Russian Security Council Secretary Sergei Shoigu has arrived in Beijing to hold the 21st round of China-Russia strategic security consultations with Wang Yi.",
-   "ar": "الخارجية الصينية تعلن وصول أمين مجلس الأمن الروسي سيرغي شويغو إلى بكين لعقد الجولة الحادية والعشرين من المشاورات الأمنية الاستراتيجية الصينية-الروسية مع وانغ يي.",
-   "source": {
-    "name": "Chinese Foreign Ministry",
-    "url": "https://www.fmprc.gov.cn/eng/xw/wsrc/202612/t20261207_12074613.html"
    }
   }
  ]
