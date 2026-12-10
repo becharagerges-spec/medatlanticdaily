@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-10T06:08:10Z",
+ "updated": "2026-12-10T07:08:28Z",
  "items": [
+  {
+   "id": "20261210-0655-ukraine-81-of-105-drones",
+   "time": "2026-12-10T06:55:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukraine's Air Force says Russia launched 105 drones overnight, 87 of them jet-powered Shaheds; 81 were downed or suppressed and hits were recorded at 14 locations.",
+   "ar": "سلاح الجو الأوكراني يقول إن روسيا أطلقت 105 مسيّرات ليلاً، بينها 87 من طراز «شاهد» النفاثة؛ أُسقطت أو عُطّلت 81 منها وسُجّلت إصابات في 14 موقعاً.",
+   "source": {
+    "name": "Ukrinform",
+    "url": "https://ukrinform.net/rubric-ato/4193627-air-defenses-downs-81-of-105-russian-drones-launched-at-ukraine-overnight.html"
+   }
+  },
+  {
+   "id": "20261210-0632-netanyahu-vacate-knesset-office",
+   "time": "2026-12-10T06:32:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "The Knesset administration tells Benjamin Netanyahu to vacate his parliament office by Thursday morning, ahead of the 5:30pm confidence vote on Eisenkot's government, per Channel 13.",
+   "ar": "إدارة الكنيست تطلب من بنيامين نتنياهو إخلاء مكتبه البرلماني صباح الخميس، قبل جلسة الثقة بحكومة آيزنكوت عند الخامسة والنصف مساءً، بحسب «القناة 13».",
+   "source": {
+    "name": "Channel 13 via The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/10/netanyahu-told-to-vacate-knesset-office-as-eisenkot-prepares-to-take-power/"
+   }
+  },
   {
    "id": "20261210-0342-yemen-govt-133-sanaa-strikes",
    "time": "2026-12-10T03:42:00Z",
@@ -23,6 +47,18 @@
    "source": {
     "name": "AFP via A News",
     "url": "https://www.anews.com.tr/world/2026/12/10/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead"
+   }
+  },
+  {
+   "id": "20261210-0324-rubio-oppose-iran-war-limits",
+   "time": "2026-12-10T03:24:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "US Secretary of State Marco Rubio says the White House would oppose legislation restricting Trump's authority to strike Iran, as Senate Democrats seek funding limits before Friday's deadline, per Gulf News.",
+   "ar": "وزير الخارجية الأميركي ماركو روبيو يقول إن البيت الأبيض سيعارض أي تشريع يقيّد صلاحية ترامب في ضرب إيران، فيما يسعى الديمقراطيون في مجلس الشيوخ لقيود تمويلية قبل مهلة الجمعة، بحسب «غلف نيوز».",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908"
    }
   },
   {
@@ -154,6 +190,18 @@
    "source": {
     "name": "Anadolu via Emirates 24",
     "url": "https://emirates24.net/international/0912/148965/"
+   }
+  },
+  {
+   "id": "20261209-2008-iran-navy-tanker-mine-east-hormuz",
+   "time": "2026-12-09T20:08:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's navy says an oil tanker caught fire and stopped after hitting a mine in the eastern Strait of Hormuz, saying it had switched off its positioning systems; it names no ship.",
+   "ar": "البحرية الإيرانية تقول إن ناقلة نفط اشتعلت وتوقفت بعد اصطدامها بلغم في شرق مضيق هرمز، مضيفةً أنها كانت قد أطفأت أنظمة تحديد موقعها؛ ولم تسمِّ السفينة.",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908"
    }
   },
   {
@@ -1740,54 +1788,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/yashar-herzogs-office-deny-katzs-claim-eisenkot-rushed-formation-of-government-to-block-iran-strike/"
-   }
-  },
-  {
-   "id": "20261207-0925-ukraine-pow-exchange-1000",
-   "time": "2026-12-07T09:25:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Kyrylo Budanov, head of Ukraine's Presidential Office, says more than 1,000 prisoners of war could be exchanged with Russia by the end of the week, per AP.",
-   "ar": "رئيس مكتب الرئاسة الأوكرانية كيريلو بودانوف يقول إن أكثر من 1000 أسير حرب قد يُبادَلون مع روسيا بحلول نهاية الأسبوع (أسوشيتد برس).",
-   "source": {
-    "name": "AP via KRMG",
-    "url": "https://krmg.com/2026/12/07/russia-plans-to-increase-hybrid-attacks-against-europe-zelenskyy-says-on-uk-visit/"
-   }
-  },
-  {
-   "id": "20261207-0925-zelensky-hybrid-london",
-   "time": "2026-12-07T09:25:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelensky, visiting the UK, says Russia plans more hybrid attacks on financial systems in London and other European centres, before meeting Prime Minister Andy Burnham.",
-   "ar": "زيلينسكي يقول خلال زيارته بريطانيا إن روسيا تخطط لمزيد من الهجمات الهجينة على الأنظمة المالية في لندن ومراكز أوروبية أخرى، قبل لقائه رئيس الوزراء آندي بورنهام.",
-   "source": {
-    "name": "AP",
-    "url": "https://krmg.com/2026/12/07/russia-plans-to-increase-hybrid-attacks-against-europe-zelenskyy-says-on-uk-visit/"
-   }
-  },
-  {
-   "id": "20261207-0856-houthis-saudi-strikes-8-killed",
-   "time": "2026-12-07T08:56:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Houthi media say Saudi-led air strikes killed 8 people on Monday: 2 at a Sanaa market, 3 at a Taiz water plant and 3 from one family in Dhaleh.",
-   "ar": "إعلام الحوثيين يقول إن غارات التحالف بقيادة السعودية قتلت 8 أشخاص الإثنين: 2 في سوق بصنعاء، و3 في محطة مياه بتعز، و3 من عائلة واحدة في الضالع.",
-   "source": {
-    "name": "AFP via Naharnet",
-    "url": "https://naharnet.com/stories/en/324247-yemen-s-houthis-say-saudi-strikes-kill-8-after-riyadh-skyscraper-hit"
-   }
-  },
-  {
-   "id": "20261207-0853-katz-eisenkot-iran-attack",
-   "time": "2026-12-07T08:53:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Defence Minister Israel Katz claims Gadi Eisenkot rushed to announce his government to prevent a joint Israeli-US attack on Iran, after being briefed on Iranian threats on Friday.",
-   "ar": "وزير الدفاع الإسرائيلي يسرائيل كاتس يزعم أن غادي آيزنكوت تسرّع في إعلان حكومته لمنع هجوم إسرائيلي أميركي مشترك على إيران، بعد إطلاعه على التهديدات الإيرانية يوم الجمعة.",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/katz-claims-eisenkot-rushed-to-declare-he-succeeded-in-forming-government-to-stave-off-israeli-us-attack-on-iran/"
    }
   }
  ]
