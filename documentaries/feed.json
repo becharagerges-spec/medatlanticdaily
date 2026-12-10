@@ -1,6 +1,935 @@
 {
- "updated": "2026-12-04T18:49:40Z",
+ "updated": "2026-12-10T15:52:35Z",
  "items": [
+  {
+   "id": "20261210-doc-nvidia-chips-china",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "ai",
+   "title": {
+    "en": "Sex, Lies and Microchips; Betting on the Game | 60 Minutes Full Episodes",
+    "ar": "جنس وأكاذيب ورقائق إلكترونية؛ المراهنة على اللعبة | حلقات 60 دقيقة الكاملة"
+   },
+   "channel": "60 Minutes",
+   "published": "9 Dec 2026",
+   "length": "43:37",
+   "url": "https://www.youtube.com/watch?v=KmMu-NT6k_I",
+   "summary": {
+    "en": "The episode's lead report examines the Nvidia scandal at the centre of the US-China technology contest. It says the board reinstated chief executive Jensen Huang 11 days after he resigned on 12 November over reports of an affair with a woman described as a suspected Chinese intelligence asset, after President Trump intervened. At a Senate Banking hearing and a long closed House session, Huang admitted for the first time that some restricted Nvidia chips may have been diverted to China. Senator Chris Van Hollen and Representative Ro Khanna say he ignored red flags around the Singapore firm Megaspeed; Senator Tom Cotton says Megaspeed gave Chinese military-linked companies access to the chips, which Megaspeed denies, and questions the slow Commerce Department probe. Nvidia says it is strengthening safeguards. The episode's second report, on sports betting, is outside our scope.",
+    "ar": "يتناول التقرير الرئيسي في الحلقة فضيحة إنفيديا في قلب التنافس التكنولوجي الأميركي الصيني. ويقول إن مجلس الإدارة أعاد الرئيس التنفيذي جنسن هوانغ إلى منصبه بعد 11 يوماً من استقالته في 12 نوفمبر إثر تقارير عن علاقة مع امرأة توصف بأنها يُشتبه في ارتباطها بالاستخبارات الصينية، وذلك بعد تدخل الرئيس ترامب. وفي جلسة للجنة المصارف في مجلس الشيوخ وجلسة مغلقة طويلة في مجلس النواب، أقرّ هوانغ للمرة الأولى بأن بعض رقائق إنفيديا المحظور تصديرها ربما حُوّلت إلى الصين. ويقول السيناتور كريس فان هولين والنائب رو خانا إنه تجاهل مؤشرات تحذير حول شركة ميغاسبيد في سنغافورة، فيما يقول السيناتور توم كوتون إن ميغاسبيد مكّنت شركات صينية مرتبطة بالجيش من الوصول إلى الرقائق، وهو ما تنفيه الشركة، ويتساءل عن بطء تحقيق وزارة التجارة. وتقول إنفيديا إنها تعزز ضماناتها. أما التقرير الثاني في الحلقة، عن المراهنات الرياضية، فخارج نطاقنا."
+   },
+   "why": {
+    "en": "A bipartisan fight in Washington over how America's most advanced AI chips reached China tests whether export controls hold in the AI race with Beijing.",
+    "ar": "معركة بين الحزبين في واشنطن حول كيفية وصول أكثر رقائق الذكاء الاصطناعي الأميركية تقدماً إلى الصين، تختبر صمود ضوابط التصدير في سباق الذكاء الاصطناعي مع بكين."
+   },
+   "moments": [
+    {
+     "at": "01:40",
+     "en": "The correspondent recounts Huang's 12 November resignation as head of Nvidia.",
+     "ar": "المراسل يروي استقالة هوانغ من رئاسة إنفيديا في 12 نوفمبر."
+    },
+    {
+     "at": "06:06",
+     "en": "Huang admits for the first time that some restricted chips may have been diverted.",
+     "ar": "هوانغ يقرّ للمرة الأولى بأن بعض الرقائق المحظورة ربما حُوّلت."
+    },
+    {
+     "at": "12:50",
+     "en": "Senator Tom Cotton says Megaspeed gave Chinese military-linked firms access to the chips; Megaspeed denies it.",
+     "ar": "السيناتور توم كوتون يقول إن ميغاسبيد أتاحت الرقائق لشركات صينية مرتبطة بالجيش؛ والشركة تنفي."
+    },
+    {
+     "at": "14:08",
+     "en": "Cotton says something went badly wrong inside the Commerce Department.",
+     "ar": "كوتون يقول إن خللاً كبيراً وقع داخل وزارة التجارة."
+    }
+   ],
+   "theater": "usa"
+  },
+  {
+   "id": "20261210-doc-naza-gaza-targeting",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "israel",
+   "title": {
+    "en": "NAZA | Watch the official documentary",
+    "ar": "«نازا» | شاهد الفيلم الوثائقي الرسمي"
+   },
+   "channel": "The Guardian",
+   "published": "7 Dec 2026",
+   "length": "1:17:54",
+   "url": "https://www.youtube.com/watch?v=DZTgLBZ9Zuc",
+   "summary": {
+    "en": "Directed by Yuval Abraham and Rachel Szor, NAZA is built on night-time interviews on Tel Aviv rooftops with anonymous Israeli military and intelligence insiders, 24 according to the publisher. They say that after 7 October targeting widened to private homes and that \"NAZA\", the expected number of civilian deaths from a strike, appeared on targeting screens. A data specialist describes an AI system called Lavender that scored phones and was accepted with a 15 percent error rate, and says 20 expected civilian deaths for a junior operative became a benchmark. Others describe house burning, free-fire zones and a unit that worked against Palestinian petitions to The Hague. One interviewee calls it genocide. All of this is the interviewees' account; no Israeli military response appears, and Israel rejects genocide charges and says it acts to limit civilian harm.",
+    "ar": "يقوم فيلم «نازا»، من إخراج يوفال أبراهام وراحيل تسور، على مقابلات ليلية على أسطح تل أبيب مع عناصر مجهولي الهوية من الجيش والاستخبارات الإسرائيلية، عددهم 24 بحسب الناشر. يقولون إن الاستهداف بعد 7 أكتوبر اتسع ليشمل المنازل الخاصة، وإن «نازا»، أي العدد المتوقع للقتلى المدنيين في الضربة، كان يظهر على شاشات الاستهداف. ويصف مختص بالبيانات نظام ذكاء اصطناعي يُدعى «لافندر» كان يصنّف الهواتف وقُبل بنسبة خطأ 15 في المئة، ويقول إن 20 قتيلاً مدنياً متوقعاً مقابل عنصر صغير صار معياراً. ويصف آخرون إحراق منازل ومناطق إطلاق نار حر ووحدة عملت ضد التماسات فلسطينية إلى لاهاي. ويصف أحدهم ما جرى بالإبادة الجماعية. كل ذلك رواية المتحدثين؛ ولا يظهر ردّ من الجيش الإسرائيلي، فيما ترفض إسرائيل تهم الإبادة وتقول إنها تعمل للحد من الأذى بالمدنيين."
+   },
+   "why": {
+    "en": "The gravest allegations yet from inside Israeli intelligence on AI-assisted targeting in Gaza, the kind of testimony that feeds cases at The Hague and Western pressure on Israel. All claims are unverified in the film.",
+    "ar": "أخطر الاتهامات حتى الآن من داخل الاستخبارات الإسرائيلية بشأن الاستهداف بمساعدة الذكاء الاصطناعي في غزة، وهي شهادات تغذي القضايا في لاهاي والضغط الغربي على إسرائيل. ولا يتحقق الفيلم من أي منها."
+   },
+   "moments": [
+    {
+     "at": "0:04:01",
+     "en": "An interviewee defines NAZA: the number of civilians who will die from a strike.",
+     "ar": "متحدث يعرّف «نازا»: عدد المدنيين الذين سيُقتلون في الضربة."
+    },
+    {
+     "at": "0:14:55",
+     "en": "An interviewee says an intelligence officer accepted being wrong 15% of the time with Lavender.",
+     "ar": "متحدث يقول إن ضابط استخبارات قبل بنسبة خطأ 15% في نظام «لافندر»."
+    },
+    {
+     "at": "0:31:24",
+     "en": "\"20 NAZA became a benchmark,\" an interviewee says of the civilian-casualty threshold.",
+     "ar": "«عشرون نازا صار معياراً»، يقول متحدث عن سقف الخسائر المدنية."
+    },
+    {
+     "at": "1:06:10",
+     "en": "An interviewee describes a unit working to thwart Palestinian petitions to The Hague.",
+     "ar": "متحدث يصف وحدة عملت على إحباط التماسات فلسطينية إلى لاهاي."
+    }
+   ],
+   "theater": "israel"
+  },
+  {
+   "id": "20261210-doc-china-graduates-jobs",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "china",
+   "title": {
+    "en": "12 Million of Us: Young and Job Hunting in China - BBC World Service Documentaries",
+    "ar": "12 مليوناً منّا: شباب يبحثون عن عمل في الصين - وثائقيات بي بي سي الخدمة العالمية"
+   },
+   "channel": "BBC World Service",
+   "published": "10 Dec 2026",
+   "length": "1:09:36",
+   "url": "https://www.youtube.com/watch?v=WMlJAAD3iUU",
+   "summary": {
+    "en": "BBC Eye follows two Chinese graduates for a year as, the film says, a record 12.7 million people graduate in 2026 into a cooling economy. Xiao Zhang, 22, sends more than 100 applications from a windowless Beijing hostel before taking a break from the search. Xiao Shai, 25, chases the \"iron rice bowl\" of a state job; his mother pays an agent 34,000 US dollars for a promised post at the state-owned China Food Commodities, but the pay falls short, staff are later offered a 30% cut or the exit, and the family fights for a refund. A broker, Brother Mu, says he bought two houses and two cars from selling state jobs. Undercover reporters meet recruiter Long Juan, whom the film says pays bribes for such posts; she rejects the allegations, and the employer did not respond.",
+    "ar": "تتابع وحدة «بي بي سي آي» خريجَين صينيين لمدة عام، فيما يتخرج، بحسب الفيلم، عدد قياسي يبلغ 12.7 مليون شخص في 2026 إلى اقتصاد يتباطأ. شياو تشانغ، 22 عاماً، ترسل أكثر من 100 طلب عمل من نُزُل بلا نوافذ في بكين قبل أن تتوقف عن البحث. وشياو شواي، 25 عاماً، يلاحق «وعاء الأرز الحديدي»، أي وظيفة حكومية دائمة؛ إذ تدفع والدته لوسيط 34 ألف دولار مقابل وظيفة موعودة في شركة «تشاينا فود كوموديتيز» الحكومية، لكن الراتب يأتي أقل من الوعد، ثم يُخيَّر الموظفون بين خفض بنسبة 30% أو الرحيل، وتطالب العائلة باسترداد المال. ويقول وسيط يُدعى «الأخ مو» إنه اشترى منزلين وسيارتين من بيع الوظائف الحكومية. ويلتقي مراسلون متخفّون بالمجنِّدة لونغ جوان التي يقول الفيلم إنها تدفع رشى لقاء هذه الوظائف؛ وهي ترفض الاتهامات، ولم تردّ الشركة."
+   },
+   "why": {
+    "en": "China's graduate jobs crisis and the trade in state posts erode the party's promise to its young, an economic pressure on Beijing in its contest with Washington.",
+    "ar": "أزمة وظائف الخريجين في الصين والاتجار بالوظائف الحكومية يقوّضان وعد الحزب لشبابه، وهو ضغط اقتصادي على بكين في تنافسها مع واشنطن."
+   },
+   "moments": [
+    {
+     "at": "0:08:40",
+     "en": "The narration explains the race for the \"iron rice bowl\" of a job for life in the state sector.",
+     "ar": "الراوي يشرح السباق على «وعاء الأرز الحديدي»، أي وظيفة دائمة في القطاع العام."
+    },
+    {
+     "at": "0:13:49",
+     "en": "The price of a promised state job: 34,000 US dollars paid to an agent.",
+     "ar": "ثمن الوظيفة الحكومية الموعودة: 34 ألف دولار تُدفع لوسيط."
+    },
+    {
+     "at": "0:43:36",
+     "en": "Broker Brother Mu says the money bought him two houses and two cars.",
+     "ar": "الوسيط «الأخ مو» يقول إن المال اشترى له منزلين وسيارتين."
+    },
+    {
+     "at": "1:04:25",
+     "en": "Recruiter Long Juan says she does not recognise the allegations.",
+     "ar": "المجنِّدة لونغ جوان تقول إنها لا تعترف بالاتهامات."
+    }
+   ],
+   "theater": "china"
+  },
+  {
+   "id": "20261210-doc-evangelicals-faith-power",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "ideology",
+   "title": {
+    "en": "The Origins of Evangelical Christianity | Full Episode 1 | Evangelicals: From Faith to Power",
+    "ar": "جذور المسيحية الإنجيلية | الحلقة الأولى كاملة | الإنجيليون: من الإيمان إلى السلطة"
+   },
+   "channel": "PBS Documentaries",
+   "published": "8 Dec 2026",
+   "length": "52:39",
+   "url": "https://www.youtube.com/watch?v=-EC-Ax9BGM4",
+   "summary": {
+    "en": "The first episode of Thomas Johnson's series traces how a network of American evangelical organisations became a global movement with access to political power. It opens with the founding of the National Association of Evangelicals and follows Billy Graham's sermons, broadcasts and overseas rallies. Historian Randall Balmer explains the pull of Graham's revival meetings; historian Darren Dochuk describes oil executives who financed religious institutions; the film follows Graham's ties to presidents Eisenhower and Nixon. It weighs his public opposition to segregated audiences against criticism that he stayed away from the Selma-to-Montgomery march, follows his campaign in South Korea and the 1974 Lausanne congress, and argues that the networks built through evangelism later gave figures such as Jerry Falwell a base for electoral politics.",
+    "ar": "تتتبع الحلقة الأولى من سلسلة توماس جونسون كيف تحولت شبكة من المنظمات الإنجيلية الأميركية إلى حركة عالمية تملك منفذاً إلى السلطة السياسية. تبدأ بتأسيس «الرابطة الوطنية للإنجيليين» وتتابع عظات بيلي غراهام وبرامجه الإذاعية وتجمعاته في الخارج. ويشرح المؤرخ راندال بالمر جاذبية تجمعات غراهام الإحيائية، فيما يصف المؤرخ دارن دوتشوك مديري شركات نفط موّلوا مؤسسات دينية، ويتابع الفيلم علاقات غراهام بالرئيسين أيزنهاور ونيكسون. ويوازن بين معارضته العلنية للفصل العنصري بين الجمهور وانتقادات لغيابه عن مسيرة سلما إلى مونتغمري، ويتابع حملته في كوريا الجنوبية ومؤتمر لوزان عام 1974، ويرى أن الشبكات التي بناها التبشير منحت لاحقاً شخصيات مثل جيري فالويل قاعدة للعمل الانتخابي."
+   },
+   "why": {
+    "en": "It gives the historical roots of the religious networks that still shape American politics and US policy toward Israel and the Middle East.",
+    "ar": "يقدّم الجذور التاريخية للشبكات الدينية التي لا تزال تشكّل السياسة الأميركية وسياسة واشنطن تجاه إسرائيل والشرق الأوسط."
+   },
+   "moments": [
+    {
+     "at": "15:15",
+     "en": "The film dates the founding of the National Association of Evangelicals to 1942.",
+     "ar": "الفيلم يؤرّخ تأسيس الرابطة الوطنية للإنجيليين بعام 1942."
+    },
+    {
+     "at": "23:30",
+     "en": "Graham's broadcasting and publishing network placed in its Cold War context.",
+     "ar": "شبكة غراهام الإذاعية والنشرية في سياق الحرب الباردة."
+    },
+    {
+     "at": "30:33",
+     "en": "An interviewee raises Graham's absence from the Selma-to-Montgomery march.",
+     "ar": "متحدث يثير غياب غراهام عن مسيرة سلما إلى مونتغمري."
+    },
+    {
+     "at": "50:52",
+     "en": "Jerry Falwell enters as the figure who filled the space after Graham stepped back.",
+     "ar": "ظهور جيري فالويل بوصفه من ملأ الفراغ بعد تراجع غراهام."
+    }
+   ],
+   "theater": "usa"
+  },
+  {
+   "id": "20261210-doc-ukraine-prisoner-recruits",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "russia-ukraine",
+   "title": {
+    "en": "Ukraine: Forced into War | ARTE.tv Documentary",
+    "ar": "أوكرانيا: مُجبَرون على الحرب | وثائقيات آرتي"
+   },
+   "channel": "ARTE.tv Documentary",
+   "published": "6 Dec 2026",
+   "length": "24:53",
+   "url": "https://www.youtube.com/watch?v=HMYZcLwgjGg",
+   "summary": {
+    "en": "The film follows nine former prisoners recruited by a Ukrainian assault unit, from 20 days of training to an operation to clear a forest on the front. The narrator says that in the fifth year of full-scale war Ukraine is short of men and combat units now recruit for themselves. A law championed by Alina Shuliak lets convicts win parole if they fight; murderers, sex offenders and those convicted of treason, terrorism or major corruption are excluded. Recruits such as Denis, call sign \"Kosmos\", who says he spent most of his life in prison, explain why they signed up; instructors call them more motivated than ordinary soldiers. One recruit runs away and is caught. The narrator says more than 12,000 Ukrainians had chosen war over prison by September 2026, against tens of thousands of prisoners recruited by Russia.",
+    "ar": "يتابع الفيلم تسعة سجناء سابقين جنّدتهم وحدة هجومية أوكرانية، من 20 يوماً من التدريب إلى عملية لتطهير غابة على الجبهة. ويقول الراوي إن أوكرانيا، في السنة الخامسة من الحرب الشاملة، تعاني نقصاً في الرجال، وإن الوحدات القتالية باتت تجنّد بنفسها. ويتيح قانون دفعت به ألينا شولياك للمحكومين الإفراج المشروط إذا قاتلوا، مع استثناء المدانين بالقتل والجرائم الجنسية والخيانة والإرهاب والفساد الكبير. ويشرح مجندون، مثل دينيس الملقّب «كوسموس» الذي يقول إنه أمضى معظم حياته في السجن، سبب انضمامهم، فيما يقول المدربون إنهم أكثر اندفاعاً من الجنود العاديين. ويفرّ أحد المجندين ثم يُقبض عليه. ويقول الراوي إن أكثر من 12 ألف أوكراني اختاروا الحرب على السجن حتى سبتمبر 2026، مقابل عشرات الآلاف من السجناء الذين جنّدتهم روسيا."
+   },
+   "why": {
+    "en": "Manpower, not weapons, is now Kyiv's binding constraint; the film shows from inside one unit how Ukraine is turning to convicts as the war enters its fifth year.",
+    "ar": "باتت القوى البشرية، لا السلاح، القيد الحاسم على كييف؛ ويُظهر الفيلم من داخل وحدة واحدة كيف تلجأ أوكرانيا إلى المحكومين مع دخول الحرب عامها الخامس."
+   },
+   "moments": [
+    {
+     "at": "02:26",
+     "en": "The narrator: in the fifth year of war, what the front lacks above all is people.",
+     "ar": "الراوي: في السنة الخامسة من الحرب، أكثر ما ينقص الجبهة هو الرجال."
+    },
+    {
+     "at": "03:57",
+     "en": "Alina Shuliak is introduced as initiator and public face of the prisoner-parole law.",
+     "ar": "تقديم ألينا شولياك بوصفها صاحبة قانون الإفراج المشروط عن السجناء ووجهه العام."
+    },
+    {
+     "at": "16:59",
+     "en": "More than 12,000 people in Ukraine had chosen war over prison by September 2026.",
+     "ar": "أكثر من 12 ألف شخص في أوكرانيا اختاروا الحرب على السجن حتى سبتمبر 2026."
+    },
+    {
+     "at": "19:03",
+     "en": "During the forest assault: every scrap of forest is paid for with lives.",
+     "ar": "خلال اقتحام الغابة: كل شبر منها يُدفع ثمنه أرواحاً."
+    }
+   ],
+   "theater": "ukraine"
+  },
+  {
+   "id": "20261210-doc-moldova-gagauzia",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "europe",
+   "title": {
+    "en": "Moldova: A Trip to Gagauzia | ARTE.tv Documentary",
+    "ar": "مولدوفا: رحلة إلى غاغاوزيا | وثائقيات آرتي"
+   },
+   "channel": "ARTE.tv Documentary",
+   "published": "5 Dec 2026",
+   "length": "25:17",
+   "url": "https://www.youtube.com/watch?v=XWm5d41HkbQ",
+   "summary": {
+    "en": "A reporter travels to Gagauzia, a pro-Russian autonomous region of 135,000 people in southern Moldova that the film calls a playground for Moscow's efforts to destabilise the country. The film says 97% there voted against European integration and that Lenin still stands in Comrat's square. Local ideologue Mikhail Vlah and acting governor Ilia Uzun defend the Soviet heritage; both, the narration says, are on the EU sanctions list. It recounts the arrest and seven-year sentence of former governor Evghenia Guțul over illegal campaign financing. Journalist Mikhail Sergei says Russia ran a vote-buying scheme reaching about 130,000 Moldovans. A Moldovan official says the country faces a Russian hybrid war and sees EU membership as survival. A fact-checker describes organised trips to Russia for pupils, and a villager says he has stopped counting Russian drones falling nearby.",
+    "ar": "يسافر مراسل إلى غاغاوزيا، المنطقة ذاتية الحكم الموالية لروسيا في جنوب مولدوفا، ويبلغ عدد سكانها 135 ألفاً، ويصفها الفيلم بأنها ساحة لمساعي موسكو لزعزعة استقرار البلاد. ويقول الفيلم إن 97% من سكانها صوّتوا ضد الاندماج الأوروبي، وإن تمثال لينين لا يزال قائماً في ساحة كومرات. ويدافع منظّر السلطة المحلية ميخائيل فلاه والحاكم بالإنابة إيليا أوزون عن الإرث السوفياتي، وكلاهما، بحسب الراوي، على قائمة العقوبات الأوروبية. ويستعيد الفيلم توقيف الحاكمة السابقة يفغينيا غوتسول والحكم عليها بالسجن سبع سنوات بتهمة تمويل انتخابي غير مشروع. ويقول الصحافي ميخائيل سيرغي إن روسيا أدارت مخططاً لشراء الأصوات شمل نحو 130 ألف مولدوفي. ويقول مسؤول مولدوفي إن بلاده تواجه حرباً روسية هجينة وترى في عضوية الاتحاد الأوروبي مسألة بقاء. وتصف مدققة معلومات رحلات منظمة لتلاميذ إلى روسيا، ويقول قروي إنه توقف عن عدّ المسيّرات الروسية التي تسقط قربه."
+   },
+   "why": {
+    "en": "Gagauzia shows the Kremlin's playbook on Europe's eastern edge, cash for votes, satellite television and youth trips, run next door to the Ukraine war.",
+    "ar": "تكشف غاغاوزيا أسلوب الكرملين على الحافة الشرقية لأوروبا: المال مقابل الأصوات، والتلفزيون الفضائي، ورحلات الشباب، على مقربة من الحرب في أوكرانيا."
+   },
+   "moments": [
+    {
+     "at": "02:42",
+     "en": "97% voted against European integration in the last referendum.",
+     "ar": "97% صوّتوا ضد الاندماج الأوروبي في الاستفتاء الأخير."
+    },
+    {
+     "at": "05:21",
+     "en": "The narration says the acting governor and the local ideologue are on the European sanctions list.",
+     "ar": "الراوي يقول إن الحاكم بالإنابة ومنظّر السلطة المحلية على قائمة العقوبات الأوروبية."
+    },
+    {
+     "at": "09:06",
+     "en": "Journalist Mikhail Sergei describes a vote-buying scheme reaching 130,000 people.",
+     "ar": "الصحافي ميخائيل سيرغي يصف مخططاً لشراء الأصوات شمل 130 ألف شخص."
+    },
+    {
+     "at": "10:55",
+     "en": "A Moldovan official: we are experiencing a hybrid war waged by Russia.",
+     "ar": "مسؤول مولدوفي: نعيش حرباً هجينة تشنّها روسيا علينا."
+    }
+   ],
+   "theater": "europe"
+  },
+  {
+   "id": "20261210-doc-money-launderer-confessions",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "economy",
+   "title": {
+    "en": "Confessions of a money launderer | DW Documentary",
+    "ar": "اعترافات غاسل أموال | وثائقيات دويتشه فيله"
+   },
+   "channel": "DW Documentary",
+   "published": "4 Dec 2026",
+   "length": "43:11",
+   "url": "https://www.youtube.com/watch?v=KH35GrWN9Gg",
+   "summary": {
+    "en": "The film follows Ali C., a Hamburg man who says he laundered drug money for years and is now telling his story. He claims he moved \"300 million\", took three flights a day at his peak and served clients \"from rockers to cartels\", including Moroccan and Irish gangs, through a gold-trading business run with his father. He describes flying with cash in his carry-on and a token system based on the serial number of a 50-euro note. His former partner and his eldest son describe the money counted at home and the risks to the family. Researcher Kilian Wegener says laundering strengthens organised crime. The film recounts a surveillance operation and arrests; the Hamburg court found about 8.5 million laundered and jailed Ali for seven years. An interviewee calls for better data sharing, more financial investigators and easier confiscation in Germany.",
+    "ar": "يتابع الفيلم علي ج.، وهو رجل من هامبورغ يقول إنه غسل أموال المخدرات لسنوات ويروي الآن قصته. يزعم أنه نقل «300 مليون»، وكان يستقل ثلاث رحلات جوية يومياً في ذروة نشاطه، وخدم زبائن «من عصابات الدراجات النارية إلى الكارتلات»، بينهم عصابات مغربية وإيرلندية، عبر شركة لتجارة الذهب أدارها مع والده. ويصف السفر بالنقد في حقيبة اليد، ونظام «رموز» يقوم على الرقم التسلسلي لورقة من فئة 50 يورو. وتصف شريكته السابقة وابنه الأكبر الأموال التي كانت تُعدّ في المنزل والمخاطر على العائلة. ويقول الباحث كيليان فيغنر إن غسل الأموال يقوّي الجريمة المنظمة. ويستعيد الفيلم عملية مراقبة واعتقالات؛ وقد أثبتت محكمة هامبورغ غسل نحو 8.5 ملايين وحكمت على علي بالسجن سبع سنوات. ويدعو أحد المتحدثين إلى تبادل أفضل للبيانات وزيادة المحققين الماليين وتسهيل المصادرة في ألمانيا."
+   },
+   "why": {
+    "en": "Illicit finance is how organised crime turns cash into power; the film shows from inside how cash, gold and couriers slipped past Germany's controls.",
+    "ar": "التمويل غير المشروع هو الطريق الذي تحوّل به الجريمة المنظمة النقد إلى نفوذ؛ ويُظهر الفيلم من الداخل كيف تسلل النقد والذهب والسعاة عبر رقابة ألمانيا."
+   },
+   "moments": [
+    {
+     "at": "00:48",
+     "en": "Ali C. claims he moved 300 million and took three flights a day at his peak.",
+     "ar": "علي ج. يزعم أنه نقل 300 مليون وكان يطير ثلاث مرات يومياً في ذروة نشاطه."
+    },
+    {
+     "at": "15:52",
+     "en": "\"From rockers to cartels\": Ali C. on the clients he served.",
+     "ar": "«من عصابات الدراجات إلى الكارتلات»: علي ج. عن زبائنه."
+    },
+    {
+     "at": "22:41",
+     "en": "The cash-handover token: a photographed serial number on a 50-euro note.",
+     "ar": "رمز تسليم النقد: رقم تسلسلي مصوَّر لورقة من فئة 50 يورو."
+    },
+    {
+     "at": "38:08",
+     "en": "The court deemed about 8.5 million laundered, \"the tip of the iceberg\".",
+     "ar": "المحكمة أثبتت غسل نحو 8.5 ملايين، وهي «رأس جبل الجليد»."
+    }
+   ],
+   "theater": "europe"
+  },
+  {
+   "id": "20261210-doc-assad-last-hours",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "militaries",
+   "title": {
+    "en": "Two years since Assad's fall: a special documentary on Bashar's last hours in Damascus and his flight to Moscow",
+    "ar": "عامان على سقوط الأسد..وثائقي خاص يستعيد تفاصيل الساعات الأخيرة لبشار في دمشق ورحلة هروبه إلى موسكو"
+   },
+   "channel": "العربية برامج",
+   "published": "7 Dec 2026",
+   "length": "41:03",
+   "url": "https://www.youtube.com/watch?v=HS6NtyyF37c",
+   "summary": {
+    "en": "The film reconstructs the 11-day collapse of Bashar al-Assad's rule, from late November to 8 December 2024, and his secret flight to Moscow. Embedded footage shows the \"Deterrence of Aggression\" offensive opening in the western Aleppo countryside and cutting the M5 highway, triggering rapid withdrawals by regime and Iranian-allied forces. A former senior regime official recounts the governors of Aleppo and Idlib fleeing as Aleppo fell without a fight, while Assad stayed silent and his calls to President Vladimir Putin went unanswered. In Hama, opposition units used psychological warfare, while Damascus spoke of tactical redeployment. After Homs fell, a Russian military attaché met at the People's Palace late on 7 December to arrange the evacuation; Assad left for Damascus airport, flew to Hmeimim and on to Moscow before Damascus fell on the morning of 8 December.",
+    "ar": "يعيد الفيلم بناء أحد عشر يوماً من انهيار حكم بشار الأسد، من أواخر نوفمبر حتى 8 ديسمبر 2024، ورحلة فراره السرية إلى موسكو. تُظهر لقطات من داخل غرفة العمليات انطلاق معركة «ردع العدوان» في ريف حلب الغربي وقطع الطريق الدولي M5، ما أطلق انسحابات سريعة لقوات النظام والقوات الحليفة لإيران. ويروي مسؤول سابق رفيع في النظام فرار محافظَي حلب وإدلب مع سقوط حلب من دون قتال، فيما لزم الأسد الصمت ولم يردّ الرئيس فلاديمير بوتين على اتصالاته. وفي حماة لجأت فصائل المعارضة إلى الحرب النفسية، بينما تحدثت دمشق عن «إعادة تموضع تكتيكي». وبعد سقوط حمص، التقى ملحق عسكري روسي في قصر الشعب في وقت متأخر من 7 ديسمبر لترتيب الإجلاء؛ فغادر الأسد إلى مطار دمشق ثم إلى حميميم ومنها إلى موسكو قبل سقوط دمشق صباح 8 ديسمبر."
+   },
+   "why": {
+    "en": "It details how Iranian-backed lines collapsed and how Russia handled the exit, a turning point that cut Hezbollah's land bridge and reshaped Levant security.",
+    "ar": "يفصّل كيف انهارت الخطوط المدعومة من إيران وكيف أدارت روسيا عملية الخروج، وهي نقطة تحول قطعت الجسر البري لحزب الله وأعادت رسم أمن المشرق."
+   },
+   "moments": [
+    {
+     "at": "04:30",
+     "en": "The Deterrence of Aggression offensive opens on 27 November.",
+     "ar": "انطلاق معركة «ردع العدوان» في 27 نوفمبر."
+    },
+    {
+     "at": "10:30",
+     "en": "A former senior official recounts the Aleppo governor's flight and Assad's unanswered calls to Putin.",
+     "ar": "مسؤول سابق رفيع يروي فرار محافظ حلب واتصالات الأسد التي لم يردّ عليها بوتين."
+    },
+    {
+     "at": "28:30",
+     "en": "A Russian military attaché meets at the People's Palace on 7 December to arrange the evacuation.",
+     "ar": "ملحق عسكري روسي يلتقي في قصر الشعب في 7 ديسمبر لترتيب الإجلاء."
+    },
+    {
+     "at": "34:25",
+     "en": "Assad flies to Hmeimim and on to Moscow before Damascus falls.",
+     "ar": "الأسد يطير إلى حميميم ثم إلى موسكو قبل سقوط دمشق."
+    }
+   ],
+   "theater": "mideast"
+  },
+  {
+   "id": "20261210-doc-sednaya-under-microscope",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "security",
+   "title": {
+    "en": "Sednaya prison: secrets of the Assad-era system of repression and torture, and survivors' testimony - Under the Microscope",
+    "ar": "سجن صيدنايا.. أسرار منظومة القمع والتعذيب في عهد الأسد وشهادات الناجين - تحت المجهر"
+   },
+   "channel": "الجزيرة - برامج",
+   "published": "6 Dec 2026",
+   "length": "49:17",
+   "url": "https://www.youtube.com/watch?v=pSx75UvoXjI",
+   "summary": {
+    "en": "The film examines the design, intelligence roots and torture system of Syria's Sednaya military prison after its opening in December 2024. Survivor Omar recounts his arrest in 2011 at the age of 15, the beatings on arrival, a mock execution in 2015 and his mother paying a large bribe to a guard. Lawyer Anwar al-Bunni describes the prison's three-wing layout built for total surveillance, while Judge Haitham al-Maleh and archive segments trace Syrian intelligence training to the Nazi fugitive Alois Brunner and to East German Stasi cooperation under Hafez al-Assad. Defected Major General Nabil al-Dandal alleges the regime sent fighters into Iraq after 2003. The film cites estimates of 13,000 hanged between 2011 and 2013, death certificates falsified at Tishreen Military Hospital, dozens of mass graves and about 180,000 missing Syrians.",
+    "ar": "يفحص الفيلم تصميم سجن صيدنايا العسكري في سوريا وجذوره الاستخباراتية ومنظومة التعذيب فيه بعد فتحه في ديسمبر 2024. يروي الناجي عمر اعتقاله عام 2011 وهو في الخامسة عشرة، و«حفلة الاستقبال» من الضرب، وإعداماً وهمياً عام 2015، ودفع والدته رشوة كبيرة لسجّان. ويشرح المحامي أنور البني تصميم السجن ذي الأجنحة الثلاثة المبني للمراقبة الشاملة، فيما يتتبع القاضي هيثم المالح ومقاطع أرشيفية تدريب الاستخبارات السورية إلى النازي الفار ألويس برونر وإلى التعاون مع «شتازي» ألمانيا الشرقية في عهد حافظ الأسد. ويتهم اللواء المنشق نبيل الدندل النظام بإرسال مقاتلين إلى العراق بعد 2003. ويورد الفيلم تقديرات بإعدام 13 ألف شخص شنقاً بين 2011 و2013، وتزوير شهادات وفاة في مستشفى تشرين العسكري، وعشرات المقابر الجماعية، ونحو 180 ألف مفقود سوري."
+   },
+   "why": {
+    "en": "On the second anniversary of Assad's fall, it documents the machinery behind the regime's atrocities and the evidence Syria's transitional justice now has to weigh.",
+    "ar": "في الذكرى الثانية لسقوط الأسد، يوثّق الآلة التي وقفت خلف فظائع النظام والأدلة التي باتت العدالة الانتقالية في سوريا مطالبة بوزنها."
+   },
+   "moments": [
+    {
+     "at": "00:52",
+     "en": "The doors of Sednaya are forced open in December 2024.",
+     "ar": "كسر أبواب صيدنايا في ديسمبر 2024."
+    },
+    {
+     "at": "04:40",
+     "en": "Survivor Omar recounts his arrest at 15 in 2011 and the beatings on arrival.",
+     "ar": "الناجي عمر يروي اعتقاله في الخامسة عشرة عام 2011 والضرب لحظة الوصول."
+    },
+    {
+     "at": "13:25",
+     "en": "Archive segment on Alois Brunner and Stasi training of Syrian intelligence.",
+     "ar": "مقطع أرشيفي عن ألويس برونر وتدريب «شتازي» للاستخبارات السورية."
+    },
+    {
+     "at": "17:41",
+     "en": "Lawyer Anwar al-Bunni explains the prison's three-wing surveillance design.",
+     "ar": "المحامي أنور البني يشرح تصميم السجن ذي الأجنحة الثلاثة للمراقبة."
+    },
+    {
+     "at": "31:41",
+     "en": "Testimony on mass hangings and falsified death certificates.",
+     "ar": "شهادات عن الإعدامات الجماعية وشهادات الوفاة المزوّرة."
+    }
+   ],
+   "theater": "mideast"
+  },
+  {
+   "id": "20261210-doc-sednaya-survivor-testimony",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "security",
+   "title": {
+    "en": "Documentary | A painful testimony from inside Sednaya: what happened in the bathrooms?",
+    "ar": "وثائقي | شهادة مؤلمة من داخل صيدنايا.. ماذا كان يحدث في الحمّامات؟"
+   },
+   "channel": "العربية برامج",
+   "published": "9 Dec 2026",
+   "length": "51:26",
+   "url": "https://www.youtube.com/watch?v=S13dcUVCJZY",
+   "summary": {
+    "en": "The film returns to Sednaya prison with survivors and with families still searching for the missing. Survivor Youssef Ahmad al-Rifa'i, who was given the number 19509, walks through the wings and recounts the beatings on arrival, a prison doctor nicknamed \"Grendizer\", starvation rations measured in bottle caps, prayers performed in secret, and assaults in the bathrooms. Families sift through scattered paper records and dig through concrete floors in search of rumoured underground cells, while Qamar Ahmad looks for her brother and cousins missing since 2012. Former detainee Maher Mesto from Afrin shows the sign language prisoners used to survive the rule of silence. The film notes that the prison's surveillance-camera hard drives are missing, leaving families without definitive answers about the disappeared.",
+    "ar": "يعود الفيلم إلى سجن صيدنايا مع ناجين ومع عائلات لا تزال تبحث عن المفقودين. يتجول الناجي يوسف أحمد الرفاعي، الذي أُعطي الرقم 19509، في الأجنحة ويروي الضرب لحظة الوصول، وطبيب السجن الملقب «غرندايزر»، وحصص التجويع المقيسة بأغطية القوارير، والصلاة سراً، والاعتداءات في الحمّامات. وتنبش العائلات سجلات ورقية مبعثرة وتحفر أرضيات إسمنتية بحثاً عن زنازين تحت الأرض يُشاع وجودها، فيما تبحث قمر أحمد عن شقيقها وأبناء عمومتها المفقودين منذ 2012. ويعرض المعتقل السابق ماهر مستو من عفرين لغة الإشارة التي استخدمها السجناء للنجاة من قاعدة الصمت. ويشير الفيلم إلى فقدان الأقراص الصلبة لكاميرات المراقبة في السجن، ما يترك العائلات بلا أجوبة حاسمة عن المختفين."
+   },
+   "why": {
+    "en": "It exposes the forensic gaps, from missing camera drives to unverified rumours, that complicate Syria's search for tens of thousands of disappeared two years on.",
+    "ar": "يكشف الثغرات الجنائية، من أقراص الكاميرات المفقودة إلى الشائعات غير المؤكدة، التي تعقّد بحث سوريا عن عشرات آلاف المختفين بعد عامين."
+   },
+   "moments": [
+    {
+     "at": "03:45",
+     "en": "Survivor Youssef Ahmad al-Rifa'i, number 19509, returns to Sednaya.",
+     "ar": "الناجي يوسف أحمد الرفاعي، صاحب الرقم 19509، يعود إلى صيدنايا."
+    },
+    {
+     "at": "06:10",
+     "en": "Families search prison records and dig floors for alleged underground levels.",
+     "ar": "عائلات تبحث في سجلات السجن وتحفر الأرضيات بحثاً عن طوابق سفلية مزعومة."
+    },
+    {
+     "at": "11:50",
+     "en": "Al-Rifa'i describes torture and the prison doctor nicknamed \"Grendizer\".",
+     "ar": "الرفاعي يصف التعذيب وطبيب السجن الملقب «غرندايزر»."
+    },
+    {
+     "at": "25:46",
+     "en": "Former detainee Maher Mesto demonstrates the prisoners' sign language.",
+     "ar": "المعتقل السابق ماهر مستو يعرض لغة الإشارة بين السجناء."
+    }
+   ],
+   "theater": "mideast"
+  },
+  {
+   "id": "20261210-doc-syria-missing-prisons",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "politics",
+   "title": {
+    "en": "Cells of absence: survivors and their families reveal the horror of \"Syria's prisons\" | Sky documentaries",
+    "ar": "زنازين الغياب.. ناجون وعائلاتهم يكشفون هول \"سجون سوريا\" | #وثائقيات_سكاي"
+   },
+   "channel": "سكاي نيوز عربية",
+   "published": "8 Dec 2026",
+   "length": "27:49",
+   "url": "https://www.youtube.com/watch?v=4im6jfU7BIM",
+   "summary": {
+    "en": "Two years after Assad's fall, the film assesses Syria's unresolved missing-persons crisis and the debate on transitional justice. In Raqqa, Rabea still waits for a son abducted by ISIS; in Berlin, Fadwa searches for a husband and son disappeared by the former regime. Monitors cited in the film document more than 177,000 Syrians missing since March 2011, as well as disappearances after the fall in Sweida and on the coast, attributed to the former regime, ISIS, the SDF and several armed factions, with more than 80 documented mass graves. In Paris, Moatasem, the first spokesman of the National Commission for Transitional Justice, criticises the draft law for keeping the death penalty and for selective accountability; the Damascus authorities declined to comment. Filmmaker and Sednaya survivor Mahmoud Hammoud, detained at 17 for seven years, calls for reparations.",
+    "ar": "بعد عامين على سقوط الأسد، يقيّم الفيلم أزمة المفقودين التي لم تُحلّ في سوريا والجدل حول العدالة الانتقالية. في الرقة، لا تزال ربيعة تنتظر ابناً خطفه تنظيم «داعش»، وفي برلين تبحث فدوى عن زوج وابن أخفاهما النظام السابق. ويوثّق مراقبون يستشهد بهم الفيلم أكثر من 177 ألف مفقود سوري منذ مارس 2011، إضافة إلى حالات اختفاء بعد السقوط في السويداء والساحل، تُنسب إلى النظام السابق و«داعش» و«قسد» وفصائل مسلحة عدة، مع أكثر من 80 مقبرة جماعية موثقة. وفي باريس، ينتقد معتصم، أول متحدث باسم الهيئة الوطنية للعدالة الانتقالية، مشروع القانون لإبقائه عقوبة الإعدام ولانتقائية المحاسبة، فيما رفضت سلطات دمشق التعليق. ويدعو المخرج والناجي من صيدنايا محمود حمود، الذي اعتُقل في السابعة عشرة لسبع سنوات، إلى جبر الضرر."
+   },
+   "why": {
+    "en": "It shows the growing political friction over Syria's draft transitional justice law and accountability for disappearances by several armed actors, before and after December 2024.",
+    "ar": "يُظهر الاحتكاك السياسي المتزايد حول مشروع قانون العدالة الانتقالية في سوريا ومحاسبة أطراف مسلحة عدة على حالات الاختفاء، قبل ديسمبر 2024 وبعده."
+   },
+   "moments": [
+    {
+     "at": "04:19",
+     "en": "Rabea in Raqqa waits for her son abducted by ISIS.",
+     "ar": "ربيعة في الرقة تنتظر ابنها الذي خطفه «داعش»."
+    },
+    {
+     "at": "09:52",
+     "en": "Monitors cite more than 177,000 missing since 2011 and over 80 mass graves.",
+     "ar": "مراقبون يتحدثون عن أكثر من 177 ألف مفقود منذ 2011 وأكثر من 80 مقبرة جماعية."
+    },
+    {
+     "at": "12:25",
+     "en": "Former commission spokesman Moatasem criticises the draft transitional justice law.",
+     "ar": "المتحدث السابق باسم الهيئة معتصم ينتقد مشروع قانون العدالة الانتقالية."
+    },
+    {
+     "at": "22:40",
+     "en": "Sednaya survivor Mahmoud Hammoud recounts seven years in detention.",
+     "ar": "الناجي من صيدنايا محمود حمود يروي سبع سنوات من الاعتقال."
+    }
+   ],
+   "theater": "mideast"
+  },
+  {
+   "id": "20261210-doc-arab-world-1980s",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "middle-east",
+   "title": {
+    "en": "The 1980s in the Arab World - Ep 1: A decade of wars and upheaval | Al Jazeera World",
+    "ar": "الثمانينيات في العالم العربي - الحلقة 1: عقد من الحروب والاضطرابات | الجزيرة العالم"
+   },
+   "channel": "Al Jazeera English",
+   "published": "9 Dec 2026",
+   "length": "46:16",
+   "url": "https://www.youtube.com/watch?v=6fb_cHrAC2s",
+   "summary": {
+    "en": "The first episode of a two-part history argues that the Arab world entered the 1980s as earlier promises began to unravel. It traces the 1978 Camp David Accords, Iran's 1979 revolution, the Iran-Iraq War and the founding of the Gulf Cooperation Council. In Egypt it follows Sadat's mass arrests of September 1981 and his assassination. Its Lebanon section shows the PLO in Beirut allied with Muslim and Druze forces against Christian militias including the Kataeb and the Lebanese Forces, Israel's 1982 invasion, the PLO's exit, the election and assassination of Bashir Gemayel, and Sabra and Shatila. It then covers bread riots in Tunisia and Morocco, South Yemen's civil war, Ben Ali's 1987 takeover, the first Intifada, Halabja and Bashir's coup in Sudan. The framing is the channel's own, for example on the 1982 invasion.",
+    "ar": "تقول الحلقة الأولى من سلسلة تاريخية من جزأين إن العالم العربي دخل الثمانينيات فيما بدأت وعود العقود السابقة تتهاوى. تتتبع اتفاقات كامب ديفيد عام 1978، والثورة الإيرانية عام 1979، والحرب العراقية الإيرانية، وتأسيس مجلس التعاون الخليجي. وفي مصر تتابع اعتقالات السادات الجماعية في سبتمبر 1981 واغتياله. ويُظهر قسمها اللبناني منظمة التحرير في بيروت متحالفة مع قوى إسلامية ودرزية ضد ميليشيات مسيحية منها الكتائب و«القوات اللبنانية»، والاجتياح الإسرائيلي عام 1982، وخروج المنظمة، وانتخاب بشير الجميّل واغتياله، ومجزرة صبرا وشاتيلا. ثم تتناول انتفاضات الخبز في تونس والمغرب، والحرب الأهلية في اليمن الجنوبي، واستيلاء بن علي على الحكم عام 1987، والانتفاضة الأولى، وحلبجة، وانقلاب البشير في السودان. والتأطير هو تأطير القناة، كما في وصفها اجتياح 1982."
+   },
+   "why": {
+    "en": "It gives the roots of today's Lebanon file, the PLO's armed presence, the 1982 war and Gemayel's assassination, and of the Iran-Gulf rivalry born in 1979.",
+    "ar": "يقدّم جذور الملف اللبناني اليوم، من الوجود المسلح لمنظمة التحرير إلى حرب 1982 واغتيال الجميّل، وجذور التنافس الإيراني الخليجي الذي وُلد عام 1979."
+   },
+   "moments": [
+    {
+     "at": "00:00",
+     "en": "The opening thesis: the promises of previous decades began to unravel.",
+     "ar": "الأطروحة الافتتاحية: وعود العقود السابقة بدأت تتهاوى."
+    },
+    {
+     "at": "09:30",
+     "en": "The narration on how Iran's 1979 revolution set powerful forces on a collision course.",
+     "ar": "الراوي عن كيف وضعت الثورة الإيرانية عام 1979 قوى كبرى على طريق الصدام."
+    },
+    {
+     "at": "16:48",
+     "en": "The narration's framing of Israel's 1982 invasion of Lebanon.",
+     "ar": "تأطير الراوي للاجتياح الإسرائيلي للبنان عام 1982."
+    },
+    {
+     "at": "25:03",
+     "en": "The assassination of president-elect Bashir Gemayel.",
+     "ar": "اغتيال الرئيس المنتخب بشير الجميّل."
+    }
+   ],
+   "theater": "lebanon"
+  },
+  {
+   "id": "20261210-doc-water-scarcity-profit",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "economy",
+   "title": {
+    "en": "2 billion people lack safe water. Who benefits? | Featured Documentary",
+    "ar": "ملياران من البشر بلا مياه آمنة. من المستفيد؟ | فيلم وثائقي"
+   },
+   "channel": "Al Jazeera English",
+   "published": "7 Dec 2026",
+   "length": "47:27",
+   "url": "https://www.youtube.com/watch?v=8AY1fdiuWLE",
+   "summary": {
+    "en": "The film argues that the world faces not a natural water shortage but what one expert calls \"manufactured water scarcity\", driven by private capture of water for profit. In Arizona, journalist Caitlin Ochs shows the Colorado River in a long megadrought while residents say alfalfa and dairy farms dried their wells, and farmers describe selling water rights to developers. In Jakarta, interviewees say 25 years of privatisation barely lifted coverage above 60%; a speaker says lenders tied loans to privatisation. In Monterrey, residents rely on public tanks while bottlers keep extracting. The film notes that water futures began trading on Wall Street in late 2020, then turns to AI: hyperscale data centres in Querétaro and Tucson's Project Blue. It is an advocacy film; no company, lender or government responds in it.",
+    "ar": "يرى الفيلم أن العالم لا يواجه شحاً طبيعياً في المياه، بل ما يسميه أحد الخبراء «ندرة مياه مصطنعة» ناتجة عن استحواذ خاص على المياه بهدف الربح. في أريزونا، تُظهر الصحافية كايتلين أوكس نهر كولورادو في جفاف طويل، فيما يقول السكان إن مزارع البرسيم والألبان جففت آبارهم، ويصف مزارعون بيع حقوق المياه لمطوّرين. وفي جاكرتا، يقول متحدثون إن 25 عاماً من الخصخصة بالكاد رفعت التغطية فوق 60%، ويقول أحدهم إن المقرضين ربطوا القروض بالخصخصة. وفي مونتيري يعتمد السكان على صهاريج عامة فيما تواصل شركات التعبئة الاستخراج. ويذكر الفيلم أن العقود الآجلة للمياه بدأت تُتداول في وول ستريت أواخر 2020، ثم ينتقل إلى الذكاء الاصطناعي: مراكز البيانات العملاقة في كيريتارو ومشروع «بلو» في توسان. إنه فيلم مناصرة، ولا تردّ فيه أي شركة أو جهة مقرضة أو حكومة."
+   },
+   "why": {
+    "en": "It ties the AI data-centre boom to water and energy limits, a cost that also weighs on Gulf states building AI hubs in arid land.",
+    "ar": "يربط طفرة مراكز بيانات الذكاء الاصطناعي بحدود المياه والطاقة، وهي كلفة تثقل أيضاً دول الخليج التي تبني مراكز للذكاء الاصطناعي في أراضٍ قاحلة."
+   },
+   "moments": [
+    {
+     "at": "01:27",
+     "en": "An expert states the thesis: artificial, manufactured water scarcity.",
+     "ar": "خبير يعرض الأطروحة: ندرة مياه مصطنعة."
+    },
+    {
+     "at": "16:40",
+     "en": "A speaker: from late 2020 water could be traded on Wall Street.",
+     "ar": "متحدث: منذ أواخر 2020 بات يمكن تداول المياه في وول ستريت."
+    },
+    {
+     "at": "23:20",
+     "en": "\"Water doesn't flow downhill. It flows to money,\" a speaker says of Arizona water rights.",
+     "ar": "«الماء لا يجري نحو الأسفل، بل نحو المال»، يقول متحدث عن حقوق المياه في أريزونا."
+    },
+    {
+     "at": "34:51",
+     "en": "A speaker: an average data centre needs the water of a town of 50,000.",
+     "ar": "متحدث: مركز البيانات المتوسط يحتاج مياه بلدة من 50 ألف نسمة."
+    }
+   ],
+   "theater": "world"
+  },
+  {
+   "id": "20261210-doc-mediation-hard-power",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "politics",
+   "title": {
+    "en": "Stopping war in Trump's age of hard power | The Art of Negotiation | EP 3",
+    "ar": "وقف الحروب في عصر ترامب للقوة الصلبة | فن التفاوض | الحلقة 3"
+   },
+   "channel": "Al Jazeera English",
+   "published": "5 Dec 2026",
+   "length": "25:00",
+   "url": "https://www.youtube.com/watch?v=qdeiry6jxTs",
+   "summary": {
+    "en": "The episode argues that conflict mediation faces a crisis as the post-1945 order erodes, a shift the series ties to President Trump's transactional diplomacy. Comfort Ero of the International Crisis Group says states once seen as reliable \"have become unpredictable\" and that states are returning as mediators. Through the Armenia-Azerbaijan deal, former European Council president Charles Michel recalls bringing both leaders into one room, and a speaker calls the TRIPP corridor a classic interdependence play. Unidentified speakers call some Trump deals \"extractive\" and liken the Ukraine minerals deal to an extortion racket, while another says Trump makes interests more explicit. Michel says the UN Charter is \"more relevant than ever\" though its institutions are failing. Speakers warn that drones, AI and social media are changing war faster than peacemaking. No US administration voice responds.",
+    "ar": "تقول الحلقة إن الوساطة في النزاعات تمرّ بأزمة مع تآكل نظام ما بعد 1945، وهو تحول تربطه السلسلة بدبلوماسية الرئيس ترامب القائمة على الصفقات. وتقول كومفورت إيرو من مجموعة الأزمات الدولية إن دولاً كانت تُعدّ موثوقة «باتت غير قابلة للتنبؤ»، وإن الدول تعود إلى دور الوسيط. ومن خلال اتفاق أرمينيا وأذربيجان، يستذكر الرئيس السابق للمجلس الأوروبي شارل ميشال جمعه زعيمي البلدين في غرفة واحدة، ويصف متحدث «ممر ترامب» بأنه رهان كلاسيكي على الترابط. ويصف متحدثون لم تُحدَّد هوياتهم بعض صفقات ترامب بأنها «استخراجية» ويشبّهون صفقة المعادن الأوكرانية بالابتزاز، فيما يقول آخر إن ترامب يجعل المصالح أكثر وضوحاً. ويقول ميشال إن ميثاق الأمم المتحدة «أكثر أهمية من أي وقت مضى» رغم إخفاق مؤسساتها. ويحذّر متحدثون من أن المسيّرات والذكاء الاصطناعي ووسائل التواصل تغيّر الحرب أسرع من صنع السلام. ولا يردّ أي صوت من الإدارة الأميركية."
+   },
+   "why": {
+    "en": "Washington's deal-first diplomacy is redrawing mediation from the Caucasus to Ukraine and handing a bigger role to middle powers active on Gaza, Lebanon and Iran.",
+    "ar": "دبلوماسية واشنطن القائمة على الصفقات تعيد رسم الوساطة من القوقاز إلى أوكرانيا وتمنح دوراً أكبر لقوى متوسطة ناشطة في ملفات غزة ولبنان وإيران."
+   },
+   "moments": [
+    {
+     "at": "01:13",
+     "en": "Comfort Ero: states seen as reliable have become unpredictable.",
+     "ar": "كومفورت إيرو: دول كانت موثوقة باتت غير قابلة للتنبؤ."
+    },
+    {
+     "at": "08:06",
+     "en": "Charles Michel on bringing the Armenian and Azerbaijani leaders into one room.",
+     "ar": "شارل ميشال عن جمع زعيمي أرمينيا وأذربيجان في غرفة واحدة."
+    },
+    {
+     "at": "15:56",
+     "en": "A speaker likens the Ukraine minerals deal to an extortion racket.",
+     "ar": "متحدث يشبّه صفقة المعادن الأوكرانية بالابتزاز."
+    },
+    {
+     "at": "18:37",
+     "en": "Michel: the UN Charter is probably more relevant than ever.",
+     "ar": "ميشال: ميثاق الأمم المتحدة ربما أكثر أهمية من أي وقت مضى."
+    }
+   ],
+   "theater": "usa"
+  },
+  {
+   "id": "20261210-doc-central-asia-rivalry",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "china",
+   "title": {
+    "en": "Why China, The US & Europe Are Fighting Over Central Asia | Insight",
+    "ar": "لماذا تتنافس الصين والولايات المتحدة وأوروبا على آسيا الوسطى | إنسايت"
+   },
+   "channel": "CNA Insider",
+   "published": "4 Dec 2026",
+   "length": "43:01",
+   "url": "https://www.youtube.com/watch?v=BCO7rtrxuws",
+   "summary": {
+    "en": "Reporting from Kazakhstan and Uzbekistan, the film asks whether Central Asia can turn great-power rivalry into leverage. It notes that China, the United States and the EU each held first summits with the five Central Asian leaders between 2023 and 2025, and says cargo on the Middle Corridor, which bypasses Russia and Iran, tripled after the Ukraine war began. It presents Kazakhstan as the world's largest uranium producer and cites official estimates of large rare-earth reserves, set against China's April 2025 export controls on rare earths. One interviewee calls critical minerals the region's \"new oil\" and says investors must bring technology. The film then examines what divides the five: rivalry between Kazakhstan and Uzbekistan, competing rail routes, border disputes in the Fergana Valley and water stress on the Syr Darya, and regional summits held without Russia or China.",
+    "ar": "من كازاخستان وأوزبكستان، يسأل الفيلم ما إذا كانت آسيا الوسطى قادرة على تحويل تنافس القوى الكبرى إلى ورقة نفوذ. ويشير إلى أن الصين والولايات المتحدة والاتحاد الأوروبي عقدت كلٌّ منها قمة أولى مع قادة الدول الخمس بين 2023 و2025، ويقول إن الشحن عبر «الممر الأوسط» الذي يتجنب روسيا وإيران تضاعف ثلاث مرات منذ بدء حرب أوكرانيا. ويقدّم كازاخستان بوصفها أكبر منتج لليورانيوم في العالم، ويورد تقديرات رسمية لاحتياطات كبيرة من المعادن النادرة، في مقابل القيود الصينية على تصديرها في أبريل 2025. ويصف أحد المتحدثين المعادن الحيوية بأنها «النفط الجديد» للمنطقة، ويقول إن على المستثمرين جلب التكنولوجيا. ثم يتناول الفيلم ما يفرّق الدول الخمس: التنافس بين كازاخستان وأوزبكستان، وخطوط السكك المتنافسة، والنزاعات الحدودية في وادي فرغانة، وشح المياه في نهر سيرداريا، والقمم الإقليمية التي تُعقد من دون روسيا أو الصين."
+   },
+   "why": {
+    "en": "Central Asia's corridors and minerals are where Washington, Brussels and Beijing compete for supply chains that avoid Russia and Iran.",
+    "ar": "ممرات آسيا الوسطى ومعادنها ساحة تتنافس فيها واشنطن وبروكسل وبكين على سلاسل إمداد تتجنب روسيا وإيران."
+   },
+   "moments": [
+    {
+     "at": "08:12",
+     "en": "Cargo on the Middle Corridor, bypassing Russia and Iran, has tripled.",
+     "ar": "الشحن عبر الممر الأوسط الذي يتجنب روسيا وإيران تضاعف ثلاث مرات."
+    },
+    {
+     "at": "14:03",
+     "en": "Kazakhstan is the world's largest uranium producer.",
+     "ar": "كازاخستان أكبر منتج لليورانيوم في العالم."
+    },
+    {
+     "at": "16:32",
+     "en": "China's April 2025 export controls on seven rare-earth elements.",
+     "ar": "القيود الصينية في أبريل 2025 على تصدير سبعة عناصر نادرة."
+    },
+    {
+     "at": "17:15",
+     "en": "An interviewee: critical materials are the new oil for our countries.",
+     "ar": "متحدث: المعادن الحيوية هي النفط الجديد لبلداننا."
+    }
+   ],
+   "theater": "world"
+  },
+  {
+   "id": "20261210-doc-china-shock-europe",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "china",
+   "title": {
+    "en": "Is China about to wipe out European manufacturing?",
+    "ar": "هل توشك الصين على القضاء على الصناعة الأوروبية؟"
+   },
+   "channel": "Sky News",
+   "published": "4 Dec 2026",
+   "length": "23:40",
+   "url": "https://www.youtube.com/watch?v=lDBTVfXekUo",
+   "summary": {
+    "en": "Sky News economics and data editor Ed Conway follows what he calls \"China Shock 2.0\" through three ports. In Bangkok, Thailand's customs chief shows Chinese-made goods relabelled \"made in Thailand\" to dodge US tariffs; he says officers found about four million such items last year and raided \"factories\" whose machines had never worked. In Singapore, Conway argues that tariffs mostly redirect trade rather than stop it, and an economist says trade has become less efficient and more inflationary. He says that after its property crash Beijing steered money into factories and exports, from cars to machine tools and chemicals. At Southampton, the port manager says about 10,000 BYD cars sit on site; an interviewee puts Chinese cars at 20 to 25 percent of the UK market and warns it could reach half within a few years.",
+    "ar": "يتتبع محرر الشؤون الاقتصادية والبيانات في «سكاي نيوز» إد كونواي ما يسميه «صدمة الصين 2.0» عبر ثلاثة موانئ. في بانكوك، يعرض رئيس الجمارك التايلاندية بضائع صينية الصنع أُعيد وسمها «صُنع في تايلاند» للتحايل على الرسوم الأميركية، ويقول إن الضباط ضبطوا نحو أربعة ملايين قطعة من هذا النوع العام الماضي وداهموا «مصانع» لم تعمل آلاتها قط. وفي سنغافورة، يرى كونواي أن الرسوم تعيد توجيه التجارة أكثر مما توقفها، ويقول اقتصادي إن التجارة صارت أقل كفاءة وأكثر تضخماً. ويقول إن بكين، بعد انهيار قطاعها العقاري، وجّهت الأموال إلى المصانع والصادرات، من السيارات إلى الآلات والكيماويات. وفي ساوثهامبتون، يقول مدير الميناء إن نحو 10 آلاف سيارة «بي واي دي» متوقفة فيه، ويقدّر متحدث حصة السيارات الصينية بين 20 و25 في المئة من السوق البريطانية، محذراً من أنها قد تبلغ النصف خلال سنوات قليلة."
+   },
+   "why": {
+    "en": "Chinese exports rerouted through Southeast Asia undercut US tariffs and press on Europe's industrial base, a front in the US-China contest.",
+    "ar": "الصادرات الصينية المعاد توجيهها عبر جنوب شرق آسيا تُضعف الرسوم الأميركية وتضغط على القاعدة الصناعية الأوروبية، وهي جبهة في التنافس الأميركي الصيني."
+   },
+   "moments": [
+    {
+     "at": "03:14",
+     "en": "Thai customs chief: about four million relabelled items found last year.",
+     "ar": "رئيس الجمارك التايلاندية: ضبط نحو أربعة ملايين قطعة معاد وسمها العام الماضي."
+    },
+    {
+     "at": "08:30",
+     "en": "Conway calls it a tectonic rupture in how the world economy works.",
+     "ar": "كونواي يصفه بتصدّع جذري في طريقة عمل الاقتصاد العالمي."
+    },
+    {
+     "at": "17:28",
+     "en": "An interviewee: Chinese cars are now 20 to 25 percent of the UK market.",
+     "ar": "متحدث: السيارات الصينية باتت 20 إلى 25 في المئة من السوق البريطانية."
+    },
+    {
+     "at": "22:16",
+     "en": "Conway: far from stopping trade, tariffs mostly redirect it.",
+     "ar": "كونواي: الرسوم لا توقف التجارة بل تعيد توجيهها في الغالب."
+    }
+   ],
+   "theater": "europe"
+  },
+  {
+   "id": "20261210-doc-chinese-tycoons-finance",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "economy",
+   "title": {
+    "en": "China's money barons: how did they seize the keys to the global financial system? - Asharq Documentary",
+    "ar": "أباطرة المال الصينيون.. كيف انتزعوا مفاتيح النظام المالي العالمي؟ - الشرق الوثائقية"
+   },
+   "channel": "Asharq News - الشرق للأخبار",
+   "published": "8 Dec 2026",
+   "length": "51:03",
+   "url": "https://www.youtube.com/watch?v=y-k9DseXaX4",
+   "summary": {
+    "en": "The film traces the rise of China's technology and property billionaires since Deng Xiaoping's reforms, and their growing subordination to the Communist Party under Xi Jinping. It follows Jack Ma from Hangzhou English teacher to Alibaba founder, whose 2020 criticism of regulators preceded the halt of Ant Financial's 35 billion dollar listing; Wanda's Wang Jianlin, who bought into Hollywood before selling assets under debt pressure; Huawei's Ren Zhengfei and 5G under US sanctions; Lens Technology's Zhou Qunfei; Tencent's Pony Ma and the antitrust crackdown; ByteDance's Zhang Yiming and the TikTok battles; and DJI's Frank Wang, whose firm holds most of the world drone market despite US blacklisting. It closes on surveillance and social credit, arguing that Beijing harnesses private giants for state power while curbing independent tycoons, prompting capital and talent to leave.",
+    "ar": "يتتبع الفيلم صعود مليارديرات التكنولوجيا والعقارات في الصين منذ إصلاحات دنغ شياو بينغ، وخضوعهم المتزايد للحزب الشيوعي في عهد شي جين بينغ. ويتابع جاك ما من مدرّس للإنجليزية في هانغتشو إلى مؤسس «علي بابا»، الذي سبق انتقاده للجهات الرقابية عام 2020 وقفَ طرح «آنت فايننشال» البالغ 35 مليار دولار؛ ووانغ جيانلين صاحب «واندا» الذي دخل هوليوود ثم باع أصولاً تحت ضغط الديون؛ ورن تشنغفي صاحب «هواوي» وشبكات الجيل الخامس في ظل العقوبات الأميركية؛ وتشو تشونفي صاحبة «لينز تكنولوجي»؛ وبوني ما صاحب «تينسنت» وحملة مكافحة الاحتكار؛ وتشانغ يي مينغ صاحب «بايت دانس» ومعارك «تيك توك»؛ وفرانك وانغ صاحب «دي جي آي» التي تهيمن على معظم سوق المسيّرات عالمياً رغم إدراجها على القائمة السوداء الأميركية. ويختم بالمراقبة و«الرصيد الاجتماعي»، معتبراً أن بكين تسخّر العمالقة الخاصين لقوة الدولة وتكبح الأثرياء المستقلين، ما يدفع رؤوس الأموال والكفاءات إلى الرحيل."
+   },
+   "why": {
+    "en": "It shows how party discipline over China's private champions shapes US-China decoupling, 5G and drone supply chains, and capital flight that markets watch.",
+    "ar": "يُظهر كيف يشكّل انضباط الحزب على الشركات الخاصة الكبرى في الصين مسار فك الارتباط الأميركي الصيني وسلاسل إمداد الجيل الخامس والمسيّرات وهروب رؤوس الأموال الذي تراقبه الأسواق."
+   },
+   "moments": [
+    {
+     "at": "02:52",
+     "en": "Jack Ma builds Alibaba and later sees Ant Financial's listing halted.",
+     "ar": "جاك ما يبني «علي بابا» ثم يرى طرح «آنت فايننشال» يتوقف."
+    },
+    {
+     "at": "15:41",
+     "en": "Wang Jianlin expands into Hollywood before selling assets under pressure.",
+     "ar": "وانغ جيانلين يتوسع في هوليوود قبل أن يبيع أصولاً تحت الضغط."
+    },
+    {
+     "at": "23:21",
+     "en": "Ren Zhengfei leads Huawei's 5G rollout under US sanctions.",
+     "ar": "رن تشنغفي يقود انتشار الجيل الخامس لـ«هواوي» في ظل العقوبات الأميركية."
+    },
+    {
+     "at": "42:25",
+     "en": "DJI's Frank Wang dominates the world drone market despite US blacklisting.",
+     "ar": "فرانك وانغ صاحب «دي جي آي» يهيمن على سوق المسيّرات رغم القائمة السوداء الأميركية."
+    }
+   ],
+   "theater": "china"
+  },
+  {
+   "id": "20261210-doc-france-islamophobia-politics",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "ideology",
+   "title": {
+    "en": "Islamophobia in France: how fear of Muslims becomes a tool of political struggle - Under Follow-up",
+    "ar": "الإسلاموفوبيا في فرنسا.. كيف يتحول الخوف من المسلمين إلى أداة للصراع السياسي؟ - قيد المتابعة"
+   },
+   "channel": "الجزيرة - برامج",
+   "published": "9 Dec 2026",
+   "length": "23:18",
+   "url": "https://www.youtube.com/watch?v=8fL8iU3ZEjE",
+   "summary": {
+    "en": "The investigation examines how anti-Muslim rhetoric in France is amplified online and used in electoral politics. A data analysis of X between 2016 and 2024 tracks more than 100 anti-Muslim hashtags, 125,000 accounts and over 700,000 posts, and says anonymous networks systematically amplify posts by politicians and far-right figures. Former minister Azouz Begag and researcher François Burgat argue that politicians exploit secularism and fear of Muslims for votes, and MP David Guiraud of La France Insoumise accuses elites of dividing workers, while Médéric Chapitaux of the secularism council defends strict neutrality as founding the Republic. The programme points to spikes in posts on Islam by senior officials around election and legislative cycles, and revisits the Marianne Fund affair, the Senate inquiry and Marlène Schiappa's 2023 dismissal. The framing is the programme's own.",
+    "ar": "يبحث التحقيق كيف يُضخَّم الخطاب المعادي للمسلمين في فرنسا عبر الإنترنت ويُستخدم في السياسة الانتخابية. ويتتبع تحليل لبيانات منصة «إكس» بين 2016 و2024 أكثر من 100 وسم معادٍ للمسلمين و125 ألف حساب وأكثر من 700 ألف منشور، ويقول إن شبكات مجهولة تضخّم بشكل منهجي منشورات سياسيين وشخصيات من اليمين المتطرف. ويرى الوزير السابق عزوز بقاق والباحث فرانسوا بورغا أن السياسيين يستغلون العلمانية والخوف من المسلمين لكسب الأصوات، ويتهم النائب دافيد غيرو من «فرنسا الأبية» النخب بتقسيم العمال، فيما يدافع ميديريك شابيتو من مجلس حكماء العلمانية عن الحياد الصارم بوصفه أساس الجمهورية. ويشير البرنامج إلى ارتفاع المنشورات عن الإسلام لدى كبار المسؤولين في مواسم الانتخابات والتشريع، ويعود إلى قضية «صندوق ماريان» وتحقيق مجلس الشيوخ وإقالة مارلين شيابا عام 2023. والتأطير هو تأطير البرنامج."
+   },
+   "why": {
+    "en": "It maps how identity politics, online amplification and counter-extremism money intersect in France ahead of the 2027 presidential race, with echoes across Europe.",
+    "ar": "يرسم تقاطع سياسات الهوية والتضخيم الرقمي وأموال مكافحة التطرف في فرنسا قبيل سباق الرئاسة عام 2027، مع أصداء في أنحاء أوروبا."
+   },
+   "moments": [
+    {
+     "at": "03:10",
+     "en": "MP David Guiraud and Médéric Chapitaux clash over secularism and the headscarf.",
+     "ar": "النائب دافيد غيرو وميديريك شابيتو يتواجهان حول العلمانية والحجاب."
+    },
+    {
+     "at": "08:11",
+     "en": "The data team maps 100+ hashtags, 125,000 accounts and 700,000+ posts.",
+     "ar": "فريق البيانات يرصد أكثر من 100 وسم و125 ألف حساب وأكثر من 700 ألف منشور."
+    },
+    {
+     "at": "10:20",
+     "en": "Analysis links spikes in posts on Islam by senior officials to political cycles.",
+     "ar": "التحليل يربط ارتفاع منشورات كبار المسؤولين عن الإسلام بالمواسم السياسية."
+    },
+    {
+     "at": "13:44",
+     "en": "The Marianne Fund affair, the Senate inquiry and Schiappa's 2023 dismissal.",
+     "ar": "قضية صندوق ماريان وتحقيق مجلس الشيوخ وإقالة شيابا عام 2023."
+    }
+   ],
+   "theater": "europe"
+  },
+  {
+   "id": "20261210-doc-gold-60-minutes",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "markets",
+   "title": {
+    "en": "Stories About Gold | 60 Minutes Full Episodes",
+    "ar": "قصص عن الذهب | حلقات 60 دقيقة الكاملة"
+   },
+   "channel": "60 Minutes",
+   "published": "5 Dec 2026",
+   "length": "55:08",
+   "url": "https://www.youtube.com/watch?v=0sjw7er4UCU",
+   "summary": {
+    "en": "This compilation of four earlier 60 Minutes reports follows gold from the mine to the investor. Bill Whitaker goes deep underground at the Moab Khotsong mine in South Africa as nearby mines close. Bob Simon follows a prospecting boom in the Yukon through prospector Shawn Ryan and a dispute over opening the Peel watershed to mining. Scott Pelley reports from the Democratic Republic of the Congo and speaks with Human Rights Watch researcher Anneke Van Woudenberg about mining and armed groups, while a jewellery-trade representative concedes that certification at the time did not establish a mine of origin. Mike Wallace examines bullion as an inflation hedge and notes that prices had fallen even as inflation rose. The reports are historical, and the market conditions shown are not presented as current.",
+    "ar": "تتابع هذه المجموعة من أربعة تقارير سابقة لبرنامج «60 دقيقة» الذهبَ من المنجم إلى المستثمر. ينزل بيل ويتاكر إلى أعماق منجم موآب خوتسونغ في جنوب أفريقيا فيما تُغلق مناجم مجاورة. ويتابع بوب سايمون طفرة التنقيب في يوكون من خلال المنقّب شون رايان ونزاعاً حول فتح حوض نهر بيل أمام التعدين. ويرسل سكوت بيلي تقريراً من جمهورية الكونغو الديمقراطية ويحاور الباحثة في «هيومن رايتس ووتش» أنيكه فان فودنبرغ عن التعدين والجماعات المسلحة، فيما يقرّ ممثل لتجارة المجوهرات بأن نظام الشهادات آنذاك لم يكن يثبت منجم المنشأ. ويتناول مايك والاس السبائك بوصفها تحوطاً من التضخم، ملاحظاً أن الأسعار تراجعت رغم ارتفاع التضخم. والتقارير تاريخية، ولا تُقدَّم ظروف السوق فيها على أنها راهنة."
+   },
+   "why": {
+    "en": "With gold at the centre of central-bank buying and sanctions debates, the archive shows that production, provenance and investor demand are separate questions.",
+    "ar": "مع وجود الذهب في قلب مشتريات البنوك المركزية ونقاشات العقوبات، يُظهر الأرشيف أن الإنتاج ومنشأ المعدن وطلب المستثمرين مسائل منفصلة."
+   },
+   "moments": [
+    {
+     "at": "00:29",
+     "en": "Whitaker introduces the Moab Khotsong mine in South Africa.",
+     "ar": "ويتاكر يقدّم منجم موآب خوتسونغ في جنوب أفريقيا."
+    },
+    {
+     "at": "18:45",
+     "en": "Simon introduces prospector Shawn Ryan and the investment he drew to the Yukon.",
+     "ar": "سايمون يقدّم المنقّب شون رايان والاستثمارات التي جذبها إلى يوكون."
+    },
+    {
+     "at": "28:41",
+     "en": "Pelley meets Human Rights Watch researcher Anneke Van Woudenberg on Congo's gold.",
+     "ar": "بيلي يلتقي الباحثة أنيكه فان فودنبرغ بشأن ذهب الكونغو."
+    },
+    {
+     "at": "54:40",
+     "en": "Wallace notes gold had fallen even as inflation accelerated.",
+     "ar": "والاس يلاحظ تراجع الذهب رغم تسارع التضخم."
+    }
+   ],
+   "theater": "markets"
+  },
+  {
+   "id": "20261210-doc-autism-therapy-billing",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "usa",
+   "title": {
+    "en": "How a No-Waitlist Ad Led to Million-Dollar Bills | WSJ",
+    "ar": "كيف قاد إعلان «بلا قائمة انتظار» إلى فواتير بملايين الدولارات | وول ستريت جورنال"
+   },
+   "channel": "The Wall Street Journal",
+   "published": "7 Dec 2026",
+   "length": "26:57",
+   "url": "https://www.youtube.com/watch?v=eL4JATet7x4",
+   "summary": {
+    "en": "Investigative reporter Chris Weaver asks why families who found autism therapy through the provider The Perfect Child later faced disputed bills. Parents explain why a promise of immediate care mattered and compare scheduled visits with insurer records; some describe charges for sessions they say never happened, payment demands and requests for powers of attorney to pursue insurers in their names. Weaver and colleagues describe the rapid rise in Medicaid spending on autism services, then set the families' accounts apart from Elevance Health's lawsuit and a separately reported FBI inquiry. The film records attempts to reach the company's founder and does not present the allegations as proven. It ends on new federal guidance meant to help states tighten payments, and on the trade-off: tighter review can curb questionable billing, but cuts may leave families with fewer providers.",
+    "ar": "يسأل الصحافي الاستقصائي كريس ويفر لماذا واجهت عائلات وجدت علاجاً لأطفالها المصابين بالتوحد عبر مقدّم الخدمة «ذا بيرفكت تشايلد» فواتير متنازعاً عليها لاحقاً. يشرح الأهل لماذا كان وعد الرعاية الفورية مهماً، ويقارنون المواعيد المجدولة بسجلات شركات التأمين؛ ويصف بعضهم رسوماً عن جلسات يقولون إنها لم تحصل، ومطالبات بالدفع، وطلبات توكيل لملاحقة شركات التأمين بأسمائهم. ويصف ويفر وزملاؤه الارتفاع السريع في إنفاق برنامج «ميديكيد» على خدمات التوحد، ثم يميّزون روايات العائلات عن دعوى شركة «إليفانس هيلث» وعن تحقيق لمكتب التحقيقات الفيدرالي ورد في تقارير منفصلة. ويوثّق الفيلم محاولات الوصول إلى مؤسس الشركة، ولا يقدّم الاتهامات على أنها ثابتة. ويختم بتوجيهات فيدرالية جديدة لمساعدة الولايات على تشديد المدفوعات، وبالمعادلة الصعبة: التدقيق الأشد قد يحدّ من الفوترة المشبوهة، لكن الخفض قد يترك العائلات أمام عدد أقل من مقدّمي الخدمة."
+   },
+   "why": {
+    "en": "It shows how fast-growing US public health spending tests Washington's ability to stop inflated claims without cutting access to care.",
+    "ar": "يُظهر كيف يختبر الإنفاق الصحي العام المتنامي بسرعة في الولايات المتحدة قدرة واشنطن على وقف المطالبات المضخّمة من دون تقليص الوصول إلى الرعاية."
+   },
+   "moments": [
+    {
+     "at": "00:33",
+     "en": "Weaver compares national Medicaid autism-therapy spending with the 2021 level.",
+     "ar": "ويفر يقارن إنفاق «ميديكيد» على علاج التوحد بمستواه عام 2021."
+    },
+    {
+     "at": "09:56",
+     "en": "A parent recalls seeing repeated denials in the insurer's portal.",
+     "ar": "أحد الأهل يستذكر رؤية رفض متكرر على بوابة شركة التأمين."
+    },
+    {
+     "at": "14:07",
+     "en": "Weaver introduces the allegations in Elevance Health's lawsuit.",
+     "ar": "ويفر يعرض الاتهامات الواردة في دعوى «إليفانس هيلث»."
+    },
+    {
+     "at": "24:41",
+     "en": "Weaver weighs spending controls against access to care.",
+     "ar": "ويفر يوازن بين ضبط الإنفاق والوصول إلى الرعاية."
+    }
+   ],
+   "theater": "usa"
+  },
+  {
+   "id": "20261210-doc-algeria-ibrahimi",
+   "time": "2026-12-10T15:52:35Z",
+   "topic": "history",
+   "title": {
+    "en": "Bachir El Ibrahimi: he resisted French occupation, so why did Ben Bella besiege him after Algeria's independence?",
+    "ar": "البشير الإبراهيمي.. قاوم الاحتلال الفرنسي فلماذا حاصره بن بلة بعد استقلال الجزائر؟"
+   },
+   "channel": "Al Jazeera Documentary الجزيرة الوثائقية",
+   "published": "3 Dec 2026",
+   "length": "45:47",
+   "url": "https://www.youtube.com/watch?v=PHRqAg_SXX0",
+   "summary": {
+    "en": "The film tells the story of the Algerian reformist scholar Sheikh Mohamed Bachir El Ibrahimi from 1939 to his death in 1965. Refusing to back France in the Second World War, he was arrested in 1940 and exiled to Aflou, where he was chosen to lead the Association of Algerian Muslim Ulema after Abdelhamid Ben Badis died. Freed in 1943, he expanded Arabic schools, rejected de Gaulle's 1944 citizenship decree and was jailed after the May 1945 massacres. He later sold his library to support Palestine, lobbied Arab delegations in Paris in 1952 and rallied Egyptian, Saudi and Iraqi support for the 1954 war of liberation. After independence he refused Nasser's offer of backing in the power struggle, criticised Ben Bella's socialist course in 1964 and lived under surveillance until his death, when crowds defied a broadcast ban.",
+    "ar": "يروي الفيلم سيرة العالم الإصلاحي الجزائري الشيخ محمد البشير الإبراهيمي من 1939 حتى وفاته عام 1965. رفض تأييد فرنسا في الحرب العالمية الثانية، فاعتُقل عام 1940 ونُفي إلى آفلو، حيث اختير لرئاسة جمعية العلماء المسلمين الجزائريين بعد وفاة عبد الحميد بن باديس. وبعد إطلاقه عام 1943 وسّع المدارس العربية، ورفض مرسوم ديغول للجنسية عام 1944، وسُجن بعد مجازر مايو 1945. ثم باع مكتبته دعماً لفلسطين، وتواصل مع الوفود العربية في باريس عام 1952، وحشد الدعم المصري والسعودي والعراقي لحرب التحرير عام 1954. وبعد الاستقلال رفض عرض عبد الناصر دعمه في الصراع على السلطة، وانتقد التوجه الاشتراكي لبن بلة عام 1964، وعاش تحت المراقبة حتى وفاته، حين تحدّت الحشود حظر بثّ نبأ رحيله."
+   },
+   "why": {
+    "en": "It traces the roots of state-religion tension and post-independence one-party rule in North Africa, and of early Saudi and Gulf backing for Algeria's revolution.",
+    "ar": "يتتبع جذور التوتر بين الدولة والدين وحكم الحزب الواحد بعد الاستقلال في شمال أفريقيا، وجذور الدعم السعودي والخليجي المبكر للثورة الجزائرية."
+   },
+   "moments": [
+    {
+     "at": "04:55",
+     "en": "El Ibrahimi refuses to back France in the Second World War and is arrested.",
+     "ar": "الإبراهيمي يرفض تأييد فرنسا في الحرب العالمية الثانية فيُعتقل."
+    },
+    {
+     "at": "15:16",
+     "en": "Imprisonment after the May 1945 massacres.",
+     "ar": "سجنه بعد مجازر مايو 1945."
+    },
+    {
+     "at": "31:00",
+     "en": "Enlisting King Saud and Iraq to back the 1954 revolution.",
+     "ar": "حشد دعم الملك سعود والعراق لثورة 1954."
+    },
+    {
+     "at": "37:40",
+     "en": "Refusing Nasser's backing for the power struggle and the 1964 critique of Ben Bella.",
+     "ar": "رفض دعم عبد الناصر في الصراع على السلطة وانتقاد بن بلة عام 1964."
+    }
+   ],
+   "theater": "africa"
+  },
   {
    "id": "20261204-doc-us-troops-bavaria",
    "time": "2026-12-04T18:49:40Z",
