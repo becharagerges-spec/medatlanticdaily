@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-10T19:07:20Z",
+ "updated": "2026-12-10T20:07:33Z",
  "items": [
+  {
+   "id": "20261210-1929-von-der-leyen-no-third-term",
+   "time": "2026-12-10T19:29:00Z",
+   "theater": "europe",
+   "status": "reported",
+   "en": "European Commission President Ursula von der Leyen rules out a third term, saying it is time to move on and spend more time with her family, per Politico Europe.",
+   "ar": "رئيسة المفوضية الأوروبية أورسولا فون دير لايين تستبعد ولاية ثالثة، قائلةً إنّ الوقت حان للمضيّ قدماً وتمضية وقت أطول مع عائلتها، بحسب «بوليتيكو أوروبا».",
+   "source": {
+    "name": "Politico Europe",
+    "url": "https://www.politico.eu/article/von-der-leyen-rules-out-third-term-says-its-time-to-move-on-politico-28/"
+   }
+  },
   {
    "id": "20261210-1858-nvidia-chip-control",
    "time": "2026-12-10T18:58:00Z",
@@ -59,6 +71,18 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-opens-knesset-vote-on-his-government-amid-loud-heckling-from-outgoing-coalition"
+   }
+  },
+  {
+   "id": "20261210-1450-lf-ministers-decisive-action",
+   "time": "2026-12-10T14:50:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Lebanese Forces ministers demand immediate and decisive action by the army, security agencies and judiciary against Hezbollah supporters blocking roads, after protests forced the Cabinet session's postponement.",
+   "ar": "وزراء «القوات اللبنانية» يطالبون الجيش والأجهزة الأمنية والقضاء بتحرّك فوري وحاسم ضد مناصري «حزب الله» الذين يقطعون الطرق، بعدما فرضت الاحتجاجات تأجيل جلسة مجلس الوزراء.",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/en/news/1767069"
    }
   },
   {
@@ -1763,30 +1787,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/iran-will-lose-all-oil-income-by-end-of-the-month-us-treasury-secretary"
-   }
-  },
-  {
-   "id": "20261207-2216-state-dept-shifts-hack",
-   "time": "2026-12-07T22:16:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US State Department shut down SHIFTS, the payment system its embassies use for payroll and housing, after a breach about two weeks ago, NBC reports; an official says the flaw was patched.",
-   "ar": "وزارة الخارجية الأميركية أوقفت نظام الدفع SHIFTS الذي تعتمده سفاراتها للرواتب والسكن إثر اختراق قبل نحو أسبوعين، بحسب «إن بي سي»؛ ومسؤول يقول إن الثغرة سُدّت.",
-   "source": {
-    "name": "Reuters via AOL",
-    "url": "https://www.aol.com/articles/us-state-department-payment-tool-221615000.html"
-   }
-  },
-  {
-   "id": "20261207-2115-coalition-missile-riyadh",
-   "time": "2026-12-07T21:15:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The Saudi-led coalition says its air defences intercepted and destroyed a Houthi ballistic missile fired toward Riyadh late on Monday, spokesman Turki al-Maliki announces.",
-   "ar": "التحالف بقيادة السعودية يعلن أن دفاعاته الجوية اعترضت ودمّرت صاروخاً بالستياً أطلقه الحوثيون باتجاه الرياض ليل الإثنين، بحسب المتحدث تركي المالكي.",
-   "source": {
-    "name": "Saudi Press Agency via Gulf News",
-    "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
    }
   }
  ]
