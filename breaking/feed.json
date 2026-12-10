@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:08:28Z",
+ "updated": "2026-12-10T08:07:33Z",
  "items": [
   {
    "id": "20261210-0655-ukraine-81-of-105-drones",
@@ -23,6 +23,30 @@
    "source": {
     "name": "Channel 13 via The National",
     "url": "https://www.thenationalnews.com/news/mena/2026/12/10/netanyahu-told-to-vacate-knesset-office-as-eisenkot-prepares-to-take-power/"
+   }
+  },
+  {
+   "id": "20261210-0620-trump-troops-stay-iran",
+   "time": "2026-12-10T06:20:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump says on Truth Social the US is 'winning the war against Iran' and cannot withdraw troops as Democrats demand, because Iran 'will never be allowed to have a nuclear weapon'.",
+   "ar": "ترامب يقول على «تروث سوشال» إن الولايات المتحدة «تربح الحرب ضد إيران» ولا يمكنها سحب قواتها كما يطالب الديمقراطيون، لأن إيران «لن يُسمح لها أبداً بامتلاك سلاح نووي».",
+   "source": {
+    "name": "LaPresse",
+    "url": "https://uk.lapresse.it/world-en/2026/12/10/iran-trump-we-are-winning-the-war-we-will-not-withdraw-troops/"
+   }
+  },
+  {
+   "id": "20261210-0547-israel-shells-south-lebanon",
+   "time": "2026-12-10T05:47:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Israeli artillery shells the outskirts of Nabatieh al-Fawqa, Zawtar al-Sharqiya, Mayfadoun and Baraachit, and troops blow up and burn homes in Zawtar, per Lebanon's National News Agency.",
+   "ar": "المدفعية الإسرائيلية تقصف أطراف النبطية الفوقا وزوطر الشرقية وميفدون وبرعشيت، والقوات الإسرائيلية تفجّر منازل وتحرقها في زوطر، بحسب الوكالة الوطنية للإعلام.",
+   "source": {
+    "name": "NNA via Anadolu",
+    "url": "https://www.anews.com.tr/middle-east/2026/12/10/israel-shells-4-towns-sets-homes-ablaze-in-southern-lebanon"
    }
   },
   {
@@ -71,6 +95,17 @@
    "source": {
     "name": "Reuters via Yahoo Finance",
     "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-markets-stage-relief-rally-012629538.html"
+   }
+  },
+  {
+   "id": "20261210-0107-centcom-prewar-warning",
+   "time": "2026-12-10T01:07:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "CENTCOM chief Adm. Brad Cooper warned in a 15 February assessment, days before the Iran war, that 'more rigorous planning' was needed, The New York Times reports.",
+   "ar": "قائد القيادة المركزية الأميركية الأدميرال براد كوبر حذّر في تقييم بتاريخ 15 شباط، قبل أيام من حرب إيران، من الحاجة إلى «تخطيط أكثر صرامة»، بحسب «نيويورك تايمز».",
+   "source": {
+    "name": "The New York Times"
    }
   },
   {
@@ -303,12 +338,12 @@
    "id": "20261209-1821-chernihiv-17-injured",
    "time": "2026-12-09T18:21:00Z",
    "theater": "ukraine",
-   "status": "reported",
-   "en": "The toll from Russia's strike on a shopping mall in central Chernihiv rises to 1 killed and 33 injured, 10 of them hospitalised, after rescuers recover a woman's body, per the Kyiv Independent.",
-   "ar": "حصيلة الضربة الروسية على مركز تجاري في وسط تشيرنيهيف ترتفع إلى قتيلة و33 جريحاً، 10 منهم في المستشفى، بعد انتشال جثة امرأة من تحت الأنقاض، بحسب «كييف إندبندنت».",
+   "status": "confirmed",
+   "en": "The toll from Russia's strike on a shopping mall in central Chernihiv rises to 1 killed and 35 injured, including 7 children, Chernihiv City Council says.",
+   "ar": "حصيلة الضربة الروسية على مركز تجاري وسط تشيرنيهيف ترتفع إلى قتيل و35 جريحاً بينهم 7 أطفال، بحسب مجلس مدينة تشيرنيهيف.",
    "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russia-attacks-central-chernihiv-injurs-17-including-4-year-old-child/"
+    "name": "Ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4193636-injury-toll-in-russian-attacks-on-chernihiv-rises-to-35-one-person-killed.html"
    }
   },
   {
@@ -1752,42 +1787,6 @@
    "source": {
     "name": "The Jerusalem Post",
     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917387"
-   }
-  },
-  {
-   "id": "20261207-1050-lebanon-army-commandos-airport-road",
-   "time": "2026-12-07T10:50:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Lebanon's army sends commando reinforcements to reopen Beirut's airport highway as Hezbollah supporters block roads in Beirut and the Bekaa on a seventh day; airport authorities say flights run normally, per The New Arab.",
-   "ar": "الجيش اللبناني يرسل تعزيزات من المغاوير لإعادة فتح طريق المطار في بيروت مع قطع مناصري حزب الله طرقاً في بيروت والبقاع لليوم السابع؛ وسلطات المطار تؤكد أن الرحلات تسير بشكل طبيعي («العربي الجديد»).",
-   "source": {
-    "name": "The New Arab",
-    "url": "https://www.newarab.com/news/hezbollah-ramps-pressure-government-7th-day-protests"
-   }
-  },
-  {
-   "id": "20261207-1012-izium-glide-bomb-children",
-   "time": "2026-12-07T10:12:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Ukrainian officials say a Russian glide bomb on Izium killed 2 people and injured 11, including four children, as Russian attacks killed 7 and injured 47 across Ukraine in a day.",
-   "ar": "مسؤولون أوكرانيون: قنبلة روسية موجّهة على إيزيوم قتلت شخصين وأصابت 11 بينهم أربعة أطفال، فيما قتلت الهجمات الروسية 7 أشخاص وأصابت 47 في أنحاء أوكرانيا خلال يوم.",
-   "source": {
-    "name": "The Kyiv Independent",
-    "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-47-across-ukraine-over-past-day-as-glide-bomb-injures-5-children-in-izium/"
-   }
-  },
-  {
-   "id": "20261207-0944-herzog-yashar-deny-katz",
-   "time": "2026-12-07T09:44:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "President Herzog's office says remarks attributed to him by Defence Minister Katz 'were not said at all'; Eisenkot's Yashar calls Katz's claim an 'outright lie' and says Eisenkot backs joint Israeli-US action on Iran.",
-   "ar": "مكتب الرئيس هرتسوغ يقول إن التصريحات التي نسبها إليه وزير الدفاع كاتس «لم تُقل إطلاقاً»، وحزب «ياشار» يصف ادعاء كاتس بأنه «كذبة صريحة» ويؤكد دعم آيزنكوت لعمل عسكري إسرائيلي-أميركي مشترك ضد إيران.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/yashar-herzogs-office-deny-katzs-claim-eisenkot-rushed-formation-of-government-to-block-iran-strike/"
    }
   }
  ]
