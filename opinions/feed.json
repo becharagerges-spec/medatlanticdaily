@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:20:05Z",
+ "updated": "2026-12-10T05:20:57Z",
  "writers": [
   {
    "slug": "abdel-moneim-said",
@@ -51,6 +51,17 @@
     "ar": "عميحاي عطالي"
    },
    "role": {}
+  },
+  {
+   "slug": "amit-yagur",
+   "name": {
+    "en": "Amit Yagur",
+    "ar": "عميت ياغور"
+   },
+   "role": {
+    "en": "Lieutenant colonel (res.)",
+    "ar": "مقدّم في الاحتياط"
+   }
   },
   {
    "slug": "andrew-tabler",
@@ -113,6 +124,17 @@
    }
   },
   {
+   "slug": "david-horovitz",
+   "name": {
+    "en": "David Horovitz",
+    "ar": "ديفيد هوروفيتز"
+   },
+   "role": {
+    "en": "Founding editor, The Times of Israel",
+    "ar": "المحرّر المؤسِّس لـ«تايمز أوف إسرائيل»"
+   }
+  },
+  {
    "slug": "diyar-amin",
    "name": {
     "en": "Diyar Amin",
@@ -170,6 +192,17 @@
    "role": {}
   },
   {
+   "slug": "giorgio-cafiero",
+   "name": {
+    "en": "Giorgio Cafiero",
+    "ar": "جورجيو كافييرو"
+   },
+   "role": {
+    "en": "CEO and founder, Gulf State Analytics; adjunct assistant professor, Georgetown University",
+    "ar": "الرئيس التنفيذي ومؤسس «غلف ستايت أناليتيكس»، وأستاذ مساعد غير متفرّغ في جامعة جورجتاون"
+   }
+  },
+  {
    "slug": "haaretz-editorial",
    "name": {
     "en": "Haaretz Editorial",
@@ -189,6 +222,28 @@
    "role": {
     "en": "Senior Iran analyst, International Crisis Group",
     "ar": "كبير محلّلي الشأن الإيراني في مجموعة الأزمات الدولية"
+   }
+  },
+  {
+   "slug": "hillel-frisch",
+   "name": {
+    "en": "Hillel Frisch",
+    "ar": "هيليل فريش"
+   },
+   "role": {
+    "en": "Senior researcher, JISS; professor emeritus, Bar-Ilan University",
+    "ar": "باحث أول في معهد القدس للاستراتيجيا والأمن، وأستاذ فخري في جامعة بار إيلان"
+   }
+  },
+  {
+   "slug": "ibrahim-haidar",
+   "name": {
+    "en": "Ibrahim Haidar",
+    "ar": "ابراهيم حيدر"
+   },
+   "role": {
+    "en": "Writer, An-Nahar",
+    "ar": "كاتب في «النهار»"
    }
   },
   {
@@ -233,6 +288,28 @@
    }
   },
   {
+   "slug": "khaled-saif",
+   "name": {
+    "en": "Khaled Saif",
+    "ar": "خالد سيف"
+   },
+   "role": {
+    "en": "Columnist, Okaz",
+    "ar": "كاتب في «عكاظ»"
+   }
+  },
+  {
+   "slug": "khaled-salih",
+   "name": {
+    "en": "Khaled Salih",
+    "ar": "خالد صالح"
+   },
+   "role": {
+    "en": "Kurdish political analyst and academic; former spokesperson of the Kurdistan Regional Government",
+    "ar": "محلّل سياسي وأكاديمي كردي، والناطق السابق باسم حكومة إقليم كردستان"
+   }
+  },
+  {
    "slug": "ksenia-svetlova",
    "name": {
     "en": "Ksenia Svetlova",
@@ -265,7 +342,10 @@
     "en": "Mohammed Faisal Al-Dosari",
     "ar": "محمد فيصل الدوسري"
    },
-   "role": {}
+   "role": {
+    "en": "Emirati writer",
+    "ar": "كاتب إماراتي"
+   }
   },
   {
    "slug": "nabil-boumonsef",
@@ -363,6 +443,17 @@
    "role": {}
   },
   {
+   "slug": "shuki-friedman",
+   "name": {
+    "en": "Shuki Friedman",
+    "ar": "شوكي فريدمان"
+   },
+   "role": {
+    "en": "Director-general, Jewish People Policy Institute; law lecturer, Peres Academic Center",
+    "ar": "المدير العام لمعهد سياسات الشعب اليهودي، ومحاضر في القانون في مركز بيريس الأكاديمي"
+   }
+  },
+  {
    "slug": "tamer-badawi",
    "name": {
     "en": "Tamer Badawi",
@@ -372,6 +463,14 @@
     "en": "Geopolitical risk analyst specialising in Iraq; Associate Fellow, RUSI",
     "ar": "محلل مخاطر جيوسياسية متخصص في العراق، وزميل مشارك في المعهد الملكي للخدمات المتحدة (روسي)"
    }
+  },
+  {
+   "slug": "timur-zaripov",
+   "name": {
+    "en": "Timur Zaripov",
+    "ar": "تيمور زاريبوف"
+   },
+   "role": {}
   },
   {
    "slug": "trita-parsi-rawan-abhari",
@@ -386,6 +485,137 @@
   }
  ],
  "items": [
+  {
+   "id": "20261210-shuki-friedman-government-task-day-one-re-legitimising-israel",
+   "slug": "shuki-friedman-government-task-day-one-re-legitimising-israel",
+   "date": "2026-12-10",
+   "writer": "shuki-friedman",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "The government's task from day one: re-legitimising Israel",
+    "ar": "مهمة الحكومة منذ يومها الأول: استعادة الشرعية لإسرائيل"
+   },
+   "outlet": {
+    "en": "Israel Hayom",
+    "ar": "يسرائيل هيوم"
+   },
+   "url": "https://www.israelhayom.co.il/opinions/article/22033804",
+   "summary": {
+    "en": "Shuki Friedman argues that Israel's standing in world opinion is at an unprecedented low, that the outgoing government, with its extreme flanks and harmful policies, contributed significantly to that, and that it endangers Israel's existence. He cites a Pew survey in 36 countries with a median of 67 percent holding negative views of Israel, and a February Gallup poll in which, for the first time in 25 years, Americans' sympathy with the Palestinians (41 percent) overtook sympathy with the Israelis (36 percent).\n\nLow support, he writes, produces hostile policies, because politicians follow their voters. He attributes the slide partly to a campaign led by states, most prominently Qatar, partly to other countries' domestic politics, and in no small part to Israeli conduct seen as unacceptable: nationalist crime in Judea and Samaria and de facto annexation, which brought 98 sanctions now in force and plans by Washington Democrats to limit aid.\n\nHe calls this a sharper challenge than Iran's military threat, and says the incoming government must act from day one: first curb settler crime and annexation, then open a diplomatic horizon.",
+    "ar": "يرى شوكي فريدمان أنّ مكانة إسرائيل في الرأي العام العالمي بلغت حضيضاً غير مسبوق، وأنّ الحكومة المنتهية ولايتها، بأجنحتها المتطرّفة وسياساتها الضارّة، أسهمت في ذلك إسهاماً كبيراً، وأنّ هذا يهدّد وجود إسرائيل. ويستشهد باستطلاع لمركز «بيو» في 36 دولة بلغ فيه وسيط النظرة السلبية إلى إسرائيل 67 في المئة، وباستطلاع «غالوب» في شباط تقدّم فيه تعاطف الأميركيين مع الفلسطينيين (41 في المئة) على تعاطفهم مع الإسرائيليين (36 في المئة) للمرة الأولى منذ 25 عاماً.\n\nويكتب أنّ ضعف التأييد يُنتج سياسات معادية، لأنّ السياسيين يتبعون ناخبيهم. ويعزو التراجع جزئياً إلى حملة تقودها دول أبرزها قطر، وجزئياً إلى السياسات الداخلية لدول أخرى، وفي جانب غير قليل إلى سلوك إسرائيلي يُعدّ غير مقبول: الجريمة القومية في يهودا والسامرة والضمّ الفعلي، ما جلب 98 عقوبة سارية وخططاً لدى الديمقراطيين في واشنطن لتقييد المساعدات.\n\nويعدّ هذا التحدّي أشدّ من التهديد العسكري الإيراني، ويقول إنّ على الحكومة المقبلة أن تتحرّك منذ يومها الأول: أولاً بكبح جرائم المستوطنين والضمّ، ثم بفتح أفق سياسي."
+   },
+   "orig_title": "המשימה של הממשלה מיומה הראשון: לגיטימציה מחודשת לישראל",
+   "quote": {
+    "text": "בלי לגיטימציה אין נשק ואין כלכלה.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261210-mohammed-faisal-al-dosari-divergent-approaches-steadfast-humanitarian-path",
+   "slug": "mohammed-faisal-al-dosari-divergent-approaches-steadfast-humanitarian-path",
+   "date": "2026-12-10",
+   "writer": "mohammed-faisal-al-dosari",
+   "type": "opinion",
+   "theater": "uae",
+   "lang": "ar",
+   "title": {
+    "en": "Divergent approaches and a steadfast humanitarian path",
+    "ar": "تباين المقاربات وثبات النهج الإنساني"
+   },
+   "outlet": {
+    "en": "Al-Ittihad",
+    "ar": "الاتحاد"
+   },
+   "url": "https://www.aletihad.ae/opinion/4711378/%D8%AA%D8%A8%D8%A7%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B1%D8%A8%D8%A7%D8%AA-%D9%88%D8%AB%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%87%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A",
+   "summary": {
+    "en": "Mohammed Faisal Al-Dosari writes that the UAE's withdrawal from the Quartet on Sudan reflects a review of the value of staying in, after consultations failed to reach full agreement on an immediate, unconditional ceasefire and a transition to an independent civilian-led government.\n\nHe recalls the Quartet's roadmap of September 12, 2025: a three-month humanitarian truce, a permanent ceasefire and a nine-month transition, with a rejection of domination by extremist groups linked to the Muslim Brotherhood. He argues that the Port Sudan authority's insistence that the Rapid Support Forces withdraw and disarm before any truce complicated the settlement. Ending the war, he writes, is the responsibility of both sides, and mediation must press both. Sudan's crisis runs deeper than the army-RSF conflict, back to the October 2021 coup, the many armed groups and tribal and regional divides.\n\nFrom the standpoint of UAE national interest, he says, Abu Dhabi weighed the returns of negotiation against its political and media costs amid misleading campaigns, and chose to leave the talks while continuing humanitarian aid, which he puts at more than 4.24 billion dollars between 2015 and 2025, and to support peace from outside the Quartet.",
+    "ar": "يكتب محمد فيصل الدوسري أنّ انسحاب الإمارات من المجموعة الرباعية المعنية بالسودان يعكس مراجعة لجدوى الاستمرار، بعد مشاورات لم تُفضِ إلى توافق كامل على وقف فوري وغير مشروط لإطلاق النار والانتقال إلى حكومة مستقلة بقيادة مدنية.\n\nويستعيد خارطة الطريق التي أعلنتها الرباعية في 12 أيلول 2025: هدنة إنسانية لثلاثة أشهر، ثم وقف دائم لإطلاق النار، فعملية انتقالية في تسعة أشهر، مع رفض هيمنة الجماعات المتطرفة المرتبطة بـ«الإخوان المسلمين». ويرى أنّ اشتراط سلطة بورتسودان انسحاب «قوات الدعم السريع» ونزع سلاحها قبل أي هدنة عقّد التسوية. ويكتب أنّ إنهاء الحرب مسؤولية الطرفين، وأنّ الوساطة تقتضي الضغط عليهما معاً، وأنّ أزمة السودان أعمق من صراع الجيش والدعم السريع، وتعود إلى انقلاب تشرين الأول 2021 وكثرة التشكيلات المسلحة والانقسامات القبلية والجهوية.\n\nويقول إنّ أبوظبي، من منظور المصلحة الوطنية، وازنت بين مردود التفاوض وكلفته السياسية والإعلامية في ظل حملات مضلّلة، فاختارت الخروج من المباحثات مع مواصلة المساعدات الإنسانية، التي تجاوزت 4.24 مليار دولار بين 2015 و2025، ودعم السلام من خارج الرباعية."
+   },
+   "quote": {
+    "text": "قد اختارت الإمارات إنهاء مشاركتها في المباحثات المتعلقة بمستقبل السودان، مع مواصلة دعم المبادرات الإقليمية والدولية الرامية إلى إنهاء الحرب.",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261210-khaled-saif-lebanon-sovereignty-no-one-above-law",
+   "slug": "khaled-saif-lebanon-sovereignty-no-one-above-law",
+   "date": "2026-12-10",
+   "writer": "khaled-saif",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "Lebanon's sovereignty: no one is above the law",
+    "ar": "سيادة لبنان.. لا أحد فوق القانون"
+   },
+   "outlet": {
+    "en": "Okaz",
+    "ar": "عكاظ"
+   },
+   "url": "https://www.okaz.com.sa/articles/authors/2279846",
+   "summary": {
+    "en": "Writing in the Saudi daily Okaz, Khaled Saif argues that the Lebanese state's authority and its monopoly on arms face a direct test after President Joseph Aoun signed, on December 8, the decree referring the Dahr al-Baidar explosives truck case to the Judicial Council, amid continuing protests and road closures by Hezbollah supporters.\n\nThe question, he writes, goes beyond one truck of explosives: who holds security and military decision-making in Lebanon, and are all parties subject to the law? He notes that Aoun has held to the referral and to the state's monopoly on arms and on decisions of war and peace under the Taif Agreement, while Hezbollah says the explosives were meant for Israel and wants the case kept before the military judiciary.\n\nJudging the case, Saif argues, belongs to the judiciary, not the street. Peaceful protest is a right, but blocking roads and attacking the security forces contradict the rule of law. Protecting Lebanon from Israeli attacks and resolving the question of arms outside the state both require a strong state, a capable army and an independent judiciary; the state's authority, he concludes, excludes no one but places no one above the law.",
+    "ar": "يرى خالد سيف في صحيفة «عكاظ» السعودية أنّ هيبة الدولة اللبنانية وحصرية السلاح بيد مؤسساتها تواجهان اختباراً مباشراً، بعدما وقّع الرئيس جوزيف عون في الثامن من كانون الأول مرسوم إحالة قضية شاحنة متفجرات ضهر البيدر إلى المجلس العدلي، وسط استمرار احتجاجات مناصري «حزب الله» وقطعهم الطرق.\n\nويكتب أنّ القضية تتجاوز شاحنة متفجرات لتطرح سؤالاً مصيرياً: من يملك القرار الأمني والعسكري في لبنان، وهل تخضع كل القوى للقانون؟ ويشير إلى أنّ عون تمسّك بالإحالة وبحصرية السلاح وبامتلاك الدولة قرار السلم والحرب وفق اتفاق الطائف، فيما يقول الحزب إنّ المتفجرات كانت مخصّصة لمواجهة إسرائيل ويطالب بإبقاء القضية أمام القضاء العسكري.\n\nويرى سيف أنّ الفصل في القضية من اختصاص القضاء لا الشارع. فالاحتجاج السلمي حق، لكنّ قطع الطرق والاعتداء على القوى الأمنية يتعارضان مع دولة القانون. وحماية لبنان من الاعتداءات الإسرائيلية ومعالجة السلاح خارج الدولة تتطلّبان دولة قوية وجيشاً قادراً وقضاءً مستقلاً؛ ويخلص إلى أنّ هيبة الدولة لا تعني إقصاء أحد، بل ألّا يكون أحد فوق الدولة والقانون."
+   },
+   "quote": {
+    "text": "فهيبة الدولة لا تعني إقصاء أحد، وإنما تعني ألّا يكون أحد فوق الدولة والقانون.",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261210-ibrahim-haidar-hezbollah-existential-war-suicide-shiites-ruin-lebanon",
+   "slug": "ibrahim-haidar-hezbollah-existential-war-suicide-shiites-ruin-lebanon",
+   "date": "2026-12-10",
+   "writer": "ibrahim-haidar",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "Hezbollah's existential war: suicide for the Shiites and ruin for Lebanon?",
+    "ar": "حرب «حزب الله» الوجودية... انتحار للشيعة وخراب للبنان؟"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/annahar-writers/373913/%D8%AD%D8%B1%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D9%88%D8%AC%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%86%D8%AA%D8%AD%D8%A7%D8%B1-%D9%84%D9%84%D8%B4%D9%8A%D8%B9%D8%A9-%D9%88%D8%AE%D8%B1%D8%A7%D8%A8-%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+   "summary": {
+    "en": "Ibrahim Haidar argues that Hezbollah's street campaign, pressing the state to reverse the referral of the explosives case to the Judicial Council and to cancel the March 2 decisions and the plan to bring arms under state control, has brought Lebanon to the edge of internal collision. He says it acts on an Iranian decision to ignite arenas in Tehran's confrontation with the United States.\n\nHezbollah, he writes, has aborted every dialogue initiative on its weapons while claiming that the Shiites are targeted, even though its support wars drew Israeli occupation and displaced the Shiite community. It monopolised Shiite politics alongside Amal and became a regional faction with an army inside the state, refusing to see the regional changes, especially in Syria. Reviving the slogan 'army, people, resistance' is, in his view, an attempt to turn back the clock.\n\nBetween the state and lawlessness, he argues, one can only side with the state. The party's domestic 'pre-emptive' war loses its justification as its wars in Syria, Yemen, Iraq and Gaza did, and, tracing its path from Syrian tutelage to command by the Revolutionary Guards, he warns that escalation without reason threatens Lebanon with collapse, chaos and even partition.",
+    "ar": "يرى ابراهيم حيدر أنّ تحرّك «حزب الله» في الشارع، للضغط على الدولة كي تتراجع عن إحالة ملف المتفجرات إلى المجلس العدلي وتلغي مقررات 2 آذار وخطة حصر السلاح، أوصل لبنان إلى حافة الصدام الداخلي. ويقول إنّ الحزب يتحرّك بقرار إيراني يُشعل الساحات لنصرة طهران في صراعها مع الأميركيين.\n\nويكتب أنّ الحزب أجهض كل مبادرات الحوار حول سلاحه فيما يدّعي أنّ الشيعة مستهدفون، مع أنّ حروب الإسناد استدرجت الاحتلال الإسرائيلي وهجّرت البيئة الشيعية. فقد احتكر الشيعية السياسية مع «حركة أمل» وتحوّل إلى فصيل إقليمي بجيش منظّم داخل الدولة، رافضاً الاعتراف بتغيّرات المنطقة، ولا سيما في سوريا. وإعادة رفع شعار «جيش، شعب، مقاومة» في رأيه محاولة لإعادة عقارب الساعة إلى الوراء.\n\nويرى أنّه عند المقارنة بين الدولة والتفلّت لا يمكن إلا الانحياز إلى الدولة. فحرب الحزب «الاستباقية» في الداخل تفقد تبريراتها كما فقدتها تدخّلاته في سوريا واليمن والعراق وغزة. ويتتبّع مساره من الوصاية السورية إلى قيادة الحرس الثوري، محذّراً من أنّ التصعيد بلا عقلانية يهدّد لبنان بالانهيار والفوضى وحتى التقسيم."
+   },
+   "quote": {
+    "text": "يفجر 'حزب الله' الداخل بقرار إيراني، ويقدم بنيته على مذبح توظيفاته بعناوين داخلية يسعى من خلالها إلى الحفاظ على نفوذه ومكاسبه ما بعد العام 2000",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261209-timur-zaripov-seven-circles-blockade-iran-economy",
+   "slug": "timur-zaripov-seven-circles-blockade-iran-economy",
+   "date": "2026-12-09",
+   "writer": "timur-zaripov",
+   "type": "analysis",
+   "theater": "iran",
+   "lang": "en",
+   "title": {
+    "en": "Seven circles of blockade: Iran’s economy will not survive another year of siege",
+    "ar": "دوائر الحصار السبع: اقتصاد إيران لن يصمد عاماً آخر من الحصار"
+   },
+   "outlet": {
+    "en": "The Insider",
+    "ar": "ذي إنسايدر"
+   },
+   "url": "https://theins.press/en/economics/300425",
+   "summary": {
+    "en": "Timur Zaripov opens with annual inflation of 88.7 percent, food inflation above 112 percent and a record-low rial. After the war and the US naval blockade, he writes, non-oil exports fell 28 percent and imports 26 percent in the first five months of the year; the intermittent blockade did more damage than earlier sanctions because shipping needs long planning, insurance and bank approval, and rail links from China cannot replace sea freight.\n\nHe argues the treasury may lose all oil income by mid-December, when Chinese payments for earlier cargoes run out, with about 43 million barrels stuck in the blockade zone. A 'zero oil revenue' budget relies on taxes, domestic debt and the National Development Fund, while civil servants' pay rises 35 percent against 89 percent inflation. He cites IMF and World Bank forecasts of a contraction of about 7.6 to 7.7 percent this year, and 2027 projections that depend on when Hormuz reopens.\n\nRecovery, he argues, will be asymmetric: investment does not return when pressure eases, and skilled emigration is accelerating. Reopening the strait alone will not save the economy; it needs exchange-rate, subsidy and banking reform, which groups tied to the Revolutionary Guards, profiting from the siege, resist.",
+    "ar": "يفتتح تيمور زاريبوف بتضخّم سنوي بلغ 88.7 في المئة، وتضخّم غذائي تجاوز 112 في المئة، وريال في أدنى مستوياته. ويكتب أنّه بعد الحرب والحصار البحري الأميركي تراجعت الصادرات غير النفطية 28 في المئة والواردات 26 في المئة في الأشهر الخمسة الأولى من العام؛ وأنّ الحصار المتقطّع ألحق ضرراً أكبر من العقوبات السابقة لأنّ الشحن يحتاج إلى تخطيط طويل وتأمين وموافقات مصرفية، ولا تعوّض السكك الحديدية من الصين الشحن البحري.\n\nويرى أنّ الخزينة قد تخسر كل إيراداتها النفطية بحلول منتصف كانون الأول، حين تنفد المدفوعات الصينية عن شحنات سابقة، فيما يبقى نحو 43 مليون برميل عالقة في منطقة الحصار. وتقوم موازنة «صفر إيرادات نفطية» على الضرائب والدين الداخلي وصندوق التنمية الوطني، بينما تُرفع رواتب الموظفين 35 في المئة مقابل تضخّم 89 في المئة. ويستشهد بتوقّعات صندوق النقد والبنك الدوليين بانكماش يقارب 7.6 إلى 7.7 في المئة هذا العام، وبتقديرات لعام 2027 مرهونة بموعد إعادة فتح هرمز.\n\nويرى أنّ التعافي سيكون غير متكافئ: فالاستثمار لا يعود عند تخفيف الضغط، وهجرة الكفاءات تتسارع. وإعادة فتح المضيق وحدها لن تنقذ الاقتصاد، بل يحتاج إلى توحيد سعر الصرف وإصلاح الدعم والمصارف، وهو ما تقاومه جماعات مرتبطة بالحرس الثوري تستفيد من الحصار."
+   },
+   "quote": {
+    "text": "Iran has oil but cannot get it out, meaning that no one will pay for it.",
+    "lang": "en"
+   }
+  },
   {
    "id": "20261209-raz-zimmt-tehran-they-are-trying-learn-how-read-eisenkot",
    "slug": "raz-zimmt-tehran-they-are-trying-learn-how-read-eisenkot",
@@ -414,6 +644,58 @@
    }
   },
   {
+   "id": "20261209-khaled-salih-federation-kurds-helped-build-iraq-may-now-strangle",
+   "slug": "khaled-salih-federation-kurds-helped-build-iraq-may-now-strangle",
+   "date": "2026-12-09",
+   "writer": "khaled-salih",
+   "type": "opinion",
+   "theater": "iraq",
+   "lang": "en",
+   "title": {
+    "en": "The federation Kurds helped build in Iraq may now strangle Kurdistan",
+    "ar": "الفدرالية التي ساعد الكرد في بنائها في العراق قد تخنق كردستان الآن"
+   },
+   "outlet": {
+    "en": "Rudaw",
+    "ar": "روداو"
+   },
+   "url": "https://www.rudaw.net/english/categories/opinion/1080531",
+   "summary": {
+    "en": "Khaled Salih asks what Kurdish leaders helped build after 2003, when they helped constitute a federal Iraq and the 2005 Constitution recognised the Kurdistan Region, and whether they kept the means to correct it. He likens federal arrangements to a nylon zip tie: authority tightens easily but does not loosen without deliberate release. Court rulings, budget instructions and approval requirements, each defensible alone, can together shift practical power from the Region to Baghdad.\n\nHe takes the Ibrahim Khalil crossing as his test of who may release a shipment, citing Prime Minister Ali al-Zaidi's November 24 measures on crossings and oil after a smuggling probe and a joint inspection committee formed on December 7. Fighting smuggling is legitimate, he writes, but it does not settle which institution holds which power.\n\nHe warns that Kurdish parties make the problem worse by keeping regional institutions dependent on rival party channels, which makes intervention easier to justify. A constitution, he argues, must not be a one-way ratchet: shared powers need workable rules, and every institution, including the Federal Supreme Court, must remain open to lawful challenge. The zip tie, he stresses, is a warning, not a verdict.",
+    "ar": "يتساءل خالد صالح عمّا ساعد القادة الكرد على بنائه بعد 2003، حين أسهموا في تأسيس عراق فدرالي واعترف دستور 2005 بإقليم كردستان، وعمّا إذا احتفظوا بأدوات تصحيحه. ويشبّه الترتيبات الفدرالية بالرباط البلاستيكي: تشتدّ السلطة بسهولة ولا ترتخي من دون فكّ متعمَّد. فأحكام المحاكم وتعليمات الموازنة وشروط الموافقة، وكلّ منها قابل للدفاع عنه منفرداً، قد تنقل مجتمعةً السلطة الفعلية من الإقليم إلى بغداد.\n\nويتّخذ معبر إبراهيم الخليل اختباراً لمن يحقّ له الإفراج عن شحنة، مستشهداً بإجراءات رئيس الوزراء علي الزيدي في 24 تشرين الثاني بشأن المعابر والنفط بعد تحقيق في التهريب، وبلجنة تفتيش مشتركة شُكّلت في 7 كانون الأول. ويكتب أنّ مكافحة التهريب مشروعة، لكنها لا تحسم أيّ مؤسسة تملك أيّ صلاحية.\n\nويحذّر من أنّ الأحزاب الكردية تفاقم المشكلة بإبقاء مؤسسات الإقليم رهينة قنوات حزبية متنافسة، ما يسهّل تبرير التدخّل. ويرى أنّ الدستور يجب ألّا يعمل في اتجاه واحد: فالصلاحيات المشتركة تحتاج إلى قواعد قابلة للتطبيق، وكل مؤسسة، بما فيها المحكمة الاتحادية العليا، يجب أن تبقى خاضعة للطعن المشروع. ويشدّد على أنّ الرباط تحذير لا حكم نهائي."
+   },
+   "quote": {
+    "text": "The text remains unchanged; practical authority may not.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261209-hillel-frisch-hamas-no-longer-effective-fighting-force-gaza",
+   "slug": "hillel-frisch-hamas-no-longer-effective-fighting-force-gaza",
+   "date": "2026-12-09",
+   "writer": "hillel-frisch",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "en",
+   "title": {
+    "en": "Hamas is no longer an effective fighting force in Gaza",
+    "ar": "حماس لم تعد قوة قتالية فعّالة في غزة"
+   },
+   "outlet": {
+    "en": "The Jerusalem Post",
+    "ar": "جيروزاليم بوست"
+   },
+   "url": "https://www.jpost.com/opinion/article-917375",
+   "summary": {
+    "en": "Hillel Frisch contrasts July 2018, when Hamas and other factions answered an Israeli strike on 30 Hamas sites with some 200 rockets and mortars within a day, with November 2026, when the IDF killed 48 identified militants in Gaza without any military response. Nor was there retaliation for the killing in early December of Nafiz Sbeih, the fifth Hamas commander-in-chief killed since Mohammed Deif.\n\nHe lists other senior losses and reads Hamas's public execution in Khan Yunis of a member accused of collaborating with Israel as an admission that it is riddled with collaborators. He finds further weakness in Hamas's changed tone toward Israel-backed local militias and in its reliance on appeals to the international community and threats that do not materialise.\n\nFrisch concludes that Hamas is no longer an effective fighting force but is hardly a relic: it still runs municipal affairs and the media, dictates to aid organisations and takes a cut of aid imports. An international force could shelter it, and that, he argues, is an outcome Israel must do everything to avoid.",
+    "ar": "يقارن هيليل فريش بين تموز 2018، حين ردّت «حماس» وفصائل أخرى على ضربة إسرائيلية لثلاثين موقعاً للحركة بنحو مئتي صاروخ وقذيفة هاون خلال يوم واحد، وتشرين الثاني 2026، حين قتل الجيش الإسرائيلي 48 مسلّحاً معروفي الهوية في غزة من دون أيّ ردّ عسكري. ولم يأتِ ردّ أيضاً على اغتيال نافذ صبيح مطلع كانون الأول، وهو خامس قائد عام لـ«حماس» يُقتل منذ محمد الضيف.\n\nويعدّد خسائر قيادية أخرى، ويرى في إعدام «حماس» علناً في خان يونس أحد عناصرها بتهمة التعاون مع إسرائيل اعترافاً بأنها مخترقة بالمتعاونين. ويجد دليلاً إضافياً على ضعفها في تغيّر نبرتها تجاه الميليشيات المحلية المدعومة إسرائيلياً، وفي اعتمادها على مناشدة المجتمع الدولي وعلى تهديدات لا تتحقّق.\n\nويخلص فريش إلى أنّ «حماس» لم تعد قوة قتالية فعّالة لكنها ليست من الماضي: فهي لا تزال تدير الشؤون البلدية والإعلام، وتفرض إرادتها على منظمات الإغاثة وتقتطع من واردات المساعدات. وقد توفّر لها قوة دولية غطاءً، وهذه في رأيه نتيجة على إسرائيل أن تبذل كل ما في وسعها لتفاديها."
+   },
+   "quote": {
+    "text": "Deployment of an international force – which almost always becomes a trap to the state that hosts it – is an outcome Israel must do everything to avoid.",
+    "lang": "en"
+   }
+  },
+  {
    "id": "20261209-haaretz-editorial-deal-with-sanctions-threat",
    "slug": "haaretz-editorial-deal-with-sanctions-threat",
    "date": "2026-12-09",
@@ -437,6 +719,85 @@
    "orig_title": "לטפל באיום הסנקציות",
    "quote": {
     "text": "זו משימה דחופה וחשובה, שלא מותירה לממשלה החדשה מאה ימי חסד.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261209-giorgio-cafiero-who-stooge-pro-israel-hawks-scapegoat-doha-forum",
+   "slug": "giorgio-cafiero-who-stooge-pro-israel-hawks-scapegoat-doha-forum",
+   "date": "2026-12-09",
+   "writer": "giorgio-cafiero",
+   "type": "opinion",
+   "theater": "usa",
+   "lang": "en",
+   "title": {
+    "en": "Who's the stooge? Pro-Israel hawks scapegoat Doha Forum speakers",
+    "ar": "من هو العميل؟ صقور مؤيّدون لإسرائيل يجعلون متحدّثي منتدى الدوحة كبش فداء"
+   },
+   "outlet": {
+    "en": "Responsible Statecraft",
+    "ar": "ريسبونسيبل ستيتكرافت"
+   },
+   "url": "https://responsiblestatecraft.org/qatar-israel-doha-forum/",
+   "summary": {
+    "en": "Giorgio Cafiero argues that the hostile and seemingly coordinated online attacks on American speakers at the recent Doha Forum, including posts by Mark Dubowitz and Laura Loomer, show how polarising Qatar has become in US political discourse. Qatar's foreign policy and its treatment of migrant workers have long drawn scrutiny, he writes, but the story is less about Qatar than about the rapid shift in American opinion on Israel.\n\nHe cites a 2026 Chicago Council poll in which 56 percent of Americans wanted military aid to Israel cut or reduced, against 38 percent in 2012. Fearing that US support could one day be cut, he argues, pro-Israel voices have made Qatar a scapegoat, claiming that Qatari funding of American education has turned young Americans against Israel, a claim he attributes to Ambassador Mike Huckabee and rejects; he also dismisses ISGAP's Muslim Brotherhood allegations as lacking evidence.\n\nThe aim, he writes, is to shame anyone out of engaging with Doha. Blaming Qatar will not reverse the shift, he concludes, because Americans are increasingly aware of how their money is spent in Gaza.",
+    "ar": "يرى جورجيو كافييرو أنّ الهجمات العدائية المنسّقة على ما يبدو، عبر وسائل التواصل، على متحدّثين أميركيين في منتدى الدوحة الأخير، ومنها منشورات لمارك دوبوفيتز ولورا لومر، تكشف إلى أيّ حدّ باتت قطر قضية مستقطِبة في الخطاب السياسي الأميركي. ويكتب أنّ السياسة الخارجية القطرية ومعاملة العمّال المهاجرين لطالما خضعتا للتدقيق، لكنّ القصة تتعلّق بالتحوّل السريع في الرأي العام الأميركي تجاه إسرائيل أكثر مما تتعلّق بقطر.\n\nويستشهد باستطلاع لمجلس شيكاغو للشؤون العالمية عام 2026 أراد فيه 56 في المئة من الأميركيين خفض المساعدات العسكرية لإسرائيل أو تقليصها، مقابل 38 في المئة عام 2012. ويرى أنّ الأصوات المؤيدة لإسرائيل، خوفاً من أن يُقطع الدعم الأميركي يوماً، جعلت قطر كبش فداء، زاعمةً أنّ التمويل القطري للتعليم الأميركي قلب الشباب الأميركي على إسرائيل، وهو ادّعاء ينسبه إلى السفير مايك هاكابي ويرفضه، كما يرفض اتهامات معهد ISGAP بشأن «الإخوان المسلمين» لافتقارها إلى الأدلة.\n\nويكتب أنّ الهدف هو التشهير بكل من يتعامل مع الدوحة لردعه. ويخلص إلى أنّ لوم قطر لن يعكس هذا التحوّل، لأنّ الأميركيين يزدادون وعياً بكيفية إنفاق أموالهم في غزة."
+   },
+   "quote": {
+    "text": "Most Americans are unaware of the Doha Forum, but they are increasingly aware of how their money is spent in Gaza.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261209-david-horovitz-prime-minister-gadi-eisenkot-almost",
+   "slug": "david-horovitz-prime-minister-gadi-eisenkot-almost",
+   "date": "2026-12-09",
+   "writer": "david-horovitz",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "en",
+   "title": {
+    "en": "Prime Minister Gadi Eisenkot? Almost, though not quite there yet",
+    "ar": "رئيس الوزراء غادي آيزنكوت؟ تقريباً، لكن ليس بعد"
+   },
+   "outlet": {
+    "en": "The Times of Israel",
+    "ar": "تايمز أوف إسرائيل"
+   },
+   "url": "https://www.timesofisrael.com/prime-minister-gadi-eisenkot-almost-though-not-quite-there-yet/",
+   "summary": {
+    "en": "David Horovitz writes that these are fateful hours: having closed a deal with United Torah Judaism, Gadi Eisenkot is seeking the Knesset's confidence to replace Benjamin Netanyahu. It is not the route Eisenkot wanted. The change bloc hoped voters would punish Netanyahu decisively over October 7, the refusal of a state inquiry, internal division, settler violence and the failure to draft the Haredim; instead Netanyahu campaigned on fear of the unknown, and Eisenkot fell short of a majority.\n\nWith 67 members recommending him but no 67-seat coalition, and unwilling to rely on the Arab parties, Eisenkot compromised on his pledge of equal service to bring in UTJ, because he sees ousting Netanyahu as an existential imperative. Horovitz argues the depth of that compromise will show only in the draft law: if it does not credibly raise Haredi enlistment beyond the roughly 4,000 drafted in the 2025-26 cohort, the High Court will strike it down.\n\nHe sets out the new government's agenda, from a state commission on October 7 to a review of strategy on Gaza, Lebanon, Syria and Iran, and concludes that until the Knesset votes, nothing is done and Netanyahu remains prime minister.",
+    "ar": "يرى ديفيد هوروفيتز أنّ هذه ساعات مصيرية: فبعدما أبرم غادي آيزنكوت اتفاقاً مع حزب «يهدوت هتوراه»، يسعى إلى نيل ثقة الكنيست لإزاحة بنيامين نتنياهو. لكنّ هذا ليس الطريق الذي أراده آيزنكوت؛ فمعسكر التغيير راهن على أن يعاقب الناخبون نتنياهو عقاباً حاسماً على السابع من أكتوبر ورفض لجنة تحقيق رسمية والانقسام الداخلي وعنف المستوطنين والإخفاق في تجنيد الحريديم، غير أنّ نتنياهو خاض حملته على الخوف من المجهول، فلم يبلغ آيزنكوت الأغلبية.\n\nومع توصية 67 نائباً به من دون ائتلاف من 67 مقعداً، ورفضه الاستناد إلى الأحزاب العربية، تنازل آيزنكوت عن تعهّده بالمساواة في الخدمة ليضمّ «يهدوت هتوراه»، لأنه يعدّ إزاحة نتنياهو ضرورة وجودية. ويقول هوروفيتز إنّ عمق هذا التنازل لن يتّضح إلا في قانون التجنيد: فإن لم يرفع تجنيد الحريديم رفعاً مقنعاً فوق نحو أربعة آلاف جُنّدوا في دفعة 2025-2026، فستُسقطه المحكمة العليا.\n\nويعدّد جدول أعمال الحكومة الجديدة، من لجنة تحقيق رسمية في السابع من أكتوبر إلى مراجعة الاستراتيجية في غزة ولبنان وسوريا وإيران، ويخلص إلى أنّه ما لم يصوّت الكنيست على الثقة، فلا شيء محسوماً، ويبقى نتنياهو رئيساً للحكومة."
+   },
+   "quote": {
+    "text": "Until and unless the Knesset has voted its confidence in Eisenkot, nothing is done, and Netanyahu remains prime minister.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261209-amit-yagur-october-7-mistake-returns-regime-syria",
+   "slug": "amit-yagur-october-7-mistake-returns-regime-syria",
+   "date": "2026-12-09",
+   "writer": "amit-yagur",
+   "type": "opinion",
+   "theater": "syria",
+   "lang": "he",
+   "title": {
+    "en": "The October 7 mistake returns – this time facing the regime in Syria",
+    "ar": "خطأ السابع من أكتوبر يعود – وهذه المرة في مواجهة النظام في سوريا"
+   },
+   "outlet": {
+    "en": "Maariv",
+    "ar": "معاريف"
+   },
+   "url": "https://www.maariv.co.il/news/opinions/article-1397092",
+   "summary": {
+    "en": "Amit Yagur answers an INSS analysis published two years after Assad's fall. He accepts that it describes well the tension between Damascus's diplomatic gains and its economic and political fragility, but argues that its conclusion, moving from deterrence and military activity to a stable security arrangement, repeats the thinking that broke on October 7, 2023: that fragility and a wish for legitimacy make a rational partner.\n\nLooking inside Syria, he writes, leads to the opposite conclusion. He points to accelerating Islamisation: a 2025 constitutional declaration making Islam the main source of legislation, HTS networks entrenched in the state, new school textbooks that glorify jihad and call the Golan occupied Islamic land, and religious rules imposed by municipal decree. The new army, he argues, is dominated by HTS and includes foreign fighters, and he cites violence against Alawites, Druze and Christians. Turkey's grip means Damascus cannot commit to Israel against Ankara's interests.\n\nAny arrangement, he concludes, would be a temporary hudna; quiet in the north should rest on Israeli air and intelligence freedom of action, a continued hold on the buffer zone and protection of the Druze, not on Damascus's signature.",
+    "ar": "يردّ عميت ياغور على تحليل نشره معهد دراسات الأمن القومي بعد عامين على سقوط الأسد. ويقرّ بأنه يصف جيداً التوتر بين المكاسب الدبلوماسية لدمشق وهشاشتها الاقتصادية والسياسية، لكنه يرى أنّ خلاصته، أي الانتقال من الردع والنشاط العسكري إلى ترتيب أمني مستقرّ، تكرّر التفكير الذي انهار في السابع من أكتوبر 2023: أنّ الهشاشة والرغبة في الشرعية تصنعان شريكاً عقلانياً.\n\nويكتب أنّ النظر إلى داخل سوريا يقود إلى الخلاصة المعاكسة. فيشير إلى أسلمة متسارعة: إعلان دستوري عام 2025 يجعل الإسلام المصدر الرئيسي للتشريع، وشبكات «هيئة تحرير الشام» المتجذّرة في الدولة، ومناهج مدرسية جديدة تمجّد الجهاد وتصف الجولان بأرض إسلامية محتلّة، وقواعد دينية تُفرض بقرارات بلدية. ويرى أنّ الجيش الجديد تهيمن عليه الهيئة ويضمّ مقاتلين أجانب، ويستشهد بالعنف ضد العلويين والدروز والمسيحيين. ويقول إنّ قبضة تركيا تمنع دمشق من الالتزام تجاه إسرائيل بما يخالف مصالح أنقرة.\n\nويخلص إلى أنّ أيّ ترتيب سيكون هدنة مؤقتة، وأنّ الهدوء في الشمال ينبغي أن يقوم على حرية العمل الجوي والاستخباري الإسرائيلي، واستمرار السيطرة على المنطقة العازلة، وحماية الدروز، لا على توقيع دمشق."
+   },
+   "orig_title": "הטעות של 7 באוקטובר חוזרת - והפעם מול המשטר בסוריה",
+   "quote": {
+    "text": "ממליץ בחום לא לשוב לקונספציה.",
     "lang": "he"
    }
   },
