@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-11T15:07:27Z",
+ "updated": "2026-12-11T16:07:34Z",
  "items": [
+  {
+   "id": "20261211-1550-court-pentagon-kelly",
+   "time": "2026-12-11T15:50:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "A US appeals court rules the Pentagon lacks authority to punish Senator Mark Kelly over his 2025 video urging troops not to follow unlawful orders.",
+   "ar": "محكمة استئناف أميركية تقضي بأن البنتاغون لا يملك صلاحية معاقبة السيناتور مارك كيلي بسبب فيديو عام 2025 دعا فيه الجنود إلى عدم تنفيذ الأوامر غير القانونية.",
+   "source": {
+    "name": "AP via KSAT",
+    "url": "https://www.ksat.com/news/politics/2026/12/11/court-rules-pentagon-lacks-authority-to-punish-senator-for-video-to-troops/"
+   }
+  },
+  {
+   "id": "20261211-1550-gaza-strikes-eight-killed",
+   "time": "2026-12-11T15:50:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Palestinian media say Israeli strikes across Gaza killed at least eight people on Friday, including a girl; the Israeli army says it targeted militant operatives.",
+   "ar": "وسائل إعلام فلسطينية تقول إن غارات إسرائيلية على أنحاء غزة قتلت ثمانية أشخاص على الأقل الجمعة، بينهم طفلة؛ والجيش الإسرائيلي يقول إنه استهدف عناصر مسلحة.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/8-gazans-reportedly-killed-in-idf-strikes-including-girl-and-woman-army-says-it-targeted-terror-operatives/"
+   }
+  },
+  {
+   "id": "20261211-1547-kallas-israel-visit",
+   "time": "2026-12-11T15:47:00Z",
+   "theater": "europe",
+   "status": "reported",
+   "en": "Israel is preparing for a visit next week by EU foreign policy chief Kaja Kallas after her call with Foreign Minister Yair Lapid, per Kan; the previous government boycotted her.",
+   "ar": "إسرائيل تستعدّ لزيارة مسؤولة السياسة الخارجية في الاتحاد الأوروبي كايا كالاس الأسبوع المقبل بعد اتصالها بوزير الخارجية يائير لابيد، بحسب «كان»؛ وكانت الحكومة السابقة تقاطعها.",
+   "source": {
+    "name": "Kan via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/israel-said-gearing-up-for-eu-top-diplomat-to-visit-next-week/"
+   }
+  },
+  {
+   "id": "20261211-1505-iran-student-protests",
+   "time": "2026-12-11T15:05:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Students at Tehran universities protest the switch to online classes and utility cuts in dormitories during Iran's energy-saving shutdown, per rights group HRANA.",
+   "ar": "طلاب في جامعات طهران يحتجّون على التحوّل إلى التعليم عن بُعد وقطع الخدمات عن المساكن الجامعية خلال الإغلاق الإيراني لتوفير الطاقة، بحسب منظمة «هرانا» الحقوقية.",
+   "source": {
+    "name": "HRANA via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/iran-students-protest-move-to-online-classes-as-universities-shut/"
+   }
+  },
+  {
+   "id": "20261211-1457-lapid-reinstates-vapni",
+   "time": "2026-12-11T14:57:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Foreign Minister Yair Lapid reinstates Zvi Vapni as ambassador to the Netherlands, after Netanyahu's government recalled him last month for criticising Ben Gvir and Smotrich.",
+   "ar": "وزير الخارجية يائير لابيد يعيد تسفي فابني سفيراً لدى هولندا، بعدما استدعته حكومة نتنياهو الشهر الماضي لانتقاده بن غفير وسموتريتش.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/lapid-reinstates-ambassador-to-the-netherlands-who-was-recalled-for-criticizing-ben-gvir-smotrich/"
+   }
+  },
+  {
+   "id": "20261211-1449-trump-netanyahu-it-was-time",
+   "time": "2026-12-11T14:49:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "Trump tells Axios that Netanyahu's replacement was overdue, saying 'It was time', and that Prime Minister Gadi Eisenkot will be 'much better with the outside world'.",
+   "ar": "ترامب يقول لموقع «أكسيوس» إن استبدال نتنياهو تأخّر، قائلاً «حان الوقت»، وإن رئيس الوزراء غادي آيزنكوت سيكون «أفضل بكثير مع العالم الخارجي».",
+   "source": {
+    "name": "Axios via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/trump-after-netanyahus-defeat-it-was-time-dont-you-think-eisenkot-will-be-much-better-with-the-outside-world/"
+   }
+  },
   {
    "id": "20261211-1356-leiter-resigns-washington",
    "time": "2026-12-11T13:56:00Z",
@@ -1720,76 +1792,6 @@
    "ar": "السويد تنشر منظومة دفاع جوي من طراز «باتريوت» في بولندا لحماية مركز لوجستي أوكراني، خلفاً لهولندا، بحسب «كييف إندبندنت».",
    "source": {
     "name": "The Kyiv Independent"
-   }
-  },
-  {
-   "id": "20261208-2109-lebanon-airport-road-collision",
-   "time": "2026-12-08T21:09:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Lebanon's army says a civilian car crashed into military vehicles during protests on Beirut's airport road, injuring 3 soldiers, several security personnel and the driver; a judicial investigation is open.",
-   "ar": "الجيش اللبناني يعلن أن سيارة مدنية اصطدمت بآليات عسكرية خلال الاحتجاجات على طريق المطار في بيروت، ما أدى إلى إصابة 3 عسكريين وعدد من عناصر قوى الأمن والسائق، وفُتح تحقيق قضائي.",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/en/news/1766520"
-   }
-  },
-  {
-   "id": "20261208-2053-usa-ndaa-israel-provision",
-   "time": "2026-12-08T20:53:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "US lawmakers remove a provision creating a US-Israel defence technology initiative from the defence bill after pushback from progressive Democrats and some Republicans, per The Washington Post.",
-   "ar": "مشرّعون أميركيون يحذفون من قانون الدفاع بنداً يُنشئ مبادرة أميركية-إسرائيلية للتكنولوجيا الدفاعية، بعد اعتراض ديمقراطيين تقدميين وعدد من الجمهوريين («واشنطن بوست»).",
-   "source": {
-    "name": "The Washington Post via Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/report-us-lawmakers-poised-to-reject-effort-to-expand-security-cooperation-with-israel"
-   }
-  },
-  {
-   "id": "20261208-2017-iran-rejects-qatar-tanker-claim",
-   "time": "2026-12-08T20:17:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "An Iranian source quoted by IRGC-affiliated Tasnim calls Qatar's accusation that Iran attacked its LNG tanker Umm Slal 'unacceptable', per Iran International.",
-   "ar": "مصدر إيراني نقلت عنه وكالة «تسنيم» المقربة من الحرس الثوري يصف اتهام قطر لإيران بمهاجمة ناقلة الغاز المسال «أم صلال» بأنه «غير مقبول» («إيران إنترناشونال»).",
-   "source": {
-    "name": "Iran International",
-    "url": "https://iranintl.com/en/202612089386"
-   }
-  },
-  {
-   "id": "20261208-1941-lebanon-public-sector-no-strike",
-   "time": "2026-12-08T19:41:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Lebanon's Public Sector League head Raed Hamadeh says public institutions will not strike on Wednesday, per Lebanon Debate.",
-   "ar": "رئيس رابطة القطاع العام في لبنان رائد حمادة يؤكد أن لا إضراب في مؤسسات القطاع العام يوم الأربعاء («ليبانون ديبايت»).",
-   "source": {
-    "name": "Lebanon Debate"
-   }
-  },
-  {
-   "id": "20261208-1937-cheung-leaves-white-house",
-   "time": "2026-12-08T19:37:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "White House communications director Steven Cheung announces he will leave his post at the start of the new year, the latest in a string of senior departures from Trump's team.",
-   "ar": "مدير الاتصالات في البيت الأبيض ستيفن تشيونغ يعلن أنه سيغادر منصبه مطلع العام الجديد، في أحدث حلقة من سلسلة مغادرات كبار فريق ترامب.",
-   "source": {
-    "name": "Politico"
-   }
-  },
-  {
-   "id": "20261208-1933-israel-swearing-in-thursday",
-   "time": "2026-12-08T19:33:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "The Knesset Arrangements Committee moves Thursday's confidence vote and swearing-in of Gadi Eisenkot's government to 17:30 Israel time, two hours later than planned.",
-   "ar": "لجنة الترتيبات في الكنيست تؤجّل جلسة التصويت على الثقة بحكومة غادي آيزنكوت وأدائها اليمين يوم الخميس إلى الساعة 17:30 بتوقيت إسرائيل، أي بعد ساعتين من الموعد المقرّر.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/knesset-confidence-vote-on-eisenkot-government-moved-to-530-p-m-on-thursday/"
    }
   }
  ]
