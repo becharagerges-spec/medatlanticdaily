@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-11T12:07:52Z",
+ "updated": "2026-12-11T13:07:33Z",
  "items": [
+  {
+   "id": "20261211-1255-houthis-jeddah-evacuation",
+   "time": "2026-12-11T12:55:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Houthi military spokesman Yahya Saree calls for the immediate evacuation of Saudi Arabia's Jeddah port, calling it a legitimate target and urging shipping companies to stay away.",
+   "ar": "المتحدث العسكري باسم الحوثيين يحيى سريع يدعو إلى إخلاء ميناء جدة السعودي فوراً، معتبراً إياه هدفاً مشروعاً، ويحذّر شركات الشحن من الاقتراب منه.",
+   "source": {
+    "name": "AFP via L'Orient Today",
+    "url": "https://today.lorientlejour.com/article/1557446/yemens-houthis-issue-evacuation-warning-for-saudi-port-of-jeddah.html"
+   }
+  },
+  {
+   "id": "20261211-1251-lebanon-military-court-warrant",
+   "time": "2026-12-11T12:51:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "A Lebanese military judge issues the first arrest warrant against a Hezbollah protester accused of attacking security forces; about 25 protesters have been referred to the military court, per L'Orient Today.",
+   "ar": "قاضية التحقيق العسكري تصدر أول مذكرة توقيف بحق متظاهر من مناصري حزب الله متّهم بالاعتداء على القوى الأمنية، وإحالة نحو 25 متظاهراً إلى المحكمة العسكرية، بحسب «لوريان توداي».",
+   "source": {
+    "name": "L'Orient Today",
+    "url": "https://today.lorientlejour.com/article/1557443/first-arrest-warrant-issued-by-military-court-against-hezbollah-protester-as-arrests-mount.html"
+   }
+  },
   {
    "id": "20261211-1155-israel-demolitions-south-lebanon",
    "time": "2026-12-11T11:55:00Z",
@@ -50,6 +74,18 @@
    }
   },
   {
+   "id": "20261211-1003-houthis-fuel-stations-casualties",
+   "time": "2026-12-11T10:03:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "The Houthis say Saudi-led airstrikes on three fuel stations west of Sanaa killed one person and wounded nine, including three children, per the group's Al-Masirah TV.",
+   "ar": "الحوثيون يقولون إن غارات التحالف بقيادة السعودية على ثلاث محطات وقود غرب صنعاء أدّت إلى مقتل شخص وإصابة تسعة بينهم ثلاثة أطفال، بحسب قناة «المسيرة» التابعة لهم.",
+   "source": {
+    "name": "Xinhua",
+    "url": "https://english.news.cn/20261211/46c33603190646eaad0895254a5c7bfd/c.html"
+   }
+  },
+  {
    "id": "20261211-0923-kyiv-car-explosion",
    "time": "2026-12-11T09:23:00Z",
    "theater": "ukraine",
@@ -66,11 +102,11 @@
    "time": "2026-12-11T08:43:00Z",
    "theater": "markets",
    "status": "confirmed",
-   "en": "European shares slide to two-week lows as the AI-led tech rout spreads: Germany's DAX falls 2.1% and the STOXX 600 1.6% in morning trading.",
-   "ar": "الأسهم الأوروبية تتراجع إلى أدنى مستوى في أسبوعين مع امتداد موجة بيع أسهم التكنولوجيا: مؤشر «داكس» الألماني يهبط 2.1% و«ستوكس 600» 1.6% في تعاملات الصباح.",
+   "en": "European shares slide to two-week lows as the AI-led tech rout spreads: the STOXX 600 falls about 2%, France's CAC 40 2% and the FTSE 100 1.8%; energy stocks drop 4.6%.",
+   "ar": "الأسهم الأوروبية تتراجع إلى أدنى مستوى في أسبوعين مع امتداد موجة بيع أسهم التكنولوجيا: «ستوكس 600» يهبط نحو 2% و«كاك 40» الفرنسي 2% و«فوتسي 100» 1.8%، وأسهم الطاقة 4.6%.",
    "source": {
-    "name": "Investing.com",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-2-week-084319250.html"
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears"
    }
   },
   {
@@ -1753,40 +1789,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-urges-supporters-to-protest-against-government-of-destruction-outside-knesset-tomorrow-night/"
-   }
-  },
-  {
-   "id": "20261208-1700-europe-eu-flight-carbon",
-   "time": "2026-12-08T17:00:00Z",
-   "theater": "europe",
-   "status": "reported",
-   "en": "EU countries are set to scrap a plan to make flights departing the EU pay for carbon emissions, after opposition from airlines and many member states, per the Financial Times.",
-   "ar": "دول الاتحاد الأوروبي تتجه إلى إلغاء خطة لإلزام الرحلات المغادرة من الاتحاد بدفع رسوم على انبعاثات الكربون، بعد معارضة شركات الطيران ودول أعضاء كثيرة، بحسب «فايننشال تايمز».",
-   "source": {
-    "name": "Financial Times"
-   }
-  },
-  {
-   "id": "20261208-1610-megaspeed-indictment",
-   "time": "2026-12-08T16:10:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "A US Justice Department indictment unsealed Tuesday charges that a Chinese executive working for Singapore-based Megaspeed and associates diverted billions of dollars' worth of Nvidia AI chips to China.",
-   "ar": "لائحة اتهام لوزارة العدل الأميركية كُشف عنها الثلاثاء تتهم مسؤولاً تنفيذياً صينياً يعمل لصالح شركة «ميغاسبيد» السنغافورية وشركاء له بتحويل رقائق ذكاء اصطناعي من «إنفيديا» بمليارات الدولارات إلى الصين.",
-   "source": {
-    "name": "AP via Click2Houston",
-    "url": "https://www.click2houston.com/business/2026/12/08/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment-alleges/"
-   }
-  },
-  {
-   "id": "20261208-1529-megaspeed-china-mss",
-   "time": "2026-12-08T15:29:00Z",
-   "theater": "china",
-   "status": "reported",
-   "en": "US intelligence shows several executives at Megaspeed, an Nvidia customer, were in contact with China's Ministry of State Security, not only Alice Huang, the New York Times reports.",
-   "ar": "الاستخبارات الأميركية تُظهر أن عدداً من مديري شركة «ميغاسبيد»، أحد زبائن «إنفيديا»، كانوا على تواصل مع وزارة أمن الدولة الصينية، لا أليس هوانغ وحدها، بحسب «نيويورك تايمز».",
-   "source": {
-    "name": "The New York Times"
    }
   }
  ]
