@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-11T18:07:32Z",
+ "updated": "2026-12-11T19:07:26Z",
  "items": [
+  {
+   "id": "20261211-1858-liberman-general-staff-hamas",
+   "time": "2026-12-11T18:58:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Defence Minister Avigdor Liberman tells the General Staff that no officer may contact the political echelon except through him, and commits to the Board of Peace plan to disarm Hamas, per Channel 12.",
+   "ar": "وزير الدفاع أفيغدور ليبرمان يبلغ هيئة الأركان أن لا ضابط يتواصل مع المستوى السياسي إلا عبره، ويلتزم بخطة «مجلس السلام» لنزع سلاح حماس، بحسب القناة 12.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/idf-general-staff-said-to-breathe-sigh-of-relief-upon-katzs-departure/"
+   }
+  },
+  {
+   "id": "20261211-1811-eisenkot-iran-strike-handover",
+   "time": "2026-12-11T18:11:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Prime Minister Gadi Eisenkot left his handover with Netanyahu unconvinced an attack on Iran is needed imminently; Netanyahu presented no new intelligence but pledged opposition support for a strike, per Channel 12.",
+   "ar": "رئيس الوزراء غادي آيزنكوت خرج من جلسة التسليم مع نتنياهو غير مقتنع بضرورة ضرب إيران فوراً؛ نتنياهو لم يقدّم معلومات استخبارية جديدة لكنه تعهّد بدعم الضربة من المعارضة، بحسب القناة 12.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-leave-handover-with-netanyahu-unconvinced-that-attack-on-iran-needed-imminently/"
+   }
+  },
   {
    "id": "20261211-1723-trump-putin-holiday-truces",
    "time": "2026-12-11T17:23:00Z",
@@ -191,6 +215,18 @@
    "source": {
     "name": "AP via CTV News",
     "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/20-killed-in-russian-strike-on-a-bus-in-southeastern-ukraine/"
+   }
+  },
+  {
+   "id": "20261211-1203-lecornu-survives-censure",
+   "time": "2026-12-11T12:03:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "French Prime Minister Sébastien Lecornu survives two no-confidence motions, drawing 125 and 172 votes against 288 needed, as the National Rally abstains, then forces through the social security budget's second part.",
+   "ar": "رئيس الوزراء الفرنسي سيباستيان لوكورنو ينجو من مذكرتَي حجب ثقة نالتا 125 و172 صوتاً من أصل 288 مطلوبة، بعد امتناع «التجمّع الوطني»، ثم يمرّر الشق الثاني من موازنة الضمان الاجتماعي من دون تصويت.",
+   "source": {
+    "name": "AP",
+    "url": "https://www.clickondetroit.com/news/world/2026/12/11/french-pm-lecornu-survives-no-confidence-votes-as-far-right-declines-to-topple-government/"
    }
   },
   {
@@ -1758,41 +1794,6 @@
    "source": {
     "name": "Reuters",
     "url": "https://www.reuters.com/world/middle-east/iraqi-leader-zaidi-agrees-let-iran-backed-militia-sit-tight-now-2026-12-09/"
-   }
-  },
-  {
-   "id": "20261209-0522-lebanon-120-security-injured",
-   "time": "2026-12-09T05:22:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "About 120 Lebanese security personnel were injured in a week of pro-Hezbollah unrest; southern Beirut schools and the Lebanese University close for Wednesday's shutdown, per The National.",
-   "ar": "نحو 120 عنصراً من القوى الأمنية اللبنانية أُصيبوا خلال أسبوع من الاحتجاجات المؤيدة لحزب الله، فيما تُقفل مدارس الضاحية الجنوبية والجامعة اللبنانية الأربعاء تزامناً مع الإضراب العام («ذا ناشونال»).",
-   "source": {
-    "name": "The National",
-    "url": "https://www.thenationalnews.com/news/mena/2026/12/09/hezbollah-supporters-to-stage-nationwide-shutdown-as-lebanon-tensions-soar/"
-   }
-  },
-  {
-   "id": "20261209-0401-coalition-cruise-missile-drones",
-   "time": "2026-12-09T04:01:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The Saudi-led coalition says its air defences intercepted a Houthi cruise missile fired toward western Saudi Arabia and two drones launched toward the Riyadh region, spokesman Turki al-Maliki announces.",
-   "ar": "التحالف بقيادة السعودية يعلن أن دفاعاته الجوية اعترضت صاروخ كروز أطلقه الحوثيون باتجاه غرب المملكة ومسيّرتين باتجاه منطقة الرياض، بحسب المتحدث تركي المالكي.",
-   "source": {
-    "name": "Saudi Press Agency"
-   }
-  },
-  {
-   "id": "20261209-0328-trump-letter-fed-governors",
-   "time": "2026-12-09T03:28:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "Trump wrote directly to Federal Reserve governors on Saturday via aide Natalie Harp to demand lower rates, ahead of an expected quarter-point hike on Wednesday, per The New York Times.",
-   "ar": "ترامب راسل مباشرةً أعضاء مجلس محافظي الاحتياطي الفدرالي السبت عبر مساعدته ناتالي هارب مطالباً بخفض الفائدة، قبل رفع متوقع بربع نقطة الأربعاء، بحسب «نيويورك تايمز».",
-   "source": {
-    "name": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html"
    }
   }
  ]
