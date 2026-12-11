@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-11T00:08:18Z",
+ "updated": "2026-12-11T03:07:29Z",
  "items": [
+  {
+   "id": "20261211-0213-asian-stocks-tumble-ai",
+   "time": "2026-12-11T02:13:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Asian stocks slump 3%, led by losses in South Korea and Taiwan, on concerns over the AI trade and further Fed tightening, while bonds climb.",
+   "ar": "الأسهم الآسيوية تتراجع 3% بقيادة خسائر كوريا الجنوبية وتايوان، وسط مخاوف بشأن رهانات الذكاء الاصطناعي ومزيد من التشديد من الاحتياطي الفدرالي، فيما ترتفع السندات.",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates"
+   }
+  },
+  {
+   "id": "20261211-0004-zaporizhzhia-power-loss",
+   "time": "2026-12-11T00:04:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "The IAEA says the Zaporizhzhia nuclear plant lost external power for about two hours, the 29th time since Russia's invasion, four days after repairs; Grossi calls supply extremely vulnerable.",
+   "ar": "الوكالة الدولية للطاقة الذرية تعلن أن محطة زابوريجيا النووية فقدت التغذية الكهربائية الخارجية نحو ساعتين، للمرة الـ29 منذ الغزو الروسي، بعد أربعة أيام من إصلاحها، وغروسي يصف إمداداتها بالهشّة جداً.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/zaporizhzhia-nuclear-power-plant-loses-external-power-again-four-days-after-repairs-completed/"
+   }
+  },
   {
    "id": "20261210-2340-eisenkot-security-cabinet",
    "time": "2026-12-10T23:40:00Z",
@@ -59,6 +83,18 @@
    "source": {
     "name": "US State Department",
     "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/terrorist-designation-of-aqap-leaders/"
+   }
+  },
+  {
+   "id": "20261210-2123-ukraine-nbu-governor-resigns",
+   "time": "2026-12-10T21:23:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukraine's central bank governor Andriy Pyshnyi resigns effective 22 December, citing a lack of mutual trust between President Zelensky's office and the bank.",
+   "ar": "حاكم المصرف المركزي الأوكراني أندريه بيشني يستقيل اعتباراً من 22 كانون الأول، متحدثاً عن غياب الثقة المتبادلة بين مكتب الرئيس زيلينسكي والمصرف.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/ukraine-national-bank-governor-resigns-citing-strained-relationship-with-zelensky/"
    }
   },
   {
@@ -1751,42 +1787,6 @@
    "source": {
     "name": "Anadolu Agency via Yeni Şafak",
     "url": "https://en.yenisafak.com/world/iran-suspends-direct-contacts-with-us-araghchi-says-3726429"
-   }
-  },
-  {
-   "id": "20261208-0436-australia-arrest-china-spy",
-   "time": "2026-12-08T04:36:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "Australian Federal Police arrest a 40-year-old Sydney accountant accused of working for China's Ministry of State Security; he faces foreign interference charges carrying up to 20 years.",
-   "ar": "الشرطة الفدرالية الأسترالية توقف محاسباً من سيدني يبلغ 40 عاماً بتهمة العمل لصالح وزارة أمن الدولة الصينية، ويواجه تهم تدخّل أجنبي تصل عقوبتها إلى 20 عاماً.",
-   "source": {
-    "name": "Reuters via The Jerusalem Post",
-    "url": "https://www.jpost.com/international/article-917463"
-   }
-  },
-  {
-   "id": "20261208-0430-yemen-govt-taiz-airstrikes",
-   "time": "2026-12-08T04:30:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Yemeni government forces say warplanes carried out 23 air strikes in Taiz on Monday, killing more than 100 Houthi fighters; the claim is not independently confirmed (per Al Jazeera).",
-   "ar": "القوات الحكومية اليمنية تقول إن الطائرات الحربية نفّذت 23 غارة على تعز يوم الإثنين وقتلت أكثر من 100 مقاتل حوثي، من دون تأكيد مستقل («الجزيرة»).",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
-   }
-  },
-  {
-   "id": "20261208-0347-chernihiv-285000-no-power",
-   "time": "2026-12-08T03:47:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "About 285,000 customers in Ukraine's Chernihiv region lose power after a strike on an electricity facility, halting all trolleybus routes in the city of Chernihiv.",
-   "ar": "نحو 285 ألف مشترك في منطقة تشيرنيهيف الأوكرانية يُحرمون من الكهرباء إثر ضربة على منشأة لإمداد الطاقة، ما أوقف كل خطوط الترولي باص في مدينة تشيرنيهيف.",
-   "source": {
-    "name": "Chernihiv City Council via UNN",
-    "url": "https://unn.ua/en/news/in-the-chernihiv-region-around-285000-subscribers-were-left-without-electricity-trolleybuses-stopped-operating-in-the-regional-center"
    }
   }
  ]
