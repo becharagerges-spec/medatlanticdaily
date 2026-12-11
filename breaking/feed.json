@@ -1,16 +1,40 @@
 {
- "updated": "2026-12-11T03:07:29Z",
+ "updated": "2026-12-11T04:08:36Z",
  "items": [
+  {
+   "id": "20261211-0353-coalition-houthi-drones-riyadh",
+   "time": "2026-12-11T03:53:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says its air defences intercepted and destroyed two Houthi drones launched toward the Riyadh region and southern Saudi Arabia on Friday morning.",
+   "ar": "التحالف بقيادة السعودية يعلن أن دفاعاته الجوية اعترضت ودمّرت صباح الجمعة طائرتين مسيّرتين أطلقهما الحوثيون باتجاه منطقة الرياض وجنوب المملكة.",
+   "source": {
+    "name": "Arab News",
+    "url": "https://www.arabnews.com/saudi-arabia/saudi-coalition-destroys-two-houthi-drones-targeting-riyadh-3016074"
+   }
+  },
   {
    "id": "20261211-0213-asian-stocks-tumble-ai",
    "time": "2026-12-11T02:13:00Z",
    "theater": "markets",
    "status": "confirmed",
-   "en": "Asian stocks slump 3%, led by losses in South Korea and Taiwan, on concerns over the AI trade and further Fed tightening, while bonds climb.",
-   "ar": "الأسهم الآسيوية تتراجع 3% بقيادة خسائر كوريا الجنوبية وتايوان، وسط مخاوف بشأن رهانات الذكاء الاصطناعي ومزيد من التشديد من الاحتياطي الفدرالي، فيما ترتفع السندات.",
+   "en": "Asian stocks slump: South Korea's Kospi falls more than 4%, triggering a halt on program selling, Japan's Nikkei over 3% and Taiwan sharply, on AI and Fed fears.",
+   "ar": "الأسهم الآسيوية تهوي: مؤشر كوسبي الكوري الجنوبي يتراجع أكثر من 4% ما يفعّل وقف أوامر البيع المبرمجة، ونيكاي الياباني أكثر من 3% وتايوان بحدّة، وسط مخاوف الذكاء الاصطناعي والفدرالي.",
    "source": {
     "name": "Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates"
+   }
+  },
+  {
+   "id": "20261211-0135-iran-rezaei-netanyahu-defeat",
+   "time": "2026-12-11T01:35:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iranian security chief Mohsen Rezaei hails Netanyahu's 'defeat at the hands of Iran', calling him the 'butcher of Gaza', in a statement quoted by state media.",
+   "ar": "المسؤول الأمني الإيراني محسن رضائي يرحّب بـ«هزيمة» نتنياهو «على يد إيران» ويصفه بـ«جزّار غزة»، في بيان نقلته وسائل الإعلام الرسمية.",
+   "source": {
+    "name": "AFP via The Daily Star",
+    "url": "https://www.thedailystar.net/news/world/news/iran-hails-defeat-netanyahu-butcher-gaza-state-media-4358241"
    }
   },
   {
@@ -23,6 +47,18 @@
    "source": {
     "name": "Kyiv Independent",
     "url": "https://kyivindependent.com/zaporizhzhia-nuclear-power-plant-loses-external-power-again-four-days-after-repairs-completed/"
+   }
+  },
+  {
+   "id": "20261210-2346-house-iran-war-powers",
+   "time": "2026-12-10T23:46:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US House passes 213-208 a fourth war powers resolution directing Trump to withdraw US forces from unauthorised hostilities against Iran; four Republicans vote in favour.",
+   "ar": "مجلس النواب الأميركي يقرّ بأغلبية 213 مقابل 208 قراراً رابعاً لصلاحيات الحرب يُلزم ترامب بسحب القوات الأميركية من الأعمال العدائية غير المُجازة ضد إيران، بتأييد أربعة جمهوريين.",
+   "source": {
+    "name": "Stars and Stripes",
+    "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
    }
   },
   {
@@ -83,6 +119,17 @@
    "source": {
     "name": "US State Department",
     "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/terrorist-designation-of-aqap-leaders/"
+   }
+  },
+  {
+   "id": "20261210-2154-senate-vote-friday-stopgap",
+   "time": "2026-12-10T21:54:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Senate Majority Leader John Thune says the Senate will vote Friday on the House-passed stopgap funding government through 19 March, hours before funding lapses.",
+   "ar": "زعيم الأغلبية في مجلس الشيوخ جون ثون يعلن أن المجلس سيصوّت الجمعة على قانون التمويل المؤقت الذي أقرّه مجلس النواب حتى 19 آذار، قبل ساعات من انتهاء التمويل.",
+   "source": {
+    "name": "CBS News"
    }
   },
   {
@@ -1739,54 +1786,6 @@
    "source": {
     "name": "The Peninsula",
     "url": "https://thepeninsulaqatar.com/article/08/12/2026/qatar-strongly-condemns-irans-targeting-of-qatari-gas-carrier-umm-slal"
-   }
-  },
-  {
-   "id": "20261208-0714-kharkiv-two-killed",
-   "time": "2026-12-08T07:14:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Kharkiv governor Oleh Syniehubov says Russian attacks over the past day killed 2 women in Izium and injured 27 people, including 6 children, across Kharkiv and 17 settlements.",
-   "ar": "حاكم خاركيف أوليه سينيهوبوف يقول إن الهجمات الروسية خلال اليوم الأخير قتلت امرأتين في إيزيوم وأصابت 27 شخصاً بينهم 6 أطفال في خاركيف و17 بلدة.",
-   "source": {
-    "name": "LB.ua",
-    "url": "https://en.lb.ua/news/2026/12/08/53412_two_killed_shelling_kharkiv.html"
-   }
-  },
-  {
-   "id": "20261208-0651-russia-kryvyi-rih-pivdennyi",
-   "time": "2026-12-08T06:51:00Z",
-   "theater": "russia",
-   "status": "reported",
-   "en": "Russia's defence ministry says its forces hit a mining and processing plant in Kryvyi Rih and a cargo ship in Ukraine's Pivdennyi port, claiming both served military purposes.",
-   "ar": "وزارة الدفاع الروسية تقول إن قواتها أصابت منشأة تعدين ومعالجة في كريفي ريه وسفينة شحن في ميناء بيفدينّي الأوكراني، مدّعيةً أن كليهما يُستخدم لأغراض عسكرية.",
-   "source": {
-    "name": "Reuters via Business Recorder",
-    "url": "https://www.brecorder.com/news/40452601/russia-hits-mining-facility-in-ukraines-kryvyi-rih-defence-ministry-says"
-   }
-  },
-  {
-   "id": "20261208-0613-ukraine-96-of-129-drones",
-   "time": "2026-12-08T06:13:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukraine's Air Force says Russia launched 129 drones overnight, 76 of them jet-powered Shaheds; 96 were downed or suppressed and hits were recorded at 15 locations.",
-   "ar": "سلاح الجو الأوكراني يقول إن روسيا أطلقت 129 مسيّرة ليلاً، بينها 76 مسيّرة «شاهد» نفاثة؛ أُسقطت أو حُيّدت 96 منها وسُجّلت إصابات في 15 موقعاً.",
-   "source": {
-    "name": "LB.ua",
-    "url": "https://en.lb.ua/news/2026/12/08/53404_russia_attacks_ukraine_overnight.html"
-   }
-  },
-  {
-   "id": "20261208-0557-araghchi-suspends-us-contacts",
-   "time": "2026-12-08T05:57:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iranian Foreign Minister Abbas Araghchi says Tehran has suspended direct contacts with Washington and envoy Steve Witkoff but remains open to working with Vice President JD Vance, per Anadolu.",
-   "ar": "وزير الخارجية الإيراني عباس عراقجي يقول إن طهران علّقت الاتصالات المباشرة مع واشنطن ومع المبعوث ستيف ويتكوف، لكنها تبقى منفتحة على العمل مع نائب الرئيس جي دي فانس، بحسب «الأناضول».",
-   "source": {
-    "name": "Anadolu Agency via Yeni Şafak",
-    "url": "https://en.yenisafak.com/world/iran-suspends-direct-contacts-with-us-araghchi-says-3726429"
    }
   }
  ]
