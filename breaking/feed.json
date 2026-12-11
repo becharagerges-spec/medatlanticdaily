@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-11T13:07:33Z",
+ "updated": "2026-12-11T14:07:42Z",
  "items": [
+  {
+   "id": "20261211-1356-leiter-resigns-washington",
+   "time": "2026-12-11T13:56:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israel's ambassador to the US, Yechiel Leiter, tells Prime Minister Gadi Eisenkot he will resign in the coming weeks so the post can go to a trusted confidant, the embassy says.",
+   "ar": "سفير إسرائيل في واشنطن يحيئيل لايتر يبلغ رئيس الوزراء غادي آيزنكوت أنه سيستقيل خلال الأسابيع المقبلة ليتولى المنصب شخص موثوق، بحسب السفارة.",
+   "source": {
+    "name": "Israeli Embassy in Washington via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/leiter-informs-eisenkot-of-plan-to-resign-so-dc-envoy-post-can-be-filled-by-trusted-confidant/"
+   }
+  },
   {
    "id": "20261211-1255-houthis-jeddah-evacuation",
    "time": "2026-12-11T12:55:00Z",
@@ -26,6 +38,30 @@
    }
   },
   {
+   "id": "20261211-1235-liberman-missile-corps",
+   "time": "2026-12-11T12:35:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Defence Minister Avigdor Liberman pushes at a General Staff meeting for a new missile corps operating alongside the Air Force, per Times of Israel.",
+   "ar": "وزير الدفاع الإسرائيلي أفيغدور ليبرمان يدفع خلال اجتماع لهيئة الأركان نحو إنشاء سلاح صواريخ جديد يعمل إلى جانب سلاح الجو، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/liberman-pushing-to-establish-new-missile-corps-independent-of-air-force/"
+   }
+  },
+  {
+   "id": "20261211-1233-liberman-admin-detention-settlers",
+   "time": "2026-12-11T12:33:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Defence Minister Avigdor Liberman says he will restore administrative detention for Jewish extremists suspected of attacking Palestinians, reversing Israel Katz's halt two years ago, per Times of Israel.",
+   "ar": "وزير الدفاع الإسرائيلي أفيغدور ليبرمان يعلن إعادة العمل بالاعتقال الإداري للمتطرفين اليهود المشتبه بمهاجمة فلسطينيين، متراجعاً عن قرار يسرائيل كاتس وقفه قبل عامين، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/liberman-says-hes-bringing-back-administrative-detention-for-jews-as-means-to-tackle-settler-violence/"
+   }
+  },
+  {
    "id": "20261211-1155-israel-demolitions-south-lebanon",
    "time": "2026-12-11T11:55:00Z",
    "theater": "lebanon",
@@ -35,6 +71,30 @@
    "source": {
     "name": "L'Orient Today",
     "url": "https://today.lorientlejour.com/article/1557433/israeli-army-demolishes-buildings-in-wadi-zibqine-and-zawtar-sharqieh.html"
+   }
+  },
+  {
+   "id": "20261211-1152-eu-3bn-ukraine-facility",
+   "time": "2026-12-11T11:52:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "The EU approves about €3 billion for Ukraine under the Ukraine Facility, tied to seven economic reforms, bringing total payouts under the programme above €43 billion.",
+   "ar": "الاتحاد الأوروبي يقرّ نحو 3 مليارات يورو لأوكرانيا ضمن «مرفق أوكرانيا» مقابل سبعة إصلاحات اقتصادية، ليتجاوز مجموع ما صُرف عبر البرنامج 43 مليار يورو.",
+   "source": {
+    "name": "European Council via Kyiv Independent",
+    "url": "https://kyivindependent.com/eu-greenlights-3-billion-euros-in-exchange-for-ukraine-passing-economic-reforms/"
+   }
+  },
+  {
+   "id": "20261211-1127-kherson-chp-out-winter",
+   "time": "2026-12-11T11:27:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "Kherson's combined heat and power plant cannot operate this winter after Russian glide bombs hit it on 10 December, the regional governor says; Naftogaz says seven bombs struck.",
+   "ar": "محطة الكهرباء والتدفئة في خيرسون لن تعمل هذا الشتاء بعد إصابتها بقنابل روسية موجّهة في 10 كانون الأول، بحسب حاكم المنطقة، و«نافتوغاز» تقول إن سبع قنابل أصابتها.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/russian-glide-bomb-strikes-leave-kherson-power-plant-out-of-service-at-least-until-end-of-winter/"
    }
   },
   {
@@ -89,12 +149,12 @@
    "id": "20261211-0923-kyiv-car-explosion",
    "time": "2026-12-11T09:23:00Z",
    "theater": "ukraine",
-   "status": "confirmed",
-   "en": "A car explosion on Velyka Zhytomyrska Street in central Kyiv kills four people and injures one, Ukraine's interior minister says; police are investigating a suspected car bombing.",
-   "ar": "انفجار سيارة في شارع فيليكا جيتوميرسكا وسط كييف يقتل أربعة أشخاص ويصيب واحداً، بحسب وزير الداخلية الأوكراني، والشرطة تحقق في احتمال أن تكون سيارة مفخخة.",
+   "status": "reported",
+   "en": "Brigadier General Serhii Sirchenko and two other officers are among four killed in the central Kyiv car explosion, per Kyiv Independent sources; Ukraine's SBU classifies it as a terrorist attack.",
+   "ar": "العميد سيرهي سيرتشينكو وضابطان آخران بين القتلى الأربعة في انفجار السيارة وسط كييف، بحسب مصادر «كييف إندبندنت»، وجهاز الأمن الأوكراني يصنّفه هجوماً إرهابياً.",
    "source": {
-    "name": "The New Voice of Ukraine",
-    "url": "https://english.nv.ua/nation/four-killed-in-car-explosion-on-velyka-zhytomyrska-street-in-central-kyiv-what-we-know-50667207.html"
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/"
    }
   },
   {
@@ -1729,66 +1789,6 @@
    "ar": "الكتل الوسطية في البرلمان الأوروبي، حزب الشعب الأوروبي والاشتراكيون والديمقراطيون و«تجديد أوروبا»، توقّع اتفاقاً للعمل معاً حتى 2029 وتشترط ضريبة رقمية أوروبية جديدة لإقرار الموازنة الطويلة الأمد، بحسب «بوليتيكو أوروبا».",
    "source": {
     "name": "Politico Europe"
-   }
-  },
-  {
-   "id": "20261208-1903-eisenkot-cabinet-shape",
-   "time": "2026-12-08T19:03:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Eisenkot's cabinet takes shape with Avigdor Liberman expected at Defence, Yair Lapid at Foreign Affairs and Yaakov Asher at Interior, as talks with United Torah Judaism continue, per Channel 12.",
-   "ar": "حكومة آيزنكوت تتبلور مع توقّع تولّي أفيغدور ليبرمان الدفاع ويائير لابيد الخارجية ويعقوب آشر الداخلية، فيما تستمر المفاوضات مع «يهدوت هتوراه»، بحسب القناة 12.",
-   "source": {
-    "name": "Channel 12 via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkots-cabinet-takes-shape-as-utj-talks-continue/"
-   }
-  },
-  {
-   "id": "20261208-1848-israel-tropper-resigns",
-   "time": "2026-12-08T18:48:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Yashar MK Chili Tropper resigns from the Knesset in opposition to a government relying on the Joint List; Col. (res.) Nir Hajbi replaces him before Thursday's confidence vote, per Times of Israel.",
-   "ar": "النائب عن «يشار» حيلي تروبر يستقيل من الكنيست رفضاً لحكومة تستند إلى القائمة المشتركة، ويحلّ مكانه العقيد في الاحتياط نير حجبي قبل جلسة الثقة الخميس، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/yashar-mk-chili-tropper-resigns-from-knesset-in-opposition-to-formation-of-government/"
-   }
-  },
-  {
-   "id": "20261208-1826-israel-eisenkot-draft-unity",
-   "time": "2026-12-08T18:26:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Gadi Eisenkot urges Israelis to unite and says his Haredi military draft framework with United Torah Judaism could be a 'historic breakthrough', per Times of Israel.",
-   "ar": "غادي آيزنكوت يدعو الإسرائيليين إلى الوحدة ويقول إن إطار تجنيد الحريديم الذي توصّل إليه مع «يهدوت هتوراه» قد يشكّل «اختراقاً تاريخياً»، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog-december-08-2026/"
-   }
-  },
-  {
-   "id": "20261208-1740-lebanon-hezbollah-shutdown-call",
-   "time": "2026-12-08T17:40:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Hezbollah says it did not formally issue the call for a nationwide shutdown and mass protests from 9am Wednesday, but backs the protests; Beirut's southern suburbs schools and the Lebanese University close.",
-   "ar": "حزب الله يقول إنه لم يُصدر رسمياً الدعوة إلى إقفال عام وتظاهرات حاشدة من التاسعة صباح الأربعاء، لكنه يدعم التحركات؛ وإقفال مدارس الضاحية الجنوبية والجامعة اللبنانية.",
-   "source": {
-    "name": "The National",
-    "url": "https://www.thenationalnews.com/news/mena/2026/12/09/hezbollah-supporters-to-stage-nationwide-shutdown-as-lebanon-tensions-soar/"
-   }
-  },
-  {
-   "id": "20261208-1718-netanyahu-knesset-protest",
-   "time": "2026-12-08T17:18:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Netanyahu calls on supporters to protest outside the Knesset on Wednesday evening against what he calls Eisenkot's 'government of destruction', says he will attend, per Times of Israel.",
-   "ar": "نتنياهو يدعو أنصاره إلى التظاهر أمام الكنيست مساء الأربعاء ضد ما يسمّيه «حكومة الخراب» برئاسة آيزنكوت، ويقول إنه سيشارك، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-urges-supporters-to-protest-against-government-of-destruction-outside-knesset-tomorrow-night/"
    }
   }
  ]
