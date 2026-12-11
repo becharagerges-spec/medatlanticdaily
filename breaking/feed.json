@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-11T09:08:38Z",
+ "updated": "2026-12-11T10:07:53Z",
  "items": [
+  {
+   "id": "20261211-1003-iran-saturday-holiday-energy",
+   "time": "2026-12-11T10:03:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iran declares Saturday, the first day of its working week, a public holiday to curb fuel use and slow a flu outbreak, government spokeswoman Fatemeh Mohajerani says, per IRNA.",
+   "ar": "إيران تعلن يوم السبت، أول أيام أسبوع العمل، عطلة رسمية لخفض استهلاك الوقود والحدّ من تفشّي الإنفلونزا، بحسب المتحدثة باسم الحكومة فاطمة مهاجراني نقلاً عن «إرنا».",
+   "source": {
+    "name": "AFP via Arab News",
+    "url": "https://www.arabnews.pk/middle-east/iran-declares-public-holiday-on-saturday-to-save-energy-3009686"
+   }
+  },
+  {
+   "id": "20261211-0843-europe-stocks-dax-falls",
+   "time": "2026-12-11T08:43:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "European shares slide to two-week lows as the AI-led tech rout spreads: Germany's DAX falls 2.1% and the STOXX 600 1.6% in morning trading.",
+   "ar": "الأسهم الأوروبية تتراجع إلى أدنى مستوى في أسبوعين مع امتداد موجة بيع أسهم التكنولوجيا: مؤشر «داكس» الألماني يهبط 2.1% و«ستوكس 600» 1.6% في تعاملات الصباح.",
+   "source": {
+    "name": "Investing.com",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-2-week-084319250.html"
+   }
+  },
+  {
+   "id": "20261211-0820-israel-mod-director-resigns",
+   "time": "2026-12-11T08:20:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Israeli Defence Ministry director general Amir Baram tells new Defence Minister Avigdor Liberman he will resign once a successor is named in the coming weeks, per Times of Israel.",
+   "ar": "المدير العام لوزارة الدفاع الإسرائيلية أمير برعام يبلغ وزير الدفاع الجديد أفيغدور ليبرمان أنه سيستقيل فور تعيين خلف له خلال الأسابيع المقبلة، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog-december-11-2026/"
+   }
+  },
   {
    "id": "20261211-0741-us-embassy-eisenkot-gaza",
    "time": "2026-12-11T07:41:00Z",
@@ -101,12 +137,12 @@
    "id": "20261211-0311-netanyahu-kaplan-protest",
    "time": "2026-12-11T03:11:00Z",
    "theater": "israel",
-   "status": "reported",
-   "en": "Opposition leader Benjamin Netanyahu accuses Prime Minister Gadi Eisenkot of seeking a dictatorship and calls supporters to protest on Jerusalem's Kaplan Street at 8:30 p.m. Saturday, per the Jerusalem Post.",
-   "ar": "زعيم المعارضة بنيامين نتنياهو يتّهم رئيس الحكومة غادي آيزنكوت بالسعي إلى ديكتاتورية ويدعو أنصاره إلى التظاهر في شارع كابلان في القدس عند الساعة 8:30 مساء السبت، بحسب «جيروزاليم بوست».",
+   "status": "confirmed",
+   "en": "Opposition leader Benjamin Netanyahu accuses Prime Minister Gadi Eisenkot of seeking a dictatorship and calls supporters to a Saturday-night protest at Kaplan in Tel Aviv 'to save our country'.",
+   "ar": "زعيم المعارضة بنيامين نتنياهو يتّهم رئيس الحكومة غادي آيزنكوت بالسعي إلى الديكتاتورية ويدعو أنصاره إلى تظاهرة مساء السبت عند تقاطع كابلان في تل أبيب «لإنقاذ بلدنا».",
    "source": {
-    "name": "The Jerusalem Post",
-    "url": "https://www.jpost.com/israel-election-2026/2026-12-11/live-updates-917843"
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-tells-supporters-to-attend-protest-saturday-night-to-save-our-country/"
    }
   },
   {
@@ -1751,41 +1787,6 @@
    "source": {
     "name": "AFP via Naharnet",
     "url": "https://www.naharnet.com/stories/en/324302-aoun-says-no-going-back-on-referring-hezbollah-explosives-case-to-judicial-council"
-   }
-  },
-  {
-   "id": "20261208-1315-aoc-senate-bid",
-   "time": "2026-12-08T13:15:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Rep. Alexandria Ocasio-Cortez launches a 2028 Democratic bid for the US Senate seat of retiring leader Chuck Schumer, passing on a presidential run.",
-   "ar": "النائبة ألكساندريا أوكاسيو-كورتيز تطلق ترشّحها الديمقراطي لعام 2028 لمقعد زعيم الديمقراطيين المتقاعد تشاك شومر في مجلس الشيوخ الأميركي، متخلّيةً عن خوض السباق الرئاسي.",
-   "source": {
-    "name": "AP"
-   }
-  },
-  {
-   "id": "20261208-1243-irgc-tanker-mine-khasab",
-   "time": "2026-12-08T12:43:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards navy says a tanker on an 'unauthorized' route exploded and caught fire after hitting mines north of Oman's Khasab port on Tuesday; it names no vessel, per Xinhua.",
-   "ar": "بحرية الحرس الثوري الإيراني تقول إن ناقلة سلكت مساراً «غير مرخّص» انفجرت واشتعلت بعد اصطدامها بألغام شمال ميناء خصب العُماني الثلاثاء، من دون تسمية السفينة، بحسب «شينخوا».",
-   "source": {
-    "name": "Xinhua",
-    "url": "https://english.news.cn/20261208/8e4ba74c174f451eba642747f05efd15/c.html"
-   }
-  },
-  {
-   "id": "20261208-1203-houthi-drone-khamis-mushait",
-   "time": "2026-12-08T12:03:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The Saudi-led coalition says a Houthi drone hit a gas station in Khamis Mushait, injuring 4 people, and that another drone heading to western Saudi Arabia was intercepted.",
-   "ar": "التحالف بقيادة السعودية يعلن أن مسيّرة حوثية أصابت محطة وقود في خميس مشيط ما أدى إلى إصابة 4 أشخاص، وأنه اعترض مسيّرة أخرى كانت متجهة نحو غرب المملكة.",
-   "source": {
-    "name": "Reuters via Devdiscourse",
-    "url": "https://www.devdiscourse.com/article/international/4018294-houthi-drone-targets-saudi-gas-station-four-people-reported-injured-coalition-says"
    }
   }
  ]
