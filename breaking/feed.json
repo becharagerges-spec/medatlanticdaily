@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-11T10:07:53Z",
+ "updated": "2026-12-11T11:07:34Z",
  "items": [
+  {
+   "id": "20261211-1058-brent-below-85",
+   "time": "2026-12-11T10:58:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Brent crude falls below $85 a barrel for the first time since August, as a supply-surplus outlook compounds the global tech-stock rout, Bloomberg reports.",
+   "ar": "خام برنت يهبط دون 85 دولاراً للبرميل للمرة الأولى منذ آب، إذ تضاف توقعات فائض المعروض إلى موجة البيع العالمية في أسهم التكنولوجيا، بحسب «بلومبرغ».",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/brent-oil-dives-below-85-as-surplus-outlook-compounds-tech-rout"
+   }
+  },
   {
    "id": "20261211-1003-iran-saturday-holiday-energy",
    "time": "2026-12-11T10:03:00Z",
@@ -11,6 +23,18 @@
    "source": {
     "name": "AFP via Arab News",
     "url": "https://www.arabnews.pk/middle-east/iran-declares-public-holiday-on-saturday-to-save-energy-3009686"
+   }
+  },
+  {
+   "id": "20261211-0923-kyiv-car-explosion",
+   "time": "2026-12-11T09:23:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "A car explosion on Velyka Zhytomyrska Street in central Kyiv kills four people and injures one, Ukraine's interior minister says; police are investigating a suspected car bombing.",
+   "ar": "انفجار سيارة في شارع فيليكا جيتوميرسكا وسط كييف يقتل أربعة أشخاص ويصيب واحداً، بحسب وزير الداخلية الأوكراني، والشرطة تحقق في احتمال أن تكون سيارة مفخخة.",
+   "source": {
+    "name": "The New Voice of Ukraine",
+    "url": "https://english.nv.ua/nation/four-killed-in-car-explosion-on-velyka-zhytomyrska-street-in-central-kyiv-what-we-know-50667207.html"
    }
   },
   {
@@ -71,6 +95,18 @@
    "source": {
     "name": "Reuters via Yahoo News",
     "url": "https://uk.news.yahoo.com/russian-drone-strikes-kill-two-052745138.html"
+   }
+  },
+  {
+   "id": "20261211-0525-us-ends-tps-lebanese",
+   "time": "2026-12-11T05:25:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "US Homeland Security Secretary Markwayne Mullin ends Temporary Protected Status for about 11,000 Lebanese nationals in the United States, effective in 60 days.",
+   "ar": "وزير الأمن الداخلي الأميركي ماركواين مولين يُنهي وضع الحماية المؤقتة لنحو 11 ألف لبناني في الولايات المتحدة، على أن يسري القرار بعد 60 يوماً.",
+   "source": {
+    "name": "AFP via L'Orient Today",
+    "url": "https://today.lorientlejour.com/article/1557385/us-ending-deportation-protections-for-lebanese-nationals.html"
    }
   },
   {
@@ -167,6 +203,18 @@
    "source": {
     "name": "AFP via The Daily Star",
     "url": "https://www.thedailystar.net/news/world/news/iran-hails-defeat-netanyahu-butcher-gaza-state-media-4358241"
+   }
+  },
+  {
+   "id": "20261211-0010-iran-tanker-mine-hormuz",
+   "time": "2026-12-11T00:10:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's navy says an oil tanker that switched off its tracking systems hit a mine east of the Strait of Hormuz and caught fire, and two other tankers turned back.",
+   "ar": "البحرية الإيرانية تقول إن ناقلة نفط أطفأت أنظمة تتبّعها اصطدمت بلغم شرق مضيق هرمز واشتعلت فيها النيران، وإن ناقلتين أخريين عادتا أدراجهما.",
+   "source": {
+    "name": "Anadolu Agency",
+    "url": "https://aa.com.tr/en/middle-east/iran-says-oil-tanker-caught-fire-after-hitting-mine-east-of-strait-of-hormuz/4155231"
    }
   },
   {
@@ -1739,54 +1787,6 @@
    "source": {
     "name": "Reuters via Business Recorder",
     "url": "https://www.brecorder.com/news/40452644/us-sanctions-shipping-network-it-says-transported-oil-for-iran"
-   }
-  },
-  {
-   "id": "20261208-1430-moussawi-rejects-state-dept",
-   "time": "2026-12-08T14:30:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Hezbollah MP Ibrahim al-Moussawi rejects the US State Department's charge that Hezbollah fabricated remarks by Ambassador Michel Issa, calling the envoy 'a walking scandal', per Naharnet.",
-   "ar": "النائب في «حزب الله» إبراهيم الموسوي يرفض اتهام الخارجية الأميركية للحزب بتلفيق تصريحات للسفير ميشال عيسى، ويصف السفير بأنه «فضيحة متنقّلة»، بحسب «نهارنت».",
-   "source": {
-    "name": "Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324303-moussawi-hits-back-at-us-state-dept-over-fabrications"
-   }
-  },
-  {
-   "id": "20261208-1421-usa-pentagon-shutdown-memo",
-   "time": "2026-12-08T14:21:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "A Pentagon memo orders US European Command to suspend all Ukraine support, including intelligence and munitions, and prepare a troop redeployment from Europe if funding lapses Friday, per Fox News.",
-   "ar": "مذكرة للبنتاغون تأمر القيادة الأميركية في أوروبا بتعليق كل دعم لأوكرانيا، بما فيه الاستخبارات والذخائر، والتحضير لإعادة نشر القوات من أوروبا إذا انقطع التمويل الجمعة، بحسب «فوكس نيوز».",
-   "source": {
-    "name": "Fox News",
-    "url": "https://www.foxnews.com/politics/pentagon-preps-serious-plan-cut-ukraine-aid-pull-nearly-all-troops-europe-government-shuts-down"
-   }
-  },
-  {
-   "id": "20261208-1415-army-complaint-defence-ministry",
-   "time": "2026-12-08T14:15:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Military court government commissioner Claude Ghanem refers a complaint by 39 lawyers accusing soldiers of beating a young protester at Hezbollah sit-ins to the Defence Ministry, which must approve any prosecution, per MTV.",
-   "ar": "مفوّض الحكومة لدى المحكمة العسكرية القاضي كلود غانم يحيل إلى وزارة الدفاع شكوى 39 محامياً يتّهمون عسكريين بضرب متظاهر شاب في اعتصامات «حزب الله»، والوزارة تقرّر الإذن بالملاحقة، بحسب MTV.",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1766326"
-   }
-  },
-  {
-   "id": "20261208-1328-aoun-problem-is-weapons",
-   "time": "2026-12-08T13:28:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "President Aoun says there is 'no going back' on referring the Hezbollah explosives case to the Judicial Council, and that the state's problem is Hezbollah's weapons, not the party itself.",
-   "ar": "الرئيس عون يقول إن «لا عودة إلى الوراء» عن إحالة قضية متفجرات «حزب الله» إلى المجلس العدلي، وإن مشكلة الدولة مع سلاح الحزب لا مع الحزب نفسه.",
-   "source": {
-    "name": "AFP via Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324302-aoun-says-no-going-back-on-referring-hezbollah-explosives-case-to-judicial-council"
    }
   }
  ]
