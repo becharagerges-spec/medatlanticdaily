@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:20:57Z",
+ "updated": "2026-12-11T05:21:13Z",
  "writers": [
   {
    "slug": "abdel-moneim-said",
@@ -8,6 +8,17 @@
     "ar": "عبد المنعم سعيد"
    },
    "role": {}
+  },
+  {
+   "slug": "abdulkhaleq-abdulla",
+   "name": {
+    "en": "Abdulkhaleq Abdulla",
+    "ar": "عبدالخالق عبدالله"
+   },
+   "role": {
+    "en": "Emirati professor of political science",
+    "ar": "أستاذ العلوم السياسية الإماراتي"
+   }
   },
   {
    "slug": "abdullah-bin-bijad-al-otaibi",
@@ -45,12 +56,34 @@
    }
   },
   {
+   "slug": "amal-chamouni",
+   "name": {
+    "en": "Amal Chamouni",
+    "ar": "أمل شموني"
+   },
+   "role": {
+    "en": "Washington correspondent, Nidaa al-Watan",
+    "ar": "مراسلة «نداء الوطن» في واشنطن"
+   }
+  },
+  {
    "slug": "amichai-attali",
    "name": {
     "en": "Amichai Attali",
     "ar": "عميحاي عطالي"
    },
    "role": {}
+  },
+  {
+   "slug": "amit-segal",
+   "name": {
+    "en": "Amit Segal",
+    "ar": "عميت سيغال"
+   },
+   "role": {
+    "en": "Columnist, Israel Hayom",
+    "ar": "كاتب عمود في «يسرائيل هيوم»"
+   }
   },
   {
    "slug": "amit-yagur",
@@ -124,6 +157,17 @@
    }
   },
   {
+   "slug": "david-daoud",
+   "name": {
+    "en": "David Daoud",
+    "ar": "ديفيد داود"
+   },
+   "role": {
+    "en": "Analyst of Israel, Hezbollah and Lebanon",
+    "ar": "محلّل متخصّص في شؤون إسرائيل وحزب الله ولبنان"
+   }
+  },
+  {
    "slug": "david-horovitz",
    "name": {
     "en": "David Horovitz",
@@ -162,6 +206,17 @@
    "role": {
     "en": "Doctoral candidate, Department of Politics, Princeton University",
     "ar": "مرشحة لنيل الدكتوراه في قسم السياسة بجامعة برينستون"
+   }
+  },
+  {
+   "slug": "eskandar-sadeghi-boroujerdi",
+   "name": {
+    "en": "Eskandar Sadeghi-Boroujerdi",
+    "ar": "إسكندر صادقي بروجردي"
+   },
+   "role": {
+    "en": "Assistant professor of international relations, University of St Andrews",
+    "ar": "أستاذ مساعد في العلاقات الدولية، جامعة سانت أندروز"
    }
   },
   {
@@ -329,6 +384,17 @@
    }
   },
   {
+   "slug": "michael-tomasky",
+   "name": {
+    "en": "Michael Tomasky",
+    "ar": "مايكل توماسكي"
+   },
+   "role": {
+    "en": "Editor, The New Republic",
+    "ar": "رئيس تحرير «ذا نيو ريبابليك»"
+   }
+  },
+  {
    "slug": "mohamed-fahmy",
    "name": {
     "en": "Mohamed Fahmy",
@@ -372,6 +438,17 @@
    "role": {
     "en": "Permanent Representative of the UAE to the International Renewable Energy Agency (IRENA)",
     "ar": "المندوبة الدائمة لدولة الإمارات لدى الوكالة الدولية للطاقة المتجددة (إيرينا)"
+   }
+  },
+  {
+   "slug": "noofal-gawad",
+   "name": {
+    "en": "Noofal Gawad",
+    "ar": "نوفل جواد"
+   },
+   "role": {
+    "en": "Yemeni diplomat, Ministry of Foreign Affairs",
+    "ar": "دبلوماسي يمني في وزارة الخارجية"
    }
   },
   {
@@ -454,6 +531,14 @@
    }
   },
   {
+   "slug": "sirwan-anwar-majid",
+   "name": {
+    "en": "Sirwan Anwar Majid",
+    "ar": "سيروان أنور مجيد"
+   },
+   "role": {}
+  },
+  {
    "slug": "tamer-badawi",
    "name": {
     "en": "Tamer Badawi",
@@ -462,6 +547,17 @@
    "role": {
     "en": "Geopolitical risk analyst specialising in Iraq; Associate Fellow, RUSI",
     "ar": "محلل مخاطر جيوسياسية متخصص في العراق، وزميل مشارك في المعهد الملكي للخدمات المتحدة (روسي)"
+   }
+  },
+  {
+   "slug": "tamir-hayman",
+   "name": {
+    "en": "Tamir Hayman",
+    "ar": "تامير هايمان"
+   },
+   "role": {
+    "en": "Executive Director, INSS; Chief of IDF Military Intelligence 2018-2021",
+    "ar": "المدير التنفيذي لمعهد دراسات الأمن القومي؛ رئيس شعبة الاستخبارات العسكرية الإسرائيلية 2018-2021"
    }
   },
   {
@@ -485,6 +581,106 @@
   }
  ],
  "items": [
+  {
+   "id": "20261211-david-horovitz-gadi-eisenkots-new-israeli-government-promises-brighter-era",
+   "slug": "david-horovitz-gadi-eisenkots-new-israeli-government-promises-brighter-era",
+   "date": "2026-12-11",
+   "writer": "david-horovitz",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "en",
+   "title": {
+    "en": "Gadi Eisenkot's new Israeli government promises a brighter era; it's long overdue",
+    "ar": "حكومة غادي آيزنكوت الإسرائيلية الجديدة تعد بعهد أكثر إشراقاً، وقد طال انتظاره"
+   },
+   "outlet": {
+    "en": "The Times of Israel",
+    "ar": "تايمز أوف إسرائيل"
+   },
+   "url": "https://www.timesofisrael.com/gadi-eisenkots-new-israeli-government-promises-a-brighter-era-its-long-overdue/",
+   "summary": {
+    "en": "David Horovitz welcomes Gadi Eisenkot's government, approved by the Knesset 58-50, as a relief after four years of Benjamin Netanyahu's judicial overhaul push, the failure of 7 October, settler violence and Israel's growing international isolation. He dismisses the opposition's mockery over how the government won its vote and says it has started well.\n\nAmong its first steps he lists the planned repeal of the law that politicised the selection of judges; a promised state commission of inquiry into 7 October within two weeks, reaching back ten years and covering Eisenkot's own time as chief of staff; pledges to use \"all legal means\" against settler attacks on Palestinians; and a reversal of settlement expansion to prevent a binational state. He reads the coalition documents as a shift on Gaza toward Trump's 20-point plan and a more measured tone on Iran, praises the plan for a constitutional process, and calls the draft compromise with the ultra-Orthodox controversial.\n\nHe describes a fragile minority coalition facing an opposition vowing to topple it, warns of Netanyahu's past comebacks, but argues that most of UTJ has now broken with him, and ends on a hopeful note.",
+    "ar": "يرحّب ديفيد هوروفيتس بحكومة غادي آيزنكوت التي أقرّها الكنيست بـ58 صوتاً مقابل 50، معتبراً إياها انفراجاً بعد أربع سنوات من مسعى بنيامين نتنياهو لإصلاح القضاء، وإخفاق السابع من تشرين الأول، وعنف المستوطنين، وتنامي عزلة إسرائيل الدولية. ويستخفّ بسخرية المعارضة من طريقة فوز الحكومة بالثقة، ويرى أنها بدأت بداية جيدة.\n\nومن خطواتها الأولى يعدّد إلغاء القانون الذي سيّس اختيار القضاة، والتعهّد بتشكيل لجنة تحقيق رسمية في السابع من تشرين الأول خلال أسبوعين تعود عشر سنوات إلى الوراء وتشمل ولاية آيزنكوت نفسه رئيساً للأركان، والتعهّد باستخدام «كل الوسائل القانونية» ضد اعتداءات المستوطنين على الفلسطينيين، والتراجع عن التوسّع الاستيطاني لمنع قيام دولة ثنائية القومية. ويقرأ في وثائق الائتلاف تحوّلاً في غزة نحو خطة ترامب ذات النقاط العشرين ونبرة أكثر اتّزاناً حيال إيران، ويشيد بخطة المسار الدستوري، ويصف تسوية التجنيد مع المتديّنين المتشدّدين بأنها مثيرة للجدل.\n\nويصف ائتلاف أقلية هشّاً تواجهه معارضة تتوعّد بإسقاطه، ويحذّر من عودات نتنياهو السابقة، لكنه يرى أنّ معظم «يهدوت هتوراه» انفصل عنه الآن، ويختم بنبرة متفائلة."
+   },
+   "quote": {
+    "text": "The air is just a little cleaner in Israel; the light, this Hanukkah, a little brighter.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261211-amal-chamouni-washington-monitors-lebanons-battle-sovereignty-no-turning",
+   "slug": "amal-chamouni-washington-monitors-lebanons-battle-sovereignty-no-turning",
+   "date": "2026-12-11",
+   "writer": "amal-chamouni",
+   "type": "analysis",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "Washington watches Lebanon's battle for sovereignty: no turning back on the measures",
+    "ar": "واشنطن تراقب معركة سيادة لبنان: لا عودة بالإجراءات إلى الوراء"
+   },
+   "outlet": {
+    "en": "Nidaa al-Watan",
+    "ar": "نداء الوطن"
+   },
+   "url": "https://www.nidaalwatan.com/article/410394-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%B1%D8%A7%D9%82%D8%A8-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%84%D8%A7-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A8%D8%A7%D9%84%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%88%D8%B1%D8%A7%D8%A1",
+   "summary": {
+    "en": "Amal Chamouni reports from Washington that US officials, according to her sources, see the escalation in Lebanon as a confrontation between the state and a 'government within the government', and that Secretary of State Marco Rubio is personally committed to restoring state authority and to Lebanon-Israel peace efforts.\n\nShe writes that the officials question Hezbollah's demand to recover explosives it admits owning, and treat the referral of the Dahr al-Baidar case to the Judicial Council, rather than the military court, as a first practical test of subjecting the group to state law, though not a guarantee of conviction. They read the protests as pressure on the government, link disarmament to reconstruction, international financing and a possible IMF programme, and praise President Aoun and Prime Minister Salam.\n\nAccording to her sources, Washington discounts Speaker Berri's apparent shift but does not expect him to obstruct, warns against a return to a Doha-style formula, and criticised army commander Rodolphe Haykal's 'fifth column' remarks for not naming Hezbollah. She concludes that 'no turning back' matters only if backed by sustained support: Beirut must prove it can govern, and Washington that its promises go beyond statements.",
+    "ar": "تنقل أمل شموني من واشنطن أنّ المسؤولين الأميركيين، بحسب مصادرها، ينظرون إلى التصعيد في لبنان على أنه مواجهة بين الدولة و«حكومة داخل الحكومة»، وأنّ وزير الخارجية ماركو روبيو ملتزم شخصياً باستعادة سلطة الدولة وبمساعي السلام بين لبنان وإسرائيل.\n\nوتكتب أنّ المسؤولين يشكّكون في مطالبة حزب الله باستعادة متفجّرات يقرّ بملكيّتها، ويعدّون إحالة ملف ضهر البيدر إلى المجلس العدلي بدل المحكمة العسكرية اختباراً عملياً أول لإخضاع الحزب لقانون الدولة، من دون أن تضمن الإدانة. ويقرأون الاحتجاجات ضغطاً على الحكومة، ويربطون نزع السلاح بإعادة الإعمار والتمويل الدولي وبرنامج محتمل مع صندوق النقد، ويشيدون بالرئيس عون ورئيس الحكومة سلام.\n\nوبحسب مصادرها، لا تعوّل واشنطن كثيراً على تحوّل الرئيس بري الظاهر لكنها لا تتوقّع أن يعرقل، وتحذّر من العودة إلى صيغة شبيهة بالدوحة، وانتقدت كلام قائد الجيش رودولف هيكل عن «طابور خامس» لأنه لم يسمِّ حزب الله. وتخلص إلى أنّ «لا عودة إلى الوراء» لا قيمة لها إلا بدعم مستدام: على بيروت أن تثبت قدرتها على الحكم، وعلى واشنطن أن تثبت أنّ وعودها تتجاوز البيانات."
+   },
+   "quote": {
+    "text": "لا يمكن أن تكون حزبًا سياسيًا وميليشيا في الوقت نفسه",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261210-tamir-hayman-arab-public-israel-representatives-knesset-really-supporters",
+   "slug": "tamir-hayman-arab-public-israel-representatives-knesset-really-supporters",
+   "date": "2026-12-10",
+   "writer": "tamir-hayman",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "en",
+   "title": {
+    "en": "The Arab public in Israel and its representatives in the Knesset: are they really 'supporters of terrorism'?",
+    "ar": "الجمهور العربي في إسرائيل وممثّلوه في الكنيست: هل هم حقاً «داعمون للإرهاب»؟"
+   },
+   "outlet": {
+    "en": "INSS (Institute for National Security Studies)",
+    "ar": "معهد دراسات الأمن القومي الإسرائيلي"
+   },
+   "url": "https://www.inss.org.il/publication/arabs-in-israel/",
+   "summary": {
+    "en": "Tamir Hayman argues that the 26th Knesset election and the reactions to it exposed deep tension between Israel's Jewish society and its Arab citizens, a national-security challenge that, left unaddressed, could push a large part of the Arab public toward separatist nationalism, subversion and even organised terrorism.\n\nHe writes that political interest and racism are only partial explanations: the root problem is fierce opposition to the Palestinian identity of Arab citizens, which breeds suspicion and a zero-sum mindset. He notes that most Arab citizens prefer Israeli citizenship, while the Arab parties' positions anger many Jews.\n\nHe compares four alternatives: an Arab politics focused on welfare and religion without a Palestinian national agenda; gradual social integration; annexation of Judea and Samaria with two civil statuses, which he says would cause a dangerous security and international crisis; and a state of all its citizens, which he says would create an Arab majority. He recommends combining the first two, and argues that the first practical step is a government with Arab participation or the support of the Arab parties, warning that continued exclusion will deepen alienation.",
+    "ar": "يرى تامير هايمان أنّ انتخابات الكنيست السادس والعشرين وردود الفعل عليها كشفت توتّراً عميقاً بين المجتمع اليهودي في إسرائيل ومواطنيها العرب، وهو تحدٍّ للأمن القومي قد يدفع، إن لم يُعالَج، جزءاً كبيراً من الجمهور العربي نحو قومية انفصالية وتخريب بل وإرهاب منظّم.\n\nويكتب أنّ المصلحة السياسية والعنصرية تفسيران جزئيان فقط، وأنّ أصل المشكلة هو المعارضة الشديدة للهوية الفلسطينية للمواطنين العرب، ما يولّد الريبة وعقلية «الربح والخسارة المطلقين». ويشير إلى أنّ معظم المواطنين العرب يفضّلون الجنسية الإسرائيلية، فيما تثير مواقف الأحزاب العربية غضب كثير من اليهود.\n\nويقارن بين أربعة بدائل: سياسة عربية تركّز على الرفاه والدين بلا أجندة وطنية فلسطينية؛ واندماج اجتماعي تدريجي؛ وضمّ يهودا والسامرة مع وضعين مدنيين، وهو ما يرى أنه سيسبّب أزمة أمنية ودولية خطيرة؛ ودولة جميع مواطنيها، التي يرى أنها ستنشئ أغلبية عربية. ويوصي بالجمع بين البديلين الأولين، معتبراً أنّ الخطوة العملية الأولى هي حكومة بمشاركة عربية أو بدعم الأحزاب العربية، ومحذّراً من أنّ استمرار الإقصاء سيعمّق الاغتراب."
+   },
+   "quote": {
+    "text": "The root problem is fierce opposition to the Palestinian identity of the country's Arab citizens.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261210-sirwan-anwar-majid-baghdad-erbil-dispute-powers-mediation-test-constitution",
+   "slug": "sirwan-anwar-majid-baghdad-erbil-dispute-powers-mediation-test-constitution",
+   "date": "2026-12-10",
+   "writer": "sirwan-anwar-majid",
+   "type": "opinion",
+   "theater": "iraq",
+   "lang": "ar",
+   "title": {
+    "en": "Baghdad and Erbil between a dispute over powers, mediation by Ankara, Tehran, Paris and Washington, and a test of the constitution",
+    "ar": "بغداد وأربيل بين صراع الصلاحيات ووساطات أنقرة وطهران وباريس وواشنطن واختبار الدستور"
+   },
+   "outlet": {
+    "en": "Rudaw Arabic",
+    "ar": "روداو عربية"
+   },
+   "url": "https://www.rudawarabia.net/arabic/categories/opinion/1370054/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%A3%D8%B1%D8%A8%D9%8A%D9%84-%D8%A8%D9%8A%D9%86-%D8%B5%D8%B1%D8%A7%D8%B9-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%AD%D9%8A%D8%A7%D8%AA-%D9%88%D9%88%D8%B3%D8%A7%D8%B7%D8%A7%D8%AA-%D8%A3%D9%86%D9%82%D8%B1%D8%A9-%D9%88%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D9%88%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D9%88%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%88%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1",
+   "summary": {
+    "en": "Sirwan Anwar Majid argues that the dispute between Baghdad and Erbil is about the federal system and the 2005 constitution, not only oil revenue or border crossings.\n\nHe sets out Baghdad's five demands, on oil production, ministry oversight of fields, control of crossings, auditing revenue and financial dealings with the budget, and says each must be separated and given its own constitutional basis. He splits the oil file into extraction, sales, audit and distribution, notes that the 2022 Federal Supreme Court ruling did not void every contract, and calls for a comprehensive federal oil and gas law. On borders, he distinguishes sovereignty, federal supervision and executive administration, and proposes a permanent joint security mechanism that bars using troops as political leverage.\n\nHe writes that the 1 December understandings are not implementation without minutes, timelines and oversight, and that mediation by Paris, Washington, Ankara and Tehran can ease tensions but cannot replace an Iraqi agreement. He offers a ten-point roadmap, including joint audits, a written marketing agreement, a stable 2027 budget arrangement and permanent dialogue, and insists that citizens' salaries and services must not be used as bargaining chips.",
+    "ar": "يرى سيروان أنور مجيد أنّ الخلاف بين بغداد وأربيل يتعلّق بالنظام الاتحادي ودستور 2005، لا بإيرادات النفط أو المنافذ الحدودية وحدها.\n\nويعرض مطالب بغداد الخمسة، في إنتاج النفط ورقابة الوزارة على الحقول والسيطرة على المنافذ وتدقيق الإيرادات والتعاملات المالية مع الموازنة، ويرى وجوب الفصل بينها وإعطاء كلٍّ منها سنده الدستوري. ويقسّم ملف النفط إلى الاستخراج والبيع والتدقيق والتوزيع، ويشير إلى أنّ حكم المحكمة الاتحادية العليا عام 2022 لم يُبطل كل العقود، ويدعو إلى قانون اتحادي شامل للنفط والغاز. وفي ملف الحدود، يميّز بين السيادة والإشراف الاتحادي والإدارة التنفيذية، ويقترح آلية أمنية مشتركة دائمة تمنع استخدام القوات ورقةً سياسية.\n\nويكتب أنّ تفاهمات الأول من كانون الأول لا تعني التنفيذ من دون محاضر وجداول زمنية ورقابة، وأنّ وساطات باريس وواشنطن وأنقرة وطهران قد تخفّف التوتّر لكنها لا تحلّ محلّ اتفاق عراقي. ويقدّم خريطة طريق من عشر نقاط، منها التدقيق المشترك واتفاق تسويق مكتوب وترتيب مستقرّ لموازنة 2027 وحوار دائم، ويشدّد على ألّا تتحوّل رواتب المواطنين وخدماتهم إلى ورقة مساومة."
+   }
+  },
   {
    "id": "20261210-shuki-friedman-government-task-day-one-re-legitimising-israel",
    "slug": "shuki-friedman-government-task-day-one-re-legitimising-israel",
@@ -513,6 +709,28 @@
    }
   },
   {
+   "id": "20261210-noofal-gawad-when-world-misread-houthi-iranian-threat-yemen",
+   "slug": "noofal-gawad-when-world-misread-houthi-iranian-threat-yemen",
+   "date": "2026-12-10",
+   "writer": "noofal-gawad",
+   "type": "opinion",
+   "theater": "saudi",
+   "lang": "en",
+   "title": {
+    "en": "When the world misread the Houthi and Iranian threat in Yemen",
+    "ar": "حين أساء العالم قراءة التهديد الحوثي والإيراني في اليمن"
+   },
+   "outlet": {
+    "en": "Arab News",
+    "ar": "عرب نيوز"
+   },
+   "url": "https://www.arabnews.com/opinion/when-the-world-misread-the-houthi-and-iranian-threat-in-yemen-3015739",
+   "summary": {
+    "en": "Noofal Gawad argues that Western diplomacy has repeatedly misread the Houthi conflict as a crisis of political representation, a sectarian minority's grievance or a power-sharing struggle, missing what the group has done to Yemenis and its ties to Iran's Revolutionary Guard.\n\nDrawing on his diplomatic experience, he contends that the Houthis exploited political participation, from Hussein Badr al-Din al-Houthi's seat in parliament in the 1990s to the National Dialogue, before seizing Sanaa by force in September 2014 with the backing, he says, of the Revolutionary Guard and Hezbollah. Like Iraq's Popular Mobilisation Forces and Hezbollah, he argues, the group rejects the state's monopoly on arms, and its doctrine of hereditary rule makes power-sharing unworkable.\n\nHe writes that international efforts to integrate the group let it consolidate control and build up weapons, and that the conflict now threatens Bab al-Mandab, food security and Saudi Arabia. He warns that Houthi control could turn Yemen into a base for Iranian-linked missiles, citing what he calls confirmed diplomatic information about nuclear-programme parts moved to Kamaran Island in July 2025, and concludes that ending Iranian support is an international responsibility.",
+    "ar": "يرى نوفل جواد أنّ الدبلوماسية الغربية أساءت مراراً قراءة الصراع مع الحوثيين، فعدّته أزمة تمثيل سياسي أو مظلومية أقلية طائفية أو صراعاً على تقاسم السلطة، متجاهلةً ما فعلته الجماعة باليمنيين وصلاتها بالحرس الثوري الإيراني.\n\nواستناداً إلى خبرته الدبلوماسية، يؤكّد أنّ الحوثيين استغلّوا المشاركة السياسية، من مقعد حسين بدر الدين الحوثي في البرلمان في التسعينيات إلى مؤتمر الحوار الوطني، قبل أن يستولوا على صنعاء بالقوة في أيلول 2014 بدعم، كما يقول، من الحرس الثوري وحزب الله. ويرى أنّ الجماعة، مثل الحشد الشعبي في العراق وحزب الله، ترفض احتكار الدولة للسلاح، وأنّ عقيدتها في الحكم الوراثي تجعل تقاسم السلطة غير قابل للتطبيق.\n\nويكتب أنّ المساعي الدولية لدمج الجماعة مكّنتها من ترسيخ سيطرتها ومراكمة السلاح، وأنّ الصراع بات يهدّد باب المندب والأمن الغذائي والسعودية. ويحذّر من أنّ سيطرة الحوثيين قد تجعل اليمن قاعدة لصواريخ مرتبطة بإيران، مستشهداً بما يسمّيه معلومات دبلوماسية مؤكّدة عن نقل أجزاء من البرنامج النووي إلى جزيرة كمران في تموز 2025، ويخلص إلى أنّ إنهاء الدعم الإيراني مسؤولية دولية."
+   }
+  },
+  {
    "id": "20261210-mohammed-faisal-al-dosari-divergent-approaches-steadfast-humanitarian-path",
    "slug": "mohammed-faisal-al-dosari-divergent-approaches-steadfast-humanitarian-path",
    "date": "2026-12-10",
@@ -536,6 +754,28 @@
    "quote": {
     "text": "قد اختارت الإمارات إنهاء مشاركتها في المباحثات المتعلقة بمستقبل السودان، مع مواصلة دعم المبادرات الإقليمية والدولية الرامية إلى إنهاء الحرب.",
     "lang": "ar"
+   }
+  },
+  {
+   "id": "20261210-michael-tomasky-looks-like-dems-effort-cut-off-iran-war",
+   "slug": "michael-tomasky-looks-like-dems-effort-cut-off-iran-war",
+   "date": "2026-12-10",
+   "writer": "michael-tomasky",
+   "type": "analysis",
+   "theater": "usa",
+   "lang": "en",
+   "title": {
+    "en": "Looks like the Dems' effort to cut off Iran war funding has gone pffft",
+    "ar": "يبدو أنّ مسعى الديمقراطيين لقطع تمويل الحرب على إيران قد تبخّر"
+   },
+   "outlet": {
+    "en": "The New Republic",
+    "ar": "ذا نيو ريبابليك"
+   },
+   "url": "https://newrepublic.com/post/218841/duckworth-iran-war-funding-shutdown",
+   "summary": {
+    "en": "Michael Tomasky argues that the Democrats' pledge to cut off funding for the Iran war, using the 11 December government funding deadline and the threat of a shutdown, looks much harder to deliver as the deadline nears.\n\nHe notes that the House passed a stopgap funding bill that does not address Iran, and that many Democrats prefer to wait until they hold a majority next year. Senators Tammy Duckworth, Tim Kaine and Jeff Merkley were still negotiating with the White House over an amendment barring Pentagon spending on offensive operations, including the naval blockade of Iran, which the White House calls defensive.\n\nHe describes Democratic divisions, with Senator Chris Coons and Representative Rosa DeLauro opposing a shutdown, and arguments on both sides about who voters would blame. If the White House wins over the three senators on the blockade, he writes, the amendment is deferred to next year, and even then the Senate's 60-vote threshold would require five Republicans to break with Trump.",
+    "ar": "يرى مايكل توماسكي أنّ تعهّد الديمقراطيين بقطع تمويل الحرب على إيران، مستخدمين موعد 11 كانون الأول لتمويل الحكومة والتهديد بإغلاقها، يبدو أصعب تحقيقاً كلّما اقترب الموعد.\n\nويشير إلى أنّ مجلس النواب أقرّ مشروع تمويل مؤقّت لا يتناول إيران، وأنّ كثيراً من الديمقراطيين يفضّلون الانتظار حتى يملكوا الأغلبية العام المقبل. وكان أعضاء مجلس الشيوخ تامي داكوورث وتيم كين وجيف ميركلي لا يزالون يفاوضون البيت الأبيض على تعديل يحظر إنفاق البنتاغون على العمليات الهجومية، بما فيها الحصار البحري على إيران الذي يصفه البيت الأبيض بأنه دفاعي.\n\nويصف انقسامات الديمقراطيين، إذ يعارض السيناتور كريس كونز والنائبة روزا ديلاورو إغلاق الحكومة، مع حجج متقابلة حول من سيحمّله الناخبون المسؤولية. ويكتب أنّه إذا استمال البيت الأبيض الأعضاء الثلاثة في مسألة الحصار، يُرحَّل التعديل إلى العام المقبل، وحتى حينها يتطلّب نصاب الستين صوتاً في مجلس الشيوخ انشقاق خمسة جمهوريين عن ترامب."
    }
   },
   {
@@ -587,6 +827,106 @@
    },
    "quote": {
     "text": "يفجر 'حزب الله' الداخل بقرار إيراني، ويقدم بنيته على مذبح توظيفاته بعناوين داخلية يسعى من خلالها إلى الحفاظ على نفوذه ومكاسبه ما بعد العام 2000",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261210-eskandar-sadeghi-boroujerdi-irans-old-guard-politics-wartime-succession",
+   "slug": "eskandar-sadeghi-boroujerdi-irans-old-guard-politics-wartime-succession",
+   "date": "2026-12-10",
+   "writer": "eskandar-sadeghi-boroujerdi",
+   "type": "analysis",
+   "theater": "iran",
+   "lang": "en",
+   "title": {
+    "en": "Iran's old guard and the politics of wartime succession",
+    "ar": "الحرس القديم في إيران وسياسة الخلافة في زمن الحرب"
+   },
+   "outlet": {
+    "en": "Middle East Research and Information Project (MERIP)",
+    "ar": "مشروع أبحاث ومعلومات الشرق الأوسط (ميريب)"
+   },
+   "url": "https://www.merip.org/2026/12/irans-old-guard-and-the-politics-of-wartime-succession/",
+   "summary": {
+    "en": "Eskandar Sadeghi-Boroujerdi argues that Iran's political system has shown remarkable resilience through two wars with the United States and Israel in under two years, and that continuity and upheaval coexist.\n\nHe writes that Mojtaba Khamenei, who succeeded his father after Ali Khamenei was killed on the first day of the 2026 war, lacks his father's authority and depends on the networks of the old security and political guard. Decapitation, he argues, produced neither the collapse nor the more compliant government Washington expected.\n\nThe Supreme National Security Council, he says, has become the de facto centre of wartime decision-making, subject to the leader's approval, leaving President Masoud Pezeshkian outnumbered by conservatives and security officials. Once the fiercest fighting eased, factional competition returned; reformists still see room for gradual change, but their influence over national security remains limited. He describes hardline attacks on the Islamabad memorandum with Washington, which he considers effectively defunct, and concludes that the succession has not produced renewal: the Islamic Republic's institutions have reproduced themselves without consolidating authority in the new leader's hands.",
+    "ar": "يرى إسكندر صادقي بروجردي أنّ النظام السياسي الإيراني أبدى صموداً لافتاً خلال حربين مع الولايات المتحدة وإسرائيل في أقلّ من عامين، وأنّ الاستمرارية والاضطراب يتعايشان فيه.\n\nويكتب أنّ مجتبى خامنئي، الذي خلف والده بعد مقتل علي خامنئي في اليوم الأول من حرب 2026، يفتقر إلى سلطة والده ويعتمد على شبكات الحرس القديم الأمني والسياسي. ويرى أنّ قطع رأس القيادة لم يُفضِ إلى الانهيار ولا إلى الحكومة الأكثر طواعية التي توقّعتها واشنطن.\n\nويقول إنّ المجلس الأعلى للأمن القومي صار المركز الفعلي لقرارات زمن الحرب، رهناً بموافقة المرشد، ما ترك الرئيس مسعود بزشكيان في موقع الأقلية أمام المحافظين والمسؤولين الأمنيين. ومع انحسار أشدّ المعارك عاد التنافس بين الأجنحة؛ ولا يزال الإصلاحيون يرون مجالاً لتغيير تدريجي، لكن نفوذهم في الأمن القومي يبقى محدوداً. ويصف هجوم المتشدّدين على مذكّرة إسلام آباد مع واشنطن التي يعدّها منتهية فعلياً، ويخلص إلى أنّ الخلافة لم تُنتج تجديداً: فقد أعادت مؤسسات الجمهورية الإسلامية إنتاج نفسها من دون أن تتركّز السلطة في يد المرشد الجديد."
+   }
+  },
+  {
+   "id": "20261210-david-daoud-hezbollah-needs-lebanon-fear-war-group-cannot-afford",
+   "slug": "david-daoud-hezbollah-needs-lebanon-fear-war-group-cannot-afford",
+   "date": "2026-12-10",
+   "writer": "david-daoud",
+   "type": "analysis",
+   "theater": "lebanon",
+   "lang": "en",
+   "title": {
+    "en": "Hezbollah needs Lebanon to fear a war the group cannot afford",
+    "ar": "حزب الله يحتاج إلى أن يخشى لبنان حرباً لا يستطيع الحزب تحمّلها"
+   },
+   "outlet": {
+    "en": "The Levantine Ledger",
+    "ar": "ذا ليفانتاين ليدجر"
+   },
+   "url": "https://levantineledger.substack.com/p/hezbollah-needs-lebanon-to-fear-a",
+   "summary": {
+    "en": "David Daoud argues that Hezbollah should, for once, be taken at its word when Naim Qassem says it does not want civil strife: not because it has become a responsible actor, but because a civil war could threaten its survival. What it wants, he writes, is for Lebanon to fear one, so that Beirut stops encroaching on its military prerogatives.\n\nHe traces the Dahr al-Baidar case: the 5 October seizure of nearly 800 kilograms of explosives, Hezbollah's claim of ownership and demands, the cabinet's October postponement, the military prosecutor's charges against 13 people, the 1 December referral to the Judicial Council and President Aoun's signature on 8 December, followed by protests and roadblocks. Each prosecution, he argues, erodes Hezbollah's impunity and sets a precedent for gradual disarmament under the 2 March cabinet decision.\n\nHe recalls May 2008, when Hezbollah seized west Beirut and won a veto at Doha, but argues it is weaker now: experienced fighters killed, rockets depleted, the Syrian route gone, Iran strained, allies drifting and Shiites split. A civil war would leave it facing determined rivals and a less restrained Israel. He warns that one incident could turn intimidation into a war Hezbollah cannot control.",
+    "ar": "يرى ديفيد داود أنّ حزب الله يستحقّ، هذه المرة، أن يُصدَّق حين يقول نعيم قاسم إنه لا يريد فتنة أهلية: لا لأنه صار طرفاً مسؤولاً، بل لأنّ حرباً أهلية قد تهدّد بقاءه. ويكتب أنّ ما يريده هو أن يخشى لبنان هذه الحرب، كي تكفّ بيروت عن المسّ بامتيازاته العسكرية.\n\nويتتبّع قضية ضهر البيدر: ضبط نحو 800 كيلوغرام من المتفجّرات في 5 تشرين الأول، وإعلان الحزب ملكيّتها ومطالبه، وتأجيل الحكومة في تشرين الأول، وادّعاء النيابة العامة العسكرية على 13 شخصاً، ثم إحالة الملف إلى المجلس العدلي في 1 كانون الأول وتوقيع الرئيس عون في 8 كانون الأول، وما تلاه من احتجاجات وقطع طرق. ويرى أنّ كل ملاحقة تنال من حصانة الحزب وتؤسّس لسابقة نزع تدريجي للسلاح بموجب قرار الحكومة في 2 آذار.\n\nويستعيد أيار 2008 حين اجتاح الحزب بيروت الغربية ونال حق النقض في الدوحة، لكنه يرى أنه أضعف اليوم: مقاتلون مخضرمون قُتلوا، وصواريخ استُنزفت، وطريق سوريا أُغلق، وإيران مُنهَكة، وحلفاء يبتعدون، وشيعة منقسمون. والحرب الأهلية ستتركه في مواجهة خصوم مصمّمين وإسرائيل أقلّ تقيّداً. ويحذّر من أنّ حادثة واحدة قد تحوّل الترهيب إلى حرب لا يستطيع الحزب ضبطها."
+   },
+   "quote": {
+    "text": "But Hezbollah has little interest in escalating into a full-blown civil war.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261210-amit-segal-change-government-change-will-bring-not-what-people",
+   "slug": "amit-segal-change-government-change-will-bring-not-what-people",
+   "date": "2026-12-10",
+   "writer": "amit-segal",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "en",
+   "title": {
+    "en": "The 'change' the government of change will bring is not what people expect",
+    "ar": "«التغيير» الذي ستأتي به حكومة التغيير ليس ما يتوقّعه الناس"
+   },
+   "outlet": {
+    "en": "Israel Hayom",
+    "ar": "يسرائيل هيوم"
+   },
+   "url": "https://www.israelhayom.com/2026/12/10/the-change-the-government-of-change-will-bring-is-not-what-people-expect/",
+   "summary": {
+    "en": "Amit Segal asks what will actually change under Gadi Eisenkot's government, since both the outgoing and incoming prime ministers stressed their differences before the election.\n\nOn foreign policy he sees continuity: Netanyahu advanced the Trump plan, which Eisenkot welcomed, worked toward agreements with Syria and Lebanon, and weighed strikes in Iran, to which Eisenkot objected over timing rather than substance. Public opinion and the fronts, he argues, will not allow a significant departure. He doubts the new government will withdraw from settlements or move toward a Palestinian state.\n\nAt home, he writes, the real change will be to reverse what the previous government changed, so the change is a return to the old arrangements. He argues that United Torah Judaism joined the government mainly to break up the right-wing bloc rather than over the draft, with Shas, which stayed out, as the control case, and he expects the courts, the attorney general, the media and the Knesset to resist the new government's moves on the security services, draft exemptions and coalition funds.",
+    "ar": "يسأل عميت سيغال عمّا سيتغيّر فعلاً في ظلّ حكومة غادي آيزنكوت، بعدما شدّد رئيسا الحكومة المنتهية ولايته والقادم على خلافاتهما قبل الانتخابات.\n\nفي السياسة الخارجية يرى استمرارية: فقد دفع نتنياهو خطة ترامب التي رحّب بها آيزنكوت، وعمل على اتفاقات مع سوريا ولبنان، ودرس ضربات في إيران اعترض عليها آيزنكوت من حيث التوقيت لا المضمون. ويرى أنّ الرأي العام والجبهات لن تسمح بابتعاد كبير عن هذا الخط، ويشكّك في أن تنسحب الحكومة الجديدة من المستوطنات أو تتّجه نحو دولة فلسطينية.\n\nأما في الداخل، فيكتب أنّ التغيير الحقيقي سيكون إلغاء ما غيّرته الحكومة السابقة، أي العودة إلى الترتيبات القديمة. ويرى أنّ حزب «يهدوت هتوراه» انضمّ إلى الحكومة أساساً لتفكيك كتلة اليمين لا بسبب قانون التجنيد، مستشهداً بحزب «شاس» الذي بقي خارجها، ويتوقّع أن تقاوم المحاكم والمستشارة القضائية والإعلام والكنيست تحرّكات الحكومة الجديدة في ملفات الأجهزة الأمنية وإعفاءات التجنيد وأموال الائتلاف."
+   },
+   "quote": {
+    "text": "Netanyahu is leaving, but the Israeli public remains.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261210-abdulkhaleq-abdulla-uae-india-why-india-failing-defend-vital-interests",
+   "slug": "abdulkhaleq-abdulla-uae-india-why-india-failing-defend-vital-interests",
+   "date": "2026-12-10",
+   "writer": "abdulkhaleq-abdulla",
+   "type": "opinion",
+   "theater": "uae",
+   "lang": "ar",
+   "title": {
+    "en": "The UAE and India: why is India failing to defend its vital interests in the UAE?",
+    "ar": "الإمارات والهند.. لماذا تتقاعس الهند عن الدفاع عن مصالحها الحيوية في الإمارات؟"
+   },
+   "outlet": {
+    "en": "Al-Ain News",
+    "ar": "العين الإخبارية"
+   },
+   "url": "https://al-ain.com/article/uae-india-relationship",
+   "summary": {
+    "en": "Abdulkhaleq Abdulla writes that a dialogue between India, an established great power, and the UAE, a rising middle power, should go beyond trade and investment to how both can help shape the emerging regional and international order, the question raised in meetings in New Delhi during a tour by the Emirates Center for Strategic Studies and Research.\n\nHe sets out the depth of ties, from the 2022 economic partnership agreement and a May 2026 defence framework to I2U2, BRICS and the India-Middle East-Europe corridor, but argues that many agreements do not mean matching strategic visions on security. Two issues need frank discussion, he says: how far New Delhi understands the UAE's security concerns about Iran after the 2026 war, and whether India is ready for a larger role in Gulf security.\n\nHe cites the 4.4 million Indians in the UAE, their remittances and Indian business there, all exposed when the UAE was hit by Iranian missiles and drones. He does not ask India to confront Iran militarily or send troops, but to use its diplomatic weight to deter Iranian aggression and name Iran, and proposes an annual UAE-India intellectual dialogue, arguing that partnerships are judged by standing together in danger.",
+    "ar": "يكتب عبدالخالق عبدالله أنّ الحوار بين الهند، القوة الكبرى الراسخة، والإمارات، القوة المتوسطة الصاعدة، ينبغي أن يتجاوز التجارة والاستثمار إلى كيفية إسهامهما في تشكيل النظام الإقليمي والدولي الناشئ، وهو السؤال الذي طُرح في لقاءات نيودلهي خلال جولة لمركز الإمارات للدراسات والبحوث الاستراتيجية.\n\nويعرض عمق العلاقات، من اتفاقية الشراكة الاقتصادية عام 2022 وإطار الشراكة الدفاعية في أيار 2026 إلى مجموعة I2U2 و«بريكس» والممرّ الاقتصادي بين الهند والشرق الأوسط وأوروبا، لكنه يرى أنّ كثرة الاتفاقات لا تعني تطابق الرؤى الاستراتيجية في الأمن. ويقول إنّ مسألتين تحتاجان إلى نقاش صريح: مدى فهم نيودلهي للهواجس الأمنية الإماراتية من إيران بعد حرب 2026، ومدى استعداد الهند لدور أكبر في أمن الخليج.\n\nويستشهد بـ4.4 ملايين هندي في الإمارات وتحويلاتهم والأعمال الهندية فيها، وقد تعرّضت كلّها للخطر حين استُهدفت الإمارات بالصواريخ والمسيّرات الإيرانية. ولا يطلب من الهند مواجهة إيران عسكرياً أو إرسال قوات، بل استخدام ثقلها الدبلوماسي لردع العدوان الإيراني وتسمية إيران، ويقترح حواراً فكرياً سنوياً بين البلدين، معتبراً أنّ الشراكات تُقاس بالوقوف معاً عند الخطر."
+   },
+   "quote": {
+    "text": "إن أمن الخليج العربي مصلحة عالمية مشتركة، وليس مسؤولية أمريكية خالصة، ولا عبئًا ينبغي أن تتحمله دول الخليج العربي وحدها.",
     "lang": "ar"
    }
   },
