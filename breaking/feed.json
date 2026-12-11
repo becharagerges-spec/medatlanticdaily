@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-11T20:07:51Z",
+ "updated": "2026-12-11T22:07:52Z",
  "items": [
+  {
+   "id": "20261211-2121-scotus-us-attorneys",
+   "time": "2026-12-11T21:21:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "The US Supreme Court agrees to decide whether Trump can bypass the Senate to install US attorneys, after appeals courts disqualified his picks in Nevada and upstate New York, per Politico.",
+   "ar": "المحكمة العليا الأميركية توافق على البتّ في ما إذا كان بإمكان ترامب تجاوز مجلس الشيوخ لتعيين مدّعين فدراليين، بعد أن أبطلت محاكم الاستئناف تعيينات له في نيفادا وشمال نيويورك، بحسب «بوليتيكو».",
+   "source": {
+    "name": "Politico"
+   }
+  },
+  {
+   "id": "20261211-2119-trump-saudi-nuclear-abraham",
+   "time": "2026-12-11T21:19:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Trump is withholding final approval of a US civil nuclear deal with Saudi Arabia until Riyadh joins the Abraham Accords, a senior US official tells the Wall Street Journal.",
+   "ar": "ترامب يحجب الموافقة النهائية على اتفاق نووي مدني أميركي مع السعودية إلى أن تنضمّ الرياض إلى اتفاقات أبراهام، بحسب مسؤول أميركي رفيع لصحيفة «وول ستريت جورنال».",
+   "source": {
+    "name": "Wall Street Journal via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/trump-said-doubling-down-on-abraham-accords-condition-for-saudi-nuclear-deal/"
+   }
+  },
+  {
+   "id": "20261211-2044-lapid-abdelatty-call",
+   "time": "2026-12-11T20:44:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Israeli Foreign Minister Yair Lapid says he spoke with Egyptian Foreign Minister Badr Abdelatty and they agreed to meet soon, the highest-level contact between the two countries in years.",
+   "ar": "وزير الخارجية الإسرائيلي يائير لابيد يقول إنه تحدّث مع وزير الخارجية المصري بدر عبد العاطي واتفقا على لقاء قريب، في أرفع تواصل بين البلدين منذ سنوات.",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/lapid-holds-rare-call-with-egyptian-foreign-minister-says-they-agreed-to-meet-soon/"
+   }
+  },
+  {
+   "id": "20261211-2021-irgc-rejects-us-medicine",
+   "time": "2026-12-11T20:21:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards rejected a US offer to help deliver hundreds of millions of dollars of Gulf-funded medicine to curb Iran's flu outbreak, Axios reports.",
+   "ar": "الحرس الثوري الإيراني رفض عرضاً أميركياً للمساعدة في إيصال أدوية بمئات ملايين الدولارات تموّلها دول خليجية لاحتواء تفشّي الإنفلونزا في إيران، بحسب موقع «أكسيوس».",
+   "source": {
+    "name": "Axios via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/iran-said-to-reject-us-offer-to-deliver-medicine-to-curb-flu-outbreak/"
+   }
+  },
   {
    "id": "20261211-1947-liberia-gaza-isf",
    "time": "2026-12-11T19:47:00Z",
@@ -1746,54 +1793,6 @@
    "source": {
     "name": "Kyiv Independent",
     "url": "https://kyivindependent.com/russian-attacks-kill-4-injure-41-across-ukraine-over-past-day-as-chernivtsi-oblast-on-romanian-moldovan-borders-targeted/"
-   }
-  },
-  {
-   "id": "20261209-0931-qabalan-accuses-aoun",
-   "time": "2026-12-09T09:31:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Lebanon's Jaafari Mufti Sheikh Ahmad Qabalan accuses the government of pushing Lebanon toward civil strife, attacks President Aoun, and urges army chief Rudolf Haykal to keep the army neutral, per Beirut 24.",
-   "ar": "المفتي الجعفري الممتاز الشيخ أحمد قبلان يتّهم السلطة التنفيذية بدفع لبنان نحو فتنة أهلية، ويهاجم الرئيس عون، ويدعو قائد الجيش رودولف هيكل إلى الحفاظ على حياد المؤسسة العسكرية (Beirut 24).",
-   "source": {
-    "name": "Beirut 24",
-    "url": "https://www.beirut24.org/2026/12/09/%D9%82%D8%A8%D9%84%D8%A7%D9%86-%D9%8A%D8%AA%D9%91%D9%87%D9%85-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9-%D8%A8%D8%AF%D9%81%D8%B9-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%86%D8%AD%D9%88-%D8%A7%D9%84%D9%81%D8%AA/"
-   }
-  },
-  {
-   "id": "20261209-0917-army-reopens-beirut-roads",
-   "time": "2026-12-09T09:17:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Lebanon's army and security forces reopen most roads in and around Beirut after protests spread for the first time beyond Shiite areas, closing the Beirut-Damascus highway at Chtoura and the Metn highway.",
-   "ar": "الجيش والقوى الأمنية في لبنان يعيدون فتح معظم الطرقات في بيروت ومحيطها، بعدما امتدّت الاحتجاجات للمرة الأولى خارج المناطق الشيعية وأُقفل طريق بيروت–دمشق في شتورا وأوتوستراد المتن.",
-   "source": {
-    "name": "Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324310-army-reopens-roads-in-and-around-beirut-blocked-by-hezbollah-supporters"
-   }
-  },
-  {
-   "id": "20261209-0904-knesset-repeals-judicial-selection",
-   "time": "2026-12-09T09:04:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "The Knesset votes 65–44 in final readings to repeal the Netanyahu coalition's change to the Judicial Selection Committee, the first major legislative win for Gadi Eisenkot's bloc.",
-   "ar": "الكنيست يصوّت بأغلبية 65 مقابل 44 بالقراءتين الثانية والثالثة على إلغاء تعديل ائتلاف نتنياهو لتركيبة لجنة تعيين القضاة، في أول انتصار تشريعي كبير لكتلة غادي آيزنكوت.",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog-december-09-2026/"
-   }
-  },
-  {
-   "id": "20261209-0836-zelensky-trump-ukraine-win",
-   "time": "2026-12-09T08:36:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelensky tells Politico the Trump administration does not want Ukraine to win, says some US decisions cost Ukrainian lives, and cites two to three months without US Patriot missiles.",
-   "ar": "زيلينسكي يقول لـ«بوليتيكو» إن إدارة ترامب لا تريد انتصار أوكرانيا، وإن بعض القرارات الأميركية كلّفت أرواحاً أوكرانية، مشيراً إلى شهرين أو ثلاثة من دون صواريخ «باتريوت» أميركية.",
-   "source": {
-    "name": "Politico Europe",
-    "url": "https://www.politico.eu/article/volodymyr-zelenskyy-donald-trump-ukraine/"
    }
   }
  ]
