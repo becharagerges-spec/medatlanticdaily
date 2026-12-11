@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-11T04:08:36Z",
+ "updated": "2026-12-11T05:08:02Z",
  "items": [
+  {
+   "id": "20261211-0452-brent-falls-2pct",
+   "time": "2026-12-11T04:52:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Brent crude falls 2.1% to $88.32 a barrel and WTI 2.2% to $80.09 in Friday trading, as fears of a prolonged Middle East conflict ease.",
+   "ar": "خام برنت يتراجع 2.1% إلى 88.32 دولاراً للبرميل وخام غرب تكساس 2.2% إلى 80.09 دولاراً في تداولات الجمعة، مع تراجع المخاوف من نزاع طويل في الشرق الأوسط.",
+   "source": {
+    "name": "APA",
+    "url": "https://en.apa.az/energy-and-industry/brent-crude-oil-price-falls-to-88-541569"
+   }
+  },
   {
    "id": "20261211-0353-coalition-houthi-drones-riyadh",
    "time": "2026-12-11T03:53:00Z",
@@ -11,6 +23,18 @@
    "source": {
     "name": "Arab News",
     "url": "https://www.arabnews.com/saudi-arabia/saudi-coalition-destroys-two-houthi-drones-targeting-riyadh-3016074"
+   }
+  },
+  {
+   "id": "20261211-0311-netanyahu-kaplan-protest",
+   "time": "2026-12-11T03:11:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Opposition leader Benjamin Netanyahu accuses Prime Minister Gadi Eisenkot of seeking a dictatorship and calls supporters to protest on Jerusalem's Kaplan Street at 8:30 p.m. Saturday, per the Jerusalem Post.",
+   "ar": "زعيم المعارضة بنيامين نتنياهو يتّهم رئيس الحكومة غادي آيزنكوت بالسعي إلى ديكتاتورية ويدعو أنصاره إلى التظاهر في شارع كابلان في القدس عند الساعة 8:30 مساء السبت، بحسب «جيروزاليم بوست».",
+   "source": {
+    "name": "The Jerusalem Post",
+    "url": "https://www.jpost.com/israel-election-2026/2026-12-11/live-updates-917843"
    }
   },
   {
@@ -95,6 +119,18 @@
    "source": {
     "name": "Naharnet",
     "url": "https://naharnet.com/stories/en/324360-salam-says-no-backing-down-in-standoff-with-hezbollah-aoun-lauds-him"
+   }
+  },
+  {
+   "id": "20261210-2246-coalition-denies-sanaa-university",
+   "time": "2026-12-10T22:46:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi-led coalition spokesman Turki al-Maliki denies striking Sanaa University after Houthi claims of three airstrikes, warning the Houthis will bear the consequences of any attack on Saudi civilian sites.",
+   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي ينفي استهداف جامعة صنعاء بعد ادعاءات الحوثيين بثلاث غارات، ويحذّر من أن الحوثيين سيتحمّلون تبعات أي هجوم على منشآت مدنية في المملكة.",
+   "source": {
+    "name": "Arab News",
+    "url": "https://www.arabnews.com/saudi-arabia/coalition-rejects-houthi-allegations-over-sanaa-university-warns-of-consequences-3016049"
    }
   },
   {
@@ -1750,42 +1786,6 @@
    "source": {
     "name": "AFP via RTÉ",
     "url": "https://www.rte.ie/news/world/2026/1208/1602118-germany-politics/"
-   }
-  },
-  {
-   "id": "20261208-0910-lebanon-banks-end-strike",
-   "time": "2026-12-08T09:10:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "The Association of Banks in Lebanon suspends its weekly strike after a meeting with the finance minister produced understandings on outstanding tax and accounting issues.",
-   "ar": "جمعية مصارف لبنان تعلّق إضرابها الأسبوعي بعد اجتماع مع وزير المال أفضى إلى تفاهمات على حلّ القضايا الضريبية والمحاسبية العالقة.",
-   "source": {
-    "name": "Association of Banks in Lebanon via MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1766180"
-   }
-  },
-  {
-   "id": "20261208-0834-zelensky-nato-romania-ships",
-   "time": "2026-12-08T08:34:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelensky says Russia destroyed ships in Romania and NATO allies refused to react, citing fear of escalation, though a full-scale war is already under way in Ukraine.",
-   "ar": "زيلينسكي يقول إن روسيا دمّرت سفناً في رومانيا وإن حلفاء الناتو رفضوا الرد خشية التصعيد، مع أن حرباً شاملة دائرة أصلاً في أوكرانيا.",
-   "source": {
-    "name": "Volodymyr Zelensky on X",
-    "url": "https://x.com/ZelenskyyUa/status/2130219441329762304"
-   }
-  },
-  {
-   "id": "20261208-0741-qatar-condemns-umm-slal",
-   "time": "2026-12-08T07:41:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "Qatar's foreign ministry condemns the attack on its LNG carrier Umm Slal as a 'hostile act' and 'serious escalation' and demands that Iran immediately cease all hostile acts.",
-   "ar": "وزارة الخارجية القطرية تدين استهداف ناقلة الغاز المسال «أم صلال» وتعتبره «عملاً عدائياً» و«تصعيداً خطيراً»، وتطالب إيران بالوقف الفوري لكل الأعمال العدائية.",
-   "source": {
-    "name": "The Peninsula",
-    "url": "https://thepeninsulaqatar.com/article/08/12/2026/qatar-strongly-condemns-irans-targeting-of-qatari-gas-carrier-umm-slal"
    }
   }
  ]
