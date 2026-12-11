@@ -1,13 +1,73 @@
 {
- "updated": "2026-12-10T22:07:51Z",
+ "updated": "2026-12-11T00:08:18Z",
  "items": [
+  {
+   "id": "20261210-2340-eisenkot-security-cabinet",
+   "time": "2026-12-10T23:40:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "In its first decision, Eisenkot's government approves an 8-member security cabinet including Defence Minister Avigdor Liberman, Foreign Minister Yair Lapid and National Security Minister Yair Golan, per The Times of Israel.",
+   "ar": "حكومة آيزنكوت تقرّ في أول قراراتها مجلساً وزارياً أمنياً من 8 أعضاء، بينهم وزير الدفاع أفيغدور ليبرمان والخارجية يائير لابيد والأمن القومي يائير غولان، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/in-first-decision-eisenkot-government-approves-8-member-national-security-cabinet/"
+   }
+  },
+  {
+   "id": "20261210-2319-trump-invites-eisenkot",
+   "time": "2026-12-10T23:19:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Trump says he invited Prime Minister Gadi Eisenkot to the White House after the two spoke and pledged to strengthen bilateral ties, per The Times of Israel.",
+   "ar": "ترامب يقول إنه دعا رئيس الوزراء غادي آيزنكوت إلى البيت الأبيض بعد اتصال تعهّدا فيه تعزيز العلاقات الثنائية، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog-december-10-2026/"
+   }
+  },
+  {
+   "id": "20261210-2304-beirut-clashes-115-hurt",
+   "time": "2026-12-10T23:04:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Protesters burn tyres and throw fireworks at the army and riot police in Beirut after Salam's speech; security forces fire tear gas, and 115 security personnel have been injured in the clashes, per Naharnet.",
+   "ar": "محتجون يحرقون الإطارات ويرمون المفرقعات على الجيش ومكافحة الشغب في بيروت بعد كلمة سلام، والقوى الأمنية تطلق الغاز المسيل للدموع؛ وإصابة 115 عنصراً أمنياً في المواجهات، بحسب «نهارنت».",
+   "source": {
+    "name": "Naharnet",
+    "url": "https://naharnet.com/stories/en/324360-salam-says-no-backing-down-in-standoff-with-hezbollah-aoun-lauds-him"
+   }
+  },
+  {
+   "id": "20261210-2220-aoun-backs-salam",
+   "time": "2026-12-10T22:20:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "President Joseph Aoun backs Salam's address, saying its principles are the principles of governance and calling for solidarity among state institutions to protect civil peace.",
+   "ar": "الرئيس جوزاف عون يؤيد كلمة سلام، معتبراً أن الثوابت التي أكدها هي ثوابت الحكم، ويدعو إلى تضامن مؤسسات الدولة لحماية السلم الأهلي.",
+   "source": {
+    "name": "Saida Online",
+    "url": "https://www.saidaonline.com/322703"
+   }
+  },
+  {
+   "id": "20261210-2155-us-designates-aqap-leaders",
+   "time": "2026-12-10T21:55:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The US State Department designates AQAP emir Sa'ad bin Atef al-Awlaki and Shura member Ibrahim al-Qosi as Specially Designated Global Terrorists.",
+   "ar": "وزارة الخارجية الأميركية تدرج أمير تنظيم «القاعدة في جزيرة العرب» سعد بن عاطف العولقي وعضو مجلس الشورى إبراهيم القوصي على لائحة الإرهابيين العالميين.",
+   "source": {
+    "name": "US State Department",
+    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/terrorist-designation-of-aqap-leaders/"
+   }
+  },
   {
    "id": "20261210-2100-wall-street-selloff",
    "time": "2026-12-10T21:00:00Z",
    "theater": "markets",
    "status": "confirmed",
-   "en": "US stocks slump as inflation and Fed rate-hike fears return: the S&P 500 falls 2.9%, the Dow 1,587 points (3.1%) and the Nasdaq 3%.",
-   "ar": "الأسهم الأميركية تهوي مع عودة المخاوف من التضخم ورفع الفائدة: مؤشر «إس آند بي 500» يتراجع 2.9% و«داو جونز» 1,587 نقطة (3.1%) و«ناسداك» 3%.",
+   "en": "US stocks slump on inflation and Fed rate-hike fears: the S&P 500 falls 2.9%, the Dow 3.1% and the Nasdaq 3%; Nvidia drops 5.5% and big bank stocks enter a bear market.",
+   "ar": "الأسهم الأميركية تهوي مع مخاوف التضخم ورفع الفائدة: «إس آند بي 500» يتراجع 2.9% و«داو جونز» 3.1% و«ناسداك» 3%، و«إنفيديا» تخسر 5.5% وأسهم المصارف الكبرى تدخل سوقاً هابطة.",
    "source": {
     "name": "AP via Yahoo Finance",
     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
@@ -59,6 +119,18 @@
    "source": {
     "name": "Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership"
+   }
+  },
+  {
+   "id": "20261210-1851-salam-no-retreat",
+   "time": "2026-12-10T18:51:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Prime Minister Nawaf Salam says in a televised address that the government will not retreat under pressure or threats and asks Hezbollah to respect its own commitments.",
+   "ar": "رئيس الحكومة نواف سلام يؤكد في كلمة متلفزة أن الحكومة لن تتراجع تحت الضغط والتهديد، ويطالب حزب الله باحترام ما التزم به.",
+   "source": {
+    "name": "Asharq Al-Awsat",
+    "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5351407-%D8%B3%D9%84%D8%A7%D9%85-%D9%84%D8%A7-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D8%B6%D8%BA%D8%B7-%D9%88%D8%A7%D9%84%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%B9%D9%86-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9"
    }
   },
   {
@@ -1715,78 +1787,6 @@
    "source": {
     "name": "Chernihiv City Council via UNN",
     "url": "https://unn.ua/en/news/in-the-chernihiv-region-around-285000-subscribers-were-left-without-electricity-trolleybuses-stopped-operating-in-the-regional-center"
-   }
-  },
-  {
-   "id": "20261208-0244-china-november-exports",
-   "time": "2026-12-08T02:44:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "China's November exports rise 30.2% year on year and imports 41.8%, pushing the trade surplus for the first 11 months of 2026 to a record $1.16 trillion.",
-   "ar": "صادرات الصين ترتفع 30.2% على أساس سنوي في تشرين الثاني والواردات 41.8%، ما يرفع الفائض التجاري في الأشهر الـ11 الأولى من 2026 إلى مستوى قياسي بلغ 1.16 تريليون دولار.",
-   "source": {
-    "name": "AP via ABC News",
-    "url": "https://abcnews.com/Business/wireStory/chinas-trade-surplus-edges-closer-years-record-november-138743614"
-   }
-  },
-  {
-   "id": "20261208-0145-trump-no-need-deal-iran",
-   "time": "2026-12-08T01:45:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump says at the Kennedy Center Honors that Iran is 'at the end of the road' and 'we don't need to deal with Iran anymore. They have no oil.'",
-   "ar": "ترامب يقول على هامش حفل تكريمات مركز كينيدي إن إيران «في نهاية الطريق» و«لم نعد بحاجة إلى التعامل مع إيران، فليس لديها نفط».",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
-   }
-  },
-  {
-   "id": "20261208-0123-asia-stocks-rebound-kospi",
-   "time": "2026-12-08T01:23:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Asian stocks rebound after Monday's Nvidia-led selloff: South Korea's Kospi rises 2%, Hong Kong's Hang Seng 1% and SoftBank shares 7.5%, per AP.",
-   "ar": "الأسهم الآسيوية تنتعش بعد موجة البيع التي قادتها «إنفيديا» يوم الإثنين: مؤشر «كوسبي» الكوري يرتفع 2% و«هانغ سنغ» في هونغ كونغ 1% وسهم «سوفت بنك» 7.5%، بحسب «أسوشيتد برس».",
-   "source": {
-    "name": "AP",
-    "url": "https://www.ksat.com/business/2026/12/08/asian-stocks-advance-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
-   }
-  },
-  {
-   "id": "20261208-0049-democrats-funding-iran-war",
-   "time": "2026-12-08T00:49:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "Democrats are using government funding talks to press for an end to the Iran war ahead of Friday's deadline, as some Republicans resist the .5 trillion Pentagon request, per the Wall Street Journal.",
-   "ar": "الديمقراطيون يستخدمون مفاوضات تمويل الحكومة للضغط من أجل إنهاء الحرب على إيران قبل مهلة الجمعة، فيما يعارض بعض الجمهوريين طلب البنتاغون البالغ 1.5 تريليون دولار، بحسب «وول ستريت جورنال».",
-   "source": {
-    "name": "The Wall Street Journal via Gulf News",
-    "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
-   }
-  },
-  {
-   "id": "20261208-0040-us-denies-joint-iran-strike",
-   "time": "2026-12-08T00:40:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "US officials tell Axios there is no plan for a joint US-Israeli strike on Iran this week, rejecting Defence Minister Israel Katz's claim against Gadi Eisenkot.",
-   "ar": "مسؤولون أميركيون يقولون لموقع «أكسيوس» إنه لا خطة لضربة أميركية-إسرائيلية مشتركة على إيران هذا الأسبوع، نافين ادعاء وزير الدفاع يسرائيل كاتس ضد غادي آيزنكوت.",
-   "source": {
-    "name": "Axios",
-    "url": "https://www.axios.com/2026/12/07/netanyahu-defense-minister-falsely-claims-iran-attack"
-   }
-  },
-  {
-   "id": "20261207-2319-us-delists-8-iran-tankers",
-   "time": "2026-12-07T23:19:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "The US Treasury removes 8 Iran-linked tankers from its sanctions list, apparently clearing the way for the ageing ships to be scrapped, Reuters reports.",
-   "ar": "وزارة الخزانة الأميركية تشطب 8 ناقلات مرتبطة بإيران من لائحة العقوبات، في خطوة تبدو تمهيداً لتفكيك هذه السفن القديمة، بحسب رويترز.",
-   "source": {
-    "name": "Reuters via Al-Monitor",
-    "url": "https://www.al-monitor.com/originals/2026/12/us-removes-8-iran-linked-tankers-sanctions-list-appearing-clear-way-scrapping"
    }
   }
  ]
