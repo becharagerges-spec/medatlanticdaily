@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-12T04:07:25Z",
+ "updated": "2026-12-12T05:07:01Z",
  "items": [
+  {
+   "id": "20261212-0323-coalition-two-drones-riyadh-west",
+   "time": "2026-12-12T03:23:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says its air defences intercepted and destroyed two Houthi drones launched toward the Riyadh region and western Saudi Arabia early Saturday, hours after downing two ballistic missiles.",
+   "ar": "التحالف بقيادة السعودية يعلن أن دفاعاته الجوية اعترضت ودمّرت مسيّرتين حوثيتين أُطلقتا نحو منطقة الرياض وغرب المملكة فجر السبت، بعد ساعات من إسقاط صاروخين باليستيين.",
+   "source": {
+    "name": "Saudi Press Agency via Arab News",
+    "url": "https://www.arabnews.com/saudi-arabia/coalition-intercepts-houthi-drones-missiles-fired-toward-riyadh-and-western-saudi-arabia-3016175"
+   }
+  },
   {
    "id": "20261212-0125-vance-liberman-call",
    "time": "2026-12-12T01:25:00Z",
@@ -35,6 +47,18 @@
    "source": {
     "name": "Kyiv Independent",
     "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/"
+   }
+  },
+  {
+   "id": "20261212-0027-ukmto-tanker-projectile-khasab",
+   "time": "2026-12-12T00:27:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "UK Maritime Trade Operations says a tanker leaving the Strait of Hormuz was hit by an unknown projectile about 15 nautical miles northeast of Oman's Khasab; all crew are safe.",
+   "ar": "هيئة عمليات التجارة البحرية البريطانية تعلن إصابة ناقلة بمقذوف مجهول أثناء خروجها من مضيق هرمز على بعد نحو 15 ميلاً بحرياً شمال شرقي خصب العُمانية، وجميع أفراد الطاقم بخير.",
+   "source": {
+    "name": "UKMTO via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
    }
   },
   {
@@ -1768,30 +1792,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/ahead-of-vote-on-new-government-tomorrow-yashar-submits-coalition-agreement-pledging-haredi-draft-exemption-legislation-state-commission-of-inquiry"
-   }
-  },
-  {
-   "id": "20261209-1158-iran-embassy-heed-berri",
-   "time": "2026-12-09T11:58:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Iran's embassy in Beirut urges Lebanon's government and presidency to heed Speaker Berri's warning over the Hezbollah explosives case, saying Lebanon is paying the price for US policies.",
-   "ar": "السفارة الإيرانية في بيروت تدعو الحكومة اللبنانية ورئاسة الجمهورية إلى الأخذ بتحذير الرئيس بري في قضية متفجرات حزب الله، معتبرةً أن لبنان يدفع ثمن السياسات الأميركية.",
-   "source": {
-    "name": "Naharnet",
-    "url": "https://www.naharnet.com/stories/324319-iran-embassy-urges-lebanon-govt-presidency-to-heed-berri-s-warning/print"
-   }
-  },
-  {
-   "id": "20261209-1125-peskov-talks-early-2027",
-   "time": "2026-12-09T11:25:00Z",
-   "theater": "russia",
-   "status": "confirmed",
-   "en": "Kremlin spokesman Dmitry Peskov says Russia is open to continuing three-way talks with the US and Ukraine, 'if not by the end of this year, then at the beginning of next year'.",
-   "ar": "المتحدث باسم الكرملين دميتري بيسكوف يقول إن روسيا منفتحة على مواصلة المحادثات الثلاثية مع الولايات المتحدة وأوكرانيا، «إن لم يكن قبل نهاية هذا العام، فمطلع العام المقبل».",
-   "source": {
-    "name": "Interfax via Kyiv Post",
-    "url": "https://www.kyivpost.com/post/92475"
    }
   }
  ]
