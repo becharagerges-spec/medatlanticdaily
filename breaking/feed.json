@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-12T07:07:52Z",
+ "updated": "2026-12-12T08:07:25Z",
  "items": [
+  {
+   "id": "20261212-0721-hezbollah-ring-bridge-hamra-march",
+   "time": "2026-12-12T07:21:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah supporters block Beirut's Ring Bridge and Salim Salam road with burning tyres overnight and plan a march through Hamra Street on Saturday afternoon, per Al Jazeera.",
+   "ar": "مناصرو «حزب الله» يقطعون جسر الرينغ وطريق سليم سلام في بيروت بالإطارات المشتعلة ليلاً، ويستعدون لمسيرة في شارع الحمراء بعد ظهر السبت، بحسب «الجزيرة».",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march"
+   }
+  },
   {
    "id": "20261212-0545-russia-151-drones-ukraine",
    "time": "2026-12-12T05:45:00Z",
@@ -579,12 +591,12 @@
    "id": "20261211-0923-kyiv-car-explosion",
    "time": "2026-12-11T09:23:00Z",
    "theater": "ukraine",
-   "status": "reported",
-   "en": "Brigadier General Serhii Sirchenko and two other officers are among four killed in the central Kyiv car explosion, per Kyiv Independent sources; Ukraine's SBU classifies it as a terrorist attack.",
-   "ar": "العميد سيرهي سيرتشينكو وضابطان آخران بين القتلى الأربعة في انفجار السيارة وسط كييف، بحسب مصادر «كييف إندبندنت»، وجهاز الأمن الأوكراني يصنّفه هجوماً إرهابياً.",
+   "status": "confirmed",
+   "en": "Zelensky says the suspected organiser of the Kyiv car bombing that killed Brigadier General Serhii Sirchenko and three others is identified, a military pensioner with numerous links to Russia.",
+   "ar": "زيلينسكي يعلن تحديد هوية المشتبه بتنظيم تفجير السيارة في كييف الذي قتل العميد سيرهي سيرتشينكو وثلاثة آخرين، وهو عسكري متقاعد له «صلات عديدة بروسيا».",
    "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/"
+    "name": "Ukrinform",
+    "url": "https://www.ukrinform.net/rubric-society/4194453-kyiv-terrorist-attack-president-briefed-on-preliminary-investigation-findings-and-suspects-identity.html"
    }
   },
   {
@@ -1780,18 +1792,6 @@
    "source": {
     "name": "AFP via Naharnet",
     "url": "https://www.naharnet.com/stories/en/324325-aoun-warns-hezbollah-protests-threaten-civil-peace"
-   }
-  },
-  {
-   "id": "20261209-1348-utj-mks-not-signed",
-   "time": "2026-12-09T13:48:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "UTJ MKs Eliakim Stark and Meir Porush did not sign the party's coalition deal with Eisenkot's Yashar, Hebrew media report; Eisenkot would still have 59 votes against 50, per Times of Israel.",
-   "ar": "النائبان في «يهدوت هتوراه» إلياكيم ستارك ومئير بوروش لم يوقّعا اتفاق الائتلاف مع حزب «ياشار» بقيادة آيزنكوت، وفق الإعلام العبري؛ ويبقى لآيزنكوت 59 صوتاً مقابل 50، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/utjs-stark-and-porush-did-not-sign-coalition-agreement-with-yashar-reports/"
    }
   }
  ]
