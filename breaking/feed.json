@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:07:41Z",
+ "updated": "2026-12-12T04:07:25Z",
  "items": [
   {
    "id": "20261212-0125-vance-liberman-call",
@@ -23,6 +23,30 @@
    "source": {
     "name": "Haaretz via Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/report-eisenkot-didnt-ask-heads-of-shin-bet-and-mossad-to-resign-when-they-spoke-friday/"
+   }
+  },
+  {
+   "id": "20261212-0051-ukraine-drones-russian-plants",
+   "time": "2026-12-12T00:51:00Z",
+   "theater": "russia",
+   "status": "reported",
+   "en": "Ukrainian drones hit the Azot chemical plant in Tula region, the Planeta microelectronics plant in Veliky Novgorod and a power plant area in Vladimir overnight, per Kyiv Independent citing local footage.",
+   "ar": "مسيّرات أوكرانية تضرب ليلاً مصنع «آزوت» الكيميائي في منطقة تولا ومصنع «بلانيتا» للإلكترونيات الدقيقة في فيليكي نوفغورود ومحيط محطة كهرباء في فلاديمير، بحسب «كييف إندبندنت» نقلاً عن مشاهد محلية.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/"
+   }
+  },
+  {
+   "id": "20261211-2156-taiz-fighting-103-killed",
+   "time": "2026-12-11T21:56:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Fighting around Yemen's besieged city of Taiz kills 103 people, 31 government troops and 72 Houthi fighters, most of the Houthis in air strikes, military sources tell AFP.",
+   "ar": "معارك حول مدينة تعز اليمنية المحاصرة تقتل 103 أشخاص، 31 من القوات الحكومية و72 مقاتلاً حوثياً قضى معظمهم بغارات جوية، بحسب مصادر عسكرية لوكالة الصحافة الفرنسية.",
+   "source": {
+    "name": "AFP via The Express Tribune",
+    "url": "https://tribune.com.pk/story/2645146/over-100-killed-as-yemen-fighting-intensifies"
    }
   },
   {
@@ -400,11 +424,11 @@
    "time": "2026-12-11T12:33:00Z",
    "theater": "ukraine",
    "status": "confirmed",
-   "en": "Russian strikes on a city bus and a minibus in Zaporizhzhia kill 25 people, 20 on the bus and five on the minibus, regional governor Mykhailo Semikin says.",
-   "ar": "ضربات روسية على حافلة نقل عام وحافلة صغيرة في زابوريجيا تقتل 25 شخصاً، 20 في الحافلة وخمسة في الحافلة الصغيرة، بحسب حاكم المنطقة ميخايلو سيميكين.",
+   "en": "The toll from Russian strikes on a city bus and a minibus in Zaporizhzhia rises to at least 26 dead and 33 injured, Ukrainian officials say.",
+   "ar": "حصيلة الضربات الروسية على حافلة نقل عام وحافلة صغيرة في زابوريجيا ترتفع إلى 26 قتيلاً على الأقل و33 جريحاً، بحسب مسؤولين أوكرانيين.",
    "source": {
-    "name": "AFP via Malay Mail",
-    "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/"
    }
   },
   {
@@ -1768,30 +1792,6 @@
    "source": {
     "name": "Interfax via Kyiv Post",
     "url": "https://www.kyivpost.com/post/92475"
-   }
-  },
-  {
-   "id": "20261209-1125-rezaei-hezbollah-disarm-fail",
-   "time": "2026-12-09T11:25:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, says on X that efforts to disarm Hezbollah are 'destined to fail' as pro-Hezbollah protests continue in Lebanon.",
-   "ar": "أمين المجلس الأعلى للأمن القومي الإيراني محسن رضائي يقول على منصة إكس إن مساعي نزع سلاح حزب الله «محكوم عليها بالفشل»، فيما تتواصل الاحتجاجات المؤيدة للحزب في لبنان.",
-   "source": {
-    "name": "AFP via LBCI",
-    "url": "https://www.lbcgroup.tv/news/lebanon-news/971797/iran-security-chief-says-push-to-disarm-hezbollah-destined-to-fail/en"
-   }
-  },
-  {
-   "id": "20261209-1113-khamenei-discord-message",
-   "time": "2026-12-09T11:13:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Supreme Leader Mojtaba Khamenei says in a written message on state TV that Israel and the US are trying to sow discord among Iran's ethnic groups.",
-   "ar": "المرشد الإيراني مجتبى خامنئي يقول في رسالة مكتوبة بثّها التلفزيون الرسمي إن إسرائيل والولايات المتحدة تسعيان إلى زرع الفتنة بين القوميات الإيرانية.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/in-written-message-khamenei-says-israel-us-trying-to-sow-discord-among-iranians/"
    }
   }
  ]
