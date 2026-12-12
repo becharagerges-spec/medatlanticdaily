@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-11T22:07:52Z",
+ "updated": "2026-12-12T00:07:30Z",
  "items": [
+  {
+   "id": "20261211-2134-coalition-two-missiles-riyadh",
+   "time": "2026-12-11T21:34:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says it intercepted and destroyed two Houthi ballistic missiles fired at Riyadh, after a loud blast was heard in the capital; no damage was reported.",
+   "ar": "التحالف بقيادة السعودية يعلن اعتراض وتدمير صاروخين باليستيين أطلقهما الحوثيون باتجاه الرياض، بعد سماع دويّ انفجار قوي في العاصمة؛ ولم تُسجَّل أضرار.",
+   "source": {
+    "name": "Xinhua",
+    "url": "https://english.news.cn/20261212/8ae6673736c5490f9482145a0fa94741/c.html"
+   }
+  },
   {
    "id": "20261211-2121-scotus-us-attorneys",
    "time": "2026-12-11T21:21:00Z",
@@ -34,6 +46,18 @@
    "source": {
     "name": "The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/lapid-holds-rare-call-with-egyptian-foreign-minister-says-they-agreed-to-meet-soon/"
+   }
+  },
+  {
+   "id": "20261211-2041-milwaukee-mosque-shooting",
+   "time": "2026-12-11T20:41:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "A gunman kills one person and wounds another at the Islamic Dawah Center in Milwaukee; police call it a targeted attack on Muslims and say the attacker, wearing a swastika, later died.",
+   "ar": "مسلّح يقتل شخصاً ويصيب آخر في مركز الدعوة الإسلامي في ميلووكي؛ والشرطة تصفه بهجوم استهدف المسلمين وتقول إن المهاجم، الذي حمل صليباً معقوفاً، توفي لاحقاً.",
+   "source": {
+    "name": "AP",
+    "url": "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d"
    }
   },
   {
@@ -209,11 +233,11 @@
    "time": "2026-12-11T15:50:00Z",
    "theater": "israel",
    "status": "reported",
-   "en": "Palestinian media say Israeli strikes across Gaza killed at least eight people on Friday, including a girl; the Israeli army says it targeted militant operatives.",
-   "ar": "وسائل إعلام فلسطينية تقول إن غارات إسرائيلية على أنحاء غزة قتلت ثمانية أشخاص على الأقل الجمعة، بينهم طفلة؛ والجيش الإسرائيلي يقول إنه استهدف عناصر مسلحة.",
+   "en": "Gaza health officials say Israeli strikes killed 10 people on Friday, including a girl and a former national basketball player; the Israeli army says it targeted militant operatives.",
+   "ar": "مسؤولو الصحة في غزة يقولون إن غارات إسرائيلية قتلت 10 أشخاص الجمعة، بينهم طفلة ولاعب سابق في المنتخب الوطني لكرة السلة؛ والجيش الإسرائيلي يقول إنه استهدف عناصر مسلحة.",
    "source": {
     "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/8-gazans-reportedly-killed-in-idf-strikes-including-girl-and-woman-army-says-it-targeted-terror-operatives/"
+    "url": "https://www.timesofisrael.com/liveblog_entry/palestinian-basketball-player-among-10-killed-in-israeli-strikes-in-gaza/"
    }
   },
   {
@@ -1769,30 +1793,6 @@
    "source": {
     "name": "AP via ClickOrlando",
     "url": "https://www.clickorlando.com/news/world/2026/12/09/russia-hammers-2-ukrainian-regions-as-us-mediators-seek-a-prisoner-swap-by-christmas/"
-   }
-  },
-  {
-   "id": "20261209-1008-iraq-hosts-gulf-iran-meeting",
-   "time": "2026-12-09T10:08:00Z",
-   "theater": "iraq",
-   "status": "confirmed",
-   "en": "Iraqi Foreign Minister Fuad Hussein, alongside Iran's Araghchi in Baghdad, says Iraq will host Gulf states, Iran and Iraq on regional security and proposes a regional mission to Tehran, then Washington, from January.",
-   "ar": "وزير الخارجية العراقي فؤاد حسين، إلى جانب عراقجي في بغداد، يعلن أن العراق سيستضيف اجتماعاً لدول الخليج وإيران والعراق حول الأمن الإقليمي، ويقترح وفداً إقليمياً يزور طهران ثم واشنطن اعتباراً من كانون الثاني.",
-   "source": {
-    "name": "AFP via Free Malaysia Today",
-    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/09/iran-fm-urges-iraq-to-facilitate-trade-amid-us-pressure-to-close-border-crossings"
-   }
-  },
-  {
-   "id": "20261209-1001-chernivtsi-strike-fires",
-   "time": "2026-12-09T10:01:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "A Russian overnight attack on Chernivtsi Oblast, bordering Romania and Moldova, causes large fires at 6 sites including an Epicentr hypermarket; Russian attacks killed 4 and injured 41 across Ukraine in a day, local authorities say.",
-   "ar": "هجوم روسي ليلي على مقاطعة تشيرنيفتسي المحاذية لرومانيا ومولدوفا يتسبب بحرائق كبيرة في 6 مواقع بينها متجر «إيبيسنتر»؛ والهجمات الروسية قتلت 4 وجرحت 41 في أنحاء أوكرانيا خلال يوم، بحسب السلطات المحلية.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russian-attacks-kill-4-injure-41-across-ukraine-over-past-day-as-chernivtsi-oblast-on-romanian-moldovan-borders-targeted/"
    }
   }
  ]
