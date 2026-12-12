@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-11T05:21:13Z",
+ "updated": "2026-12-12T05:21:37Z",
  "writers": [
+  {
+   "slug": "abdel-aziz-aluwaisheg",
+   "name": {
+    "en": "Abdel Aziz Aluwaisheg",
+    "ar": "عبد العزيز العويشق"
+   },
+   "role": {
+    "en": "GCC assistant secretary-general for political affairs and negotiation",
+    "ar": "الأمين العام المساعد لمجلس التعاون الخليجي للشؤون السياسية والمفاوضات"
+   }
+  },
   {
    "slug": "abdel-moneim-said",
    "name": {
@@ -27,6 +38,17 @@
     "ar": "عبدالله بن بجاد العتيبي"
    },
    "role": {}
+  },
+  {
+   "slug": "abdullah-juma-al-haj",
+   "name": {
+    "en": "Abdullah Juma Al-Haj",
+    "ar": "عبدالله جمعة الحاج"
+   },
+   "role": {
+    "en": "Emirati writer",
+    "ar": "كاتب إماراتي"
+   }
   },
   {
    "slug": "ahmad-mahmoud-ajaj",
@@ -75,6 +97,17 @@
    "role": {}
   },
   {
+   "slug": "amir-handjani",
+   "name": {
+    "en": "Amir Handjani",
+    "ar": "أمير هنجاني"
+   },
+   "role": {
+    "en": "Board member, Quincy Institute for Responsible Statecraft; partner at KARV",
+    "ar": "عضو مجلس إدارة معهد كوينسي للحكم المسؤول وشريك في شركة KARV"
+   }
+  },
+  {
    "slug": "amit-segal",
    "name": {
     "en": "Amit Segal",
@@ -94,6 +127,17 @@
    "role": {
     "en": "Lieutenant colonel (res.)",
     "ar": "مقدّم في الاحتياط"
+   }
+  },
+  {
+   "slug": "amos-yadlin",
+   "name": {
+    "en": "Amos Yadlin",
+    "ar": "عاموس يادلين"
+   },
+   "role": {
+    "en": "Former head of IDF Military Intelligence",
+    "ar": "الرئيس السابق لشعبة الاستخبارات العسكرية الإسرائيلية"
    }
   },
   {
@@ -176,6 +220,17 @@
    "role": {
     "en": "Founding editor, The Times of Israel",
     "ar": "المحرّر المؤسِّس لـ«تايمز أوف إسرائيل»"
+   }
+  },
+  {
+   "slug": "david-weinberg",
+   "name": {
+    "en": "David Weinberg",
+    "ar": "ديفيد واينبرغ"
+   },
+   "role": {
+    "en": "Managing senior fellow, Misgav Institute for National Security & Zionist Strategy",
+    "ar": "زميل أول ومدير في معهد مِسغاف للأمن القومي والاستراتيجية الصهيونية"
    }
   },
   {
@@ -291,6 +346,17 @@
    }
   },
   {
+   "slug": "hussain-abdul-hussain",
+   "name": {
+    "en": "Hussain Abdul-Hussain",
+    "ar": "حسين عبد الحسين"
+   },
+   "role": {
+    "en": "Research fellow, Foundation for Defense of Democracies",
+    "ar": "باحث في مؤسسة الدفاع عن الديمقراطيات"
+   }
+  },
+  {
    "slug": "ibrahim-haidar",
    "name": {
     "en": "Ibrahim Haidar",
@@ -310,6 +376,17 @@
    "role": {
     "en": "Editor-in-Chief, Al Majalla",
     "ar": "رئيس تحرير «المجلة»"
+   }
+  },
+  {
+   "slug": "ilan-berman",
+   "name": {
+    "en": "Ilan Berman",
+    "ar": "إيلان بيرمان"
+   },
+   "role": {
+    "en": "Senior Vice President, American Foreign Policy Council",
+    "ar": "نائب الرئيس الأول لمجلس السياسة الخارجية الأميركية"
    }
   },
   {
@@ -382,6 +459,25 @@
     "en": "Senior Editor, The American Conservative",
     "ar": "محرر أول في «ذي أميركان كونسرفاتيف»"
    }
+  },
+  {
+   "slug": "michael-knights",
+   "name": {
+    "en": "Michael Knights",
+    "ar": "مايكل نايتس"
+   },
+   "role": {
+    "en": "Adjunct Fellow, The Washington Institute",
+    "ar": "زميل مشارك في معهد واشنطن لسياسة الشرق الأدنى"
+   }
+  },
+  {
+   "slug": "michael-oren",
+   "name": {
+    "en": "Michael Oren",
+    "ar": "مايكل أورين"
+   },
+   "role": {}
   },
   {
    "slug": "michael-tomasky",
@@ -504,6 +600,17 @@
    }
   },
   {
+   "slug": "rosanna-boumonsef",
+   "name": {
+    "en": "Rosanna Boumonsef",
+    "ar": "روزانا بومنصف"
+   },
+   "role": {
+    "en": "Columnist, An-Nahar",
+    "ar": "كاتبة في النهار"
+   }
+  },
+  {
    "slug": "sam-menassa",
    "name": {
     "en": "Sam Menassa",
@@ -582,6 +689,186 @@
  ],
  "items": [
   {
+   "id": "20261212-abdullah-juma-al-haj-trajectory-gcc-states-towards-future",
+   "slug": "abdullah-juma-al-haj-trajectory-gcc-states-towards-future",
+   "date": "2026-12-12",
+   "writer": "abdullah-juma-al-haj",
+   "type": "analysis",
+   "theater": "uae",
+   "lang": "ar",
+   "title": {
+    "en": "The path of the Gulf Cooperation Council and its states towards the future",
+    "ar": "مسيرة «التعاون الخليجي» ودوله نحو المستقبل"
+   },
+   "outlet": {
+    "en": "Al-Ittihad",
+    "ar": "الاتحاد"
+   },
+   "url": "https://www.aletihad.ae/opinion/4711839/%D9%85%D8%B3%D9%8A%D8%B1%D8%A9--%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A--%D9%88%D8%AF%D9%88%D9%84%D9%87-%D9%86%D8%AD%D9%88-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84",
+   "summary": {
+    "en": "Abdullah Juma Al-Haj writes that the Gulf has lived with persistent instability since the fall of the Shah in 1979, a threat to the security of the six Gulf Cooperation Council states as a group, and that the danger has grown since 28 February 2026, when war broke out between the United States and Israel on one side and Iran on the other, and Iran launched missile and drone attacks on the six states.\n\nHe supports deeper security, political and economic cooperation among them. He acknowledges present differences of interest and position, but treats them as a passing summer cloud.\n\nHe presents the piece as the first of a series on where the Council's states are heading for the rest of the decade, focusing on relations among the members, collectively and bilaterally, rather than on the Council as an institution. He poses the questions that series will address: whether the states will coordinate militarily after the Iranian attacks, whether they will form a NATO-style alliance, whether the threats are real or perceived and whether they can meet them, and whether to keep their outside alliances from the Cold War era or rely mainly on themselves. The challenge now, he concludes, is to find rigorous methods for handling their military, security and economic cooperation.",
+    "ar": "يكتب عبدالله جمعة الحاج أن الخليج يعيش حالة عدم استقرار متواصلة منذ سقوط الشاه عام 1979، بما يهدد أمن دول مجلس التعاون الست مجتمعةً، وأن الخطر تعاظم منذ 28 شباط 2026 حين اندلعت الحرب بين الولايات المتحدة وإسرائيل من جهة وإيران من جهة أخرى، وشنّت إيران هجمات صاروخية وبالمسيّرات على الدول الست.\n\nويؤيد تعميق التعاون الأمني والسياسي والاقتصادي بينها، ويقرّ بوجود تباينات راهنة في المصالح والمواقف، لكنه يعدّها سحابة صيف عابرة.\n\nويقدّم المقال بوصفه الأول في سلسلة تبحث في مسار دول المجلس لما تبقى من هذا العقد، مركّزاً على العلاقات بين الدول الأعضاء جماعياً وثنائياً لا على المجلس كمؤسسة. ويطرح الأسئلة التي ستتناولها السلسلة: هل ستنسّق هذه الدول عسكرياً بعد الهجمات الإيرانية؟ هل ستتجه إلى حلف على غرار الناتو؟ هل التهديدات حقيقية أم متصوَّرة، وهل تملك القدرة على مواجهتها؟ وهل تحتفظ بتحالفاتها الخارجية الموروثة من الحرب الباردة أم تعتمد أساساً على نفسها؟ ويخلص إلى أن التحدي اليوم هو إيجاد المناهج الرصينة لإدارة تعاونها العسكري والأمني والاقتصادي."
+   },
+   "quote": {
+    "text": "هل هذه الدول سائرة نحو عقد حلف عسكري فيما بينها وفق نموذج حلف شمال الأطلسي (الناتو)؟",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261211-rosanna-boumonsef-can-lebanon-return-november-27-agreement",
+   "slug": "rosanna-boumonsef-can-lebanon-return-november-27-agreement",
+   "date": "2026-12-11",
+   "writer": "rosanna-boumonsef",
+   "type": "analysis",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "Can there be a return to the 27 November agreement?",
+    "ar": "هل يمكن العودة إلى اتفاق 27 تشرين الثاني؟"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/annahar-writers/374493/%D9%87%D9%84-%D9%8A%D9%85%D9%83%D9%86-%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-27-%D8%AA%D8%B4%D8%B1%D9%8A%D9%86-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A",
+   "summary": {
+    "en": "Rosanna Boumonsef asks whether Lebanon can return to the ceasefire agreement of 27 November 2024 now that the balance of power has changed. She argues that former US envoy Amos Hochstein's remarks at the Doha Forum were wrong in timing and substance: in defending his Biden-era deal he implicitly rejected the Trump administration's June framework between Lebanon and Israel, and so gave Hezbollah breathing room at the height of its confrontation with the state.\n\nHezbollah's leader Naim Qassem now calls for a return to the 2024 deal, which Nabih Berri negotiated on the party's behalf. Boumonsef doubts the party ever fully committed to it: the fall of Assad weeks after its signing changed the regional equation, and Hezbollah later resumed fire, drawing heavy Israeli strikes on southern villages. The deal, she writes, was made by the Shiite duo with the state sidelined, and the main danger remains Israel's occupation of the south, which cannot be separated from the US-Iran dynamic.\n\nShe also notes a discrepancy between the English and Arabic texts of the ceasefire over the area south of the Litani. US engagement, she concludes, must set clear terms and press Israel, while the government's disarmament decision requires firmness rather than costly compromise.",
+    "ar": "تتساءل روزانا بومنصف عمّا إذا كان ممكناً العودة إلى اتفاق وقف النار في 27 تشرين الثاني 2024 بعدما تغيّرت موازين القوى. وترى أن تصريحات المبعوث الأميركي السابق آموس هوكستين في منتدى الدوحة جاءت في غير وقتها وفي غير مضمونها: فبدفاعه عن اتفاق عهد بايدن رفض ضمناً اتفاق الإطار الذي أرسته إدارة ترامب بين لبنان وإسرائيل في حزيران، فمنح حزب الله متنفّساً في ذروة مواجهته مع الدولة.\n\nويطالب الأمين العام للحزب نعيم قاسم اليوم بالعودة إلى اتفاق 2024 الذي فاوض عليه الرئيس نبيه بري باسم الحزب. وتشكّك الكاتبة في أن الحزب التزم به فعلاً: فسقوط الأسد بعد أسابيع من توقيعه غيّر المعادلة الإقليمية، ثم عاد الحزب إلى إطلاق النار فاستجلب ضربات إسرائيلية عنيفة على قرى الجنوب. وتكتب أن الاتفاق صاغه الثنائي الشيعي مع تهميش الدولة، وأن الخطر الأساسي يبقى الاحتلال الإسرائيلي للجنوب الذي لا ينفصل عن ديناميات العلاقة الأميركية الإيرانية.\n\nوتلفت إلى تباين بين النصين الإنكليزي والعربي للاتفاق بشأن منطقة جنوب الليطاني. وتخلص إلى أن الانخراط الأميركي يجب أن يحدد شروطاً واضحة ويضغط على إسرائيل، وأن قرار الحكومة حصر السلاح يتطلب الحزم لا التسويات المكلفة."
+   },
+   "quote": {
+    "text": "لقد تغيرت موازين القوى عن 2024، وهناك حكماً مقاربات مختلفة لتحييد سلاح الحزب، إن لم يكن ضمان حصريته بيد الدولة",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261211-michael-oren-eisenkots-first-test-restoring-relations-us",
+   "slug": "michael-oren-eisenkots-first-test-restoring-relations-us",
+   "date": "2026-12-11",
+   "writer": "michael-oren",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "Eisenkot's first test: restoring relations with the US",
+    "ar": "الامتحان الأول لآيزنكوت: ترميم العلاقات مع الولايات المتحدة"
+   },
+   "orig_title": "המבחן הראשון של אינזקוט: שיקום היחסים עם ארה\"ב",
+   "outlet": {
+    "en": "Israel Hayom",
+    "ar": "يسرائيل هيوم"
+   },
+   "url": "https://www.israelhayom.co.il/news/geopolitics/article/22043847",
+   "summary": {
+    "en": "Michael Oren argues that Prime Minister Eisenkot must quickly prove himself an effective leader, since no one knows when the next elections will come. At home, he writes, Eisenkot should advance a state commission of inquiry into 7 October, act against violence in Judea and Samaria and in the Arab sector, and show resolve against Hamas, Hezbollah and Iran.\n\nHis first trip abroad should be to the United States, the most important destination even as relations worsen. Oren cites a poll in which 60 percent of young Americans saw Israel as an enemy state, and warns that a Democratic-led Congress may cut military aid and sanction violent settlers, while antisemitism rises. Eisenkot should meet lawmakers of both parties and both houses, meet Jewish leaders across the spectrum and speak directly to the American public about Israel's value as an ally.\n\nThe White House visit is the key event and must be planned to avoid a public clash. Eisenkot could endorse the administration's 20-point Gaza plan if it does not harm Israel's security, praise US mediation on an Israel-Syria deal and back expanding the Abraham Accords, while coordinating privately on Iran and the US military presence in Israel. He has, Oren concludes, one chance to make a lasting first impression in America.",
+    "ar": "يرى مايكل أورين أن على رئيس الوزراء آيزنكوت أن يُثبت سريعاً أنه قائد فعّال، إذ لا أحد يعرف متى تأتي الانتخابات المقبلة. ففي الداخل، كما يكتب، عليه أن يدفع نحو لجنة تحقيق رسمية في السابع من أكتوبر، وأن يتصدى للعنف في يهودا والسامرة وفي الوسط العربي، وأن يُظهر الحزم في مواجهة حماس وحزب الله وإيران.\n\nويجب أن تكون رحلته الخارجية الأولى إلى الولايات المتحدة، الوجهة الأهم رغم تدهور العلاقات. ويستشهد أورين باستطلاع رأى فيه 60 في المئة من الشبان الأميركيين أن إسرائيل دولة عدوة، ويحذّر من أن كونغرس بقيادة ديمقراطية قد يقلّص المساعدات العسكرية ويفرض عقوبات على المستوطنين العنيفين، في وقت تتصاعد فيه معاداة السامية. وعلى آيزنكوت أن يلتقي مشرّعين من الحزبين والمجلسين، وقادة يهوداً من كل الأطياف، وأن يخاطب الجمهور الأميركي مباشرة بشأن قيمة إسرائيل كحليف.\n\nأما زيارة البيت الأبيض فهي الحدث الأهم ويجب التخطيط لها لتفادي صدام علني. ويمكن لآيزنكوت أن يؤيد خطة الإدارة ذات النقاط العشرين لغزة إن لم تمسّ أمن إسرائيل، وأن يشيد بالوساطة الأميركية في اتفاق إسرائيلي سوري، وأن يدعم توسيع اتفاقات أبراهام، مع تنسيق بعيد عن الأضواء بشأن إيران والوجود العسكري الأميركي في إسرائيل. ويخلص أورين إلى أن أمامه فرصة واحدة لترك انطباع أول دائم في أميركا."
+   },
+   "quote": {
+    "text": "בהזדמנות הראשונה שתינתן לו, רה\"מ איזנקוט חייב להותיר רושם עז באמריקה ולהבטיח שיהיה בלתי נשכח.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261211-michael-knights-iraq-militia-showdown-jurf-al-sakhar",
+   "slug": "michael-knights-iraq-militia-showdown-jurf-al-sakhar",
+   "date": "2026-12-11",
+   "writer": "michael-knights",
+   "type": "analysis",
+   "theater": "iraq",
+   "lang": "en",
+   "title": {
+    "en": "Iraq's Militia Showdown in Jurf al-Sakhar: Withdrawing Without Leaving?",
+    "ar": "مواجهة الميليشيات في جرف الصخر: انسحاب من دون مغادرة؟"
+   },
+   "outlet": {
+    "en": "The Washington Institute",
+    "ar": "معهد واشنطن لسياسة الشرق الأدنى"
+   },
+   "url": "https://www.washingtoninstitute.org/policy-analysis/iraqs-militia-showdown-jurf-al-sakhar-withdrawing-without-leaving",
+   "summary": {
+    "en": "Michael Knights argues that Iraq's standoff with Kataib Hezbollah over the Jurf al-Sakhar enclave has produced only a partial withdrawal. Government forces re-entered parts of the enclave on 20 November after a twelve-year absence, with a 14 December deadline for the rest, but Prime Minister Ali al-Zaidi reportedly let the group keep some areas for now to avoid an armed clash.\n\nKnights traces how the group took the whole subdistrict after the Islamic State's 2014 advance and kept its displaced residents out. Its most sensitive sites, including intelligence headquarters, advisor housing and detention facilities, sit in a small core. Regular forces entered only the outlying zones, while two Popular Mobilization brigades linked to the group and its allies deployed to the core under a reportedly Iranian-brokered deal.\n\nHe credits Zaidi with some concessions extracted, but holds that the group still controls its key sites. He urges Washington to press Baghdad to deploy non-PMF forces across Jurf, let the displaced return, search for illegal prisons and verify that no foreign forces are hidden there, not to ease pressure by shifting focus to the Kurdistan Region, to target oil smuggling in the south, and to withhold visits by Iraqi officials until there is progress, using PMF payroll as leverage.",
+    "ar": "يرى مايكل نايتس أن المواجهة بين الدولة العراقية وكتائب حزب الله حول جيب جرف الصخر لم تُفضِ إلا إلى انسحاب جزئي. فقد دخلت القوات الحكومية أجزاء من الجيب في 20 تشرين الثاني بعد غياب دام اثني عشر عاماً، مع مهلة تنتهي في 14 كانون الأول لبقية المنطقة، لكن رئيس الوزراء علي الزيدي سمح للكتائب، بحسب ما يُنقل، بالاحتفاظ ببعض المناطق مؤقتاً تجنباً لاشتباك مسلح.\n\nويستعيد الكاتب كيف سيطرت الكتائب على الناحية بأكملها بعد تقدم تنظيم الدولة الإسلامية عام 2014 ومنعت أهلها النازحين من العودة. وتتركز أكثر مواقعها حساسية، ومنها مقار استخبارية ومساكن مستشارين ومراكز احتجاز، في نواة صغيرة. ولم تدخل القوات النظامية إلا الأطراف، بينما انتشر في النواة لواءان من الحشد الشعبي مرتبطان بالكتائب وحلفائها بموجب صفقة يُقال إن إيران رعتها.\n\nويقرّ نايتس للزيدي بانتزاع بعض التنازلات، لكنه يؤكد أن الكتائب ما زالت تمسك بمواقعها الأساسية. ويدعو واشنطن إلى الضغط على بغداد لنشر قوات من خارج الحشد في كامل جرف الصخر، وإعادة النازحين، والبحث عن السجون غير الشرعية، والتحقق من عدم وجود قوات أجنبية مخفية، وعدم تخفيف الضغط بنقل التركيز إلى إقليم كردستان، وملاحقة تهريب النفط في الجنوب، وحجب الزيارات عن المسؤولين العراقيين إلى أن يتحقق تقدم، مع استخدام رواتب الحشد ورقة ضغط."
+   },
+   "quote": {
+    "text": "On the other hand, no one should kid themselves that KH has truly given up Jurf al-Sakhar.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261211-ilan-berman-team-trump-envisions-iranian-endgame",
+   "slug": "ilan-berman-team-trump-envisions-iranian-endgame",
+   "date": "2026-12-11",
+   "writer": "ilan-berman",
+   "type": "opinion",
+   "theater": "usa",
+   "lang": "en",
+   "title": {
+    "en": "Team Trump Envisions An Iranian Endgame",
+    "ar": "فريق ترامب يتصوّر نهاية اللعبة مع إيران"
+   },
+   "outlet": {
+    "en": "19FortyFive",
+    "ar": "19 فورتي فايف"
+   },
+   "url": "https://www.19fortyfive.com/2026/12/team-trump-envisions-an-iranian-endgame/",
+   "summary": {
+    "en": "Ilan Berman argues that, although the US-Iran conflict is widely seen as a stalemate more than nine months in, the Trump administration believes it holds a clear and growing advantage, and that there is good cause for that view.\n\nHe points first to Iran's economy: the US naval blockade and tougher sanctions enforcement have nearly halted its oil trade, China is turning to other suppliers, the currency has lost more than half its value this year and inflation is reported at 91 percent, with some projections of a sharp contraction by March 2027. The strain is reaching Iran's proxies, with reported funding shortfalls for Hezbollah.\n\nThe administration, he writes, is therefore in no hurry to end the conflict and is betting that Tehran will soon have to choose between meaningful concessions and economic collapse. But the strategy depends on Congress: Democrats, strengthened by the midterms, are seeking to use funding fights to curb military operations, possibly including the blockade, and Gulf mediators warn privately that these divisions could encourage Iranian hardliners to hold out. The question, he concludes, is whether the White House keeps enough political room to press its advantage.",
+    "ar": "يرى إيلان بيرمان أنه على الرغم من الانطباع السائد بأن النزاع الأميركي الإيراني بلغ طريقاً مسدوداً بعد أكثر من تسعة أشهر، فإن إدارة ترامب تعتقد أنها تملك أفضلية واضحة ومتزايدة، وأن لهذا التقدير ما يسوّغه.\n\nويشير أولاً إلى الاقتصاد الإيراني: فالحصار البحري الأميركي وتشديد تطبيق العقوبات أوقفا تجارة النفط الإيرانية تقريباً، والصين تتجه إلى موردين آخرين، والعملة فقدت أكثر من نصف قيمتها هذا العام، والتضخم يُقدَّر بـ91 في المئة، مع توقعات بانكماش حاد بحلول آذار 2027. ويطال الضغط وكلاء إيران، إذ تُنقل تقارير عن نقص في تمويل حزب الله.\n\nلذلك، يكتب، لا تستعجل الإدارة إنهاء النزاع، وتراهن على أن طهران ستُضطر قريباً إلى الاختيار بين تنازلات جدية وانهيار اقتصادي. لكن هذه الاستراتيجية مرهونة بالكونغرس: فالديمقراطيون، بعد تعزّز موقعهم في الانتخابات النصفية، يسعون إلى استخدام معارك التمويل لتقييد العمليات العسكرية، وربما الحصار نفسه، ويحذّر وسطاء خليجيون في مجالسهم من أن هذه الانقسامات قد تشجّع المتشددين الإيرانيين على الصمود. ويخلص إلى أن السؤال هو ما إذا كان البيت الأبيض سيحتفظ بهامش سياسي كافٍ لاستثمار أفضليته."
+   },
+   "quote": {
+    "text": "This, in turn, raises the specter that the Iranian regime could be handed a political lifeline from an unexpected quarter: Capitol Hill.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261211-hussain-abdul-hussain-why-belgium-two-policies-lebanon",
+   "slug": "hussain-abdul-hussain-why-belgium-two-policies-lebanon",
+   "date": "2026-12-11",
+   "writer": "hussain-abdul-hussain",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "fr",
+   "title": {
+    "en": "Why does Belgium have two policies on Lebanon?",
+    "ar": "لماذا لبلجيكا سياستان في لبنان؟"
+   },
+   "orig_title": "Pourquoi la Belgique a-t-elle deux politiques au Liban ? (carte blanche)",
+   "outlet": {
+    "en": "21News",
+    "ar": "21 نيوز"
+   },
+   "url": "https://www.21news.be/pourquoi-la-belgique-a-t-elle-deux-politiques-au-liban-carte-blanche/",
+   "summary": {
+    "en": "Hussain Abdul-Hussain argues that Belgium's diplomacy on Lebanon speaks with two voices: Foreign Minister Maxime Prévot's demand that Hezbollah disarm, and the public statements of Belgium's ambassador in Beirut, Arnout Pauwels.\n\nHe starts from a 10 July post in which the ambassador asked what restoring Lebanese sovereignty would mean, which the writer reads as feigned confusion, since an armed Hezbollah is what undermines that sovereignty. Beirut, he notes, had already answered: in March the Lebanese cabinet banned Hezbollah's military and security activity and ordered it to hand over its weapons, a decision Prime Minister Nawaf Salam defends and Hezbollah wants reversed. Belgium's government has taken the same line, with Prévot on 6 December calling Hezbollah a terrorist group, urging faster disarmament and welcoming Lebanon's talks with Israel.\n\nThe writer faults the ambassador for never publicly condemning Hezbollah in more than two years, and for endorsing on 28 October a book recommended by Vali Nasr, whom he describes as sympathetic to the Iranian regime. He concludes that the ambassador is outspoken on Israel, silent on Hezbollah and warm towards Iran's allies, and that Brussels should make clear which of its two voices in Beirut speaks for Belgium.",
+    "ar": "يرى حسين عبد الحسين أن الدبلوماسية البلجيكية في لبنان تتكلم بصوتين: مطالبة وزير الخارجية ماكسيم بريفو بنزع سلاح حزب الله، والمواقف العلنية لسفير بلجيكا في بيروت أرنو باولز.\n\nوينطلق من منشور للسفير في 10 تموز تساءل فيه عمّا تعنيه استعادة السيادة اللبنانية، ويقرأه الكاتب ادعاءً للحيرة، لأن سلاح حزب الله هو ما يقوّض هذه السيادة. ويشير إلى أن بيروت كانت قد أجابت: ففي آذار حظر مجلس الوزراء اللبناني النشاط العسكري والأمني للحزب وأمره بتسليم سلاحه، وهو قرار يدافع عنه رئيس الحكومة نواف سلام ويطالب الحزب بالتراجع عنه. والحكومة البلجيكية تبنّت الموقف نفسه، إذ وصف بريفو في 6 كانون الأول حزب الله بالمنظمة الإرهابية وحثّ على تسريع نزع السلاح ورحّب بمحادثات لبنان مع إسرائيل.\n\nويأخذ الكاتب على السفير أنه لم يُدن حزب الله علناً منذ أكثر من عامين، وأنه أشاد في 28 تشرين الأول بكتاب أوصى به ولي نصر الذي يصفه بالمتعاطف مع النظام الإيراني. ويخلص إلى أن السفير صريح حيال إسرائيل، صامت حيال حزب الله، ودود حيال حلفاء إيران، وأن على بروكسل أن توضح أيّ صوتيها في بيروت يتكلم باسم بلجيكا."
+   }
+  },
+  {
+   "id": "20261211-david-weinberg-surrender-syndrome-eisenkot-israel-security-western-approval",
+   "slug": "david-weinberg-surrender-syndrome-eisenkot-israel-security-western-approval",
+   "date": "2026-12-11",
+   "writer": "david-weinberg",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "en",
+   "title": {
+    "en": "Surrender syndrome: Eisenkot must not trade Israel's security for Western approval",
+    "ar": "متلازمة الاستسلام: على آيزنكوت ألّا يقايض أمن إسرائيل برضا الغرب"
+   },
+   "outlet": {
+    "en": "The Jerusalem Post",
+    "ar": "جيروزاليم بوست"
+   },
+   "url": "https://www.jpost.com/opinion/article-917780",
+   "summary": {
+    "en": "David Weinberg argues that the greatest danger facing Gadi Eisenkot's government is pressure to give up Israel's military gains, strategic depth and freedom of action in exchange for weak guarantees. That pressure, he writes, comes from an international wish to end wars at any price and from the new government's domestic reliance on Arab parties. He expects demands to withdraw quickly from Gaza, Lebanon and Syria, to limit operations against Hamas, Hezbollah and terrorism in the West Bank, and to soften the confrontation with Iran.\n\nHe notes that Jared Kushner wants Washington to move Israel beyond its wartime mindset towards economic diplomacy, and that Eisenkot's circle shares this direction. Such a retreat, he argues, would neither secure Israel's defensive lines nor reduce foreign demands.\n\nHe then takes aim at Ben Rhodes's essay in Foreign Affairs, which calls for ending American primacy, cutting the defence budget, lifting sanctions on Iran and restricting arms to Israel unless it changes its policies in the territories. Weinberg's central claim is that moderation will not satisfy such thinking, since only Israel's diminishment would, and so Eisenkot must understand where it leads before accepting its demands.",
+    "ar": "يرى ديفيد واينبرغ أن الخطر الأكبر على حكومة غادي آيزنكوت هو الضغط للتخلي عن مكاسب إسرائيل العسكرية وعمقها الاستراتيجي وحرية عملها مقابل ضمانات واهية. ويأتي هذا الضغط، كما يكتب، من رغبة دولية في إنهاء الحروب بأي ثمن ومن اعتماد الحكومة الجديدة داخلياً على الأحزاب العربية. ويتوقع مطالب بانسحاب سريع من غزة ولبنان وسوريا، وبتقييد العمليات ضد حماس وحزب الله والإرهاب في الضفة الغربية، وبتليين المواجهة مع إيران.\n\nويشير إلى أن جاريد كوشنر يريد أن تدفع واشنطن إسرائيل إلى تجاوز ذهنية الحرب نحو الدبلوماسية الاقتصادية، وأن محيط آيزنكوت يشاطره هذا التوجه. ويرى أن تراجعاً كهذا لن يؤمّن خطوط إسرائيل الدفاعية ولن يقلّص المطالب الخارجية.\n\nثم يهاجم مقال بن رودس في فورين أفيرز الذي يدعو إلى إنهاء التفوق الأميركي وخفض موازنة الدفاع ورفع العقوبات عن إيران وتقييد تسليح إسرائيل ما لم تغيّر سياساتها في الأراضي. وجوهر حجّته أن الاعتدال لن يُرضي هذا التفكير، لأن ما يرضيه هو تقزيم إسرائيل وحده، ولذلك على آيزنكوت أن يدرك إلى أين يقود قبل القبول بمطالبه."
+   },
+   "quote": {
+    "text": "Eisenkot needs to understand where Western drawdown thinking is perilously leading before acquiescing to its specific dictates on Israel.",
+    "lang": "en"
+   }
+  },
+  {
    "id": "20261211-david-horovitz-gadi-eisenkots-new-israeli-government-promises-brighter-era",
    "slug": "david-horovitz-gadi-eisenkots-new-israeli-government-promises-brighter-era",
    "date": "2026-12-11",
@@ -604,6 +891,59 @@
    },
    "quote": {
     "text": "The air is just a little cleaner in Israel; the light, this Hanukkah, a little brighter.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261211-amos-yadlin-hezbollah-hamas-not-alone-challenges-awaiting-eisenkot",
+   "slug": "amos-yadlin-hezbollah-hamas-not-alone-challenges-awaiting-eisenkot",
+   "date": "2026-12-11",
+   "writer": "amos-yadlin",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "Hezbollah and Hamas are not alone: the challenges already awaiting Eisenkot",
+    "ar": "حزب الله وحماس ليسا وحدهما: التحديات التي تنتظر آيزنكوت"
+   },
+   "orig_title": "חיזבאללה וחמאס לא לבד: האתגרים שכבר מחכים לאיזנקוט",
+   "outlet": {
+    "en": "N12",
+    "ar": "N12 (القناة 12 الإسرائيلية)"
+   },
+   "url": "https://www.mako.co.il/news-military/2026_q4/Article-d69ca647e6062a1032.htm",
+   "summary": {
+    "en": "Amos Yadlin, former head of Israeli Military Intelligence, argues that Israel has scored significant military gains but its strategic position has deteriorated: its international standing is eroding, the risk of broad sanctions is growing and ties with the United States are strained. The Eisenkot government's task, he writes, is to turn military gains into political ones while keeping its security demands and rebuilding Israel's standing and internal cohesion.\n\nBefore a full strategy is ready, he proposes ten first steps: a new political-security vision renouncing territorial expansion in Lebanon, Syria and Gaza; restoring the US alliance, starting with a Washington visit and bipartisan outreach; adopting Trump's 20-point plan as the Palestinian framework, tying Gaza reconstruction to disarmament and condemning Jewish extremist violence in the West Bank; security arrangements with Syria and Lebanon from a position of strength; recalibrating Iran strategy with Washington around stopping the nuclear programme; deepening ties with the UAE; repairing relations with Egypt and Jordan; anchoring partnerships with Germany and India; an updated national security doctrine with stable multi-year defence funding; and a national response to delegitimisation and antisemitism.\n\nIsrael, he concludes, must show it can convert military strength into diplomacy and alliances.",
+    "ar": "يرى عاموس يادلين، الرئيس السابق للاستخبارات العسكرية الإسرائيلية، أن إسرائيل حققت مكاسب عسكرية كبيرة لكن وضعها الاستراتيجي تدهور: مكانتها الدولية تتآكل، وخطر العقوبات الواسعة يتزايد، والعلاقة مع الولايات المتحدة متوترة. ومهمة حكومة آيزنكوت، كما يكتب، تحويل المكاسب العسكرية إلى مكاسب سياسية مع التمسك بالمتطلبات الأمنية وإعادة بناء مكانة إسرائيل وتماسكها الداخلي.\n\nوقبل اكتمال استراتيجية شاملة يقترح عشر خطوات أولى: رؤية سياسية أمنية جديدة تتخلى عن التوسع الإقليمي في لبنان وسوريا وغزة؛ ترميم التحالف مع واشنطن بدءاً بزيارة إليها وبالانفتاح على الحزبين؛ اعتماد خطة ترامب ذات النقاط العشرين إطاراً للملف الفلسطيني وربط إعمار غزة بنزع السلاح وإدانة عنف المتطرفين اليهود في الضفة؛ ترتيبات أمنية مع سوريا ولبنان من موقع قوة؛ إعادة ضبط الاستراتيجية تجاه إيران مع واشنطن حول وقف البرنامج النووي؛ تعميق العلاقات مع الإمارات؛ إصلاح العلاقات مع مصر والأردن؛ ترسيخ الشراكات مع ألمانيا والهند؛ عقيدة أمن قومي محدّثة بتمويل دفاعي مستقر متعدد السنوات؛ ورد وطني على نزع الشرعية ومعاداة السامية.\n\nويخلص إلى أن على إسرائيل أن تُثبت قدرتها على تحويل القوة العسكرية إلى دبلوماسية وتحالفات."
+   },
+   "quote": {
+    "text": "עד 6 באוקטובר 2023 ישראל הייתה מכורה לשקט.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261211-amir-handjani-saudi-arabia-trying-shock-therapy-iran",
+   "slug": "amir-handjani-saudi-arabia-trying-shock-therapy-iran",
+   "date": "2026-12-11",
+   "writer": "amir-handjani",
+   "type": "analysis",
+   "theater": "saudi",
+   "lang": "en",
+   "title": {
+    "en": "Saudi Arabia Is Trying Shock Therapy With Iran",
+    "ar": "السعودية تجرّب العلاج بالصدمة مع إيران"
+   },
+   "outlet": {
+    "en": "Foreign Policy",
+    "ar": "فورين بوليسي"
+   },
+   "url": "https://foreignpolicy.com/2026/12/11/saudi-arabia-iran-doha-forum-shock-therapy-detente-rapprochement-houthis/",
+   "summary": {
+    "en": "Amir Handjani argues that the blunt exchange between Saudi envoy Manal Radwan and Iranian Deputy Foreign Minister Saeed Khatibzadeh at the Doha Forum on 6 December is not a sign that the 2023 detente is collapsing, but a form of shock therapy. Radwan told Khatibzadeh the Houthis owed their military capacity to Iranian support, yet did not reject Iran's offer of good offices and summarised Saudi policy as defend, deter and keep talking.\n\nHandjani reads this as a public break with the long-standing Saudi premise of keeping Iran outside the region's security and economic order: Riyadh openly offered Tehran a seat in that order on condition that it changes its conduct, including Houthi restraint. He grounds the shift in the costs the kingdom has absorbed this year, from the Hormuz closure and the Houthi blockade to the drone strike on Abqaiq, and in uncertainty over American support.\n\nRiyadh's main fear, he writes, is a return to full-scale US-Iran war that would expose both of its export routes. A public commitment is harder to retract and so more credible in Tehran. He names three signs of progress: a pause in Houthi attacks credited to Iranian mediation, movement towards UN-led talks, and a US reply to Iran's proposals before fighting resumes.",
+    "ar": "يرى أمير هنجاني أن التلاسن الصريح بين المبعوثة السعودية منال رضوان ونائب وزير الخارجية الإيراني سعيد خطيب زاده في منتدى الدوحة في 6 كانون الأول ليس علامة على انهيار تفاهم 2023، بل هو ضرب من العلاج بالصدمة. فرضوان قالت لخطيب زاده إن الحوثيين مدينون بقدراتهم العسكرية للدعم الإيراني، لكنها لم ترفض عرض الوساطة الإيراني، ولخّصت السياسة السعودية بالدفاع والردع ومواصلة الحوار.\n\nويقرأ الكاتب ذلك قطيعةً علنية مع ثابت سعودي قديم يقضي بإبقاء إيران خارج المنظومة الأمنية والاقتصادية للمنطقة: إذ عرضت الرياض صراحةً على طهران مقعداً في هذه المنظومة بشرط تغيير سلوكها، بما في ذلك ضبط الحوثيين. ويردّ هذا التحول إلى الأكلاف التي تحمّلتها المملكة هذا العام، من إغلاق هرمز والحصار الحوثي إلى ضربة المسيّرة على أبقيق، وإلى الشك في الدعم الأميركي.\n\nويكتب أن الخشية الأولى للرياض هي عودة الحرب الشاملة بين واشنطن وطهران بما يعرّض طريقَي تصديرها كليهما للخطر، وأن الالتزام العلني أصعب تراجعاً ولذلك أكثر صدقية في طهران. ويحدد ثلاث علامات للتقدم: توقف هجمات الحوثيين بفضل وساطة إيرانية، والتحرك نحو مفاوضات ترعاها الأمم المتحدة، وردّ أميركي على المقترحات الإيرانية قبل استئناف القتال."
+   },
+   "quote": {
+    "text": "Diplomacy with Tehran is the least costly option available.",
     "lang": "en"
    }
   },
@@ -631,6 +971,32 @@
    "quote": {
     "text": "لا يمكن أن تكون حزبًا سياسيًا وميليشيا في الوقت نفسه",
     "lang": "ar"
+   }
+  },
+  {
+   "id": "20261211-abdel-aziz-aluwaisheg-houthi-attacks-kingdom-require-coordinated-global-response",
+   "slug": "abdel-aziz-aluwaisheg-houthi-attacks-kingdom-require-coordinated-global-response",
+   "date": "2026-12-11",
+   "writer": "abdel-aziz-aluwaisheg",
+   "type": "opinion",
+   "theater": "saudi",
+   "lang": "en",
+   "title": {
+    "en": "Houthi attacks on Kingdom require coordinated global response",
+    "ar": "هجمات الحوثيين على المملكة تتطلب رداً دولياً منسقاً"
+   },
+   "outlet": {
+    "en": "Arab News",
+    "ar": "عرب نيوز"
+   },
+   "url": "https://www.arabnews.com/opinion/houthi-attacks-on-kingdom-require-coordinated-global-response-3016079",
+   "summary": {
+    "en": "Abdel Aziz Aluwaisheg, writing in a personal capacity, argues that Houthi missile and drone attacks on Saudi Arabia in the second half of 2026 matter less for their military damage, which has been limited, than for their psychological and propaganda effect. He draws five lessons.\n\nFirst, asymmetric drone and missile warfare may define future conflicts, so counter-drone defence must be resourced as heavily as conventional forces. Second, the Houthis use the strikes to rally and recruit, presenting attacks on civilians as strength, helped by misleading AI-generated content. Third, strikes on airports and office towers have caused cancelled flights and anxiety. Fourth, attacks on civilian sites are deliberate and, under international humanitarian law, amount to war crimes. Fifth, the economics favour the attacker, since cheap drones are costly to stop with slower, pricier interceptors.\n\nHe calls for sustaining interception rates above 90 percent through mass-produced, low-cost counter-drone systems, keeping high-end defences for ballistic and cruise missiles. Diplomatically, he urges designating the Houthis a terrorist organisation, forming an international coalition modelled on the alliance against Daesh, and pressing the UN to push for a settlement with Yemen's internationally recognised government.",
+    "ar": "يرى عبد العزيز العويشق، في مقال يعبّر عن رأيه الشخصي، أن هجمات الحوثيين الصاروخية وبالمسيّرات على السعودية في النصف الثاني من 2026 لا تكمن خطورتها في أضرارها العسكرية، التي بقيت محدودة، بل في أثرها النفسي والدعائي. ويستخلص منها خمسة دروس.\n\nأولاً، قد تحدد حرب المسيّرات والصواريخ غير المتكافئة شكل النزاعات المقبلة، ما يستدعي تخصيص موارد لمكافحة المسيّرات توازي ما يُخصَّص للقوات التقليدية. ثانياً، يستخدم الحوثيون الضربات للتعبئة والتجنيد ويقدّمون استهداف المدنيين على أنه قوة، مستعينين بمحتوى مضلل مولّد بالذكاء الاصطناعي. ثالثاً، تسببت الضربات على المطارات والأبراج المكتبية بإلغاء رحلات وبث القلق. رابعاً، استهداف المواقع المدنية متعمَّد ويرقى بموجب القانون الدولي الإنساني إلى جرائم حرب. خامساً، الحسابات الاقتصادية لمصلحة المهاجم، لأن المسيّرات الرخيصة مكلفة الاعتراض بصواريخ أغلى وأبطأ إنتاجاً.\n\nويدعو إلى الحفاظ على نسب اعتراض تفوق 90 في المئة عبر أنظمة رخيصة تُنتَج على نطاق واسع، مع إبقاء الدفاعات المتطورة للصواريخ الباليستية والجوالة. وعلى الصعيد الدبلوماسي يطالب بتصنيف الحوثيين منظمة إرهابية، وتشكيل تحالف دولي على غرار التحالف ضد داعش، وحثّ الأمم المتحدة على الدفع نحو تسوية مع الحكومة اليمنية المعترف بها دولياً."
+   },
+   "quote": {
+    "text": "Saudi Arabia has shown tremendous restraint, but more needs to be done by the international community",
+    "lang": "en"
    }
   },
   {
