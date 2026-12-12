@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-12T11:08:06Z",
+ "updated": "2026-12-12T12:08:21Z",
  "items": [
+  {
+   "id": "20261212-1120-sisi-eisenkot-peace-treaty",
+   "time": "2026-12-12T11:20:00Z",
+   "theater": "mideast",
+   "status": "confirmed",
+   "en": "Egyptian President Abdel Fattah al-Sisi congratulates Prime Minister Gadi Eisenkot and reaffirms Egypt's commitment to the 1979 peace treaty with Israel, urging implementation of Trump's Gaza plan.",
+   "ar": "الرئيس المصري عبد الفتاح السيسي يهنّئ رئيس الوزراء الإسرائيلي غادي آيزنكوت ويؤكد التزام مصر بمعاهدة السلام مع إسرائيل لعام 1979، داعياً إلى تنفيذ خطة ترامب لغزة.",
+   "source": {
+    "name": "Egyptian Presidency",
+    "url": "https://x.com/AlsisiOfficial/status/2131695374448431161"
+   }
+  },
   {
    "id": "20261212-1022-aoun-army-unity",
    "time": "2026-12-12T10:22:00Z",
@@ -11,6 +23,18 @@
    "source": {
     "name": "Al-Modon",
     "url": "https://www.almodon.com/politics/2026/12/12/%D8%B9%D9%88%D9%86-%D9%8A%D8%AF%D8%B9%D9%88-%D9%84%D9%84%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D9%81-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%88%D9%8A-%D8%AD%D8%B1%D8%A7%D9%83%D9%86%D8%A7-%D8%B3%D9%8A%D8%A8%D9%82%D9%89-%D8%B3%D9%84%D9%85%D9%8A%D8%A7"
+   }
+  },
+  {
+   "id": "20261212-1009-irgc-supertanker-mine",
+   "time": "2026-12-12T10:09:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards navy says a supertanker carrying over 2 million barrels of crude hit a mine overnight south of the Strait of Hormuz, damaging its engine room; no independent confirmation.",
+   "ar": "بحرية الحرس الثوري الإيراني تقول إن ناقلة عملاقة تحمل أكثر من مليوني برميل من النفط الخام اصطدمت ليلاً بلغم جنوب مضيق هرمز ما ألحق أضراراً بغرفة محركاتها؛ ولا تأكيد مستقلاً.",
+   "source": {
+    "name": "APA",
+    "url": "https://en.apa.az/asia/irgc-supertanker-that-struck-mine-overnight-was-carrying-over-2-million-barrels-of-crude-oil-541835"
    }
   },
   {
@@ -47,6 +71,18 @@
    "source": {
     "name": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march"
+   }
+  },
+  {
+   "id": "20261212-0706-israel-strikes-mansouri-khiam",
+   "time": "2026-12-12T07:06:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Israeli warplanes strike Mansouri in the Tyre district and the army carries out a large demolition between Khiam and Jdeidet Marjayoun on Saturday, per Lebanon's National News Agency.",
+   "ar": "الطيران الإسرائيلي يغير على المنصوري في قضاء صور والجيش الإسرائيلي ينفّذ تفجيراً واسعاً بين الخيام وجديدة مرجعيون صباح السبت، بحسب الوكالة الوطنية للإعلام.",
+   "source": {
+    "name": "National News Agency via Middle East Monitor",
+    "url": "https://www.middleeastmonitor.com/20261212-israeli-army-launches-renewed-strikes-demolition-operations-in-southern-lebanon"
    }
   },
   {
@@ -1756,42 +1792,6 @@
    "source": {
     "name": "Ukrinform",
     "url": "https://www.ukrinform.net/rubric-ato/4193636-injury-toll-in-russian-attacks-on-chernihiv-rises-to-35-one-person-killed.html"
-   }
-  },
-  {
-   "id": "20261209-1813-macron-election-dates-talks",
-   "time": "2026-12-09T18:13:00Z",
-   "theater": "europe",
-   "status": "reported",
-   "en": "French President Emmanuel Macron orders consultations on a possible change to the dates of France's 2027 presidential election, government spokesman Mathieu Lefèvre says, per France 24.",
-   "ar": "الرئيس الفرنسي إيمانويل ماكرون يطلب مشاورات حول تعديل محتمل لموعد الانتخابات الرئاسية لعام 2027، بحسب المتحدث باسم الحكومة ماتيو لوفيفر («فرانس 24»).",
-   "source": {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/france/20261209-macron-asks-for-consultations-regarding-french-presidential-election-dates"
-   }
-  },
-  {
-   "id": "20261209-1808-rubio-iran-oil-pressure",
-   "time": "2026-12-09T18:08:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "US Secretary of State Marco Rubio says Washington will keep blocking Iranian oil exports and imposing economic costs on Tehran 'for the foreseeable future', at his year-end news conference.",
-   "ar": "وزير الخارجية الأميركي ماركو روبيو يقول إن واشنطن ستواصل منع صادرات النفط الإيرانية وفرض كلفة اقتصادية على طهران «في المستقبل المنظور»، في مؤتمره الصحافي لنهاية العام.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/us-iran-status-quo-will-continue-for-now-rubio-says"
-   }
-  },
-  {
-   "id": "20261209-1740-houthi-sanaa-strikes-59",
-   "time": "2026-12-09T17:40:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Houthi-run Health Ministry says air raids on Sanaa killed or wounded 59 people on Wednesday, as Houthi media report strikes on Sanaa, Taiz and Saada after the Riyadh tower attack.",
-   "ar": "وزارة الصحة التابعة للحوثيين تقول إن غارات جوية على صنعاء أوقعت 59 قتيلاً وجريحاً الأربعاء، فيما يفيد إعلام الحوثيين بغارات على صنعاء وتعز وصعدة بعد الهجوم على برج الرياض.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike"
    }
   }
  ]
