@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-12T10:08:22Z",
+ "updated": "2026-12-12T11:08:06Z",
  "items": [
+  {
+   "id": "20261212-1022-aoun-army-unity",
+   "time": "2026-12-12T10:22:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "President Joseph Aoun says the army is the main pillar protecting Lebanon and its unity and rallying behind it is a national duty, on the anniversary of General François al-Hajj's killing.",
+   "ar": "الرئيس جوزاف عون يؤكد أن الجيش ركيزة أساسية في حماية الوطن ووحدته وأن الالتفاف حوله واجب وطني، في ذكرى استشهاد العميد فرنسوا الحاج.",
+   "source": {
+    "name": "Al-Modon",
+    "url": "https://www.almodon.com/politics/2026/12/12/%D8%B9%D9%88%D9%86-%D9%8A%D8%AF%D8%B9%D9%88-%D9%84%D9%84%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D9%81-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%88%D9%8A-%D8%AD%D8%B1%D8%A7%D9%83%D9%86%D8%A7-%D8%B3%D9%8A%D8%A8%D9%82%D9%89-%D8%B3%D9%84%D9%85%D9%8A%D8%A7"
+   }
+  },
+  {
+   "id": "20261212-1002-gaza-strikes-five-killed",
+   "time": "2026-12-12T10:02:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Israeli strikes kill at least five Palestinians in Gaza since dawn Saturday, including a pregnant woman and her husband in a tent in al-Mawasi, per local medical sources and Wafa.",
+   "ar": "غارات إسرائيلية تقتل خمسة فلسطينيين على الأقل في غزة منذ فجر السبت، بينهم امرأة حامل وزوجها في خيمة بالمواصي، وفق مصادر طبية محلية ووكالة «وفا».",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza"
+   }
+  },
   {
    "id": "20261212-0956-saada-prison-toll-41",
    "time": "2026-12-12T09:56:00Z",
@@ -47,6 +71,18 @@
    "source": {
     "name": "Saudi Press Agency via Arab News",
     "url": "https://www.arabnews.com/saudi-arabia/coalition-intercepts-houthi-drones-missiles-fired-toward-riyadh-and-western-saudi-arabia-3016175"
+   }
+  },
+  {
+   "id": "20261212-0253-zalqa-mike-sport-shooting",
+   "time": "2026-12-12T02:53:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Unknown gunmen fire on Mike Sport shops in Zalqa, Metn, at dawn, after the chain's branches in Baabda and Tyre were shot at on Thursday, per Lebanon24; no casualties are reported.",
+   "ar": "مجهولون يطلقون النار فجراً على محلات «مايك سبور» في الزلقا في المتن، بعد استهداف فرعَي بعبدا وصور بالرصاص يوم الخميس، وفق «لبنان 24»؛ ولا إصابات.",
+   "source": {
+    "name": "Lebanon24",
+    "url": "https://www.lebanon24.com/news/lebanon/1606045/%D8%A8%D8%B9%D8%AF-%D8%B5%D9%88%D8%B1-%D9%88%D8%A8%D8%B9%D8%A8%D8%AF%D8%A7-%D9%85%D8%AC%D9%87%D9%88%D9%84%D9%88%D9%86-%D8%A3%D8%B7%D9%84%D9%82%D9%88%D8%A7-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D9%81%D8%AC%D8%B1%D8%A7-%D8%B9%D9%84%D9%89-%D9%85%D8%AD%D9%84%D8%A7%D8%AA-%D9%85%D8%A7%D9%8A%D9%83-%D8%B3%D8%A8%D9%88%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%B2%D9%84%D9%82%D8%A7"
    }
   },
   {
@@ -1756,42 +1792,6 @@
    "source": {
     "name": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike"
-   }
-  },
-  {
-   "id": "20261209-1552-lebanon-thursday-shutdown-call",
-   "time": "2026-12-09T15:52:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "An unsigned call for a nationwide shutdown across Lebanon on Thursday at 9am circulates again, after Hezbollah disavowed a similar call, per Daily Beirut.",
-   "ar": "دعوة غير موقّعة إلى إقفال عام في كل المناطق اللبنانية يوم الخميس عند التاسعة صباحاً تُتداول مجدداً، بعدما تبرّأ حزب الله من دعوة مماثلة، بحسب «ديلي بيروت».",
-   "source": {
-    "name": "Daily Beirut",
-    "url": "https://dailybeirut.com/en/lebanon-news/again-circulation-call-general-shutdown-lebanon-thursday/"
-   }
-  },
-  {
-   "id": "20261209-1550-lebanon-army-77-arrests",
-   "time": "2026-12-09T15:50:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Lebanon's army says 77 people have been arrested for rioting since the pro-Hezbollah protests began and warns against further riots, road closures and provocations.",
-   "ar": "الجيش اللبناني يعلن توقيف 77 شخصاً بتهمة الشغب منذ بدء الاحتجاجات المؤيدة لحزب الله، ويحذّر من استمرار أعمال الشغب وقطع الطرق والاستفزازات.",
-   "source": {
-    "name": "Lebanese Army via This is Beirut",
-    "url": "https://thisisbeirut.com.lb/news/politics/the-lebanese-army-announces-that-77-hezbollah-rioters-have-been-arrested-warns-against-further-provocations"
-   }
-  },
-  {
-   "id": "20261209-1503-katz-urges-eisenkot-zones",
-   "time": "2026-12-09T15:03:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Outgoing Defence Minister Israel Katz urges Gadi Eisenkot to resist US pressure to pull Israeli troops back from security zones in Lebanon, Syria and Gaza, per The Jerusalem Post.",
-   "ar": "وزير الدفاع المنتهية ولايته يسرائيل كاتس يحثّ غادي آيزنكوت على مقاومة الضغط الأميركي لسحب القوات الإسرائيلية من المناطق الأمنية في لبنان وسوريا وغزة، بحسب «جيروزاليم بوست».",
-   "source": {
-    "name": "The Jerusalem Post",
-    "url": "https://www.jpost.com/israel-news/defense-news/article-917646"
    }
   }
  ]
