@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-12T09:07:35Z",
+ "updated": "2026-12-12T10:08:22Z",
  "items": [
+  {
+   "id": "20261212-0956-saada-prison-toll-41",
+   "time": "2026-12-12T09:56:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Houthi-run health authorities say the toll from an air strike on a Houthi security prison in Saada, northern Yemen, has risen to 41 dead; the Houthis blame Saudi Arabia.",
+   "ar": "السلطات الصحية التابعة للحوثيين تقول إن حصيلة غارة جوية على سجن أمني للحوثيين في صعدة شمال اليمن ارتفعت إلى 41 قتيلاً، والحوثيون يحمّلون السعودية المسؤولية.",
+   "source": {
+    "name": "AP",
+    "url": "https://www.wsls.com/news/world/2026/12/12/death-toll-from-strike-on-houthi-run-prison-climbs-to-41-and-more-mideast-news/"
+   }
+  },
   {
    "id": "20261212-0721-hezbollah-ring-bridge-hamra-march",
    "time": "2026-12-12T07:21:00Z",
@@ -42,11 +54,11 @@
    "time": "2026-12-12T02:30:00Z",
    "theater": "europe",
    "status": "confirmed",
-   "en": "A huge blast at the Prva Iskra explosives factory in Baric, near Belgrade, injures at least 600 people, local authorities say; the whole town is being evacuated.",
-   "ar": "انفجار ضخم في مصنع «برفا إيسكرا» للمتفجرات في باريتش قرب بلغراد يُصيب 600 شخص على الأقل وفق السلطات المحلية، وإخلاء البلدة بأكملها.",
+   "en": "Blasts at the Prva Iskra explosives factory in Baric, near Belgrade, kill several people, including an emergency worker, and injure about 700, Serbia's emergency chief Luka Causic says; the town is being evacuated.",
+   "ar": "انفجارات في مصنع «برفا إيسكرا» للمتفجرات في باريتش قرب بلغراد تقتل عدة أشخاص بينهم عنصر إنقاذ وتصيب نحو 700، بحسب رئيس قطاع الطوارئ الصربي لوكا تشاوشيتش، وإخلاء البلدة جارٍ.",
    "source": {
-    "name": "AP via CBS News",
-    "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+    "name": "Nacionale",
+    "url": "https://www.nacionale.com/en/articles/serbia-prva-iskra-explosions-near-belgrade-deaths-700-injured"
    }
   },
   {
@@ -1780,18 +1792,6 @@
    "source": {
     "name": "The Jerusalem Post",
     "url": "https://www.jpost.com/israel-news/defense-news/article-917646"
-   }
-  },
-  {
-   "id": "20261209-1429-liberman-defence-budget",
-   "time": "2026-12-09T14:29:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Eisenkot's coalition agreement grants Avigdor Liberman, expected as defence minister, a defence budget of NIS 185 billion, per The Jerusalem Post.",
-   "ar": "الاتفاق الائتلافي لآيزنكوت يمنح أفيغدور ليبرمان، المرتقب وزيراً للدفاع، موازنة دفاعية قدرها 185 مليار شيكل، بحسب «جيروزاليم بوست».",
-   "source": {
-    "name": "The Jerusalem Post",
-    "url": "https://www.jpost.com/israel-election-2026/2026-12-09/live-updates-917567"
    }
   }
  ]
