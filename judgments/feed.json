@@ -1,6 +1,621 @@
 {
- "updated": "2026-12-12T09:25:27Z",
+ "updated": "2026-12-12T17:24:04Z",
  "items": [
+  {
+   "id": "20261212-R3-ukraine-truce-as-resupply-window",
+   "time": "2026-12-12T17:22:00Z",
+   "round": "R3",
+   "theater": "ukraine",
+   "confidence": "moderate",
+   "head": {
+    "en": "The Christmas and New Year pauses are likely to work as short, contested windows for a prisoner exchange and resupply, not as a step toward ending the war, unless a monitoring arrangement is named before 24 December.",
+    "ar": "يُرجَّح أن تعمل هدنتا الميلاد ورأس السنة كنافذتين قصيرتين ومتنازع عليهما لتبادل الأسرى وإعادة التموين، لا كخطوة نحو إنهاء الحرب، ما لم تُسمَّ آلية رقابة قبل 24 كانون الأول."
+   },
+   "text": {
+    "en": "Speaking to Sky News, President Volodymyr Zelenskyy said Ukrainian and US teams discussed Christmas and New Year ceasefires, and called the prisoner exchange “very important. People can come home.” On Fox News, US Ambassador to NATO Matthew Whitaker welcomed anything both Russia and Ukraine agree to, but recalled that earlier ceasefires produced mutual accusations of violations. BBC correspondent Dan Johnson said the chances of the truce ending the war “are remote” and that both sides have used past pauses to resupply. Our assessment: the exchange is the result both capitals can claim; the pauses have no verification body, so each side keeps the option to blame the other. Alternative: a quiet holiday becomes Washington's template for a longer freeze.",
+    "ar": "قال الرئيس فولوديمير زيلينسكي لـ«سكاي نيوز» إن الفريقين الأوكراني والأميركي ناقشا وقفاً لإطلاق النار في الميلاد ورأس السنة، ووصف تبادل الأسرى بأنه «مهم جداً. يستطيع الناس العودة إلى ديارهم». وعلى «فوكس نيوز» رحّب السفير الأميركي لدى الناتو ماثيو ويتاكر بأي أمر تتفق عليه روسيا وأوكرانيا، لكنه ذكّر بأن هدنات سابقة أنتجت اتهامات متبادلة بالخرق. وقال مراسل «بي بي سي» دان جونسون إن فرص أن تنهي الهدنة الحرب «ضئيلة»، وإن الطرفين استخدما هدنات سابقة لإعادة التموين. تقديرنا: التبادل هو الإنجاز الذي يستطيع البلدان تبنّيه، أما الهدنتان فبلا جهة تحقق، فيحتفظ كل طرف بخيار تحميل الآخر المسؤولية. البديل: عطلة هادئة تصبح نموذج واشنطن لتجميد أطول."
+   },
+   "watch": {
+    "en": "Whether the prisoner exchange takes place around 15–16 December, and whether any monitoring arrangement is named before 24 December.",
+    "ar": "هل يجري تبادل الأسرى نحو 15 و16 كانون الأول، وهل تُسمّى أي آلية رقابة قبل 24 كانون الأول."
+   },
+   "basis": [
+    {
+     "channel": "Sky News",
+     "title": {
+      "en": "Zelenskyy interview in full: Christmas ceasefire, bomb attack and tactics",
+      "ar": "مقابلة زيلينسكي كاملة: هدنة الميلاد والتفجير والتكتيكات"
+     },
+     "date": "12 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=YLrYoNvepBE",
+     "speaker": {
+      "en": "Volodymyr Zelenskyy, President of Ukraine",
+      "ar": "فولوديمير زيلينسكي، رئيس أوكرانيا"
+     },
+     "quote": {
+      "en": "This is very important. People can come home",
+      "ar": "هذا مهم جداً. يستطيع الناس العودة إلى ديارهم"
+     },
+     "at": "38:21",
+     "length": "39:25"
+    },
+    {
+     "channel": "Fox News",
+     "title": {
+      "en": "‘This is a SMALL step forward’: US ambassador to NATO",
+      "ar": "«هذه خطوة صغيرة إلى الأمام»: السفير الأميركي لدى الناتو"
+     },
+     "date": "12 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=lYKX35RL9CE",
+     "speaker": {
+      "en": "Matthew Whitaker, US Ambassador to NATO",
+      "ar": "ماثيو ويتاكر، السفير الأميركي لدى الناتو"
+     },
+     "quote": {
+      "en": "I think any time we can get both Russia and Ukraine to agree to anything",
+      "ar": "أعتقد أنه في أي وقت نستطيع فيه جعل روسيا وأوكرانيا تتفقان على أي شيء"
+     },
+     "at": "00:36",
+     "length": "4:18"
+    },
+    {
+     "channel": "BBC News",
+     "title": {
+      "en": "Ukraine and Russia signal support for Christmas and New Year ceasefires | BBC News",
+      "ar": "أوكرانيا وروسيا تبديان تأييداً لهدنتي الميلاد ورأس السنة"
+     },
+     "date": "12 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=kuhhDS3LMfQ",
+     "speaker": {
+      "en": "Dan Johnson, BBC Ukraine correspondent",
+      "ar": "دان جونسون، مراسل «بي بي سي» في أوكرانيا"
+     },
+     "quote": {
+      "en": "and the chances of it actually leading to the end of the war are remote,",
+      "ar": "وفرص أن تؤدي فعلاً إلى نهاية الحرب ضئيلة"
+     },
+     "at": "3:34",
+     "length": "8:58"
+    }
+   ]
+  },
+  {
+   "id": "20261212-R3-lebanon-street-campaign-will-widen",
+   "time": "2026-12-12T17:22:00Z",
+   "round": "R3",
+   "theater": "lebanon",
+   "confidence": "moderate",
+   "head": {
+    "en": "Hezbollah's street campaign is likely to widen rather than wind down, because its organisers treat it as a test of the state's will and, in the reading of analysts on An-Nahar, the decision to stop sits in Tehran, not Beirut.",
+    "ar": "يُرجَّح أن تتّسع حملة حزب الله في الشارع بدل أن تنحسر، لأن منظّميها يتعاملون معها كاختبار لإرادة الدولة، والقرار بوقفها، بحسب محللين على «النهار»، في طهران لا في بيروت."
+   },
+   "text": {
+    "en": "On An-Nahar's “From Beirut”, deputy editor-in-chief Nabil Bou Monsef said the party is testing the state's will to impose its authority, that by the ninth day of protests organised crowds controlled the ground and cut roads as far as the Metn, and that the next stage will be wider and stronger; he asked where the Lebanese state stands if red lines are crossed. Military and strategic analyst Riyad Kahwaji said: “Without Iran, no Hezbollah.” Our assessment: if the escalation is steered from Tehran, concessions in Beirut, including on the explosives file, will not end it by themselves. The state's real lever is the army's ability to keep roads into Christian areas open without a clash; a clash there would hand the party the confrontation it wants.",
+    "ar": "في برنامج «من بيروت» على «النهار»، قال نائب رئيس التحرير نبيل بومنصف إن الحزب يختبر إرادة الدولة في فرض سلطتها، وإن حشوداً منظّمة سيطرت على الأرض في اليوم التاسع للاحتجاجات وقطعت الطرق حتى المتن، وإن المرحلة التالية ستكون أوسع وأقوى، متسائلاً أين الدولة اللبنانية إذا تُجووزت الخطوط الحمر. وقال المحلل العسكري والاستراتيجي رياض قهوجي: «لولا إيران لا حزب الله». تقديرنا: إذا كان التصعيد يُدار من طهران، فإن تنازلات بيروت، ومنها ملف المتفجرات، لن تنهيه وحدها. ورافعة الدولة الفعلية هي قدرة الجيش على إبقاء الطرق إلى المناطق المسيحية مفتوحة من دون صدام، لأن الصدام هناك يمنح الحزب المواجهة التي يريدها."
+   },
+   "watch": {
+    "en": "Whether the next protest call heads for the Grand Serail or into Christian districts of the Metn, and whether the army reopens roads without force.",
+    "ar": "هل تتجه الدعوة التالية للاحتجاج نحو السراي الحكومي أو إلى مناطق مسيحية في المتن، وهل يفتح الجيش الطرق من دون استخدام القوة."
+   },
+   "basis": [
+    {
+     "channel": "Annahar (النهار)",
+     "title": {
+      "en": "Hezbollah and Iran: is the decision left to Beirut?",
+      "ar": "«حزب الله» وإيران: هل يُترك القرار لبيروت؟"
+     },
+     "date": "12 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=iD-pO50L2Go",
+     "speaker": {
+      "en": "Riyad Kahwaji, military and strategic analyst",
+      "ar": "رياض قهوجي، محلل عسكري واستراتيجي"
+     },
+     "quote": {
+      "en": "Without Iran, no Hezbollah",
+      "ar": "لو لا إيران لا حزب الله"
+     },
+     "at": "3:53",
+     "length": "25:57"
+    }
+   ]
+  },
+  {
+   "id": "20261212-R3-lebanon-kataeb-splits-arsenal-from-community",
+   "time": "2026-12-12T17:22:00Z",
+   "round": "R3",
+   "theater": "lebanon",
+   "confidence": "moderate",
+   "head": {
+    "en": "Kataeb is recasting Hezbollah's “war of existence” as a fight over its arsenal, not over the Shia; if the Shia unease it describes spreads to Amal and community figures, the party's street leverage narrows.",
+    "ar": "يعيد الكتائب تقديم «حرب الوجود» التي يتحدث عنها حزب الله على أنها معركة على سلاحه لا على الشيعة؛ وإذا امتدّ الحرج الشيعي الذي يصفه إلى «أمل» ووجوه الطائفة، ضاقت قدرة الحزب على استخدام الشارع."
+   },
+   "text": {
+    "en": "On LBCI's “Nharkom Said”, Serge Dagher, political aide to the Kataeb leader, said what Hezbollah calls a war of existence concerns the existence of its weapons, not of the Shia, “an honourable sect, a founder of Lebanon”, and asked whether that war is being fought against the Sunnis or against President Joseph Aoun. He said many Shia colleagues are embarrassed by the protest scenes, which also hurt the economy. Our assessment: the Christian opposition is building a line that separates the community from the arsenal, which lets the government act against road closures without appearing to target the Shia. The test is whether Amal and independent Shia figures echo the distinction; without them, it stays a Christian party's argument.",
+    "ar": "على شاشة «إل بي سي آي» في برنامج «نهاركم سعيد»، قال سيرج داغر، المستشار السياسي لرئيس حزب الكتائب، إن ما يسميه حزب الله «حرب وجود» تتعلق بوجود سلاحه لا بوجود الشيعة، «الطائفة الكريمة المؤسِّسة للبنان»، وتساءل: مع من تُخاض هذه الحرب، مع السنّة أم مع الرئيس جوزاف عون؟ وقال إن كثيرين من زملائه الشيعة محرَجون من مشاهد الاحتجاج التي تضرّ الاقتصاد أيضاً. تقديرنا: تبني المعارضة المسيحية خطاً يفصل الطائفة عن السلاح، ما يتيح للحكومة التحرك ضد قطع الطرق من دون أن تبدو مستهدفةً الشيعة. والاختبار هو أن تتبنّى «أمل» ووجوه شيعية مستقلة هذا التمييز؛ ومن دونها يبقى حجة حزب مسيحي."
+   },
+   "watch": {
+    "en": "Statements by Amal or independent Shia figures distancing the community from the protests in the coming week.",
+    "ar": "مواقف لـ«أمل» أو لشخصيات شيعية مستقلة تنأى بالطائفة عن الاحتجاجات خلال الأسبوع المقبل."
+   },
+   "basis": [
+    {
+     "channel": "LBCI Lebanon",
+     "title": {
+      "en": "Nharkom Said, 12 December 2026: the party's contradictions and the fallout of its protests on the Shia community and the economy",
+      "ar": "نهاركم سعيد 12 كانون الأول 2026 - تناقضات «الحزب» وتداعيات احتجاجاته على الطائفة الشيعية والاقتصاد"
+     },
+     "date": "12 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=6ht4LRfGmPg",
+     "speaker": {
+      "en": "Serge Dagher, political aide to the Kataeb leader",
+      "ar": "سيرج داغر، المستشار السياسي لرئيس حزب الكتائب"
+     },
+     "quote": {
+      "en": "There is no war of existence against the Shia",
+      "ar": "ما في حرب وجود عشيعة"
+     },
+     "at": "0:16:28",
+     "length": "1:21:49"
+    }
+   ]
+  },
+  {
+   "id": "20261212-R3-lebanon-protests-aim-at-explosives-file",
+   "time": "2026-12-12T17:22:00Z",
+   "round": "R3",
+   "theater": "lebanon",
+   "confidence": "moderate",
+   "head": {
+    "en": "Hezbollah's protests are likely aimed at keeping the explosives case against 13 of its members out of the courts; the charge expected early next week will show whether street pressure can stop a prosecution.",
+    "ar": "يُرجَّح أن تهدف احتجاجات حزب الله إلى إبقاء ملف المتفجرات المتّهم فيه 13 من عناصره خارج القضاء؛ والادعاء المتوقع مطلع الأسبوع المقبل سيُظهر ما إذا كان ضغط الشارع قادراً على وقف ملاحقة قضائية."
+   },
+   "text": {
+    "en": "Speaking on Iran International, editorial board member Mohammad Javad Akbarin said the core of MP Mohammad Raad's message is a demand that the government take the case of Hezbollah members out of the judiciary, a case he described as more than 700 kilograms of explosives found with 13 members. He said the party is hiding behind the government's talks with Israel, that past court cases ended in its disgrace, and that its former Christian ally has set it aside. These are his readings, not Raad's words. Our assessment: the negotiations are the public grievance; the legal file is the stake, because a conviction would set a precedent for prosecuting members over arms movements. The prosecutor's charge is the decision point.",
+    "ar": "قال عضو هيئة تحرير «إيران إنترناشيونال» محمد جواد أكبرين إن جوهر رسالة النائب محمد رعد مطالبة الحكومة بإخراج ملف عناصر حزب الله من القضاء، وهو ملف قال إنه يتعلق بأكثر من 700 كيلوغرام من المتفجرات ضُبطت مع 13 عنصراً. وأضاف أن الحزب يتلطّى خلف مفاوضات الحكومة مع إسرائيل، وأن قضايا سابقة أمام المحاكم انتهت بفضيحته، وأن حليفه المسيحي السابق ابتعد عنه. هذه قراءته لا كلام رعد. تقديرنا: المفاوضات هي الذريعة المعلنة، أما الملف القضائي فهو الرهان، لأن إدانةً ستشكّل سابقة لملاحقة العناصر بسبب نقل السلاح. والادعاء هو نقطة الحسم."
+   },
+   "watch": {
+    "en": "Whether charges are filed against the 13 members early next week, and whether Hezbollah escalates on that day.",
+    "ar": "هل يُدّعى على العناصر الـ13 مطلع الأسبوع المقبل، وهل يصعّد حزب الله في ذلك اليوم."
+   },
+   "basis": [
+    {
+     "channel": "Iran International",
+     "title": {
+      "en": "Mohammad Javad Akbarin: Hezbollah wants its members' case taken out of Lebanon's judiciary",
+      "ar": "محمد جواد أكبرين: حزب الله يريد إخراج ملف عناصره من القضاء اللبناني"
+     },
+     "date": "12 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=BRZQm3whwl8",
+     "speaker": {
+      "en": "Mohammad Javad Akbarin, member of Iran International's editorial board",
+      "ar": "محمد جواد أكبرين، عضو هيئة تحرير «إيران إنترناشيونال»"
+     },
+     "quote": {
+      "en": "The question is why Hezbollah fears the judiciary examining its case?",
+      "ar": "السؤال هو: لماذا يخشى حزب الله أن ينظر القضاء في ملفه؟"
+     },
+     "at": "1:21",
+     "length": "5:09"
+    }
+   ]
+  },
+  {
+   "id": "20261212-R3-israel-settlement-powers-return-to-army",
+   "time": "2026-12-12T17:22:00Z",
+   "round": "R3",
+   "theater": "israel",
+   "confidence": "moderate",
+   "head": {
+    "en": "Eisenkot's government plans to take settlement oversight away from the body Smotrich ran and return it to the defence minister and the army, putting planning and enforcement in the West Bank back under one chain of command.",
+    "ar": "تعتزم حكومة آيزنكوت نزع الإشراف على الاستيطان من الهيئة التي أدارها سموتريتش وإعادته إلى وزير الدفاع والجيش، ما يعيد التخطيط والإنفاذ في الضفة الغربية إلى تسلسل قيادي واحد."
+   },
+   "text": {
+    "en": "France 24 reported that the government plans to dismantle the body through which former finance minister Bezalel Smotrich oversaw settlement development and to return those powers to the defence minister and the military, alongside Defence Minister Avigdor Lieberman's restoration of administrative detention, “detention without charge or trial for six months at a time.” The report cited Yesh Din's finding that nearly 94% of police investigations into suspected settler crimes were closed without indictment; an unnamed settler said the new government will ruin everything. The coalition agreement still calls settlement a fundamental Zionist value. Our assessment: the institutional change matters more than detention, because it decides who approves outposts and who removes them; the coalition text limits how far it goes.",
+    "ar": "أفادت «فرانس 24» بأن الحكومة تعتزم حلّ الهيئة التي أشرف من خلالها وزير المالية السابق بتسلئيل سموتريتش على تطوير الاستيطان، وإعادة صلاحياتها إلى وزير الدفاع والجيش، إلى جانب إعادة وزير الدفاع أفيغدور ليبرمان العمل بالاعتقال الإداري، «أي الاحتجاز من دون تهمة أو محاكمة ستة أشهر في كل مرة». ونقل التقرير عن منظمة «يش دين» أن نحو 94% من تحقيقات الشرطة في جرائم يُشتبه بارتكابها مستوطنون أُغلقت من دون لائحة اتهام، فيما قال مستوطن لم يُكشف اسمه إن الحكومة الجديدة «ستخرّب كل شيء». ولا يزال الاتفاق الائتلافي يعدّ الاستيطان قيمة صهيونية أساسية. تقديرنا: التغيير المؤسسي أهم من الاعتقال، لأنه يحدد من يوافق على البؤر ومن يزيلها، والنص الائتلافي يحدّ من مداه."
+   },
+   "watch": {
+    "en": "A cabinet decision dissolving Smotrich's settlement body, and the first administrative detention orders against settlers.",
+    "ar": "قرار حكومي بحلّ هيئة الاستيطان التي أدارها سموتريتش، وأولى أوامر الاعتقال الإداري بحق مستوطنين."
+   },
+   "basis": [
+    {
+     "channel": "FRANCE 24 English",
+     "title": {
+      "en": "Gadi Eisenkot moves to rein in settlers",
+      "ar": "غادي آيزنكوت يتحرك لكبح المستوطنين"
+     },
+     "date": "12 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=kRyuTOn3h0Y",
+     "speaker": {
+      "en": "FRANCE 24 reporter",
+      "ar": "مراسل «فرانس 24»"
+     },
+     "quote": {
+      "en": "That means detention without charge or trial for six months at a time.",
+      "ar": "أي الاحتجاز من دون تهمة أو محاكمة ستة أشهر في كل مرة."
+     },
+     "at": "0:58",
+     "length": "1:55"
+    }
+   ]
+  },
+  {
+   "id": "20261212-R3-iran-medicine-crisis-domestic-roots",
+   "time": "2026-12-12T17:22:00Z",
+   "round": "R3",
+   "theater": "iran",
+   "confidence": "moderate",
+   "head": {
+    "en": "Iran's medicine shortage is unlikely to ease even if the US medicine offer returns, because state-linked conglomerates control the drug market and, according to Indian reports cited on Iran International, India has not allowed shipments.",
+    "ar": "يُستبعد أن تنحسر أزمة الدواء في إيران حتى لو عاد العرض الأميركي، لأن تكتلات مرتبطة بالدولة تتحكم بسوق الدواء، ولأن الهند، بحسب تقارير هندية نُقلت على «إيران إنترناشيونال»، لم تسمح بالشحنات."
+   },
+   "text": {
+    "en": "On Iran International, economic editor Arash Azarmi said state and quasi-state conglomerates, led by the Social Security Organization's holding with some 60 companies, dominate drug production and distribution, and that out-of-pocket spending on medicine and treatment, which should be about 30 percent, is said to have reached 60 to 70. He cited CENTCOM as saying 115 humanitarian ships entered Iranian ports during the blockade. His colleague Ahmad Samadi said several Indian publications reported that Indian officials have not allowed drug exports to Iran. Our assessment: supply is choked by payment and shipping channels and by a captive domestic market, so a one-off aid package treats the symptom. The fight is over blame: Tehran points to sanctions, Washington to the Revolutionary Guard.",
+    "ar": "قال المحرر الاقتصادي في «إيران إنترناشيونال» آرش آزرمي إن تكتلات حكومية وشبه حكومية، في مقدّمها الذراع الاستثمارية لمنظمة الضمان الاجتماعي بنحو 60 شركة، تهيمن على إنتاج الدواء وتوزيعه، وإن ما يدفعه الناس من جيوبهم للدواء والعلاج، وكان يُفترض أن يكون نحو 30 في المئة، يُقال إنه بلغ 60 إلى 70. ونقل عن القيادة المركزية الأميركية أن 115 سفينة مساعدات إنسانية دخلت الموانئ الإيرانية خلال الحصار. وقال زميله أحمد صمدي إن صحفاً هندية عدة أفادت بأن السلطات الهندية لم تسمح بتصدير الدواء إلى إيران. تقديرنا: الإمداد مخنوق بقنوات الدفع والشحن وبسوق داخلية محتكرة، فحزمة مساعدات لمرة واحدة تعالج العَرَض. والمعركة على تحميل المسؤولية: طهران تحمّلها للعقوبات، وواشنطن للحرس الثوري."
+   },
+   "watch": {
+    "en": "Any Indian government statement on drug exports to Iran, and whether the US medicine offer is put back on the table.",
+    "ar": "أي موقف للحكومة الهندية من تصدير الدواء إلى إيران، وهل يُعاد طرح العرض الأميركي للدواء."
+   },
+   "basis": [
+    {
+     "channel": "Iran International",
+     "title": {
+      "en": "Arash Azarmi: the Islamic Republic has taken people's health hostage to its policies",
+      "ar": "آرش آزرمي: الجمهورية الإسلامية أخذت صحة الناس رهينة لسياساتها"
+     },
+     "date": "12 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=vhG3-8pXFO8",
+     "speaker": {
+      "en": "Arash Azarmi, economic editor of Iran International",
+      "ar": "آرش آزرمي، المحرر الاقتصادي في «إيران إنترناشيونال»"
+     },
+     "quote": {
+      "en": "out-of-pocket payment, which should be about 30, is now said to have reached 60 to 70",
+      "ar": "ما يُدفع من جيوب الناس، وكان يُفترض أن يكون في حدود 30، يُقال الآن إنه بلغ 60 إلى 70"
+     },
+     "at": "4:00",
+     "length": "4:14"
+    },
+    {
+     "channel": "Iran International",
+     "title": {
+      "en": "Medicine crisis in Iran; US says it is ready to send medicine",
+      "ar": "أزمة الدواء في إيران؛ أميركا تتحدث عن استعدادها لإرسال الدواء"
+     },
+     "date": "12 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=lqO0Phny9Sw",
+     "speaker": {
+      "en": "Ahmad Samadi, Iran International, Berlin",
+      "ar": "أحمد صمدي، «إيران إنترناشيونال»، برلين"
+     },
+     "quote": {
+      "en": "several Indian publications ran the news that Indian officials have not allowed",
+      "ar": "نشرت صحف هندية عدة خبر أن السلطات الهندية لم تسمح"
+     },
+     "at": "3:37",
+     "length": "4:34"
+    }
+   ]
+  },
+  {
+   "id": "20261212-R3-iran-gas-cuts-to-reach-homes",
+   "time": "2026-12-12T17:22:00Z",
+   "round": "R3",
+   "theater": "iran",
+   "confidence": "moderate",
+   "head": {
+    "en": "Office and university closures will not close Iran's gas gap; if the cold persists, gas cuts are likely in Golestan, North Khorasan and northern Razavi Khorasan, with wider blackouts and heavy fuel-oil burning this winter.",
+    "ar": "لن تسدّ إغلاقات الإدارات والجامعات عجز الغاز في إيران؛ وإذا طال البرد، يُرجَّح قطع الغاز في غلستان وخراسان الشمالية وشمال خراسان رضوي، مع انقطاعات كهرباء أوسع وحرق كثيف للمازوت هذا الشتاء."
+   },
+   "text": {
+    "en": "On Iran International, energy journalist Ata Hosseinian said the closures will have practically no effect on the shortage, that a severe pressure drop is reaching households, and that if the cold is prolonged, gas cuts are very likely in three north-eastern provinces, which he called a security issue. Al Hadath reported that factories face power cuts lasting 24 hours, two days a week, and said the war cost Iran the capacity to produce 140 million cubic metres of gas a day. Our assessment: with capacity lost and imports blocked, Tehran's only tool is rationing, and it will push cuts from industry to homes in the periphery first. The north-east, short of gas for nearly two decades, he said, is where shortage is most likely to become unrest.",
+    "ar": "قال الصحافي المتخصص في الطاقة عطا حسينيان لـ«إيران إنترناشيونال» من برلين إن الإغلاقات لن يكون لها أثر يُذكر على العجز، وإن انخفاضاً حاداً في ضغط الغاز يطال المنازل، وإن قطع الغاز مرجّح جداً في ثلاث محافظات شمالية شرقية إذا طال البرد، وهو ما وصفه بمسألة أمنية. وأفادت «الحدث» بأن المصانع تواجه انقطاع كهرباء 24 ساعة يومين في الأسبوع، وبأن الحرب أفقدت إيران القدرة على إنتاج 140 مليون متر مكعب من الغاز يومياً. تقديرنا: مع فقدان القدرة الإنتاجية وانسداد الاستيراد، لا تملك طهران إلا التقنين، وستنقل القطع من الصناعة إلى المنازل في الأطراف أولاً. والشمال الشرقي، الذي يعاني نقص الغاز منذ نحو عقدين بحسب حسينيان، هو المكان الأرجح لتحوّل النقص إلى اضطراب."
+   },
+   "watch": {
+    "en": "Gas-cut announcements for Golestan and North Khorasan, and whether the four-day closure is extended.",
+    "ar": "إعلانات قطع الغاز في غلستان وخراسان الشمالية، وهل يُمدَّد الإغلاق لأربعة أيام."
+   },
+   "basis": [
+    {
+     "channel": "Iran International",
+     "title": {
+      "en": "Ata Hosseinian: a worsening gas crisis will bring back blackouts and spread fuel-oil burning",
+      "ar": "عطا حسينيان: تفاقم أزمة الغاز سيعيد انقطاعات الكهرباء ويوسّع حرق المازوت"
+     },
+     "date": "12 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=nw6SvRl8sqE",
+     "speaker": {
+      "en": "Ata Hosseinian, economic and energy journalist",
+      "ar": "عطا حسينيان، صحافي اقتصادي متخصص في الطاقة"
+     },
+     "quote": {
+      "en": "This winter we will not have gas, we will certainly not have electricity",
+      "ar": "هذا الشتاء لن يكون لدينا غاز، وبالتأكيد لن تكون لدينا كهرباء"
+     },
+     "at": "4:26",
+     "length": "4:44"
+    },
+    {
+     "channel": "Al Hadath",
+     "title": {
+      "en": "Energy crisis shuts educational and government institutions in Iran",
+      "ar": "أزمة الطاقة تعطل المؤسسات التعليمية والحكومية في إيران"
+     },
+     "date": "12 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=YGAFUoAr0jM",
+     "speaker": {
+      "en": "Al Hadath correspondent",
+      "ar": "مراسل «الحدث»"
+     },
+     "quote": {
+      "en": "Factories face power cuts lasting 24 hours, two days a week.",
+      "ar": "تشهد المصانع قطاعات للكهرباء تستمر 24 ساعة يومين في الأسبوع."
+     },
+     "at": "0:50",
+     "length": "2:27"
+    }
+   ]
+  },
+  {
+   "id": "20261212-R3-iraq-army-deployment-last-blocker",
+   "time": "2026-12-12T17:22:00Z",
+   "round": "R3",
+   "theater": "iraq",
+   "confidence": "moderate",
+   "head": {
+    "en": "Baghdad and Erbil are close to a package deal, with three of four files reported settled, but the federal army's deployment on the Kurdistan Region's borders remains the one blocker and is likely to be traded against budget terms.",
+    "ar": "باتت بغداد وأربيل قريبتين من صفقة شاملة، مع تسوية ثلاثة ملفات من أربعة بحسب التقارير، لكن انتشار الجيش الاتحادي على حدود إقليم كردستان يبقى العقدة الوحيدة، ويُرجَّح أن يُقايَض بشروط الموازنة."
+   },
+   "text": {
+    "en": "Speaking to Rudaw, Amer al-Fayez, head of the Tasmim parliamentary bloc, said there is a convergence of views on many points, that most problems have been solved and that the army's deployment on the border is the only file blocking a deal; budget disputes remain open. Al Hadath's Baghdad correspondent Jaber Jamal said the second dialogue round opened under Supreme Judicial Council head Faiq Zaidan, after the US special envoy met Masrour Barzani and then Prime Minister Ali al-Zaidi, and that the first round reached understanding on three of four topics; Kurds reject the army's entry. Our assessment: with Washington's envoy involved, the likely compromise is a joint or phased presence at the crossings Baghdad wants for customs, in exchange for budget guarantees to Erbil.",
+    "ar": "قال رئيس كتلة «تصميم» النيابية عامر الفايز لـ«روداو» إنه لا يستطيع التكهّن باتفاق اليوم، لكن ثمة تقارباً في وجهات النظر في نقاط كثيرة، وإن معظم الإشكالات حُلّت، وإن انتشار الجيش على الحدود هو الملف الوحيد الذي يعرقل الاتفاق، فيما لا تزال خلافات الموازنة قيد النقاش. وقال مراسل «الحدث» في بغداد جابر جمال إن الجولة الثانية من الحوار انطلقت برعاية رئيس مجلس القضاء الأعلى فائق زيدان، بعد لقاء المبعوث الأميركي الخاص مسرور بارزاني ثم رئيس الوزراء علي الزيدي، وإن الجولة الأولى توصلت إلى تفاهم على ثلاثة ملفات من أصل أربعة، فيما يرفض الأكراد دخول الجيش. تقديرنا: مع انخراط المبعوث الأميركي، التسوية المرجّحة وجود مشترك أو تدريجي على المنافذ التي تريدها بغداد للجمارك، مقابل ضمانات مالية لأربيل."
+   },
+   "watch": {
+    "en": "Whether the second round ends with a written text on border crossings and customs, and the Kurdish parties' answer on army deployment.",
+    "ar": "هل تنتهي الجولة الثانية بنص مكتوب حول المنافذ الحدودية والجمارك، وما جواب الأحزاب الكردية على انتشار الجيش."
+   },
+   "basis": [
+    {
+     "channel": "Rudaw",
+     "title": {
+      "en": "Amer al-Fayez to Rudaw: most problems between Baghdad and the Kurdistan Region solved",
+      "ar": "عامر الفايز لرووداو: حل معظم الإشكالات الموجودة بين بغداد وإقليم كوردستان"
+     },
+     "date": "12 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=aYHrsgnCdzI",
+     "speaker": {
+      "en": "Amer al-Fayez, head of the Tasmim parliamentary bloc",
+      "ar": "عامر الفايز، رئيس كتلة «تصميم» النيابية"
+     },
+     "quote": {
+      "en": "but there is a convergence of views on many points",
+      "ar": "لكن اكو تقارب في وجهة نظر كثيرة"
+     },
+     "at": "0:14",
+     "length": "0:40"
+    },
+    {
+     "channel": "Al Hadath",
+     "title": {
+      "en": "Details of the Baghdad–Erbil dialogue meetings under the head of the Supreme Judicial Council",
+      "ar": "تفاصيل اجتماعات الحوار بين بغداد وأربيل برعاية رئيس مجلس القضاء الأعلى"
+     },
+     "date": "12 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=-EBYin3zcgI",
+     "speaker": {
+      "en": "Jaber Jamal, Al Hadath correspondent in Baghdad",
+      "ar": "جابر جمال، مراسل «الحدث» في بغداد"
+     },
+     "quote": {
+      "en": "In return, the Kurdish rejection of the entry of the Iraqi army",
+      "ar": "يقابل ذلك الرفض الكردي لدخول جيش العراقي"
+     },
+     "at": "1:48",
+     "length": "4:52"
+    }
+   ]
+  },
+  {
+   "id": "20261212-R3-usa-democrats-limited-room-on-affordability",
+   "time": "2026-12-12T17:22:00Z",
+   "round": "R3",
+   "theater": "usa",
+   "confidence": "moderate",
+   "head": {
+    "en": "The incoming Democratic Congress is likely to deliver less on affordability than voters expect: a presidential veto and the deficit limit it to targeted steps such as restoring marketplace health subsidies, at best on a budget-neutral basis.",
+    "ar": "يُرجَّح أن يقدّم الكونغرس الديمقراطي المقبل أقل مما يتوقعه الناخبون في ملف كلفة المعيشة: فالفيتو الرئاسي والعجز يحصرانه بخطوات محددة مثل إعادة دعم التأمين الصحي في الأسواق، وفي أحسن الأحوال من دون كلفة على الموازنة."
+   },
+   "text": {
+    "en": "Speaking to Bloomberg Television's David Westin, Steven Rattner, chair and CEO of Willett Advisors, said “the Democrats may set expectations too high”, that affordability is a long-running problem with limits on what lawmakers can change, and that restoring marketplace subsidies is simpler than cutting prices broadly. He noted that “the Medicaid cuts haven't really even taken effect yet” and said a package that is even budget neutral would be an achievement. Westin raised a possible rise in the top individual rate from 37% to 39.5%; nothing is enacted. Our assessment: Democrats' real tools are oversight, appropriations riders and bills designed to force a veto. The first test is the funding fight before 19 March, when health subsidies and Medicaid can be bargained against spending.",
+    "ar": "قال ستيفن راتنر، رئيس «ويليت أدفايزرز» ومديرها التنفيذي، لديفيد وستين على «بلومبرغ» إن «الديمقراطيين قد يرفعون سقف التوقعات أكثر من اللازم»، وإن كلفة المعيشة مشكلة قديمة وما يستطيع المشرّعون تغييره محدود، وإن إعادة دعم التأمين في الأسواق أسهل من خفض الأسعار عموماً. ولفت إلى أن «اقتطاعات مديكيد لم تدخل حيّز التنفيذ فعلاً بعد»، وقال إن حزمة لا تكلّف الموازنة شيئاً ستكون إنجازاً بحد ذاتها. وطرح وستين احتمال رفع الشريحة الضريبية العليا من 37% إلى 39.5%، ولم يُقرّ شيء. تقديرنا: أدوات الديمقراطيين الفعلية هي الرقابة وبنود الاعتمادات ومشاريع قوانين مصمّمة لاستدراج الفيتو. والاختبار الأول معركة التمويل قبل 19 آذار، حين يمكن مقايضة دعم التأمين ومديكيد بالإنفاق."
+   },
+   "watch": {
+    "en": "Whether the new majority's first bills include restoring marketplace subsidies, and the White House response, before the 19 March funding deadline.",
+    "ar": "هل تتضمن أولى مشاريع الأغلبية الجديدة إعادة دعم التأمين في الأسواق، وكيف يردّ البيت الأبيض، قبل مهلة التمويل في 19 آذار."
+   },
+   "basis": [
+    {
+     "channel": "Bloomberg Television",
+     "title": {
+      "en": "What a Democratic Congress Means for Affordability, Taxes, and the Deficit",
+      "ar": "ماذا يعني كونغرس ديمقراطي لكلفة المعيشة والضرائب والعجز"
+     },
+     "date": "12 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=Vo7dxdYa0FY",
+     "speaker": {
+      "en": "Steven Rattner, chair and CEO, Willett Advisors",
+      "ar": "ستيفن راتنر، رئيس «ويليت أدفايزرز» ومديرها التنفيذي"
+     },
+     "quote": {
+      "en": "And I worry a little bit that the Democrats may set expectations too high",
+      "ar": "وأنا قلق بعض الشيء من أن يرفع الديمقراطيون سقف التوقعات أكثر من اللازم"
+     },
+     "at": "01:41",
+     "length": "10:03"
+    }
+   ]
+  },
+  {
+   "id": "20261212-R3-markets-ai-capex-meets-physical-limits",
+   "time": "2026-12-12T17:22:00Z",
+   "round": "R3",
+   "theater": "markets",
+   "confidence": "moderate",
+   "head": {
+    "en": "AI spending is shifting from chips to power, turbines, water and sites, and lenders are turning selective, so financing will favour data centres with long-term contracts and local acceptance and thin out for speculative builds.",
+    "ar": "ينتقل الإنفاق على الذكاء الاصطناعي من الرقائق إلى الطاقة والتوربينات والمياه والمواقع، ويزداد المقرضون انتقائية، فيذهب التمويل إلى مراكز البيانات ذات العقود الطويلة والقبول المحلي ويشحّ للمشاريع المضاربية."
+   },
+   "text": {
+    "en": "Speaking to Bloomberg Television, Sadek Wahba, founder and chairman of I Squared Capital, said “that digital world is not going to work without data centers”, which need power, and that power “needs the equipment, the turbines.” He said credit markets are becoming more selective and that he looks closely at demand, “the nature of the long term contracts” and location; he put data centres at under 10% of his firm's activity. Our assessment: the bottleneck in the AI build-out is moving to grid equipment, water and permits, which favours infrastructure owners over developers without contracted tenants. For Gulf states selling cheap power and land to data-centre investors, this strengthens their pitch, provided they can offer long-term contracts.",
+    "ar": "قال صادق وهبة، مؤسس «آي سكويرد كابيتال» ورئيسها، لـ«بلومبرغ» إن «ذلك العالم الرقمي لن يعمل من دون مراكز بيانات» تحتاج إلى الطاقة، وإن الطاقة «تحتاج إلى المعدات والتوربينات». وقال إن أسواق الائتمان تزداد انتقائية، وإنه يدقق في الطلب و«طبيعة العقود الطويلة الأجل» والموقع، مقدّراً حصة مراكز البيانات بأقل من 10% من نشاط شركته. تقديرنا: ينتقل عنق الزجاجة في توسّع الذكاء الاصطناعي إلى معدات الشبكة والمياه والتراخيص، ما يرجّح كفّة مالكي البنية التحتية على المطوّرين الذين لا مستأجرين متعاقدين لديهم. وبالنسبة إلى دول الخليج التي تعرض طاقة رخيصة وأراضي على مستثمري مراكز البيانات، يعزّز ذلك عرضها، شرط أن تقدّم عقوداً طويلة الأجل."
+   },
+   "watch": {
+    "en": "Spreads on data-centre debt deals and turbine order backlogs over the next quarter.",
+    "ar": "هوامش ديون صفقات مراكز البيانات وتراكم طلبيات التوربينات خلال الفصل المقبل."
+   },
+   "basis": [
+    {
+     "channel": "Bloomberg Television",
+     "title": {
+      "en": "AI Boom Spurs ‘Revenge of the Physical World’",
+      "ar": "طفرة الذكاء الاصطناعي تُطلق «انتقام العالم المادي»"
+     },
+     "date": "12 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=zO2P7GtD-uM",
+     "speaker": {
+      "en": "Sadek Wahba, founder and chairman, I Squared Capital",
+      "ar": "صادق وهبة، مؤسس «آي سكويرد كابيتال» ورئيسها"
+     },
+     "quote": {
+      "en": "power. Power needs the equipment, the turbines.",
+      "ar": "الطاقة. والطاقة تحتاج إلى المعدات، إلى التوربينات."
+     },
+     "at": "01:04",
+     "length": "8:50"
+    }
+   ]
+  },
+  {
+   "id": "20261212-R3-china-2027-income-over-investment",
+   "time": "2026-12-12T17:22:00Z",
+   "round": "R3",
+   "theater": "china",
+   "confidence": "moderate",
+   "head": {
+    "en": "Beijing's 2027 economic line keeps fiscal policy proactive but more targeted, puts household income at the centre of demand and treats AI-driven job losses as a risk, pointing to income support rather than investment stimulus.",
+    "ar": "يُبقي الخط الاقتصادي الصيني لعام 2027 السياسة المالية توسعية لكن أكثر استهدافاً، ويضع دخل الأسر في قلب الطلب، ويعدّ فقدان الوظائف بفعل الذكاء الاصطناعي خطراً، ما يشير إلى دعم الدخل لا إلى تحفيز الاستثمار."
+   },
+   "text": {
+    "en": "Speaking to CGTN, Shi Yinghua, a research-centre director at the Chinese Academy of Fiscal Sciences, said “domestic demand is now being considered holistically”, read the work conference as keeping a proactive fiscal stance with tighter targeting and household income built into the demand strategy, and said that while AI drives breakthroughs and efficiency, its effect on jobs must be watched. This is a state-media interview, not enacted spending. Our assessment: the official reading points to transfers and social spending rather than infrastructure, which limits the lift to commodity demand that Gulf exporters would want; it fits a year in which Beijing accepts slower growth to protect employment.",
+    "ar": "قال شي ينغهوا، مدير مركز أبحاث في الأكاديمية الصينية للعلوم المالية، لقناة «سي جي تي إن» إن «الطلب المحلي يُنظر إليه الآن بشكل شامل»، وقرأ مؤتمر العمل الاقتصادي على أنه يبقي السياسة المالية توسعية مع استهداف أدق، ويُدخل دخل الأسر في استراتيجية الطلب، وقال إنه رغم أن الذكاء الاصطناعي يدفع الاختراقات والكفاءة، يجب رصد أثره على الوظائف. هذه مقابلة لإعلام رسمي، لا إنفاق مُقرّ. تقديرنا: القراءة الرسمية تتجه إلى التحويلات والإنفاق الاجتماعي لا إلى البنية التحتية، ما يحدّ من دفعة الطلب على السلع التي يريدها المصدّرون الخليجيون، وينسجم مع عام تقبل فيه بكين نمواً أبطأ لحماية التوظيف."
+   },
+   "watch": {
+    "en": "The budget presented at the National People's Congress in March 2027: the deficit target and any household income measures.",
+    "ar": "الموازنة التي تُعرض على المؤتمر الشعبي الوطني في آذار 2027: هدف العجز وأي تدابير لدخل الأسر."
+   },
+   "basis": [
+    {
+     "channel": "CGTN",
+     "title": {
+      "en": "China sets economic priorities for 2027 – all you need to know",
+      "ar": "الصين تحدد أولوياتها الاقتصادية لعام 2027: كل ما تحتاج إلى معرفته"
+     },
+     "date": "12 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=0RKbnflgvis",
+     "speaker": {
+      "en": "Shi Yinghua, research-centre director, Chinese Academy of Fiscal Sciences",
+      "ar": "شي ينغهوا، مدير مركز أبحاث في الأكاديمية الصينية للعلوم المالية"
+     },
+     "quote": {
+      "en": "Domestic demand is now being considered holistically",
+      "ar": "الطلب المحلي يُنظر إليه الآن بشكل شامل"
+     },
+     "at": "00:51",
+     "length": "2:52"
+    }
+   ]
+  },
+  {
+   "id": "20261212-R3-china-bot-campaign-targets-asian-alignment",
+   "time": "2026-12-12T17:22:00Z",
+   "round": "R3",
+   "theater": "china",
+   "confidence": "low",
+   "head": {
+    "en": "A Taiwanese think-tank study attributes coordinated posting across Taiwan, Japan and the Philippines to Chinese networks; if confirmed, the campaign targets the three partners' trust in one another rather than any single government.",
+    "ar": "تنسب دراسة لمركز أبحاث تايواني نشراً منسّقاً عبر تايوان واليابان والفلبين إلى شبكات صينية؛ وإذا ثبت ذلك، فالحملة تستهدف ثقة الشركاء الثلاثة ببعضهم لا حكومة بعينها."
+   },
+   "text": {
+    "en": "TaiwanPlus News reported a study by a Taiwanese think tank that analysed more than 200,000 posts across Taiwan, Japan and the Philippines and found that one-third showed signs of coordination and one in five were exact duplicates; the researchers inferred an attempt to weaken mutual trust. The report names neither the think tank's full method nor individual accounts, and the attribution is the study's. Our assessment: the target set matches the US-backed alignment around the Luzon Strait, so a campaign of this kind aims at the political glue of that alignment, not at a single election. Support is thin: one study, reported by one Taiwanese broadcaster.",
+    "ar": "أفادت «تايوان بلس نيوز» بدراسة لمركز أبحاث تايواني حلّلت أكثر من 200 ألف منشور في تايوان واليابان والفلبين، ووجدت أن ثلثها يحمل مؤشرات تنسيق وأن واحداً من كل خمسة نسخة مطابقة؛ واستنتج الباحثون محاولة لإضعاف الثقة المتبادلة. ولا يذكر التقرير منهجية المركز كاملة ولا حسابات بعينها، والنسبة إلى الصين هي من الدراسة. تقديرنا: مجموعة الأهداف تطابق الاصطفاف المدعوم أميركياً حول مضيق لوزون، فحملة كهذه تستهدف ما يربط هذا الاصطفاف سياسياً لا انتخابات بعينها. والسند ضعيف: دراسة واحدة نقلتها محطة تايوانية واحدة."
+   },
+   "watch": {
+    "en": "Whether Japanese or Philippine authorities confirm the findings or attribute the accounts.",
+    "ar": "هل تؤكد السلطات اليابانية أو الفلبينية النتائج أو تنسب الحسابات إلى جهة."
+   },
+   "basis": [
+    {
+     "channel": "TaiwanPlus News",
+     "title": {
+      "en": "Study Shows How Chinese Bots Try to Weaken Taiwan, Japan, Philippines Ties｜TaiwanPlus News",
+      "ar": "دراسة تُظهر كيف تحاول روبوتات صينية إضعاف العلاقات بين تايوان واليابان والفلبين"
+     },
+     "date": "12 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=aTiwUjEfqg0",
+     "speaker": {
+      "en": "TaiwanPlus reporter",
+      "ar": "مراسل «تايوان بلس»"
+     },
+     "quote": {
+      "en": "Onethird of the posts show signs",
+      "ar": "ثلث المنشورات يحمل مؤشرات"
+     },
+     "at": "00:47",
+     "length": "1:10"
+    }
+   ]
+  },
+  {
+   "id": "20261212-R3-europe-afd-saxony-anhalt-sanctions-limit",
+   "time": "2026-12-12T17:22:00Z",
+   "round": "R3",
+   "theater": "europe",
+   "confidence": "moderate",
+   "head": {
+    "en": "The AfD's new administration in Saxony-Anhalt cannot lift Russia sanctions, so its sanctions line is a national signal; its real test is state energy costs and investment, where it needs other parties' votes.",
+    "ar": "لا تستطيع إدارة حزب «البديل من أجل ألمانيا» الجديدة في ساكسونيا-أنهالت رفع العقوبات عن روسيا، فموقفها منها رسالة على المستوى الوطني؛ واختبارها الفعلي كلفة الطاقة والاستثمار في الولاية، حيث تحتاج إلى أصوات أحزاب أخرى."
+   },
+   "text": {
+    "en": "DW News reported on the economic plan of the new administration in Saxony-Anhalt, noting that “the AFD also wants to remove economic sanctions on Russia”, a federal and EU matter beyond what a state can decide, and that it needs other parties' votes in the state legislature. The report set out energy costs, private investment and labour supply as the state's real levers. Our assessment: the sanctions pledge is aimed at federal politics, not at policy the state can deliver. The practical risk for Berlin is a state government that lobbies in the Bundesrat and in public against each new EU sanctions package, and gives Moscow a German voice to quote.",
+    "ar": "تناولت «دويتشه فيله» الخطة الاقتصادية للإدارة الجديدة في ساكسونيا-أنهالت، مشيرةً إلى أن «حزب البديل يريد أيضاً رفع العقوبات الاقتصادية عن روسيا»، وهي مسألة اتحادية وأوروبية تتجاوز صلاحيات الولاية، وإلى أنه يحتاج إلى أصوات أحزاب أخرى في برلمان الولاية. وحدّد التقرير كلفة الطاقة والاستثمار الخاص واليد العاملة على أنها الروافع الفعلية للولاية. تقديرنا: التعهد برفع العقوبات موجّه إلى السياسة الاتحادية، لا إلى سياسة تستطيع الولاية تنفيذها. والخطر العملي على برلين حكومة ولاية تضغط في مجلس الولايات وفي العلن ضد كل حزمة عقوبات أوروبية جديدة، وتمنح موسكو صوتاً ألمانياً تستشهد به."
+   },
+   "watch": {
+    "en": "Whether the state government takes a formal position on Russia sanctions in the Bundesrat.",
+    "ar": "هل تتخذ حكومة الولاية موقفاً رسمياً من العقوبات على روسيا في مجلس الولايات."
+   },
+   "basis": [
+    {
+     "channel": "DW News",
+     "title": {
+      "en": "The AfD’s economic plan for Saxony-Anhalt — and beyond | DW News",
+      "ar": "الخطة الاقتصادية لحزب البديل في ساكسونيا-أنهالت وما بعدها"
+     },
+     "date": "12 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=EKB2QfC0aow",
+     "speaker": {
+      "en": "DW Business narrator",
+      "ar": "معلّق «دويتشه فيله» الاقتصادي"
+     },
+     "quote": {
+      "en": "parties. The AFD also wants to remove economic sanctions on Russia.",
+      "ar": "الأحزاب. ويريد حزب البديل أيضاً رفع العقوبات الاقتصادية عن روسيا."
+     },
+     "at": "01:21",
+     "length": "6:36"
+    }
+   ]
+  },
   {
    "id": "20261212-R2-lebanon-emergency-rule-off-the-table",
    "time": "2026-12-12T09:25:27Z",
