@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-12T00:07:30Z",
+ "updated": "2026-12-12T03:07:41Z",
  "items": [
+  {
+   "id": "20261212-0125-vance-liberman-call",
+   "time": "2026-12-12T01:25:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "US Vice President JD Vance says he called Israeli Defence Minister Avigdor Liberman to congratulate him on Eisenkot's new government and discussed 'the close partnership between our two nations'.",
+   "ar": "نائب الرئيس الأميركي جي دي فانس يقول إنه اتصل بوزير الدفاع الإسرائيلي أفيغدور ليبرمان مهنّئاً بحكومة آيزنكوت الجديدة، وبحثا «الشراكة الوثيقة بين بلدينا».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/vance-says-he-spoke-with-liberman-about-close-partnership-between-us-and-israel/"
+   }
+  },
+  {
+   "id": "20261212-0108-eisenkot-zini-gofman-meeting",
+   "time": "2026-12-12T01:08:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Prime Minister Gadi Eisenkot met Shin Bet chief David Zini and Mossad director Roman Gofman on Friday without asking them to resign, Haaretz reports, though he is said to seek their replacement.",
+   "ar": "رئيس الوزراء الإسرائيلي غادي آيزنكوت التقى يوم الجمعة رئيس الشاباك دافيد زيني ورئيس الموساد رومان غوفمان من دون أن يطلب استقالتهما، بحسب «هآرتس»، رغم أنه يسعى وفق التقارير إلى استبدالهما.",
+   "source": {
+    "name": "Haaretz via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/report-eisenkot-didnt-ask-heads-of-shin-bet-and-mossad-to-resign-when-they-spoke-friday/"
+   }
+  },
   {
    "id": "20261211-2134-coalition-two-missiles-riyadh",
    "time": "2026-12-11T21:34:00Z",
@@ -185,11 +209,10 @@
    "time": "2026-12-11T18:01:00Z",
    "theater": "usa",
    "status": "confirmed",
-   "en": "The US Senate votes 85-14 to advance the House-passed stopgap funding the government through 19 March; final passage still needs agreement from all senators before the midnight deadline.",
-   "ar": "مجلس الشيوخ الأميركي يصوّت 85 مقابل 14 لتمرير مشروع التمويل المؤقت للحكومة حتى 19 آذار في خطوة إجرائية، والتصويت النهائي يحتاج موافقة جميع الأعضاء قبل مهلة منتصف الليل.",
+   "en": "The US Senate passes, 82-14, the stopgap funding most of the government through 19 March and sends it to Trump, who has indicated he will sign it before the midnight deadline.",
+   "ar": "مجلس الشيوخ الأميركي يقرّ بأغلبية 82 مقابل 14 مشروع التمويل المؤقت لمعظم الوكالات الحكومية حتى 19 آذار ويحيله إلى ترامب، الذي ألمح إلى أنه سيوقّعه قبل مهلة منتصف الليل.",
    "source": {
-    "name": "ABC News",
-    "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+    "name": "AP"
    }
   },
   {
@@ -377,11 +400,11 @@
    "time": "2026-12-11T12:33:00Z",
    "theater": "ukraine",
    "status": "confirmed",
-   "en": "A Russian strike on a passenger bus in Zaporizhzhia kills 20 people and injures 11, including a child, acting regional military administration head Mykhailo Semikin says.",
-   "ar": "ضربة روسية على حافلة ركاب في زابوريجيا تقتل 20 شخصاً وتصيب 11 بينهم طفل، بحسب رئيس الإدارة العسكرية للمنطقة سيميكين.",
+   "en": "Russian strikes on a city bus and a minibus in Zaporizhzhia kill 25 people, 20 on the bus and five on the minibus, regional governor Mykhailo Semikin says.",
+   "ar": "ضربات روسية على حافلة نقل عام وحافلة صغيرة في زابوريجيا تقتل 25 شخصاً، 20 في الحافلة وخمسة في الحافلة الصغيرة، بحسب حاكم المنطقة ميخايلو سيميكين.",
    "source": {
-    "name": "AP via CTV News",
-    "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/20-killed-in-russian-strike-on-a-bus-in-southeastern-ukraine/"
+    "name": "AFP via Malay Mail",
+    "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
    }
   },
   {
@@ -1769,30 +1792,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/in-written-message-khamenei-says-israel-us-trying-to-sow-discord-among-iranians/"
-   }
-  },
-  {
-   "id": "20261209-1043-russia-gerasimov-zaporizhzhia",
-   "time": "2026-12-09T10:43:00Z",
-   "theater": "russia",
-   "status": "reported",
-   "en": "Russian army chief Valery Gerasimov tells Putin troops are under 2 km from Zaporizhzhia's outskirts and claims Orikhiv's capture; Putin vows to take the rest of the region. AP could not verify.",
-   "ar": "رئيس الأركان الروسي فاليري غيراسيموف يبلغ بوتين أن القوات على أقل من 2 كلم من أطراف زابوريجيا ويعلن السيطرة على أوريخيف؛ وبوتين يتعهّد بالسيطرة على باقي المقاطعة. لم تتحقق «أسوشيتد برس».",
-   "source": {
-    "name": "AP via KSAT",
-    "url": "https://www.ksat.com/news/world/2026/12/09/russian-military-claims-troops-are-closing-in-on-a-major-ukrainian-city-as-putin-vows-more-advances/"
-   }
-  },
-  {
-   "id": "20261209-1044-ukraine-kushner-prisoner-swap",
-   "time": "2026-12-09T10:43:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "US envoy Jared Kushner says he hopes to finalise a large-scale Russia-Ukraine prisoner exchange by Christmas; Russia's Sergei Ryabkov says there is no understanding on when talks resume.",
-   "ar": "المبعوث الأميركي جاريد كوشنر يأمل إنجاز تبادل واسع للأسرى بين روسيا وأوكرانيا قبل عيد الميلاد؛ ونائب وزير الخارجية الروسي سيرغي ريابكوف يقول إنه لا تفاهم على موعد استئناف المحادثات.",
-   "source": {
-    "name": "AP via ClickOrlando",
-    "url": "https://www.clickorlando.com/news/world/2026/12/09/russia-hammers-2-ukrainian-regions-as-us-mediators-seek-a-prisoner-swap-by-christmas/"
    }
   }
  ]
