@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-12T19:07:25Z",
+ "updated": "2026-12-12T20:07:24Z",
  "items": [
+  {
+   "id": "20261212-1908-tel-aviv-rival-rallies",
+   "time": "2026-12-12T19:08:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Rival rallies fill central Tel Aviv: Netanyahu calls Eisenkot's cabinet 'a government of fraud and deception' at Kaplan, while bereaved and hostage families rally for it at Hostages Square.",
+   "ar": "تظاهرتان متقابلتان وسط تل أبيب: نتنياهو يصف حكومة آيزنكوت في شارع كابلان بأنها «حكومة تزوير وخداع»، فيما تتظاهر عائلات القتلى والرهائن دعماً لها في ساحة الرهائن.",
+   "source": {
+    "name": "The Jerusalem Post",
+    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917951"
+   }
+  },
   {
    "id": "20261212-1901-morocco-king-eisenkot",
    "time": "2026-12-12T19:01:00Z",
@@ -71,6 +83,18 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-taps-veteran-diplomat-ron-prosor-as-next-ambassador-to-us/"
+   }
+  },
+  {
+   "id": "20261212-1659-irgc-claims-mq9-bushehr",
+   "time": "2026-12-12T16:59:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards say they shot down a US MQ-9 drone in Iranian airspace south of Bushehr, their 59th, and warn of a decisive response to further violations; no US comment yet.",
+   "ar": "الحرس الثوري الإيراني يقول إنه أسقط مسيّرة أميركية من طراز MQ-9 في الأجواء الإيرانية جنوب بوشهر، هي التاسعة والخمسون، ويحذّر من ردّ حاسم على أي خرق جديد؛ ولا تعليق أميركياً بعد.",
+   "source": {
+    "name": "Anadolu via A News",
+    "url": "https://www.anews.com.tr/middle-east/2026/12/12/irans-revolutionary-guards-claim-downing-of-us-military-drone-south-of-bushehr"
    }
   },
   {
@@ -1769,30 +1793,6 @@
    "source": {
     "name": "The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/trump-teases-us-attack-on-irans-pickaxe-mountain-nuclear-site-at-white-house-hanukkah-party/"
-   }
-  },
-  {
-   "id": "20261209-2119-rubio-zelensky-ungrateful",
-   "time": "2026-12-09T21:19:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "US Secretary of State Marco Rubio calls Zelensky's criticism of President Trump 'an ungrateful statement', saying it does not change US policy on Ukraine.",
-   "ar": "وزير الخارجية الأميركي ماركو روبيو يصف انتقادات زيلينسكي للرئيس ترامب بأنها «تصريح ناكر للجميل»، ويقول إنها لا تغيّر السياسة الأميركية تجاه أوكرانيا.",
-   "source": {
-    "name": "US State Department",
-    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-26/"
-   }
-  },
-  {
-   "id": "20261209-2105-gulf-banks-follow-fed",
-   "time": "2026-12-09T21:05:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "Gulf central banks follow the Fed: Saudi Arabia raises its repo rate 25 basis points to 4.75%, the UAE to 4.15%, and Kuwait its discount rate 50 points to 4.00%.",
-   "ar": "المصارف المركزية الخليجية تلحق بالاحتياطي الفيدرالي: السعودية ترفع سعر الريبو 25 نقطة أساس إلى 4.75%، والإمارات إلى 4.15%، والكويت سعر الخصم 50 نقطة إلى 4.00%.",
-   "source": {
-    "name": "Saudi Central Bank",
-    "url": "https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1180.aspx"
    }
   }
  ]
