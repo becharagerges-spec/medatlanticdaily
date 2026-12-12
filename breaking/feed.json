@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-12T18:07:38Z",
+ "updated": "2026-12-12T19:07:25Z",
  "items": [
+  {
+   "id": "20261212-1901-morocco-king-eisenkot",
+   "time": "2026-12-12T19:01:00Z",
+   "theater": "mideast",
+   "status": "reported",
+   "en": "Morocco's King Mohammed VI says he hopes Prime Minister Gadi Eisenkot's government will bring 'a new day' in relations with Israel, per Times of Israel.",
+   "ar": "ملك المغرب محمد السادس يأمل أن تحمل حكومة رئيس الوزراء غادي آيزنكوت «يوماً جديداً» في العلاقات مع إسرائيل، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
+   }
+  },
+  {
+   "id": "20261212-1821-netanyahu-not-going-anywhere",
+   "time": "2026-12-12T18:21:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Netanyahu told Prime Minister Eisenkot at their handover 'I am not going anywhere' and warned his government would share the fate of Bennett's coalition, Channel 12 reports.",
+   "ar": "نتنياهو قال لرئيس الوزراء آيزنكوت خلال تسليم السلطة «لن أذهب إلى أي مكان» وحذّر من أن حكومته ستلقى مصير ائتلاف بينيت، بحسب القناة 12.",
+   "source": {
+    "name": "Channel 12 via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
+   }
+  },
   {
    "id": "20261212-1758-trump-signs-stopgap",
    "time": "2026-12-12T17:58:00Z",
@@ -11,6 +35,42 @@
    "source": {
     "name": "AP via ClickOnDetroit",
     "url": "https://www.clickondetroit.com/business/2026/12/12/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown-the-next-deadline-is-in-march/"
+   }
+  },
+  {
+   "id": "20261212-1737-idf-gaza-yellow-line",
+   "time": "2026-12-12T17:37:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "The Israeli army says strikes killed at least three Palestinians who crossed Gaza's ceasefire 'Yellow Line' in the north, and troops killed two more in southern Gaza.",
+   "ar": "الجيش الإسرائيلي يقول إن غارات قتلت ثلاثة فلسطينيين على الأقل عبروا «الخط الأصفر» لوقف النار في شمال غزة، وإن قواته قتلت اثنين آخرين في جنوب القطاع.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
+   }
+  },
+  {
+   "id": "20261212-1732-huckabee-eisenkot-government",
+   "time": "2026-12-12T17:32:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "US Ambassador Mike Huckabee tells Newsmax Washington will work with Eisenkot's government without a hiccup, expects little change on Gaza, Lebanon or Iran, and will raise settler violence.",
+   "ar": "السفير الأميركي مايك هاكابي يقول لـ«نيوزماكس» إن واشنطن ستعمل مع حكومة آيزنكوت بلا عوائق، ويتوقع تغييراً محدوداً في ملفات غزة ولبنان وإيران، وسيثير عنف المستوطنين.",
+   "source": {
+    "name": "Newsmax via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
+   }
+  },
+  {
+   "id": "20261212-1722-prosor-us-ambassador",
+   "time": "2026-12-12T17:22:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Prime Minister Gadi Eisenkot names Ron Prosor, Israel's ambassador to Germany, as ambassador to the United States, replacing Yechiel Leiter, who resigned on Friday.",
+   "ar": "رئيس الوزراء غادي آيزنكوت يعيّن رون بروسور، سفير إسرائيل في ألمانيا، سفيراً لدى الولايات المتحدة خلفاً لييحيئيل لايتر الذي استقال الجمعة.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-taps-veteran-diplomat-ron-prosor-as-next-ambassador-to-us/"
    }
   },
   {
@@ -1733,66 +1793,6 @@
    "source": {
     "name": "Saudi Central Bank",
     "url": "https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1180.aspx"
-   }
-  },
-  {
-   "id": "20261209-2102-idf-syria-border-alert",
-   "time": "2026-12-09T21:02:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israeli army fires artillery toward suspicious movement near the Syrian border in the southern Golan and sends an attack helicopter and reserve troops; three Golan communities raise their alert level.",
-   "ar": "الجيش الإسرائيلي يطلق نيران المدفعية نحو تحركات مشبوهة قرب الحدود السورية في جنوب الجولان ويرسل مروحية هجومية وقوات احتياط، وثلاث بلدات في الجولان ترفع مستوى التأهب.",
-   "source": {
-    "name": "Jerusalem Post",
-    "url": "https://www.jpost.com/israel-news/article-917683"
-   }
-  },
-  {
-   "id": "20261209-2057-rubio-lebanon-hezbollah",
-   "time": "2026-12-09T20:57:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "US Secretary of State Marco Rubio says 'Lebanon does not belong to Hezbollah', praises the Lebanese state's courage over the explosives seizure and says Lebanon's future depends on disarming the group.",
-   "ar": "وزير الخارجية الأميركي ماركو روبيو يقول إن «لبنان لا ينتمي إلى حزب الله»، ويشيد بشجاعة الدولة اللبنانية في ملف ضبط المتفجرات، ويؤكد أن مستقبل لبنان رهن بنزع سلاح الحزب.",
-   "source": {
-    "name": "US State Department",
-    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-26/"
-   }
-  },
-  {
-   "id": "20261209-2053-beirut-serail-night-clashes",
-   "time": "2026-12-09T20:53:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Hezbollah supporters throw incendiary devices and fireworks at riot police near Beirut's Grand Serail on the protests' ninth night, and police fire tear gas, per Anadolu.",
-   "ar": "مناصرو حزب الله يرمون عبوات حارقة ومفرقعات على قوى مكافحة الشغب قرب السراي الحكومي في بيروت في الليلة التاسعة للاحتجاجات، والقوى الأمنية تردّ بالغاز المسيل للدموع، بحسب «الأناضول».",
-   "source": {
-    "name": "Anadolu via Emirates 24",
-    "url": "https://emirates24.net/international/0912/148965/"
-   }
-  },
-  {
-   "id": "20261209-2008-iran-navy-tanker-mine-east-hormuz",
-   "time": "2026-12-09T20:08:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's navy says an oil tanker caught fire and stopped after hitting a mine in the eastern Strait of Hormuz, saying it had switched off its positioning systems; it names no ship.",
-   "ar": "البحرية الإيرانية تقول إن ناقلة نفط اشتعلت وتوقفت بعد اصطدامها بلغم في شرق مضيق هرمز، مضيفةً أنها كانت قد أطفأت أنظمة تحديد موقعها؛ ولم تسمِّ السفينة.",
-   "source": {
-    "name": "Gulf News",
-    "url": "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908"
-   }
-  },
-  {
-   "id": "20261209-2003-jordan-terror-penalties",
-   "time": "2026-12-09T20:03:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "Jordan's parliament approves amendments raising minimum sentences for some terror crimes from 5 to 10 years and from 10 to 15 years, after the October 23 Karak church attack.",
-   "ar": "البرلمان الأردني يقرّ تعديلات ترفع الحدّ الأدنى لعقوبات بعض جرائم الإرهاب من 5 إلى 10 سنوات ومن 10 إلى 15 سنة، بعد هجوم كنيسة الكرك في 23 تشرين الأول.",
-   "source": {
-    "name": "AFP via Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/jordan-parliament-approves-toughening-penalties-in-terror-cases/"
    }
   }
  ]
