@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-12T12:08:21Z",
+ "updated": "2026-12-12T13:07:36Z",
  "items": [
+  {
+   "id": "20261212-1231-zelensky-costa-truce",
+   "time": "2026-12-12T12:31:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Zelensky says after talks with EU Council President António Costa that a holiday truce could become permanent and unconditional, and expects no delay in opening Ukraine's final two EU accession chapters.",
+   "ar": "زيلينسكي يقول بعد محادثات مع رئيس المجلس الأوروبي أنطونيو كوستا إن هدنة الأعياد قد تصبح دائمة وغير مشروطة، ويتوقع عدم تأخير فتح آخر فصلين من مفاوضات انضمام أوكرانيا إلى الاتحاد الأوروبي.",
+   "source": {
+    "name": "LaPresse",
+    "url": "https://uk.lapresse.it/world-en/2026/12/12/ukraine-zelensky-to-costa-we-are-ready-for-a-christmas-truce-moscow-can-make-it-permanent/"
+   }
+  },
   {
    "id": "20261212-1120-sisi-eisenkot-peace-treaty",
    "time": "2026-12-12T11:20:00Z",
@@ -11,6 +23,18 @@
    "source": {
     "name": "Egyptian Presidency",
     "url": "https://x.com/AlsisiOfficial/status/2131695374448431161"
+   }
+  },
+  {
+   "id": "20261212-1046-ushakov-prisoners-dec-15-16",
+   "time": "2026-12-12T10:46:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "Kremlin aide Yuri Ushakov says Putin proposed the holiday ceasefires and the prisoner exchange, which Trump immediately backed, and that the prisoners will return home on 15–16 December.",
+   "ar": "مساعد الكرملين يوري أوشاكوف يقول إن بوتين هو من اقترح هدنتَي الأعياد وتبادل الأسرى الذي أيّده ترامب فوراً، وإن الأسرى سيعودون إلى ديارهم في 15 و16 كانون الأول.",
+   "source": {
+    "name": "AP",
+    "url": "https://abcnews.com/International/wireStory/zelenskyy-renews-invitation-trump-visit-ukraine-holiday-ceasefires-138867666"
    }
   },
   {
@@ -66,11 +90,11 @@
    "time": "2026-12-12T07:21:00Z",
    "theater": "lebanon",
    "status": "reported",
-   "en": "Hezbollah supporters block Beirut's Ring Bridge and Salim Salam road with burning tyres overnight and plan a march through Hamra Street on Saturday afternoon, per Al Jazeera.",
-   "ar": "مناصرو «حزب الله» يقطعون جسر الرينغ وطريق سليم سلام في بيروت بالإطارات المشتعلة ليلاً، ويستعدون لمسيرة في شارع الحمراء بعد ظهر السبت، بحسب «الجزيرة».",
+   "en": "Hezbollah supporters gather in Beirut's Hamra district for a party-called march as the Lebanese army and security forces deploy, after blocking the Ring Bridge with burning tyres overnight, per MTV.",
+   "ar": "مناصرو حزب الله يتجمّعون في الحمرا في بيروت لمسيرة دعا إليها الحزب فيما ينتشر الجيش اللبناني والقوى الأمنية، بعدما قطعوا جسر الرينغ بالإطارات المشتعلة ليلاً، بحسب «إم تي في».",
    "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march"
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/en/news/1767653"
    }
   },
   {
@@ -126,11 +150,11 @@
    "time": "2026-12-12T02:30:00Z",
    "theater": "europe",
    "status": "confirmed",
-   "en": "Blasts at the Prva Iskra explosives factory in Baric, near Belgrade, kill several people, including an emergency worker, and injure about 700, Serbia's emergency chief Luka Causic says; the town is being evacuated.",
-   "ar": "انفجارات في مصنع «برفا إيسكرا» للمتفجرات في باريتش قرب بلغراد تقتل عدة أشخاص بينهم عنصر إنقاذ وتصيب نحو 700، بحسب رئيس قطاع الطوارئ الصربي لوكا تشاوشيتش، وإخلاء البلدة جارٍ.",
+   "en": "Blasts at the Prva Iskra explosives factory in Baric, near Belgrade, kill at least 7 people and injure more than 1,300, police say; Serbia's defence minister does not rule out sabotage.",
+   "ar": "انفجارات في مصنع «برفا إيسكرا» للمتفجرات في باريتش قرب بلغراد تقتل 7 أشخاص على الأقل وتصيب أكثر من 1,300 بحسب الشرطة، ووزير الدفاع الصربي لا يستبعد التخريب.",
    "source": {
-    "name": "Nacionale",
-    "url": "https://www.nacionale.com/en/articles/serbia-prva-iskra-explosions-near-belgrade-deaths-700-injured"
+    "name": "AP",
+    "url": "https://www.kaaltv.com/ap-top-news/ap-top-news-general/huge-blast-levels-serbian-explosives-factory-killing-7-and-injuring-over-1300/"
    }
   },
   {
@@ -580,11 +604,11 @@
    "time": "2026-12-11T12:33:00Z",
    "theater": "ukraine",
    "status": "confirmed",
-   "en": "The toll from Russian strikes on a city bus and a minibus in Zaporizhzhia rises to at least 26 dead and 33 injured, Ukrainian officials say.",
-   "ar": "حصيلة الضربات الروسية على حافلة نقل عام وحافلة صغيرة في زابوريجيا ترتفع إلى 26 قتيلاً على الأقل و33 جريحاً، بحسب مسؤولين أوكرانيين.",
+   "en": "The toll from Friday's Russian strikes on a city bus and a minibus in Zaporizhzhia rises to 27 dead, including a child, and 50 wounded, Ukrainian officials say.",
+   "ar": "حصيلة الضربات الروسية يوم الجمعة على حافلة نقل عام وحافلة صغيرة في زابوريجيا ترتفع إلى 27 قتيلاً بينهم طفل و50 جريحاً، بحسب مسؤولين أوكرانيين.",
    "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/"
+    "name": "AP",
+    "url": "https://abcnews.com/International/wireStory/zelenskyy-renews-invitation-trump-visit-ukraine-holiday-ceasefires-138867666"
    }
   },
   {
@@ -1769,29 +1793,6 @@
    "source": {
     "name": "Jfeed",
     "url": "https://www.jfeed.com/news-israel/elyasaf-peretz-vote-against-eisenkot-government"
-   }
-  },
-  {
-   "id": "20261209-1841-house-passes-funding-bill",
-   "time": "2026-12-09T18:41:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US House passes a Republican spending bill to avert a government shutdown, two days before funding lapses, while Senate Republican leaders pursue a competing plan.",
-   "ar": "مجلس النواب الأميركي يقرّ مشروع إنفاق جمهورياً لتفادي إغلاق الحكومة قبل يومين من انتهاء التمويل، فيما يسعى قادة الجمهوريين في مجلس الشيوخ إلى خطة منافسة.",
-   "source": {
-    "name": "Axios"
-   }
-  },
-  {
-   "id": "20261209-1821-chernihiv-17-injured",
-   "time": "2026-12-09T18:21:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "The toll from Russia's strike on a shopping mall in central Chernihiv rises to 1 killed and 35 injured, including 7 children, Chernihiv City Council says.",
-   "ar": "حصيلة الضربة الروسية على مركز تجاري وسط تشيرنيهيف ترتفع إلى قتيل و35 جريحاً بينهم 7 أطفال، بحسب مجلس مدينة تشيرنيهيف.",
-   "source": {
-    "name": "Ukrinform",
-    "url": "https://www.ukrinform.net/rubric-ato/4193636-injury-toll-in-russian-attacks-on-chernihiv-rises-to-35-one-person-killed.html"
    }
   }
  ]
