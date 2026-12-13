@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-13T03:07:36Z",
+ "updated": "2026-12-13T04:07:36Z",
  "items": [
+  {
+   "id": "20261213-0330-louisiana-runoffs-gop",
+   "time": "2026-12-13T03:30:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Republicans win both Louisiana House runoffs, the last US House contests of the midterms: Gabe Firment takes the 5th District and Blake Miguez the 6th, AP reports.",
+   "ar": "الجمهوريون يفوزون بجولتَي الإعادة في لويزيانا، آخر سباقات مجلس النواب الأميركي في الانتخابات النصفية: غايب فيرمنت يفوز بالدائرة الخامسة وبليك ميغيز بالسادسة، بحسب «أسوشيتد برس».",
+   "source": {
+    "name": "AP"
+   }
+  },
+  {
+   "id": "20261213-0000-iran-air-defences-replaced",
+   "time": "2026-12-13T00:00:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Brigadier General Alireza Elhami, commander of Iran's Khatam al-Anbiya air defence headquarters, says Iran has replaced the air defence systems destroyed in earlier US and Israeli attacks, per Mehr.",
+   "ar": "العميد علي رضا إلهامي، قائد مقر خاتم الأنبياء للدفاع الجوي في إيران، يقول إن إيران استبدلت منظومات الدفاع الجوي التي دمّرتها الهجمات الأميركية والإسرائيلية السابقة، بحسب وكالة «مهر».",
+   "source": {
+    "name": "Mehr News Agency",
+    "url": "https://en.mehrnews.com/news/250071/Iran-has-replaced-air-defense-systems-lost-in-previous-wars"
+   }
+  },
   {
    "id": "20261212-2354-netanyahu-launch-struggle",
    "time": "2026-12-12T23:54:00Z",
@@ -78,11 +101,11 @@
    "time": "2026-12-12T20:19:00Z",
    "theater": "israel",
    "status": "reported",
-   "en": "Israeli police say they arrested 24 and five officers were hurt clearing right-wing protesters who blocked Tel Aviv's Ayalon Highway for about four hours; Netanyahu says 'we're just getting started'.",
-   "ar": "الشرطة الإسرائيلية تقول إنها اعتقلت 24 شخصاً وأُصيب خمسة من عناصرها أثناء إخلاء محتجين يمينيين أغلقوا طريق أيالون في تل أبيب نحو أربع ساعات، ونتنياهو يقول «نحن في البداية فقط».",
+   "en": "Police arrested 30 people and used water cannon, stun grenades and mounted officers to clear pro-Netanyahu protesters who blocked Tel Aviv's Ayalon Highway; five officers were hurt, per Jerusalem Post.",
+   "ar": "الشرطة الإسرائيلية اعتقلت 30 شخصاً واستخدمت خراطيم المياه والقنابل الصوتية والخيّالة لإخلاء محتجين مؤيدين لنتنياهو أغلقوا طريق أيالون في تل أبيب، وأُصيب خمسة من عناصرها، بحسب «جيروزاليم بوست».",
    "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/24-arrested-as-police-work-to-clear-right-wing-protesters-on-tel-aviv-highway-5-officers-injured/"
+    "name": "Jerusalem Post",
+    "url": "https://www.jpost.com/israel-news/article-917956"
    }
   },
   {
@@ -1747,42 +1770,6 @@
    "source": {
     "name": "NNA via Anadolu",
     "url": "https://www.anews.com.tr/middle-east/2026/12/10/israel-shells-4-towns-sets-homes-ablaze-in-southern-lebanon"
-   }
-  },
-  {
-   "id": "20261210-0342-yemen-govt-133-sanaa-strikes",
-   "time": "2026-12-10T03:42:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Yemen's government says 133 air strikes hit Houthi targets in Sanaa in 24 hours, including a Beit Baws site it says makes missile fuel and drones; Houthis count 68 Saudi strikes across nine governorates.",
-   "ar": "الحكومة اليمنية تقول إن 133 غارة جوية استهدفت مواقع للحوثيين في صنعاء خلال 24 ساعة، بينها موقع في بيت بوس تقول إنه لإنتاج وقود الصواريخ والمسيّرات، والحوثيون يحصون 68 غارة سعودية على تسع محافظات.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows"
-   }
-  },
-  {
-   "id": "20261210-0336-colombia-president-drone",
-   "time": "2026-12-10T03:36:00Z",
-   "theater": "world",
-   "status": "confirmed",
-   "en": "Colombian President Abelardo de la Espriella says a drone targeted his helicopter in Pasto, killing a woman nearby, and orders 300 military police to patrol the city.",
-   "ar": "الرئيس الكولومبي أبيلاردو دي لا إسبرييا يقول إن مسيّرة استهدفت مروحيته في باستو وقتلت امرأة في المكان، ويأمر بنشر 300 عنصر من الشرطة العسكرية للقيام بدوريات في المدينة.",
-   "source": {
-    "name": "AFP via A News",
-    "url": "https://www.anews.com.tr/world/2026/12/10/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead"
-   }
-  },
-  {
-   "id": "20261210-0324-rubio-oppose-iran-war-limits",
-   "time": "2026-12-10T03:24:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "US Secretary of State Marco Rubio says the White House would oppose legislation restricting Trump's authority to strike Iran, as Senate Democrats seek funding limits before Friday's deadline, per Gulf News.",
-   "ar": "وزير الخارجية الأميركي ماركو روبيو يقول إن البيت الأبيض سيعارض أي تشريع يقيّد صلاحية ترامب في ضرب إيران، فيما يسعى الديمقراطيون في مجلس الشيوخ لقيود تمويلية قبل مهلة الجمعة، بحسب «غلف نيوز».",
-   "source": {
-    "name": "Gulf News",
-    "url": "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908"
    }
   }
  ]
