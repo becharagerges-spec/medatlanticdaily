@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-13T16:07:16Z",
+ "updated": "2026-12-13T17:07:20Z",
  "items": [
+  {
+   "id": "20261213-1701-gaza-six-killed-sunday",
+   "time": "2026-12-13T17:01:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Israeli fire kills six Palestinians in Gaza since Sunday morning, including four in drone strikes south of Deir al-Balah and a young girl, per Wafa and local hospital sources.",
+   "ar": "نيران إسرائيلية تقتل ستة فلسطينيين في غزة منذ صباح الأحد، بينهم أربعة بغارات مسيّرات جنوب دير البلح وطفلة، وفق «وفا» ومصادر مستشفى محلي.",
+   "source": {
+    "name": "Wafa via Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/six-palestinians-killed-gaza-sunday-morning-including-young-girl"
+   }
+  },
+  {
+   "id": "20261213-1602-kallas-lapid-visit",
+   "time": "2026-12-13T16:02:00Z",
+   "theater": "europe",
+   "status": "reported",
+   "en": "EU foreign policy chief Kaja Kallas will visit Israel this week and meet Foreign Minister Yair Lapid on Tuesday, a diplomatic source tells Times of Israel.",
+   "ar": "مسؤولة السياسة الخارجية في الاتحاد الأوروبي كايا كالاس تزور إسرائيل هذا الأسبوع وتلتقي وزير الخارجية يائير لابيد الثلاثاء، وفق مصدر دبلوماسي لـ«تايمز أوف إسرائيل».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/eus-kallas-to-meet-with-lapid-in-israel-this-week/"
+   }
+  },
   {
    "id": "20261213-1527-syria-aleppo-is-raid",
    "time": "2026-12-13T15:27:00Z",
@@ -138,11 +162,11 @@
    "time": "2026-12-13T08:42:00Z",
    "theater": "iran",
    "status": "reported",
-   "en": "Iran's Revolutionary Guards navy says three tankers hit naval mines and caught fire in the Strait of Hormuz since Saturday night despite US air escort, and claims another US MQ-9 drone was lost.",
-   "ar": "بحرية الحرس الثوري الإيراني تقول إن ثلاث ناقلات اصطدمت بألغام بحرية واشتعلت فيها النيران في مضيق هرمز منذ ليل السبت رغم المواكبة الجوية الأميركية، وتزعم سقوط مسيّرة MQ-9 أميركية أخرى.",
+   "en": "Iran's Revolutionary Guards say five tankers hit naval mines and caught fire in the Strait of Hormuz on Sunday, two more north of Qeshm and in the east, despite US air escort.",
+   "ar": "الحرس الثوري الإيراني يقول إن خمس ناقلات اصطدمت بألغام بحرية واشتعلت فيها النيران في مضيق هرمز الأحد، بينها اثنتان إضافيتان شمال قشم وفي شرق المضيق، رغم المواكبة الجوية الأميركية.",
    "source": {
-    "name": "Reuters via The Jerusalem Post",
-    "url": "https://www.jpost.com/middle-east/article-917989"
+    "name": "Fars via Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-oil-tankers-exploded-after-hitting-hormuz-naval-mines"
    }
   },
   {
@@ -1686,18 +1710,6 @@
    "source": {
     "name": "The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/raams-abbas-says-party-will-back-eisenkot-spars-with-far-right-mk-over-jewish-values/"
-   }
-  },
-  {
-   "id": "20261210-1623-netanyahu-will-return",
-   "time": "2026-12-10T16:23:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Benjamin Netanyahu tells the Knesset, before the confidence vote on Gadi Eisenkot's government, that he will return to head the next government.",
-   "ar": "بنيامين نتنياهو يقول أمام الكنيست، قبل التصويت على الثقة بحكومة غادي آيزنكوت، إنه سيعود لترؤس الحكومة المقبلة.",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-i-will-establish-the-next-government-after-eisenkot/"
    }
   }
  ]
