@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:08:02Z",
+ "updated": "2026-12-13T15:08:06Z",
  "items": [
   {
    "id": "20261213-1342-hezbollah-protest-day13",
@@ -35,6 +35,18 @@
    "source": {
     "name": "Iran International",
     "url": "https://www.iranintl.com/en/liveblog/202612126297"
+   }
+  },
+  {
+   "id": "20261213-1140-zelensky-warns-welcoming-russia",
+   "time": "2026-12-13T11:40:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Zelensky urges partners not to welcome Russia back onto the world stage, saying it fired about 1,740 drones, 1,500 glide bombs and over 80 missiles at Ukraine this week.",
+   "ar": "زيلينسكي يدعو الشركاء إلى عدم استقبال روسيا مجدداً على الساحة الدولية، مشيراً إلى أنها أطلقت هذا الأسبوع نحو 1,740 مسيّرة و1,500 قنبلة موجّهة وأكثر من 80 صاروخاً على أوكرانيا.",
+   "source": {
+    "name": "AP via ITV News",
+    "url": "https://www.itv.com/news/2026-12-13/zelenskyy-warns-partners-against-welcoming-russia-back"
    }
   },
   {
@@ -86,6 +98,18 @@
    }
   },
   {
+   "id": "20261213-0919-putin-sarmat-operational",
+   "time": "2026-12-13T09:19:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "Putin says Russia has put the nuclear-capable Sarmat intercontinental ballistic missile into operational service, meeting his end-2026 deployment target.",
+   "ar": "بوتين يعلن أن روسيا أدخلت صاروخ «سارمات» الباليستي العابر للقارات والقادر على حمل رؤوس نووية إلى الخدمة العملانية، تنفيذاً لهدف نشره قبل نهاية 2026.",
+   "source": {
+    "name": "Reuters via The Moscow Times",
+    "url": "https://www.themoscowtimes.com/2026/12/13/putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service-tass-a812514"
+   }
+  },
+  {
    "id": "20261213-0842-irgc-three-tankers-mines",
    "time": "2026-12-13T08:42:00Z",
    "theater": "iran",
@@ -95,6 +119,18 @@
    "source": {
     "name": "Reuters via The Jerusalem Post",
     "url": "https://www.jpost.com/middle-east/article-917989"
+   }
+  },
+  {
+   "id": "20261213-0813-israel-state-workers-strike",
+   "time": "2026-12-13T08:13:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "An Israeli civil-service strike over wages shuts the Allenby, Jordan River, Rabin and Taba crossings for hours before Histadrut chief Arnon Bar-David orders workers back to work.",
+   "ar": "إضراب موظفي الدولة في إسرائيل بسبب الأجور يُغلق معابر اللنبي ونهر الأردن ورابين وطابا لساعات، قبل أن يأمر رئيس الهستدروت أرنون بار-دافيد العمال بالعودة إلى العمل.",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/union-chief-orders-state-employees-to-return-to-regular-work-after-action-at-border-crossings-haifa-airport"
    }
   },
   {
@@ -1650,42 +1686,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-opens-knesset-vote-on-his-government-amid-loud-heckling-from-outgoing-coalition"
-   }
-  },
-  {
-   "id": "20261210-1450-lf-ministers-decisive-action",
-   "time": "2026-12-10T14:50:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Lebanese Forces ministers demand immediate and decisive action by the army, security agencies and judiciary against Hezbollah supporters blocking roads, after protests forced the Cabinet session's postponement.",
-   "ar": "وزراء «القوات اللبنانية» يطالبون الجيش والأجهزة الأمنية والقضاء بتحرّك فوري وحاسم ضد مناصري «حزب الله» الذين يقطعون الطرق، بعدما فرضت الاحتجاجات تأجيل جلسة مجلس الوزراء.",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/en/news/1767069"
-   }
-  },
-  {
-   "id": "20261210-1442-barkat-netanyahu-resign",
-   "time": "2026-12-10T14:42:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Likud MK Nir Barkat tells Benjamin Netanyahu to 'take responsibility and resign' hours before the Knesset confidence vote on Eisenkot's government, per Hebrew media.",
-   "ar": "النائب عن الليكود نير بركات يدعو بنيامين نتنياهو إلى «تحمّل المسؤولية والاستقالة» قبل ساعات من تصويت الكنيست على الثقة بحكومة آيزنكوت، بحسب الإعلام العبري.",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/likud-mk-nir-barkat-tells-netanyahu-take-responsibility-and-resign-reports/"
-   }
-  },
-  {
-   "id": "20261210-1439-trump-extend-china-truce",
-   "time": "2026-12-10T14:39:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "Trump says the US will extend its trade truce with China, due to expire on 10 January, ahead of meeting Xi Jinping at next week's G20 summit in Florida.",
-   "ar": "ترامب يعلن أن الولايات المتحدة ستمدّد الهدنة التجارية مع الصين التي تنتهي في 10 كانون الثاني، قبيل لقائه شي جين بينغ في قمة مجموعة العشرين في فلوريدا الأسبوع المقبل.",
-   "source": {
-    "name": "AP",
-    "url": "https://www.news4jax.com/business/2026/12/10/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi/"
    }
   }
  ]
