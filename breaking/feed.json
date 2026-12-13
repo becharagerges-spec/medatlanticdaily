@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-13T06:07:40Z",
+ "updated": "2026-12-13T07:08:01Z",
  "items": [
+  {
+   "id": "20261213-0530-riyadh-drone-intercepted",
+   "time": "2026-12-13T05:30:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi-led coalition spokesman Maj. Gen. Turki al-Malki says air defences intercepted and destroyed a Houthi drone launched toward the Riyadh region on Sunday morning.",
+   "ar": "المتحدث باسم التحالف بقيادة السعودية اللواء تركي المالكي يعلن أن الدفاعات الجوية اعترضت ودمّرت صباح الأحد مسيّرة أطلقها الحوثيون باتجاه منطقة الرياض.",
+   "source": {
+    "name": "Saudi Press Agency via Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/drone-fired-houthis-towards-riyadh-intercepted-saudi-led-coalition-says"
+   }
+  },
+  {
+   "id": "20261213-0512-kingdom-holding-riyad-bank",
+   "time": "2026-12-13T05:12:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Kingdom Holding signs a non-binding MoU with the Public Investment Fund to buy a 17% stake in Riyad Bank, 680 million shares at SAR 21 each, worth SAR 14.28 billion.",
+   "ar": "المملكة القابضة توقّع مذكرة تفاهم غير ملزمة مع صندوق الاستثمارات العامة لشراء حصة 17% في بنك الرياض، أي 680 مليون سهم بسعر 21 ريالاً للسهم، بقيمة 14.28 مليار ريال.",
+   "source": {
+    "name": "Argaam",
+    "url": "https://www.argaam.com/en/article/articledetail/id/1960585"
+   }
+  },
   {
    "id": "20261213-0505-judge-blocks-trump-golf",
    "time": "2026-12-13T05:05:00Z",
@@ -22,6 +46,18 @@
    "ar": "الجمهوريون يفوزون بجولتَي الإعادة في لويزيانا، آخر سباقات مجلس النواب الأميركي في الانتخابات النصفية: غايب فيرمنت يفوز بالدائرة الخامسة وبليك ميغيز بالسادسة، بحسب «أسوشيتد برس».",
    "source": {
     "name": "AP"
+   }
+  },
+  {
+   "id": "20261213-0021-araghchi-libya",
+   "time": "2026-12-13T00:21:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iranian Foreign Minister Abbas Araghchi arrives in Tripoli with a political and economic delegation, the first visit by an Iranian foreign minister to Libya since 2011, per Iran International.",
+   "ar": "وزير الخارجية الإيراني عباس عراقجي يصل إلى طرابلس على رأس وفد سياسي واقتصادي، في أول زيارة لوزير خارجية إيراني إلى ليبيا منذ 2011، بحسب «إيران إنترناشونال».",
+   "source": {
+    "name": "Iran International",
+    "url": "https://www.iranintl.com/en/202612137110"
    }
   },
   {
@@ -1745,54 +1781,6 @@
    "source": {
     "name": "Korea JoongAng Daily",
     "url": "https://www.koreajoongangdaily.com/korea/assembly-passes-historic-impeachment-against-chief-justice-jo-heede-despite-oppositions-protest/13017614"
-   }
-  },
-  {
-   "id": "20261210-0700-north-korea-missiles",
-   "time": "2026-12-10T07:00:00Z",
-   "theater": "world",
-   "status": "confirmed",
-   "en": "North Korea fires multiple short-range ballistic missiles from the Pyongyang area toward the East Sea, its second launch in two days and 20th round this year, South Korea's Joint Chiefs of Staff say.",
-   "ar": "كوريا الشمالية تطلق عدة صواريخ باليستية قصيرة المدى من منطقة بيونغ يانغ باتجاه بحر الشرق، في ثاني عملية إطلاق خلال يومين والعشرين هذا العام، بحسب هيئة الأركان المشتركة الكورية الجنوبية.",
-   "source": {
-    "name": "The Korea Times",
-    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261210/n-korea-fires-multiple-short-range-missiles-toward-east-sea-s-korean-military"
-   }
-  },
-  {
-   "id": "20261210-0659-tsmc-november-revenue",
-   "time": "2026-12-10T06:59:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "TSMC's November revenue rises 64% year on year to NT$561.9 billion, a sign of continued strong demand for AI chips.",
-   "ar": "إيرادات شركة TSMC التايوانية في تشرين الثاني ترتفع 64% على أساس سنوي إلى 561.9 مليار دولار تايواني، في مؤشر على استمرار الطلب القوي على رقائق الذكاء الاصطناعي.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum"
-   }
-  },
-  {
-   "id": "20261210-0655-ukraine-81-of-105-drones",
-   "time": "2026-12-10T06:55:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukraine's Air Force says Russia launched 105 drones overnight, 87 of them jet-powered Shaheds; 81 were downed or suppressed and hits were recorded at 14 locations.",
-   "ar": "سلاح الجو الأوكراني يقول إن روسيا أطلقت 105 مسيّرات ليلاً، بينها 87 من طراز «شاهد» النفاثة؛ أُسقطت أو عُطّلت 81 منها وسُجّلت إصابات في 14 موقعاً.",
-   "source": {
-    "name": "Ukrinform",
-    "url": "https://ukrinform.net/rubric-ato/4193627-air-defenses-downs-81-of-105-russian-drones-launched-at-ukraine-overnight.html"
-   }
-  },
-  {
-   "id": "20261210-0632-netanyahu-vacate-knesset-office",
-   "time": "2026-12-10T06:32:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "The Knesset administration tells Benjamin Netanyahu to vacate his parliament office by Thursday morning, ahead of the 5:30pm confidence vote on Eisenkot's government, per Channel 13.",
-   "ar": "إدارة الكنيست تطلب من بنيامين نتنياهو إخلاء مكتبه البرلماني صباح الخميس، قبل جلسة الثقة بحكومة آيزنكوت عند الخامسة والنصف مساءً، بحسب «القناة 13».",
-   "source": {
-    "name": "Channel 13 via The National",
-    "url": "https://www.thenationalnews.com/news/mena/2026/12/10/netanyahu-told-to-vacate-knesset-office-as-eisenkot-prepares-to-take-power/"
    }
   }
  ]
