@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-13T05:07:37Z",
+ "updated": "2026-12-13T06:07:40Z",
  "items": [
+  {
+   "id": "20261213-0505-judge-blocks-trump-golf",
+   "time": "2026-12-13T05:05:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "US District Judge Ana Reyes blocks Trump's plan to remake Washington's East Potomac golf course, ordering the government to keep it open to the public.",
+   "ar": "القاضية الفدرالية الأميركية آنا رييس توقف خطة ترامب لإعادة تأهيل ملعب غولف إيست بوتوماك في واشنطن، وتأمر الحكومة بإبقائه مفتوحاً أمام العموم.",
+   "source": {
+    "name": "AP",
+    "url": "https://apnews.com/article/trump-golf-court-dc-judge-potomac-cdf90840e8183f47f1f45d690ce84c7d"
+   }
+  },
   {
    "id": "20261213-0330-louisiana-runoffs-gop",
    "time": "2026-12-13T03:30:00Z",
@@ -34,6 +46,18 @@
    "source": {
     "name": "Times of Israel; Anadolu",
     "url": "https://www.aa.com.tr/en/middle-east/netanyahu-declares-start-of-struggle-against-israels-new-government-amid-street-protests/4157156"
+   }
+  },
+  {
+   "id": "20261212-2330-saudi-turkey-defence-talks",
+   "time": "2026-12-12T23:30:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi Defence Minister Prince Khalid bin Salman meets Turkish Defence Minister Yaşar Güler in Istanbul to discuss expanding military cooperation, the Saudi Press Agency says.",
+   "ar": "وزير الدفاع السعودي الأمير خالد بن سلمان يلتقي وزير الدفاع التركي يشار غولر في إسطنبول لبحث توسيع التعاون العسكري، وفق وكالة الأنباء السعودية.",
+   "source": {
+    "name": "Saudi Press Agency via Gulf News",
+    "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835"
    }
   },
   {
@@ -400,11 +424,11 @@
    "time": "2026-12-12T05:23:00Z",
    "theater": "saudi",
    "status": "reported",
-   "en": "Three strong blasts are heard in Aden, seat of Yemen's recognised government; an Aden police source tells AFP the Houthis targeted the coastguard headquarters in Tawahi with missiles.",
-   "ar": "دويّ ثلاثة انفجارات قوية في عدن، مقرّ الحكومة اليمنية المعترف بها، ومصدر في شرطة عدن يقول لوكالة فرانس برس إن الحوثيين استهدفوا مقرّ خفر السواحل في التواهي بصواريخ.",
+   "en": "Aden local authorities say a Houthi drone attack on the coastguard headquarters in Tawahi killed 4 people, wounded 3 and left 2 missing; the Houthis call it retaliation.",
+   "ar": "السلطات المحلية في عدن تقول إن هجوماً حوثياً بالمسيّرات على مقرّ خفر السواحل في التواهي قتل 4 أشخاص وجرح 3 وخلّف مفقودَين اثنين، والحوثيون يصفونه بالردّ.",
    "source": {
-    "name": "AFP via LBCI",
-    "url": "https://www.lbcgroup.tv/news/world-news/972247/three-strong-blasts-heard-in-yemens-aden-witnesses-to-afp/en"
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835"
    }
   },
   {
@@ -1769,30 +1793,6 @@
    "source": {
     "name": "Channel 13 via The National",
     "url": "https://www.thenationalnews.com/news/mena/2026/12/10/netanyahu-told-to-vacate-knesset-office-as-eisenkot-prepares-to-take-power/"
-   }
-  },
-  {
-   "id": "20261210-0620-trump-troops-stay-iran",
-   "time": "2026-12-10T06:20:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump says on Truth Social the US is 'winning the war against Iran' and cannot withdraw troops as Democrats demand, because Iran 'will never be allowed to have a nuclear weapon'.",
-   "ar": "ترامب يقول على «تروث سوشال» إن الولايات المتحدة «تربح الحرب ضد إيران» ولا يمكنها سحب قواتها كما يطالب الديمقراطيون، لأن إيران «لن يُسمح لها أبداً بامتلاك سلاح نووي».",
-   "source": {
-    "name": "LaPresse",
-    "url": "https://uk.lapresse.it/world-en/2026/12/10/iran-trump-we-are-winning-the-war-we-will-not-withdraw-troops/"
-   }
-  },
-  {
-   "id": "20261210-0547-israel-shells-south-lebanon",
-   "time": "2026-12-10T05:47:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Israeli artillery shells the outskirts of Nabatieh al-Fawqa, Zawtar al-Sharqiya, Mayfadoun and Baraachit, and troops blow up and burn homes in Zawtar, per Lebanon's National News Agency.",
-   "ar": "المدفعية الإسرائيلية تقصف أطراف النبطية الفوقا وزوطر الشرقية وميفدون وبرعشيت، والقوات الإسرائيلية تفجّر منازل وتحرقها في زوطر، بحسب الوكالة الوطنية للإعلام.",
-   "source": {
-    "name": "NNA via Anadolu",
-    "url": "https://www.anews.com.tr/middle-east/2026/12/10/israel-shells-4-towns-sets-homes-ablaze-in-southern-lebanon"
    }
   }
  ]
