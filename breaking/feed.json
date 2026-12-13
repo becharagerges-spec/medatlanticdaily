@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-13T18:07:16Z",
+ "updated": "2026-12-13T19:08:00Z",
  "items": [
+  {
+   "id": "20261213-1742-eight-states-condemn-gaza-strike",
+   "time": "2026-12-13T17:42:00Z",
+   "theater": "mideast",
+   "status": "confirmed",
+   "en": "Foreign ministers of Qatar, Saudi Arabia, the UAE, Egypt, Jordan, Türkiye, Pakistan and Indonesia condemn the latest Israeli airstrike in Gaza and urge Israel to respect the ceasefire.",
+   "ar": "وزراء خارجية قطر والسعودية والإمارات ومصر والأردن وتركيا وباكستان وإندونيسيا يدينون الغارة الإسرائيلية الأخيرة على غزة ويطالبون إسرائيل باحترام وقف إطلاق النار.",
+   "source": {
+    "name": "Qatar Ministry of Foreign Affairs",
+    "url": "https://thepeninsulaqatar.com/article/13/12/2026/eight-arab-and-islamic-countries-condemn-the-israeli-airstrike-in-gaza"
+   }
+  },
   {
    "id": "20261213-1735-eisenkot-trump-mar-a-lago",
    "time": "2026-12-13T17:35:00Z",
@@ -1674,54 +1686,6 @@
    "source": {
     "name": "Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/trump-says-warsh-doesn-t-want-to-take-on-fed-board-over-rates"
-   }
-  },
-  {
-   "id": "20261210-1858-nvidia-chip-control",
-   "time": "2026-12-10T18:58:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Nvidia CEO Jensen Huang testifies that the company will control where its AI chips are used and keep ownership of them, to prevent future diversion.",
-   "ar": "الرئيس التنفيذي لـ«إنفيديا» جنسن هوانغ يقول في شهادته إن الشركة ستتحكّم بأماكن استخدام رقائق الذكاء الاصطناعي وتحتفظ بملكيتها لمنع تحويلها مستقبلاً.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership"
-   }
-  },
-  {
-   "id": "20261210-1851-salam-no-retreat",
-   "time": "2026-12-10T18:51:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Prime Minister Nawaf Salam says in a televised address that the government will not retreat under pressure or threats and asks Hezbollah to respect its own commitments.",
-   "ar": "رئيس الحكومة نواف سلام يؤكد في كلمة متلفزة أن الحكومة لن تتراجع تحت الضغط والتهديد، ويطالب حزب الله باحترام ما التزم به.",
-   "source": {
-    "name": "Asharq Al-Awsat",
-    "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5351407-%D8%B3%D9%84%D8%A7%D9%85-%D9%84%D8%A7-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D8%B6%D8%BA%D8%B7-%D9%88%D8%A7%D9%84%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%B9%D9%86-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9"
-   }
-  },
-  {
-   "id": "20261210-1845-russia-ballistic-kyiv-dnipro",
-   "time": "2026-12-10T18:45:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Russia fires 16 ballistic missiles at Kyiv and Dnipro in under an hour, Zelensky says; Kyiv's Southern Bridge is hit and at least 25 people are injured in Kyiv, Zaporizhzhia and Odesa.",
-   "ar": "روسيا تطلق 16 صاروخاً بالستياً على كييف ودنيبرو في أقل من ساعة، بحسب زيلينسكي؛ إصابة الجسر الجنوبي في كييف وجرح 25 شخصاً على الأقل في كييف وزابوريجيا وأوديسا.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/"
-   }
-  },
-  {
-   "id": "20261210-1815-netanyahu-time-left",
-   "time": "2026-12-10T18:15:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Netanyahu, 77, tells the Knesset he does not know how much time he has left; his office denies he is ill, per The Times of Israel.",
-   "ar": "نتنياهو (77 عاماً) يقول أمام الكنيست إنه لا يعرف كم تبقّى له من الوقت، ومكتبه ينفي أنه مريض، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahus-office-denies-he-is-sick-after-he-says-he-doesnt-know-how-much-time-he-has-left/"
    }
   }
  ]
