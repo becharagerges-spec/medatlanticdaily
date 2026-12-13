@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-13T12:07:27Z",
+ "updated": "2026-12-13T14:08:02Z",
  "items": [
+  {
+   "id": "20261213-1342-hezbollah-protest-day13",
+   "time": "2026-12-13T13:42:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Dozens of Hezbollah-supporting women rally near the government seat in Beirut on a 13th day of protests, calling Prime Minister Nawaf Salam a 'Zionist'; a supporters' convoy parades near Tyre.",
+   "ar": "عشرات النساء من مناصري حزب الله يتظاهرن قرب السراي الحكومي في بيروت في اليوم الثالث عشر من الاحتجاجات ويصفن رئيس الحكومة نواف سلام بـ«الصهيوني»، فيما يجوب موكب سيارات قرب صور.",
+   "source": {
+    "name": "AFP via Arab News",
+    "url": "https://www.arabnews.pk/middle-east/pro-hezbollah-protesters-rally-against-govt-for-13th-day-3009872"
+   }
+  },
+  {
+   "id": "20261213-1319-pope-leo-first-cardinals",
+   "time": "2026-12-13T13:19:00Z",
+   "theater": "world",
+   "status": "confirmed",
+   "en": "Pope Leo XIV names his first new cardinals, seven in all, including New York Archbishop Ronald Hicks.",
+   "ar": "البابا لاوون الرابع عشر يسمّي أول دفعة من الكرادلة الجدد في حبريته، وعددهم سبعة، بينهم رئيس أساقفة نيويورك رونالد هيكس.",
+   "source": {
+    "name": "AP via News4JAX",
+    "url": "https://www.news4jax.com/news/world/2026/12/13/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church-including-new-york-city-archbishop/"
+   }
+  },
+  {
+   "id": "20261213-1202-gcc-taiz-siege",
+   "time": "2026-12-13T12:02:00Z",
+   "theater": "gulf",
+   "status": "reported",
+   "en": "GCC Secretary-General Jasem Albudaiwi calls the Houthis' continued siege of Yemen's Taiz a humanitarian crime and urges the world to force them to lift it, per Iran International.",
+   "ar": "الأمين العام لمجلس التعاون الخليجي جاسم البديوي يصف استمرار حصار الحوثيين لمدينة تعز اليمنية بالجريمة الإنسانية ويدعو المجتمع الدولي إلى إلزامهم برفعه، بحسب «إيران إنترناشونال».",
+   "source": {
+    "name": "Iran International",
+    "url": "https://www.iranintl.com/en/liveblog/202612126297"
+   }
+  },
   {
    "id": "20261213-1136-lapid-dublin-madrid",
    "time": "2026-12-13T11:36:00Z",
@@ -118,6 +154,18 @@
    "ar": "الجمهوريون يفوزون بجولتَي الإعادة في لويزيانا، آخر سباقات مجلس النواب الأميركي في الانتخابات النصفية: غايب فيرمنت يفوز بالدائرة الخامسة وبليك ميغيز بالسادسة، بحسب «أسوشيتد برس».",
    "source": {
     "name": "AP"
+   }
+  },
+  {
+   "id": "20261213-0255-trump-cuba-not-yet",
+   "time": "2026-12-13T02:55:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump says he is 'not thinking about' military action on Cuba 'quite yet' but that Cuba is 'in dire trouble' and 'something will probably happen' there before long.",
+   "ar": "ترامب يقول إنه «لا يفكّر بعد» في عمل عسكري ضد كوبا، لكن كوبا «في ورطة كبيرة» و«شيء ما سيحدث على الأرجح» هناك في وقت غير بعيد.",
+   "source": {
+    "name": "AFP via Gulf News",
+    "url": "https://gulfnews.com/world/americas/trump-says-not-considering-military-action-on-cuba-quite-yet-1.500781819"
    }
   },
   {
@@ -1638,65 +1686,6 @@
    "source": {
     "name": "AP",
     "url": "https://www.news4jax.com/business/2026/12/10/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi/"
-   }
-  },
-  {
-   "id": "20261210-1406-zelensky-putin-nato-warning",
-   "time": "2026-12-10T14:06:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Zelensky tells Politico that Russia is exploiting divisions between Europe and the US and could invade a NATO country if the alliance fails to stand up to Moscow.",
-   "ar": "زيلينسكي يقول لـ«بوليتيكو» إن روسيا تستغل الانقسامات بين أوروبا والولايات المتحدة، وقد تغزو دولة عضواً في الناتو إذا لم يتصدَّ الحلف لموسكو.",
-   "source": {
-    "name": "Politico Europe"
-   }
-  },
-  {
-   "id": "20261210-1330-us-cpi-november-falls",
-   "time": "2026-12-10T13:30:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "US consumer prices fall 0.1% in November from October, the first monthly decline in five months, as gasoline prices drop; the reading matches forecasts.",
-   "ar": "أسعار المستهلك في الولايات المتحدة تتراجع 0.1% في تشرين الثاني مقارنة بتشرين الأول، في أول انخفاض شهري منذ خمسة أشهر بفعل هبوط أسعار البنزين، بما يتوافق مع التوقعات.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/live-blog/2026-12-10/us-cpi-report-for-november-live-updates"
-   }
-  },
-  {
-   "id": "20261210-1254-dahdah-judicial-investigator",
-   "time": "2026-12-10T12:54:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Lebanon's Higher Judicial Council unanimously names North Lebanon investigative judge Naji al-Dahdah as judicial investigator in the Dahr al-Baidar Hezbollah explosives case, the National News Agency reports.",
-   "ar": "مجلس القضاء الأعلى في لبنان يعيّن بالإجماع قاضي التحقيق الأول في الشمال ناجي الدحداح محققاً عدلياً في قضية متفجرات ضهر البيدر العائدة لحزب الله، وفق الوكالة الوطنية للإعلام.",
-   "source": {
-    "name": "National News Agency via L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1557297/judge-naji-al-dahdah-appointed-judicial-investigator-in-dahr-al-baidar-explosives-case.html"
-   }
-  },
-  {
-   "id": "20261210-1247-costa-eu-budget-summit-2027",
-   "time": "2026-12-10T12:47:00Z",
-   "theater": "europe",
-   "status": "reported",
-   "en": "European Council President António Costa pushes the EU budget summit planned for 17 December into 2027 because of Spain's election, per Politico Europe.",
-   "ar": "رئيس المجلس الأوروبي أنطونيو كوستا يرجئ قمة موازنة الاتحاد الأوروبي المقرّرة في 17 كانون الأول إلى عام 2027 بسبب الانتخابات الإسبانية، بحسب «بوليتيكو أوروبا».",
-   "source": {
-    "name": "Politico Europe",
-    "url": "https://www.politico.eu/article/antonio-costa-pushes-eu-budget-summit-back-to-2027-due-to-spanish-election/"
-   }
-  },
-  {
-   "id": "20261210-1223-salam-postpones-cabinet",
-   "time": "2026-12-10T12:23:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Prime Minister Nawaf Salam postpones Thursday's 3 p.m. Cabinet session to next week, saying road closures in Beirut prevented several ministers from attending.",
-   "ar": "رئيس الحكومة نواف سلام يؤجّل جلسة مجلس الوزراء المقرّرة عند الثالثة من بعد ظهر الخميس إلى الأسبوع المقبل، قائلاً إن قطع الطرقات في بيروت حال دون حضور عدد من الوزراء.",
-   "source": {
-    "name": "This is Beirut",
-    "url": "https://thisisbeirut.com.lb/news/politics/lebanon-pm-nawaf-salam-postpones-cabinet-session-to-next-week-over-roadblocks"
    }
   }
  ]
