@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-13T08:07:26Z",
+ "updated": "2026-12-13T09:07:44Z",
  "items": [
+  {
+   "id": "20261213-0842-irgc-three-tankers-mines",
+   "time": "2026-12-13T08:42:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards navy says three tankers hit naval mines and caught fire in the Strait of Hormuz since Saturday night despite US air escort, and claims another US MQ-9 drone was lost.",
+   "ar": "بحرية الحرس الثوري الإيراني تقول إن ثلاث ناقلات اصطدمت بألغام بحرية واشتعلت فيها النيران في مضيق هرمز منذ ليل السبت رغم المواكبة الجوية الأميركية، وتزعم سقوط مسيّرة MQ-9 أميركية أخرى.",
+   "source": {
+    "name": "Reuters via The Jerusalem Post",
+    "url": "https://www.jpost.com/middle-east/article-917989"
+   }
+  },
   {
    "id": "20261213-0623-russia-105-drones-ukraine",
    "time": "2026-12-13T06:23:00Z",
@@ -508,11 +520,11 @@
    "time": "2026-12-12T02:30:00Z",
    "theater": "europe",
    "status": "confirmed",
-   "en": "The toll from blasts at the Prva Iskra explosives factory in Baric, near Belgrade, rises to at least 11 dead and 1,600 injured, and the whole town is evacuated.",
-   "ar": "حصيلة الانفجارات في مصنع «برفا إيسكرا» للمتفجرات في باريتش قرب بلغراد ترتفع إلى 11 قتيلاً على الأقل و1,600 جريح، وإخلاء البلدة بكاملها.",
+   "en": "Serbia begins three days of national mourning as the official toll from blasts at the Prva Iskra explosives factory in Baric, near Belgrade, stands at 11 dead and over 1,700 injured.",
+   "ar": "صربيا تبدأ حداداً وطنياً لثلاثة أيام فيما تبلغ الحصيلة الرسمية للانفجارات في مصنع «برفا إيسكرا» للمتفجرات في باريتش قرب بلغراد 11 قتيلاً وأكثر من 1,700 جريح.",
    "source": {
-    "name": "CBC News",
-    "url": "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927"
+    "name": "ABC News (Australia)",
+    "url": "https://www.abc.net.au/news/2026-12-13/serbia-mourns-explosives-factory-blasts-11-dead/107493680"
    }
   },
   {
@@ -1769,30 +1781,6 @@
    "source": {
     "name": "L'Orient Today",
     "url": "https://today.lorientlejour.com/article/1557263/israeli-army-destroys-former-hezbollah-commanders-house-near-bint-jbeil.html"
-   }
-  },
-  {
-   "id": "20261210-0830-snb-holds-zero",
-   "time": "2026-12-10T08:30:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "The Swiss National Bank keeps its policy rate at 0% and says it is ready to intervene in currency markets; it forecasts inflation of 0.9% in 2027.",
-   "ar": "البنك الوطني السويسري يُبقي سعر الفائدة عند 0% ويؤكد استعداده للتدخل في سوق العملات، ويتوقع تضخماً بنسبة 0.9% في 2027.",
-   "source": {
-    "name": "Swiss National Bank",
-    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
-   }
-  },
-  {
-   "id": "20261210-0824-south-korea-chief-justice-impeached",
-   "time": "2026-12-10T08:24:00Z",
-   "theater": "world",
-   "status": "confirmed",
-   "en": "South Korea's National Assembly impeaches Chief Justice Jo Hee-de 169 to 4, a first in the country's history, suspending him pending a Constitutional Court ruling.",
-   "ar": "الجمعية الوطنية في كوريا الجنوبية تعزل رئيس المحكمة العليا جو هي-ده بأغلبية 169 صوتاً مقابل 4، في سابقة بتاريخ البلاد، ما يعلّق مهامه بانتظار حكم المحكمة الدستورية.",
-   "source": {
-    "name": "Korea JoongAng Daily",
-    "url": "https://www.koreajoongangdaily.com/korea/assembly-passes-historic-impeachment-against-chief-justice-jo-heede-despite-oppositions-protest/13017614"
    }
   }
  ]
