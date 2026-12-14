@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:21:29Z",
+ "updated": "2026-12-14T05:22:10Z",
  "writers": [
   {
    "slug": "abdel-aziz-aluwaisheg",
@@ -57,6 +57,14 @@
     "en": "Emirati writer",
     "ar": "كاتب إماراتي"
    }
+  },
+  {
+   "slug": "abdulrahman-al-turairi",
+   "name": {
+    "en": "Abdulrahman Al-Turairi",
+    "ar": "عبدالرحمن الطريري"
+   },
+   "role": {}
   },
   {
    "slug": "ahmad-mahmoud-ajaj",
@@ -176,10 +184,37 @@
    }
   },
   {
+   "slug": "avi-bareli",
+   "name": {
+    "en": "Avi Bareli",
+    "ar": "آفي بارئيلي"
+   },
+   "role": {}
+  },
+  {
    "slug": "ben-caspit",
    "name": {
     "en": "Ben Caspit",
     "ar": "بن كسبيت"
+   },
+   "role": {}
+  },
+  {
+   "slug": "boaz-ganor-lior-lotan",
+   "name": {
+    "en": "Boaz Ganor and Lior Lotan",
+    "ar": "بوعز غانور وليئور لوتان"
+   },
+   "role": {
+    "en": "Ganor: President of Reichman University; Lotan: Colonel (res.), head of the Sheleg Chair for Crisis Research, Reichman University",
+    "ar": "غانور: رئيس جامعة رايخمان؛ لوتان: عقيد احتياط، رئيس كرسي شيلغ لأبحاث الأزمات في جامعة رايخمان"
+   }
+  },
+  {
+   "slug": "brian-hudson",
+   "name": {
+    "en": "Brian Hudson",
+    "ar": "براين هدسون"
    },
    "role": {}
   },
@@ -294,6 +329,17 @@
    }
   },
   {
+   "slug": "diyar-salih",
+   "name": {
+    "en": "Diyar Salih",
+    "ar": "ديار صالح"
+   },
+   "role": {
+    "en": "Writer from Duhok in the Kurdistan Region; trust officer in the Netherlands",
+    "ar": "كاتب من دهوك في إقليم كردستان، يعمل في هولندا"
+   }
+  },
+  {
    "slug": "eden-barzoabi",
    "name": {
     "en": "Eden Barzoabi",
@@ -347,6 +393,14 @@
    "name": {
     "en": "Gershon Baskin",
     "ar": "غيرشون باسكين"
+   },
+   "role": {}
+  },
+  {
+   "slug": "ghassan-hajjar",
+   "name": {
+    "en": "Ghassan Hajjar",
+    "ar": "غسان حجار"
    },
    "role": {}
   },
@@ -556,6 +610,14 @@
    "role": {}
   },
   {
+   "slug": "mohammed-al-saaed",
+   "name": {
+    "en": "Mohammed Al-Saaed",
+    "ar": "محمد الساعد"
+   },
+   "role": {}
+  },
+  {
    "slug": "mohammed-faisal-al-dosari",
    "name": {
     "en": "Mohammed Faisal Al-Dosari",
@@ -627,6 +689,14 @@
    }
   },
   {
+   "slug": "raed-barqawi",
+   "name": {
+    "en": "Raed Barqawi",
+    "ar": "رائد برقاوي"
+   },
+   "role": {}
+  },
+  {
    "slug": "raghida-dergham",
    "name": {
     "en": "Raghida Dergham",
@@ -665,6 +735,17 @@
    "role": {
     "en": "Columnist, An-Nahar",
     "ar": "كاتبة في النهار"
+   }
+  },
+  {
+   "slug": "salem-alketbi",
+   "name": {
+    "en": "Salem Alketbi",
+    "ar": "سالم الكتبي"
+   },
+   "role": {
+    "en": "UAE political analyst and former Federal National Council candidate",
+    "ar": "محلّل سياسي إماراتي ومرشح سابق للمجلس الوطني الاتحادي"
    }
   },
   {
@@ -742,9 +823,151 @@
     "en": "Executive Vice President and Advocacy Associate, Quincy Institute for Responsible Statecraft",
     "ar": "نائب الرئيس التنفيذي ومساعدة المناصرة في معهد كوينسي لفن الحكم المسؤول"
    }
+  },
+  {
+   "slug": "yitzhak-brick",
+   "name": {
+    "en": "Yitzhak Brick",
+    "ar": "يتسحاق بريك"
+   },
+   "role": {
+    "en": "Major General (res.), Israel Defense Forces",
+    "ar": "لواء احتياط في الجيش الإسرائيلي"
+   }
   }
  ],
  "items": [
+  {
+   "id": "20261214-raed-barqawi-dubai-facts-defeat-bets",
+   "slug": "raed-barqawi-dubai-facts-defeat-bets",
+   "date": "2026-12-14",
+   "writer": "raed-barqawi",
+   "type": "analysis",
+   "theater": "uae",
+   "lang": "ar",
+   "title": {
+    "en": "Dubai's facts defeat the bets",
+    "ar": "حقائق دبي تُسقط الرهانات"
+   },
+   "outlet": {
+    "en": "Al-Khaleej",
+    "ar": "الخليج"
+   },
+   "url": "https://www.alkhaleej.ae/2026-12-14/%D8%B1%D8%A3%D9%8A/%D8%AA%D8%AD%D9%84%D9%8A%D9%84%D8%A7%D8%AA-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9/%D8%AD%D9%82%D8%A7%D8%A6%D9%82-%D8%AF%D8%A8%D9%8A-%D8%AA%D8%B3%D9%82%D8%B7-%D8%A7%D9%84%D8%B1%D9%87%D8%A7%D9%86%D8%A7%D8%AA",
+   "quote": {
+    "text": "انشغل البعض «المشكك» بالتكهن بمستقبل دبي، فيما انشغلت دبي ببنائه",
+    "lang": "ar"
+   },
+   "summary": {
+    "en": "Raed Barqawi argues that 2026, a year in which Dubai faced the fallout of regional geopolitics, ends with figures showing that the emirate did not retreat but kept advancing.\n\nHe cites three indicators. First, the largest budget cycle in Dubai's history, approved by Sheikh Mohammed bin Rashid Al Maktoum for 2027-2029, with spending of 403.5 billion dirhams, more than 33 percent above the previous cycle; in the 2027 budget of 119 billion, 54 percent goes to the economy, infrastructure and transport and 21 percent to social development. Second, the Dubai Financial Market index, up 13.7 percent this year to 11 December and near a 21-year high, which he reads as investor confidence. Third, population growth of 267,000 in eleven months to nearly 4.85 million, with 9.7 million international visitors in ten months.\n\nThese numbers, he writes, answer foreign media coverage that bet on Dubai emerging weaker and exaggerated talk of foreigners fleeing. Dubai's success, in his view, expresses an integrated Emirati model of foresight, decisive institutions, security, infrastructure and openness. While doubters speculated about Dubai's future, he concludes, Dubai was building it, and between bets and facts the numbers have the final word.",
+    "ar": "يرى رائد برقاوي أنّ عام 2026، الذي واجهت فيه دبي تداعيات التطورات الجيوسياسية الإقليمية، ينتهي بأرقام تُظهر أنّ الإمارة لم تتراجع بل واصلت التقدم.\n\nويستشهد بثلاثة مؤشرات. أولها أكبر دورة موازنة في تاريخ دبي، اعتمدها الشيخ محمد بن راشد آل مكتوم للأعوام 2027-2029، بنفقات 403.5 مليار درهم وبزيادة تتجاوز 33% على الدورة السابقة، وفي موازنة 2027 البالغة 119 ملياراً خُصص 54% للاقتصاد والبنية التحتية والمواصلات و21% للتنمية الاجتماعية. وثانيها مؤشر سوق دبي المالي الذي ربح 13.7% منذ بداية العام حتى 11 كانون الأول مقترباً من أعلى مستوياته في 21 عاماً، وهو ما يقرأه ثقةً من المستثمرين. وثالثها زيادة السكان 267 ألف نسمة في أحد عشر شهراً إلى نحو 4.85 مليون، واستقبال 9.7 مليون زائر دولي في عشرة أشهر.\n\nويكتب أنّ هذه الأرقام ردّ عملي على تغطيات إعلامية أجنبية راهنت على خروج دبي أضعف وبالغت في الحديث عن هروب الأجانب. ونجاح دبي في رأيه تعبير عن نموذج إماراتي متكامل قوامه استباق التحولات ومؤسسات قادرة على القرار والأمن والبنية التحتية والانفتاح. ويخلص إلى أنّ المشككين انشغلوا بالتكهن بمستقبل دبي فيما انشغلت هي ببنائه، وأنّ الكلمة الفصل بين الرهانات والحقائق تبقى للأرقام."
+   }
+  },
+  {
+   "id": "20261214-mohammed-al-saaed-what-saudi-arabia-lost-won-after-war",
+   "slug": "mohammed-al-saaed-what-saudi-arabia-lost-won-after-war",
+   "date": "2026-12-14",
+   "writer": "mohammed-al-saaed",
+   "type": "analysis",
+   "theater": "saudi",
+   "lang": "ar",
+   "title": {
+    "en": "What has Saudi Arabia lost, and what has it won, after the war?",
+    "ar": "ماذا خسرت.. ماذا ربحت السعودية بعد الحرب ؟!"
+   },
+   "outlet": {
+    "en": "Okaz",
+    "ar": "عكاظ"
+   },
+   "url": "https://www.okaz.com.sa/articles/authors/2280507",
+   "quote": {
+    "text": "فالحروب لم تعد تنتهي برفع الرايات البيضاء",
+    "lang": "ar"
+   },
+   "summary": {
+    "en": "Mohammed Al-Saaed starts from Britain after the Second World War: it left an empire behind but secured a permanent Security Council seat and built a cheaper, more durable network of influence based on intelligence and mutual protection, the 'Five Eyes' alliance of five English-speaking states that share language, roots, liberal institutions and security interests.\n\nIn the current regional war, he argues, Saudi Arabia faces a similar strategic moment. It understood that it faces an attempt to shape a security order for the coming decades and moved, before the dust settles, to turn this experience into firmer, more independent alliances: the strategic defence agreement with Pakistan in September 2025, the Mecca joint defence agreement with Pakistan and Turkey in August 2026, and a defence cooperation agreement with Qatar this December. He reads these as a multi-layered regional security network and a shift away from trust in old alliances, parts of which collapsed with the first missile on the Kingdom.\n\nBy analogy, he suggests the core of a 'Three Islamic Eyes' of Saudi Arabia, Turkey and Pakistan, able to deter threats from Iran, its proxies or forces of chaos. The answer to what Saudi Arabia lost and won, he concludes, should go beyond the cost of the confrontation to its success in absorbing the challenges and building partner networks.",
+    "ar": "ينطلق محمد الساعد من بريطانيا بعد الحرب العالمية الثانية: تركت وراءها إمبراطورية، لكنها نالت مقعداً دائماً في مجلس الأمن وبنت منظومة نفوذ أقل كلفة وأكثر استدامة تقوم على الاستخبارات والحماية المتبادلة، هي تحالف «العيون الخمس» الذي يضم خمس دول ناطقة بالإنجليزية تتشارك اللغة والجذور والمؤسسات الليبرالية والمصالح الأمنية.\n\nويرى أنّ السعودية تقف في الحرب الحالية أمام لحظة استراتيجية مشابهة، إذ أدركت أنها تواجه محاولة لتشكيل نظام أمني يحكم المنطقة لعقود، فسارعت قبل انقشاع غبار الحرب إلى تحويل التجربة إلى تحالفات أصلب وأكثر استقلالاً: اتفاقية الدفاع الاستراتيجي المشترك مع باكستان في أيلول 2025، واتفاق مكة للدفاع المشترك مع باكستان وتركيا في آب 2026، واتفاقية تعاون دفاعي مع قطر في كانون الأول الحالي. ويقرأ ذلك شبكةً أمنية إقليمية متعددة الطبقات وانتقالاً من الثقة بتحالفات قديمة تهاوت أجزاء منها مع أول صاروخ سقط على المملكة.\n\nوعلى سبيل المقاربة، يطرح نواة «العيون الثلاث الإسلامية» من السعودية وتركيا وباكستان، قادرة على ردع الأخطار الآتية من إيران أو أذرعها أو قوى الفوضى. ويخلص إلى أنّ الجواب عمّا خسرته السعودية وربحته يجب ألا يقف عند كلفة المواجهة، بل يمتد إلى نجاحها في استيعاب التحديات وبناء شبكات الشركاء."
+   }
+  },
+  {
+   "id": "20261214-abdulrahman-al-turairi-battles-decided-from-air",
+   "slug": "abdulrahman-al-turairi-battles-decided-from-air",
+   "date": "2026-12-14",
+   "writer": "abdulrahman-al-turairi",
+   "type": "analysis",
+   "theater": "gulf",
+   "lang": "ar",
+   "title": {
+    "en": "Battles decided from the air",
+    "ar": "المعارك التي تحسم من الجو"
+   },
+   "outlet": {
+    "en": "Okaz",
+    "ar": "عكاظ"
+   },
+   "url": "https://www.okaz.com.sa/articles/authors/2280508",
+   "quote": {
+    "text": "عامل أخير يجب أن لا يُنسى، أن الغاز إذا نقص في إيران انطفأت مصابيح الحوثي.",
+    "lang": "ar"
+   },
+   "summary": {
+    "en": "Abdulrahman Al-Turairi takes issue with the stock phrase that 'no battle is decided from the air', repeated, he says, without weighing present circumstances. It is applied to the air effort of Yemen's legitimate government and the Arab coalition, and to the US-Israeli strikes on Iran, if their aim is taken to be toppling the regime. Yet in Lebanon and Gaza, he notes, Israel's ground intervention did not decide the battle either, since Hamas and Hezbollah were not eliminated and the weapons files remain open.\n\nHistory, he argues, offers cases where air power decided a war or ripened negotiation: NATO's 78-day air campaign in Kosovo in 1999 forced Milosevic to withdraw without ground troops. Air strikes can also prepare an easier ground advance, as at El Alamein in 1942, and a third model is Operation Fajr al-Yemen, in which Yemeni forces opposed to the Iranian project advance under air cover that cuts supply lines.\n\nHe calls for comprehensive analysis: plans to back the Kurds against Iran run into Turkish, Iraqi and Syrian objections, and in Yemen mountain caves blunt air strikes. In his view the air campaign against the Houthis has so far destroyed their air defences, launchers, depots and drone factories and dried up sea supply routes from Africa and Iran.",
+    "ar": "يعترض عبدالرحمن الطريري على تكرار عبارة «لا توجد معركة تحسم من الجو» من دون تقييم الظرف الحالي، وهي عبارة تُطلق على جهود الحكومة الشرعية في اليمن والتحالف العربي جوياً، وعلى الهجمات الأميركية الإسرائيلية على إيران إذا سُلّم بأنّ هدفها إسقاط النظام. ويلاحظ أنّ تدخل إسرائيل البري في لبنان وغزة لم يحسم المعركة بدوره، إذ لم يُقضَ على «حماس» و«حزب الله» ولم يُحسم ملف تسليم السلاح.\n\nويرى أنّ التاريخ يقدّم أمثلة على معارك حسمها الطيران أو أنضجت فيها الضربات الجوية التفاوض: فحملة الناتو الجوية في كوسوفو عام 1999، التي دامت 78 يوماً بلا تدخل بري، أجبرت ميلوسيفيتش على الانسحاب. وقد تمهّد الضربات الجوية لتقدّم بري أيسر كما في العلمين عام 1942، وهناك نموذج ثالث هو «فجر اليمن»، حيث تتقدّم قوات يمنية مناهضة للمشروع الإيراني بغطاء جوي يقطع خطوط الإمداد.\n\nويدعو إلى تحليل شمولي: فخطط دعم الأكراد لإسقاط النظام الإيراني تصطدم بمحاذير تركيا والعراق وسوريا، وفي اليمن تمنح كهوف الجبال تحصينات تقلّل أثر الضربات. ويرى أنّ المعركة الجوية ضد الحوثي نجحت حتى الآن في تدمير الدفاعات الجوية ومنصات الإطلاق والمخازن ومصانع المسيّرات وتجفيف خطوط الإمداد البحرية من أفريقيا وإيران."
+   }
+  },
+  {
+   "id": "20261213-yitzhak-brick-before-eisenkot-attacks-iran-count-ten",
+   "slug": "yitzhak-brick-before-eisenkot-attacks-iran-count-ten",
+   "date": "2026-12-13",
+   "writer": "yitzhak-brick",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "Before Eisenkot attacks Iran, he should count to ten",
+    "ar": "قبل أن يهاجم أيزنكوت إيران، عليه أن يعدّ إلى عشرة"
+   },
+   "orig_title": "לפני שאיזנקוט תוקף באיראן, כדאי לו לספור עד עשר",
+   "outlet": {
+    "en": "Maariv",
+    "ar": "معاريف"
+   },
+   "url": "https://www.maariv.co.il/news/opinions/article-1398038",
+   "quote": {
+    "text": "עם מטוסים לבדם אי אפשר להכריע את המשטר האיראני ואת יכולתו הגרעינית, לא בעבר, ולא הפעם.",
+    "lang": "he"
+   },
+   "summary": {
+    "en": "Yitzhak Brick argues that a dangerous consensus has formed in Israel, on the right and the left, that Iran must be dealt a decisive blow. It rests, he writes, on the illusion that stronger combined air power, together with the Trump administration, can erase the nuclear threat and topple the regime. He advises Gadi Eisenkot, as the new prime minister, to count to ten before such a move, with or without Trump.\n\nBrick's grounds are the earlier air campaigns: tactically impressive, they brought no strategic decision, did not bring down the government in Tehran and did not destroy its nuclear capability. In his view only American ground forces entering Iran, working with local forces to topple the regime from within, could decide the matter, and Trump firmly opposes that for fear of casualties and the political cost at home.\n\nAn air-only strike, he concludes, would leave the regime wounded but standing and set off a regional war: attacks on Gulf oil and gas, heavy blows on Israel's home front, a world economic shock blamed on Israel, and a multi-front war in which the army lacks the forces to stop ground incursions while interceptor stocks run low. Iran's defeat must come, he writes, but only through a combined air and ground offensive by the United States and other states, not a partial air strike.",
+    "ar": "يرى يتسحاق بريك أنّ إجماعاً خطيراً تشكّل في إسرائيل، يميناً ويساراً، على ضرورة توجيه ضربة حاسمة إلى إيران، ويقوم في رأيه على وهم أنّ قوة جوية مشتركة أشدّ، بالتعاون مع إدارة ترامب، قادرة على محو التهديد النووي وإسقاط النظام. وينصح غادي أيزنكوت، رئيس الحكومة الجديد، بأن يعدّ إلى عشرة قبل أي خطوة من هذا النوع، مع ترامب أو من دونه.\n\nويستند بريك إلى الحملات الجوية السابقة: كانت مبهرة تكتيكياً، لكنها لم تحقق حسماً استراتيجياً ولم تُسقط الحكم في طهران ولم تُنهِ قدرتها النووية. ويرى أنّ الحسم لا يتحقق إلا بدخول قوات برية أميركية إلى إيران والتعاون مع قوى محلية لإسقاط النظام من الداخل، وهو ما يرفضه ترامب قطعاً خشية الخسائر والكلفة السياسية الداخلية.\n\nويخلص إلى أنّ ضربة جوية وحدها ستترك النظام جريحاً لكنه قائم، وستشعل حرباً إقليمية: ضربات على نفط الخليج وغازه، وضربات قاسية على الجبهة الداخلية الإسرائيلية، وصدمة اقتصادية عالمية تُحمَّل إسرائيل مسؤوليتها، وحرباً متعددة الجبهات لا يملك فيها الجيش ما يكفي من القوات لصدّ توغلات برية فيما يتناقص مخزون الصواريخ الاعتراضية. ويكتب أنّ هزيمة إيران يجب أن تتحقق، ولكن بهجوم جوي وبري مشترك تقوده الولايات المتحدة ودول أخرى، لا بضربة جوية جزئية."
+   }
+  },
+  {
+   "id": "20261213-salem-alketbi-sultan-tests-waters-turkey-ottoman-ambitions-lebanon",
+   "slug": "salem-alketbi-sultan-tests-waters-turkey-ottoman-ambitions-lebanon",
+   "date": "2026-12-13",
+   "writer": "salem-alketbi",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "en",
+   "title": {
+    "en": "Sultan tests the waters: Turkey's Ottoman ambitions are returning to Lebanon, and beyond",
+    "ar": "السلطان يجسّ النبض: طموحات تركيا العثمانية تعود إلى لبنان وما بعده"
+   },
+   "outlet": {
+    "en": "The Jerusalem Post",
+    "ar": "جيروزاليم بوست"
+   },
+   "url": "https://www.jpost.com/opinion/article-917735",
+   "quote": {
+    "text": "Ankara's interest is a weak Iran, not a collapsed one.",
+    "lang": "en"
+   },
+   "summary": {
+    "en": "Salem Alketbi reads Bilal Erdogan's three-day visit to Lebanon from November 12, and especially his Tripoli itinerary of Ottoman symbols, as a deliberate test: a state that wants to sound out the street sends someone whose welcome can be measured without any failure being charged to the state. With Turkey's intelligence chief Ibrahim Kalin's earlier visit, he sees two channels, a closed one on weapons and borders and a public one aimed at the street.\n\nThe deeper issue, he argues, is the vacuum Iran and Hezbollah are leaving after the fall of the Assad regime. Turkey, which he says is trying to regain the Arab provinces lost after World War I, is reclaiming its legacy with schools, aid, citizenship for Lebanese of Ottoman descent and community patronage. Ankara wants a weak Iran, not a collapsed one, and to inherit Iran's role as a paid mediator. He places Beirut on a wider map, Libya, Suakin and Mogadishu, that encircles Egypt, while noting that Israeli strikes in Syria in 2025 showed Ankara knows its limits.\n\nHe judges with high confidence that Turkey will deepen its presence in Tripoli and the north through economy, ports, education and communities rather than arms, and warns that the Arab states that leave the vacuum open will pay the price.",
+    "ar": "يقرأ سالم الكتبي زيارة بلال أردوغان إلى لبنان لثلاثة أيام بدءاً من 12 تشرين الثاني، ولا سيما محطاته الطرابلسية ذات الرموز العثمانية، على أنها اختبار مقصود: دولة تريد جسّ نبض الشارع ترسل من يمكن قياس الترحيب به من دون أن يُحسب أي فشل عليها. ومع زيارة رئيس الاستخبارات التركية إبراهيم كالن قبلها، يرى قناتين: مغلقة تفاوض على السلاح والحدود، وعلنية موجّهة إلى الشارع.\n\nويرى أنّ المسألة الأعمق هي الفراغ الذي تتركه إيران و«حزب الله» بعد سقوط نظام الأسد. فتركيا، التي يقول إنها تسعى إلى استعادة الولايات العربية التي خسرتها بعد الحرب العالمية الأولى، تستعيد إرثها بالمدارس والمساعدات ومنح الجنسية للبنانيين من أصل عثماني ورعاية الطوائف. وتريد أنقرة إيران ضعيفة لا منهارة، وأن ترث دورها وسيطاً يقبض الثمن. ويضع بيروت على خريطة أوسع، ليبيا وسواكن ومقديشو، تطوّق مصر، مشيراً إلى أنّ الضربات الإسرائيلية في سوريا عام 2025 أظهرت أنّ أنقرة تعرف حدودها.\n\nويرجّح بثقة عالية أن تعمّق تركيا حضورها في طرابلس والشمال عبر الاقتصاد والموانئ والتعليم والطوائف لا السلاح، ويحذّر من أنّ الدول العربية التي تترك الفراغ مفتوحاً ستدفع الثمن."
+   }
+  },
   {
    "id": "20261213-radwan-al-sayyid-who-rings-bell-this-time",
    "slug": "radwan-al-sayyid-who-rings-bell-this-time",
@@ -772,6 +995,58 @@
    }
   },
   {
+   "id": "20261213-ghassan-hajjar-trinity-fallen-resistance-without-army-people",
+   "slug": "ghassan-hajjar-trinity-fallen-resistance-without-army-people",
+   "date": "2026-12-13",
+   "writer": "ghassan-hajjar",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "The 'trinity' has fallen: a 'resistance' without army or people",
+    "ar": "سقطت «الثلاثية»: «المقاومة» بلا جيش ولا شعب"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/annahar-writers/375022/%D8%B3%D9%82%D8%B7%D8%AA-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%A9-%D8%A8%D9%84%D8%A7-%D8%AC%D9%8A%D8%B4-%D9%88%D9%84%D8%A7-%D8%B4%D8%B9%D8%A8",
+   "quote": {
+    "text": "فالمقاومة قامت للتصدي لـ إسرائيل، وليس للداخل",
+    "lang": "ar"
+   },
+   "summary": {
+    "en": "Ghassan Hajjar argues that applause from one's own camp, from those who fear you or from those who live off your money is not enough, and that Hezbollah has repeatedly lost the wider support it needed because it would not adapt or meet its partners in the country, using surplus force and money instead of persuasion.\n\nThe party long insisted on its formula of 'the army, the people and the resistance', a slogan, he writes, that grew under Syrian tutelage. Today it is turning against both. However much it calls soldiers 'our sons' or hands them flowers, nightly sieges of the army, firecrackers thrown at troops and their exhaustion are enough for a divorce, even if the command stays silent to avoid the worst.\n\nAs for the people, Hajjar points to Shiite citizens in Baalbek, Hermel, the West Bekaa and Beirut rejecting road closures and the disruption of livelihoods, and to absolute Sunni, Christian, Druze and secular rejection that may revive calls for federalism and partition. A resistance founded to confront Israel, he writes, loses that name when it fights street wars and besieges the Serail while more than fifty southern villages remain occupied. If party officials reopen the Taif Agreement, he concludes, others should prepare their own demands: federalism, the Orthodox electoral law and Lebanon's neutrality.",
+    "ar": "يرى غسان حجار أنّ تهليل أهل البيت والخائفين والمستفيدين من الخدمات والأموال لا يكفي، وأنّ «حزب الله» خسر مراراً الاحتضان الأوسع لأنه لم يشأ مجاراة التحولات ولا ملاقاة شركائه في الوطن، فاستعمل فائض القوة والمال بدل الإقناع والمنطق.\n\nلطالما أصرّ الحزب على ثلاثية «الجيش والشعب والمقاومة»، وهو شعار يقول الكاتب إنه نما في ظل الوصاية السورية. لكنّ الحزب يتجه اليوم إلى معاداة الجيش والشعب معاً: فمهما قال إنّ العسكريين أبناؤه ومهما وزّع أنصاره الورود، فإنّ محاصرة الجيش كل ليلة وتعريض الجنود للمفرقعات وإرهاقهم أمور تكفي للطلاق، ولو سكتت القيادة العسكرية تجنباً للمحظور.\n\nأما الشعب، فيستشهد حجار بتعليقات مواطنين شيعة في بعلبك والهرمل والبقاع الغربي وبيروت ترفض قطع الطرق والأرزاق، وبرفض سنّي ومسيحي ودرزي وعلماني مطلق قد يعيد طرح الفيديرالية والتقسيم. ويكتب أنّ المقاومة التي قامت للتصدي لإسرائيل تفقد صفتها حين تخوض حروب شوارع وتحاصر السرايا فيما أكثر من خمسين بلدة جنوبية تحت الاحتلال. ويخلص إلى أنه إذا طرح مسؤولو الحزب البحث في اتفاق الطائف، فعلى الآخرين أن يتحضروا بمطالبهم: الفيديرالية، والقانون الأرثوذكسي للانتخابات، وإعلان حياد لبنان."
+   }
+  },
+  {
+   "id": "20261213-diyar-salih-iraq-prime-minister-does-not-call-shots",
+   "slug": "diyar-salih-iraq-prime-minister-does-not-call-shots",
+   "date": "2026-12-13",
+   "writer": "diyar-salih",
+   "type": "opinion",
+   "theater": "iraq",
+   "lang": "en",
+   "title": {
+    "en": "Iraq: Where the prime minister does not call the shots",
+    "ar": "العراق: حيث لا يملك رئيس الوزراء القرار"
+   },
+   "outlet": {
+    "en": "Rudaw",
+    "ar": "روداو"
+   },
+   "url": "https://www.rudaw.net/english/categories/opinion/1080584/iraq-where-the-prime-minister-does-not-call-the-shots",
+   "quote": {
+    "text": "Until then, every order from Baghdad will be an opening offer.",
+    "lang": "en"
+   },
+   "summary": {
+    "en": "Diyar Salih argues that Iraq's prime minister is chosen through closed-door bargaining among parties and foreign powers, not by voters. Under the post-2003 power-sharing system so many actors hold a veto that the winner is usually the candidate no powerful player opposes.\n\nHis example is Ali al-Zaidi. After the November 2025 elections the Coordination Framework dropped Nouri al-Maliki following a warning from Donald Trump and in April 2026 named Zaidi, a businessman without political experience, as a compromise, a profile analysts quoted in the piece say suited parties wanting an implementer.\n\nSalih then traces how Zaidi's decisions were negotiated down. His push to remove Kata'ib Hezbollah from Jurf al-Sakhr over oil smuggling ended in a deal involving Iran's Quds Force commander; weeks later about 2,000 fighters reportedly remain, the deadline has been extended, and the main gain is reopened civil offices. His order for federal control of border crossings and disputed oilfields was called unconstitutional by Kurdish leaders and produced only preliminary understandings, while US officials privately warned against unilateral deployments and Turkey and Iran objected.\n\nReal reform, he concludes, needs elections that decide who governs and a state with the final word over armed groups.",
+    "ar": "يرى ديار صالح أنّ رئيس وزراء العراق يُختار عبر مساومات مغلقة بين الأحزاب والقوى الخارجية لا عبر الناخبين، إذ يمنح نظام تقاسم السلطة بعد 2003 حق النقض لعدد كبير من الأطراف، فيفوز عادة المرشح الذي لا يعارضه أي طرف قوي.\n\nومثاله علي الزيدي: بعد انتخابات تشرين الثاني 2025 تخلّى الإطار التنسيقي عن نوري المالكي إثر تحذير من دونالد ترامب، وسمّى في نيسان 2026 الزيدي، رجل الأعمال الذي لا خبرة سياسية له، مرشحاً توافقياً، وهو ما يقول محللون يستشهد بهم المقال إنه ناسب أحزاباً تريد منفّذاً.\n\nثم يتتبع صالح كيف جرى تقليص قرارات الزيدي بالتفاوض. فمحاولته إخراج «كتائب حزب الله» من جرف الصخر بسبب تهريب النفط انتهت باتفاق شارك فيه قائد فيلق القدس الإيراني، وبعد أسابيع يبقى نحو ألفي مقاتل بحسب التقارير، ومُدّدت المهلة، وكان المكسب الأساسي إعادة فتح المكاتب المدنية. أما أمره بفرض السيطرة الاتحادية على المنافذ الحدودية والحقول المتنازع عليها، فوصفه قادة كرد بأنه غير دستوري ولم يُثمر إلا تفاهمات أولية، فيما حذّر مسؤولون أميركيون سراً من أي انتشار أحادي واعترضت تركيا وإيران.\n\nويخلص إلى أنّ الإصلاح الحقيقي يتطلب انتخابات تحسم من يحكم، ودولة تملك الكلمة الأخيرة على الجماعات المسلحة."
+   }
+  },
+  {
    "id": "20261213-christopher-m-blanchard-iraq-prime-minister-militia-disarmament-federal-control",
    "slug": "christopher-m-blanchard-iraq-prime-minister-militia-disarmament-federal-control",
    "date": "2026-12-13",
@@ -791,6 +1066,60 @@
    "summary": {
     "en": "Christopher Blanchard's analysis, a Congressional Research Service report, opens with its key points: Prime Minister Ali al-Zaydi, in office after the November 2025 election, has set deadlines for armed groups to disarm and has asserted federal control over border crossings and disputed energy sites; the US-led coalition ended its counter-ISIS mission in Iraq on 30 September 2026; and Iran-backed militia attacks and Baghdad-Kurdistan disputes remain unresolved.\n\nHe describes Zaydi as a Shia Arab businessman new to government whose coalition's durability will be tested, and traces how militia attacks and US counterstrikes during the US-Iran conflict pushed him to set a disarmament deadline, later extended to mid-2027. Iraqi forces then took a militia-held area, and Zaydi ordered federal control over Kurdish border crossings and oil sites, reopening the dispute over federal and Kurdish authority.\n\nOn US policy, Blanchard notes the administration's support for Zaydi, planned security cooperation, funding requests and defence-bill provisions that could condition aid on action against militias, and concludes that Congress is likely to focus on oversight of those conditions and of counterterrorism cooperation.",
     "ar": "يفتتح كريستوفر بلانشارد تحليله، وهو تقرير لدائرة أبحاث الكونغرس، بخلاصاته الأساسية: رئيس الوزراء علي الزيدي، الذي تولّى منصبه بعد انتخابات تشرين الثاني 2025، حدّد مهلاً لنزع سلاح الجماعات المسلحة وفرض السيطرة الاتحادية على المنافذ الحدودية ومواقع الطاقة المتنازع عليها؛ وأنهى التحالف بقيادة الولايات المتحدة مهمته لمكافحة داعش في العراق في 30 أيلول 2026؛ فيما تبقى هجمات الميليشيات المدعومة من إيران والخلافات بين بغداد وكردستان بلا حلّ.\n\nويصف الزيدي برجل أعمال عربي شيعي جديد على الحكم سيُختبر تماسك ائتلافه، ويتتبّع كيف دفعته هجمات الميليشيات والضربات الأميركية المضادة خلال النزاع الأميركي الإيراني إلى تحديد مهلة لنزع السلاح مُدّدت لاحقاً إلى منتصف 2027. ثم سيطرت القوات العراقية على منطقة كانت بيد ميليشيا، وأمر الزيدي بفرض السيطرة الاتحادية على المنافذ الحدودية الكردية ومواقع النفط، ما أعاد فتح الخلاف حول صلاحيات المركز والإقليم.\n\nوفي السياسة الأميركية، يشير بلانشارد إلى دعم الإدارة للزيدي، والتعاون الأمني المخطّط، وطلبات التمويل، وبنود في قانون الدفاع قد تربط المساعدات بالتحرّك ضد الميليشيات، ويخلص إلى أن الكونغرس سيركّز على الأرجح على مراقبة هذه الشروط والتعاون في مكافحة الإرهاب."
+   }
+  },
+  {
+   "id": "20261213-boaz-ganor-lior-lotan-re-examining-israel-security-concept",
+   "slug": "boaz-ganor-lior-lotan-re-examining-israel-security-concept",
+   "date": "2026-12-13",
+   "writer": "boaz-ganor-lior-lotan",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "Re-examining Israel's security concept",
+    "ar": "إعادة النظر في مفهوم الأمن الإسرائيلي"
+   },
+   "orig_title": "בחינה מחודשת של תפיסת הביטחון של ישראל",
+   "outlet": {
+    "en": "Ynet",
+    "ar": "واي نت"
+   },
+   "url": "https://www.ynet.co.il/news/article/hjg9b12g7g",
+   "quote": {
+    "text": "משימתו של ראש הממשלה איזנקוט שונה מזו שניצבה בפני הרמטכ\"ל איזנקוט",
+    "lang": "he"
+   },
+   "summary": {
+    "en": "Boaz Ganor and Lior Lotan note that Prime Minister Gadi Eisenkot has pledged to approve a national security strategy within five months, as the 2025 law he initiated requires, and argue that the real test is a strategy fitted to a fundamentally changed reality.\n\nDrawing on a staff project at Reichman University's Institute for Counter-Terrorism, they describe a paradox of 21st-century campaigns: military power at a historic peak, yet growing difficulty turning battlefield gains into lasting strategic results, as seen in Afghanistan, against ISIS, in Ukraine and in Israel's wars with Iran and Hamas. They attribute this to the technological revolution, the spread of irregular warfare and deepening asymmetry, in which a non-state enemy may count survival as victory.\n\nTheir conclusion is that Israel need not replace its classic pillars of deterrence, early warning, decision and defence, but must widen them: from military power to total national power, from bounded campaigns to a continuous contest, from military decision to strategic advantage, and from measuring an enemy's strength to understanding what drives it. They add five principles: security independence, strategic initiative, economic sustainability of security, technological leadership and national resilience. Eisenkot's task as prime minister, they write, differs from his task as chief of staff: translating military gains into a safer strategic reality.",
+    "ar": "يشير بوعز غانور وليئور لوتان إلى أنّ رئيس الحكومة غادي أيزنكوت تعهّد بإقرار استراتيجية للأمن القومي خلال خمسة أشهر، كما يقضي قانون 2025 الذي بادر إليه، ويريان أنّ الامتحان الحقيقي هو استراتيجية تلائم واقعاً تغيّر من أساسه.\n\nواستناداً إلى عمل أجراه معهد مكافحة الإرهاب في جامعة رايخمان، يصفان مفارقة حروب القرن الحادي والعشرين: قوة عسكرية في ذروة تاريخية، يقابلها عجز متزايد عن تحويل المكاسب الميدانية إلى نتائج استراتيجية دائمة، كما في أفغانستان والحرب على «داعش» وأوكرانيا وحروب إسرائيل مع إيران و«حماس». ويعزوان ذلك إلى الثورة التكنولوجية واتساع الحرب غير النظامية وتعمّق اللاتماثل، إذ قد يعدّ العدو غير الدولتي مجرد بقائه نصراً.\n\nوخلاصتهما أنّ إسرائيل لا تحتاج إلى استبدال ركائزها التقليدية، أي الردع والإنذار والحسم والدفاع، بل إلى توسيعها: من القوة العسكرية إلى القوة الوطنية الشاملة، ومن الحملات المحدودة إلى مواجهة مستمرة، ومن الحسم العسكري إلى التفوق الاستراتيجي، ومن قياس قوة العدو إلى فهم دوافعه. ويضيفان خمسة مبادئ: الاستقلال الأمني، والمبادرة الاستراتيجية، والاستدامة الاقتصادية للأمن، والريادة التكنولوجية، والمناعة الوطنية. ويكتبان أنّ مهمة أيزنكوت رئيساً للحكومة تختلف عن مهمته رئيساً للأركان: ترجمة المكاسب العسكرية إلى واقع استراتيجي أكثر أماناً."
+   }
+  },
+  {
+   "id": "20261213-avi-bareli-goal-not-only-ousting-netanyahu-weakening-likudniks",
+   "slug": "avi-bareli-goal-not-only-ousting-netanyahu-weakening-likudniks",
+   "date": "2026-12-13",
+   "writer": "avi-bareli",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "The goal is not only to oust Netanyahu, but to weaken the Likudniks",
+    "ar": "الهدف ليس إطاحة نتنياهو فحسب، بل إضعاف أنصار الليكود"
+   },
+   "orig_title": "המטרה אינה רק הדחת נתניהו - אלא החלשת הליכודניקים",
+   "outlet": {
+    "en": "Israel Hayom",
+    "ar": "يسرائيل هيوم"
+   },
+   "url": "https://www.israelhayom.co.il/opinions/article/22057970",
+   "quote": {
+    "text": "הממשלה תכרסם לאט, אך בהתמדה, במה שנתניהו הניח בתור מכשול להקמת מדינה פלסטינית - ביהודיותה של ישראל בגבולות הקו הירוק.",
+    "lang": "he"
+   },
+   "summary": {
+    "en": "Avi Bareli asks why Gadi Eisenkot and the business, military and civil-service elites around him preferred ousting Benjamin Netanyahu over other commitments, including not resting a government on those who reject the Jewish state. His answer: mainly to suppress the Likudniks.\n\nBareli dismisses the claim that Netanyahu is dangerous to Israel. In his view Netanyahu's widening of the war in Gaza, Lebanon and Iran proved more successful than the approach of Eisenkot and those like him, who wanted to contain and stop it, and complaints that the job was left unfinished confirm Netanyahu's course rather than theirs.\n\nThe deeper motive, he argues, is that Netanyahu leads the Likud electorate effectively, and his opponents see Likud as the obstacle to their hegemony and to partitioning the land. He traces this campaign to Netanyahu's 1996 victory and says that after 2015 the elites saw their old tools, judicial activism, bureaucratic control and restrictive coalitions, no longer sufficed, as Netanyahu pressed for recognition of Israel as a Jewish state and for applying Israeli law in the territories.\n\nEisenkot, Bareli writes, chose an alliance with Tibi and Abbas freely, since he could have formed a government with Likud. He expects the government to erode Israel's Jewish character and return to the Oslo framework.",
+    "ar": "يسأل آفي بارئيلي لماذا فضّل غادي أيزنكوت ونخب المال والعسكر والإدارة من حوله إطاحة بنيامين نتنياهو على التزامات أخرى، بينها عدم إسناد حكومة إلى رافضي الدولة اليهودية. وجوابه: لقمع أنصار الليكود أساساً.\n\nويرفض بارئيلي القول إنّ نتنياهو خطر على إسرائيل. ففي رأيه أثبت توسيع نتنياهو للحرب في غزة ولبنان وإيران أنه أنجح من نهج أيزنكوت وأمثاله الذين أرادوا احتواءها ووقفها، وشكواهم من عدم إتمام المهمة تؤكد صواب نهجه لا نهجهم.\n\nويرى أنّ الدافع الأعمق هو أنّ نتنياهو يقود جمهور الليكود بفاعلية، فيما يعدّ خصومه الليكود عقبة أمام هيمنتهم وأمام تقسيم البلاد. ويعيد هذه الحملة إلى فوز نتنياهو عام 1996، ويقول إنّ النخب أدركت بعد 2015 أنّ أدواتها القديمة، أي التقاضي الواسع وسيطرة البيروقراطية والائتلافات المقيِّدة، لم تعد كافية، فيما ضغط نتنياهو للاعتراف بيهودية إسرائيل ولتطبيق القانون الإسرائيلي في المناطق.\n\nويكتب أنّ أيزنكوت اختار التحالف مع الطيبي وعباس بإرادته، إذ كان قادراً على تشكيل حكومة مع الليكود، ويتوقع أن تقضم الحكومة الطابع اليهودي لإسرائيل وتعود إلى مسار أوسلو."
    }
   },
   {
@@ -932,6 +1261,32 @@
    "summary": {
     "en": "Daniel Shapiro argues that Israelis may be living through a democratic self-correction after voters replaced Benjamin Netanyahu, prime minister for sixteen of the previous eighteen years, with Gadi Eisenkot.\n\nHe charges that Netanyahu sought to weaken the judiciary while facing corruption charges, let extremists shape policing and settlement policy, waged the Gaza war with little regard for civilian suffering, and turned Israel into a partisan issue in American politics, contributing to a collapse in US public support. He contrasts this with Eisenkot, whom he describes as a values-driven career soldier who treats force as a tool and has included Arab parties in forming his government.\n\nShapiro lists the tests ahead: halting Jewish terrorism, working with the Palestinian Authority, restraining settlements, a Gaza plan, a security deal with Syria and caution on Iran. He doubts Eisenkot will resist US pressure for war and asks how far he will go toward Palestinian statehood, while seeing hints such as the rejection of annexation. He urges Americans to welcome the change and push for more, says Israel should keep access to US defence equipment, and concludes that the fragile coalition's success serves US interests.",
     "ar": "يرى دانيال شابيرو أن الإسرائيليين ربما يعيشون تصحيحاً ديمقراطياً ذاتياً بعدما استبدل الناخبون بنيامين نتنياهو، الذي تولّى رئاسة الحكومة ستة عشر عاماً من أصل ثمانية عشر، بغادي آيزنكوت.\n\nويأخذ على نتنياهو سعيه إلى إضعاف القضاء فيما كان يواجه تهماً بالفساد، وتركه المتطرفين يرسمون سياسة الشرطة والاستيطان، وخوضه حرب غزة بقليل من الاكتراث لمعاناة المدنيين، وتحويله إسرائيل إلى قضية حزبية في السياسة الأميركية، ما أسهم في انهيار التأييد الشعبي الأميركي. ويقابل ذلك بآيزنكوت، الذي يصفه بعسكري محترف تحكمه القيم ويعامل القوة كأداة، وقد أشرك أحزاباً عربية في تشكيل حكومته.\n\nويعدّد شابيرو الاختبارات المقبلة: وقف الإرهاب اليهودي، والعمل مع السلطة الفلسطينية، وكبح الاستيطان، وخطة لغزة، واتفاق أمني مع سوريا، والحذر حيال إيران. ويشكّك في قدرة آيزنكوت على مقاومة الضغط الأميركي نحو الحرب، ويتساءل إلى أي حدّ سيمضي نحو دولة فلسطينية، مع أنه يرى مؤشرات مثل رفض الضمّ. ويدعو الأميركيين إلى الترحيب بالتغيير والضغط لمزيد منه، ويقول إن على إسرائيل الاحتفاظ بحق شراء المعدات الدفاعية الأميركية، ويخلص إلى أن نجاح هذا الائتلاف الهش يخدم المصالح الأميركية."
+   }
+  },
+  {
+   "id": "20261212-brian-hudson-congress-can-say-no-just-ask-israel",
+   "slug": "brian-hudson-congress-can-say-no-just-ask-israel",
+   "date": "2026-12-12",
+   "writer": "brian-hudson",
+   "type": "opinion",
+   "theater": "usa",
+   "lang": "en",
+   "title": {
+    "en": "Congress can say no. Just ask Israel.",
+    "ar": "الكونغرس قادر على الرفض. اسألوا إسرائيل"
+   },
+   "outlet": {
+    "en": "International Policy Digest",
+    "ar": "إنترناشونال بوليسي دايجست"
+   },
+   "url": "https://intpolicydigest.org/congress-can-say-no-just-ask-israel/",
+   "quote": {
+    "text": "The one thing they have yet to do is close the checkbook.",
+    "lang": "en"
+   },
+   "summary": {
+    "en": "Brian Hudson argues that Congress has shown it can resist powerful lobbying, yet has been reluctant to stop paying for the US war with Iran.\n\nHis first example is the fiscal 2027 defense authorization bill, which authorizes $1.141 trillion but dropped a proposal to bring American and Israeli defense and intelligence agencies closer in artificial intelligence, quantum computing, cyberwarfare and autonomous weapons. He cites Joe Kent's warning that it would make Israel a near-insider in US defense systems and Josh Paul's view that its removal was a defeat for AIPAC, and argues that such integration could tie the United States to an ally's conflicts.\n\nOn Iran, he notes that Senators Kaine, Duckworth and Merkley sought to bar offensive operations, including a naval blockade, without congressional approval, and that Senator Barrasso blocked a vote, though negotiators required a cost report and an inquiry into a strike on a girls' school reported to have killed more than 150 people. He cites 23 American service members killed, more than 870 wounded and over $47 billion spent by mid-October, and argues that roughly $39 billion for replenishing munitions sustains a war Congress never explicitly authorized, while questioning the Pentagon's claim of limited impact on inflation. Congress, he concludes, counts casualties, tracks spending and investigates, but has not cut off the money.",
+    "ar": "يرى براين هدسون أنّ الكونغرس أثبت قدرته على مقاومة جماعات الضغط النافذة، لكنه يتردد في وقف تمويل الحرب الأميركية على إيران.\n\nومثاله الأول قانون تفويض الدفاع للسنة المالية 2027، الذي يجيز 1.141 تريليون دولار لكنه أسقط مقترحاً لتقريب الأجهزة الدفاعية والاستخبارية الأميركية والإسرائيلية في الذكاء الاصطناعي والحوسبة الكمية والحرب السيبرانية والأسلحة الذاتية التشغيل. ويستشهد بتحذير جو كينت من أنّ ذلك يجعل إسرائيل شبه شريك من الداخل في المنظومات الدفاعية الأميركية، وبقول جوش بول إنّ حذفه هزيمة لـ«أيباك»، ويرى أنّ مثل هذا الاندماج قد يربط الولايات المتحدة بحروب حليفها.\n\nوفي الملف الإيراني، يشير إلى أنّ الشيوخ كين ودكوورث وميركلي سعوا إلى منع العمليات الهجومية، ومنها الحصار البحري، من دون موافقة الكونغرس، وأنّ السيناتور باراسو عطّل التصويت، وإن فرض المفاوضون تقريراً عن الكلفة وتحقيقاً في ضربة على مدرسة للبنات قيل إنها قتلت أكثر من 150 شخصاً. ويذكر مقتل 23 عسكرياً أميركياً وإصابة أكثر من 870 وإنفاق ما يزيد على 47 مليار دولار حتى منتصف تشرين الأول، ويرى أنّ نحو 39 ملياراً لتعويض الذخائر تموّل حرباً لم يفوّضها الكونغرس صراحة، مشككاً في قول البنتاغون إنّ أثرها على التضخم محدود. ويخلص إلى أنّ الكونغرس يحصي الضحايا ويتابع الإنفاق ويحقق، لكنه لم يقطع المال."
    }
   },
   {
