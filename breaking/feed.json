@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:08:00Z",
+ "updated": "2026-12-14T12:08:08Z",
  "items": [
   {
    "id": "20261214-1057-salam-150-security-wounded",
@@ -11,6 +11,18 @@
    "source": {
     "name": "Waradana",
     "url": "https://waradana.com/article/279985-%D8%B3%D9%84%D8%A7%D9%85-%D9%8A%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A7%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B1%D8%A7%D9%8A%D8%A7-%D9%88%D9%8A%D8%AB%D9%85%D9%86-%D9%84%D9%84%D8%AC%D9%8A%D8%B4-%D8%B9%D8%AF%D9%85-%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D9%85-%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%AC%D9%8A%D9%86"
+   }
+  },
+  {
+   "id": "20261214-1027-bitar-summons-30-port-blast",
+   "time": "2026-12-14T10:27:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Judge Tarek Bitar summons 30 people over the 2020 Beirut port blast, including former Prime Minister Hassan Diab and ex-ministers, to appear by the end of this week, a judicial official tells AFP.",
+   "ar": "القاضي طارق البيطار يستدعي 30 شخصاً في قضية انفجار مرفأ بيروت عام 2020، بينهم رئيس الحكومة السابق حسان دياب ووزراء سابقون، للمثول قبل نهاية الأسبوع، وفق مصدر قضائي لوكالة فرانس برس.",
+   "source": {
+    "name": "AFP via Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast"
    }
   },
   {
@@ -62,6 +74,18 @@
    }
   },
   {
+   "id": "20261214-0836-iran-navy-three-more-tankers",
+   "time": "2026-12-14T08:36:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's navy says three more oil tankers hit mines and caught fire east of the Strait of Hormuz early Monday while sailing with radar off in a banned area; there is no independent confirmation.",
+   "ar": "البحرية الإيرانية تقول إن ثلاث ناقلات نفط إضافية اصطدمت بألغام واشتعلت فيها النيران شرق مضيق هرمز فجر الاثنين أثناء إبحارها بلا رادار في منطقة محظورة، من دون تأكيد مستقل.",
+   "source": {
+    "name": "IntelliNews",
+    "url": "https://www.yahoo.com/news/world/articles/iran-says-three-tankers-hit-083625783.html"
+   }
+  },
+  {
    "id": "20261214-0829-hodeidah-hospital-strike",
    "time": "2026-12-14T08:29:00Z",
    "theater": "saudi",
@@ -102,11 +126,11 @@
    "time": "2026-12-14T07:12:00Z",
    "theater": "lebanon",
    "status": "confirmed",
-   "en": "Several dozen Hezbollah supporters block an entrance to Lebanon's central bank in west Beirut with barricades and bins, widening nearly two weeks of protests; another rally is called for Tuesday outside the Justice Ministry.",
-   "ar": "عشرات من مناصري حزب الله يقطعون مدخلاً لمصرف لبنان في غرب بيروت بالعوائق وحاويات النفايات، موسّعين احتجاجات مستمرة منذ نحو أسبوعين، مع دعوة إلى تجمّع جديد الثلاثاء أمام وزارة العدل.",
+   "en": "Hezbollah supporters block the entrances to Lebanon's central bank in west Beirut, raise Hezbollah flags on a flagpole there and post a sign saying the bank is 'closed by order of the resistance'.",
+   "ar": "مناصرو حزب الله يقطعون مداخل مصرف لبنان في غرب بيروت، ويرفعون رايات الحزب على سارية هناك، ويعلّقون لافتة تقول إن المصرف «مقفل بأمر من المقاومة».",
    "source": {
-    "name": "Reuters via Cyprus Mail",
-    "url": "https://cyprus-mail.com/2026/12/14/1033030"
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/14/hezbollah-supporters-lay-siege-to-lebanons-central-bank-as-protests-expand/"
    }
   },
   {
@@ -1567,54 +1591,6 @@
    "source": {
     "name": "AP",
     "url": "https://abcnews.com/International/wireStory/zelenskyy-renews-invitation-trump-visit-ukraine-holiday-ceasefires-138867666"
-   }
-  },
-  {
-   "id": "20261211-1203-lecornu-survives-censure",
-   "time": "2026-12-11T12:03:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "French Prime Minister Sébastien Lecornu survives two no-confidence motions, drawing 125 and 172 votes against 288 needed, as the National Rally abstains, then forces through the social security budget's second part.",
-   "ar": "رئيس الوزراء الفرنسي سيباستيان لوكورنو ينجو من مذكرتَي حجب ثقة نالتا 125 و172 صوتاً من أصل 288 مطلوبة، بعد امتناع «التجمّع الوطني»، ثم يمرّر الشق الثاني من موازنة الضمان الاجتماعي من دون تصويت.",
-   "source": {
-    "name": "AP",
-    "url": "https://www.clickondetroit.com/news/world/2026/12/11/french-pm-lecornu-survives-no-confidence-votes-as-far-right-declines-to-topple-government/"
-   }
-  },
-  {
-   "id": "20261211-1155-israel-demolitions-south-lebanon",
-   "time": "2026-12-11T11:55:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "The Israeli army blows up buildings in Wadi Zibqine and Zawtar Sharqieh in south Lebanon and shells Khiam and Nabatieh-area villages on Friday, per L'Orient Today.",
-   "ar": "الجيش الإسرائيلي يفجّر مبانيَ في وادي زبقين وزوطر الشرقية جنوب لبنان ويقصف الخيام وبلدات في قضاء النبطية يوم الجمعة، بحسب «لوريان توداي».",
-   "source": {
-    "name": "L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1557433/israeli-army-demolishes-buildings-in-wadi-zibqine-and-zawtar-sharqieh.html"
-   }
-  },
-  {
-   "id": "20261211-1152-eu-3bn-ukraine-facility",
-   "time": "2026-12-11T11:52:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "The EU approves about €3 billion for Ukraine under the Ukraine Facility, tied to seven economic reforms, bringing total payouts under the programme above €43 billion.",
-   "ar": "الاتحاد الأوروبي يقرّ نحو 3 مليارات يورو لأوكرانيا ضمن «مرفق أوكرانيا» مقابل سبعة إصلاحات اقتصادية، ليتجاوز مجموع ما صُرف عبر البرنامج 43 مليار يورو.",
-   "source": {
-    "name": "European Council via Kyiv Independent",
-    "url": "https://kyivindependent.com/eu-greenlights-3-billion-euros-in-exchange-for-ukraine-passing-economic-reforms/"
-   }
-  },
-  {
-   "id": "20261211-1127-kherson-chp-out-winter",
-   "time": "2026-12-11T11:27:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Kherson's combined heat and power plant cannot operate this winter after Russian glide bombs hit it on 10 December, the regional governor says; Naftogaz says seven bombs struck.",
-   "ar": "محطة الكهرباء والتدفئة في خيرسون لن تعمل هذا الشتاء بعد إصابتها بقنابل روسية موجّهة في 10 كانون الأول، بحسب حاكم المنطقة، و«نافتوغاز» تقول إن سبع قنابل أصابتها.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russian-glide-bomb-strikes-leave-kherson-power-plant-out-of-service-at-least-until-end-of-winter/"
    }
   }
  ]
