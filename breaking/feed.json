@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:07:55Z",
+ "updated": "2026-12-14T06:07:39Z",
  "items": [
   {
    "id": "20261214-0342-irgc-kuwait-ali-al-salem",
@@ -62,6 +62,18 @@
    }
   },
   {
+   "id": "20261213-2355-xi-eu-leaders-trade",
+   "time": "2026-12-13T23:55:00Z",
+   "theater": "china",
+   "status": "confirmed",
+   "en": "Meeting EU leaders Costa and von der Leyen in Miami, Xi says the EU's trade diversification must not mean excluding China and calls the trade imbalance a development problem to settle through talks.",
+   "ar": "شي جين بينغ يقول خلال لقائه قادة الاتحاد الأوروبي كوستا وفون دير لاين في ميامي إن تنويع الاتحاد لتجارته يجب ألا يعني إقصاء الصين، ويصف الخلل التجاري بمشكلة نموّ تُحلّ بالحوار.",
+   "source": {
+    "name": "Reuters",
+    "url": "https://srnnews.com/chinas-xi-meets-eus-costa-and-von-der-leyen-in-miami/"
+   }
+  },
+  {
    "id": "20261213-2350-boj-tankan-27",
    "time": "2026-12-13T23:50:00Z",
    "theater": "markets",
@@ -102,11 +114,11 @@
    "time": "2026-12-13T21:13:00Z",
    "theater": "china",
    "status": "confirmed",
-   "en": "A magnitude-5.8 earthquake in Huining county, Gansu, kills at least 39 people and injures 88 in northwest China, state media say; 41 are believed trapped.",
-   "ar": "زلزال بقوة 5.8 درجات يضرب مقاطعة هوينينغ في غانسو شمال غرب الصين ويقتل 39 شخصاً على الأقل ويصيب 88، وفق الإعلام الرسمي، و41 يُعتقد أنهم عالقون.",
+   "en": "The death toll from the magnitude-5.8 earthquake in Gansu's Huining county rises to 61, with 121 injured, including 2 dead in neighbouring Ningxia, Xinhua says.",
+   "ar": "حصيلة ضحايا زلزال بقوة 5.8 درجات في مقاطعة هوينينغ في غانسو ترتفع إلى 61 قتيلاً و121 جريحاً، بينهم قتيلان في نينغشيا المجاورة، وفق وكالة «شينخوا».",
    "source": {
-    "name": "AP and Reuters via Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+    "name": "Xinhua",
+    "url": "https://english.news.cn/20261214/8be1e6440e044b22971716fb5a62030d/c.html"
    }
   },
   {
@@ -1567,42 +1579,6 @@
    "source": {
     "name": "Reuters via Business Recorder",
     "url": "https://brecorder.com/news/40453152/russia-hit-southern-bridge-in-ukraines-kyiv-russian-newswires-say"
-   }
-  },
-  {
-   "id": "20261211-0527-dnipro-drone-strike",
-   "time": "2026-12-11T05:27:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Russian drone strikes on Dnipro kill two people and injure four early Friday, setting a high-rise apartment block on fire, regional governor Oleksandr Hanzha says.",
-   "ar": "غارات بمسيّرات روسية على دنيبرو تقتل شخصين وتجرح أربعة فجر الجمعة وتُشعل حريقاً في مبنى سكني مرتفع، بحسب حاكم المنطقة أولكسندر هانزا.",
-   "source": {
-    "name": "Reuters via Yahoo News",
-    "url": "https://uk.news.yahoo.com/russian-drone-strikes-kill-two-052745138.html"
-   }
-  },
-  {
-   "id": "20261211-0525-us-ends-tps-lebanese",
-   "time": "2026-12-11T05:25:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "US Homeland Security Secretary Markwayne Mullin ends Temporary Protected Status for about 11,000 Lebanese nationals in the United States, effective in 60 days.",
-   "ar": "وزير الأمن الداخلي الأميركي ماركواين مولين يُنهي وضع الحماية المؤقتة لنحو 11 ألف لبناني في الولايات المتحدة، على أن يسري القرار بعد 60 يوماً.",
-   "source": {
-    "name": "AFP via L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1557385/us-ending-deportation-protections-for-lebanese-nationals.html"
-   }
-  },
-  {
-   "id": "20261211-0521-bucha-district-two-killed",
-   "time": "2026-12-11T05:21:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Two people are killed and six injured, including two young children, in an overnight Russian attack on the Kyiv region's Bucha district, Kyiv regional governor Tymur Tkachenko says.",
-   "ar": "مقتل شخصين وإصابة ستة بينهم طفلان صغيران في هجوم روسي ليلي على منطقة بوتشا في مقاطعة كييف، بحسب رئيس الإدارة العسكرية للمقاطعة تيمور تكاتشينكو.",
-   "source": {
-    "name": "Ukrinform",
-    "url": "https://www.ukrinform.net/rubric-ato/4194040-two-killed-in-russian-attack-on-kyiv-regions-bucha-district.html"
    }
   }
  ]
