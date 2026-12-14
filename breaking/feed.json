@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-14T14:07:17Z",
+ "updated": "2026-12-14T15:07:22Z",
  "items": [
+  {
+   "id": "20261214-1451-scotus-ten-commandments",
+   "time": "2026-12-14T14:51:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US Supreme Court declines to review a challenge to Texas's law requiring the Ten Commandments in public school classrooms, leaving an appeals court ruling that allows the displays in place.",
+   "ar": "المحكمة العليا الأميركية ترفض النظر في طعن بقانون ولاية تكساس الذي يفرض تعليق الوصايا العشر في صفوف المدارس الرسمية، فيبقى حكم محكمة الاستئناف الذي يجيز ذلك نافذاً.",
+   "source": {
+    "name": "CNN"
+   }
+  },
+  {
+   "id": "20261214-1354-netanyahu-inquiry-whitewash",
+   "time": "2026-12-14T13:54:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Opposition leader Benjamin Netanyahu calls the new state inquiry into 7 October a 'political whitewash commission' with predetermined conclusions, and claims, without evidence, that the government will censor social media.",
+   "ar": "زعيم المعارضة بنيامين نتنياهو يصف لجنة التحقيق الرسمية الجديدة في 7 تشرين الأول بأنها «لجنة تبييض سياسية» نتائجها محسومة سلفاً، ويزعم من دون دليل أن الحكومة ستفرض رقابة على وسائل التواصل.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-decries-state-commission-of-inquiry-as-political-whitewash-claims-government-will-censor-social-media"
+   }
+  },
+  {
+   "id": "20261214-1352-russia-truce-adds-dec-25",
+   "time": "2026-12-14T13:52:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "Russia's Defence Ministry adds a 24–26 December Christmas truce to the New Year and Orthodox Christmas ceasefires in Ukraine, halting all strikes, and warns of an 'appropriate response' to any Ukrainian violation.",
+   "ar": "وزارة الدفاع الروسية تضيف هدنة عيد الميلاد من 24 إلى 26 كانون الأول إلى هدنتَي رأس السنة والميلاد الأرثوذكسي في أوكرانيا، بوقف كل الضربات، وتتوعّد بـ«ردّ مناسب» على أي خرق أوكراني.",
+   "source": {
+    "name": "The Moscow Times",
+    "url": "https://www.themoscowtimes.com/2026/12/14/russia-expands-holiday-ceasefire-in-ukraine-to-cover-dec-25-christmas-a812521"
+   }
+  },
   {
    "id": "20261214-1343-costa-brava-landfill-blocked",
    "time": "2026-12-14T13:43:00Z",
@@ -35,6 +70,18 @@
    "source": {
     "name": "AFP via Naharnet",
     "url": "https://naharnet.com/stories/en/324412-hezbollah-threatens-to-escalate-protests-after-beirut-roads-blocked"
+   }
+  },
+  {
+   "id": "20261214-1222-eu-sanctions-kiriyenko",
+   "time": "2026-12-14T12:22:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "The EU sanctions Putin's deputy chief of staff Sergei Kiriyenko and seven other people, plus three entities including the outlet Readovka, over Russian hybrid operations.",
+   "ar": "الاتحاد الأوروبي يفرض عقوبات على نائب رئيس ديوان الكرملين سيرغي كيرينكو وسبعة أشخاص آخرين، وثلاث جهات بينها موقع «ريدوفكا»، بسبب العمليات الروسية الهجينة.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/eu-sanctions-putins-deputy-chief-of-staff-in-latest-russian-hybrid-operations-crackdown/"
    }
   },
   {
@@ -162,11 +209,11 @@
    "time": "2026-12-14T08:36:00Z",
    "theater": "iran",
    "status": "reported",
-   "en": "Iran's navy says three more oil tankers hit mines and caught fire east of the Strait of Hormuz early Monday while sailing with radar off in a banned area; there is no independent confirmation.",
-   "ar": "البحرية الإيرانية تقول إن ثلاث ناقلات نفط إضافية اصطدمت بألغام واشتعلت فيها النيران شرق مضيق هرمز فجر الاثنين أثناء إبحارها بلا رادار في منطقة محظورة، من دون تأكيد مستقل.",
+   "en": "Iran's navy says a fourth oil tanker hit a mine and caught fire east of the Strait of Hormuz on Monday, insisting the strait stays mined and closed despite CENTCOM; no independent confirmation.",
+   "ar": "البحرية الإيرانية تقول إن ناقلة نفط رابعة اصطدمت بلغم واشتعلت فيها النيران شرق مضيق هرمز الاثنين، وتؤكد أن المضيق لا يزال ملغّماً ومغلقاً خلافاً لما تقوله القيادة المركزية الأميركية، من دون تأكيد مستقل.",
    "source": {
-    "name": "IntelliNews",
-    "url": "https://www.yahoo.com/news/world/articles/iran-says-three-tankers-hit-083625783.html"
+    "name": "Iran International",
+    "url": "https://www.iranintl.com/en/202612148648"
    }
   },
   {
@@ -1543,42 +1590,6 @@
    "source": {
     "name": "Kan via Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/israel-said-gearing-up-for-eu-top-diplomat-to-visit-next-week/"
-   }
-  },
-  {
-   "id": "20261211-1505-iran-student-protests",
-   "time": "2026-12-11T15:05:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Students at Tehran universities protest the switch to online classes and utility cuts in dormitories during Iran's energy-saving shutdown, per rights group HRANA.",
-   "ar": "طلاب في جامعات طهران يحتجّون على التحوّل إلى التعليم عن بُعد وقطع الخدمات عن المساكن الجامعية خلال الإغلاق الإيراني لتوفير الطاقة، بحسب منظمة «هرانا» الحقوقية.",
-   "source": {
-    "name": "HRANA via Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/iran-students-protest-move-to-online-classes-as-universities-shut/"
-   }
-  },
-  {
-   "id": "20261211-1457-lapid-reinstates-vapni",
-   "time": "2026-12-11T14:57:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Foreign Minister Yair Lapid reinstates Zvi Vapni as ambassador to the Netherlands, after Netanyahu's government recalled him last month for criticising Ben Gvir and Smotrich.",
-   "ar": "وزير الخارجية يائير لابيد يعيد تسفي فابني سفيراً لدى هولندا، بعدما استدعته حكومة نتنياهو الشهر الماضي لانتقاده بن غفير وسموتريتش.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/lapid-reinstates-ambassador-to-the-netherlands-who-was-recalled-for-criticizing-ben-gvir-smotrich/"
-   }
-  },
-  {
-   "id": "20261211-1449-trump-netanyahu-it-was-time",
-   "time": "2026-12-11T14:49:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "Trump tells Axios that Netanyahu's replacement was overdue, saying 'It was time', and that Prime Minister Gadi Eisenkot will be 'much better with the outside world'.",
-   "ar": "ترامب يقول لموقع «أكسيوس» إن استبدال نتنياهو تأخّر، قائلاً «حان الوقت»، وإن رئيس الوزراء غادي آيزنكوت سيكون «أفضل بكثير مع العالم الخارجي».",
-   "source": {
-    "name": "Axios via Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/trump-after-netanyahus-defeat-it-was-time-dont-you-think-eisenkot-will-be-much-better-with-the-outside-world/"
    }
   }
  ]
