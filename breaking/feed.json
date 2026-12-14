@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-14T12:08:08Z",
+ "updated": "2026-12-14T13:08:46Z",
  "items": [
+  {
+   "id": "20261214-1213-eu-sanctions-irgc-cyber-unit",
+   "time": "2026-12-14T12:13:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "The EU imposes asset freezes and travel bans on the Revolutionary Guards' Shahid Kaveh cyber unit and three IRGC officers over October hacks that overheated fridges in hundreds of French supermarkets.",
+   "ar": "الاتحاد الأوروبي يفرض تجميد أصول وحظر سفر على وحدة «شهيد كاوه» السيبرانية في الحرس الثوري وثلاثة من ضباطه، بسبب اختراقات في تشرين الأول رفعت حرارة البرّادات في مئات المتاجر الفرنسية.",
+   "source": {
+    "name": "Reuters",
+    "url": "https://uk.news.yahoo.com/eu-adopts-sanctions-against-iran-113100268.html"
+   }
+  },
+  {
+   "id": "20261214-1138-salam-orders-reopen-roads",
+   "time": "2026-12-14T11:38:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Prime Minister Nawaf Salam orders the army and security agencies to reopen roads, especially to Beirut airport, prevent new blockades, protect public facilities and refer attackers to the judiciary.",
+   "ar": "رئيس الحكومة نواف سلام يطلب من الجيش والأجهزة الأمنية فتح الطرقات، لا سيما المؤدية إلى مطار بيروت، ومنع إقفالها مجدداً وحماية المرافق العامة وإحالة المعتدين إلى القضاء.",
+   "source": {
+    "name": "LBCI",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/972464/lebanons-pm-orders-security-forces-to-reopen-roads-prevent-further-blo/en"
+   }
+  },
   {
    "id": "20261214-1057-salam-150-security-wounded",
    "time": "2026-12-14T10:57:00Z",
@@ -35,6 +59,18 @@
    "source": {
     "name": "AP",
     "url": "https://apnews.com/article/israel-eisenkot-gaza-inquiry-netanyahu-hamas-679d844b65bd7cd4eee5a5364dcd658c"
+   }
+  },
+  {
+   "id": "20261214-0923-eisenkot-hamas-18-months",
+   "time": "2026-12-14T09:23:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Prime Minister Gadi Eisenkot tells his cabinet that Hamas will be 'either destroyed or disarmed' within a year and a half, repeating his campaign pledge.",
+   "ar": "رئيس الحكومة الإسرائيلية غادي آيزنكوت يقول لحكومته إن حماس «ستُدمَّر أو تُنزَع سلاحها» خلال سنة ونصف، مكرّراً وعده الانتخابي.",
+   "source": {
+    "name": "AFP via Free Malaysia Today",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/14/new-israeli-leader-renews-vow-to-destroy-hamas-despite-shift-in-tone"
    }
   },
   {
@@ -1507,90 +1543,6 @@
    "source": {
     "name": "Israeli Embassy in Washington via Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/leiter-informs-eisenkot-of-plan-to-resign-so-dc-envoy-post-can-be-filled-by-trusted-confidant/"
-   }
-  },
-  {
-   "id": "20261211-1255-houthis-jeddah-evacuation",
-   "time": "2026-12-11T12:55:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Houthi military spokesman Yahya Saree calls for the immediate evacuation of Jeddah port and of towers in Riyadh's King Abdullah Financial District, calling Jeddah port a legitimate target.",
-   "ar": "المتحدث العسكري باسم الحوثيين يحيى سريع يدعو إلى إخلاء ميناء جدة فوراً وأبراج مركز الملك عبدالله المالي في الرياض، معتبراً ميناء جدة هدفاً مشروعاً.",
-   "source": {
-    "name": "Reuters via 104.9 The Wolf",
-    "url": "https://www.1049thewolf.com/2026/12/11/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port/"
-   }
-  },
-  {
-   "id": "20261211-1254-japan-defence-663tn",
-   "time": "2026-12-11T12:54:00Z",
-   "theater": "world",
-   "status": "confirmed",
-   "en": "Japan sets a five-year defence budget of 66.3 trillion yen, about $410 billion, up 54% on the previous plan, as Prime Minister Sanae Takaichi faces US pressure to spend more.",
-   "ar": "اليابان تحدّد موازنة دفاعية لخمس سنوات بقيمة 66.3 تريليون ين، نحو 410 مليارات دولار، بزيادة 54% عن الخطة السابقة، فيما تواجه رئيسة الوزراء ساناي تاكايتشي ضغوطاً أميركية لزيادة الإنفاق.",
-   "source": {
-    "name": "Reuters",
-    "url": "https://uk.news.yahoo.com/japan-sets-410-billion-defence-125424632.html"
-   }
-  },
-  {
-   "id": "20261211-1251-lebanon-military-court-warrant",
-   "time": "2026-12-11T12:51:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "A Lebanese military judge issues the first arrest warrant against a Hezbollah protester accused of attacking security forces; about 25 protesters have been referred to the military court, per L'Orient Today.",
-   "ar": "قاضية التحقيق العسكري تصدر أول مذكرة توقيف بحق متظاهر من مناصري حزب الله متّهم بالاعتداء على القوى الأمنية، وإحالة نحو 25 متظاهراً إلى المحكمة العسكرية، بحسب «لوريان توداي».",
-   "source": {
-    "name": "L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1557443/first-arrest-warrant-issued-by-military-court-against-hezbollah-protester-as-arrests-mount.html"
-   }
-  },
-  {
-   "id": "20261211-1236-daamoush-protests-continue",
-   "time": "2026-12-11T12:36:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Hezbollah Executive Council chief Ali Daamoush says protests against the government will continue and the party is 'prepared for all eventualities', as supporters block roads in Haret Saida, Metn and Riyaq, per L'Orient Today.",
-   "ar": "رئيس المجلس التنفيذي في حزب الله علي دعموش يقول إن التحركات ضد الحكومة مستمرة وإن الحزب «جاهز لكل الاحتمالات»، فيما يقطع مناصروه طرقات في حارة صيدا والمتن ورياق، بحسب «لوريان توداي».",
-   "source": {
-    "name": "L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1557410/hezbollah-official-says-10-days-of-mobilization-are-only-a-preliminary-movement-live.html"
-   }
-  },
-  {
-   "id": "20261211-1235-liberman-missile-corps",
-   "time": "2026-12-11T12:35:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Defence Minister Avigdor Liberman pushes at a General Staff meeting for a new missile corps operating alongside the Air Force, per Times of Israel.",
-   "ar": "وزير الدفاع الإسرائيلي أفيغدور ليبرمان يدفع خلال اجتماع لهيئة الأركان نحو إنشاء سلاح صواريخ جديد يعمل إلى جانب سلاح الجو، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/liberman-pushing-to-establish-new-missile-corps-independent-of-air-force/"
-   }
-  },
-  {
-   "id": "20261211-1233-liberman-admin-detention-settlers",
-   "time": "2026-12-11T12:33:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Defence Minister Avigdor Liberman says he will restore administrative detention for Jewish extremists suspected of attacking Palestinians, reversing Israel Katz's halt two years ago, per Times of Israel.",
-   "ar": "وزير الدفاع الإسرائيلي أفيغدور ليبرمان يعلن إعادة العمل بالاعتقال الإداري للمتطرفين اليهود المشتبه بمهاجمة فلسطينيين، متراجعاً عن قرار يسرائيل كاتس وقفه قبل عامين، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/liberman-says-hes-bringing-back-administrative-detention-for-jews-as-means-to-tackle-settler-violence/"
-   }
-  },
-  {
-   "id": "20261211-1233-zaporizhzhia-bus-strike",
-   "time": "2026-12-11T12:33:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "The toll from Friday's Russian strikes on a city bus and a minibus in Zaporizhzhia rises to 27 dead, including a child, and 50 wounded, Ukrainian officials say.",
-   "ar": "حصيلة الضربات الروسية يوم الجمعة على حافلة نقل عام وحافلة صغيرة في زابوريجيا ترتفع إلى 27 قتيلاً بينهم طفل و50 جريحاً، بحسب مسؤولين أوكرانيين.",
-   "source": {
-    "name": "AP",
-    "url": "https://abcnews.com/International/wireStory/zelenskyy-renews-invitation-trump-visit-ukraine-holiday-ceasefires-138867666"
    }
   }
  ]
