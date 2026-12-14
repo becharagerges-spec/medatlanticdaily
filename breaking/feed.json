@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-13T22:08:06Z",
+ "updated": "2026-12-14T00:07:34Z",
  "items": [
+  {
+   "id": "20261213-2349-trump-miami-lavrov-meetings",
+   "time": "2026-12-13T23:49:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump, landing in Miami for the G20, says he will meet Russian Foreign Minister Sergei Lavrov at once, then the leaders of France and Italy and Saudi Defence Minister Prince Khalid bin Salman.",
+   "ar": "ترامب، لدى وصوله إلى ميامي لقمة العشرين، يقول إنه سيلتقي وزير الخارجية الروسي سيرغي لافروف فوراً، ثم زعيمَي فرنسا وإيطاليا ووزير الدفاع السعودي الأمير خالد بن سلمان.",
+   "source": {
+    "name": "Reuters",
+    "url": "https://www.yahoo.com/news/politics/articles/g20-gathering-trump-says-meet-235412014.html"
+   }
+  },
   {
    "id": "20261213-2040-tel-aviv-16-arrested",
    "time": "2026-12-13T20:40:00Z",
@@ -11,6 +23,18 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/16-arrested-as-right-wing-protesters-again-try-to-block-central-tel-aviv-highway"
+   }
+  },
+  {
+   "id": "20261213-1940-centcom-denies-hormuz-mines",
+   "time": "2026-12-13T19:40:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "US Central Command calls false the Revolutionary Guards' claim that five tankers hit mines in Hormuz, saying no ship has struck a mine in the recognised lanes, which remain clear.",
+   "ar": "القيادة المركزية الأميركية تصف بالكاذب زعم الحرس الثوري أن خمس ناقلات اصطدمت بألغام في هرمز، وتقول إن أي سفينة لم تصطدم بلغم في الممرات المعتمدة التي لا تزال آمنة.",
+   "source": {
+    "name": "US Central Command",
+    "url": "https://x.com/CENTCOM/status/2132199086862524743"
    }
   },
   {
@@ -1567,102 +1591,6 @@
    "source": {
     "name": "Anadolu Agency",
     "url": "https://aa.com.tr/en/middle-east/iran-says-oil-tanker-caught-fire-after-hitting-mine-east-of-strait-of-hormuz/4155231"
-   }
-  },
-  {
-   "id": "20261211-0004-zaporizhzhia-power-loss",
-   "time": "2026-12-11T00:04:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "The IAEA says the Zaporizhzhia nuclear plant lost external power for about two hours, the 29th time since Russia's invasion, four days after repairs; Grossi calls supply extremely vulnerable.",
-   "ar": "الوكالة الدولية للطاقة الذرية تعلن أن محطة زابوريجيا النووية فقدت التغذية الكهربائية الخارجية نحو ساعتين، للمرة الـ29 منذ الغزو الروسي، بعد أربعة أيام من إصلاحها، وغروسي يصف إمداداتها بالهشّة جداً.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/zaporizhzhia-nuclear-power-plant-loses-external-power-again-four-days-after-repairs-completed/"
-   }
-  },
-  {
-   "id": "20261210-2346-house-iran-war-powers",
-   "time": "2026-12-10T23:46:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US House passes 213-208 a fourth war powers resolution directing Trump to withdraw US forces from unauthorised hostilities against Iran; four Republicans vote in favour.",
-   "ar": "مجلس النواب الأميركي يقرّ بأغلبية 213 مقابل 208 قراراً رابعاً لصلاحيات الحرب يُلزم ترامب بسحب القوات الأميركية من الأعمال العدائية غير المُجازة ضد إيران، بتأييد أربعة جمهوريين.",
-   "source": {
-    "name": "Stars and Stripes",
-    "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
-   }
-  },
-  {
-   "id": "20261210-2340-eisenkot-security-cabinet",
-   "time": "2026-12-10T23:40:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "In its first decision, Eisenkot's government approves an 8-member security cabinet including Defence Minister Avigdor Liberman, Foreign Minister Yair Lapid and National Security Minister Yair Golan, per The Times of Israel.",
-   "ar": "حكومة آيزنكوت تقرّ في أول قراراتها مجلساً وزارياً أمنياً من 8 أعضاء، بينهم وزير الدفاع أفيغدور ليبرمان والخارجية يائير لابيد والأمن القومي يائير غولان، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/in-first-decision-eisenkot-government-approves-8-member-national-security-cabinet/"
-   }
-  },
-  {
-   "id": "20261210-2319-trump-invites-eisenkot",
-   "time": "2026-12-10T23:19:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Trump says he invited Prime Minister Gadi Eisenkot to the White House after the two spoke and pledged to strengthen bilateral ties, per The Times of Israel.",
-   "ar": "ترامب يقول إنه دعا رئيس الوزراء غادي آيزنكوت إلى البيت الأبيض بعد اتصال تعهّدا فيه تعزيز العلاقات الثنائية، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog-december-10-2026/"
-   }
-  },
-  {
-   "id": "20261210-2307-mbs-skips-g20",
-   "time": "2026-12-10T23:07:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "A senior Saudi official says Crown Prince Mohammed bin Salman will skip the G20 summit in Florida to oversee defence against Houthi attacks; Foreign Minister Faisal bin Farhan will lead.",
-   "ar": "مسؤول سعودي رفيع يقول إن ولي العهد الأمير محمد بن سلمان لن يحضر قمة مجموعة العشرين في فلوريدا للإشراف على التصدي لهجمات الحوثيين، ويرأس وزير الخارجية فيصل بن فرحان الوفد.",
-   "source": {
-    "name": "AP via KIRO 7",
-    "url": "https://www.kiro7.com/news/world/saudi-crown-prince/NDYSG5AS3Q6Z3O4MN47J242JQM/"
-   }
-  },
-  {
-   "id": "20261210-2304-beirut-clashes-115-hurt",
-   "time": "2026-12-10T23:04:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Protesters burn tyres and throw fireworks at the army and riot police in Beirut after Salam's speech; security forces fire tear gas, and 115 security personnel have been injured in the clashes, per Naharnet.",
-   "ar": "محتجون يحرقون الإطارات ويرمون المفرقعات على الجيش ومكافحة الشغب في بيروت بعد كلمة سلام، والقوى الأمنية تطلق الغاز المسيل للدموع؛ وإصابة 115 عنصراً أمنياً في المواجهات، بحسب «نهارنت».",
-   "source": {
-    "name": "Naharnet",
-    "url": "https://naharnet.com/stories/en/324360-salam-says-no-backing-down-in-standoff-with-hezbollah-aoun-lauds-him"
-   }
-  },
-  {
-   "id": "20261210-2246-coalition-denies-sanaa-university",
-   "time": "2026-12-10T22:46:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi-led coalition spokesman Turki al-Maliki denies striking Sanaa University after Houthi claims of three airstrikes, warning the Houthis will bear the consequences of any attack on Saudi civilian sites.",
-   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي ينفي استهداف جامعة صنعاء بعد ادعاءات الحوثيين بثلاث غارات، ويحذّر من أن الحوثيين سيتحمّلون تبعات أي هجوم على منشآت مدنية في المملكة.",
-   "source": {
-    "name": "Arab News",
-    "url": "https://www.arabnews.com/saudi-arabia/coalition-rejects-houthi-allegations-over-sanaa-university-warns-of-consequences-3016049"
-   }
-  },
-  {
-   "id": "20261210-2220-aoun-backs-salam",
-   "time": "2026-12-10T22:20:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "President Joseph Aoun backs Salam's address, saying its principles are the principles of governance and calling for solidarity among state institutions to protect civil peace.",
-   "ar": "الرئيس جوزاف عون يؤيد كلمة سلام، معتبراً أن الثوابت التي أكدها هي ثوابت الحكم، ويدعو إلى تضامن مؤسسات الدولة لحماية السلم الأهلي.",
-   "source": {
-    "name": "Saida Online",
-    "url": "https://www.saidaonline.com/322703"
    }
   }
  ]
