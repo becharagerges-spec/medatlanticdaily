@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-14T09:08:18Z",
+ "updated": "2026-12-14T10:07:14Z",
  "items": [
+  {
+   "id": "20261214-0942-oct7-state-inquiry-approved",
+   "time": "2026-12-14T09:42:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Prime Minister Gadi Eisenkot's cabinet unanimously approves a state commission of inquiry into the 7 October 2023 attack, a probe Netanyahu resisted for three years.",
+   "ar": "حكومة رئيس الوزراء الإسرائيلي غادي آيزنكوت تقرّ بالإجماع تشكيل لجنة تحقيق رسمية في هجوم 7 تشرين الأول 2023، وهو تحقيق رفضه نتنياهو طوال ثلاث سنوات.",
+   "source": {
+    "name": "AP",
+    "url": "https://apnews.com/article/israel-eisenkot-gaza-inquiry-netanyahu-hamas-679d844b65bd7cd4eee5a5364dcd658c"
+   }
+  },
   {
    "id": "20261214-0850-eu-22nd-sanctions-package",
    "time": "2026-12-14T08:50:00Z",
@@ -258,11 +270,11 @@
    "time": "2026-12-13T17:01:00Z",
    "theater": "israel",
    "status": "reported",
-   "en": "Israeli fire kills six Palestinians in Gaza since Sunday morning, including four in drone strikes south of Deir al-Balah and a young girl, per Wafa and local hospital sources.",
-   "ar": "نيران إسرائيلية تقتل ستة فلسطينيين في غزة منذ صباح الأحد، بينهم أربعة بغارات مسيّرات جنوب دير البلح وطفلة، وفق «وفا» ومصادر مستشفى محلي.",
+   "en": "Israeli strikes killed seven Palestinians in Gaza on Sunday, including a seven-year-old girl east of Deir al-Balah, Gaza's civil defence says; Israel's army says it targeted a militant.",
+   "ar": "غارات إسرائيلية قتلت سبعة فلسطينيين في غزة يوم الأحد، بينهم طفلة في السابعة شرق دير البلح، بحسب الدفاع المدني في غزة؛ والجيش الإسرائيلي يقول إنه استهدف مسلحاً.",
    "source": {
-    "name": "Wafa via Middle East Eye",
-    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/six-palestinians-killed-gaza-sunday-morning-including-young-girl"
+    "name": "AFP via Free Malaysia Today",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/14/gaza-civil-defence-says-israeli-strikes-kill-7-including-young-girl"
    }
   },
   {
@@ -1555,42 +1567,6 @@
    "source": {
     "name": "Reuters via Arab News",
     "url": "https://arabnews.com/middle-east/iran-says-two-oil-tankers-hit-naval-mines-in-strait-of-hormuz-3016101"
-   }
-  },
-  {
-   "id": "20261211-1003-iran-saturday-holiday-energy",
-   "time": "2026-12-11T10:03:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iran declares Saturday, the first day of its working week, a public holiday to curb fuel use and slow a flu outbreak, government spokeswoman Fatemeh Mohajerani says, per IRNA.",
-   "ar": "إيران تعلن يوم السبت، أول أيام أسبوع العمل، عطلة رسمية لخفض استهلاك الوقود والحدّ من تفشّي الإنفلونزا، بحسب المتحدثة باسم الحكومة فاطمة مهاجراني نقلاً عن «إرنا».",
-   "source": {
-    "name": "AFP via Arab News",
-    "url": "https://www.arabnews.pk/middle-east/iran-declares-public-holiday-on-saturday-to-save-energy-3009686"
-   }
-  },
-  {
-   "id": "20261211-1003-houthis-fuel-stations-casualties",
-   "time": "2026-12-11T10:03:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "The Houthi-run health ministry says airstrikes it blames on Saudi Arabia hit an oil company and fuel stations in western Sanaa, killing 8 people and wounding 21; AP could not verify.",
-   "ar": "وزارة الصحة التابعة للحوثيين تقول إن غارات تنسبها إلى السعودية استهدفت شركة نفط ومحطات وقود غرب صنعاء، ما أدّى إلى مقتل 8 أشخاص وإصابة 21؛ ولم تتمكّن «أسوشيتد برس» من التحقق.",
-   "source": {
-    "name": "AP via Naharnet",
-    "url": "https://mobile.naharnet.com/stories/en/324377-houthis-say-airstrikes-on-sanaa-kill-8-wound-21"
-   }
-  },
-  {
-   "id": "20261211-0923-kyiv-car-explosion",
-   "time": "2026-12-11T09:23:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelensky says the suspected organiser of the Kyiv car bombing that killed Brigadier General Serhii Sirchenko and three others is identified, a military pensioner with numerous links to Russia.",
-   "ar": "زيلينسكي يعلن تحديد هوية المشتبه بتنظيم تفجير السيارة في كييف الذي قتل العميد سيرهي سيرتشينكو وثلاثة آخرين، وهو عسكري متقاعد له «صلات عديدة بروسيا».",
-   "source": {
-    "name": "Ukrinform",
-    "url": "https://www.ukrinform.net/rubric-society/4194453-kyiv-terrorist-attack-president-briefed-on-preliminary-investigation-findings-and-suspects-identity.html"
    }
   }
  ]
