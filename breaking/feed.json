@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-14T06:07:39Z",
+ "updated": "2026-12-14T07:07:21Z",
  "items": [
+  {
+   "id": "20261214-0636-meta-apps-outage",
+   "time": "2026-12-14T06:36:00Z",
+   "theater": "world",
+   "status": "confirmed",
+   "en": "Meta's Instagram, Facebook and WhatsApp are hit by a widespread disruption, with user error reports seen around the world.",
+   "ar": "اضطراب واسع يضرب «إنستغرام» و«فيسبوك» و«واتساب» التابعة لشركة «ميتا»، مع بلاغات أعطال من مستخدمين حول العالم.",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/instagram-facebook-whatsapp-user-reports-signal-broad-outage"
+   }
+  },
   {
    "id": "20261214-0342-irgc-kuwait-ali-al-salem",
    "time": "2026-12-14T03:42:00Z",
@@ -1567,18 +1579,6 @@
    "source": {
     "name": "AFP via L'Orient Today",
     "url": "https://today.lorientlejour.com/article/1557398/us-congratulates-israeli-pm-eisenkot-seeks-progress-on-gaza-plan.html"
-   }
-  },
-  {
-   "id": "20261211-0640-russia-claims-southern-bridge",
-   "time": "2026-12-11T06:40:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Russia's defence ministry says its forces hit Kyiv's Southern Bridge, power substations in the Kyiv and Volyn regions and a cargo vessel in the Black Sea northeast of Odesa, per Reuters.",
-   "ar": "وزارة الدفاع الروسية تقول إن قواتها أصابت جسر الجنوب في كييف ومحطات كهرباء فرعية في منطقتَي كييف وفولين وسفينة شحن في البحر الأسود شمال شرق أوديسا، بحسب «رويترز».",
-   "source": {
-    "name": "Reuters via Business Recorder",
-    "url": "https://brecorder.com/news/40453152/russia-hit-southern-bridge-in-ukraines-kyiv-russian-newswires-say"
    }
   }
  ]
