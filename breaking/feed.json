@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-14T17:07:31Z",
+ "updated": "2026-12-14T18:07:41Z",
  "items": [
+  {
+   "id": "20261214-1740-putin-g20-not-invasion",
+   "time": "2026-12-14T17:40:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "In a video address to the G20 in Miami, Putin says the war in Ukraine is 'not an invasion', demands Kyiv's leadership 'confirm its legitimacy' and blames sanctions for Europe's deindustrialisation.",
+   "ar": "بوتين، في كلمة عبر الفيديو أمام قمة العشرين في ميامي، يقول إن الحرب في أوكرانيا «ليست غزواً»، ويطالب قيادة كييف بـ«تأكيد شرعيتها»، ويحمّل العقوبات مسؤولية تراجع الصناعة في أوروبا.",
+   "source": {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely"
+   }
+  },
+  {
+   "id": "20261214-1722-idf-sinwar-bodyguard-killed",
+   "time": "2026-12-14T17:22:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Israel's army says it killed a former bodyguard of slain Hamas leader Yahya Sinwar in an airstrike in Khan Younis, among three Hamas operatives it says violated the Gaza ceasefire.",
+   "ar": "الجيش الإسرائيلي يقول إنه قتل حارساً شخصياً سابقاً لقائد حماس الراحل يحيى السنوار بغارة في خان يونس، ضمن ثلاثة عناصر من حماس يتّهمهم بخرق وقف النار في غزة.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/bodyguard-to-hamas-chief-sinwar-killed-in-israeli-airstrike-in-gaza-says-idf/"
+   }
+  },
+  {
+   "id": "20261214-1647-mbs-g20-hormuz",
+   "time": "2026-12-14T16:47:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi Crown Prince Mohammed bin Salman, addressing the G20 by video, calls for restoring normal shipping through the Strait of Hormuz and says protecting energy corridors is essential to global stability.",
+   "ar": "وليّ العهد السعودي الأمير محمد بن سلمان، في كلمة عبر الفيديو أمام قمة العشرين، يدعو إلى إعادة الملاحة الطبيعية في مضيق هرمز ويؤكد أن حماية ممرات الطاقة أساسية لاستقرار الاقتصاد العالمي.",
+   "source": {
+    "name": "Arab News",
+    "url": "https://www.arabnews.com/saudi-arabia/saudi-crown-prince-calls-for-normal-shipping-in-hormuz-during-g20-video-address-3016460"
+   }
+  },
+  {
+   "id": "20261214-1600-ecb-backs-de-cos",
+   "time": "2026-12-14T16:00:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "The ECB Governing Council backs Pablo Hernández de Cos to succeed Christine Lagarde as president on 8 February 2027, with Laurence Boone and Markus Brunnermeier joining the Executive Board.",
+   "ar": "مجلس محافظي البنك المركزي الأوروبي يؤيّد تعيين بابلو هيرنانديث دي كوس خلفاً لكريستين لاغارد في الرئاسة في 8 شباط 2027، مع انضمام لورانس بون وماركوس برونرماير إلى المجلس التنفيذي.",
+   "source": {
+    "name": "Eunews",
+    "url": "https://www.eunews.it/en/2026/12/14/ecb-governing-council-raises-no-objections-regarding-the-post-lagarde-era/"
+   }
+  },
   {
    "id": "20261214-1558-riyadh-faisaliah-drone",
    "time": "2026-12-14T15:58:00Z",
@@ -35,6 +83,18 @@
    "source": {
     "name": "Censor.net",
     "url": "https://censor.net/en/news/4038656/g20-summit-has-begun-in-us-world-leaders-have-gathered-but-ukraine-is-absent"
+   }
+  },
+  {
+   "id": "20261214-1454-lebanon-army-53-arrests",
+   "time": "2026-12-14T14:54:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Lebanon's army says it arrested 53 people, including 9 in Beirut's southern suburbs for throwing fireworks at troops and security forces during the protests, seizing two military pistols.",
+   "ar": "الجيش اللبناني يعلن توقيف 53 شخصاً، بينهم 9 في الضاحية الجنوبية لبيروت لرميهم مفرقعات على العسكريين والقوى الأمنية خلال الاحتجاجات، وضبط مسدّسين حربيين.",
+   "source": {
+    "name": "Lebanon Debate",
+    "url": "https://www.lebanondebate.com/article/911934-53-%D9%85%D9%88%D9%82%D9%88%D9%81%D8%A7-%D9%81%D9%8A-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%B9%D8%AF%D8%A9-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%8A%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84"
    }
   },
   {
@@ -1579,41 +1639,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-leave-handover-with-netanyahu-unconvinced-that-attack-on-iran-needed-imminently/"
-   }
-  },
-  {
-   "id": "20261211-1801-turk-lebanon-deescalation",
-   "time": "2026-12-11T18:01:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "UN human rights chief Volker Türk calls for de-escalation in Lebanon and prompt, impartial investigations into the violence during the protests against the government.",
-   "ar": "مفوّض الأمم المتحدة لحقوق الإنسان فولكر تورك يدعو إلى التهدئة في لبنان وإلى تحقيقات سريعة ونزيهة في أعمال العنف خلال الاحتجاجات ضد الحكومة.",
-   "source": {
-    "name": "L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1557410/hezbollah-official-says-10-days-of-mobilization-are-only-a-preliminary-movement-live.html"
-   }
-  },
-  {
-   "id": "20261211-1801-senate-advances-stopgap",
-   "time": "2026-12-11T18:01:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US Senate passes, 82-14, the stopgap funding most of the government through 19 March and sends it to Trump, who has indicated he will sign it before the midnight deadline.",
-   "ar": "مجلس الشيوخ الأميركي يقرّ بأغلبية 82 مقابل 14 مشروع التمويل المؤقت لمعظم الوكالات الحكومية حتى 19 آذار ويحيله إلى ترامب، الذي ألمح إلى أنه سيوقّعه قبل مهلة منتصف الليل.",
-   "source": {
-    "name": "AP"
-   }
-  },
-  {
-   "id": "20261211-1723-trump-putin-holiday-truces",
-   "time": "2026-12-11T17:23:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Trump says Putin agreed to Ukraine ceasefires from 31 December to 2 January and 6 to 8 January, and that a 3,404-prisoner exchange, 1,702 per side, is finalised.",
-   "ar": "ترامب يقول إن بوتين وافق على وقفين لإطلاق النار في أوكرانيا من 31 كانون الأول إلى 2 كانون الثاني ومن 6 إلى 8 كانون الثاني، وإن صفقة تبادل 3,404 أسرى، 1,702 من كل جانب، أُنجزت.",
-   "source": {
-    "name": "AP via ABC News",
-    "url": "https://abcnews.com/US/wireStory/trump-putin-agreed-2-holiday-ceasefires-ukraine-finalized-138851513"
    }
   }
  ]
