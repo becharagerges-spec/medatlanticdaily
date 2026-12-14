@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-14T00:07:34Z",
+ "updated": "2026-12-14T03:08:32Z",
  "items": [
+  {
+   "id": "20261214-0102-trump-khalid-abraham-houthis",
+   "time": "2026-12-14T01:02:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Meeting Saudi Defence Minister Prince Khalid bin Salman in Miami, Trump says he hopes Saudi Arabia joins the Abraham Accords 'pretty soon' and is 'not happy' about Houthi strikes on the kingdom.",
+   "ar": "ترامب، خلال لقائه وزير الدفاع السعودي الأمير خالد بن سلمان في ميامي، يأمل انضمام السعودية إلى اتفاقات أبراهام «قريباً جداً» ويقول إنه «غير راضٍ» عن ضربات الحوثيين على المملكة.",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/trump-i-believe-saudi-arabia-will-join-abraham-accords-hopefully-soon/"
+   }
+  },
+  {
+   "id": "20261213-2350-boj-tankan-27",
+   "time": "2026-12-13T23:50:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "The Bank of Japan's December Tankan survey shows large manufacturers' sentiment rising to +27 from +24 in September, ahead of the central bank's policy meeting.",
+   "ar": "مسح «تانكان» لبنك اليابان لشهر كانون الأول يُظهر ارتفاع مؤشر ثقة كبار المصنّعين إلى +27 من +24 في أيلول، قبيل اجتماع البنك المركزي للسياسة النقدية.",
+   "source": {
+    "name": "Bank of Japan",
+    "url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf#page=1"
+   }
+  },
   {
    "id": "20261213-2349-trump-miami-lavrov-meetings",
    "time": "2026-12-13T23:49:00Z",
@@ -11,6 +35,30 @@
    "source": {
     "name": "Reuters",
     "url": "https://www.yahoo.com/news/politics/articles/g20-gathering-trump-says-meet-235412014.html"
+   }
+  },
+  {
+   "id": "20261213-2327-mediazona-russian-dead",
+   "time": "2026-12-13T23:27:00Z",
+   "theater": "russia",
+   "status": "reported",
+   "en": "Mediazona and BBC Russian say they have confirmed by name 291,929 Russian military deaths in Ukraine up to 7 December, adding that the real toll is likely much higher.",
+   "ar": "«ميديازونا» و«بي بي سي» الروسية تقولان إنهما وثّقتا بالأسماء مقتل 291,929 عسكرياً روسياً في أوكرانيا حتى 7 كانون الأول، مرجّحتين أن تكون الحصيلة الفعلية أعلى بكثير.",
+   "source": {
+    "name": "Mediazona and BBC Russian via Kyiv Independent",
+    "url": "https://kyivindependent.com/media-investigation-identifies-nearly-292-000-russian-soldiers-killed-in-ukraine/"
+   }
+  },
+  {
+   "id": "20261213-2048-voronezh-chemical-plant-fire",
+   "time": "2026-12-13T20:48:00Z",
+   "theater": "russia",
+   "status": "reported",
+   "en": "Voronezh's governor reports a fire at an industrial plant after a drone attack; Russian outlet Astra says Ukrainian drones hit Sibur's Voronezhsintezkauchuk synthetic rubber plant, with no casualties reported.",
+   "ar": "حاكم فورونيج يعلن اندلاع حريق في منشأة صناعية إثر هجوم بمسيّرات، وموقع «أسترا» الروسي يقول إن مسيّرات أوكرانية أصابت مصنع «فورونيج سينتيزكاوتشوك» للمطاط الصناعي التابع لـ«سيبور»، من دون إصابات.",
+   "source": {
+    "name": "Astra via Kyiv Independent",
+    "url": "https://kyivindependent.com/fire-erupts-at-russian-chemical-plant-in-voronezh-oblast-after-drone-strike-media-reports/"
    }
   },
   {
@@ -1555,42 +1603,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-tells-supporters-to-attend-protest-saturday-night-to-save-our-country/"
-   }
-  },
-  {
-   "id": "20261211-0213-asian-stocks-tumble-ai",
-   "time": "2026-12-11T02:13:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Asian stocks slump: South Korea's Kospi falls more than 4%, triggering a halt on program selling, Japan's Nikkei over 3% and Taiwan sharply, on AI and Fed fears.",
-   "ar": "الأسهم الآسيوية تهوي: مؤشر كوسبي الكوري الجنوبي يتراجع أكثر من 4% ما يفعّل وقف أوامر البيع المبرمجة، ونيكاي الياباني أكثر من 3% وتايوان بحدّة، وسط مخاوف الذكاء الاصطناعي والفدرالي.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates"
-   }
-  },
-  {
-   "id": "20261211-0135-iran-rezaei-netanyahu-defeat",
-   "time": "2026-12-11T01:35:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iranian security chief Mohsen Rezaei hails Netanyahu's 'defeat at the hands of Iran', calling him the 'butcher of Gaza', in a statement quoted by state media.",
-   "ar": "المسؤول الأمني الإيراني محسن رضائي يرحّب بـ«هزيمة» نتنياهو «على يد إيران» ويصفه بـ«جزّار غزة»، في بيان نقلته وسائل الإعلام الرسمية.",
-   "source": {
-    "name": "AFP via The Daily Star",
-    "url": "https://www.thedailystar.net/news/world/news/iran-hails-defeat-netanyahu-butcher-gaza-state-media-4358241"
-   }
-  },
-  {
-   "id": "20261211-0010-iran-tanker-mine-hormuz",
-   "time": "2026-12-11T00:10:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's navy says an oil tanker that switched off its tracking systems hit a mine east of the Strait of Hormuz and caught fire, and two other tankers turned back.",
-   "ar": "البحرية الإيرانية تقول إن ناقلة نفط أطفأت أنظمة تتبّعها اصطدمت بلغم شرق مضيق هرمز واشتعلت فيها النيران، وإن ناقلتين أخريين عادتا أدراجهما.",
-   "source": {
-    "name": "Anadolu Agency",
-    "url": "https://aa.com.tr/en/middle-east/iran-says-oil-tanker-caught-fire-after-hitting-mine-east-of-strait-of-hormuz/4155231"
    }
   }
  ]
