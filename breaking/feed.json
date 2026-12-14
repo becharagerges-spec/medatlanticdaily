@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-14T08:07:31Z",
+ "updated": "2026-12-14T09:08:18Z",
  "items": [
+  {
+   "id": "20261214-0850-eu-22nd-sanctions-package",
+   "time": "2026-12-14T08:50:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "EU countries reach political agreement on a 22nd sanctions package against Russia, including a visa ban on current and former Russian combatants and curbs on Russian athletes, EU diplomats tell Reuters.",
+   "ar": "دول الاتحاد الأوروبي تتوصّل إلى اتفاق سياسي على الحزمة الثانية والعشرين من العقوبات على روسيا، تشمل حظر تأشيرات على المقاتلين الروس الحاليين والسابقين وقيوداً على الرياضيين الروس، بحسب دبلوماسيين أوروبيين لـ«رويترز».",
+   "source": {
+    "name": "Reuters via Global Banking & Finance Review",
+    "url": "https://globalbankingandfinance.com/eu-countries-politically-agree-22nd-package-russia-sanctions"
+   }
+  },
   {
    "id": "20261214-0735-russia-123-drones-ukraine",
    "time": "2026-12-14T07:35:00Z",
@@ -26,6 +38,18 @@
    }
   },
   {
+   "id": "20261214-0709-taganrog-drone-fires",
+   "time": "2026-12-14T07:09:00Z",
+   "theater": "russia",
+   "status": "reported",
+   "en": "Rostov governor Yuri Slyusar says falling drone debris set fire to a grain hangar, warehouses and a plant in Taganrog, with no injuries; Russia's defence ministry claims 248 Ukrainian drones downed overnight.",
+   "ar": "حاكم روستوف يوري سليوسار يقول إن حطام مسيّرات أشعل حرائق في مستودع حبوب ومخازن ومصنع في تاغانروغ من دون إصابات، ووزارة الدفاع الروسية تعلن إسقاط 248 مسيّرة أوكرانية ليلاً.",
+   "source": {
+    "name": "Meduza",
+    "url": "https://meduza.io/en/news/2026/12/14/ukrainian-drones-strike-russia-s-taganrog-again-sparking-warehouse-and-factory-fires-industrial-plant-catches-fire-in-voronezh"
+   }
+  },
+  {
    "id": "20261214-0636-meta-apps-outage",
    "time": "2026-12-14T06:36:00Z",
    "theater": "world",
@@ -42,8 +66,8 @@
    "time": "2026-12-14T03:42:00Z",
    "theater": "iran",
    "status": "reported",
-   "en": "Iran's Revolutionary Guards say they struck a US drone-guidance communications centre at Kuwait's Ali Al Salem air base; Kuwait's army says its air defences responded to hostile drones.",
-   "ar": "الحرس الثوري الإيراني يعلن استهداف مركز اتصالات لتوجيه المسيّرات الأميركية في قاعدة علي السالم الجوية في الكويت، والجيش الكويتي يقول إن دفاعاته الجوية تصدّت لمسيّرات معادية.",
+   "en": "Iran's Revolutionary Guards say they struck a US drone-guidance centre at Kuwait's Ali Al Salem air base; Kuwait condemns a 'dangerous escalation' and reserves its right to self-defence.",
+   "ar": "الحرس الثوري الإيراني يعلن استهداف مركز لتوجيه المسيّرات الأميركية في قاعدة علي السالم الجوية في الكويت، والكويت تدين «تصعيداً خطيراً» وتحتفظ بحقها في الدفاع عن النفس.",
    "source": {
     "name": "Reuters",
     "url": "https://www.yahoo.com/news/articles/irans-irgc-says-targeted-us-034207046.html"
@@ -1567,30 +1591,6 @@
    "source": {
     "name": "Ukrinform",
     "url": "https://www.ukrinform.net/rubric-society/4194453-kyiv-terrorist-attack-president-briefed-on-preliminary-investigation-findings-and-suspects-identity.html"
-   }
-  },
-  {
-   "id": "20261211-0843-europe-stocks-dax-falls",
-   "time": "2026-12-11T08:43:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "European shares slide to two-week lows as the AI-led tech rout spreads: the STOXX 600 falls about 2%, France's CAC 40 2% and the FTSE 100 1.8%; energy stocks drop 4.6%.",
-   "ar": "الأسهم الأوروبية تتراجع إلى أدنى مستوى في أسبوعين مع امتداد موجة بيع أسهم التكنولوجيا: «ستوكس 600» يهبط نحو 2% و«كاك 40» الفرنسي 2% و«فوتسي 100» 1.8%، وأسهم الطاقة 4.6%.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears"
-   }
-  },
-  {
-   "id": "20261211-0820-israel-mod-director-resigns",
-   "time": "2026-12-11T08:20:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Israeli Defence Ministry director general Amir Baram tells new Defence Minister Avigdor Liberman he will resign once a successor is named in the coming weeks, per Times of Israel.",
-   "ar": "المدير العام لوزارة الدفاع الإسرائيلية أمير برعام يبلغ وزير الدفاع الجديد أفيغدور ليبرمان أنه سيستقيل فور تعيين خلف له خلال الأسابيع المقبلة، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog-december-11-2026/"
    }
   }
  ]
