@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-15T11:07:30Z",
+ "updated": "2026-12-15T16:08:40Z",
  "items": [
+  {
+   "id": "20261215-1516-trump-route-declaration",
+   "time": "2026-12-15T15:16:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump, Aliyev, Pashinyan, Erdogan, Tokayev and Mirziyoyev sign the Declaration on Trump Route Accords in Miami, adding Turkey, Kazakhstan and Uzbekistan to the corridor through southern Armenia.",
+   "ar": "ترامب وعلييف وباشينيان وأردوغان وتوكاييف وميرزيوييف يوقّعون في ميامي «إعلان اتفاقات طريق ترامب»، فتنضمّ تركيا وكازاخستان وأوزبكستان إلى الممرّ العابر لجنوب أرمينيا.",
+   "source": {
+    "name": "APA",
+    "url": "https://en.apa.az/official-news/declaration-on-trump-route-agreements-signed-in-miami-live-updated-542435"
+   }
+  },
+  {
+   "id": "20261215-1438-hezbollah-bekaa-statement",
+   "time": "2026-12-15T14:38:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Hezbollah says the overnight Israeli strikes on the Bekaa show Israel's 'aggression' continues, and accuses Lebanese authorities of failing to condemn them and of 'criminalizing the resistance'.",
+   "ar": "حزب الله يقول إن الغارات الإسرائيلية الليلية على البقاع تُظهر استمرار «العدوان»، ويتّهم السلطات اللبنانية بعدم إدانتها و«تجريم المقاومة».",
+   "source": {
+    "name": "Naharnet",
+    "url": "https://naharnet.com/stories/en/324456-hezbollah-cites-israeli-strike-on-bekaa-to-fiercely-attack-lebanese-authorities"
+   }
+  },
+  {
+   "id": "20261215-1406-sherrod-brown-senate",
+   "time": "2026-12-15T14:06:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Ohio Democrat Sherrod Brown is sworn into the US Senate early, cutting the Republican majority to 52-48; Democrats take a 56-44 majority on 3 January.",
+   "ar": "الديمقراطي عن أوهايو شيرود براون يؤدّي اليمين في مجلس الشيوخ الأميركي مبكراً، فتتقلّص الأغلبية الجمهورية إلى 52 مقابل 48؛ ويتسلّم الديمقراطيون أغلبية 56 مقابل 44 في 3 كانون الثاني.",
+   "source": {
+    "name": "AP via Click2Houston",
+    "url": "https://www.click2houston.com/news/politics/2026/12/15/ohio-democrat-sherrod-brown-sworn-into-office-cutting-the-gops-senate-majority-in-final-days/"
+   }
+  },
+  {
+   "id": "20261215-1405-aoun-burning-beirut",
+   "time": "2026-12-15T14:05:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "President Joseph Aoun, without naming Hezbollah, asks whether foreign negotiating positions can be strengthened 'by burning Beirut', and tells the army and security agencies to do their job.",
+   "ar": "الرئيس جوزاف عون يسأل، من دون تسمية حزب الله، إن كان يمكن تقوية مواقف تفاوضية خارجية «بإحراق بيروت»، ويطلب من الجيش والأجهزة الأمنية القيام بعملها.",
+   "source": {
+    "name": "Naharnet",
+    "url": "https://naharnet.com/stories/en/324451-aoun-accuses-hezbollah-of-burning-beirut-to-strengthen-iran-s-position-in-negotiations"
+   }
+  },
+  {
+   "id": "20261215-1330-us-ppi-november",
+   "time": "2026-12-15T13:30:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "US producer prices fall 0.1% in November, and annual PPI inflation eases to 5.7% from 6.3% in October as energy prices drop.",
+   "ar": "أسعار المنتجين في الولايات المتحدة تتراجع 0.1% في تشرين الثاني، ويتباطأ التضخم السنوي لأسعار المنتجين إلى 5.7% من 6.3% في تشرين الأول مع انخفاض أسعار الطاقة.",
+   "source": {
+    "name": "Reuters via WHBL",
+    "url": "https://whbl.com/2026/12/15/us-producer-prices-ease-in-november-amid-lower-energy-prices/"
+   }
+  },
+  {
+   "id": "20261215-1152-berri-parliament-division",
+   "time": "2026-12-15T11:52:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Speaker Nabih Berri calls a reported move by opposition MPs to back Hezbollah's disarmament 'an attempt to divide Parliament' and says Amal's cabinet boycott is open-ended, per Naharnet.",
+   "ar": "رئيس مجلس النواب نبيه بري يصف تحرّكاً منسوباً لنواب معارضين لدعم نزع سلاح حزب الله بأنه «محاولة لتقسيم المجلس»، ويترك مقاطعة «أمل» لجلسات الحكومة مفتوحة، بحسب «نهارنت».",
+   "source": {
+    "name": "Naharnet",
+    "url": "https://naharnet.com/stories/en/324441-berri-warns-against-division-in-parliament-as-report-cites-anti-hezbollah-meeting"
+   }
+  },
   {
    "id": "20261215-1044-coalition-six-houthi-drones",
    "time": "2026-12-15T10:44:00Z",
@@ -1530,54 +1602,6 @@
    "source": {
     "name": "This is Beirut",
     "url": "https://thisisbeirut.com.lb/news/politics/tib-receives-draft-document-of-us-led-lebanon-sovereignty-initiative"
-   }
-  },
-  {
-   "id": "20261212-1433-belgium-de-wever-resigns",
-   "time": "2026-12-12T14:33:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "Belgian Prime Minister Bart De Wever resigns after failing to break a year-long budget deadlock over €10 billion in deficit cuts; King Philippe accepts and asks the government to stay as caretaker.",
-   "ar": "رئيس الوزراء البلجيكي بارت دي ويفر يستقيل بعد فشله في كسر جمود الموازنة المستمر منذ عام حول خفض العجز بـ10 مليارات يورو، والملك فيليب يقبل الاستقالة ويكلّف الحكومة تصريف الأعمال.",
-   "source": {
-    "name": "AP",
-    "url": "https://www.cp24.com/news/world/2026/12/12/belgiums-prime-minister-resigns-after-failing-to-break-budget-deadlock/"
-   }
-  },
-  {
-   "id": "20261212-1231-zelensky-costa-truce",
-   "time": "2026-12-12T12:31:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelensky says after talks with EU Council President António Costa that a holiday truce could become permanent and unconditional, and expects no delay in opening Ukraine's final two EU accession chapters.",
-   "ar": "زيلينسكي يقول بعد محادثات مع رئيس المجلس الأوروبي أنطونيو كوستا إن هدنة الأعياد قد تصبح دائمة وغير مشروطة، ويتوقع عدم تأخير فتح آخر فصلين من مفاوضات انضمام أوكرانيا إلى الاتحاد الأوروبي.",
-   "source": {
-    "name": "LaPresse",
-    "url": "https://uk.lapresse.it/world-en/2026/12/12/ukraine-zelensky-to-costa-we-are-ready-for-a-christmas-truce-moscow-can-make-it-permanent/"
-   }
-  },
-  {
-   "id": "20261212-1159-beirut-christmas-village-vandalised",
-   "time": "2026-12-12T11:59:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Unidentified people smash the arches of Beirut Municipality's Christmas village in Martyrs' Square; the municipality asks security forces to protect the site and vows to complete it, per MTV.",
-   "ar": "مجهولون يحطّمون أقواس القرية الميلادية التي تقيمها بلدية بيروت في ساحة الشهداء، والبلدية تطلب من القوى الأمنية حماية الموقع وتؤكد استكمالها، بحسب «إم تي في».",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/en/news/1767670"
-   }
-  },
-  {
-   "id": "20261212-1120-sisi-eisenkot-peace-treaty",
-   "time": "2026-12-12T11:20:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "Egyptian President Abdel Fattah al-Sisi congratulates Prime Minister Gadi Eisenkot and reaffirms Egypt's commitment to the 1979 peace treaty with Israel, urging implementation of Trump's Gaza plan.",
-   "ar": "الرئيس المصري عبد الفتاح السيسي يهنّئ رئيس الوزراء الإسرائيلي غادي آيزنكوت ويؤكد التزام مصر بمعاهدة السلام مع إسرائيل لعام 1979، داعياً إلى تنفيذ خطة ترامب لغزة.",
-   "source": {
-    "name": "Egyptian Presidency",
-    "url": "https://x.com/AlsisiOfficial/status/2131695374448431161"
    }
   }
  ]
