@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-15T03:08:08Z",
+ "updated": "2026-12-15T04:08:37Z",
  "items": [
+  {
+   "id": "20261215-0326-knesset-repeals-ag-law",
+   "time": "2026-12-15T03:26:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israel's Knesset gives final approval, 59 to 40, to repealing the previous government's law that curbed the attorney general's powers.",
+   "ar": "الكنيست الإسرائيلي يقرّ نهائياً، بأغلبية 59 صوتاً مقابل 40، إلغاء قانون الحكومة السابقة الذي قلّص صلاحيات المستشارة القضائية للحكومة.",
+   "source": {
+    "name": "Arutz Sheva",
+    "url": "https://www.israelnationalnews.com/news/438672"
+   }
+  },
   {
    "id": "20261215-0102-houthi-missile-riyadh",
    "time": "2026-12-15T01:02:00Z",
@@ -38,6 +50,18 @@
    }
   },
   {
+   "id": "20261214-2126-trump-erdogan-f35",
+   "time": "2026-12-14T21:26:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "After meeting Erdogan at the G20 in Miami, Trump says the United States and Turkey have reached an agreement on Turkey's F-35 purchase and that Ankara has given up its S-400s.",
+   "ar": "بعد لقائه أردوغان على هامش قمة العشرين في ميامي، ترامب يقول إن الولايات المتحدة وتركيا توصّلتا إلى اتفاق على شراء تركيا مقاتلات إف-35، وإن أنقرة تخلّت عن منظومات إس-400.",
+   "source": {
+    "name": "Türkiye Today",
+    "url": "https://www.turkiyetoday.com/world/trump-says-turkiye-and-us-struck-f-35-deal-in-talks-with-erdogan-at-g20-3234541"
+   }
+  },
+  {
    "id": "20261214-2043-judge-tosses-comey-charges",
    "time": "2026-12-14T20:43:00Z",
    "theater": "usa",
@@ -46,6 +70,18 @@
    "ar": "القاضي الفدرالي الأميركي تريفور ماكفادن يُسقط تهم التسريب التي وجّهتها وزارة العدل إلى المدير السابق لمكتب التحقيقات الفدرالي جيمس كومي، معتبراً أن مهلة التقادم البالغة خمس سنوات انقضت دون قرار اتهام من هيئة محلفين.",
    "source": {
     "name": "Politico"
+   }
+  },
+  {
+   "id": "20261214-2016-rezaei-break-blockade-orders",
+   "time": "2026-12-14T20:16:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iran's security chief Mohsen Rezaei says the armed forces have issued 'the first order to break the blockade', telling them to strike US ships that come within a set distance.",
+   "ar": "أمين المجلس الأعلى للأمن القومي الإيراني محسن رضائي يقول إن القوات المسلحة أصدرت «الأمر الأول لكسر الحصار»، ويقضي بضرب السفن الأميركية التي تقترب ضمن مسافة محددة.",
+   "source": {
+    "name": "Reuters via KELO",
+    "url": "https://kelo.com/2026/12/14/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/"
    }
   },
   {
@@ -603,11 +639,11 @@
    "time": "2026-12-14T03:42:00Z",
    "theater": "iran",
    "status": "reported",
-   "en": "Iran's Revolutionary Guards say they struck a US drone-guidance centre at Kuwait's Ali Al Salem air base; Kuwait condemns a 'dangerous escalation' and reserves its right to self-defence.",
-   "ar": "الحرس الثوري الإيراني يعلن استهداف مركز لتوجيه المسيّرات الأميركية في قاعدة علي السالم الجوية في الكويت، والكويت تدين «تصعيداً خطيراً» وتحتفظ بحقها في الدفاع عن النفس.",
+   "en": "Iran's Revolutionary Guards say they struck a US drone-guidance centre at Kuwait's Ali Al Salem air base; a US official tells Fox News all the drones were intercepted and calls the claims false.",
+   "ar": "الحرس الثوري الإيراني يعلن استهداف مركز لتوجيه المسيّرات الأميركية في قاعدة علي السالم الجوية في الكويت، ومسؤول أميركي يقول لـ«فوكس نيوز» إن جميع المسيّرات اعتُرضت وإن هذه المزاعم كاذبة.",
    "source": {
-    "name": "Reuters",
-    "url": "https://www.yahoo.com/news/articles/irans-irgc-says-targeted-us-034207046.html"
+    "name": "Fox News via Iran International",
+    "url": "https://www.iranintl.com/en/202612152409"
    }
   },
   {
@@ -1530,18 +1566,6 @@
    "source": {
     "name": "Gulf News",
     "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835"
-   }
-  },
-  {
-   "id": "20261212-0323-coalition-two-drones-riyadh-west",
-   "time": "2026-12-12T03:23:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The Saudi-led coalition says its air defences intercepted and destroyed two Houthi drones launched toward the Riyadh region and western Saudi Arabia early Saturday, hours after downing two ballistic missiles.",
-   "ar": "التحالف بقيادة السعودية يعلن أن دفاعاته الجوية اعترضت ودمّرت مسيّرتين حوثيتين أُطلقتا نحو منطقة الرياض وغرب المملكة فجر السبت، بعد ساعات من إسقاط صاروخين باليستيين.",
-   "source": {
-    "name": "Saudi Press Agency via Arab News",
-    "url": "https://www.arabnews.com/saudi-arabia/coalition-intercepts-houthi-drones-missiles-fired-toward-riyadh-and-western-saudi-arabia-3016175"
    }
   }
  ]
