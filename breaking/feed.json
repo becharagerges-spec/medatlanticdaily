@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-15T16:08:40Z",
+ "updated": "2026-12-15T17:08:01Z",
  "items": [
+  {
+   "id": "20261215-1623-hezbollah-justice-palace",
+   "time": "2026-12-15T16:23:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Hezbollah supporters surround Beirut's Palace of Justice, then gather outside the Grand Serail, demanding release of 13 members charged in the Dahr al-Baidar explosives case referred to the Judicial Council.",
+   "ar": "مناصرو حزب الله يطوّقون قصر العدل في بيروت ثم يتجمّعون أمام السراي الحكومي، مطالبين بالإفراج عن 13 عنصراً متّهمين في قضية متفجّرات ضهر البيدر المحالة إلى المجلس العدلي.",
+   "source": {
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/15/hezbollah-targets-lebanon-justice-ministry-in-expanded-protest-campaign/"
+   }
+  },
+  {
+   "id": "20261215-1615-trump-eisenkot-warrior",
+   "time": "2026-12-15T16:15:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump says he will likely meet Israeli Prime Minister Gadi Eisenkot next week, calls him 'a great warrior' and says he 'will not allow Iran to have a nuclear weapon'.",
+   "ar": "ترامب يقول إنه سيلتقي على الأرجح رئيس الوزراء الإسرائيلي غادي آيزنكوت الأسبوع المقبل، ويصفه بـ«المحارب العظيم» ويؤكد أنه «لن يسمح لإيران بامتلاك سلاح نووي».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/trump-ill-likely-meet-great-warrior-eisenkot-next-week-he-will-not-allow-iran-to-have-a-nuclear-weapon"
+   }
+  },
   {
    "id": "20261215-1516-trump-route-declaration",
    "time": "2026-12-15T15:16:00Z",
@@ -155,6 +179,18 @@
    "source": {
     "name": "Muslim Network TV",
     "url": "https://www.muslimnetwork.tv/iran-says-2-more-oil-tankers-struck-mines-east-of-hormuz/"
+   }
+  },
+  {
+   "id": "20261215-0509-nvidia-china-chips-halt",
+   "time": "2026-12-15T05:09:00Z",
+   "theater": "china",
+   "status": "confirmed",
+   "en": "Nvidia has halted China shipments of four AI chips that comply with US export rules, including the L20 and RTX Pro 6000D, two sources tell Reuters; Nvidia has not commented.",
+   "ar": "إنفيديا توقف شحن أربع رقائق ذكاء اصطناعي متوافقة مع قواعد التصدير الأميركية إلى الصين، بينها L20 وRTX Pro 6000D، وفق مصدرين لرويترز؛ ولم تعلّق الشركة.",
+   "source": {
+    "name": "Reuters via Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
    }
   },
   {
@@ -1578,30 +1614,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-taps-veteran-diplomat-ron-prosor-as-next-ambassador-to-us/"
-   }
-  },
-  {
-   "id": "20261212-1659-irgc-claims-mq9-bushehr",
-   "time": "2026-12-12T16:59:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards say they shot down a US MQ-9 drone in Iranian airspace south of Bushehr, their 59th, and warn of a decisive response to further violations; no US comment yet.",
-   "ar": "الحرس الثوري الإيراني يقول إنه أسقط مسيّرة أميركية من طراز MQ-9 في الأجواء الإيرانية جنوب بوشهر، هي التاسعة والخمسون، ويحذّر من ردّ حاسم على أي خرق جديد؛ ولا تعليق أميركياً بعد.",
-   "source": {
-    "name": "Anadolu via A News",
-    "url": "https://www.anews.com.tr/middle-east/2026/12/12/irans-revolutionary-guards-claim-downing-of-us-military-drone-south-of-bushehr"
-   }
-  },
-  {
-   "id": "20261212-1623-us-lebanon-sovereignty-draft",
-   "time": "2026-12-12T16:23:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "A US draft for a 'Lebanon Sovereignty Initiative' asks the 15 invited states to recognise at least Hezbollah's military wing as a terrorist organisation, per This is Beirut.",
-   "ar": "مسودة أميركية لـ«مبادرة سيادة لبنان» تطلب من الدول الـ15 المدعوّة الاعتراف بالجناح العسكري لحزب الله على الأقل منظمةً إرهابية، بحسب موقع «This is Beirut».",
-   "source": {
-    "name": "This is Beirut",
-    "url": "https://thisisbeirut.com.lb/news/politics/tib-receives-draft-document-of-us-led-lebanon-sovereignty-initiative"
    }
   }
  ]
