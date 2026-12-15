@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-15T05:07:33Z",
+ "updated": "2026-12-15T06:08:18Z",
  "items": [
+  {
+   "id": "20261215-0455-bitcoin-below-45000",
+   "time": "2026-12-15T04:55:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Bitcoin falls below $45,000 to about $44,860, down 5.1% in 24 hours and nearly 31% over 30 days, per CoinMarketCap data.",
+   "ar": "البيتكوين يهبط دون 45 ألف دولار إلى نحو 44,860 دولاراً، متراجعاً 5.1% خلال 24 ساعة ونحو 31% خلال 30 يوماً، وفق بيانات CoinMarketCap.",
+   "source": {
+    "name": "APA",
+    "url": "https://en.apa.az/cryptocurrency/bitcoin-price-falls-below-45000-as-monthly-decline-exceeds-30-542256"
+   }
+  },
   {
    "id": "20261215-0326-knesset-repeals-ag-law",
    "time": "2026-12-15T03:26:00Z",
@@ -35,6 +47,18 @@
    "source": {
     "name": "Reuters via Yahoo News",
     "url": "https://www.yahoo.com/news/world/articles/boom-heard-riyadh-saudi-coalition-010258377.html"
+   }
+  },
+  {
+   "id": "20261215-0000-kospi-below-5000",
+   "time": "2026-12-15T00:00:00Z",
+   "theater": "markets",
+   "status": "reported",
+   "en": "South Korea's Kospi falls 3.1% at the open to 4,971, back below 5,000, and Taiwan's index sheds about 2% after a Wall Street drop over AI financing worries, per IndiaIPO.",
+   "ar": "مؤشر كوسبي الكوري الجنوبي يتراجع 3.1% عند الافتتاح إلى 4,971 نقطة، عائداً دون 5,000، ومؤشر تايوان يخسر نحو 2% بعد هبوط وول ستريت بفعل مخاوف تمويل الذكاء الاصطناعي، بحسب IndiaIPO.",
+   "source": {
+    "name": "IndiaIPO",
+    "url": "https://www.indiaipo.in/news/detail/live-gift-nifty-signals-positive-opening-as-india-us-sign-interim-deal-kospi-falls-3"
    }
   },
   {
@@ -1542,42 +1566,6 @@
    "source": {
     "name": "National News Agency via Middle East Monitor",
     "url": "https://www.middleeastmonitor.com/20261212-israeli-army-launches-renewed-strikes-demolition-operations-in-southern-lebanon"
-   }
-  },
-  {
-   "id": "20261212-0545-russia-151-drones-ukraine",
-   "time": "2026-12-12T05:45:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukraine's Air Force says Russia launched 151 attack drones overnight, 86 of them jet-powered Shaheds; 134 were downed or jammed, with hits at nine locations.",
-   "ar": "سلاح الجو الأوكراني يقول إن روسيا أطلقت 151 مسيّرة هجومية ليلاً، بينها 86 «شاهد» نفّاثة؛ أُسقطت أو شُوّشت 134 منها، وسُجّلت إصابات في تسعة مواقع.",
-   "source": {
-    "name": "Ukrainska Pravda",
-    "url": "https://www.yahoo.com/news/world/articles/ukrainian-air-defence-downs-134-054500949.html"
-   }
-  },
-  {
-   "id": "20261212-0535-zelensky-invites-trump",
-   "time": "2026-12-12T05:35:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelensky says he again invited Trump to visit Ukraine after a phone call, confirms support for the holiday ceasefires, and says Russia fired 28 ballistic and over 30 cruise missiles in a day.",
-   "ar": "زيلينسكي يقول إنه جدّد دعوة ترامب لزيارة أوكرانيا بعد اتصال هاتفي، ويؤكد دعم هدنتي الأعياد، مشيراً إلى أن روسيا أطلقت 28 صاروخاً بالستياً وأكثر من 30 صاروخ كروز في يوم واحد.",
-   "source": {
-    "name": "Ukrinform",
-    "url": "https://www.ukrinform.net/rubric-polytics/4194452-zelensky-invites-trump-to-ukraine.html"
-   }
-  },
-  {
-   "id": "20261212-0523-aden-coastguard-blasts",
-   "time": "2026-12-12T05:23:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Aden local authorities say a Houthi drone attack on the coastguard headquarters in Tawahi killed 4 people, wounded 3 and left 2 missing; the Houthis call it retaliation.",
-   "ar": "السلطات المحلية في عدن تقول إن هجوماً حوثياً بالمسيّرات على مقرّ خفر السواحل في التواهي قتل 4 أشخاص وجرح 3 وخلّف مفقودَين اثنين، والحوثيون يصفونه بالردّ.",
-   "source": {
-    "name": "Gulf News",
-    "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835"
    }
   }
  ]
