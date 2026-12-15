@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-14T05:22:10Z",
+ "updated": "2026-12-15T05:21:24Z",
  "writers": [
+  {
+   "slug": "aaron-t-walter",
+   "name": {
+    "en": "Aaron T. Walter",
+    "ar": "آرون ت. والتر"
+   },
+   "role": {
+    "en": "Teaches international relations",
+    "ar": "يدرّس العلاقات الدولية"
+   }
+  },
   {
    "slug": "abdel-aziz-aluwaisheg",
    "name": {
@@ -117,6 +128,14 @@
    "name": {
     "en": "Amichai Attali",
     "ar": "عميحاي عطالي"
+   },
+   "role": {}
+  },
+  {
+   "slug": "amir-abu-tabikh",
+   "name": {
+    "en": "Amir Abu Tabikh",
+    "ar": "أمير أبو طبيخ"
    },
    "role": {}
   },
@@ -348,6 +367,28 @@
    "role": {}
   },
   {
+   "slug": "eldad-shavit",
+   "name": {
+    "en": "Eldad Shavit",
+    "ar": "إلداد شافيط"
+   },
+   "role": {
+    "en": "Senior researcher, INSS United States programme",
+    "ar": "باحث أول في برنامج الولايات المتحدة بمعهد دراسات الأمن القومي"
+   }
+  },
+  {
+   "slug": "elie-podeh",
+   "name": {
+    "en": "Elie Podeh",
+    "ar": "إيلي فوديه"
+   },
+   "role": {
+    "en": "Professor of Islamic and Middle Eastern Studies; board member, Mitvim",
+    "ar": "أستاذ في قسم الدراسات الإسلامية والشرق أوسطية وعضو مجلس إدارة معهد «ميتفيم»"
+   }
+  },
+  {
    "slug": "elizabeth-tsurkov",
    "name": {
     "en": "Elizabeth Tsurkov",
@@ -435,6 +476,17 @@
    "role": {
     "en": "Senior Iran analyst, International Crisis Group",
     "ar": "كبير محلّلي الشأن الإيراني في مجموعة الأزمات الدولية"
+   }
+  },
+  {
+   "slug": "heidi-crebo-rediker",
+   "name": {
+    "en": "Heidi Crebo-Rediker",
+    "ar": "هايدي كريبو-ريديكر"
+   },
+   "role": {
+    "en": "Senior Fellow, Council on Foreign Relations",
+    "ar": "زميلة أولى في مجلس العلاقات الخارجية"
    }
   },
   {
@@ -606,6 +658,14 @@
    "name": {
     "en": "Mohamed Fahmy",
     "ar": "محمد فهمي"
+   },
+   "role": {}
+  },
+  {
+   "slug": "mohammed-al-rumaihi",
+   "name": {
+    "en": "Mohammed Al-Rumaihi",
+    "ar": "محمد الرميحي"
    },
    "role": {}
   },
@@ -825,6 +885,14 @@
    }
   },
   {
+   "slug": "yair-kraus",
+   "name": {
+    "en": "Yair Kraus",
+    "ar": "يائير كراوس"
+   },
+   "role": {}
+  },
+  {
    "slug": "yitzhak-brick",
    "name": {
     "en": "Yitzhak Brick",
@@ -837,6 +905,129 @@
   }
  ],
  "items": [
+  {
+   "id": "20261215-yair-kraus-north-black-hole-inquiry-forgot-nasrallah",
+   "slug": "yair-kraus-north-black-hole-inquiry-forgot-nasrallah",
+   "date": "2026-12-15",
+   "writer": "yair-kraus",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "The north's black hole: the inquiry that forgot Nasrallah",
+    "ar": "الثقب الأسود في الشمال: لجنة التحقيق التي نسيت نصرالله"
+   },
+   "outlet": {
+    "en": "Ynet",
+    "ar": "واي نت"
+   },
+   "url": "https://www.ynet.co.il/news/article/yokra14990804",
+   "summary": {
+    "en": "Yair Kraus argues that the state commission of inquiry into 7 October, which the government approved years late, leaves out the northern front and the threat Hezbollah posed. The mandate, he writes, never mentions Hezbollah, the Radwan force or the northern border; it frames the war as one that began in Gaza and confines the background to Gaza, with no mention of the Second Lebanon War or Resolution 1701.\n\nThe difference between the two fronts, in his words, is the difference between negligence and crime: in the south intelligence failed to warn, while in the north the information was there and the army did nothing. He points to Hezbollah's Megiddo bombing, its outpost inside Israeli territory and warning signs ignored by the division on the border.\n\nThe commission's central task, he argues, should be to explain why professionals did not prepare for an enemy building an invasion force, and the north can be examined without hunting for scapegoats. He suggests that officials linked to the 'campaign between the wars' doctrine, associated with Eisenkot, may also escape scrutiny.\n\nCommissions whose mandates are set unilaterally and tainted by politics, he writes, do not win public trust; each side leaves out what is uncomfortable for it, as Netanyahu did before. The residents of the north paid a heavy price, yet they appear only in a footnote of the mandate.",
+    "ar": "يرى يائير كراوس أنّ لجنة التحقيق الرسمية في السابع من تشرين الأول، التي أقرّتها الحكومة متأخرة سنوات، تُسقط الجبهة الشمالية والخطر الذي شكّله «حزب الله». فقرار تشكيلها، كما يكتب، لا يذكر «حزب الله» ولا قوة «الرضوان» ولا الحدود الشمالية، ويصوّر الحرب على أنها بدأت في غزة ويحصر خلفيتها بها، من دون ذكر حرب لبنان الثانية أو القرار 1701.\n\nوالفرق بين الجبهتين، بتعبيره، هو الفرق بين الإهمال والجريمة: ففي الجنوب أخفقت الاستخبارات في التحذير، أما في الشمال فكانت المعلومات متوافرة ولم يفعل الجيش شيئاً. ويستشهد بتفجير مجدو الذي نفّذه الحزب، وبموقعه داخل الأراضي الإسرائيلية، وبإشارات إنذار تجاهلتها الفرقة المنتشرة على الحدود.\n\nويرى أنّ المهمة الأساسية للجنة ينبغي أن تكون تفسير سبب عدم استعداد المهنيين لعدوّ يبني قوة اجتياح، وأنّ فحص الشمال ممكن من دون البحث عن أكباش فداء. ويلمّح إلى أنّ مسؤولين مرتبطين بعقيدة «المعركة بين الحروب»، المقترنة بآيزنكوت، قد يفلتون بدورهم من المساءلة.\n\nويكتب أنّ اللجان التي تُحدَّد صلاحياتها من طرف واحد وتشوبها السياسة لا تنال ثقة الجمهور، إذ يُسقط كل طرف ما يُحرجه، كما فعل نتنياهو من قبل. فسكان الشمال دفعوا ثمناً باهظاً، لكنهم لا يظهرون إلا في هامش قرار التشكيل."
+   },
+   "orig_title": "החור השחור של הצפון: ועדת החקירה ששכחה את נסראללה",
+   "quote": {
+    "text": "ההבדל בין הגזרות הוא ההבדל בין רשלנות לפשע.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261215-raed-barqawi-reassured-larger-dose-transparency",
+   "slug": "raed-barqawi-reassured-larger-dose-transparency",
+   "date": "2026-12-15",
+   "writer": "raed-barqawi",
+   "type": "opinion",
+   "theater": "uae",
+   "lang": "ar",
+   "title": {
+    "en": "Reassured... but calling for a larger dose of transparency",
+    "ar": "مطمئنون.. لكن لـ «جرعة شفافية أكبر»"
+   },
+   "outlet": {
+    "en": "Al-Khaleej",
+    "ar": "الخليج"
+   },
+   "url": "https://www.alkhaleej.ae/2026-12-15/%D8%B1%D8%A3%D9%8A/%D8%AA%D8%AD%D9%84%D9%8A%D9%84%D8%A7%D8%AA-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9/%D9%85%D8%B7%D9%85%D8%A6%D9%86%D9%88%D9%86-%D9%84%D9%83%D9%86-%D9%84-%D8%AC%D8%B1%D8%B9%D8%A9-%D8%B4%D9%81%D8%A7%D9%81%D9%8A%D8%A9-%D8%A3%D9%83%D8%A8%D8%B1",
+   "summary": {
+    "en": "Raed Barqawi writes that he left a capital markets summit in Dubai reassured that the regulation and management of the UAE's stock markets are in capable national hands. Despite exceptional regional developments, he argues, the markets passed a stress test and recovered beyond expectations, evidence of the economy's strength and the soundness of listed companies.\n\nHe credits the regulators' quick measures, above all lowering the maximum daily price decline to 5 percent, with curbing panic, limiting indiscriminate selling and denying opportunists the chance to exploit the crisis. He also welcomes a unified national benchmark index for the Abu Dhabi and Dubai exchanges, with 11 sector indices, as a single measure of market performance.\n\nHis main concern is transparency. Information that moves prices, he argues, must reach all investors at the same moment, and he worries about leaks from some boards and executive teams about strategic decisions, deals and material developments. It is unacceptable, in his view, for small shareholders to be the last to learn of decisions affecting companies they own while others profit from advance knowledge; equal access to information is the core of market fairness, not a procedural detail.\n\nInvestors can accept losses from their own wrong decisions, he concludes, but not losses caused by others knowing what they were denied. Competent management and strong companies are the market's strength, and transparency is what sustains it.",
+    "ar": "يكتب رائد برقاوي أنه خرج من قمة لأسواق المال في دبي مطمئناً إلى أنّ تنظيم أسواق الأسهم الإماراتية وإدارتها في أيدٍ وطنية كفوءة. ويرى أنّ الأسواق، رغم التطورات الإقليمية الاستثنائية، اجتازت اختبار ضغط وتعافت بأكثر من المتوقع، وهو دليل على متانة الاقتصاد وسلامة الشركات المدرجة.\n\nويُثني على الإجراءات السريعة للجهات الرقابية، ولا سيما خفض الحد الأقصى للتراجع اليومي للأسعار إلى 5%، لأنها كبحت الذعر وحدّت من البيع العشوائي ومنعت المتربصين من استغلال الأزمة. ويرحّب كذلك بمؤشر وطني موحّد لسوقي أبوظبي ودبي، مع 11 مؤشراً قطاعياً، مقياساً واحداً لأداء السوق.\n\nلكنّ همّه الأساسي هو الشفافية. فالمعلومة المؤثرة في الأسعار، كما يكتب، يجب أن تصل إلى جميع المستثمرين في اللحظة نفسها، ويُبدي قلقه من تسرّب معلومات من بعض مجالس الإدارة والفرق التنفيذية عن قرارات استراتيجية وصفقات وتطورات جوهرية. ومن غير المقبول عنده أن يكون صغار المساهمين آخر من يعلم بقرارات تمسّ شركات يملكونها بينما يربح غيرهم من المعرفة المسبقة، فالمساواة في الوصول إلى المعلومة جوهر عدالة السوق لا تفصيل إجرائي.\n\nويخلص إلى أنّ المستثمر قد يتقبّل خسارة سببها قراره الخاطئ، لكن لا خسارة سببها أنّ غيره عرف ما حُجب عنه. فالإدارة الكفوءة والشركات القوية مصدر قوة السوق، والشفافية هي ما يحافظ عليها."
+   },
+   "quote": {
+    "text": "المساواة في الوصول إلى المعلومة ليست تفصيلاً إجرائياً، بل جوهر عدالة السوق.",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261215-mohammed-al-rumaihi-what-we-do-not-know-iran-plans-gulf",
+   "slug": "mohammed-al-rumaihi-what-we-do-not-know-iran-plans-gulf",
+   "date": "2026-12-15",
+   "writer": "mohammed-al-rumaihi",
+   "type": "analysis",
+   "theater": "gulf",
+   "lang": "ar",
+   "title": {
+    "en": "What we do not know about Iran's plans toward the Gulf",
+    "ar": "ما لا نعرف عن خطط إيران تجاه الخليج!!"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/annahar-writers/375110/%D9%85%D8%A7-%D9%84%D8%A7-%D9%86%D8%B9%D8%B1%D9%81-%D8%B9%D9%86-%D8%AE%D8%B7%D8%B7-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC",
+   "summary": {
+    "en": "Mohammed Al-Rumaihi writes that it is well known that Iran backs Hezbollah and that Hezbollah trains the Houthis to pressure the Gulf from the south, but less known that pro-Iranian Iraqi groups cooperate with the Houthis. He draws on an Israeli think-tank report from early December, which he reads for what it means for the Gulf.\n\nHe traces the link from a Houthi delegation's visit to Baghdad in 2015, through fundraising and subsidised fuel shipments from Basra to Hodeidah, to a Houthi office opened in Baghdad in 2024; the Houthis, he notes, now receive an official welcome in Iraq. He asks what brought a Houthi officer, reportedly killed in a 2024 US strike, to a Kataib Hezbollah site at Jurf al-Sakhar.\n\nHe recalls that the Houthis claimed an attack on Saudi oil facilities that the Saudi defence ministry said was launched from Iraq, that Baghdad acknowledged the September attack on a Saudi pipeline came from its territory and acted against officials in Maysan, and that Riyadh left accountability to Baghdad, a sign in his view that it wants stable relations with Iraq.\n\nWeakening Iran, he argues, does not automatically weaken its proxies, whose expertise and networks persist. Iraq's dilemma is that some factions it asks to disarm belong to the coalitions supporting the government; this is first a question of Iraqi state authority. Tehran's denials, he concludes, are hard to take seriously; the Gulf should back the Iraqi state and raise the Houthi presence in Iraq with Tehran as a specific item in any dialogue.",
+    "ar": "يكتب محمد الرميحي أنّ دعم إيران لـ«حزب الله» معروف، وكذلك تدريب الحزب للحوثيين للضغط على الخليج من الجنوب، لكنّ الأقل معرفة هو تعاون جماعات عراقية موالية لإيران مع الحوثيين. ويستند إلى تقرير لمركز أبحاث إسرائيلي صدر مطلع كانون الأول، يقرؤه لما يعنيه للخليج.\n\nويتتبّع الصلة من زيارة وفد حوثي إلى بغداد عام 2015، مروراً بجمع التبرعات وشحنات وقود مدعومة من البصرة إلى الحديدة، وصولاً إلى مكتب حوثي افتُتح في بغداد عام 2024، لافتاً إلى أنّ الحوثيين باتوا يلقون ترحيباً رسمياً في العراق. ويسأل عمّا جاء بضابط حوثي، قيل إنه قُتل في ضربة أميركية عام 2024، إلى موقع لـ«كتائب حزب الله» في جرف الصخر.\n\nويذكّر بأنّ الحوثيين تبنّوا هجوماً على منشآت نفطية سعودية قالت وزارة الدفاع السعودية إنه انطلق من العراق، وبأنّ بغداد أقرّت بأنّ هجوم أيلول على خط أنابيب سعودي انطلق من أراضيها واتخذت إجراءات بحق مسؤولين في ميسان، وبأنّ الرياض تركت المحاسبة لبغداد، وهو ما يراه دليلاً على حرصها على علاقة مستقرة مع العراق.\n\nويرى أنّ إضعاف إيران لا يُضعف أذرعها تلقائياً، فالخبرات والشبكات تبقى. ومعضلة العراق أنّ بعض الفصائل التي يُطلب منها نزع سلاحها جزء من الائتلافات الداعمة للحكومة، وهي مسألة سلطة الدولة العراقية أولاً. ويخلص إلى أنّ النفي الإيراني يصعب أخذه بجدية، وأنّ على الخليج دعم الدولة العراقية وطرح الوجود الحوثي في العراق على طهران بنداً محدداً في أي حوار."
+   }
+  },
+  {
+   "id": "20261215-khaled-saif-mohammed-bin-salman-g20-no-prosperity-without-peace",
+   "slug": "khaled-saif-mohammed-bin-salman-g20-no-prosperity-without-peace",
+   "date": "2026-12-15",
+   "writer": "khaled-saif",
+   "type": "opinion",
+   "theater": "saudi",
+   "lang": "ar",
+   "title": {
+    "en": "Mohammed bin Salman before the G20: no prosperity for a world without peace",
+    "ar": "محمد بن سلمان أمام العشرين.. لا ازدهار لعالم بلا سلام"
+   },
+   "outlet": {
+    "en": "Okaz",
+    "ar": "عكاظ"
+   },
+   "url": "https://www.okaz.com.sa/articles/authors/2280681",
+   "summary": {
+    "en": "Khaled Saif reads Crown Prince Mohammed bin Salman's video address to the G20 leaders' summit in Miami as a political and economic vision whose relevance reaches beyond Saudi Arabia. Its core claim, he writes, is that security and economics are two sides of one coin: the world cannot build stable growth on ground shaken by war.\n\nHe highlights the Crown Prince's line that investing in peace is investing in global prosperity, which presents peace as an economic necessity rather than only a moral or diplomatic aim. Regional wars, he argues, spread worldwide through higher energy and food prices, costlier financing, broken supply chains and weaker investor confidence.\n\nProtecting shipping lanes, above all the Strait of Hormuz and Bab al-Mandab, is in his reading a shared international responsibility, since disruption hurts Europe, Asia, America and developing countries alike; he notes the call to restore shipping in Hormuz to its state before the disruption. He credits Vision 2030 with diversifying the economy, and reads the call to remove unnecessary trade barriers while respecting sovereignty as a balance between openness and national interest.\n\nHe backs the call for sustainable debt and transparent debt treatment, building on the G20 framework adopted under Saudi Arabia's presidency in 2020, since heavy debt leaves poorer countries unable to fund education, health and infrastructure. The G20's challenge, he concludes, is to turn these principles into binding commitments on shipping, debt and the containment of conflicts, because peace is the real infrastructure of global prosperity.",
+    "ar": "يقرأ خالد سيف كلمة ولي العهد الأمير محمد بن سلمان عبر الاتصال المرئي أمام قمة قادة مجموعة العشرين في ميامي بوصفها رؤية سياسية واقتصادية تتجاوز أهميتها المملكة. وجوهرها، كما يكتب، أنّ الأمن والاقتصاد وجهان لعملة واحدة، فلا يمكن للعالم أن يبني نمواً مستقراً على أرض تهزّها الحروب.\n\nويتوقف عند عبارة ولي العهد إنّ الاستثمار في السلام استثمار في الازدهار العالمي، التي تقدّم السلام ضرورة اقتصادية لا هدفاً أخلاقياً أو دبلوماسياً فحسب. ويرى أنّ الحروب الإقليمية تنتشر عالمياً عبر ارتفاع أسعار الطاقة والغذاء وكلفة التمويل وتعطّل سلاسل الإمداد وتراجع ثقة المستثمرين.\n\nويعدّ حماية الممرات البحرية، ولا سيما مضيق هرمز وباب المندب، مسؤولية دولية مشتركة لأنّ تعطّلها يصيب أوروبا وآسيا وأميركا والدول النامية معاً، مشيراً إلى الدعوة إلى إعادة الملاحة في هرمز إلى ما كانت عليه قبل الاضطراب. ويُثني على رؤية 2030 في تنويع الاقتصاد، ويقرأ الدعوة إلى إزالة الحواجز التجارية غير الضرورية مع احترام السيادة توازناً بين الانفتاح والمصلحة الوطنية.\n\nويؤيد الدعوة إلى ديون مستدامة ومعالجة شفافة لها، استكمالاً لإطار مجموعة العشرين الذي اعتُمد خلال رئاسة المملكة عام 2020، لأنّ الديون الثقيلة تحرم الدول الفقيرة من تمويل التعليم والصحة والبنية التحتية. ويخلص إلى أنّ تحدي المجموعة هو تحويل هذه المبادئ إلى التزامات ملزمة في الملاحة والديون واحتواء النزاعات، لأنّ السلام هو البنية التحتية الحقيقية للازدهار العالمي."
+   },
+   "quote": {
+    "text": "الاستثمار في السلام هو استثمار في الازدهار العالمي.",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261215-ali-hamadeh-when-state-falters-statelets-advance",
+   "slug": "ali-hamadeh-when-state-falters-statelets-advance",
+   "date": "2026-12-15",
+   "writer": "ali-hamadeh",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "When the state falters, the statelets advance!",
+    "ar": "عندما تتقاعس الدولة تتقدم الدويلات!"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/annahar-writers/375326/%D8%B9%D9%86%D8%AF%D9%85%D8%A7-%D8%AA%D8%AA%D9%82%D8%A7%D8%B9%D8%B3-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%AA%D8%AA%D9%82%D8%AF%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%8A%D9%84%D8%A7%D8%AA",
+   "summary": {
+    "en": "Ali Hamadeh argues that Hezbollah's attempted 'coup' of the past two weeks has so far failed: despite the attacks on state institutions and on daily life, the president and the prime minister refuse to yield to its pressure. The issue, he writes, is no longer the explosives case, the 2025 cabinet decisions on the state's monopoly of arms or the 2026 ban on the party's military and security activity.\n\nHe describes a gradual security, military and political takeover attempt aimed at restoring the Iranian dominance Lebanon knew before October 2023. Hezbollah's losses in the 'support wars' weakened Iran's influence, and Tehran, in his reading, is trying a counter-move while exploiting transitions in Washington after the Republicans' midterm losses and in Israel after Netanyahu's exit.\n\nThe party's conduct, he argues, has isolated it further and angered many communities, and non-Shiite Lebanese have begun to feel insecure because the state has not yet shown it can protect citizens from these disruptions. Security forces are deployed widely, yet people do not feel safe; he cites the blockade of the Central Bank entrance and the repeated closures of the airport road.\n\nHamadeh calls on the state to act more firmly against those blocking roads and disrupting public life, warning that otherwise dramatic developments will follow that benefit no one. When the state falters, he concludes, the statelets advance.",
+    "ar": "يرى علي حمادة أنّ «الانقلاب» الذي حاوله «حزب الله» خلال الأسبوعين الماضيين فشل حتى الآن: فعلى الرغم من الاعتداءات على مؤسسات الدولة وعلى الحياة اليومية، يرفض رئيسا الجمهورية والحكومة الرضوخ لضغطه. ويكتب أنّ المسألة لم تعد قضية المتفجرات، ولا قرارات مجلس الوزراء عام 2025 بحصر السلاح بيد الدولة، ولا حظر النشاط العسكري والأمني للحزب عام 2026.\n\nويصف ما يجري بمحاولة سيطرة أمنية وعسكرية وسياسية متدرجة تهدف إلى استعادة الهيمنة الإيرانية التي عرفها لبنان قبل تشرين الأول 2023. فخسائر الحزب في «حروب الإسناد» أضعفت نفوذ إيران، وطهران، في قراءته، تحاول هجوماً معاكساً مستغلّة مرحلتين انتقاليتين: في واشنطن بعد خسارة الجمهوريين الانتخابات النصفية، وفي إسرائيل بعد خروج نتنياهو.\n\nويرى أنّ سلوك الحزب زاد عزلته وأغضب بيئات كثيرة، وأنّ اللبنانيين من غير الشيعة باتوا يشعرون بانعدام الأمان لأنّ الدولة لم تُثبت بعد قدرتها على حماية المواطنين من هذه الاضطرابات. فالقوى الأمنية منتشرة على نطاق واسع، لكنّ الناس لا يشعرون بالأمان، ويستشهد بمحاصرة مدخل مصرف لبنان وتكرار إقفال طريق المطار.\n\nويدعو حمادة الدولة إلى مزيد من الحزم مع قاطعي الطرق ومعطّلي الحياة العامة، محذّراً من تطورات دراماتيكية لا تفيد أحداً إن لم تتحرك. ويخلص إلى أنه عندما تتقاعس الدولة تتقدم الدويلات."
+   }
+  },
   {
    "id": "20261214-raed-barqawi-dubai-facts-defeat-bets",
    "slug": "raed-barqawi-dubai-facts-defeat-bets",
@@ -890,6 +1081,100 @@
    }
   },
   {
+   "id": "20261214-heidi-crebo-rediker-doral-g20-geopolitics-trumps-economics",
+   "slug": "heidi-crebo-rediker-doral-g20-geopolitics-trumps-economics",
+   "date": "2026-12-14",
+   "writer": "heidi-crebo-rediker",
+   "type": "analysis",
+   "theater": "usa",
+   "lang": "en",
+   "title": {
+    "en": "The Doral G20: geopolitics trumps economics",
+    "ar": "قمة العشرين في دورال: الجغرافيا السياسية تتغلّب على الاقتصاد"
+   },
+   "outlet": {
+    "en": "Council on Foreign Relations",
+    "ar": "مجلس العلاقات الخارجية"
+   },
+   "url": "https://www.cfr.org/articles/the-doral-g20-geopolitics-trumps-economics",
+   "summary": {
+    "en": "Heidi Crebo-Rediker argues that the G20 summit at President Trump's Doral resort will be shaped more by geopolitics than by economics. Hosting on home turf gives Trump a stage, though it may also draw attention to domestic controversies.\n\nThe planned meeting with Xi Jinping is tied to the approaching deadline of the Busan trade truce, and she doubts it will go beyond optics unless China extends the deal. Washington has narrowed the agenda to three priorities, excluded South Africa, backed Poland for membership and left the heads of the IMF and World Bank uninvited, while Putin declined to attend.\n\nAllies, she writes, are hedging against both the United States and China, and with China and Russia each seeking to weaken American power and European cohesion, a joint communiqué is unlikely. The wars in Ukraine and Iran and the disruption in the Strait of Hormuz have raised energy prices and blocked progress on energy security, and neither Russia nor China is expected to cooperate on critical minerals, where China dominates.\n\nChinese industrial overcapacity is the one shared problem she sees the G20 addressing, though China is unlikely to engage and members such as the EU may act alone; US-China rivalry will keep any language on AI guardrails minimal. The real deliverables, she concludes, will come from bilateral and sideline meetings, and the summit's value lies mainly in bringing leaders together before the United Kingdom takes over in 2027.",
+    "ar": "ترى هايدي كريبو-ريديكر أنّ قمة مجموعة العشرين في منتجع دورال التابع للرئيس ترامب ستتشكّل بالجغرافيا السياسية أكثر مما تتشكّل بالاقتصاد. فاستضافة القمة على أرضه تمنح ترامب منبراً، وإن كانت قد تلفت الأنظار أيضاً إلى خلافات داخلية.\n\nوترتبط القمة المرتقبة مع شي جينبينغ بقرب انتهاء مهلة هدنة بوسان التجارية، وتشكّ الكاتبة في أن تتجاوز الصورة ما لم تمدّد الصين الاتفاق. وقد ضيّقت واشنطن جدول الأعمال إلى ثلاث أولويات، واستبعدت جنوب أفريقيا، ودعمت عضوية بولندا، ولم تدعُ رئيسي صندوق النقد والبنك الدوليين، فيما اعتذر بوتين عن الحضور.\n\nوتكتب أنّ الحلفاء يتحوّطون من الولايات المتحدة والصين معاً، وأنّ صدور بيان مشترك مستبعد ما دامت الصين وروسيا تسعيان إلى إضعاف القوة الأميركية والتماسك الأوروبي. وقد رفعت الحربان في أوكرانيا وإيران واضطراب الملاحة في مضيق هرمز أسعار الطاقة وعطّلت التقدم في أمن الطاقة، ولا يُتوقع تعاون روسي أو صيني في المعادن الحيوية التي تهيمن عليها الصين.\n\nوترى أنّ فائض الطاقة الصناعية الصينية هو المشكلة المشتركة الوحيدة التي قد تتناولها المجموعة، وإن كانت الصين لن تتجاوب على الأرجح وقد يتحرك أعضاء كالاتحاد الأوروبي منفردين، فيما سيُبقي التنافس الأميركي الصيني أي صياغة بشأن ضوابط الذكاء الاصطناعي في حدّها الأدنى. وتخلص إلى أنّ النتائج الفعلية ستأتي من اللقاءات الثنائية والجانبية، وأنّ قيمة القمة تكمن أساساً في جمع القادة قبل أن تتسلّم المملكة المتحدة الرئاسة عام 2027."
+   }
+  },
+  {
+   "id": "20261214-elie-podeh-jewish-price-disqualifying-arab-vote",
+   "slug": "elie-podeh-jewish-price-disqualifying-arab-vote",
+   "date": "2026-12-14",
+   "writer": "elie-podeh",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "The Jewish price of disqualifying the Arab vote",
+    "ar": "الثمن اليهودي لإقصاء الصوت العربي"
+   },
+   "outlet": {
+    "en": "N12",
+    "ar": "القناة 12 (N12)"
+   },
+   "url": "https://www.mako.co.il/news-columns/2026_q4/Article-a3eabe6bab472a1033.htm",
+   "summary": {
+    "en": "Elie Podeh asks why the Haredi parties, once critics of Netanyahu's governments, became sought-after partners after the election, and why the coalition deal between Eisenkot's Yashar party and United Torah Judaism shows the change bloc compromising on Haredi conscription, a core campaign issue.\n\nHis answer is that the change bloc ruled out the Arab parties as legitimate partners in advance. That narrowed its own room for manoeuvre and raised the bargaining power of the Haredi parties, so that excluding the Arab parties ended up costing the Jewish public that wants an equal sharing of the burden.\n\nHe points to a paradox: Arab citizens are increasingly woven into Israel's economy and institutions, from hospitals and universities to commerce and the courts, yet many Jews who accept Arab doctors and judges resist Arab representatives in government. Israel gave Arabs the vote in 1949 and early Arab lists were tied to coalitions, he recalls, and he draws parallels with the loyalty questions Jewish minorities faced in Europe and the Arab states.\n\nPodeh acknowledges that Arab citizens belong to a people in conflict with Israel and that some Arab party positions provoke deep opposition, but argues that opposing positions differs from rejecting the parties on principle, as the Rabin and Bennett-Lapid governments showed. He faults Netanyahu's rhetoric for deepening delegitimisation, and concludes that Israel should judge itself by how it treats its Arab minority: political exclusion reflects discrimination and carries a heavy political cost.",
+    "ar": "يتساءل إيلي فوديه لماذا أصبحت الأحزاب الحريدية، التي انتقدت حكومات نتنياهو سابقاً، شريكاً مطلوباً بعد الانتخابات، ولماذا يُظهر الاتفاق الائتلافي بين حزب «ياشار» بزعامة آيزنكوت و«يهدوت هتوراة» تنازل كتلة التغيير في ملف تجنيد الحريديم، وهو قضية أساسية في حملتها.\n\nوجوابه أنّ كتلة التغيير استبعدت مسبقاً الأحزاب العربية بوصفها شريكاً شرعياً، فضيّقت هامش مناورتها ورفعت القدرة التفاوضية للأحزاب الحريدية، فانتهى إقصاء الأحزاب العربية إلى تحميل الكلفة للجمهور اليهودي الذي يريد المساواة في تحمّل الأعباء.\n\nويشير إلى مفارقة: فالمواطنون العرب يندمجون أكثر فأكثر في اقتصاد إسرائيل ومؤسساتها، من المستشفيات والجامعات إلى التجارة والمحاكم، لكنّ كثيراً من اليهود الذين يقبلون أطباء وقضاة عرباً يرفضون دخول ممثلين عرب إلى الحكومة. ويذكّر بأنّ إسرائيل منحت العرب حق الاقتراع عام 1949 وأنّ قوائم عربية ارتبطت بائتلافات في البدايات، ويقارن ذلك بأسئلة الولاء التي واجهتها الأقليات اليهودية في أوروبا والدول العربية.\n\nويقرّ فوديه بأنّ المواطنين العرب ينتمون إلى شعب في نزاع مع إسرائيل وبأنّ بعض مواقف الأحزاب العربية تثير معارضة عميقة، لكنه يرى أنّ معارضة المواقف تختلف عن رفض الأحزاب مبدئياً، كما أظهرت حكومتا رابين وبينيت-لبيد. ويأخذ على خطاب نتنياهو تعميق نزع الشرعية، ويخلص إلى أنّ على إسرائيل أن تحكم على نفسها بطريقة معاملتها لأقليتها العربية، فالإقصاء السياسي يعكس تمييزاً ويحمل كلفة سياسية باهظة."
+   },
+   "orig_title": "המחיר היהודי של פסילת הקול הערבי"
+  },
+  {
+   "id": "20261214-eldad-shavit-trump-expectations-eisenkot-test",
+   "slug": "eldad-shavit-trump-expectations-eisenkot-test",
+   "date": "2026-12-14",
+   "writer": "eldad-shavit",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "Trump's expectations and Eisenkot's test",
+    "ar": "توقعات ترامب واختبار آيزنكوت"
+   },
+   "outlet": {
+    "en": "Ynet",
+    "ar": "واي نت"
+   },
+   "url": "https://www.ynet.co.il/news/article/b1fum8aeqx",
+   "summary": {
+    "en": "Eldad Shavit argues that, ahead of Prime Minister Gadi Eisenkot's first visit to Washington, Israel should ask what President Trump wants from it, not only what it will ask of him. Trump's praise of Israel's new leadership in front of the Saudi defence minister, he writes, signals a hope that the change of government will advance his regional plans.\n\nProgress in Gaza, including Hamas's disarmament and an alternative governing mechanism, could help Trump push Saudi-Israeli normalisation, which fits his idea of a regional security and economic architecture that lets Washington reduce its direct military role. Gaza alone will not suffice: US officials object to settler violence, settlement expansion and steps that weaken the Palestinian Authority, and Shavit advises Eisenkot to announce measures against the violence on his own initiative.\n\nOn Iran, Eisenkot should learn what Trump seeks through pressure and on what terms he would make a deal. He should bring a clear Israeli concept, including a security arrangement with Syria and an Israeli initiative in Lebanon to help disarm Hezbollah.\n\nShavit notes that the expected loss of Republican control of Congress in January will complicate Trump's agenda, and that Israel's growing security dependence on the US coincides with eroding American public support. Eisenkot's real test, he concludes, is to use Trump's remaining two years to strengthen Israel's regional position and repair its standing with a post-Trump America.",
+    "ar": "يرى إلداد شافيط أنّ على إسرائيل، عشية أول زيارة لرئيس الحكومة غادي آيزنكوت إلى واشنطن، أن تسأل عمّا يريده الرئيس ترامب منها، لا عمّا ستطلبه هي منه فحسب. فإشادة ترامب بالقيادة الإسرائيلية الجديدة أمام وزير الدفاع السعودي تدلّ، في رأيه، على أمله في أن يخدم تغيير الحكومة خططه الإقليمية.\n\nويكتب أنّ التقدم في غزة، بما فيه نزع سلاح «حماس» وإيجاد آلية حكم بديلة، قد يساعد ترامب على دفع التطبيع السعودي الإسرائيلي، المنسجم مع تصوّره لبنية أمنية واقتصادية إقليمية تتيح لواشنطن تقليص دورها العسكري المباشر. لكنّ غزة وحدها لا تكفي: فالمسؤولون الأميركيون يعترضون على عنف المستوطنين وتوسيع الاستيطان والخطوات التي تُضعف السلطة الفلسطينية، ويدعو شافيط آيزنكوت إلى إعلان إجراءات ضد العنف بمبادرة منه.\n\nوفي الملف الإيراني، على آيزنكوت أن يتبيّن ما يريده ترامب من الضغط وبأي شروط يعقد اتفاقاً، وأن يحمل تصوّراً إسرائيلياً واضحاً يشمل ترتيباً أمنياً مع سوريا ومبادرة إسرائيلية في لبنان تساعد على نزع سلاح «حزب الله».\n\nويلفت إلى أنّ خسارة الجمهوريين المتوقعة للسيطرة على الكونغرس في كانون الثاني ستعقّد أجندة ترامب، وإلى أنّ اعتماد إسرائيل الأمني المتزايد على الولايات المتحدة يتزامن مع تآكل التأييد الشعبي الأميركي. ويخلص إلى أنّ اختبار آيزنكوت الحقيقي هو استثمار العامين المتبقيين من ولاية ترامب لتعزيز موقع إسرائيل الإقليمي وترميم مكانتها لدى أميركا ما بعد ترامب."
+   },
+   "orig_title": "הציפיות של טראמפ והמבחן של איזנקוט",
+   "quote": {
+    "text": "טראמפ אינו מחלק מחמאות בחינם.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261214-amir-abu-tabikh-baghdad-erbil-judiciary-table-second-round-dialogue",
+   "slug": "amir-abu-tabikh-baghdad-erbil-judiciary-table-second-round-dialogue",
+   "date": "2026-12-14",
+   "writer": "amir-abu-tabikh",
+   "type": "analysis",
+   "theater": "iraq",
+   "lang": "ar",
+   "title": {
+    "en": "Baghdad and Erbil at the judiciary's table: a reading of the second round of the National Dialogue",
+    "ar": "بغداد وأربيل على طاولة القضاء: قراءة في الجولة الثانية من «الحوار الوطني»"
+   },
+   "outlet": {
+    "en": "Shafaq News",
+    "ar": "شفق نيوز"
+   },
+   "url": "https://shafaq.com/ar/%D9%85%D9%82%D9%80%D8%A7%D9%84%D8%A7%D8%AA/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88-%D8%B1%D8%A8%D9%8A%D9%84-%D8%B9%D9%84%D9%89-%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%82%D8%B6%D8%A7-%D9%82%D8%B1%D8%A7-%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%B1-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A",
+   "summary": {
+    "en": "Amir Abu Tabikh reads the second session of the National Dialogue between Baghdad and Erbil, held in Baghdad on 12 December under the chairmanship of Supreme Judicial Council head Faiq Zaidan, as an effort to break the political and constitutional deadlock between the federal government and the Kurdistan Region, following a first session that began on 1 December.\n\nHe notes the level of attendance: top federal leaders and Coordination Framework figures on Baghdad's side, and the Region's prime minister and the leader of the Patriotic Union of Kurdistan on the Kurdish side, which he takes as a sign of a unified Kurdish negotiating position.\n\nThe agenda had four items: management of border crossings; security deployment and border control, which he calls the main sticking point; oil and revenue management; and the Region's share in the 2027 budget.\n\nThe judiciary, he argues, is emerging as the constitutional guarantor and a point of balance accepted by all parties, helping to narrow differences and prevent escalation. No final written agreement was announced on the outstanding points, but political circles described the talks as positive, and the first session had already settled three of the four files and affirmed the constitution as the highest reference.\n\nProgress in the coming days, he concludes, depends on the parties' flexibility, above all on security deployment, and on settling the budget provisions; success would turn political momentum into economic and institutional stability.",
+    "ar": "يقرأ أمير أبو طبيخ الجولة الثانية من الحوار الوطني بين بغداد وأربيل، التي عُقدت في بغداد في 12 كانون الأول برئاسة رئيس مجلس القضاء الأعلى فائق زيدان، بوصفها مسعى لكسر الانسداد السياسي والدستوري بين الحكومة الاتحادية وإقليم كردستان، بعد جولة أولى انطلقت في الأول من الشهر.\n\nويلفت إلى مستوى الحضور: كبار القادة الاتحاديين وشخصيات من الإطار التنسيقي عن بغداد، ورئيس حكومة الإقليم وزعيم الاتحاد الوطني الكردستاني عن الجانب الكردي، وهو ما يعدّه دليلاً على موقف تفاوضي كردي موحّد.\n\nوتضمّن جدول الأعمال أربعة بنود: إدارة المنافذ الحدودية، والانتشار الأمني وضبط الحدود، وهو في رأيه نقطة الخلاف الرئيسية، وإدارة النفط والإيرادات، وحصة الإقليم في موازنة 2027.\n\nويرى أنّ القضاء يبرز ضامناً دستورياً ونقطة توازن مقبولة لدى جميع الأطراف، يساعد على تضييق الخلافات ومنع التصعيد. ولم يُعلَن اتفاق مكتوب نهائي على النقاط العالقة، لكنّ الأوساط السياسية وصفت النقاش بالإيجابي والبنّاء، فيما كانت الجولة الأولى قد حسمت ثلاثة ملفات من أربعة وأكدت الدستور مرجعية عليا.\n\nويخلص إلى أنّ التقدم في الأيام المقبلة رهن بمرونة الأطراف، ولا سيما في ملف الانتشار الأمني، وبحسم بنود الموازنة، وأنّ النجاح سيحوّل الزخم السياسي إلى استقرار اقتصادي ومؤسساتي."
+   }
+  },
+  {
    "id": "20261214-abdulrahman-al-turairi-battles-decided-from-air",
    "slug": "abdulrahman-al-turairi-battles-decided-from-air",
    "date": "2026-12-14",
@@ -913,6 +1198,32 @@
    "summary": {
     "en": "Abdulrahman Al-Turairi takes issue with the stock phrase that 'no battle is decided from the air', repeated, he says, without weighing present circumstances. It is applied to the air effort of Yemen's legitimate government and the Arab coalition, and to the US-Israeli strikes on Iran, if their aim is taken to be toppling the regime. Yet in Lebanon and Gaza, he notes, Israel's ground intervention did not decide the battle either, since Hamas and Hezbollah were not eliminated and the weapons files remain open.\n\nHistory, he argues, offers cases where air power decided a war or ripened negotiation: NATO's 78-day air campaign in Kosovo in 1999 forced Milosevic to withdraw without ground troops. Air strikes can also prepare an easier ground advance, as at El Alamein in 1942, and a third model is Operation Fajr al-Yemen, in which Yemeni forces opposed to the Iranian project advance under air cover that cuts supply lines.\n\nHe calls for comprehensive analysis: plans to back the Kurds against Iran run into Turkish, Iraqi and Syrian objections, and in Yemen mountain caves blunt air strikes. In his view the air campaign against the Houthis has so far destroyed their air defences, launchers, depots and drone factories and dried up sea supply routes from Africa and Iran.",
     "ar": "يعترض عبدالرحمن الطريري على تكرار عبارة «لا توجد معركة تحسم من الجو» من دون تقييم الظرف الحالي، وهي عبارة تُطلق على جهود الحكومة الشرعية في اليمن والتحالف العربي جوياً، وعلى الهجمات الأميركية الإسرائيلية على إيران إذا سُلّم بأنّ هدفها إسقاط النظام. ويلاحظ أنّ تدخل إسرائيل البري في لبنان وغزة لم يحسم المعركة بدوره، إذ لم يُقضَ على «حماس» و«حزب الله» ولم يُحسم ملف تسليم السلاح.\n\nويرى أنّ التاريخ يقدّم أمثلة على معارك حسمها الطيران أو أنضجت فيها الضربات الجوية التفاوض: فحملة الناتو الجوية في كوسوفو عام 1999، التي دامت 78 يوماً بلا تدخل بري، أجبرت ميلوسيفيتش على الانسحاب. وقد تمهّد الضربات الجوية لتقدّم بري أيسر كما في العلمين عام 1942، وهناك نموذج ثالث هو «فجر اليمن»، حيث تتقدّم قوات يمنية مناهضة للمشروع الإيراني بغطاء جوي يقطع خطوط الإمداد.\n\nويدعو إلى تحليل شمولي: فخطط دعم الأكراد لإسقاط النظام الإيراني تصطدم بمحاذير تركيا والعراق وسوريا، وفي اليمن تمنح كهوف الجبال تحصينات تقلّل أثر الضربات. ويرى أنّ المعركة الجوية ضد الحوثي نجحت حتى الآن في تدمير الدفاعات الجوية ومنصات الإطلاق والمخازن ومصانع المسيّرات وتجفيف خطوط الإمداد البحرية من أفريقيا وإيران."
+   }
+  },
+  {
+   "id": "20261214-aaron-t-walter-why-syria-deal-more-plausible-under-eisenkot",
+   "slug": "aaron-t-walter-why-syria-deal-more-plausible-under-eisenkot",
+   "date": "2026-12-14",
+   "writer": "aaron-t-walter",
+   "type": "analysis",
+   "theater": "syria",
+   "lang": "en",
+   "title": {
+    "en": "Why a Syria deal is more plausible under Eisenkot",
+    "ar": "لماذا يصبح الاتفاق مع سوريا أكثر واقعية في عهد آيزنكوت"
+   },
+   "outlet": {
+    "en": "The Times of Israel",
+    "ar": "تايمز أوف إسرائيل"
+   },
+   "url": "https://blogs.timesofisrael.com/why-a-syria-deal-is-more-plausible-under-eisenkot/",
+   "summary": {
+    "en": "Aaron T. Walter argues that an Israeli-Syrian security agreement is more attainable under Prime Minister Gadi Eisenkot than it was under Netanyahu, because the collapse of Iran's position in Syria has changed Israel's northern problem. Eisenkot, who as chief of staff ran the campaign against Iranian entrenchment in Syria, is hard to paint as naive.\n\nUnder Ahmed al-Sharaa, he writes, Syria has stopped serving as Iran's land bridge to Hezbollah and now intercepts weapons bound for Lebanon. The two sides remain far apart: al-Sharaa wants the 1974 disengagement agreement as the basis and demands Israeli withdrawal from the security zone. Walter argues that this distance makes a deal more credible, since it would rest on interests that can be verified.\n\nHe rejects the Camp David comparison: Egypt had a state able to enforce its commitments, Syria's authority is thin, the buffer zone is central to Israel's defence and more outside actors are involved. The 1974 Kissinger disengagement is the closer precedent.\n\nHe names three constraints: Eisenkot's minority government has little room for concessions; al-Sharaa must credibly protect the Druze after reported massacres; and verification needs far stronger monitoring than the existing US-brokered channel. The gains would be a stable southern frontier, a closed Hezbollah supply route and a blow to Iran's regional strategy, which Iran would try to undermine. The first test, he concludes, is whether Eisenkot puts the buffer zone on the table before al-Sharaa signs.",
+    "ar": "يرى آرون ت. والتر أنّ اتفاقاً أمنياً إسرائيلياً سورياً بات أقرب إلى التحقق في عهد رئيس الحكومة غادي آيزنكوت مما كان في عهد نتنياهو، لأنّ انهيار موقع إيران في سوريا غيّر طبيعة المشكلة الشمالية لإسرائيل. فآيزنكوت، الذي قاد بصفته رئيساً للأركان الحملة على التموضع الإيراني في سوريا، يصعب تصويره ساذجاً.\n\nويكتب أنّ سوريا في عهد أحمد الشرع توقفت عن أن تكون الجسر البري الإيراني إلى «حزب الله»، وباتت تعترض أسلحة متجهة إلى لبنان. وما زال الطرفان متباعدين: فالشرع يريد اتفاق فك الاشتباك لعام 1974 أساساً ويطالب بانسحاب إسرائيل من المنطقة الأمنية. ويرى والتر أنّ هذا التباعد يجعل الاتفاق أكثر صدقية لأنه سيقوم على مصالح يمكن التحقق منها.\n\nويرفض المقارنة بكامب ديفيد: فمصر كانت دولة قادرة على تنفيذ التزاماتها، بينما سلطة الدولة السورية هشّة، والمنطقة العازلة أساسية في الدفاع الإسرائيلي، والأطراف الخارجية أكثر. والسابقة الأقرب هي فك الاشتباك الذي رعاه كيسنجر عام 1974.\n\nويحدد ثلاثة قيود: حكومة آيزنكوت الأقلية لا تملك هامشاً للتنازل، والشرع مطالب بحماية الدروز بصدقية بعد مجازر مُبلَّغ عنها، والتحقق يحتاج إلى رقابة أقوى بكثير من القناة الحالية برعاية أميركية. أما المكاسب فحدود جنوبية مستقرة وإغلاق طريق إمداد «حزب الله» وضربة لاستراتيجية إيران الإقليمية التي ستسعى إلى تقويض أي اتفاق. ويخلص إلى أنّ الاختبار الأول هو ما إذا كان آيزنكوت سيضع المنطقة العازلة على الطاولة قبل أن يوقّع الشرع."
+   },
+   "quote": {
+    "text": "Under Assad, Syria functioned as a conduit; under al-Sharaa, it increasingly functions as a barrier.",
+    "lang": "en"
    }
   },
   {
