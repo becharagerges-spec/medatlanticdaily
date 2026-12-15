@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-15T19:07:31Z",
+ "updated": "2026-12-15T20:07:35Z",
  "items": [
+  {
+   "id": "20261215-1949-pretti-officer-charged",
+   "time": "2026-12-15T19:49:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Immigration officer Jesus Ochoa, 44, is charged with second-degree murder in the killing of nurse Alex Pretti during the White House-ordered immigration crackdown in Minneapolis.",
+   "ar": "توجيه تهمة القتل من الدرجة الثانية إلى ضابط الهجرة خيسوس أوتشوا (44 عاماً) في مقتل الممرّض أليكس بريتي خلال حملة الهجرة التي أمر بها البيت الأبيض في مينيابوليس.",
+   "source": {
+    "name": "AP"
+   }
+  },
+  {
+   "id": "20261215-1934-g20-doral-declaration",
+   "time": "2026-12-15T19:34:00Z",
+   "theater": "world",
+   "status": "confirmed",
+   "en": "G20 leaders, including Russia, China and Saudi Arabia, adopt the Doral Declaration in Miami, backing safe navigation through the Strait of Hormuz and the Black Sea; Saudi Arabia will host in 2030.",
+   "ar": "قادة مجموعة العشرين، ومنهم روسيا والصين والسعودية، يعتمدون «إعلان دورال» في ميامي، داعين إلى ملاحة آمنة في مضيق هرمز والبحر الأسود؛ والسعودية تستضيف القمة عام 2030.",
+   "source": {
+    "name": "White House",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+   }
+  },
   {
    "id": "20261215-1804-smotrich-topple-eisenkot",
    "time": "2026-12-15T18:04:00Z",
@@ -23,6 +46,18 @@
    "source": {
     "name": "Israel Central Bureau of Statistics via The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/consumer-price-index-falls-by-0-2-annual-inflation-at-1-4/"
+   }
+  },
+  {
+   "id": "20261215-1658-salam-not-who-destroyed-south",
+   "time": "2026-12-15T16:58:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Prime Minister Nawaf Salam says 'I am not the one who caused the destruction of the South', blaming Hezbollah's unilateral war decision and Israeli aggression, as Hezbollah rallies in Riad al-Solh Square.",
+   "ar": "رئيس الحكومة نواف سلام يقول «لستُ من تسبّب بدمار الجنوب»، محمّلاً المسؤولية لقرار حزب الله الأحادي بالحرب وللعدوان الإسرائيلي، فيما يحتشد مناصرو الحزب في ساحة رياض الصلح.",
+   "source": {
+    "name": "Asharq Al-Awsat",
+    "url": "https://english.aawsat.com/arab-world/5353066-salam-i-am-not-one-who-caused-destruction-south-lebanon"
    }
   },
   {
@@ -198,8 +233,8 @@
    "time": "2026-12-15T08:01:00Z",
    "theater": "ukraine",
    "status": "confirmed",
-   "en": "Russia and Ukraine each free 500 prisoners of war in Belarus in the first stage of the war's largest swap, mediated by the US and UAE; Zelensky and Moscow confirm it.",
-   "ar": "روسيا وأوكرانيا تطلقان 500 أسير حرب من كل جانب في بيلاروسيا، في المرحلة الأولى من أكبر عملية تبادل منذ بدء الحرب بوساطة أميركية وإماراتية؛ زيلينسكي وموسكو يؤكدان ذلك.",
+   "en": "Russia and Ukraine each free 500 prisoners of war in Belarus in the first stage of the war's largest swap, mediated by the US and UAE; Zelensky says the second stage is expected Wednesday.",
+   "ar": "روسيا وأوكرانيا تطلقان 500 أسير حرب من كل جانب في بيلاروسيا، في المرحلة الأولى من أكبر عملية تبادل منذ بدء الحرب بوساطة أميركية وإماراتية؛ وزيلينسكي يقول إن المرحلة الثانية متوقعة الأربعاء.",
    "source": {
     "name": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
@@ -1578,18 +1613,6 @@
    "ar": "ترامب رفع صوته على زيلينسكي في اتصال استمر 50 دقيقة يوم الجمعة، واتّهمه بعرقلة السلام ودعاه إلى التوجّه إلى موسكو للتفاوض مع بوتين، بحسب «فايننشال تايمز».",
    "source": {
     "name": "Financial Times"
-   }
-  },
-  {
-   "id": "20261212-1908-tel-aviv-rival-rallies",
-   "time": "2026-12-12T19:08:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Rival rallies fill central Tel Aviv: Netanyahu calls Eisenkot's cabinet 'a government of fraud and deception' at Kaplan, while bereaved and hostage families rally for it at Hostages Square.",
-   "ar": "تظاهرتان متقابلتان وسط تل أبيب: نتنياهو يصف حكومة آيزنكوت في شارع كابلان بأنها «حكومة تزوير وخداع»، فيما تتظاهر عائلات القتلى والرهائن دعماً لها في ساحة الرهائن.",
-   "source": {
-    "name": "The Jerusalem Post",
-    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917951"
    }
   }
  ]
