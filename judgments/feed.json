@@ -1,6 +1,636 @@
 {
- "updated": "2026-12-15T00:26:28Z",
+ "updated": "2026-12-15T09:22:42Z",
  "items": [
+  {
+   "id": "20261215-R2-lebanon-street-campaign-a-bid-for-a-price",
+   "time": "2026-12-15T09:20:00Z",
+   "round": "R2",
+   "theater": "lebanon",
+   "confidence": "moderate",
+   "head": {
+    "en": "Hezbollah's threat to widen its street campaign is more likely to end in bargaining for a political price than in the state withdrawing the Judicial Council referral, which Beirut says it cannot legally reverse.",
+    "ar": "يُرجَّح أن ينتهي تهديد حزب الله بتوسيع تحرّكه في الشارع إلى مساومة على ثمن سياسي، لا إلى تراجع الدولة عن إحالة الملف إلى المجلس العدلي، وهي إحالة تقول بيروت إنها لا تستطيع قانوناً العودة عنها."
+   },
+   "text": {
+    "en": "A journalist speaking to Al Hadath said the referral decree cannot be withdrawn under the constitution, the state will not back down, and Hezbollah's insistence on staying in the street shows \"it is looking for a price\"; any price touching the Taif Agreement, he said, would get no cover because all forces, Speaker Berri and Amal included, reject it. A guest analyst on Al Arabiya English went further, calling the campaign \"a coup against the government\" aimed ultimately at toppling it. Our assessment: with Amal outside the campaign, Hezbollah lacks the cover to topple the cabinet and will trade de-escalation for concessions on the explosives file. The coup reading rests on one unnamed analyst.",
+    "ar": "قال صحافي للحدث إن مرسوم الإحالة نافذ ولا يمكن سحبه دستورياً، وإن الدولة لن تتراجع ما دام حزب الله متمسكاً بمطالبه، وإن إصراره على البقاء في الشارع يدل على أنه «يبحث عن ثمن»؛ وأضاف أن أي ثمن يمسّ اتفاق الطائف لن يحظى بغطاء لأن كل القوى، ومنها الرئيس بري وحركة أمل، ترفضه. وذهب محلل ضيف على «العربية إنكليزي» أبعد، فوصف التحرك بأنه «انقلاب على الحكومة» هدفه النهائي إسقاطها. تقديرنا: مع بقاء أمل خارج التحرك، لا يملك حزب الله الغطاء لإسقاط الحكومة، وسيقايض التهدئة بتنازلات في ملف المتفجرات. أما القراءة البديلة، أي السعي إلى إسقاط الحكومة، فتستند إلى محلل واحد لم يُذكر اسمه."
+   },
+   "watch": {
+    "en": "Whether Amal joins the Justice Palace rally or any new street step, and whether the cabinet amends the referral decree in the coming days.",
+    "ar": "هل تنضمّ حركة أمل إلى التجمّع أمام قصر العدل أو إلى أي خطوة جديدة في الشارع، وهل يعدّل مجلس الوزراء مرسوم الإحالة في الأيام المقبلة."
+   },
+   "basis": [
+    {
+     "channel": "Al Hadath",
+     "title": {
+      "en": "Journalist: Israeli strikes on Lebanon confirm Tel Aviv's continued policy",
+      "ar": "صحافي: الضربات الإسرائيلية على لبنان تؤكد استمرار سياسة تل أبيب"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=C6kY4ExFf6Q",
+     "speaker": {
+      "en": "Journalist interviewed by Al Hadath (name not given)",
+      "ar": "صحافي في مقابلة مع الحدث (لم يُذكر اسمه)"
+     },
+     "quote": {
+      "en": "He threatens to widen the protests if the state does not back down on the file of referral to the Judicial Council",
+      "ar": "هو يهدد بتوسيع الاحتجاجات إذا لم تتراجع الدولة عن ملف إحالة إلى المجلس العدلي"
+     },
+     "at": "0:05",
+     "length": "5:38"
+    },
+    {
+     "channel": "Al Arabiya English",
+     "title": {
+      "en": "Is Hezbollah Attempting to Topple Lebanon's Government?",
+      "ar": "هل يحاول حزب الله إسقاط حكومة لبنان؟"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=WUnDJi7dzlY",
+     "speaker": {
+      "en": "Guest analyst on Al Arabiya English (name not given)",
+      "ar": "محلل ضيف على العربية إنكليزي (لم يُذكر اسمه)"
+     },
+     "quote": {
+      "en": "In what seems to be a coup against the government to say the least, it is not a basic demonstration",
+      "ar": "في ما يبدو انقلاباً على الحكومة على أقل تقدير، فهو ليس مجرد تظاهرة عادية"
+     },
+     "at": "0:57",
+     "length": "1:18"
+    }
+   ]
+  },
+  {
+   "id": "20261215-R2-lebanon-state-reopens-what-supporters-close",
+   "time": "2026-12-15T09:20:00Z",
+   "round": "R2",
+   "theater": "lebanon",
+   "confidence": "moderate",
+   "head": {
+    "en": "The state is now reversing Hezbollah supporters' closures within hours, reopening the central bank and Beirut's main roads, which pushes the party either to the 'unexpected steps' its MP threatened or to a pause.",
+    "ar": "باتت الدولة تُلغي خلال ساعات ما يُقفله مناصرو حزب الله، فأعادت فتح المصرف المركزي وطرق بيروت الرئيسية، ما يضع الحزب أمام خيارين: «الخطوات غير المتوقعة» التي هدّد بها نائبه، أو التريّث."
+   },
+   "text": {
+    "en": "MTV's morning press review said the Banque du Liban reopened \"by order of the state\" after the sit-in, and that MP Hassan Fadlallah announced street moves \"will expand with steps the authorities do not expect\". Al Arabiya reported that the army and security forces reopened the Ring bridge, Bechara al-Khoury and Salim Salam roads closed by Hezbollah supporters. Sky News Arabia framed the day as the party holding to escalation while Prime Minister Nawaf Salam stresses firmness. Our assessment: each closure that the security forces undo within hours lowers the return on road-blocking, so the next step is likely aimed at a target the army cannot simply clear, such as a ministry or a court. The alternative: the party scales back while talks on the explosives file proceed.",
+    "ar": "قالت جولة MTV الصباحية على الصحف إن مصرف لبنان أُعيد فتحه «بأمر من الدولة» بعد الاعتصام، وإن النائب حسن فضل الله أعلن أن التحركات في الشارع «ستتوسع بخطوات لا تتوقعها السلطة». وأفادت العربية بأن الجيش والقوى الأمنية أعادوا فتح جسر الرينغ وطريقي بشارة الخوري وسليم سلام التي أقفلها مناصرو حزب الله. وقدّمت سكاي نيوز عربية المشهد على أنه تمسّك من الحزب بالتصعيد مقابل تشديد رئيس الحكومة نواف سلام على الحزم. تقديرنا: كل إقفال تُلغيه القوى الأمنية خلال ساعات يُضعف جدوى قطع الطرق، فالخطوة التالية يُرجَّح أن تستهدف موقعاً لا يستطيع الجيش إخلاءه ببساطة، كوزارة أو محكمة. البديل: أن يخفّف الحزب تحركه بينما يتقدّم التفاوض على ملف المتفجرات."
+   },
+   "watch": {
+    "en": "The Justice Palace rally called for Tuesday: whether security forces keep it outside the building, and the next target the party names.",
+    "ar": "التجمّع المدعو إليه أمام قصر العدل يوم الثلاثاء: هل تُبقيه القوى الأمنية خارج المبنى، وما الهدف التالي الذي يعلنه الحزب."
+   },
+   "basis": [
+    {
+     "channel": "MTV Lebanon News",
+     "title": {
+      "en": "Press Review - 15/12/2026",
+      "ar": "جولة على الصحف - 15/12/2026"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=df4u763HDkg",
+     "speaker": {
+      "en": "MTV press review presenter",
+      "ar": "مقدّم جولة MTV على الصحف"
+     },
+     "quote": {
+      "en": "The bank is open by order of the state",
+      "ar": "المصرف مفتوح بأمر من الدولة"
+     },
+     "at": "0:17",
+     "length": "16:22"
+    },
+    {
+     "channel": "Al Arabiya",
+     "title": {
+      "en": "Morning News | For the first time in 6 months, Israel resumes strikes on secret Hezbollah sites in the Bekaa",
+      "ar": "أخبار الصباح | لأول مرة منذ 6 أشهر.. إسرائيل تعود لقصف مواقع سرية لحزب الله في البقاع"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=_sfapvlvEmM",
+     "speaker": {
+      "en": "Al Arabiya anchor",
+      "ar": "مذيع العربية"
+     },
+     "quote": {
+      "en": "opening roads closed by Hezbollah supporters in Beirut and the Bekaa",
+      "ar": "فتحة طرق أغلقها أنصار حزب الله في بيروت والبيقاع"
+     },
+     "at": "1:58",
+     "length": "13:49"
+    },
+    {
+     "channel": "Sky News Arabia",
+     "title": {
+      "en": "Trump hints at a possible military operation against Iran | Sky News Arabia special coverage",
+      "ar": "ترامب يلوّح بإمكانية شن عملية عسكرية ضد إيران | تغطية خاصة من سكاي نيوز عربية"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=uybly6t76vk",
+     "speaker": {
+      "en": "Sky News Arabia presenter",
+      "ar": "مقدّمة سكاي نيوز عربية"
+     },
+     "quote": {
+      "en": "The party holds to more escalation, and Salam stresses firmness in confronting the protests",
+      "ar": "الحزب يتمسك بمزيد من التصعيد وسلام يشدد على الحزم في مواجهة الاحتجاجات"
+     },
+     "at": "0:01:21",
+     "length": "2:56:50"
+    }
+   ]
+  },
+  {
+   "id": "20261215-R2-israel-eisenkot-iran-force-alone-not-enough",
+   "time": "2026-12-15T09:20:00Z",
+   "round": "R2",
+   "theater": "israel",
+   "confidence": "moderate",
+   "head": {
+    "en": "Eisenkot is likely to recast Israel's Iran policy around economic pressure alongside military action, as Israeli analysts now argue force alone will not topple a regime whose Revolutionary Guards own half the economy.",
+    "ar": "يُرجَّح أن يعيد آيزنكوت صياغة سياسة إسرائيل تجاه إيران حول الضغط الاقتصادي إلى جانب العمل العسكري، إذ يرى محللون إسرائيليون أن القوة وحدها لن تُسقط نظاماً يملك حرسه الثوري نصف الاقتصاد."
+   },
+   "text": {
+    "en": "Speaking to Iran International English, Israeli analyst Haviv Rettig Gur said what an Eisenkot government means for the war with Iran is \"not 100% clear to insiders\". Netanyahu's line, he said, was to bring the regime down by force; Israel has since found there is functionally no Iranian military beyond repression and missile crews hitting tankers, yet the IRGC owns \"half the GDP\" and the regime will not fall from pain alone, so \"just that military path probably isn't enough\". The programme's summary says he described Eisenkot's approach as closer to Trump's. Our assessment: Eisenkot will take an economic-pressure agenda to Mar-a-Lago next week rather than a strike plan. The alternative: Israeli military planners keep the strike option as leverage over Tehran's Hormuz attacks.",
+    "ar": "قال المحلل الإسرائيلي هافيف ريتيغ غور لـ«إيران إنترناشونال» الإنكليزية إن ما تعنيه حكومة آيزنكوت للحرب مع إيران «ليس واضحاً تماماً حتى للمطّلعين». وأوضح أن خط نتنياهو كان إسقاط النظام بالقوة، وأن إسرائيل وجدت منذ ذلك الحين أنه لا يوجد فعلياً جيش إيراني سوى أجهزة القمع وطواقم الصواريخ التي تضرب الناقلات، لكن الحرس الثوري يملك «نصف الناتج المحلي» والنظام لن يسقط بالألم وحده، لذلك «المسار العسكري وحده على الأرجح لا يكفي». ويقول ملخّص البرنامج إنه وصف مقاربة آيزنكوت بأنها أقرب إلى مقاربة ترامب. تقديرنا: سيحمل آيزنكوت إلى مارالاغو الأسبوع المقبل جدول ضغط اقتصادي لا خطة ضربة. البديل: أن يُبقي المخططون العسكريون الإسرائيليون خيار الضربة ورقةً في مواجهة هجمات طهران في هرمز."
+   },
+   "watch": {
+    "en": "Eisenkot's meeting with Trump at Mar-a-Lago next week: whether the readout names sanctions or economic measures before any military option.",
+    "ar": "لقاء آيزنكوت وترامب في مارالاغو الأسبوع المقبل: هل يذكر البيان العقوبات أو التدابير الاقتصادية قبل أي خيار عسكري."
+   },
+   "basis": [
+    {
+     "channel": "Iran International English",
+     "title": {
+      "en": "How Eisenkot could reshape Israel's strategy toward Iran",
+      "ar": "كيف قد يعيد آيزنكوت تشكيل استراتيجية إسرائيل تجاه إيران"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=couVG3ynYZQ",
+     "speaker": {
+      "en": "Haviv Rettig Gur, Israeli journalist and analyst",
+      "ar": "هافيف ريتيغ غور، صحافي ومحلل إسرائيلي"
+     },
+     "quote": {
+      "en": "And so just that military objective probably isn't, just that military path probably isn't enough.",
+      "ar": "ولذلك فإن هذا الهدف العسكري وحده على الأرجح لا، هذا المسار العسكري وحده على الأرجح لا يكفي."
+     },
+     "at": "3:52",
+     "length": "28:32"
+    }
+   ]
+  },
+  {
+   "id": "20261215-R2-iran-guarantees-demand-buys-time",
+   "time": "2026-12-15T09:20:00Z",
+   "round": "R2",
+   "theater": "iran",
+   "confidence": "moderate",
+   "head": {
+    "en": "Tehran's demand for written US guarantees before returning to talks is unlikely to be met, which leaves attacks on shipping as Iran's main lever while Trump keeps a military operation openly on the table.",
+    "ar": "لا يُرجَّح أن تُلبّى مطالبة طهران بضمانات أميركية مكتوبة قبل العودة إلى المفاوضات، ما يترك الهجمات على الملاحة ورقة إيران الأساسية فيما يُبقي ترامب خيار العملية العسكرية مطروحاً علناً."
+   },
+   "text": {
+    "en": "A researcher speaking to Al Hadath said Iran's cards, Hormuz, threats to navigation and its regional arms, \"have weakened greatly\" and the strategy \"failed\"; Iran itself broke the previous agreement and framework paper by targeting ships in Hormuz, its demand for guarantees is a bid to gain time or raise its terms, and the US administration \"will not agree to that\" (his reading). Sky News Arabia opened its coverage on Trump hinting at a military operation \"to settle the confrontation\" and asking whether escalation is back. Our assessment: with no guarantees coming, Tehran's choice narrows to more shipping attacks or quiet re-entry to talks; the Guards' rejection of the 72-hour offer points to the first. The alternative: a third-party channel produces a face-saving formula short of written guarantees.",
+    "ar": "قال باحث للحدث إن أوراق إيران، أي هرمز وتهديد الملاحة وأذرعها في المنطقة، «ضعفت بشكل كبير» وإن هذه الاستراتيجية «فشلت»؛ وإن إيران نفسها خرقت الاتفاق السابق والورقة الإطارية باستهداف السفن في هرمز، وإن مطالبتها بالضمانات محاولة لكسب الوقت أو رفع سقف شروطها، وإن الإدارة الأميركية «لن توافق على ذلك» (بحسب قراءته). وافتتحت سكاي نيوز عربية تغطيتها بتلويح ترامب بعملية عسكرية «لحسم المواجهة» متسائلة عن عودة خيار التصعيد. تقديرنا: في غياب الضمانات، يضيق خيار طهران بين مزيد من الهجمات على الملاحة أو عودة هادئة إلى التفاوض، ورفض الحرس عرض الساعات الـ72 يرجّح الخيار الأول. البديل: أن تنتج قناة وسيطة صيغة تحفظ ماء الوجه دون ضمانات مكتوبة."
+   },
+   "watch": {
+    "en": "New tanker strikes in or near Hormuz this week, and any mediator announcing a date for indirect talks.",
+    "ar": "ضربات جديدة على ناقلات في هرمز أو قربه هذا الأسبوع، وأي إعلان من وسيط عن موعد لمحادثات غير مباشرة."
+   },
+   "basis": [
+    {
+     "channel": "Al Hadath",
+     "title": {
+      "en": "Researcher: Iran has no pressure cards on America after losing the Strait of Hormuz",
+      "ar": "باحث: إيران لا تمتلك أي أوراق ضغط على أميركا بعد فقدانها مضيق هرمز"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=HwJ-EZFMXkg",
+     "speaker": {
+      "en": "Researcher interviewed by Al Hadath (name not given)",
+      "ar": "باحث في مقابلة مع الحدث (لم يُذكر اسمه)"
+     },
+     "quote": {
+      "en": "and we began to see that this strategy failed",
+      "ar": "وبدأنا نشهد بأن هذه الإسراتيجية فشلة"
+     },
+     "at": "1:22",
+     "length": "6:27"
+    },
+    {
+     "channel": "Sky News Arabia",
+     "title": {
+      "en": "Trump hints at a possible military operation against Iran | Sky News Arabia special coverage",
+      "ar": "ترامب يلوّح بإمكانية شن عملية عسكرية ضد إيران | تغطية خاصة من سكاي نيوز عربية"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=uybly6t76vk",
+     "speaker": {
+      "en": "Sky News Arabia presenter",
+      "ar": "مقدّمة سكاي نيوز عربية"
+     },
+     "quote": {
+      "en": "Has the escalation option returned?",
+      "ar": "هل عادة خيار التصعيد؟"
+     },
+     "at": "0:00:21",
+     "length": "2:56:50"
+    }
+   ]
+  },
+  {
+   "id": "20261215-R2-iraq-zaidi-holds-jurf-line-as-deadline-ends",
+   "time": "2026-12-15T09:20:00Z",
+   "round": "R2",
+   "theater": "iraq",
+   "confidence": "moderate",
+   "head": {
+    "en": "Prime Minister Ali al-Zaidi is likely to enforce Kataib Hezbollah's exit from Jurf al-Sakhar as the 15 December deadline ends, because the Coordination Framework has publicly backed the government's 'constitutional measures' rather than the faction.",
+    "ar": "يُرجَّح أن يفرض رئيس الوزراء علي الزيدي خروج كتائب حزب الله من جرف الصخر مع انتهاء المهلة في 15 كانون الأول، لأن الإطار التنسيقي أعلن دعمه «الإجراءات الدستورية» للحكومة لا الفصيل."
+   },
+   "text": {
+    "en": "Citing its sources, Al Arabiya said al-Zaidi told Coordination Framework leaders he \"will not back down\" on Kataib Hezbollah leaving Jurf al-Sakhar and that the faction is distributing investments to members who want to stay in case its PMF brigades 45, 46 and 47 are dissolved; the Framework's statement backed the government's constitutional measures and confining weapons to the state. A specialist on Al Hadath said al-Zaidi can do it, with popular, constitutional, regional and US backing. Our assessment: dissolving the three brigades is al-Zaidi's real lever, since it cuts salaries rather than requiring a fight. The alternative: the faction relocates fighters and keeps its facilities under another name.",
+    "ar": "نقلت العربية عن مصادرها أن الزيدي أبلغ قادة الإطار التنسيقي أنه «لن يتراجع» عن قرار خروج كتائب حزب الله من جرف الصخر المغلقة أمام سكانها منذ أكثر من 12 عاماً، وأن الكتائب توزّع استثمارات على عناصر يريدون البقاء تحسّباً لحلّ ألويتها 45 و46 و47 في الحشد الشعبي؛ وأيّد بيان الإطار الإجراءات الدستورية للحكومة وحصر السلاح بيد الدولة. وقال مختص للحدث إن الزيدي قادر إلى حد بعيد على ذلك بدعم شعبي ودستوري وإقليمي وأميركي، وإن إبقاء الميليشيا يعني فشل البرنامج الحكومي. تقديرنا: حلّ الألوية الثلاثة هو ورقة الزيدي الفعلية لأنه يقطع الرواتب بدل أن يستدعي مواجهة. البديل: أن تنقل الكتائب مقاتليها وتُبقي منشآتها تحت اسم آخر."
+   },
+   "watch": {
+    "en": "A federal deployment inside Jurf al-Sakhar after 15 December, or a PMF order dissolving brigades 45, 46 and 47.",
+    "ar": "انتشار قوات اتحادية داخل جرف الصخر بعد 15 كانون الأول، أو أمر من هيئة الحشد بحلّ الألوية 45 و46 و47."
+   },
+   "basis": [
+    {
+     "channel": "Al Arabiya",
+     "title": {
+      "en": "Morning News | Al-Zaidi challenges Kataib Hezbollah's influence: a decisive decision to vacate Jurf al-Sakhar or dissolve the brigades",
+      "ar": "أخبار الصباح | الزيدي يتحدى نفوذ كتائب حزب الله.. قرار حاسم لإخلاء جرف الصخر أو حل الألوية"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=e8f-yvIK4x8",
+     "speaker": {
+      "en": "Al Arabiya anchor, citing its sources",
+      "ar": "مذيع العربية نقلاً عن مصادرها"
+     },
+     "quote": {
+      "en": "that he will not back down from his decision",
+      "ar": "بأنه لن يتراجع عن قراره"
+     },
+     "at": "0:07",
+     "length": "5:06"
+    },
+    {
+     "channel": "Al Hadath",
+     "title": {
+      "en": "Specialist: Baghdad may pass the 2027 budget without the Kurdistan Region's approval",
+      "ar": "مختص: بغداد قد تمرر موازنة 2027 دون موافقة إقليم كردستان"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=MwdrbpS5QBU",
+     "speaker": {
+      "en": "Specialist interviewed by Al Hadath (name not given)",
+      "ar": "مختص في مقابلة مع الحدث (لم يُذكر اسمه)"
+     },
+     "quote": {
+      "en": "that he will not back down from the decision to remove Kataib Hezbollah",
+      "ar": "بأنه لن يترجع عن قرار اخراج كتائب حزب الله"
+     },
+     "at": "2:07",
+     "length": "5:42"
+    }
+   ]
+  },
+  {
+   "id": "20261215-R2-russia-europe-isolates-moscow-at-doral",
+   "time": "2026-12-15T09:20:00Z",
+   "round": "R2",
+   "theater": "russia",
+   "confidence": "moderate",
+   "head": {
+    "en": "European leaders used Trump's G20 to isolate Russia in the room, which narrows Trump's scope to close a Ukraine deal on Moscow's terms before the holiday pauses begin on 24 December.",
+    "ar": "استخدم القادة الأوروبيون قمة العشرين التي يستضيفها ترامب لعزل روسيا داخل القاعة، ما يضيّق هامش ترامب لإبرام اتفاق على أوكرانيا بشروط موسكو قبل بدء هدن الأعياد في 24 كانون الأول."
+   },
+   "text": {
+    "en": "A Reuters correspondent at Doral said the day's main takeaway was \"anger and frustration\": Britain, France, Germany, Australia and Canada demanded the war stop and named Putin \"the main impediment\"; Putin spoke briefly by video and signed off, leaving Sergei Lavrov in the room, and Zelensky was not invited. German Chancellor Friedrich Merz told Lavrov to his face that Russia leads the war \"without any success\" and has \"not won a single square kilometer of territory this year\" (his claim). Our assessment: a host who wants a deal now faces a bloc that has publicly tied any settlement to Russia's failure on the battlefield, so Washington is likely to settle for the holiday pauses rather than wider terms. The alternative: Trump presses Europe after the summit, bilaterally.",
+    "ar": "قال مراسل لرويترز في دورال إن الخلاصة الأبرز لليوم كانت «الغضب والإحباط»: طالبت بريطانيا وفرنسا وألمانيا وأستراليا وكندا بوقف الحرب ووصفت بوتين بأنه «العائق الرئيسي»؛ وتحدث بوتين قليلاً عبر الفيديو ثم غادر تاركاً سيرغي لافروف في القاعة، فيما لم يُدعَ زيلينسكي. وقال المستشار الألماني فريدريش ميرتس للافروف مباشرة إن روسيا تخوض الحرب «من دون أي نجاح» و«لم تكسب كيلومتراً مربعاً واحداً هذا العام» (بحسب قوله). تقديرنا: مضيف يريد اتفاقاً الآن يواجه كتلة ربطت علناً أي تسوية بفشل روسيا الميداني، لذلك يُرجَّح أن تكتفي واشنطن بهدن الأعياد بدل شروط أوسع. البديل: أن يضغط ترامب على الأوروبيين ثنائياً بعد القمة."
+   },
+   "watch": {
+    "en": "Whether the G20 final statement mentions Ukraine, and whether Moscow and Kyiv both confirm the 24-26 December pause.",
+    "ar": "هل يذكر البيان الختامي لقمة العشرين أوكرانيا، وهل تؤكد موسكو وكييف كلتاهما هدنة 24-26 كانون الأول."
+   },
+   "basis": [
+    {
+     "channel": "Reuters",
+     "title": {
+      "en": "Leaders demand end to Ukraine war at Trump's G20",
+      "ar": "القادة يطالبون بإنهاء حرب أوكرانيا في قمة العشرين التي يستضيفها ترامب"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=TLRM6jpBLI4",
+     "speaker": {
+      "en": "Reuters correspondent at Doral",
+      "ar": "مراسل رويترز في دورال"
+     },
+     "quote": {
+      "en": "They were all demanding that the war needed to stop and that Putin was the main impediment.",
+      "ar": "كانوا جميعاً يطالبون بوقف الحرب ويعتبرون بوتين العائق الرئيسي."
+     },
+     "at": "0:53",
+     "length": "2:35"
+    },
+    {
+     "channel": "Euronews",
+     "title": {
+      "en": "'How many more soldiers?': Merz confronts Lavrov over Ukraine war at G20 summit",
+      "ar": "«كم جندياً آخر؟»: ميرتس يواجه لافروف بشأن حرب أوكرانيا في قمة العشرين"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=oHzDA6V7hT0",
+     "speaker": {
+      "en": "Friedrich Merz, German Chancellor",
+      "ar": "فريدريش ميرتس، المستشار الألماني"
+     },
+     "quote": {
+      "en": "You have not won a single square kilometer of territory this year.",
+      "ar": "لم تكسبوا كيلومتراً مربعاً واحداً من الأراضي هذا العام."
+     },
+     "at": "0:15",
+     "length": "0:36"
+    }
+   ]
+  },
+  {
+   "id": "20261215-R2-china-xi-courts-trump-before-dinner",
+   "time": "2026-12-15T09:20:00Z",
+   "round": "R2",
+   "theater": "china",
+   "confidence": "moderate",
+   "head": {
+    "en": "Xi is courting Trump in public while attacking tariffs, crediting him with making the US 'great again', which signals Beijing wants the truce that expires on 10 January extended at tonight's dinner, with AI chips on the table.",
+    "ar": "يتودّد شي إلى ترامب علناً فيما يهاجم الرسوم الجمركية، فينسب إليه أنه جعل أميركا «عظيمة مجدداً»، ما يشير إلى أن بكين تريد تمديد الهدنة التي تنتهي في 10 كانون الثاني خلال عشاء الليلة، مع الرقائق الإلكترونية على الطاولة."
+   },
+   "text": {
+    "en": "Addressing the G20 through an interpreter, Xi Jinping said the right way to handle trade \"is not to restrict the trade, but to expand cooperation\" and that \"President Trump has been able to make the United States great again\". Bloomberg's Oliver Crook said the bilateral dinner would turn to AI chips and a possible extension of existing trade arrangements. A Reuters correspondent noted no extension of the truce capping tariffs at 20% has been announced, with expiry on 10 January. Our assessment: Beijing is pairing a public case against tariffs with personal praise to make an extension easy for Trump to grant, and will ask for chip-export relief in return. The alternative: Washington extends the truce but keeps chip controls off the table.",
+    "ar": "قال شي جينبينغ أمام قمة العشرين عبر الترجمة إن الطريقة الصحيحة للتعامل مع التجارة «ليست تقييدها بل توسيع التعاون»، وإن «الرئيس ترامب تمكّن من جعل الولايات المتحدة عظيمة مجدداً». وقال أوليفر كروك من بلومبرغ إن العشاء الثنائي سيتطرق إلى رقائق الذكاء الاصطناعي واحتمال تمديد الترتيبات التجارية القائمة. ولفت مراسل لرويترز إلى أنه لم يُعلن بعد تمديد الهدنة التي تحدّ الرسوم عند 20% وتنتهي في 10 كانون الثاني. تقديرنا: تقرن بكين حجتها العلنية ضد الرسوم بثناء شخصي لتسهيل منح ترامب التمديد، وستطلب في المقابل تخفيف قيود تصدير الرقائق. البديل: أن تمدّد واشنطن الهدنة وتُبقي قيود الرقائق خارج النقاش."
+   },
+   "watch": {
+    "en": "The readout of the 15 December dinner: length of any truce extension and any mention of chip-export licences.",
+    "ar": "بيان عشاء 15 كانون الأول: مدة أي تمديد للهدنة وأي إشارة إلى تراخيص تصدير الرقائق."
+   },
+   "basis": [
+    {
+     "channel": "South China Morning Post",
+     "title": {
+      "en": "Xi tells G20 leaders countries should expand cooperation, not restrict trade",
+      "ar": "شي لقادة العشرين: على الدول توسيع التعاون لا تقييد التجارة"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=xF3yaFj5DnA",
+     "speaker": {
+      "en": "Xi Jinping, President of China (English interpretation)",
+      "ar": "شي جينبينغ، رئيس الصين (ترجمة إنكليزية)"
+     },
+     "quote": {
+      "en": "President Trump has been able to make the United States great again.",
+      "ar": "الرئيس ترامب تمكّن من جعل الولايات المتحدة عظيمة مجدداً."
+     },
+     "at": "0:49",
+     "length": "1:15"
+    },
+    {
+     "channel": "Bloomberg Television",
+     "title": {
+      "en": "Trump Elevates Xi at G20 Summit",
+      "ar": "ترامب يرفع مكانة شي في قمة العشرين"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=vnbDufHjFzk",
+     "speaker": {
+      "en": "Oliver Crook, Bloomberg correspondent",
+      "ar": "أوليفر كروك، مراسل بلومبرغ"
+     },
+     "quote": {
+      "en": "This has been a really interesting summit for Xi Jinping.",
+      "ar": "كانت هذه قمة مثيرة للاهتمام فعلاً بالنسبة لشي جينبينغ."
+     },
+     "at": "0:00",
+     "length": "1:12"
+    },
+    {
+     "channel": "Reuters",
+     "title": {
+      "en": "Leaders demand end to Ukraine war at Trump's G20",
+      "ar": "القادة يطالبون بإنهاء حرب أوكرانيا في قمة العشرين التي يستضيفها ترامب"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=TLRM6jpBLI4",
+     "speaker": {
+      "en": "Reuters correspondent at Doral",
+      "ar": "مراسل رويترز في دورال"
+     },
+     "quote": {
+      "en": "They have not yet announced an extension of the trade truce.",
+      "ar": "لم يعلنوا بعد تمديد الهدنة التجارية."
+     },
+     "at": "2:20",
+     "length": "2:35"
+    },
+    {
+     "channel": "Arirang News",
+     "title": {
+      "en": "U.S., China leaders clash over tariffs on opening day of G20 Summit",
+      "ar": "زعيما الولايات المتحدة والصين يتصادمان بشأن الرسوم في اليوم الأول لقمة العشرين"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=wimfS_35XEM",
+     "speaker": {
+      "en": "Xi Jinping (English interpretation)",
+      "ar": "شي جينبينغ (ترجمة إنكليزية)"
+     },
+     "quote": {
+      "en": "It's important to build an open and inclusive environment for global growth.",
+      "ar": "من المهم بناء بيئة منفتحة وشاملة للنمو العالمي."
+     },
+     "at": "1:26",
+     "length": "2:22"
+    }
+   ]
+  },
+  {
+   "id": "20261215-R2-usa-louisiana-runoffs-show-gop-shortfall",
+   "time": "2026-12-15T09:20:00Z",
+   "round": "R2",
+   "theater": "usa",
+   "confidence": "moderate",
+   "head": {
+    "en": "Republicans' two Louisiana runoff wins came on vote shares about 20 points below Trump's in the same districts, a sign the party's turnout problem outlasts the midterms even where it gains seats.",
+    "ar": "جاء فوز الجمهوريين في جولتي الإعادة في لويزيانا بنسب أصوات تقلّ نحو 20 نقطة عمّا ناله ترامب في الدوائر نفسها، ما يدل على أن مشكلة التعبئة لدى الحزب تتجاوز الانتخابات النصفية حتى حيث يكسب مقاعد."
+   },
+   "text": {
+    "en": "On PBS NewsHour, Geoff Bennett reported that Republicans won two House runoffs in Louisiana for a net gain of one seat there. Amy Walter of the Cook Political Report cautioned that the Republican share was \"20 points less than what Trump got\" in those districts, and NPR's Tamara Keith pointed to Congress's outstanding work and more Senate confirmations before the year ends. Our assessment: a shortfall that large in safe seats means Republican leaders in Congress have less reason to tie themselves to Trump's agenda in the remaining weeks, which weighs on year-end votes such as the defence bill. The alternative: low runoff turnout depresses every party's share and says little about 2028.",
+    "ar": "أفاد جيف بينيت على PBS NewsHour بأن الجمهوريين فازوا في جولتي إعادة لمجلس النواب في لويزيانا بربح صافٍ لمقعد واحد هناك. ونبّهت إيمي والتر من «كوك بوليتيكال ريبورت» إلى أن حصة الجمهوريين كانت «أقل بعشرين نقطة مما ناله ترامب» في تلك الدوائر، وأشارت تمارا كيث من NPR إلى الأعمال العالقة أمام الكونغرس ومزيد من التثبيتات في مجلس الشيوخ قبل نهاية العام. تقديرنا: فارق بهذا الحجم في مقاعد مضمونة يقلّل دوافع القيادات الجمهورية في الكونغرس لربط نفسها بأجندة ترامب في الأسابيع المتبقية، ما يثقل على تصويتات نهاية العام كقانون الدفاع. البديل: أن ضعف الإقبال في جولات الإعادة يخفض حصص كل الأحزاب ولا يقول الكثير عن 2028."
+   },
+   "watch": {
+    "en": "House floor votes on the defence bill this week: the number of Republicans who break with the White House line.",
+    "ar": "تصويتات مجلس النواب على قانون الدفاع هذا الأسبوع: عدد الجمهوريين الذين يخرجون عن خط البيت الأبيض."
+   },
+   "basis": [
+    {
+     "channel": "PBS NewsHour",
+     "title": {
+      "en": "Tamara Keith and Amy Walter on what the Republican-led Congress accomplished",
+      "ar": "تمارا كيث وإيمي والتر حول ما أنجزه الكونغرس بقيادة الجمهوريين"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=PcLKGA6Xf0E",
+     "speaker": {
+      "en": "Amy Walter, Cook Political Report editor and publisher",
+      "ar": "إيمي والتر، رئيسة تحرير «كوك بوليتيكال ريبورت» وناشرته"
+     },
+     "quote": {
+      "en": "20 points less than what Trump got",
+      "ar": "أقل بعشرين نقطة مما ناله ترامب"
+     },
+     "at": "1:18",
+     "length": "8:16"
+    }
+   ]
+  },
+  {
+   "id": "20261215-R2-markets-stocks-priced-on-rates-and-ai-returns",
+   "time": "2026-12-15T09:20:00Z",
+   "round": "R2",
+   "theater": "markets",
+   "confidence": "moderate",
+   "head": {
+    "en": "Wall Street's slide is being driven by rates, inflation and doubts about returns on AI investment together, leaving a narrow market exposed to any hawkish signal into year-end.",
+    "ar": "يقود تراجع وول ستريت اجتماعُ الفوائد والتضخم والشكوك في عوائد الاستثمار في الذكاء الاصطناعي، ما يترك سوقاً ضيّقة القاعدة عرضة لأي إشارة متشددة حتى نهاية العام."
+   },
+   "text": {
+    "en": "On CNBC, Jessica Ettinger reported the Dow down 494 points and the S&P 500 down 81 at Monday's close, with Oracle rising only in initial after-hours trading; market guest Saira Malik attributed the weakness to rates, inflation and concerns about returns on AI investment. On Bloomberg Television before the close, Romaine Bostick described the S&P 500 down about 0.5% with \"only three sectors in the green\". Our assessment: when a strong AI earnings report cannot lift the index during regular trading, investors are pricing the cost of capital against AI spending, so bond yields rather than earnings will set the direction this week. The alternative: year-end rebalancing, not a change of view, explains the weak breadth.",
+    "ar": "أفادت جيسيكا إتينغر على CNBC بأن مؤشر داو جونز تراجع 494 نقطة وإس آند بي 500 تراجع 81 نقطة عند إقفال الإثنين، فيما ارتفع سهم أوراكل في التداولات الأولى بعد الإقفال فقط؛ وعزت ضيفة البرنامج سايرة مالك الضعف إلى الفوائد والتضخم والمخاوف من عوائد الاستثمار في الذكاء الاصطناعي. وقبل الإقفال، وصف رومين بوستيك على بلومبرغ تراجع إس آند بي 500 بنحو 0.5% مع «ثلاثة قطاعات فقط في المنطقة الخضراء». تقديرنا: حين لا يرفع تقرير أرباح قوي في الذكاء الاصطناعي المؤشر خلال التداول العادي، فالمستثمرون يسعّرون كلفة رأس المال مقابل الإنفاق على الذكاء الاصطناعي، لذا ستحدد عوائد السندات لا الأرباح الاتجاه هذا الأسبوع. البديل: أن إعادة توازن المحافظ في نهاية العام، لا تغيّر القناعات، تفسّر ضيق القاعدة."
+   },
+   "watch": {
+    "en": "Ten-year Treasury yields and Fed officials' remarks this week; whether the S&P 500 holds above Monday's close.",
+    "ar": "عوائد سندات الخزانة لعشر سنوات وتصريحات مسؤولي الاحتياطي الفدرالي هذا الأسبوع؛ وهل يبقى إس آند بي 500 فوق إقفال الإثنين."
+   },
+   "basis": [
+    {
+     "channel": "CNBC Television",
+     "title": {
+      "en": "Market Close: Stocks Fall, Oracle Jumps on Earnings, Jeep Parent Cuts Output",
+      "ar": "إقفال السوق: الأسهم تتراجع وأوراكل تقفز بفضل الأرباح والشركة الأم لجيب تخفض الإنتاج"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=qg9n5eKUnZw",
+     "speaker": {
+      "en": "Jessica Ettinger, CNBC business news anchor",
+      "ar": "جيسيكا إتينغر، مذيعة أخبار الأعمال في CNBC"
+     },
+     "quote": {
+      "en": "tumbling on Monday. The Dow was down 494 points.",
+      "ar": "تتهاوى يوم الإثنين. مؤشر داو كان منخفضاً 494 نقطة."
+     },
+     "at": "0:17",
+     "length": "3:30"
+    },
+    {
+     "channel": "Bloomberg Television",
+     "title": {
+      "en": "Stocks Slide as AI Concerns & Fed Rate Hikes Weigh on Markets",
+      "ar": "الأسهم تتراجع مع ضغط مخاوف الذكاء الاصطناعي ورفع الفوائد على الأسواق"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=u8-BWxBy1jA",
+     "speaker": {
+      "en": "Romaine Bostick, Bloomberg anchor",
+      "ar": "رومين بوستيك، مذيع بلومبرغ"
+     },
+     "quote": {
+      "en": "ONLY THREE SECTORS IN THE GREEN ON THE DAY.",
+      "ar": "ثلاثة قطاعات فقط في المنطقة الخضراء اليوم."
+     },
+     "at": "0:39",
+     "length": "1:29:52"
+    }
+   ]
+  },
+  {
+   "id": "20261215-R2-europe-bp-north-sea-exit-tests-uk-basin",
+   "time": "2026-12-15T09:20:00Z",
+   "round": "R2",
+   "theater": "europe",
+   "confidence": "low",
+   "head": {
+    "en": "BP's agreed sale of its North Sea business to Serica Energy for up to $3.6 billion moves Britain's ageing offshore basin into the hands of smaller operators, a test for Burnham's government on keeping investment there.",
+    "ar": "اتفاق بي بي على بيع أعمالها في بحر الشمال لشركة سيريكا إنرجي بما يصل إلى 3.6 مليارات دولار ينقل حوض بريطانيا البحري المتقادم إلى مشغّلين أصغر، وهو اختبار لحكومة برنهام في الحفاظ على الاستثمار فيه."
+   },
+   "text": {
+    "en": "France 24 reported \"the end of an era in the North Sea\": an agreement to sell BP's North Sea business to Serica Energy for up to $3.6 billion, not yet a completed exit, with output BP expects at about 80,000 barrels of oil equivalent a day. Chief executive Meg O'Neill framed the move as a capital-allocation choice and defended the decision. Our assessment: the sale shifts British upstream production to a mid-sized company, so investment in the basin now depends on whether a smaller operator finds the fiscal terms set by Burnham's government worth it. The alternative: a focused buyer invests more per barrel than BP did.",
+    "ar": "أعلنت فرانس 24 «نهاية حقبة في بحر الشمال»: اتفاق لبيع أعمال بي بي في بحر الشمال لشركة سيريكا إنرجي بما يصل إلى 3.6 مليارات دولار، من دون أن يكون الخروج قد اكتمل، مع إنتاج تتوقعه بي بي بنحو 80 ألف برميل مكافئ نفطي يومياً. وقدّمت الرئيسة التنفيذية ميغ أونيل الخطوة على أنها خيار في توزيع رأس المال ودافعت عنها. تقديرنا: ينقل البيع الإنتاج البريطاني إلى شركة متوسطة الحجم، فيصبح الاستثمار في الحوض رهناً بمدى جدوى الشروط المالية التي تحددها حكومة برنهام لمشغّل أصغر. البديل: أن يستثمر مشترٍ متخصص في البرميل أكثر مما فعلت بي بي."
+   },
+   "watch": {
+    "en": "Regulatory approval of the deal and any change to UK oil and gas taxation in the government's next fiscal statement.",
+    "ar": "الموافقة التنظيمية على الصفقة وأي تعديل لضرائب النفط والغاز البريطانية في البيان المالي المقبل للحكومة."
+   },
+   "basis": [
+    {
+     "channel": "FRANCE 24 English",
+     "title": {
+      "en": "BP inks $3.6 billion deal to exit North Sea production",
+      "ar": "بي بي توقّع صفقة بقيمة 3.6 مليارات دولار للخروج من إنتاج بحر الشمال"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=NPe8NlKBqFw",
+     "speaker": {
+      "en": "France 24 presenter",
+      "ar": "مقدّم فرانس 24"
+     },
+     "quote": {
+      "en": "Uh we begin with the end of an era in the North Sea.",
+      "ar": "نبدأ بنهاية حقبة في بحر الشمال."
+     },
+     "at": "0:04",
+     "length": "6:31"
+    }
+   ]
+  },
+  {
+   "id": "20261215-R2-europe-spain-transition-delays-eu-budget-summit",
+   "time": "2026-12-15T09:20:00Z",
+   "round": "R2",
+   "theater": "europe",
+   "confidence": "moderate",
+   "head": {
+    "en": "Brussels' decision to put off its budget summit at Spain's request ties the EU's budget timetable to Madrid's change of government, while Belgium's collapse leaves another member without a government able to commit to cuts.",
+    "ar": "قرار بروكسل تأجيل قمة الموازنة بطلب من إسبانيا يربط جدول موازنة الاتحاد الأوروبي بانتقال السلطة في مدريد، فيما يترك انهيار الحكومة البلجيكية دولة عضواً أخرى بلا حكومة قادرة على الالتزام بالتقشف."
+   },
+   "text": {
+    "en": "The Euronews morning bulletin reported that Belgian party leaders are \"scrambling to rebuild\" a coalition after the government's collapse, with a need \"to find 10 billion euros in savings by 2029\", and that Brussels put off its budget summit at Spain's request during \"the political transition in Spain\". Our assessment: two member states without settled governments at the same time slow every decision that needs unanimity, so the budget talks are likely to slip into the new year. The alternative: the delay is procedural and the summit resumes as soon as Madrid's new government is sworn in.",
+    "ar": "أفادت نشرة يورونيوز الصباحية بأن قادة الأحزاب البلجيكية «يسارعون إلى إعادة بناء» ائتلاف بعد انهيار الحكومة، مع الحاجة «إلى إيجاد 10 مليارات يورو من الوفر بحلول 2029»، وبأن بروكسل أرجأت قمة الموازنة بطلب من إسبانيا خلال «المرحلة الانتقالية السياسية في إسبانيا». تقديرنا: وجود دولتين عضوين بلا حكومتين مستقرتين في الوقت نفسه يبطئ كل قرار يتطلب الإجماع، لذا يُرجَّح أن تنزلق مفاوضات الموازنة إلى العام الجديد. البديل: أن يكون التأجيل إجرائياً وتُستأنف القمة فور أداء الحكومة الإسبانية الجديدة اليمين."
+   },
+   "watch": {
+    "en": "A new date for the EU budget summit and the swearing-in date of Spain's new government.",
+    "ar": "موعد جديد لقمة موازنة الاتحاد الأوروبي وموعد أداء الحكومة الإسبانية الجديدة اليمين."
+   },
+   "basis": [
+    {
+     "channel": "euronews",
+     "title": {
+      "en": "Latest news bulletin | December 15th, 2026 – Morning",
+      "ar": "آخر الأخبار | 15 كانون الأول 2026 – الصباح"
+     },
+     "date": "15 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=3QSrSco9JWU",
+     "speaker": {
+      "en": "Euronews bulletin narrator",
+      "ar": "معلّق نشرة يورونيوز"
+     },
+     "quote": {
+      "en": "the political transition in Spain",
+      "ar": "المرحلة الانتقالية السياسية في إسبانيا"
+     },
+     "at": "2:04",
+     "length": "4:49"
+    }
+   ]
+  },
   {
    "id": "20261215-R1-lebanon-street-campaign-turns-on-institutions",
    "time": "2026-12-15T00:23:00Z",
