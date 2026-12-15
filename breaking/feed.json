@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-15T10:07:39Z",
+ "updated": "2026-12-15T11:07:30Z",
  "items": [
+  {
+   "id": "20261215-1044-coalition-six-houthi-drones",
+   "time": "2026-12-15T10:44:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi-led coalition spokesman Turki al-Malki says air defences intercepted six Houthi drones on Tuesday, three launched toward the Riyadh area and three toward the kingdom's western region.",
+   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يقول إن الدفاعات الجوية اعترضت الثلاثاء ست مسيّرات حوثية، ثلاث منها أُطلقت نحو منطقة الرياض وثلاث نحو المنطقة الغربية للمملكة.",
+   "source": {
+    "name": "AFP via L'Orient Today",
+    "url": "https://today.lorientlejour.com/article/1557818/coalition-says-forces-intercept-6-drones-fired-by-houthis.html"
+   }
+  },
+  {
+   "id": "20261215-0959-koretskyi-ten-regions-hit",
+   "time": "2026-12-15T09:59:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukrainian Prime Minister Sergii Koretskyi says overnight Russian attacks damaged energy, transport, port and residential sites in ten regions, injuring 11 people including a child.",
+   "ar": "رئيس الوزراء الأوكراني سيرغي كوريتسكي يقول إن الهجمات الروسية ليلاً ألحقت أضراراً بمنشآت طاقة ونقل وموانئ ومبانٍ سكنية في عشر مناطق، وأصابت 11 شخصاً بينهم طفل.",
+   "source": {
+    "name": "Ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4195369-ten-regions-targeted-in-russian-attacks-overnight-11-people-injured-koretskyi.html"
+   }
+  },
+  {
+   "id": "20261215-0942-kallas-meets-lapid",
+   "time": "2026-12-15T09:42:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "EU foreign policy chief Kaja Kallas, meeting Foreign Minister Yair Lapid in Israel, says the new government wants 'change from the extremist policies' of its predecessor, opening a reset of EU ties.",
+   "ar": "مسؤولة السياسة الخارجية في الاتحاد الأوروبي كايا كالاس، خلال لقائها وزير الخارجية يائير لابيد في إسرائيل، تقول إن الحكومة الجديدة تريد «التغيير عن السياسات المتطرفة» لسابقتها، ما يفتح الباب لإعادة ضبط العلاقات مع الاتحاد.",
+   "source": {
+    "name": "AFP via France 24",
+    "url": "https://france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west"
+   }
+  },
+  {
+   "id": "20261215-0801-belta-largest-prisoner-swap",
+   "time": "2026-12-15T08:01:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "Belarus state agency Belta says the largest Russia-Ukraine prisoner exchange will take place in Belarus on 15–16 December; Trump says 1,702 prisoners from each side will be swapped.",
+   "ar": "وكالة «بيلتا» البيلاروسية الرسمية تقول إن أكبر تبادل للأسرى بين روسيا وأوكرانيا سيجري في بيلاروسيا يومي 15 و16 كانون الأول، وترامب يقول إن 1,702 أسير من كل جانب سيُبادَلون.",
+   "source": {
+    "name": "AFP via L'Orient Today",
+    "url": "https://today.lorientlejour.com/article/1557799/large-russia-ukraine-prisoner-swap-set-for-tuesday-wednesday-belarus-state-news.html"
+   }
+  },
   {
    "id": "20261215-0656-kfar-tebnit-strike",
    "time": "2026-12-15T06:56:00Z",
@@ -1530,42 +1578,6 @@
    "source": {
     "name": "Egyptian Presidency",
     "url": "https://x.com/AlsisiOfficial/status/2131695374448431161"
-   }
-  },
-  {
-   "id": "20261212-1046-ushakov-prisoners-dec-15-16",
-   "time": "2026-12-12T10:46:00Z",
-   "theater": "russia",
-   "status": "confirmed",
-   "en": "Kremlin aide Yuri Ushakov says Putin proposed the holiday ceasefires and the prisoner exchange, which Trump immediately backed, and that the prisoners will return home on 15–16 December.",
-   "ar": "مساعد الكرملين يوري أوشاكوف يقول إن بوتين هو من اقترح هدنتَي الأعياد وتبادل الأسرى الذي أيّده ترامب فوراً، وإن الأسرى سيعودون إلى ديارهم في 15 و16 كانون الأول.",
-   "source": {
-    "name": "AP",
-    "url": "https://abcnews.com/International/wireStory/zelenskyy-renews-invitation-trump-visit-ukraine-holiday-ceasefires-138867666"
-   }
-  },
-  {
-   "id": "20261212-1022-aoun-army-unity",
-   "time": "2026-12-12T10:22:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "President Joseph Aoun says the army is the main pillar protecting Lebanon and its unity and rallying behind it is a national duty, on the anniversary of General François al-Hajj's killing.",
-   "ar": "الرئيس جوزاف عون يؤكد أن الجيش ركيزة أساسية في حماية الوطن ووحدته وأن الالتفاف حوله واجب وطني، في ذكرى استشهاد العميد فرنسوا الحاج.",
-   "source": {
-    "name": "Al-Modon",
-    "url": "https://www.almodon.com/politics/2026/12/12/%D8%B9%D9%88%D9%86-%D9%8A%D8%AF%D8%B9%D9%88-%D9%84%D9%84%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D9%81-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%88%D9%8A-%D8%AD%D8%B1%D8%A7%D9%83%D9%86%D8%A7-%D8%B3%D9%8A%D8%A8%D9%82%D9%89-%D8%B3%D9%84%D9%85%D9%8A%D8%A7"
-   }
-  },
-  {
-   "id": "20261212-1009-irgc-supertanker-mine",
-   "time": "2026-12-12T10:09:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards navy says a supertanker carrying over 2 million barrels of crude hit a mine overnight south of the Strait of Hormuz, damaging its engine room; no independent confirmation.",
-   "ar": "بحرية الحرس الثوري الإيراني تقول إن ناقلة عملاقة تحمل أكثر من مليوني برميل من النفط الخام اصطدمت ليلاً بلغم جنوب مضيق هرمز ما ألحق أضراراً بغرفة محركاتها؛ ولا تأكيد مستقلاً.",
-   "source": {
-    "name": "APA",
-    "url": "https://en.apa.az/asia/irgc-supertanker-that-struck-mine-overnight-was-carrying-over-2-million-barrels-of-crude-oil-541835"
    }
   }
  ]
