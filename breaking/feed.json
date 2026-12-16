@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-16T00:07:38Z",
+ "updated": "2026-12-16T03:07:32Z",
  "items": [
+  {
+   "id": "20261216-0206-asia-shares-slide",
+   "time": "2026-12-16T02:06:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Asian shares slide as MSCI's Asia-Pacific index falls 1.9% to its lowest since April; Taiwan drops 3% and the Nikkei and Kospi lose more than 2%.",
+   "ar": "الأسهم الآسيوية تتراجع بحدّة: مؤشر MSCI لآسيا والمحيط الهادئ يهبط 1.9% إلى أدنى مستوى منذ نيسان، وتايوان تخسر 3%، ونيكاي وكوسبي يتراجعان أكثر من 2%.",
+   "source": {
+    "name": "Reuters via AOL",
+    "url": "https://www.aol.com/articles/asian-stocks-fall-sharply-worries-020653000.html"
+   }
+  },
   {
    "id": "20261215-2213-comey-grand-jury-declined",
    "time": "2026-12-15T22:13:00Z",
@@ -81,6 +93,18 @@
    "source": {
     "name": "Reuters via Arab News",
     "url": "https://www.arabnews.com/middle-east/iran-taking-concrete-steps-to-break-us-blockade-top-security-official-rezaei-says-3016611"
+   }
+  },
+  {
+   "id": "20261215-2018-iraq-disbands-kh-brigades",
+   "time": "2026-12-15T20:18:00Z",
+   "theater": "iraq",
+   "status": "confirmed",
+   "en": "Iraqi Prime Minister Ali al-Zaidi orders three Kataib Hezbollah-linked brigades disbanded and gives their fighters 72 hours to register elsewhere; the group calls it an 'impulsive' breach of a deal.",
+   "ar": "رئيس الوزراء العراقي علي الزيدي يأمر بحلّ ثلاثة ألوية مرتبطة بكتائب حزب الله ويمهل عناصرها 72 ساعة للالتحاق بقيادة أخرى، والكتائب تصف القرار بـ«المتسرّع» وتعتبره خرقاً لاتفاق.",
+   "source": {
+    "name": "Rudaw",
+    "url": "https://www.rudaw.net/english/categories/iraq/1080624/sistani-linked-pmf-unit-to-absorb-kata-ib-hezbollah-brigades-as-group-accuses-zaidi-of"
    }
   },
   {
@@ -1564,30 +1588,6 @@
    "ar": "الجمهوريون يفوزون بجولتَي الإعادة في لويزيانا، آخر سباقات مجلس النواب الأميركي في الانتخابات النصفية: غايب فيرمنت يفوز بالدائرة الخامسة وبليك ميغيز بالسادسة، بحسب «أسوشيتد برس».",
    "source": {
     "name": "AP"
-   }
-  },
-  {
-   "id": "20261213-0255-trump-cuba-not-yet",
-   "time": "2026-12-13T02:55:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump says he is 'not thinking about' military action on Cuba 'quite yet' but that Cuba is 'in dire trouble' and 'something will probably happen' there before long.",
-   "ar": "ترامب يقول إنه «لا يفكّر بعد» في عمل عسكري ضد كوبا، لكن كوبا «في ورطة كبيرة» و«شيء ما سيحدث على الأرجح» هناك في وقت غير بعيد.",
-   "source": {
-    "name": "AFP via Gulf News",
-    "url": "https://gulfnews.com/world/americas/trump-says-not-considering-military-action-on-cuba-quite-yet-1.500781819"
-   }
-  },
-  {
-   "id": "20261213-0021-araghchi-libya",
-   "time": "2026-12-13T00:21:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iranian Foreign Minister Abbas Araghchi arrives in Tripoli with a political and economic delegation, the first visit by an Iranian foreign minister to Libya since 2011, per Iran International.",
-   "ar": "وزير الخارجية الإيراني عباس عراقجي يصل إلى طرابلس على رأس وفد سياسي واقتصادي، في أول زيارة لوزير خارجية إيراني إلى ليبيا منذ 2011، بحسب «إيران إنترناشونال».",
-   "source": {
-    "name": "Iran International",
-    "url": "https://www.iranintl.com/en/202612137110"
    }
   }
  ]
