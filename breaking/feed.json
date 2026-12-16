@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:07:35Z",
+ "updated": "2026-12-16T17:07:22Z",
  "items": [
   {
    "id": "20261216-1534-ny-ag-investigates-nvidia",
@@ -14,15 +14,27 @@
    }
   },
   {
+   "id": "20261216-1534-scotus-nj-magazine-ban",
+   "time": "2026-12-16T15:34:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US Supreme Court agrees to hear New Jersey's case on its ban on gun magazines holding more than 10 rounds; 15 states and Washington DC limit magazine size.",
+   "ar": "المحكمة العليا الأميركية توافق على النظر في قضية نيوجيرسي بشأن حظرها مخازن الأسلحة التي تتسع لأكثر من 10 طلقات؛ و15 ولاية إضافةً إلى العاصمة واشنطن تقيّد سعة المخازن.",
+   "source": {
+    "name": "AP",
+    "url": "https://www.clickorlando.com/news/politics/2026/12/16/supreme-court-will-weigh-state-bans-on-large-capacity-magazines-in-the-latest-major-gun-case/"
+   }
+  },
+  {
    "id": "20261216-1458-israeli-shell-un-facility-syria",
    "time": "2026-12-16T14:58:00Z",
    "theater": "mideast",
    "status": "confirmed",
-   "en": "The Israeli army says one of its artillery shells strayed and hit a UN facility in its buffer zone in southern Syria; Israeli media report two killed and about 15 injured.",
-   "ar": "الجيش الإسرائيلي يقول إن قذيفة مدفعية تابعة له انحرفت وأصابت منشأة للأمم المتحدة في المنطقة العازلة التي يسيطر عليها جنوب سوريا، ووسائل إعلام إسرائيلية تتحدث عن قتيلين ونحو 15 جريحاً.",
+   "en": "UN chief Guterres says Israeli artillery fire killed two Nepalese UN peacekeepers and wounded 12 at their Golan Heights position in southern Syria; Israel calls the strike inadvertent and apologises to Nepal.",
+   "ar": "الأمين العام للأمم المتحدة غوتيريش يقول إن قصفاً مدفعياً إسرائيلياً قتل جنديين نيباليين من قوات حفظ السلام وجرح 12 في موقعهم بالجولان جنوب سوريا، وإسرائيل تصف الضربة بغير المتعمّدة وتعتذر للنيبال.",
    "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-errant-israeli-shell-hit-un-facility-in-syria-2-reported-killed"
+    "name": "BBC via Yahoo News",
+    "url": "https://www.yahoo.com/news/world/articles/two-un-peacekeepers-killed-israeli-164818196.html"
    }
   },
   {
@@ -1636,54 +1648,6 @@
    "source": {
     "name": "Anadolu",
     "url": "https://www.aa.com.tr/en/middle-east/jordan-s-foreign-minister-urges-israeli-counterpart-to-address-disastrous-consequences-of-netanyahu-s-policies/4157625"
-   }
-  },
-  {
-   "id": "20261213-1701-gaza-six-killed-sunday",
-   "time": "2026-12-13T17:01:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Israeli strikes killed seven Palestinians in Gaza on Sunday, including a seven-year-old girl east of Deir al-Balah, Gaza's civil defence says; Israel's army says it targeted a militant.",
-   "ar": "غارات إسرائيلية قتلت سبعة فلسطينيين في غزة يوم الأحد، بينهم طفلة في السابعة شرق دير البلح، بحسب الدفاع المدني في غزة؛ والجيش الإسرائيلي يقول إنه استهدف مسلحاً.",
-   "source": {
-    "name": "AFP via Free Malaysia Today",
-    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/14/gaza-civil-defence-says-israeli-strikes-kill-7-including-young-girl"
-   }
-  },
-  {
-   "id": "20261213-1637-xi-arrives-miami-g20",
-   "time": "2026-12-13T16:37:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "Chinese President Xi Jinping arrives in Florida for the G20 summit in Miami with Foreign Minister Wang Yi and Vice Premier He Lifeng, Chinese state media say; he is due to meet Trump.",
-   "ar": "الرئيس الصيني شي جين بينغ يصل إلى فلوريدا لحضور قمة مجموعة العشرين في ميامي برفقة وزير الخارجية وانغ يي ونائب رئيس الوزراء هي ليفنغ، وفق الإعلام الرسمي الصيني، ومن المقرر أن يلتقي ترامب.",
-   "source": {
-    "name": "AFP via Arab News",
-    "url": "https://www.arabnews.com/world/xi-arrives-in-miami-for-g20-meeting-chinese-state-media-3016340"
-   }
-  },
-  {
-   "id": "20261213-1618-irgc-claims-mqm170-qeshm",
-   "time": "2026-12-13T16:18:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards say they captured a US MQM-170 drone intact near Qeshm Island using electronic warfare, their 12th such capture; no US comment.",
-   "ar": "الحرس الثوري الإيراني يقول إنه استولى على مسيّرة أميركية من طراز MQM-170 سليمة قرب جزيرة قشم بواسطة الحرب الإلكترونية، وهي الثانية عشرة من نوعها؛ ولا تعليق أميركياً.",
-   "source": {
-    "name": "Mehr News",
-    "url": "https://en.mehrnews.com/news/250097/IRGC-hunts-12th-US-MQM-170-drone-over-Qeshm-Island"
-   }
-  },
-  {
-   "id": "20261213-1609-liberman-conscription-60-days",
-   "time": "2026-12-13T16:09:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Defence Minister Avigdor Liberman names ex-air force chief Eliezer Shkedi to draft a new military conscription framework within 60 days, to become a government bill, per Times of Israel.",
-   "ar": "وزير الدفاع الإسرائيلي أفيغدور ليبرمان يكلّف قائد سلاح الجو السابق إليعازر شكيدي صياغة إطار جديد للتجنيد العسكري خلال 60 يوماً ليتحوّل إلى مشروع قانون حكومي، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/meeting-idf-chief-liberman-sets-plan-to-draft-conscription-bill-within-60-days/"
    }
   }
  ]
