@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-16T09:07:14Z",
+ "updated": "2026-12-16T10:07:48Z",
  "items": [
+  {
+   "id": "20261216-0956-idf-medical-profile-70",
+   "time": "2026-12-16T09:56:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "The Israeli army creates a new medical profile, 70, to let some recruits rated 64 serve in combat roles, saying it urgently needs about 12,000 more soldiers (per Times of Israel).",
+   "ar": "الجيش الإسرائيلي يستحدث تصنيفاً طبياً جديداً (70) يتيح لبعض المجنّدين المصنّفين 64 الخدمة في وحدات قتالية، ويقول إنه يحتاج بشكل عاجل إلى نحو 12,000 جندي إضافي («تايمز أوف إسرائيل»).",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/amid-personnel-shortages-idf-launches-new-medical-profile-to-allow-more-troops-into-combat-service/"
+   }
+  },
+  {
+   "id": "20261216-0929-iran-army-preemptive-us-ships",
+   "time": "2026-12-16T09:29:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iranian army strategic studies chief Ahmadreza Pourdastan says Iran may soon carry out a preemptive operation against US ships enforcing the blockade of its southern ports.",
+   "ar": "رئيس مركز الدراسات الاستراتيجية في الجيش الإيراني أحمد رضا بوردستان يقول إن إيران قد تنفّذ قريباً عملية استباقية ضد السفن الأميركية التي تفرض الحصار على موانئها الجنوبية.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/tehran-may-soon-launch-preemptive-attack-on-us-ships-enforcing-blockade-iranian-army-official-says/"
+   }
+  },
   {
    "id": "20261216-0742-kharkiv-missile-strike",
    "time": "2026-12-16T07:42:00Z",
@@ -35,6 +59,18 @@
    "source": {
     "name": "Censor.net",
     "url": "https://censor.net/en/news/4038935/enemy-attacked-ukraine-with-ballistic-missiles-and-140-drones-116-uavs-were-shot-down-air-force"
+   }
+  },
+  {
+   "id": "20261216-0715-iran-navy-tanker-mine-fire",
+   "time": "2026-12-16T07:15:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's navy says another oil tanker struck a naval mine east of the Strait of Hormuz, caught fire and cannot move; it names no vessel and gives no independent confirmation.",
+   "ar": "البحرية الإيرانية تقول إن ناقلة نفط أخرى اصطدمت بلغم بحري شرق مضيق هرمز واشتعلت فيها النيران وباتت عاجزة عن الحركة، من دون تسمية السفينة أو أي تأكيد مستقل.",
+   "source": {
+    "name": "Tasnim via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/irans-navy-says-tanker-struck-naval-mine-in-strait-of-hormuz/"
    }
   },
   {
@@ -1601,30 +1637,6 @@
    "source": {
     "name": "Channel 14 via Kurdistan24",
     "url": "https://www.kurdistan24.net/en/story/959794/channel-14-eisenkot-withholds-approval-of-iran-strike-plans"
-   }
-  },
-  {
-   "id": "20261213-1007-oct7-inquiry-monday",
-   "time": "2026-12-13T10:07:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Prime Minister Gadi Eisenkot tells Supreme Court President Isaac Amit that the cabinet will approve a state commission of inquiry into 7 October on Monday, his office says.",
-   "ar": "رئيس الوزراء الإسرائيلي غادي آيزنكوت يُبلغ رئيس المحكمة العليا يتسحاق عميت أن الحكومة ستقرّ يوم الاثنين تشكيل لجنة تحقيق رسمية في أحداث 7 تشرين الأول، بحسب مكتبه.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-cabinet-to-approve-october-7-state-commission-of-inquiry-tomorrow"
-   }
-  },
-  {
-   "id": "20261213-0919-putin-sarmat-operational",
-   "time": "2026-12-13T09:19:00Z",
-   "theater": "russia",
-   "status": "confirmed",
-   "en": "Putin says Russia has put the nuclear-capable Sarmat intercontinental ballistic missile into operational service, meeting his end-2026 deployment target.",
-   "ar": "بوتين يعلن أن روسيا أدخلت صاروخ «سارمات» الباليستي العابر للقارات والقادر على حمل رؤوس نووية إلى الخدمة العملانية، تنفيذاً لهدف نشره قبل نهاية 2026.",
-   "source": {
-    "name": "Reuters via The Moscow Times",
-    "url": "https://www.themoscowtimes.com/2026/12/13/putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service-tass-a812514"
    }
   }
  ]
