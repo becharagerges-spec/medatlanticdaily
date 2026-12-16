@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-16T11:07:44Z",
+ "updated": "2026-12-16T12:07:48Z",
  "items": [
+  {
+   "id": "20261216-1119-syria-saudi-joint-training",
+   "time": "2026-12-16T11:19:00Z",
+   "theater": "mideast",
+   "status": "confirmed",
+   "en": "Syria's Defence Ministry says it will soon launch joint military training with Saudi Arabia, including counterterrorism and border protection, a month after the two signed a defence agreement.",
+   "ar": "وزارة الدفاع السورية تعلن أنها ستطلق قريباً تدريبات عسكرية مشتركة مع السعودية تشمل مكافحة الإرهاب وحماية الحدود، بعد شهر على توقيع البلدين اتفاقية دفاعية.",
+   "source": {
+    "name": "SANA via L'Orient Today",
+    "url": "https://today.lorientlejour.com/article/1557950/syria-announces-joint-military-training-with-saudi-arabia.html"
+   }
+  },
+  {
+   "id": "20261216-1108-nassar-judiciary-no-retreat",
+   "time": "2026-12-16T11:08:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Justice Minister Adel Nassar tells Hezbollah there is 'no retreat' from government decisions, says the judiciary targets no community and that road-blockers, not the law, undermine stability.",
+   "ar": "وزير العدل عادل نصّار يقول لحزب الله «لا تراجع» عن قرارات الحكومة، وإن القضاء لا يستهدف أي مكوّن، وإن قاطعي الطرق لا القانون هم من يضربون الاستقرار.",
+   "source": {
+    "name": "Daily Beirut",
+    "url": "https://dailybeirut.com/en/lebanon-news/justice-minister-to-hezbollah-we-will-not-back-down-the-judiciary-is-not-against/"
+   }
+  },
   {
    "id": "20261216-1103-houthis-claim-saudi-strike-dhale",
    "time": "2026-12-16T11:03:00Z",
@@ -26,6 +50,18 @@
    }
   },
   {
+   "id": "20261216-1031-idf-interceptor-own-troops-lebanon",
+   "time": "2026-12-16T10:31:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "The Israeli army says it mistakenly fired an interceptor missile at its own troops in southern Lebanon overnight after a misidentification, and is investigating; no casualties are reported.",
+   "ar": "الجيش الإسرائيلي يقول إنه أطلق خطأً صاروخاً اعتراضياً على قواته في جنوب لبنان ليلاً بسبب خطأ في التشخيص، ويحقق في الحادث؛ ولم يُبلَّغ عن إصابات.",
+   "source": {
+    "name": "L'Orient Today",
+    "url": "https://today.lorientlejour.com/article/1557941/israeli-army-retrieves-citizen-who-crossed-into-ras-naqoura-mistakenly-fires-on-one-of-its-units.html"
+   }
+  },
+  {
    "id": "20261216-1019-amit-oct7-inquiry-candidates",
    "time": "2026-12-16T10:19:00Z",
    "theater": "israel",
@@ -47,6 +83,18 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/amid-personnel-shortages-idf-launches-new-medical-profile-to-allow-more-troops-into-combat-service/"
+   }
+  },
+  {
+   "id": "20261216-0947-pow-swap-gomel-3404",
+   "time": "2026-12-16T09:47:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "US envoys Steve Witkoff and Jared Kushner arrive in Gomel, Belarus, for the second day of the war's largest prisoner swap, which Kushner says frees 3,404 prisoners of war.",
+   "ar": "المبعوثان الأميركيان ستيف ويتكوف وجاريد كوشنر يصلان إلى غوميل في بيلاروسيا لليوم الثاني من أكبر عملية تبادل أسرى في الحرب، ويقول كوشنر إنها تحرّر 3,404 أسرى حرب.",
+   "source": {
+    "name": "AFP via Daily Sabah",
+    "url": "https://www.dailysabah.com/world/with-us-envoys-watching-ukraine-russia-complete-largest-pow-swap/news"
    }
   },
   {
@@ -1601,42 +1649,6 @@
    "source": {
     "name": "AP via News4JAX",
     "url": "https://www.news4jax.com/news/world/2026/12/13/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church-including-new-york-city-archbishop/"
-   }
-  },
-  {
-   "id": "20261213-1202-gcc-taiz-siege",
-   "time": "2026-12-13T12:02:00Z",
-   "theater": "gulf",
-   "status": "reported",
-   "en": "GCC Secretary-General Jasem Albudaiwi calls the Houthis' continued siege of Yemen's Taiz a humanitarian crime and urges the world to force them to lift it, per Iran International.",
-   "ar": "الأمين العام لمجلس التعاون الخليجي جاسم البديوي يصف استمرار حصار الحوثيين لمدينة تعز اليمنية بالجريمة الإنسانية ويدعو المجتمع الدولي إلى إلزامهم برفعه، بحسب «إيران إنترناشونال».",
-   "source": {
-    "name": "Iran International",
-    "url": "https://www.iranintl.com/en/liveblog/202612126297"
-   }
-  },
-  {
-   "id": "20261213-1140-zelensky-warns-welcoming-russia",
-   "time": "2026-12-13T11:40:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelensky urges partners not to welcome Russia back onto the world stage, saying it fired about 1,740 drones, 1,500 glide bombs and over 80 missiles at Ukraine this week.",
-   "ar": "زيلينسكي يدعو الشركاء إلى عدم استقبال روسيا مجدداً على الساحة الدولية، مشيراً إلى أنها أطلقت هذا الأسبوع نحو 1,740 مسيّرة و1,500 قنبلة موجّهة وأكثر من 80 صاروخاً على أوكرانيا.",
-   "source": {
-    "name": "AP via ITV News",
-    "url": "https://www.itv.com/news/2026-12-13/zelenskyy-warns-partners-against-welcoming-russia-back"
-   }
-  },
-  {
-   "id": "20261213-1136-lapid-dublin-madrid",
-   "time": "2026-12-13T11:36:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Foreign Minister Yair Lapid, taking office in Jerusalem, says Israel will reopen its embassy in Dublin and return an ambassador to Madrid, and calls West Bank attackers criminals.",
-   "ar": "وزير الخارجية الإسرائيلي يائير لابيد، لدى تسلّمه مهامه في القدس، يعلن إعادة فتح السفارة في دبلن وإعادة سفير إلى مدريد، ويصف المعتدين على فلسطينيي الضفة الغربية بالمجرمين.",
-   "source": {
-    "name": "AFP via Arab News",
-    "url": "https://www.arabnews.com/middle-east/israeli-fm-vows-new-approach-deplores-west-bank-attacks-3016308"
    }
   }
  ]
