@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-16T07:07:42Z",
+ "updated": "2026-12-16T08:07:40Z",
  "items": [
+  {
+   "id": "20261216-0730-saudi-intercepts-cruise-missile",
+   "time": "2026-12-16T07:30:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says air defences intercepted a cruise missile the Houthis launched toward the Riyadh region on Wednesday.",
+   "ar": "التحالف بقيادة السعودية يعلن أن الدفاعات الجوية اعترضت صاروخ كروز أطلقه الحوثيون باتجاه منطقة الرياض يوم الأربعاء.",
+   "source": {
+    "name": "Reuters via ThePrint",
+    "url": "https://theprint.in/world/saudi-arabia-intercepts-cruise-missile-launched-by-yemens-houthis-towards-riyadh/3128022/"
+   }
+  },
+  {
+   "id": "20261216-0723-russia-140-drones-ukraine",
+   "time": "2026-12-16T07:23:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukraine's Air Force says Russia attacked overnight with ballistic missiles and 140 drones, 75 of them jet-powered Shaheds; 116 were downed or neutralised, with hits at 20 locations.",
+   "ar": "سلاح الجو الأوكراني يعلن أن روسيا هاجمت ليلاً بصواريخ باليستية و140 مسيّرة، منها 75 «شاهد» نفاثة؛ أُسقطت أو حُيّدت 116، وسُجّلت إصابات في 20 موقعاً.",
+   "source": {
+    "name": "Censor.net",
+    "url": "https://censor.net/en/news/4038935/enemy-attacked-ukraine-with-ballistic-missiles-and-140-drones-116-uavs-were-shot-down-air-force"
+   }
+  },
   {
    "id": "20261216-0636-eisenkot-jerusalem-riot-red-line",
    "time": "2026-12-16T06:36:00Z",
@@ -11,6 +35,18 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-attacks-on-arabs-during-protest-last-night-crossed-red-line-we-will-not-allow-anarchy-in-the-streets/"
+   }
+  },
+  {
+   "id": "20261216-0503-xi-trump-chip-cooperation",
+   "time": "2026-12-16T05:03:00Z",
+   "theater": "china",
+   "status": "reported",
+   "en": "China's readout says Xi and Trump agreed to cooperate on semiconductors at a G20 dinner in Florida and Trump expressed willingness to export more chips to China, per Xinhua.",
+   "ar": "البيان الصيني يقول إن شي وترامب اتفقا على التعاون في أشباه الموصلات خلال عشاء على هامش قمة العشرين في فلوريدا، وإن ترامب أبدى استعداده لتصدير مزيد من الرقائق إلى الصين، بحسب «شينخوا».",
+   "source": {
+    "name": "Xinhua via Bloomingbit",
+    "url": "https://en.bloomingbit.io/feed/news/126702"
    }
   },
   {
