@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-16T10:07:48Z",
+ "updated": "2026-12-16T11:07:44Z",
  "items": [
+  {
+   "id": "20261216-1103-houthis-claim-saudi-strike-dhale",
+   "time": "2026-12-16T11:03:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "The Houthi-run health ministry claims a Saudi attack on Bedouin tents in Yemen's Al-Dhale province killed 13 people, including eight children; residents told Reuters there were no airstrikes.",
+   "ar": "وزارة الصحة التابعة للحوثيين تزعم أن هجوماً سعودياً على خيام بدو في محافظة الضالع اليمنية قتل 13 شخصاً بينهم ثمانية أطفال، فيما قال سكان لرويترز إنه لم تقع غارات.",
+   "source": {
+    "name": "Reuters via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/houthis-claim-13-killed-in-saudi-attack-on-bedouin-tents-in-south-central-yemen/"
+   }
+  },
+  {
+   "id": "20261216-1040-gaza-strike-hamas-official-son",
+   "time": "2026-12-16T10:40:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Palestinian media say an Israeli strike on an apartment near Nuseirat in central Gaza killed Abdel Rahman Abu Awan, son of Hamas political bureau official Kamal Abu Awan; the Israeli army has not commented.",
+   "ar": "وسائل إعلام فلسطينية تقول إن غارة إسرائيلية على شقة قرب النصيرات وسط غزة قتلت عبد الرحمن أبو عون، نجل عضو المكتب السياسي لحماس كمال أبو عون، والجيش الإسرائيلي لم يعلّق.",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/son-of-senior-hamas-official-killed-in-israeli-strike-in-central-gaza-palestinian-media/"
+   }
+  },
+  {
+   "id": "20261216-1019-amit-oct7-inquiry-candidates",
+   "time": "2026-12-16T10:19:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Supreme Court President Isaac Amit meets former justices Esther Hayut and Uzi Vogelman as possible heads of the state inquiry into 7 October, per Times of Israel.",
+   "ar": "رئيس المحكمة العليا الإسرائيلية يتسحاق عميت يلتقي القاضيين السابقين إستير حايوت وعوزي فوغلمان كمرشّحَين محتملين لرئاسة لجنة التحقيق الرسمية في 7 تشرين الأول، وفق «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/supreme-court-president-meets-with-former-justices-esther-hayut-and-uzi-vogelman-as-possible-candidates-to-lead-oct-7-inquiry/"
+   }
+  },
   {
    "id": "20261216-0956-idf-medical-profile-70",
    "time": "2026-12-16T09:56:00Z",
@@ -924,11 +960,11 @@
    "time": "2026-12-14T14:12:00Z",
    "theater": "lebanon",
    "status": "confirmed",
-   "en": "France seeks a UN Security Council vote by Thursday on a reduced UNIFIL role, including demining, during its withdrawal, after dropping tension-defusing tasks to meet US objections, diplomats tell Reuters.",
-   "ar": "فرنسا تسعى إلى تصويت في مجلس الأمن قبل الخميس على دور مقلّص لليونيفيل يشمل نزع الألغام خلال انسحابها، بعد حذف مهام التهدئة تلبيةً لاعتراضات أميركية، وفق دبلوماسيين لرويترز.",
+   "en": "France circulates a final UN draft confirming UNIFIL's mandate ends on 31 December, allowing limited tasks during withdrawal with US, Russian and Chinese amendments; a vote could come Thursday, Reuters reports.",
+   "ar": "فرنسا توزّع مسودة نهائية في مجلس الأمن تؤكد انتهاء ولاية اليونيفيل في 31 كانون الأول وتتيح مهاماً محدودة خلال الانسحاب مع تعديلات أميركية وروسية وصينية، والتصويت قد يجري الخميس، وفق رويترز.",
    "source": {
-    "name": "Reuters via L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1557721/france-seeks-un-vote-this-week-on-reduced-lebanon-peacekeeper-role-diplomats-say.html"
+    "name": "Reuters",
+    "url": "https://www.yahoo.com/news/world/articles/france-circulates-final-lebanon-resolution-081624367.html"
    }
   },
   {
@@ -1601,42 +1637,6 @@
    "source": {
     "name": "AFP via Arab News",
     "url": "https://www.arabnews.com/middle-east/israeli-fm-vows-new-approach-deplores-west-bank-attacks-3016308"
-   }
-  },
-  {
-   "id": "20261213-1049-golan-netanyahu-protest",
-   "time": "2026-12-13T10:49:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Netanyahu says Eisenkot's government 'must be brought down — and fast!', while National Security Minister Yair Golan says protesters' 'Death to Arabs' chants crossed a red line.",
-   "ar": "نتنياهو يقول إن حكومة آيزنكوت «يجب إسقاطها، وبسرعة!»، فيما يعتبر وزير الأمن القومي يائير غولان أن هتافات «الموت للعرب» التي أطلقها المحتجّون تجاوزت خطاً أحمر.",
-   "source": {
-    "name": "AP via ABC News",
-    "url": "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465"
-   }
-  },
-  {
-   "id": "20261213-1033-saada-hodeidah-strikes",
-   "time": "2026-12-13T10:33:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Yemen's Houthis say Sunday air strikes they blame on Saudi Arabia killed 9 people, 6 of them children, in a Saada house and 2 at a Hodeidah cement factory.",
-   "ar": "الحوثيون في اليمن يقولون إن غارات يوم الأحد يحمّلون السعودية مسؤوليتها قتلت 9 أشخاص، بينهم 6 أطفال، في منزل بصعدة، وشخصين في مصنع إسمنت بالحديدة.",
-   "source": {
-    "name": "AP via News4JAX",
-    "url": "https://www.news4jax.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/"
-   }
-  },
-  {
-   "id": "20261213-1033-eisenkot-withholds-iran-strike",
-   "time": "2026-12-13T10:33:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Prime Minister Gadi Eisenkot has so far refused to approve plans for a major strike on Iran backed by army chief Eyal Zamir, Israel's Channel 14 reports; his office has not commented.",
-   "ar": "رئيس الوزراء غادي آيزنكوت يرفض حتى الآن المصادقة على خطط لضربة كبيرة على إيران يؤيدها رئيس الأركان إيال زامير، بحسب «القناة 14» الإسرائيلية؛ ولم يعلّق مكتبه.",
-   "source": {
-    "name": "Channel 14 via Kurdistan24",
-    "url": "https://www.kurdistan24.net/en/story/959794/channel-14-eisenkot-withholds-approval-of-iran-strike-plans"
    }
   }
  ]
