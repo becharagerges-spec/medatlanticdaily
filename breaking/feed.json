@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-16T04:07:20Z",
+ "updated": "2026-12-16T05:08:05Z",
  "items": [
+  {
+   "id": "20261216-0350-perm-missile-strike",
+   "time": "2026-12-16T03:50:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "Perm regional governor Dmitry Manokhin says a missile attack damaged an industrial facility in Perm Krai overnight, injuring five of its employees.",
+   "ar": "حاكم إقليم بيرم دميتري مانوخين يقول إن هجوماً صاروخياً ليلياً ألحق أضراراً بمنشأة صناعية في الإقليم وأصاب خمسة من عمّالها.",
+   "source": {
+    "name": "Kommersant",
+    "url": "https://www.kommersant.ru/doc/9186008"
+   }
+  },
   {
    "id": "20261216-0206-asia-shares-slide",
    "time": "2026-12-16T02:06:00Z",
@@ -23,6 +35,18 @@
    "source": {
     "name": "Gray News",
     "url": "https://www.alaskasnewssource.com/2026/12/16/trump-says-he-believes-putin-wants-end-war-ukraine/"
+   }
+  },
+  {
+   "id": "20261215-2310-houthis-six-saudi-attacks",
+   "time": "2026-12-15T23:10:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Houthi military spokesman Yahya Saree claims six attacks on Saudi Arabia, targeting a Riyadh tower, refinery and power station, Jeddah port, a Jubail petrochemical plant and a Jazan camp.",
+   "ar": "المتحدث العسكري باسم الحوثيين يحيى سريع يعلن تنفيذ ست هجمات على السعودية استهدفت برجاً ومصفاة ومحطة كهرباء في الرياض وميناء جدة ومصنعاً للبتروكيماويات في الجبيل ومعسكراً في جازان.",
+   "source": {
+    "name": "The New Arab",
+    "url": "https://www.newarab.com/news/yemens-houthis-say-launched-six-attacks-saudi-arabia"
    }
   },
   {
@@ -1589,18 +1613,6 @@
    "source": {
     "name": "Argaam",
     "url": "https://www.argaam.com/en/article/articledetail/id/1960585"
-   }
-  },
-  {
-   "id": "20261213-0505-judge-blocks-trump-golf",
-   "time": "2026-12-13T05:05:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "US District Judge Ana Reyes blocks Trump's plan to remake Washington's East Potomac golf course, ordering the government to keep it open to the public.",
-   "ar": "القاضية الفدرالية الأميركية آنا رييس توقف خطة ترامب لإعادة تأهيل ملعب غولف إيست بوتوماك في واشنطن، وتأمر الحكومة بإبقائه مفتوحاً أمام العموم.",
-   "source": {
-    "name": "AP",
-    "url": "https://apnews.com/article/trump-golf-court-dc-judge-potomac-cdf90840e8183f47f1f45d690ce84c7d"
    }
   }
  ]
