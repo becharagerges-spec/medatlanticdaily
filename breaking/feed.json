@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-15T22:07:53Z",
+ "updated": "2026-12-16T00:07:38Z",
  "items": [
+  {
+   "id": "20261215-2213-comey-grand-jury-declined",
+   "time": "2026-12-15T22:13:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "A federal grand jury declined last week to indict former FBI Director James Comey in the classified leak case, a prosecutor tells a judge.",
+   "ar": "هيئة محلفين فدرالية رفضت الأسبوع الماضي توجيه اتهام إلى مدير مكتب التحقيقات الفدرالي السابق جيمس كومي في قضية تسريب معلومات سرّية، وفق ما أبلغ مدّعٍ عام القاضي.",
+   "source": {
+    "name": "AP"
+   }
+  },
+  {
+   "id": "20261215-2208-house-ndaa-fails",
+   "time": "2026-12-15T22:08:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The House rejects, 212 to 216, a procedural vote to open debate on the $1.14 trillion defence policy bill, as four Republicans join Democrats, leaving the bill likely dead this Congress.",
+   "ar": "مجلس النواب الأميركي يرفض بـ216 صوتاً مقابل 212 تصويتاً إجرائياً لفتح النقاش في مشروع قانون السياسة الدفاعية البالغ 1.14 تريليون دولار، بعد انضمام أربعة جمهوريين إلى الديمقراطيين، ما يرجّح سقوطه في هذه الدورة.",
+   "source": {
+    "name": "Breaking Defense",
+    "url": "https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill/"
+   }
+  },
+  {
+   "id": "20261215-2123-nvidia-half-value",
+   "time": "2026-12-15T21:23:00Z",
+   "theater": "markets",
+   "status": "reported",
+   "en": "Nvidia's stock has lost half its value since its early-October record, wiping out $2.9 trillion as scrutiny of CEO Jensen Huang weighs on the shares, per Bloomberg.",
+   "ar": "سهم إنفيديا خسر نصف قيمته منذ ذروته القياسية مطلع تشرين الأول، ما محا 2.9 تريليون دولار، في ظل التدقيق المتواصل في رئيسها التنفيذي جنسن هوانغ، بحسب «بلومبرغ».",
+   "source": {
+    "name": "Bloomberg"
+   }
+  },
   {
    "id": "20261215-2100-dow-erases-2026-gains",
    "time": "2026-12-15T21:00:00Z",
@@ -54,11 +88,11 @@
    "time": "2026-12-15T20:00:00Z",
    "theater": "ukraine",
    "status": "confirmed",
-   "en": "A Russian ballistic missile strike on Kyiv kills four people and injures three in the Obolon district and damages critical infrastructure, Mayor Vitali Klitschko says.",
-   "ar": "ضربة صاروخية روسية باليستية على كييف تقتل أربعة أشخاص وتصيب ثلاثة في حي أوبولون وتلحق أضراراً ببنية تحتية حيوية، بحسب رئيس البلدية فيتالي كليتشكو.",
+   "en": "The toll from Tuesday's Russian missile strike on Kyiv rises to at least seven dead, people waiting for a bus, and 12 injured, Mayor Vitali Klitschko says.",
+   "ar": "حصيلة الضربة الصاروخية الروسية على كييف الثلاثاء ترتفع إلى سبعة قتلى على الأقل كانوا ينتظرون حافلة، و12 جريحاً، بحسب رئيس البلدية فيتالي كليتشكو.",
    "source": {
-    "name": "LB.ua",
-    "url": "https://en.lb.ua/news/2026/12/15/54698_russian_ballistic_missile_strike.html"
+    "name": "AFP via Gulf News",
+    "url": "https://gulfnews.com/world/europe/russian-missile-attack-on-kyiv-kills-seven-mayor-1.500785249"
    }
   },
   {
@@ -1554,78 +1588,6 @@
    "source": {
     "name": "Iran International",
     "url": "https://www.iranintl.com/en/202612137110"
-   }
-  },
-  {
-   "id": "20261213-0000-iran-air-defences-replaced",
-   "time": "2026-12-13T00:00:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Brigadier General Alireza Elhami, commander of Iran's Khatam al-Anbiya air defence headquarters, says Iran has replaced the air defence systems destroyed in earlier US and Israeli attacks, per Mehr.",
-   "ar": "العميد علي رضا إلهامي، قائد مقر خاتم الأنبياء للدفاع الجوي في إيران، يقول إن إيران استبدلت منظومات الدفاع الجوي التي دمّرتها الهجمات الأميركية والإسرائيلية السابقة، بحسب وكالة «مهر».",
-   "source": {
-    "name": "Mehr News Agency",
-    "url": "https://en.mehrnews.com/news/250071/Iran-has-replaced-air-defense-systems-lost-in-previous-wars"
-   }
-  },
-  {
-   "id": "20261212-2354-netanyahu-launch-struggle",
-   "time": "2026-12-12T23:54:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Opposition leader Benjamin Netanyahu tells supporters 'we've only just begun' and says he is launching a struggle against Prime Minister Gadi Eisenkot's new government.",
-   "ar": "زعيم المعارضة بنيامين نتنياهو يقول لأنصاره «لقد بدأنا للتوّ» ويعلن إطلاق معركة ضد حكومة رئيس الوزراء غادي آيزنكوت الجديدة.",
-   "source": {
-    "name": "Times of Israel; Anadolu",
-    "url": "https://www.aa.com.tr/en/middle-east/netanyahu-declares-start-of-struggle-against-israels-new-government-amid-street-protests/4157156"
-   }
-  },
-  {
-   "id": "20261212-2330-saudi-turkey-defence-talks",
-   "time": "2026-12-12T23:30:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi Defence Minister Prince Khalid bin Salman meets Turkish Defence Minister Yaşar Güler in Istanbul to discuss expanding military cooperation, the Saudi Press Agency says.",
-   "ar": "وزير الدفاع السعودي الأمير خالد بن سلمان يلتقي وزير الدفاع التركي يشار غولر في إسطنبول لبحث توسيع التعاون العسكري، وفق وكالة الأنباء السعودية.",
-   "source": {
-    "name": "Saudi Press Agency via Gulf News",
-    "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835"
-   }
-  },
-  {
-   "id": "20261212-2251-trump-putin-g20-zoom",
-   "time": "2026-12-12T22:51:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump says Putin will join next week's G20 summit in Miami by video and Lavrov in person; Zelensky, not invited, says Ukraine is not at the centre of their agenda.",
-   "ar": "ترامب يقول إن بوتين سيشارك عبر الفيديو في قمة مجموعة العشرين في ميامي الأسبوع المقبل ولافروف حضورياً، وزيلينسكي غير المدعو يقول إن أوكرانيا ليست في صلب أجندتهم.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
-   }
-  },
-  {
-   "id": "20261212-2245-zelensky-kherson-attacks-up",
-   "time": "2026-12-12T22:45:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Zelensky says Russian attacks around Kherson rose by up to 30% after the October Oleshky humanitarian ceasefire, which he says Moscow used to move weapons.",
-   "ar": "زيلينسكي يقول إن الهجمات الروسية حول خيرسون ارتفعت بنسبة تصل إلى 30% بعد هدنة أوليشكي الإنسانية في تشرين الأول، والتي يقول إن موسكو استغلّتها لنقل الأسلحة.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russian-forces-increased-kherson-attacks-by-up-to-30-after-oleshky-humanitarian-ceasefire-zelensky-says/"
-   }
-  },
-  {
-   "id": "20261212-2238-miliband-lapid-call",
-   "time": "2026-12-12T22:38:00Z",
-   "theater": "europe",
-   "status": "reported",
-   "en": "UK Foreign Secretary Ed Miliband congratulates Israeli Foreign Minister Yair Lapid and urges an urgent end to suffering in Gaza and to settler violence in the West Bank, per Jerusalem Post.",
-   "ar": "وزير الخارجية البريطاني إد ميليباند يهنّئ وزير الخارجية الإسرائيلي يائير لبيد ويدعو إلى إنهاء عاجل للمعاناة في غزة ولعنف المستوطنين في الضفة الغربية، بحسب «جيروزاليم بوست».",
-   "source": {
-    "name": "Jerusalem Post",
-    "url": "https://www.jpost.com/israel-news/article-917957"
    }
   }
  ]
