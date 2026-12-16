@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-16T15:07:34Z",
+ "updated": "2026-12-16T16:07:35Z",
  "items": [
+  {
+   "id": "20261216-1534-ny-ag-investigates-nvidia",
+   "time": "2026-12-16T15:34:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "New York Attorney General Letitia James opens a civil investigation into what Nvidia's board knew of CEO Jensen Huang's relationship with a woman linked to the Chinese government.",
+   "ar": "المدعية العامة في نيويورك ليتيشا جيمس تفتح تحقيقاً مدنياً فيما كان مجلس إدارة «إنفيديا» يعرفه عن علاقة رئيسها التنفيذي جنسن هوانغ بامرأة مرتبطة بالحكومة الصينية.",
+   "source": {
+    "name": "ABC News",
+    "url": "https://abcnews.com/US/new-york-attorney-general-investigating-nvidias-jensen-huang/story?id=138972119"
+   }
+  },
+  {
+   "id": "20261216-1458-israeli-shell-un-facility-syria",
+   "time": "2026-12-16T14:58:00Z",
+   "theater": "mideast",
+   "status": "confirmed",
+   "en": "The Israeli army says one of its artillery shells strayed and hit a UN facility in its buffer zone in southern Syria; Israeli media report two killed and about 15 injured.",
+   "ar": "الجيش الإسرائيلي يقول إن قذيفة مدفعية تابعة له انحرفت وأصابت منشأة للأمم المتحدة في المنطقة العازلة التي يسيطر عليها جنوب سوريا، ووسائل إعلام إسرائيلية تتحدث عن قتيلين ونحو 15 جريحاً.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-errant-israeli-shell-hit-un-facility-in-syria-2-reported-killed"
+   }
+  },
   {
    "id": "20261216-1448-scotus-carroll-appeal",
    "time": "2026-12-16T14:48:00Z",
@@ -14,6 +38,18 @@
    }
   },
   {
+   "id": "20261216-1359-tanker-hit-off-ras-al-khafji",
+   "time": "2026-12-16T13:59:00Z",
+   "theater": "gulf",
+   "status": "reported",
+   "en": "UK Maritime Trade Operations says a tanker was hit by an unknown projectile about 96 nautical miles east of Saudi Arabia's Ras al-Khafji, starting an engine-room fire; no injuries reported, per Gulf News.",
+   "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إن ناقلة أُصيبت بمقذوف مجهول على بُعد نحو 96 ميلاً بحرياً شرق رأس الخفجي السعودية، ما أشعل حريقاً في غرفة المحركات من دون إصابات، بحسب «غلف نيوز».",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-conflict-key-updates-for-uae-residents-this-evening-december-16-1.500786384"
+   }
+  },
+  {
    "id": "20261216-1305-burnham-bank-cyber-warning",
    "time": "2026-12-16T13:05:00Z",
    "theater": "europe",
@@ -23,6 +59,18 @@
    "source": {
     "name": "Politico Europe",
     "url": "https://www.politico.eu/article/andy-burnham-uk-bank-withdrawals-cut-off-cyberattack/"
+   }
+  },
+  {
+   "id": "20261216-1305-iraq-drones-two-tankers-basra",
+   "time": "2026-12-16T13:05:00Z",
+   "theater": "iraq",
+   "status": "confirmed",
+   "en": "Iraq's Security Media Cell says drones targeted two foreign oil tankers about 7–8 km west of Basra port; Baghdad condemns the attacks on tankers contracted by state marketer SOMO.",
+   "ar": "خلية الإعلام الأمني العراقية تقول إن مسيّرات استهدفت ناقلتي نفط أجنبيتين على بُعد نحو 7–8 كلم غرب ميناء البصرة، وبغداد تدين الهجمات على ناقلات متعاقدة مع شركة «سومو» الحكومية.",
+   "source": {
+    "name": "Iraqi News Agency via The New Arab",
+    "url": "https://www.newarab.com/news/tankers-attacked-gulf-israeli-forces-kill-un-staff-syria"
    }
   },
   {
@@ -160,12 +208,12 @@
    "id": "20261216-0742-kharkiv-missile-strike",
    "time": "2026-12-16T07:42:00Z",
    "theater": "ukraine",
-   "status": "reported",
-   "en": "Kharkiv governor Oleh Syniehubov says four Russian missiles hit the city's Kyivskyi district on Wednesday morning, killing at least one person and injuring eight; the mayor says three may be trapped.",
-   "ar": "حاكم خاركيف أوليغ سينيهوبوف يقول إن أربعة صواريخ روسية أصابت حي كييفسكي في المدينة صباح الأربعاء، فقُتل شخص واحد على الأقل وأُصيب ثمانية، ورئيس البلدية يقول إن ثلاثة قد يكونون عالقين تحت الأنقاض.",
+   "status": "confirmed",
+   "en": "Kharkiv governor Oleh Syniehubov says Russian daytime missile and drone strikes on five city districts killed at least three people and injured 23, including a child, with others trapped.",
+   "ar": "حاكم خاركيف أوليغ سينيهوبوف يقول إن ضربات روسية نهارية بالصواريخ والمسيّرات على خمسة أحياء في المدينة قتلت ثلاثة أشخاص على الأقل وأصابت 23 بينهم طفل، فيما لا يزال آخرون عالقين.",
    "source": {
-    "name": "Gwara Media",
-    "url": "https://gwaramedia.com/en/russian-forces-attack-kharkiv-with-missiles-kill-1-injure-6-people/"
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/"
    }
   },
   {
@@ -1636,42 +1684,6 @@
    "source": {
     "name": "The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/meeting-idf-chief-liberman-sets-plan-to-draft-conscription-bill-within-60-days/"
-   }
-  },
-  {
-   "id": "20261213-1602-kallas-lapid-visit",
-   "time": "2026-12-13T16:02:00Z",
-   "theater": "europe",
-   "status": "reported",
-   "en": "EU foreign policy chief Kaja Kallas will visit Israel this week and meet Foreign Minister Yair Lapid on Tuesday, a diplomatic source tells Times of Israel.",
-   "ar": "مسؤولة السياسة الخارجية في الاتحاد الأوروبي كايا كالاس تزور إسرائيل هذا الأسبوع وتلتقي وزير الخارجية يائير لابيد الثلاثاء، وفق مصدر دبلوماسي لـ«تايمز أوف إسرائيل».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/eus-kallas-to-meet-with-lapid-in-israel-this-week/"
-   }
-  },
-  {
-   "id": "20261213-1600-khalid-trump-iran-deescalation",
-   "time": "2026-12-13T16:00:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Saudi Defence Minister Prince Khalid bin Salman will meet Trump in Miami and urge him to ease tensions with Iran, fearing Iranian strikes on Gulf oil and gas sites, Axios reports.",
-   "ar": "وزير الدفاع السعودي الأمير خالد بن سلمان سيلتقي ترامب في ميامي ويحثّه على خفض التوتر مع إيران، خشية ضربات إيرانية على منشآت النفط والغاز الخليجية، بحسب «أكسيوس».",
-   "source": {
-    "name": "Axios",
-    "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran"
-   }
-  },
-  {
-   "id": "20261213-1527-syria-aleppo-is-raid",
-   "time": "2026-12-13T15:27:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "A Syrian security force member is killed in a raid on an Islamic State hideout in Aleppo's al-Maysar district, where an IS member blew himself up, state agency SANA says.",
-   "ar": "مقتل عنصر من قوى الأمن السورية خلال مداهمة وكر لتنظيم «داعش» في حي الميسر في حلب، حيث فجّر عنصر من التنظيم نفسه، بحسب وكالة «سانا» الرسمية.",
-   "source": {
-    "name": "SANA via The New Arab",
-    "url": "https://www.newarab.com/news/syrian-security-force-member-killed-operation-against"
    }
   }
  ]
