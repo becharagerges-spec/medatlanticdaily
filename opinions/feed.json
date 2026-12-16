@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:21:24Z",
+ "updated": "2026-12-16T05:22:00Z",
  "writers": [
   {
    "slug": "aaron-t-walter",
@@ -92,6 +92,17 @@
     "ar": "الحسين الزاوي"
    },
    "role": {}
+  },
+  {
+   "slug": "al-khaleej-editorial",
+   "name": {
+    "en": "Al-Khaleej Editorial",
+    "ar": "افتتاحية الخليج"
+   },
+   "role": {
+    "en": "Unsigned editorial",
+    "ar": "افتتاحية غير موقّعة"
+   }
   },
   {
    "slug": "ali-hamadeh",
@@ -479,6 +490,17 @@
    }
   },
   {
+   "slug": "hamoud-abu-talib",
+   "name": {
+    "en": "Hamoud Abu Talib",
+    "ar": "حمود أبو طالب"
+   },
+   "role": {
+    "en": "Columnist, Okaz",
+    "ar": "كاتب في عكاظ"
+   }
+  },
+  {
    "slug": "heidi-crebo-rediker",
    "name": {
     "en": "Heidi Crebo-Rediker",
@@ -551,6 +573,17 @@
     "ar": "جاد ح. فياض"
    },
    "role": {}
+  },
+  {
+   "slug": "jeremy-sharon",
+   "name": {
+    "en": "Jeremy Sharon",
+    "ar": "جيريمي شارون"
+   },
+   "role": {
+    "en": "Legal affairs and settlements reporter, The Times of Israel",
+    "ar": "مراسل الشؤون القانونية والاستيطان في تايمز أوف إسرائيل"
+   }
   },
   {
    "slug": "joe-hammoura",
@@ -635,6 +668,17 @@
    }
   },
   {
+   "slug": "michael-milshtein",
+   "name": {
+    "en": "Michael Milshtein",
+    "ar": "ميخائيل ميلشتاين"
+   },
+   "role": {
+    "en": "Senior researcher, Moshe Dayan Center, Tel Aviv University",
+    "ar": "باحث أول في مركز موشيه دايان، جامعة تل أبيب"
+   }
+  },
+  {
    "slug": "michael-oren",
    "name": {
     "en": "Michael Oren",
@@ -689,6 +733,28 @@
    }
   },
   {
+   "slug": "mohammed-jalal-al-raisi",
+   "name": {
+    "en": "Mohammed Jalal Al-Raisi",
+    "ar": "محمد جلال الريسي"
+   },
+   "role": {
+    "en": "Columnist, An-Nahar",
+    "ar": "كاتب في النهار"
+   }
+  },
+  {
+   "slug": "moustafa-bayoumi",
+   "name": {
+    "en": "Moustafa Bayoumi",
+    "ar": "مصطفى بيومي"
+   },
+   "role": {
+    "en": "Guardian US columnist; professor of English, Brooklyn College, City University of New York",
+    "ar": "كاتب عمود في الغارديان الأميركية، وأستاذ الأدب الإنكليزي في كلية بروكلين، جامعة مدينة نيويورك"
+   }
+  },
+  {
    "slug": "nabil-boumonsef",
    "name": {
     "en": "Nabil Boumonsef",
@@ -713,6 +779,28 @@
    "role": {
     "en": "Permanent Representative of the UAE to the International Renewable Energy Agency (IRENA)",
     "ar": "المندوبة الدائمة لدولة الإمارات لدى الوكالة الدولية للطاقة المتجددة (إيرينا)"
+   }
+  },
+  {
+   "slug": "nazih-al-khayat",
+   "name": {
+    "en": "Nazih Al-Khayat",
+    "ar": "نزيه الخياط"
+   },
+   "role": {
+    "en": "Academic and researcher in geopolitical affairs",
+    "ar": "أكاديمي وباحث في الشؤون الجيوسياسية"
+   }
+  },
+  {
+   "slug": "nicholas-blanford",
+   "name": {
+    "en": "Nicholas Blanford",
+    "ar": "نيكولاس بلانفورد"
+   },
+   "role": {
+    "en": "Nonresident senior fellow, Atlantic Council Middle East Programs; Beirut-based defense and security consultant",
+    "ar": "زميل أول غير مقيم في برامج الشرق الأوسط في المجلس الأطلسي، ومستشار في شؤون الدفاع والأمن مقيم في بيروت"
    }
   },
   {
@@ -844,6 +932,17 @@
    "role": {}
   },
   {
+   "slug": "steven-a-cook",
+   "name": {
+    "en": "Steven A. Cook",
+    "ar": "ستيفن أ. كوك"
+   },
+   "role": {
+    "en": "Columnist at Foreign Policy; Eni Enrico Mattei senior fellow for Middle East and Africa studies, Council on Foreign Relations",
+    "ar": "كاتب عمود في فورين بوليسي، وزميل أول لدراسات الشرق الأوسط وأفريقيا في مجلس العلاقات الخارجية"
+   }
+  },
+  {
    "slug": "tamer-badawi",
    "name": {
     "en": "Tamer Badawi",
@@ -863,6 +962,17 @@
    "role": {
     "en": "Executive Director, INSS; Chief of IDF Military Intelligence 2018-2021",
     "ar": "المدير التنفيذي لمعهد دراسات الأمن القومي؛ رئيس شعبة الاستخبارات العسكرية الإسرائيلية 2018-2021"
+   }
+  },
+  {
+   "slug": "thomas-s-warrick",
+   "name": {
+    "en": "Thomas S. Warrick",
+    "ar": "توماس إس. واريك"
+   },
+   "role": {
+    "en": "Nonresident senior fellow, Scowcroft Middle East Security Initiative, Atlantic Council; former deputy assistant secretary for counterterrorism policy, US Department of Homeland Security",
+    "ar": "زميل أول غير مقيم في مبادرة سكوكروفت لأمن الشرق الأوسط في المجلس الأطلسي، ونائب مساعد سابق لوزير الأمن الداخلي الأميركي لسياسة مكافحة الإرهاب"
    }
   },
   {
@@ -906,6 +1016,129 @@
  ],
  "items": [
   {
+   "id": "20261216-nazih-al-khayat-hezbollah-arms-army-entity-barrack",
+   "slug": "nazih-al-khayat-hezbollah-arms-army-entity-barrack",
+   "date": "2026-12-16",
+   "writer": "nazih-al-khayat",
+   "type": "analysis",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "From Hezbollah's unchecked arms and the erosion of the army's standing to the crisis of the entity, and Tom Barrack's prescient prophecy",
+    "ar": "من سلاح 'حزب الله' المتفلت وتآكل هيبة الجيش إلى أزمة الكيان، فنبوءة توم براك الاستشرافية"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/opinion/375256/%D9%85%D9%86-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D9%85%D8%AA%D9%81%D9%84%D8%AA-%D9%88%D8%AA%D9%83%D9%84-%D9%87%D9%8A%D8%A8%D8%A9-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A5%D9%84%D9%89-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D9%83%D9%8A%D8%A7%D9%86-%D9%81%D9%86%D8%A8%D9%88%D8%A9-%D8%AA%D9%88%D9%85-%D8%A8%D8%B1%D8%A7%D9%83-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%B1%D8%A7%D9%81%D9%8A%D8%A9",
+   "summary": {
+    "en": "Nazih Al-Khayat argues that the Lebanese question is no longer only about Hezbollah's weapons but about the state and the national partnership behind Greater Lebanon: a force that controls its own weapons, military decisions and external networks outside state institutions risks turning dual authority into a de facto confederation. He links this to Tom Barrack's remarks on Syria-Lebanon relations and Iran's reach, and stresses that the Shia community must not be equated with Hezbollah.\n\nHe writes that after the Israeli strikes and Hassan Nasrallah's killing the party clings to a narrative of victory, which blocks an honest reckoning and delays the south's reconstruction. Road closures in Sunni and Christian areas and attacks on the army, he argues, turn the dispute into a contest over the state's right to enforce the law, and the refusal to disarm gives Israel a pretext to stay in the south.\n\nCiting the armed Palestinian presence before 1982 and Syria's 1976 intervention, he sketches warning scenarios: Syrian influence in the Bekaa and the north, a lasting Israeli presence in the south and a reopening of the 1920 framework. His remedy is full implementation of the Taif Agreement and the constitution, with no party or sect above the law, and he concludes that the Shia face a choice between dependence on Iran through the party and reclaiming their place within the state.",
+    "ar": "يرى نزيه الخياط أن المسألة اللبنانية لم تعد تقتصر على سلاح حزب الله، بل باتت تتعلق بالدولة وبالشراكة الوطنية التي قام عليها لبنان الكبير، إذ إن قوة تتحكّم بسلاحها وقرارها العسكري وشبكاتها الخارجية خارج مؤسسات الدولة قد تحوّل ازدواجية السلطة إلى كونفدرالية أمر واقع. ويربط ذلك بتصريحات توم براك عن العلاقة السورية اللبنانية وبتمدّد النفوذ الإيراني، ويشدّد على عدم مساواة الطائفة الشيعية بالحزب.\n\nويكتب أن الحزب، بعد الضربات الإسرائيلية واغتيال حسن نصرالله، يتمسّك برواية الانتصار، ما يمنع مراجعة صادقة ويؤخّر إعمار الجنوب. ويرى أن قطع الطرق في المناطق السنية والمسيحية والاعتداء على الجيش يحوّلان الخلاف إلى صراع على حق الدولة في تطبيق القانون، وأن رفض تسليم السلاح يمنح إسرائيل ذريعة للبقاء في الجنوب.\n\nومستشهداً بالوجود الفلسطيني المسلح قبل 1982 وبالتدخّل السوري عام 1976، يرسم سيناريوهات تحذيرية: نفوذ سوري في البقاع والشمال، وبقاء إسرائيلي في الجنوب، وإعادة النظر في إطار 1920. ويرى أن العلاج هو التطبيق الكامل لاتفاق الطائف والدستور، فلا يعلو حزب أو طائفة على القانون، ويخلص إلى أن الشيعة أمام خيار بين الارتهان لإيران عبر الحزب واستعادة موقعهم ضمن الدولة."
+   },
+   "quote": {
+    "text": "تواجه البيئة الشيعية خياراً تاريخياً: الارتهان لإيران عبر الحزب، أو استعادة موقعها ضمن الدولة",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261216-mohammed-jalal-al-raisi-iran-exporting-revolution-domestic-crises",
+   "slug": "mohammed-jalal-al-raisi-iran-exporting-revolution-domestic-crises",
+   "date": "2026-12-16",
+   "writer": "mohammed-jalal-al-raisi",
+   "type": "analysis",
+   "theater": "iran",
+   "lang": "ar",
+   "title": {
+    "en": "Iran: from exporting the revolution to confronting crises at home",
+    "ar": "إيران... من تصدير الثورة إلى مواجهة أزمات الداخل"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/annahar-writers/375457/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D9%86-%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9-%D8%A5%D9%84%D9%89-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A3%D8%B2%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84",
+   "summary": {
+    "en": "Mohammed Jalal Al-Raisi asks whether the network of regional allies Iran has built since 1979 to export its revolution, once a source of strength, is becoming a burden on the regime. Hezbollah's activity in Lebanon, under growing pressure to hand its weapons to the state, and the Houthis' escalation against Saudi Arabia cannot, he writes, be separated from Iran's wider situation, and may aim to protect past gains or to use remaining leverage in Tehran's negotiations.\n\nThe regime's biggest challenge, he argues, now comes from within, as sanctions, limits on oil exports and trade, and military confrontation weigh on the economy. He cites IMF projections from October 2026 of a 7.6% contraction, average inflation of 78.6% and a budget deficit of 7.1% of GDP, inflation of 88.7% in October year on year, and a rial that lost more than half its value in about a year. Rising prices feed discontent and protests and may lead citizens to question spending on influence abroad.\n\nRecalling the Soviet Union's gap between ambition and economic capacity, he names three indicators to watch: the cohesion of the ruling establishment, including the Revolutionary Guards; the ability to meet financial obligations, including funding allies; and whether economic protests become political demands. It is too early, he cautions, to declare the regime's decline, but the real threat may come from the gap between its ambitions and its people's aspirations.",
+    "ar": "يسأل محمد جلال الريسي هل باتت شبكة الحلفاء الإقليميين التي بنتها إيران منذ 1979 لتصدير ثورتها، وكانت مصدر قوة، عبئاً يهدّد استقرار النظام. ويكتب أن نشاط حزب الله في لبنان، الذي يواجه ضغوطاً متزايدة لتسليم سلاحه إلى الدولة، وتصعيد الحوثيين ضد السعودية، لا ينفصلان عن وضع إيران العام، وقد يهدفان إلى حماية مكاسب سابقة أو استخدام ما تبقّى من أوراق في مفاوضات طهران.\n\nويرى أن التحدي الأكبر للنظام بات داخلياً، مع وطأة العقوبات وقيود تصدير النفط والتجارة والمواجهات العسكرية على الاقتصاد. ويستشهد بتوقّعات صندوق النقد الدولي في تشرين الأول 2026: انكماش بنسبة 7.6%، وتضخّم وسطي 78.6%، وعجز في الموازنة يبلغ 7.1% من الناتج، فيما بلغ التضخّم 88.7% في تشرين الأول على أساس سنوي، وفقد الريال أكثر من نصف قيمته في نحو عام. وارتفاع الأسعار يغذّي الاستياء والاحتجاجات، وقد يدفع المواطنين إلى مساءلة الإنفاق على النفوذ الخارجي.\n\nومستذكراً الفجوة بين طموحات الاتحاد السوفياتي وقدراته الاقتصادية، يحدّد ثلاثة مؤشرات للمتابعة: تماسك المؤسسة الحاكمة بما فيها الحرس الثوري، والقدرة على الوفاء بالالتزامات المالية بما فيها تمويل الحلفاء، وتحوّل الاحتجاجات الاقتصادية إلى مطالب سياسية. ويحذّر من أن الحديث عن أفول النظام سابق لأوانه، لكن الخطر الحقيقي قد يأتي من الفجوة بين طموحاته وتطلعات شعبه."
+   }
+  },
+  {
+   "id": "20261216-michael-milshtein-warning-signs-road-truth",
+   "slug": "michael-milshtein-warning-signs-road-truth",
+   "date": "2026-12-16",
+   "writer": "michael-milshtein",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "Warning signs on the road to the truth",
+    "ar": "إشارات تحذير على الطريق إلى الحقيقة"
+   },
+   "orig_title": "תמרורי אזהרה בדרך לאמת",
+   "outlet": {
+    "en": "Ynet",
+    "ar": "واي نت"
+   },
+   "url": "https://www.ynet.co.il/news/article/yokra14992261",
+   "summary": {
+    "en": "Michael Milshtein contrasts the Agranat Commission, set up less than a month after the 1973 war when memory was fresh, documents were largely available and many witnesses showed integrity, with the coming inquiry into the October 7 failure, whose starting conditions he calls inferior from the outset: time has passed, memory has faded, documents have disappeared, narratives have been built and the subject has become a heated political debate.\n\nHe expects the commission to work for about two years and to focus less on personal conclusions than on the path to the failure. Its main importance, he argues, will be public: processing the trauma, anchoring it in collective memory and shaping a narrative with broad consensus, along with professional lessons, above all in intelligence.\n\nHe sees the main obstacle in the opposition, which he expects to reject the panel and perhaps urge a boycott, and warns Eisenkot against appointing people who have taken public positions. He urges the commission to examine the whole failure, including how official discourse fed the wider debate, and to keep the public informed. Eisenkot, he concludes, should present the inquiry as an existential national interest rather than a settling of scores, and begin drafting an updated national security concept.",
+    "ar": "يقارن ميخائيل ميلشتاين بين لجنة أغرانات، التي شُكّلت بعد أقل من شهر على حرب 1973 حين كانت الذاكرة طرية والوثائق متوافرة في معظمها وأبدى كثير من الشهود نزاهة، وبين لجنة التحقيق المرتقبة في إخفاق السابع من تشرين الأول، التي يرى أن ظروف انطلاقها أدنى من الأساس: فقد مرّ الوقت، وبهتت الذاكرة، واختفت وثائق، وتكوّنت روايات، وتحوّل الموضوع إلى سجال سياسي حادّ.\n\nويتوقّع أن تعمل اللجنة نحو عامين وأن تركّز على مسار الإخفاق أكثر من الاستنتاجات الشخصية. وأهميتها الأساسية في رأيه عامة: معالجة الصدمة، وترسيخها في الذاكرة الجماعية، وصوغ رواية تحظى بتوافق واسع، إلى جانب دروس مهنية، ولا سيما في الاستخبارات.\n\nويرى أن العقبة الرئيسية هي المعارضة، التي يتوقّع أن ترفض تشكيلة اللجنة وربما تدعو إلى مقاطعتها، ويحذّر آيزنكوت من تعيين أشخاص اتخذوا مواقف علنية. ويدعو اللجنة إلى فحص الإخفاق بكامله، بما في ذلك تأثير الخطاب الرسمي في النقاش العام، وإلى إطلاع الجمهور على عملها. ويخلص إلى أن على آيزنكوت تقديم التحقيق بوصفه مصلحة وطنية وجودية لا تصفية حسابات، والبدء بصوغ مفهوم محدّث للأمن القومي."
+   },
+   "quote": {
+    "text": "תנאי הפתיחה של הוועדה שתקום ותחקור את מחדל 7 באוקטובר נחותים מיסודם.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261216-hamoud-abu-talib-crown-prince-investing-peace",
+   "slug": "hamoud-abu-talib-crown-prince-investing-peace",
+   "date": "2026-12-16",
+   "writer": "hamoud-abu-talib",
+   "type": "opinion",
+   "theater": "saudi",
+   "lang": "ar",
+   "title": {
+    "en": "The Crown Prince and investing in peace",
+    "ar": "ولي العهد والاستثمار في السلام"
+   },
+   "outlet": {
+    "en": "Okaz",
+    "ar": "عكاظ"
+   },
+   "url": "https://www.okaz.com.sa/articles/authors/2280884",
+   "summary": {
+    "en": "Hamoud Abu Talib argues that the G20 summit in Miami would not have been complete without Crown Prince Mohammed bin Salman, whose video address, delivered after the Chinese president's speech, showed Saudi Arabia's weight as a founding member representing a major economy.\n\nThe Crown Prince, he writes, spoke frankly about a global economy facing geopolitical risks and market disruptions that spread to every country, problems no nation can afford to postpone. He linked the crisis to threats against energy corridors and sea lanes and called for normal navigation in the Strait of Hormuz and for investment in peace. Abu Talib agrees that prosperity depends on secure shipping routes and on ending their use as leverage in political disputes.\n\nHe traces the danger to the military confrontation between the United States and Iran, which made Hormuz perilous, and to Iran's Houthi allies being directed to take control of Bab al-Mandab. The situation persists, he argues, the United States bears responsibility for the global economy, and its understanding with the Houthi militia, which he calls a terrorist group, marks a dangerous shift in world politics. Investing in peace, he concludes, is the only guarantee of stability and prosperity.",
+    "ar": "يرى حمود أبو طالب أن قمة مجموعة العشرين في ميامي ما كانت لتكتمل من دون ولي العهد الأمير محمد بن سلمان، الذي أظهرت كلمته المتلفزة، بعد كلمة الرئيس الصيني، ثقل المملكة بوصفها عضواً مؤسساً يمثّل اقتصاداً كبيراً.\n\nويكتب أن ولي العهد تحدّث بصراحة عن اقتصاد عالمي يواجه مخاطر جيوسياسية واضطرابات في الأسواق تمتدّ إلى كل الدول، وهي مشكلات لا تحتمل التأجيل. وربط الأزمة بتهديد ممرّات الطاقة وخطوط الملاحة، ودعا إلى عودة الملاحة الطبيعية في مضيق هرمز وإلى الاستثمار في السلام. ويؤيّد الكاتب أن الازدهار مرهون بأمن طرق الشحن وبوقف استخدامها ورقة ضغط في النزاعات السياسية.\n\nويردّ الخطر إلى المواجهة العسكرية بين الولايات المتحدة وإيران التي جعلت هرمز ممراً محفوفاً بالمخاطر، وإلى توجيه حلفاء إيران الحوثيين للسيطرة على باب المندب. ويرى أن الوضع مستمرّ، وأن الولايات المتحدة تتحمّل مسؤولية تجاه الاقتصاد العالمي، وأن تفاهمها مع ميليشيا الحوثي، التي يصفها بالإرهابية، يمثّل تحوّلاً خطيراً في السياسة الدولية. ويخلص إلى أن الاستثمار في السلام هو الضامن الوحيد للاستقرار والازدهار."
+   },
+   "quote": {
+    "text": "إن الاستثمار في السلام كما دعا إليه ولي العهد هو الضامن الوحيد للاستقرار والازدهار الاقتصادي.",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261216-al-khaleej-editorial-uae-g20-summit",
+   "slug": "al-khaleej-editorial-uae-g20-summit",
+   "date": "2026-12-16",
+   "writer": "al-khaleej-editorial",
+   "type": "opinion",
+   "theater": "uae",
+   "lang": "ar",
+   "title": {
+    "en": "The UAE at the G20 summit",
+    "ar": "الإمارات في قمة العشرين"
+   },
+   "outlet": {
+    "en": "Al-Khaleej",
+    "ar": "الخليج"
+   },
+   "url": "https://www.alkhaleej.ae/2026-12-16/%D8%B1%D8%A3%D9%8A/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D9%82%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%8A%D9%86",
+   "summary": {
+    "en": "Al-Khaleej's editorial reviews the G20 summit that President Trump opened at his Florida resort, attended by fourteen invited countries alongside the members, among them the UAE, with the wars in Ukraine and Iran, the governance of artificial intelligence, energy access, supply chains and debt on the agenda; Putin joined by video and Zelensky was not invited.\n\nIt highlights the address of Sheikh Khaled bin Mohamed bin Zayed, Crown Prince of Abu Dhabi, who presented the UAE's model of ease of doing business built on integrated, proactive government services, argued that growth rests on trust, openness and partnership, and stressed artificial intelligence's potential to raise productivity.\n\nThe editorial notes Trump's stated wish for agreements ending the US-Iran and Russia-Ukraine wars, his interest in working with Beijing on oil refining and his criticism of the Federal Reserve. It records Xi Jinping's warning against protectionism and his call to keep supply chains stable, linking it to the continued closure of the Strait of Hormuz, and Putin's call for peaceful settlements, readiness to work on Ukraine and plea for human control of AI. It concludes that the UAE, taking part for the seventh time, attends as a rising economic and political power offering practical initiatives in line with its 'UAE 2031' vision.",
+    "ar": "تستعرض افتتاحية «الخليج» قمة مجموعة العشرين التي افتتحها الرئيس ترامب في منتجعه في فلوريدا، بمشاركة أربع عشرة دولة مدعوّة إلى جانب الأعضاء، من بينها الإمارات، وعلى جدول أعمالها حربا أوكرانيا وإيران وحوكمة الذكاء الاصطناعي والوصول إلى الطاقة وسلاسل الإمداد والديون، فيما شارك بوتين عبر الفيديو ولم يُدعَ زيلينسكي.\n\nوتتوقف عند كلمة الشيخ خالد بن محمد بن زايد، ولي عهد أبوظبي، الذي عرض النموذج الإماراتي في سهولة ممارسة الأعمال القائم على خدمات حكومية استباقية متكاملة، وأكد أن النمو يقوم على الثقة والانفتاح والشراكة، وأبرز قدرة الذكاء الاصطناعي على رفع الإنتاجية.\n\nوتشير إلى رغبة ترامب المعلنة في اتفاقات تنهي الحرب الأميركية الإيرانية والحرب الروسية الأوكرانية، واهتمامه بالتعاون مع بكين في تكرير النفط، وانتقاده الاحتياطي الفدرالي. وتسجّل تحذير شي جين بينغ من الحمائية ودعوته إلى استقرار سلاسل الإمداد، رابطةً ذلك باستمرار إغلاق مضيق هرمز، ودعوة بوتين إلى التسويات السلمية واستعداده للعمل على ملف أوكرانيا ومطالبته بإبقاء الذكاء الاصطناعي تحت سيطرة الإنسان. وتخلص إلى أن الإمارات تشارك للمرة السابعة بوصفها قوة اقتصادية وسياسية صاعدة تقدّم مبادرات عملية منسجمة مع رؤية «الإمارات 2031»."
+   }
+  },
+  {
    "id": "20261215-yair-kraus-north-black-hole-inquiry-forgot-nasrallah",
    "slug": "yair-kraus-north-black-hole-inquiry-forgot-nasrallah",
    "date": "2026-12-15",
@@ -933,6 +1166,58 @@
    }
   },
   {
+   "id": "20261215-thomas-s-warrick-hamas-winning-gaza-eisenkot-trump-mar-a-lago",
+   "slug": "thomas-s-warrick-hamas-winning-gaza-eisenkot-trump-mar-a-lago",
+   "date": "2026-12-15",
+   "writer": "thomas-s-warrick",
+   "type": "opinion",
+   "theater": "mideast",
+   "lang": "en",
+   "title": {
+    "en": "Hamas is winning in Gaza. Eisenkot and Trump can change that at Mar-a-Lago.",
+    "ar": "حماس تنتصر في غزة، وآيزنكوت وترامب قادران على تغيير ذلك في مارالاغو"
+   },
+   "outlet": {
+    "en": "Atlantic Council",
+    "ar": "المجلس الأطلسي"
+   },
+   "url": "https://www.atlanticcouncil.org/dispatches/hamas-is-winning-in-gaza-eisenkot-and-trump-can-change-that-at-mar-a-lago/",
+   "summary": {
+    "en": "Thomas S. Warrick argues that Israel's new government under Gadi Eisenkot is committed to President Trump's twenty-point Gaza plan, but implementation is too slow, the Board of Peace has met neither Israel's security needs nor freed Gazans from Hamas, and Hamas is working to defeat the Board and entrench its power.\n\nHamas, he writes, is winning: it has an estimated 12,000 to 20,000 fighters, a large weapons stock and revenue from taxing commercial trucks, and it controls Gaza's police and municipal workers, while the international force has few troops, police training is slow and reconstruction lacks funding. He sees three traps: a technocratic committee entering Hamas-held areas without resources would rely on Hamas-affiliated staff, too little reconstruction would discredit the Board, and Israeli military action would be called a betrayal of the ceasefire.\n\nHe proposes five changes: 5,000 more troops for the stabilisation force; full authority over security and reconstruction for the High Representative, Nickolay Mladenov, under one chain of command; an office of 300 to 500 experienced staff to cut off Hamas's funding; a unit of about 100 vetting experts; and some 200 more US troops at the Kiryat Gat support centre rather than a drawdown. Eisenkot, he concludes, can back the plan while asking Trump for these changes.",
+    "ar": "يرى توماس إس. واريك أن حكومة إسرائيل الجديدة برئاسة غادي آيزنكوت ملتزمة بخطة الرئيس ترامب ذات النقاط العشرين لغزة، لكن التنفيذ بطيء جداً، ومجلس السلام لم يلبِّ حاجات إسرائيل الأمنية ولم يحرّر سكان غزة من حماس، فيما تعمل الحركة على إفشال المجلس وترسيخ سلطتها.\n\nويكتب أن حماس تنتصر: فلديها ما بين 12 و20 ألف مقاتل بحسب التقديرات، ومخزون كبير من السلاح، وعائدات من فرض الرسوم على الشاحنات التجارية، وتسيطر على الشرطة وموظفي البلديات، بينما القوة الدولية قليلة العدد، وتدريب الشرطة بطيء، والإعمار يفتقر إلى التمويل. ويرى ثلاثة أفخاخ: لجنة تكنوقراطية تدخل مناطق حماس بلا موارد ستعتمد على موظفين محسوبين على الحركة، وإعمار محدود سيفقد المجلس صدقيته، وأي عمل عسكري إسرائيلي سيُصوَّر خيانةً لوقف النار.\n\nويقترح خمسة تغييرات: خمسة آلاف جندي إضافي لقوة الاستقرار؛ وصلاحيات كاملة على الأمن والإعمار للممثل السامي نيكولاي ملادينوف ضمن سلسلة قيادة واحدة؛ ومكتب يضم 300 إلى 500 خبير لقطع تمويل حماس؛ ووحدة من نحو 100 خبير تدقيق؛ ونحو 200 جندي أميركي إضافي في مركز الدعم في كريات غات بدلاً من خفض العدد. ويخلص إلى أن آيزنكوت يستطيع دعم الخطة مع مطالبة ترامب بهذه التغييرات."
+   },
+   "quote": {
+    "text": "Hamas has already figured out that the center of gravity for control of Gaza has shifted from guns to payroll.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261215-steven-a-cook-trump-stronger-government-baghdad-iran-backfire",
+   "slug": "steven-a-cook-trump-stronger-government-baghdad-iran-backfire",
+   "date": "2026-12-15",
+   "writer": "steven-a-cook",
+   "type": "analysis",
+   "theater": "iraq",
+   "lang": "en",
+   "title": {
+    "en": "Trump Wants a Stronger Government in Baghdad to Counter Iran—But It Could Backfire",
+    "ar": "ترامب يريد حكومة أقوى في بغداد لمواجهة إيران، لكن ذلك قد يرتدّ عليه"
+   },
+   "outlet": {
+    "en": "Foreign Policy",
+    "ar": "فورين بوليسي"
+   },
+   "url": "https://foreignpolicy.com/2026/12/15/trump-baghdad-iraq-iran-war-kurds-zaidi/",
+   "summary": {
+    "en": "Steven A. Cook argues that President Trump's new interest in Iraq, signalled by his post backing Prime Minister Ali al-Zaidi's effort 'to assert state authority throughout Iraq', is driven by Iran, and that in trying to bring Tehran to heel he risks Iraq's stability.\n\nIraq, he writes, has seen seven peaceful transfers of power since 2003 and, despite corruption, slow government formation and Kurdish aspirations, works well enough to have become an afterthought in Washington. With Operation Epic Fury failing to force a quick capitulation, Trump has turned to sanctions and a naval blockade, and Iraq is one of the leaks: Iranian oil is trucked in and blended with Iraqi oil, and smuggling runs through Kurdish areas.\n\nCook argues that federalism, adopted to prevent a new strongman and keep the Kurds and Anbar inside Iraq, has drawbacks, since the Kurdistan Regional Government functions like a state within a state. By siding with centralisation, Trump has handed Zaidi a big win at the Kurds' expense; the two main Kurdish parties call threats to autonomy a 'red line' but are outgunned. Envoy Thomas Barrack's interim arrangements came only after Trump's post, and trust has likely dissipated. Trump's approach has some logic, Cook concludes, but ignores context and could upend the fragile federalism that has held Iraq together.",
+    "ar": "يرى ستيفن أ. كوك أن اهتمام الرئيس ترامب المستجدّ بالعراق، كما عبّر عنه منشوره الداعم لسعي رئيس الوزراء علي الزيدي إلى «بسط سلطة الدولة في أنحاء العراق كافة»، تحرّكه إيران، وأنه في سعيه إلى إخضاع طهران يعرّض استقرار العراق للخطر.\n\nويكتب أن العراق شهد سبع عمليات انتقال سلمي للسلطة منذ 2003، وأنه رغم الفساد وبطء تشكيل الحكومات والتطلعات الكردية يعمل بما يكفي ليصبح مسألة ثانوية في واشنطن. ومع إخفاق عملية «الغضب الملحمي» في فرض استسلام سريع، لجأ ترامب إلى العقوبات والحصار البحري، والعراق إحدى الثغرات: إذ يُنقل النفط الإيراني براً ويُخلط بالنفط العراقي، ويمرّ التهريب عبر المناطق الكردية.\n\nويرى كوك أن الفدرالية، التي اعتُمدت لمنع ظهور رجل قوي جديد وإبقاء الأكراد والأنبار داخل العراق، لها عيوبها، إذ يعمل إقليم كردستان كدولة داخل الدولة. وبانحيازه إلى المركزية منح ترامب الزيدي مكسباً كبيراً على حساب الأكراد، الذين يعتبر حزباهما الرئيسيان المساس بالحكم الذاتي «خطاً أحمر» لكنهم أضعف عسكرياً. ولم تأتِ ترتيبات المبعوث توماس براك المؤقتة إلا بعد منشور ترامب، ويُرجَّح أن الثقة تبدّدت. ويخلص إلى أن لنهج ترامب منطقاً، لكنه يتجاهل السياق وقد يقوّض الفدرالية الهشّة التي حافظت على تماسك العراق."
+   },
+   "quote": {
+    "text": "A breakdown of Iraq’s political order would be a second major setback for the United States in the Middle East in the months since Trump launched Operation Epic Fury.",
+    "lang": "en"
+   }
+  },
+  {
    "id": "20261215-raed-barqawi-reassured-larger-dose-transparency",
    "slug": "raed-barqawi-reassured-larger-dose-transparency",
    "date": "2026-12-15",
@@ -956,6 +1241,58 @@
    "quote": {
     "text": "المساواة في الوصول إلى المعلومة ليست تفصيلاً إجرائياً، بل جوهر عدالة السوق.",
     "lang": "ar"
+   }
+  },
+  {
+   "id": "20261215-nicholas-blanford-can-lebanons-government-disarm-hezbollah",
+   "slug": "nicholas-blanford-can-lebanons-government-disarm-hezbollah",
+   "date": "2026-12-15",
+   "writer": "nicholas-blanford",
+   "type": "analysis",
+   "theater": "lebanon",
+   "lang": "en",
+   "title": {
+    "en": "Can Lebanon's government disarm Hezbollah? Street clashes show it won't be easy.",
+    "ar": "هل تستطيع الحكومة اللبنانية نزع سلاح حزب الله؟ مواجهات الشارع تُظهر أن ذلك لن يكون سهلاً"
+   },
+   "outlet": {
+    "en": "Atlantic Council",
+    "ar": "المجلس الأطلسي"
+   },
+   "url": "https://www.atlanticcouncil.org/blogs/menasource/can-lebanons-government-disarm-hezbollah-street-clashes-show-it-wont-be-easy/",
+   "summary": {
+    "en": "Nicholas Blanford argues that Hezbollah has opened an open-ended street confrontation with the government that could escalate as the dispute over its weapons deepens. For two weeks its supporters have blocked roads and attacked security forces, accusing Prime Minister Nawaf Salam's government of serving US and Israeli interests; in his view the party is only on the first rung of its escalation ladder.\n\nThe trigger was the cabinet's 1 December referral of the Dahr al-Baydar explosives case to the Judicial Council, which Hezbollah saw as the breaking point after months of steps towards disarmament. Blanford writes that the party expects the government to back down, as in May 2008, but that it is weaker now: two conflicts with Israel have shattered its deterrence, so it is testing the waters cautiously, avoiding Sunni and Christian areas and saying it does not want to clash with the army, which would likely intervene if it used armed force. Nabih Berri has told Amal supporters to stay out of the street actions.\n\nNeither side can easily retreat, he argues: rescinding the referral would carry heavy costs for the government, and Hezbollah needs a tangible win. The main risk, he concludes, is that the dispute turns sectarian if Hezbollah casts the government's moves as an attack on the Shia community as a whole.",
+    "ar": "يرى نيكولاس بلانفورد أن حزب الله فتح مواجهة مفتوحة في الشارع مع الحكومة قد تتصاعد مع احتدام الخلاف على سلاحه. فمنذ أسبوعين يقطع أنصاره الطرق ويهاجمون القوى الأمنية، متّهمين حكومة الرئيس نواف سلام بخدمة المصالح الأميركية والإسرائيلية، وهو يعتبر أن الحزب لا يزال على الدرجة الأولى من سلّم التصعيد.\n\nوكان الشرارة قرار مجلس الوزراء في الأول من كانون الأول إحالة ملف متفجرات ضهر البيدر إلى المجلس العدلي، الذي رأى فيه الحزب نقطة الانكسار بعد أشهر من الخطوات نحو نزع السلاح. ويكتب بلانفورد أن الحزب يتوقّع تراجع الحكومة كما في أيار 2008، لكنه أضعف اليوم: فقد حطّمت حربان مع إسرائيل قدرته على الردع، ولذلك يختبر الأجواء بحذر، فيتجنّب المناطق السنية والمسيحية ويؤكد أنه لا يريد الصدام مع الجيش، الذي يُرجَّح أن يتدخّل إذا لجأ الحزب إلى السلاح. وقد طلب نبيه بري من أنصار حركة أمل عدم المشاركة في التحركات.\n\nويرى أن أياً من الطرفين لا يستطيع التراجع بسهولة: فالتراجع عن الإحالة مكلف للحكومة، والحزب يحتاج إلى مكسب ملموس. ويخلص إلى أن الخطر الأكبر هو تحوّل الخلاف إلى نزاع طائفي إذا صوّر الحزب خطوات الحكومة على أنها استهداف للطائفة الشيعية بأسرها."
+   },
+   "quote": {
+    "text": "Such a step could sound the death knell for the government's attempts to have Hezbollah disarmed",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261215-moustafa-bayoumi-netanyahu-departure-mean-us",
+   "slug": "moustafa-bayoumi-netanyahu-departure-mean-us",
+   "date": "2026-12-15",
+   "writer": "moustafa-bayoumi",
+   "type": "opinion",
+   "theater": "usa",
+   "lang": "en",
+   "title": {
+    "en": "What does Netanyahu’s departure mean for the US?",
+    "ar": "ماذا يعني رحيل نتنياهو بالنسبة إلى الولايات المتحدة؟"
+   },
+   "outlet": {
+    "en": "The Guardian",
+    "ar": "الغارديان"
+   },
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/15/netanyahu-eisenkot-us",
+   "summary": {
+    "en": "Moustafa Bayoumi argues that there have long been two versions of Israel in the United States: the Israel that exists, which he says has denied Palestinians their rights, and the Israel of the American liberal imagination, a paragon of democracy favoured by the political establishment and major media. Netanyahu's long rule made that myth harder to sustain, and with Gadi Eisenkot's minority government ousting him, some American liberals see a chance for it to rise again.\n\nHe cites praise from Democratic representatives Josh Gottheimer, Steny Hoyer and Hilary Scholten and from CNN's Fareed Zakaria, noting that Likud still won more seats than Eisenkot's party. These celebrations, he argues, ignore who Eisenkot is: he has said no Palestinian state will arise under his government, sat in the Gaza war cabinet, developed the 'Dahiya Doctrine' and remains a supporter of the settlement project. His main differences with Netanyahu, an October 7 inquiry and resisting the judicial overhaul, are internal, and the killing in Gaza has not stopped.\n\nNot every Democrat is convinced, he notes, pointing to Adam Schiff's caution, Brad Lander's push for arms restrictions, the 'Block the Bombs Act' and Gallup polling showing 65% of Democrats sympathise more with Palestinians. If the new government keeps harming Palestinian life, he concludes, the rebrand will backfire as an empty public-relations gesture.",
+    "ar": "يرى مصطفى بيومي أن في الولايات المتحدة صورتين لإسرائيل منذ زمن طويل: إسرائيل القائمة فعلاً، التي يقول إنها حرمت الفلسطينيين حقوقهم، وإسرائيل المتخيَّلة لدى الليبراليين الأميركيين بوصفها نموذجاً للديمقراطية تفضّله المؤسسة السياسية والإعلام الكبير. وقد جعل حكم نتنياهو الطويل هذه الأسطورة أصعب على الاستمرار، ومع إطاحة حكومة الأقلية برئاسة غادي آيزنكوت به، يرى بعض الليبراليين الأميركيين فرصة لإحيائها.\n\nويستشهد بإشادات النواب الديمقراطيين جوش غوتهايمر وستيني هوير وهيلاري شولتن، وفريد زكريا على شبكة «سي إن إن»، مذكّراً بأن الليكود نال مقاعد أكثر من حزب آيزنكوت. ويرى أن هذه الاحتفالات تتجاهل من هو آيزنكوت: فقد أعلن أنه لن تقوم دولة فلسطينية في عهد حكومته، وشارك في حكومة الحرب على غزة، ووضع «عقيدة الضاحية»، ولا يزال مؤيداً للمشروع الاستيطاني. أما خلافاته الرئيسية مع نتنياهو، أي لجنة التحقيق في السابع من تشرين الأول ومعارضة الإصلاح القضائي، فداخلية، والقتل في غزة لم يتوقف.\n\nويشير إلى أن ليس كل الديمقراطيين مقتنعين، مستشهداً بتحفّظ آدم شيف، ودعوة براد لاندر إلى قيود على السلاح، و«قانون وقف القنابل»، واستطلاع غالوب الذي يُظهر أن 65% من الديمقراطيين يتعاطفون أكثر مع الفلسطينيين. ويخلص إلى أنه إذا واصلت الحكومة الجديدة الإضرار بحياة الفلسطينيين، فسترتدّ إعادة تقديم إسرائيل على أصحابها وتبدو مجرّد خطوة دعائية فارغة."
+   },
+   "quote": {
+    "text": "Will an understanding of reality supersede the American liberal myth?",
+    "lang": "en"
    }
   },
   {
@@ -1004,6 +1341,28 @@
    "quote": {
     "text": "الاستثمار في السلام هو استثمار في الازدهار العالمي.",
     "lang": "ar"
+   }
+  },
+  {
+   "id": "20261215-jeremy-sharon-judicial-overhaul-no-more-long-live-constitutional",
+   "slug": "jeremy-sharon-judicial-overhaul-no-more-long-live-constitutional",
+   "date": "2026-12-15",
+   "writer": "jeremy-sharon",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "en",
+   "title": {
+    "en": "The judicial overhaul is no more. Long live the constitutional overhaul?",
+    "ar": "انتهى الإصلاح القضائي. فليحيَ الإصلاح الدستوري؟"
+   },
+   "outlet": {
+    "en": "The Times of Israel",
+    "ar": "تايمز أوف إسرائيل"
+   },
+   "url": "https://www.timesofisrael.com/the-judicial-overhaul-is-no-more-long-live-the-constitutional-overhaul/",
+   "summary": {
+    "en": "Jeremy Sharon writes that Gadi Eisenkot's government, by repealing the judicial appointments law and the law on the attorney general, has ended the core of the previous government's judicial overhaul within about two months of the election, although other contested laws, on police oversight and the media, remain in place for now.\n\nThe laws are gone, he argues, but the ideas behind them are not. Opposition figures such as Yariv Levin have signalled they may revive the agenda, and the nationalist camp could repeal the repeal just as quickly, especially if the coalition falls apart.\n\nThe new government plans its own constitutional reform: a Justice Ministry-led committee to propose a Basic Law: Legislation and other Basic Laws. Sharon judges its chances slim, because the coalition agreements require every faction to approve Basic Laws, the partners' ideologies are far apart and the nationalist right opposes strengthening the Supreme Court; Professor Adam Shinar doubts the coalition would limit the Knesset's power. The repeals close one chapter, he concludes, but the dispute over the judiciary will continue until the country's political divide eases.",
+    "ar": "يكتب جيريمي شارون أن حكومة غادي آيزنكوت أنهت جوهر الإصلاح القضائي الذي أطلقته الحكومة السابقة، بإلغائها قانون تعيين القضاة والقانون الخاص بالمستشار القانوني للحكومة، في غضون شهرين تقريباً من الانتخابات، وإن بقيت قوانين خلافية أخرى، تتعلق بالرقابة على الشرطة وبالإعلام، سارية حتى الآن.\n\nويرى أن القوانين أُلغيت لكن الأفكار التي قامت عليها باقية. فقد ألمح قياديون في المعارضة، مثل ياريف ليفين، إلى إمكان إحياء هذا البرنامج، ويمكن للمعسكر القومي أن يلغي الإلغاء بالسرعة نفسها، ولا سيما إذا تفكّك الائتلاف.\n\nوتعتزم الحكومة الجديدة إطلاق إصلاح دستوري خاص بها، عبر لجنة تقودها وزارة العدل لاقتراح قانون أساس للتشريع وقوانين أساس أخرى. ويقدّر شارون أن حظوظه ضئيلة، لأن الاتفاقات الائتلافية تشترط موافقة كل الكتل على قوانين الأساس، ولأن أيديولوجيات الشركاء متباعدة، ولأن اليمين القومي يعارض تعزيز المحكمة العليا، فيما يشكّك البروفسور آدم شينار في أن يقيّد الائتلاف صلاحيات الكنيست. ويخلص إلى أن الإلغاء يطوي فصلاً، لكن الخلاف على القضاء سيستمر إلى أن يخفّ الانقسام السياسي في البلاد."
    }
   },
   {
