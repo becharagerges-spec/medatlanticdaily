@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-16T17:07:22Z",
+ "updated": "2026-12-16T18:07:33Z",
  "items": [
+  {
+   "id": "20261216-1656-google-ftc-1bn-settlement",
+   "time": "2026-12-16T16:56:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Google agrees to pay $1 billion to settle US Federal Trade Commission children's privacy claims over Gemini and to let schools and parents use Search without AI features.",
+   "ar": "غوغل توافق على دفع مليار دولار لتسوية دعاوى لجنة التجارة الفدرالية الأميركية بشأن خصوصية الأطفال في «جيميناي»، وعلى إتاحة البحث من دون ميزات الذكاء الاصطناعي للمدارس والأهالي.",
+   "source": {
+    "name": "Reuters via Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/google-let-schools-opt-ai-165615222.html"
+   }
+  },
   {
    "id": "20261216-1534-ny-ag-investigates-nvidia",
    "time": "2026-12-16T15:34:00Z",
@@ -30,11 +42,11 @@
    "time": "2026-12-16T14:58:00Z",
    "theater": "mideast",
    "status": "confirmed",
-   "en": "UN chief Guterres says Israeli artillery fire killed two Nepalese UN peacekeepers and wounded 12 at their Golan Heights position in southern Syria; Israel calls the strike inadvertent and apologises to Nepal.",
-   "ar": "الأمين العام للأمم المتحدة غوتيريش يقول إن قصفاً مدفعياً إسرائيلياً قتل جنديين نيباليين من قوات حفظ السلام وجرح 12 في موقعهم بالجولان جنوب سوريا، وإسرائيل تصف الضربة بغير المتعمّدة وتعتذر للنيبال.",
+   "en": "The toll from Israeli artillery fire on a UN position in southern Syria rises to three Nepalese peacekeepers killed and several wounded; Israel calls the strike inadvertent.",
+   "ar": "حصيلة القصف المدفعي الإسرائيلي على موقع للأمم المتحدة جنوب سوريا ترتفع إلى ثلاثة قتلى من قوات حفظ السلام النيبالية وعدد من الجرحى، وإسرائيل تصف الضربة بغير المتعمّدة.",
    "source": {
-    "name": "BBC via Yahoo News",
-    "url": "https://www.yahoo.com/news/world/articles/two-un-peacekeepers-killed-israeli-164818196.html"
+    "name": "Ynet",
+    "url": "https://www.ynetnews.com/article/hyej11xez7g"
    }
   },
   {
@@ -1175,11 +1187,11 @@
    "time": "2026-12-14T13:43:00Z",
    "theater": "lebanon",
    "status": "confirmed",
-   "en": "Hezbollah supporters block trucks from reaching the Costa Brava landfill, threatening Beirut's waste disposal; Beirut's governor says the Jdeideh landfill may take the waste instead.",
-   "ar": "مناصرو حزب الله يمنعون الشاحنات من الوصول إلى مطمر الكوستابرافا ما يهدّد بأزمة نفايات في بيروت، ومحافظ بيروت يقول إن مطمر الجديدة قد يستقبل النفايات بدلاً منه.",
+   "en": "Rubbish piles up across Beirut as Hezbollah supporters keep trucks from the Costa Brava landfill, which takes over 500 tons a day; the deputy mayor warns of an environmental and health disaster.",
+   "ar": "النفايات تتكدّس في شوارع بيروت مع منع مناصري حزب الله الشاحنات من بلوغ مطمر الكوستابرافا الذي يستقبل أكثر من 500 طن يومياً، ونائب رئيس البلدية يحذّر من كارثة بيئية وصحية.",
    "source": {
-    "name": "Naharnet",
-    "url": "https://naharnet.com/stories/en/324418-beirut-may-face-garbage-crisis-as-hezbollah-blocks-costa-brava-road"
+    "name": "AFP via Naharnet",
+    "url": "https://naharnet.com/stories/en/324490-rubbish-piles-up-in-beirut-as-hezbollah-supporters-restrict-access-to-dump"
    }
   },
   {
@@ -1612,42 +1624,6 @@
    "source": {
     "name": "US Central Command",
     "url": "https://x.com/CENTCOM/status/2132199086862524743"
-   }
-  },
-  {
-   "id": "20261213-1742-eight-states-condemn-gaza-strike",
-   "time": "2026-12-13T17:42:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "Foreign ministers of Qatar, Saudi Arabia, the UAE, Egypt, Jordan, Türkiye, Pakistan and Indonesia condemn the latest Israeli airstrike in Gaza and urge Israel to respect the ceasefire.",
-   "ar": "وزراء خارجية قطر والسعودية والإمارات ومصر والأردن وتركيا وباكستان وإندونيسيا يدينون الغارة الإسرائيلية الأخيرة على غزة ويطالبون إسرائيل باحترام وقف إطلاق النار.",
-   "source": {
-    "name": "Qatar Ministry of Foreign Affairs",
-    "url": "https://thepeninsulaqatar.com/article/13/12/2026/eight-arab-and-islamic-countries-condemn-the-israeli-airstrike-in-gaza"
-   }
-  },
-  {
-   "id": "20261213-1735-eisenkot-trump-mar-a-lago",
-   "time": "2026-12-13T17:35:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "President Trump will host Prime Minister Gadi Eisenkot for their first meeting, at Mar-a-Lago in Florida next week, a US official tells AP; Iran and Gaza top the agenda.",
-   "ar": "الرئيس ترامب يستضيف رئيس الوزراء الإسرائيلي غادي آيزنكوت في أول لقاء بينهما في مارالاغو بفلوريدا الأسبوع المقبل، بحسب مسؤول أميركي لـ«أسوشيتد برس»، وإيران وغزة في صدارة جدول الأعمال.",
-   "source": {
-    "name": "AP",
-    "url": ""
-   }
-  },
-  {
-   "id": "20261213-1729-safadi-lapid-first-call",
-   "time": "2026-12-13T17:29:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "Jordan's Foreign Minister Ayman Safadi holds his first call with Israeli counterpart Yair Lapid, urging him to undo the 'disastrous consequences' of Netanyahu's policies and lift Gaza aid restrictions.",
-   "ar": "وزير الخارجية الأردني أيمن الصفدي يجري أول اتصال بنظيره الإسرائيلي يائير لبيد، ويدعوه إلى معالجة «العواقب الكارثية» لسياسات نتنياهو ورفع القيود عن المساعدات إلى غزة.",
-   "source": {
-    "name": "Anadolu",
-    "url": "https://www.aa.com.tr/en/middle-east/jordan-s-foreign-minister-urges-israeli-counterpart-to-address-disastrous-consequences-of-netanyahu-s-policies/4157625"
    }
   }
  ]
