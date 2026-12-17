@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:07:48Z",
+ "updated": "2026-12-17T19:07:30Z",
  "items": [
   {
    "id": "20261217-1742-liberman-centcom-cooper",
@@ -50,6 +50,18 @@
    }
   },
   {
+   "id": "20261217-1645-liberman-outposts-evacuation",
+   "time": "2026-12-17T16:45:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israeli Defence Minister Avigdor Liberman orders the evacuation of illegal settler outposts in West Bank Areas A and B and asks the Shin Bet for a list of violent settlers to detain.",
+   "ar": "وزير الدفاع الإسرائيلي أفيغدور ليبرمان يأمر بإخلاء البؤر الاستيطانية غير القانونية في المنطقتين (أ) و(ب) في الضفة الغربية، ويطلب من الشاباك لائحة بالمستوطنين العنيفين لاعتقالهم إدارياً.",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/liberman-orders-demolition-of-illegal-outposts-seeks-list-of-suspected-violent-settlers-to-detain/"
+   }
+  },
+  {
    "id": "20261217-1627-beirut-garbage-collection-resumes",
    "time": "2026-12-17T16:27:00Z",
    "theater": "lebanon",
@@ -59,6 +71,18 @@
    "source": {
     "name": "L'Orient Today",
     "url": "https://today.lorientlejour.com/article/1558114/beirut-resumes-garbage-collection-as-costa-brava-landfill-blockade-continues.html"
+   }
+  },
+  {
+   "id": "20261217-1616-trump-fires-tammy-bruce",
+   "time": "2026-12-17T16:16:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump fires Tammy Bruce, the deputy US ambassador to the UN, effective immediately after reports of turmoil at the US mission, an administration official says; Bruce says she will tell her story.",
+   "ar": "ترامب يُقيل تامي بروس، نائبة السفير الأميركي لدى الأمم المتحدة، بمفعول فوري بعد تقارير عن اضطراب في البعثة الأميركية، وفق مسؤول في الإدارة؛ وبروس تقول إنها سترويه بنفسها.",
+   "source": {
+    "name": "AP via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/trump-fires-his-deputy-un-ambassador-who-vows-to-soon-tell-my-story/"
    }
   },
   {
@@ -1565,30 +1589,6 @@
    "source": {
     "name": "AFP via L'Orient Today",
     "url": "https://today.lorientlejour.com/article/1557776/trump-led-board-of-peace-to-hold-gaza-talks-with-israel-in-abu-dhabi-this-week-adviser.html"
-   }
-  },
-  {
-   "id": "20261214-1901-syria-captures-baghdadi-aide",
-   "time": "2026-12-14T19:01:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "Syria's internal security forces say they captured Islamic State leader Suleiman al-Aqal, a close associate of former IS chief Abu Bakr al-Baghdadi, in an operation in Raqqa province.",
-   "ar": "قوى الأمن الداخلي السورية تعلن القبض على القيادي في تنظيم «الدولة الإسلامية» سليمان العقال، المقرّب من زعيمه السابق أبو بكر البغدادي، في عملية بمحافظة الرقة.",
-   "source": {
-    "name": "AFP via L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1557773/syria-says-captured-is-leader-close-to-former-jihadist-chief-baghdadi.html"
-   }
-  },
-  {
-   "id": "20261214-1856-parolin-pezeshkian-call",
-   "time": "2026-12-14T18:56:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "The Vatican says Secretary of State Cardinal Pietro Parolin spoke by phone with Iranian President Masoud Pezeshkian, conveying Pope Leo's concern and urging dialogue and negotiation for peace.",
-   "ar": "الفاتيكان يعلن أن أمين سرّ دولة الفاتيكان الكاردينال بييترو بارولين أجرى اتصالاً هاتفياً بالرئيس الإيراني مسعود بزشكيان، نقل فيه قلق البابا لاوون ودعا إلى الحوار والتفاوض من أجل السلام.",
-   "source": {
-    "name": "Reuters via WHTC",
-    "url": "https://whtc.com/2026/12/14/top-vatican-cardinal-holds-call-with-iranian-president-urges-dialogue-for-peace/"
    }
   }
  ]
