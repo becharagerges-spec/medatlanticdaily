@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-17T09:08:40Z",
+ "updated": "2026-12-17T10:07:35Z",
  "items": [
+  {
+   "id": "20261217-0928-macron-eisenkot-call",
+   "time": "2026-12-17T09:28:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israeli Prime Minister Gadi Eisenkot and French President Emmanuel Macron hold their first call; Eisenkot's office says he stressed Hezbollah's disarmament, ahead of Macron's visit to Israel next week.",
+   "ar": "رئيس الوزراء الإسرائيلي غادي آيزنكوت والرئيس الفرنسي إيمانويل ماكرون يجريان أول اتصال بينهما؛ ومكتب آيزنكوت يقول إنه شدّد على نزع سلاح حزب الله، قبيل زيارة ماكرون لإسرائيل الأسبوع المقبل.",
+   "source": {
+    "name": "L'Orient Today",
+    "url": "https://today.lorientlejour.com/article/1558049/first-macron-eisenkot-call-lebanon-and-hezbollahs-disarmament-on-the-agenda.html"
+   }
+  },
+  {
+   "id": "20261217-0831-south-lebanon-overnight-fire",
+   "time": "2026-12-17T08:31:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Israeli artillery, machine-gun fire, demolitions and more than 10 missiles hit villages across south Lebanon overnight, including Burj Qalaway, Khiam and Wadi Zebqine, with no injuries reported, per L'Orient Today.",
+   "ar": "قصف مدفعي ورشقات رشاشة وتفجيرات إسرائيلية وأكثر من 10 صواريخ طالت ليلاً قرى في جنوب لبنان، منها برج قلاويه والخيام ووادي زبقين، من دون إصابات، بحسب «لوريان توداي».",
+   "source": {
+    "name": "L'Orient Today",
+    "url": "https://today.lorientlejour.com/article/1558044/escalation-in-israeli-attacks-on-south-lebanon-overnight.html"
+   }
+  },
   {
    "id": "20261217-0704-russia-152-drones-ukraine",
    "time": "2026-12-17T07:04:00Z",
@@ -1600,66 +1624,6 @@
    "source": {
     "name": "AFP via Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast"
-   }
-  },
-  {
-   "id": "20261214-0942-oct7-state-inquiry-approved",
-   "time": "2026-12-14T09:42:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Prime Minister Gadi Eisenkot's cabinet unanimously approves a state commission of inquiry into the 7 October 2023 attack, a probe Netanyahu resisted for three years.",
-   "ar": "حكومة رئيس الوزراء الإسرائيلي غادي آيزنكوت تقرّ بالإجماع تشكيل لجنة تحقيق رسمية في هجوم 7 تشرين الأول 2023، وهو تحقيق رفضه نتنياهو طوال ثلاث سنوات.",
-   "source": {
-    "name": "AP",
-    "url": "https://apnews.com/article/israel-eisenkot-gaza-inquiry-netanyahu-hamas-679d844b65bd7cd4eee5a5364dcd658c"
-   }
-  },
-  {
-   "id": "20261214-0923-eisenkot-hamas-18-months",
-   "time": "2026-12-14T09:23:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Prime Minister Gadi Eisenkot tells his cabinet that Hamas will be 'either destroyed or disarmed' within a year and a half, repeating his campaign pledge.",
-   "ar": "رئيس الحكومة الإسرائيلية غادي آيزنكوت يقول لحكومته إن حماس «ستُدمَّر أو تُنزَع سلاحها» خلال سنة ونصف، مكرّراً وعده الانتخابي.",
-   "source": {
-    "name": "AFP via Free Malaysia Today",
-    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/14/new-israeli-leader-renews-vow-to-destroy-hamas-despite-shift-in-tone"
-   }
-  },
-  {
-   "id": "20261214-0919-uk-jic-russia-escalation",
-   "time": "2026-12-14T09:19:00Z",
-   "theater": "russia",
-   "status": "confirmed",
-   "en": "A declassified UK Joint Intelligence Committee assessment says Russia does not want war with the West but is likely to escalate its war on Ukraine and hybrid attacks in Europe in 2027.",
-   "ar": "تقييم رُفعت عنه السرية للجنة الاستخبارات المشتركة البريطانية يقول إن روسيا لا تريد حرباً مع الغرب لكنها مرجّحة لتصعيد حربها على أوكرانيا وهجماتها الهجينة في أوروبا عام 2027.",
-   "source": {
-    "name": "AP",
-    "url": "https://www.ksat.com/news/world/2026/12/14/russia-likely-to-escalate-attacks-on-ukraine-and-avoid-war-with-nato-uk-intelligence-says/"
-   }
-  },
-  {
-   "id": "20261214-0918-mbs-skips-g20",
-   "time": "2026-12-14T09:18:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi Crown Prince Mohammed bin Salman will skip the G20 summit in Miami as Houthi strikes weigh on the kingdom, whose GDP fell 3.2% in the third quarter.",
-   "ar": "وليّ العهد السعودي الأمير محمد بن سلمان يغيب عن قمة مجموعة العشرين في ميامي فيما تثقل ضربات الحوثيين على المملكة التي تراجع ناتجها المحلي 3.2% في الربع الثالث.",
-   "source": {
-    "name": "AP via Naharnet",
-    "url": "https://naharnet.com/stories/en/324406-saudi-crown-prince-to-miss-florida-g20-as-houthi-attacks-hurt-kingdom-s-economy"
-   }
-  },
-  {
-   "id": "20261214-0909-miqdad-warns-government",
-   "time": "2026-12-14T09:09:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Hezbollah MP Ali Miqdad, speaking outside the central bank, tells the government to reverse its decision 'to defuse strife', warning that if it presses on 'every event has its say'.",
-   "ar": "النائب عن حزب الله علي المقداد يطالب الحكومة من أمام مصرف لبنان بالتراجع عن قرارها «لنزع فتيل الفتنة»، محذّراً من أنه إذا أكملت «فلكل حادث حديث».",
-   "source": {
-    "name": "Waradana",
-    "url": "https://waradana.com/article/279979-%D9%86%D8%A7%D8%A6%D8%A8-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9%D9%88%D8%A7-%D8%B9%D9%86-%D9%82%D8%B1%D8%A7%D8%B1%D9%83%D9%85-%D9%88%D8%A5%D9%84%D8%A7"
    }
   }
  ]
