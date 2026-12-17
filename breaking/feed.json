@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-17T10:07:35Z",
+ "updated": "2026-12-17T11:07:32Z",
  "items": [
+  {
+   "id": "20261217-1040-zelensky-brussels-costa-vdl",
+   "time": "2026-12-17T10:40:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Zelensky meets EU Council President Antonio Costa and Commission President Ursula von der Leyen in Brussels, a day after saying Trump is 'taking Russia's side'; he is due to see NATO's Mark Rutte.",
+   "ar": "زيلينسكي يلتقي رئيس المجلس الأوروبي أنطونيو كوستا ورئيسة المفوضية أورسولا فون دير لايين في بروكسل، غداة قوله إن ترامب «ينحاز إلى روسيا»، ويلتقي لاحقاً الأمين العام للناتو مارك روته.",
+   "source": {
+    "name": "AFP via Channels Television",
+    "url": "https://www.channelstv.com/2026/12/17/zelensky-meets-eu-chiefs-after-saying-trump-is-taking-russias-side/"
+   }
+  },
+  {
+   "id": "20261217-0939-netanyahu-condemns-protest-violence",
+   "time": "2026-12-17T09:39:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Former Israeli prime minister Benjamin Netanyahu condemns right-wing protest violence for the first time as 'grave and unacceptable' and calls supporters to a Tel Aviv rally on Saturday, per The Times of Israel.",
+   "ar": "رئيس الوزراء الإسرائيلي السابق بنيامين نتنياهو يدين للمرة الأولى عنف المحتجين اليمينيين ويصفه بأنه «خطير وغير مقبول»، ويدعو مناصريه إلى تظاهرة في تل أبيب السبت، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-condemns-protest-violence-for-first-time-calls-for-backers-to-return-to-streets-saturday/"
+   }
+  },
+  {
+   "id": "20261217-0931-eisenkot-trump-dec22",
+   "time": "2026-12-17T09:31:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israeli Prime Minister Gadi Eisenkot will meet US President Donald Trump at Mar-a-Lago on Tuesday, 22 December, at 4 p.m. ET in a one-day introductory working visit, his office says.",
+   "ar": "رئيس الوزراء الإسرائيلي غادي آيزنكوت يلتقي الرئيس الأميركي دونالد ترامب في مارالاغو الثلاثاء 22 كانون الأول عند الرابعة عصراً بتوقيت نيويورك، في زيارة عمل تعارفية خاطفة، بحسب مكتبه.",
+   "source": {
+    "name": "Reuters via Al Arabiya",
+    "url": "https://english.alarabiya.net/News/middle-east/2026/12/17/israeli-pm-eisenkot-to-meet-trump-on-december-22-his-office-says"
+   }
+  },
+  {
+   "id": "20261217-0930-china-us-truce-extension",
+   "time": "2026-12-17T09:30:00Z",
+   "theater": "china",
+   "status": "confirmed",
+   "en": "China's Commerce Ministry says Beijing and Washington will work to extend their trade truce, which expires on 10 January, citing an 'important consensus' between Xi and Trump.",
+   "ar": "وزارة التجارة الصينية تقول إن بكين وواشنطن ستعملان على تمديد الهدنة التجارية التي تنتهي في 10 كانون الثاني، مستندةً إلى «توافق مهم» بين شي وترامب.",
+   "source": {
+    "name": "Reuters via ThePrint",
+    "url": "https://theprint.in/world/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says/3129248/"
+   }
+  },
   {
    "id": "20261217-0928-macron-eisenkot-call",
    "time": "2026-12-17T09:28:00Z",
@@ -496,12 +544,12 @@
    "id": "20261216-1040-gaza-strike-hamas-official-son",
    "time": "2026-12-16T10:40:00Z",
    "theater": "israel",
-   "status": "reported",
-   "en": "Palestinian media say an Israeli strike on an apartment near Nuseirat in central Gaza killed Abdel Rahman Abu Awan, son of Hamas political bureau official Kamal Abu Awan; the Israeli army has not commented.",
-   "ar": "وسائل إعلام فلسطينية تقول إن غارة إسرائيلية على شقة قرب النصيرات وسط غزة قتلت عبد الرحمن أبو عون، نجل عضو المكتب السياسي لحماس كمال أبو عون، والجيش الإسرائيلي لم يعلّق.",
+   "status": "confirmed",
+   "en": "The Israeli army confirms its strike near Nuseirat in central Gaza killed Abdel Rahman Abu Awan, son of Hamas political bureau official Kamal Abu Awan, saying he belonged to Hamas's military wing.",
+   "ar": "الجيش الإسرائيلي يؤكد أن غارته قرب النصيرات وسط غزة قتلت عبد الرحمن أبو عون، نجل عضو المكتب السياسي لحماس كمال أبو عون، قائلاً إنه ينتمي إلى الجناح العسكري للحركة.",
    "source": {
     "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/son-of-senior-hamas-official-killed-in-israeli-strike-in-central-gaza-palestinian-media/"
+    "url": "https://www.timesofisrael.com/liveblog_entry/idf-confirms-deadly-strikes-on-top-hamas-officials-son-naval-commander/"
    }
   },
   {
@@ -1600,30 +1648,6 @@
    "source": {
     "name": "LBCI",
     "url": "https://www.lbcgroup.tv/news/lebanon-news/972464/lebanons-pm-orders-security-forces-to-reopen-roads-prevent-further-blo/en"
-   }
-  },
-  {
-   "id": "20261214-1057-salam-150-security-wounded",
-   "time": "2026-12-14T10:57:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Prime Minister Nawaf Salam says about 150 army and security personnel have been wounded in the Hezbollah protests, praising them for avoiding clashes, at a ministerial meeting in the Grand Serail.",
-   "ar": "رئيس الحكومة نواف سلام يقول إن نحو 150 عنصراً من الجيش والقوى الأمنية أُصيبوا خلال احتجاجات حزب الله، مثنياً على تجنّبهم الصدام، خلال اجتماع وزاري في السرايا الحكومية.",
-   "source": {
-    "name": "Waradana",
-    "url": "https://waradana.com/article/279985-%D8%B3%D9%84%D8%A7%D9%85-%D9%8A%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A7%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B1%D8%A7%D9%8A%D8%A7-%D9%88%D9%8A%D8%AB%D9%85%D9%86-%D9%84%D9%84%D8%AC%D9%8A%D8%B4-%D8%B9%D8%AF%D9%85-%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D9%85-%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%AC%D9%8A%D9%86"
-   }
-  },
-  {
-   "id": "20261214-1027-bitar-summons-30-port-blast",
-   "time": "2026-12-14T10:27:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Judge Tarek Bitar summons 30 people over the 2020 Beirut port blast, including former Prime Minister Hassan Diab and ex-ministers, to appear by the end of this week, a judicial official tells AFP.",
-   "ar": "القاضي طارق البيطار يستدعي 30 شخصاً في قضية انفجار مرفأ بيروت عام 2020، بينهم رئيس الحكومة السابق حسان دياب ووزراء سابقون، للمثول قبل نهاية الأسبوع، وفق مصدر قضائي لوكالة فرانس برس.",
-   "source": {
-    "name": "AFP via Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast"
    }
   }
  ]
