@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-17T20:07:07Z",
+ "updated": "2026-12-17T22:07:44Z",
  "items": [
+  {
+   "id": "20261217-2100-wall-street-best-day-nvidia",
+   "time": "2026-12-17T21:00:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "US stocks close with their best day since Jensen Huang's reinstatement at Nvidia: the S&P 500 rises 3.2%, the Nasdaq 100 4.4%, and Nvidia jumps 12% to $137.95.",
+   "ar": "الأسهم الأميركية تُغلق على أفضل يوم لها منذ إعادة جنسن هوانغ إلى رئاسة إنفيديا: مؤشر S&P 500 يرتفع 3.2% و«ناسداك 100» 4.4%، وسهم إنفيديا يقفز 12% إلى 137.95 دولاراً.",
+   "source": {
+    "name": "Bloomberg"
+   }
+  },
+  {
+   "id": "20261217-1944-record-eight-tankers-24h",
+   "time": "2026-12-17T19:44:00Z",
+   "theater": "gulf",
+   "status": "reported",
+   "en": "At least eight oil tankers were hit in 24 hours off Iraq, the UAE, Saudi Arabia and in Hormuz, the most in one day of the war; maritime security sources told Reuters Iran was responsible.",
+   "ar": "إصابة ثماني ناقلات نفط على الأقل خلال 24 ساعة قبالة العراق والإمارات والسعودية وفي هرمز، وهو أعلى عدد في يوم واحد منذ بدء الحرب؛ ومصادر أمن بحري تقول لرويترز إن إيران مسؤولة.",
+   "source": {
+    "name": "Reuters via Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+   }
+  },
   {
    "id": "20261217-1905-senate-overrides-epstein-veto",
    "time": "2026-12-17T19:05:00Z",
@@ -1518,65 +1541,6 @@
    "source": {
     "name": "IndiaIPO",
     "url": "https://www.indiaipo.in/news/detail/live-gift-nifty-signals-positive-opening-as-india-us-sign-interim-deal-kospi-falls-3"
-   }
-  },
-  {
-   "id": "20261214-2147-us-india-trade-deal",
-   "time": "2026-12-14T21:47:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The United States and India sign a trade deal at the G20 in Miami; Trump says it is worth $500 billion, and Modi says Indian goods will face an 18% tariff.",
-   "ar": "الولايات المتحدة والهند توقّعان اتفاقاً تجارياً على هامش قمة العشرين في ميامي؛ ترامب يقول إن قيمته 500 مليار دولار، ومودي يقول إن السلع الهندية ستخضع لرسوم بنسبة 18%.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
-   }
-  },
-  {
-   "id": "20261214-2143-idf-beqaa-underground-sites",
-   "time": "2026-12-14T21:43:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Israel's army says its air force struck underground Hezbollah weapons-storage sites in Lebanon's Beqaa Valley, including a former missile-production site, to stop the group rebuilding.",
-   "ar": "الجيش الإسرائيلي يقول إن سلاح الجو قصف مواقع تحت الأرض لتخزين أسلحة حزب الله في البقاع، بينها موقع سابق لإنتاج الصواريخ، لمنع الحزب من إعادة بناء قدراته.",
-   "source": {
-    "name": "JBizNews",
-    "url": "https://jbiznews.com/israel-says-it-struck-hezbollah-weapons-sites-in-lebanons-beqaa-valley/"
-   }
-  },
-  {
-   "id": "20261214-2126-trump-erdogan-f35",
-   "time": "2026-12-14T21:26:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "After meeting Erdogan at the G20 in Miami, Trump says the United States and Turkey have reached an agreement on Turkey's F-35 purchase and that Ankara has given up its S-400s.",
-   "ar": "بعد لقائه أردوغان على هامش قمة العشرين في ميامي، ترامب يقول إن الولايات المتحدة وتركيا توصّلتا إلى اتفاق على شراء تركيا مقاتلات إف-35، وإن أنقرة تخلّت عن منظومات إس-400.",
-   "source": {
-    "name": "Türkiye Today",
-    "url": "https://www.turkiyetoday.com/world/trump-says-turkiye-and-us-struck-f-35-deal-in-talks-with-erdogan-at-g20-3234541"
-   }
-  },
-  {
-   "id": "20261214-2043-judge-tosses-comey-charges",
-   "time": "2026-12-14T20:43:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "US District Judge Trevor McFadden throws out the Justice Department's leak charges against former FBI Director James Comey, ruling the five-year statute of limitations expired without a grand jury indictment.",
-   "ar": "القاضي الفدرالي الأميركي تريفور ماكفادن يُسقط تهم التسريب التي وجّهتها وزارة العدل إلى المدير السابق لمكتب التحقيقات الفدرالي جيمس كومي، معتبراً أن مهلة التقادم البالغة خمس سنوات انقضت دون قرار اتهام من هيئة محلفين.",
-   "source": {
-    "name": "Politico"
-   }
-  },
-  {
-   "id": "20261214-2016-rezaei-break-blockade-orders",
-   "time": "2026-12-14T20:16:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iran's security chief Mohsen Rezaei says the armed forces have issued 'the first order to break the blockade', telling them to strike US ships that come within a set distance.",
-   "ar": "أمين المجلس الأعلى للأمن القومي الإيراني محسن رضائي يقول إن القوات المسلحة أصدرت «الأمر الأول لكسر الحصار»، ويقضي بضرب السفن الأميركية التي تقترب ضمن مسافة محددة.",
-   "source": {
-    "name": "Reuters via KELO",
-    "url": "https://kelo.com/2026/12/14/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/"
    }
   }
  ]
