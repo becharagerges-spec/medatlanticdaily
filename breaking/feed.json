@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-17T11:07:32Z",
+ "updated": "2026-12-17T12:07:23Z",
  "items": [
+  {
+   "id": "20261217-1200-boe-holds-4pct",
+   "time": "2026-12-17T12:00:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "The Bank of England holds its main interest rate at 4.00% in a 5-4 vote, with four policymakers backing a rise to 4.25%.",
+   "ar": "بنك إنكلترا يُبقي سعر الفائدة الرئيسي عند 4.00% بتصويت 5 مقابل 4، إذ أيّد أربعة من أعضاء لجنة السياسة النقدية رفعه إلى 4.25%.",
+   "source": {
+    "name": "FinScans",
+    "url": "https://finscans.com/news/2026/12/17/mpc-holds-bank-rate-at-4-in-5-4-vote-as-inflation-outlook"
+   }
+  },
+  {
+   "id": "20261217-1146-kremlin-truce-black-sea",
+   "time": "2026-12-17T11:46:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "Kremlin spokesman Dmitry Peskov says Russia's holiday ceasefire in Ukraine, set for 24–26 December, 31 December–2 January and 6–8 January, does not cover the Black Sea.",
+   "ar": "المتحدث باسم الكرملين دميتري بيسكوف يقول إن هدنة الأعياد الروسية في أوكرانيا، المقرّرة في 24–26 كانون الأول و31 كانون الأول–2 كانون الثاني و6–8 كانون الثاني، لا تشمل البحر الأسود.",
+   "source": {
+    "name": "The Moscow Times",
+    "url": "https://www.themoscowtimes.com/2026/12/17/kremlin-says-holiday-ceasefire-excludes-black-sea-a812550"
+   }
+  },
+  {
+   "id": "20261217-1110-eu-fines-tiktok",
+   "time": "2026-12-17T11:10:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "The European Commission fines TikTok a record €1.91 billion for breaching the Digital Services Act with addictive design and orders it to disable infinite scrolling and default video autoplay.",
+   "ar": "المفوضية الأوروبية تفرض على «تيك توك» غرامة قياسية قدرها 1.91 مليار يورو لانتهاكها قانون الخدمات الرقمية بتصميم يسبّب الإدمان، وتأمرها بتعطيل التمرير اللامتناهي والتشغيل التلقائي للفيديو.",
+   "source": {
+    "name": "European Commission",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+   }
+  },
   {
    "id": "20261217-1040-zelensky-brussels-costa-vdl",
    "time": "2026-12-17T10:40:00Z",
@@ -1636,18 +1672,6 @@
    "source": {
     "name": "Reuters",
     "url": "https://uk.news.yahoo.com/eu-adopts-sanctions-against-iran-113100268.html"
-   }
-  },
-  {
-   "id": "20261214-1138-salam-orders-reopen-roads",
-   "time": "2026-12-14T11:38:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Prime Minister Nawaf Salam orders the army and security agencies to reopen roads, especially to Beirut airport, prevent new blockades, protect public facilities and refer attackers to the judiciary.",
-   "ar": "رئيس الحكومة نواف سلام يطلب من الجيش والأجهزة الأمنية فتح الطرقات، لا سيما المؤدية إلى مطار بيروت، ومنع إقفالها مجدداً وحماية المرافق العامة وإحالة المعتدين إلى القضاء.",
-   "source": {
-    "name": "LBCI",
-    "url": "https://www.lbcgroup.tv/news/lebanon-news/972464/lebanons-pm-orders-security-forces-to-reopen-roads-prevent-further-blo/en"
    }
   }
  ]
