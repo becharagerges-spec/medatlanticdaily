@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:22:00Z",
+ "updated": "2026-12-17T05:25:20Z",
  "writers": [
   {
    "slug": "aaron-t-walter",
@@ -78,6 +78,14 @@
    "role": {}
   },
   {
+   "slug": "aharon-lapidot",
+   "name": {
+    "en": "Aharon Lapidot",
+    "ar": "أهارون لابيدوت"
+   },
+   "role": {}
+  },
+  {
    "slug": "ahmad-mahmoud-ajaj",
    "name": {
     "en": "Ahmad Mahmoud Ajaj",
@@ -103,6 +111,14 @@
     "en": "Unsigned editorial",
     "ar": "افتتاحية غير موقّعة"
    }
+  },
+  {
+   "slug": "ali-ahmed-al-zubaidi",
+   "name": {
+    "en": "Ali Ahmed Al-Zubaidi",
+    "ar": "علي أحمد الزبيدي"
+   },
+   "role": {}
   },
   {
    "slug": "ali-hamadeh",
@@ -271,6 +287,17 @@
    }
   },
   {
+   "slug": "charbel-a-antoun",
+   "name": {
+    "en": "Charbel A. Antoun",
+    "ar": "شربل أ. أنطون"
+   },
+   "role": {
+    "en": "Washington-based journalist and writer on US foreign policy, focusing on the Middle East and North Africa",
+    "ar": "صحافي وكاتب مقيم في واشنطن متخصّص في السياسة الخارجية الأميركية مع تركيز على الشرق الأوسط وشمال أفريقيا"
+   }
+  },
+  {
    "slug": "charles-jabbour",
    "name": {
     "en": "Charles Jabbour",
@@ -376,6 +403,29 @@
     "ar": "عيدن برزوابي"
    },
    "role": {}
+  },
+  {
+   "slug": "edmund-fitton-brown",
+   "name": {
+    "en": "Edmund Fitton-Brown",
+    "ar": "إدموند فيتون-براون"
+   },
+   "role": {
+    "en": "Former UK ambassador to Yemen and former UN coordinator; senior fellow, Foundation for Defense of Democracies",
+    "ar": "سفير بريطانيا الأسبق لدى اليمن ومنسّق أممي سابق، وزميل أول في مؤسسة الدفاع عن الديمقراطيات"
+   }
+  },
+  {
+   "slug": "eitan-ben-eliyahu",
+   "name": {
+    "en": "Eitan Ben-Eliyahu",
+    "ar": "إيتان بن إلياهو",
+    "he": "איתן בן-אליהו"
+   },
+   "role": {
+    "en": "Major general (res.), former commander of the Israeli Air Force",
+    "ar": "لواء احتياط، القائد الأسبق لسلاح الجو الإسرائيلي"
+   }
   },
   {
    "slug": "eldad-shavit",
@@ -698,6 +748,17 @@
    }
   },
   {
+   "slug": "mishari-al-dhaidi",
+   "name": {
+    "en": "Mishari Al-Dhaidi",
+    "ar": "مشاري الذايدي"
+   },
+   "role": {
+    "en": "Saudi journalist and writer",
+    "ar": "صحافي وكاتب سعودي"
+   }
+  },
+  {
    "slug": "mohamed-fahmy",
    "name": {
     "en": "Mohamed Fahmy",
@@ -826,6 +887,17 @@
    }
   },
   {
+   "slug": "pierre-arnaud-blanchard",
+   "name": {
+    "en": "Pierre-Arnaud Blanchard",
+    "ar": "بيار-أرنو بلانشار"
+   },
+   "role": {
+    "en": "Visiting fellow, The Washington Institute, in residence from the French Ministry for Europe and Foreign Affairs",
+    "ar": "زميل زائر في معهد واشنطن، منتدب من وزارة أوروبا والشؤون الخارجية الفرنسية"
+   }
+  },
+  {
    "slug": "radwan-al-sayyid",
    "name": {
     "en": "Radwan al-Sayyid",
@@ -884,6 +956,14 @@
     "en": "Columnist, An-Nahar",
     "ar": "كاتبة في النهار"
    }
+  },
+  {
+   "slug": "salah-al-ghoul",
+   "name": {
+    "en": "Salah Al-Ghoul",
+    "ar": "صلاح الغول"
+   },
+   "role": {}
   },
   {
    "slug": "salem-alketbi",
@@ -1016,6 +1096,110 @@
  ],
  "items": [
   {
+   "id": "20261217-salah-al-ghoul-gulf-security-age-new-threats",
+   "slug": "salah-al-ghoul-gulf-security-age-new-threats",
+   "date": "2026-12-17",
+   "writer": "salah-al-ghoul",
+   "type": "analysis",
+   "theater": "gulf",
+   "lang": "ar",
+   "title": {
+    "en": "Gulf security in the age of new threats",
+    "ar": "الأمن الخليجي في زمن التهديدات الجديدة"
+   },
+   "outlet": {
+    "en": "Al-Khaleej",
+    "ar": "الخليج"
+   },
+   "url": "https://www.alkhaleej.ae/2026-12-17/%D8%B1%D8%A3%D9%8A/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A-%D9%81%D9%8A-%D8%B2%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D9%87%D8%AF%D9%8A%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
+   "summary": {
+    "en": "Salah Al-Ghoul argues that Gulf security challenges can no longer be handled with traditional tools. Attacks on oil and gas tankers and repeated strikes on Riyadh show that each state's security is tied to its neighbours', and the US-Israeli-Iranian war showed that threats now reach energy facilities, shipping lanes, missiles, drones and cyberspace, with damage to markets, investor confidence and the Gulf's role as a trade hub. He reads a post by Anwar Gargash as linking the response to rebuilding trust within the GCC and to self-reliance.\n\nBecause the six states are interdependent, he writes, national defence alone is not enough. The GCC already has a joint defence agreement, the Peninsula Shield Force, a unified command and operations centres, and after the 2025 attack on Qatar it decided to expand intelligence sharing and early warning. The task is to make these bodies work, not to create new ones, with priority to air and missile defence, naval protection and critical infrastructure.\n\nCollective security, he argues, rests on political trust and clear rules that keep coordination going despite disagreements; foreign partnerships should strengthen Gulf capabilities rather than replace them, and joint defence industries should reduce dependence.",
+    "ar": "يرى صلاح الغول أن التحديات الأمنية التي تواجه الخليج لم تعد قابلة للمعالجة بالأدوات التقليدية. فالهجمات على ناقلات النفط والغاز والضربات المتكرّرة على الرياض تُظهر ارتباط أمن كل دولة بأمن جيرانها، والحرب الأميركية-الإسرائيلية-الإيرانية أظهرت أن التهديدات باتت تطال منشآت الطاقة والممرّات البحرية والصواريخ والمسيّرات والفضاء السيبراني، مع أضرار تصيب الأسواق وثقة المستثمرين ودور الخليج مركزاً للتجارة. ويقرأ تغريدة لأنور قرقاش على أنها تربط المواجهة بإعادة بناء الثقة داخل مجلس التعاون وبالاعتماد على الذات.\n\nويكتب أن الترابط بين الدول الست يجعل الدفاع الوطني المنفرد غير كافٍ. فلدى المجلس اتفاقية دفاع مشترك وقوات درع الجزيرة وقيادة موحّدة ومراكز عمليات، وقد قرّر بعد الهجوم على قطر عام 2025 توسيع تبادل المعلومات والإنذار المبكر. والمهمّة تفعيل هذه الأطر لا استحداث غيرها، مع أولوية للدفاع الجوي والصاروخي وحماية الملاحة والبنى الحيوية.\n\nويرى أن الأمن الجماعي يقوم على الثقة السياسية وقواعد واضحة تُبقي التنسيق قائماً رغم الخلافات، وأن الشراكات الدولية يجب أن تعزّز القدرات الخليجية لا أن تحلّ محلّها، وأن الصناعات الدفاعية المشتركة تحدّ من التبعية."
+   },
+   "quote": {
+    "text": "لم تعد التحديات الأمنية التي تواجه منطقة الخليج قابلة للمعالجة بالأدوات التقليدية",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261217-nasser-zeidan-transitional-justice-end-lebanons-troubles",
+   "slug": "nasser-zeidan-transitional-justice-end-lebanons-troubles",
+   "date": "2026-12-17",
+   "writer": "nasser-zeidan",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "Transitional justice to end Lebanon's troubles",
+    "ar": "العدالة الانتقالية لإنهاء المتاعب اللبنانية"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/opinion/375795/%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D9%8A%D8%A9-%D9%84%D8%A5%D9%86%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%B9%D8%A8-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9",
+   "summary": {
+    "en": "Nasser Zeidan argues that Hezbollah's protests in Beirut and other areas threaten new hardships for Lebanon, which already carries heavy outside pressure: Iran reportedly uses the party as a bargaining chip with Washington, while others push for a rapid disarmament the country's sectarian balance may not bear.\n\nHe writes that Hezbollah went beyond acceptable limits in opposing the government's referral of the Dahr al-Baidar explosives case to the Judicial Council, using militia-like tactics that cost it sympathy even among its supporters. The government may have moved too quickly, he allows, and the seized materials were probably not meant for resistance against Israel, but the party's claim of existential targeting has no basis. The Judicial Council's lack of immunities and its final rulings may alarm the party's leaders, since investigations could expose past crimes.\n\nMany Lebanese, he notes, see Hezbollah's weapons as a main cause of Israeli aggression and of the occupation of more southern towns, and the south will pay the highest price. His remedy is a return to the Taif Agreement and transitional justice: amnesty in exchange for the party handing over its weapons.",
+    "ar": "يرى ناصر زيدان أن تحرّكات «حزب الله» في بيروت ومناطق أخرى تنذر بمتاعب جديدة للبنان المثقل أصلاً بضغوط خارجية: فإيران تستخدم الحزب، بحسب ما يُتداول، ورقةَ تفاوض مع واشنطن، فيما يدفع آخرون نحو نزع سريع للسلاح قد لا يحتمله التوازن الطائفي.\n\nويكتب أن الحزب تجاوز الحدود المقبولة في اعتراضه على إحالة الحكومة ملف متفجّرات ضهر البيدر إلى المجلس العدلي، مستخدماً أساليب ميليشيوية أفقدته التعاطف حتى في بيئته. ويقرّ بأن الحكومة ربما تسرّعت، وبأن المواد المضبوطة لم تكن على الأرجح مخصّصة لمقاومة إسرائيل، لكنه يرى أن ادّعاء الحزب استهدافاً وجودياً لا أساس له. ويشير إلى أن المجلس العدلي لا حصانات أمامه وأحكامه مبرمة، ما قد يُقلق قيادات الحزب لأن التحقيقات قد تكشف جرائم سابقة.\n\nويلفت إلى أن كثيراً من اللبنانيين يرون في سلاح الحزب سبباً رئيسياً للعدوان الإسرائيلي ولاحتلال مزيد من البلدات الجنوبية، وأن الجنوب سيدفع الثمن الأعلى. ويطرح حلاً يقوم على العودة إلى اتفاق الطائف وتطبيق عدالة انتقالية: عفو مقابل تسليم الحزب سلاحه."
+   },
+   "quote": {
+    "text": "قد يكون الحلّ الأمثل للأزمة، العودة الى اتفاق الطائف وتطبيق عدالة انتقالية",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261217-mishari-al-dhaidi-wars-and-our-destinies",
+   "slug": "mishari-al-dhaidi-wars-and-our-destinies",
+   "date": "2026-12-17",
+   "writer": "mishari-al-dhaidi",
+   "type": "opinion",
+   "theater": "iran",
+   "lang": "ar",
+   "title": {
+    "en": "Wars and our destinies",
+    "ar": "الحروب وأقدارنا"
+   },
+   "outlet": {
+    "en": "Asharq Al-Awsat",
+    "ar": "الشرق الأوسط"
+   },
+   "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D8%A3%D9%8A/5353629-%D8%A7%D9%84%D8%AD%D8%B1%D9%88%D8%A8-%D9%88%D8%A3%D9%82%D8%AF%D8%A7%D8%B1%D9%86%D8%A7",
+   "summary": {
+    "en": "Mishari Al-Dhaidi finds it strange that people are surprised by war, which he sees as part of life and of human history. He likens its ugliness to surgery: unpleasant, but the road to recovery, and cites Abu Tammam's verse on the Amorium campaign, that great comfort is reached only through hardship.\n\nHe argues that confronting Khomeini's Iran is a necessity, whatever the method or timing, because the choice is in effect binary; the same logic applies to the Houthis, though his focus is Iran. He concedes that confronting Iran's nuclear and non-nuclear threat is costly and difficult, then asks whether any practical alternative exists, doubting that negotiations in Pakistan, Qatar, Turkey or Oman will change Tehran's behaviour. If a change of government in Israel or of administration in Washington changes Iran, he writes, that is welcome; if not, the question of the way forward remains.\n\nSome destinies, he concludes, are imposed on us and must be faced and mastered, and he points to history: Mao's wars shaped modern China, Washington's founded the United States, Lincoln preserved the union, and Churchill and Roosevelt shaped the postwar West.",
+    "ar": "يستغرب مشاري الذايدي ممن يستغربون وقوع الحروب، إذ يراها جزءاً من حياة الناس ومسيرة التاريخ. ويشبّه قبحها بالجراحة: مؤلمة لكنها طريق الشفاء، مستشهداً ببيت أبي تمّام في فتح عمّورية بأن الراحة الكبرى لا تُنال إلا على جسر من التعب.\n\nويرى أن مواجهة إيران الخمينية ضرورة، أيّاً كانت الطريقة أو التوقيت، لأن الخيار في جوهره ثنائي؛ والمنطق نفسه ينطبق على الحوثيين، وإن كان تركيزه على إيران. ويقرّ بأن مواجهة الخطر الإيراني النووي وغير النووي مكلفة وصعبة، ثم يسأل هل من بديل عملي، مشكّكاً في أن تغيّر مفاوضات باكستان وقطر وتركيا وعُمان سلوك طهران. ويكتب أنه إن غيّر تبدّل الحكومة في إسرائيل أو الإدارة في واشنطن إيرانَ فذلك مرحَّب به، وإن لم يغيّرها يبقى السؤال عن الطريق.\n\nويخلص إلى أن بعض الأقدار تُفرض علينا فلا بدّ من مواجهتها وامتلاك زمامها، مستشهداً بالتاريخ: حروب ماو صنعت الصين الحديثة، وحروب واشنطن أسّست الولايات المتحدة، ولينكولن حفظ الاتحاد، وتشرشل وروزفلت صاغا الغرب بعد الحرب."
+   },
+   "quote": {
+    "text": "أستغربُ ممن يستغرب من وقوع الحروب، وكأنها أمر غريب على حياة الناس ومسيرة التاريخ.",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261216-pierre-arnaud-blanchard-beyond-unifil-transatlantic-lebanese-sovereignty",
+   "slug": "pierre-arnaud-blanchard-beyond-unifil-transatlantic-lebanese-sovereignty",
+   "date": "2026-12-16",
+   "writer": "pierre-arnaud-blanchard",
+   "type": "analysis",
+   "theater": "lebanon",
+   "lang": "en",
+   "title": {
+    "en": "Beyond UNIFIL: An Opportunity for Transatlantic Cooperation on Lebanese Sovereignty",
+    "ar": "ما بعد اليونيفيل: فرصة للتعاون عبر الأطلسي من أجل السيادة اللبنانية"
+   },
+   "outlet": {
+    "en": "The Washington Institute for Near East Policy",
+    "ar": "معهد واشنطن لسياسة الشرق الأدنى"
+   },
+   "url": "https://www.washingtoninstitute.org/policy-analysis/beyond-unifil-opportunity-transatlantic-cooperation-lebanese-sovereignty",
+   "summary": {
+    "en": "Pierre-Arnaud Blanchard argues that the end of UNIFIL's mandate, with withdrawal starting on December 31, is an opening to build a post-UNIFIL security framework, and warns that the withdrawal period must not become a lost year while the June 26 Trilateral Framework on Hezbollah's disarmament and Israel's withdrawal has stalled. Lebanese authorities have pushed to assert state authority, he writes, but enforcing the law nationwide needs sustained US, European and other support for the Lebanese Armed Forces.\n\nIn the short term he points to the EU Support Mission for Lebanon, a light training mission of about 150 military experts, a $110 million European nonlethal equipment package alongside US military financing, and a possible conference France has offered to host. In the medium term he proposes a smaller, more operational coalition, favoured by France and Italy, working directly with the army in the south on disarmament, demining and returns.\n\nHe recommends keeping key UNIFIL functions past December 31, funding quick-impact reconstruction in the south so Hezbollah cannot exploit state inaction, and coordinating transatlantic efforts with regional partners and Israel's new government.",
+    "ar": "يرى بيار-أرنو بلانشار أن انتهاء ولاية اليونيفيل، مع بدء الانسحاب في 31 كانون الأول، فرصة لبناء إطار أمني لما بعدها، ويحذّر من أن تتحوّل فترة الانسحاب إلى «سنة ضائعة» فيما تعثّر الإطار الثلاثي الموقّع في 26 حزيران بشأن نزع سلاح «حزب الله» وانسحاب إسرائيل. ويكتب أن السلطات اللبنانية سعت إلى فرض سلطة الدولة، لكن إنفاذ القانون على كامل الأراضي يحتاج إلى دعم أميركي وأوروبي ودولي متواصل للجيش اللبناني.\n\nعلى المدى القصير، يشير إلى بعثة الاتحاد الأوروبي لدعم لبنان، وهي بعثة تدريب خفيفة تضمّ نحو 150 خبيراً عسكرياً، وإلى حزمة معدّات أوروبية غير قتالية بقيمة 110 ملايين دولار إلى جانب التمويل العسكري الأميركي، وإلى مؤتمر عرضت فرنسا استضافته. وعلى المدى المتوسط، يقترح تحالفاً أصغر وأكثر عملانية، تؤيّده فرنسا وإيطاليا، يعمل مباشرة مع الجيش في الجنوب على نزع السلاح وإزالة الألغام وعودة النازحين.\n\nويوصي بإبقاء وظائف أساسية لليونيفيل بعد 31 كانون الأول، وتمويل إعمار سريع الأثر في الجنوب كي لا يستغلّ «حزب الله» تقاعس الدولة، وتنسيق الجهود عبر الأطلسي مع الشركاء الإقليميين والحكومة الإسرائيلية الجديدة."
+   },
+   "quote": {
+    "text": "A purely security-focused approach will not suffice: reform and reconstruction must remain priorities.",
+    "lang": "en"
+   }
+  },
+  {
    "id": "20261216-nazih-al-khayat-hezbollah-arms-army-entity-barrack",
    "slug": "nazih-al-khayat-hezbollah-arms-army-entity-barrack",
    "date": "2026-12-16",
@@ -1117,6 +1301,137 @@
    }
   },
   {
+   "id": "20261216-eitan-ben-eliyahu-eisenkot-government-must-know-where-stop",
+   "slug": "eitan-ben-eliyahu-eisenkot-government-must-know-where-stop",
+   "date": "2026-12-16",
+   "writer": "eitan-ben-eliyahu",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "The Eisenkot government must know where to stop",
+    "ar": "على حكومة آيزنكوت أن تعرف أين تتوقّف"
+   },
+   "orig_title": "ממשלת איזנקוט חייבת לדעת איפה לעצור",
+   "outlet": {
+    "en": "N12",
+    "ar": "القناة 12 (N12)"
+   },
+   "url": "https://www.mako.co.il/news-columns/2026_q4/Article-983e236cf6e72a1034.htm",
+   "summary": {
+    "en": "Eitan Ben-Eliyahu argues that Gadi Eisenkot's government cannot repeat past mistakes and that the public wants a clear diplomatic-security strategy rather than slogans. He frames the choice as one between fighting without compromise until total victory and full surrender, and stopping at an optimal point once military gains are achieved, accepting that war may return in five to ten years while preparing against another surprise attack.\n\nIn Lebanon, he writes, the IDF has badly damaged Hezbollah's infrastructure, but an open-ended presence would bring a war of attrition like the 18 years of the security zone, while withdrawal without guarantees would let terror rebuild. He proposes replacing physical presence with active enforcement and an upgraded Resolution 1701 led by the United States and France, with the Lebanese army deployed and Israel keeping agreed freedom of action.\n\nIn Gaza, he argues, insisting on total victory first would leave the IDF administering civilians; Trump's reconstruction commitment, regional partners, a supervised technocratic team under the Palestinian Authority and an armed stabilisation force could define the exit. Security, he concludes, means turning military gains into diplomatic ones.",
+    "ar": "يرى إيتان بن إلياهو أن حكومة غادي آيزنكوت لا تستطيع تكرار أخطاء الماضي، وأن الجمهور يريد استراتيجية سياسية-أمنية واضحة لا شعارات. ويطرح الخيار بين القتال بلا تنازل حتى «النصر المطلق» والاستسلام الكامل، وبين التوقّف عند «نقطة مثلى» بعد تحقيق المكاسب العسكرية، مع القبول باحتمال عودة الحرب بعد خمس إلى عشر سنوات والاستعداد لمنع هجوم مفاجئ آخر.\n\nفي لبنان، يكتب أن الجيش الإسرائيلي ألحق ضرراً كبيراً ببنية «حزب الله»، لكن البقاء المفتوح سيجرّ إلى حرب استنزاف شبيهة بسنوات «الحزام الأمني» الثماني عشرة، فيما الانسحاب بلا ضمانات يتيح للإرهاب إعادة البناء. ويقترح استبدال الوجود الميداني بإنفاذ فعّال وبقرار 1701 معزَّز تقوده الولايات المتحدة وفرنسا، مع انتشار الجيش اللبناني واحتفاظ إسرائيل بحرية عمل متّفق عليها.\n\nوفي غزة، يرى أن اشتراط النصر المطلق أولاً سيجعل الجيش يدير شؤون المدنيين، وأن التزام ترامب بإعادة الإعمار والشركاء الإقليميين وفريقاً تكنوقراطياً خاضعاً للرقابة تحت مظلّة السلطة الفلسطينية وقوة استقرار مسلّحة قد ترسم نقطة الخروج. ويخلص إلى أن الأمن يعني تحويل المكاسب العسكرية إلى مكاسب سياسية."
+   },
+   "quote": {
+    "text": "זהו מבחן המנהיגות האמיתי של ממשלת השינוי.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261216-edmund-fitton-brown-lana-nusseibeh-right-person-lead-un",
+   "slug": "edmund-fitton-brown-lana-nusseibeh-right-person-lead-un",
+   "date": "2026-12-16",
+   "writer": "edmund-fitton-brown",
+   "type": "opinion",
+   "theater": "uae",
+   "lang": "en",
+   "title": {
+    "en": "Lana Nusseibeh is the right person to lead the UN",
+    "ar": "لانا نسيبة هي الشخص المناسب لقيادة الأمم المتحدة"
+   },
+   "outlet": {
+    "en": "The Spectator",
+    "ar": "ذا سبكتيتور"
+   },
+   "url": "https://spectator.com/article/lana-nusseibeh-is-the-right-person-to-lead-the-un/",
+   "summary": {
+    "en": "Edmund Fitton-Brown argues that Britain should drop its opposition to the Emirati diplomat Lana Nusseibeh as UN secretary-general. With France reportedly withdrawing its objection, Britain is isolated among the permanent Security Council members, while Nusseibeh leads the field.\n\nHe understands why Prime Minister Andy Burnham may fear being seen to favour the Emiratis, given past scrutiny of his ties to Manchester City's Abu Dhabi owners, but warns that overcompensating would let domestic politics outweigh Western interests. The contest, he writes, is shaped by the rivalry since the Arab Spring between the UAE and Qatar and Turkey over the Muslim Brotherhood. In Sudan, the reason given for Britain's stance, the UAE must answer questions over the Rapid Support Forces, but the army it fights is also accused of atrocities, and backing one set of abusers against another makes no sense.\n\nThe UN, he argues, should not become a proxy battle between Middle Eastern powers. Burnham's reported favourite faces a US veto, Britain does not veto alone, and deadlock could leave a placeholder in 2027; it would be ironic if Burnham ended up serving the UAE's rivals.",
+    "ar": "يرى إدموند فيتون-براون أن على بريطانيا التخلّي عن اعتراضها على ترشيح الدبلوماسية الإماراتية لانا نسيبة لمنصب الأمين العام للأمم المتحدة. فمع تراجع فرنسا، بحسب التقارير، عن اعتراضها، باتت بريطانيا معزولة بين الأعضاء الدائمين في مجلس الأمن، فيما تتصدّر نسيبة السباق.\n\nويتفهّم خشية رئيس الوزراء آندي بيرنهام من الظهور بمظهر المحابي للإماراتيين بعد التدقيق السابق في صلاته بمالكي نادي مانشستر سيتي في أبوظبي، لكنه يحذّر من أن المبالغة في التعويض تجعل السياسة الداخلية تتقدّم على المصالح الغربية. ويكتب أن المنافسة تحكمها الخصومة القائمة منذ «الربيع العربي» بين الإمارات من جهة وقطر وتركيا من جهة أخرى حول جماعة الإخوان المسلمين. وفي السودان، وهو المبرّر المعلن لموقف لندن، على الإمارات أن تجيب عن أسئلة تتعلّق بقوات الدعم السريع، لكن الجيش الذي تقاتله متّهم بدوره بالفظائع، والانحياز إلى منتهكين ضد آخرين لا معنى له.\n\nويرى أن الأمم المتحدة يجب ألا تتحوّل إلى ساحة حرب بالوكالة بين قوى شرق أوسطية، وأن المرشّحة التي يفضّلها بيرنهام تواجه فيتو أميركياً، وأن بريطانيا لا تستخدم الفيتو منفردة، وأن الجمود قد يترك شاغلاً مؤقتاً للمنصب عام 2027؛ ومن المفارقة أن ينتهي بيرنهام إلى خدمة خصوم الإمارات."
+   },
+   "quote": {
+    "text": "Nor should the contest for the leadership of the UN become a proxy battle between rival Middle Eastern powers.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261216-david-horovitz-four-heroes-saboteur-eisenkot-israel",
+   "slug": "david-horovitz-four-heroes-saboteur-eisenkot-israel",
+   "date": "2026-12-16",
+   "writer": "david-horovitz",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "en",
+   "title": {
+    "en": "Four heroes and a saboteur, in Gadi Eisenkot’s newly recovering Israel",
+    "ar": "أربعة أبطال ومخرّب واحد في إسرائيل غادي آيزنكوت التي بدأت تتعافى"
+   },
+   "outlet": {
+    "en": "The Times of Israel",
+    "ar": "تايمز أوف إسرائيل"
+   },
+   "url": "https://www.timesofisrael.com/four-heroes-and-a-saboteur-in-gadi-eisenkots-newly-recovering-israel/",
+   "summary": {
+    "en": "David Horovitz argues that Gadi Eisenkot's government, barely a week old, is already changing how Israel is governed, and that four figures made the change possible while one works to sabotage it.\n\nThe first is IDF chief Eyal Zamir, who refused Benjamin Netanyahu's pre-election push for an immediate operation against Iran and reportedly demanded signed legal authorisation. The second is Attorney General Gali Baharav-Miara, who withstood four years of attempts to remove her; the law that gutted her office has now been repealed. The third is Ra'am leader Mansour Abbas, who accepted Eisenkot's conditions, including recognising Israel as a Jewish and democratic state, and whose eight votes carried the confidence vote although Ra'am stays outside the coalition. The fourth is Eisenkot himself, who gave up his pledge on near-universal Haredi service to oust Netanyahu and has since approved a state commission of inquiry into October 7 and reached out to Diaspora Jewry.\n\nThe saboteur, Horovitz writes, is Netanyahu, who claims the election was stolen, demonises Arab voters and stokes hostility toward the government, having learned nothing from Rabin's assassination.",
+    "ar": "يرى ديفيد هوروفيتز أن حكومة غادي آيزنكوت، التي لم يمضِ على تشكيلها أسبوع، بدأت تغيّر طريقة حكم إسرائيل، وأن أربع شخصيات جعلت هذا التحوّل ممكناً فيما يعمل شخص واحد على تخريبه.\n\nالأول رئيس الأركان إيال زامير الذي رفض ضغط بنيامين نتنياهو قبل الانتخابات لشنّ عملية فورية على إيران، وطالب، بحسب التقارير، بتفويض قانوني موقّع. والثانية المستشارة القضائية غالي بهراف-ميارا التي صمدت أربع سنوات أمام محاولات إقالتها، وقد أُلغي الآن القانون الذي أفرغ منصبها من صلاحياته. والثالث رئيس «القائمة العربية الموحّدة» منصور عباس الذي قبِل شروط آيزنكوت، ومنها الاعتراف بإسرائيل دولةً يهودية وديمقراطية، وحملت أصوات حزبه الثمانية تصويت الثقة مع بقائه خارج الائتلاف. والرابع آيزنكوت نفسه الذي تخلّى عن تعهّده بخدمة شبه شاملة للحريديم كي يُقصي نتنياهو، ثم أقرّ لجنة تحقيق رسمية في السابع من أكتوبر ومدّ يده إلى يهود الشتات.\n\nأما المخرّب، بحسب هوروفيتز، فهو نتنياهو الذي يزعم أن الانتخابات سُرقت، ويشيطن الناخبين العرب ويؤجّج العداء للحكومة، من دون أن يتعلّم شيئاً من اغتيال رابين."
+   },
+   "quote": {
+    "text": "Unforgivably, he is now knowingly risking bloodshed and potential civil war.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261216-charbel-a-antoun-iran-real-challenge-return-state",
+   "slug": "charbel-a-antoun-iran-real-challenge-return-state",
+   "date": "2026-12-16",
+   "writer": "charbel-a-antoun",
+   "type": "opinion",
+   "theater": "mideast",
+   "lang": "en",
+   "title": {
+    "en": "Iran’s real challenge is not military defeat. It’s the return of the state",
+    "ar": "التحدّي الحقيقي لإيران ليس الهزيمة العسكرية، بل عودة الدولة"
+   },
+   "outlet": {
+    "en": "The Hill",
+    "ar": "ذا هيل"
+   },
+   "url": "https://thehill.com/opinion/international/6283727-iranian-influence-lebanon-iraq/",
+   "summary": {
+    "en": "Charbel Antoun argues that American policymakers are right to see an opportunity to roll back Iranian influence, but that weakening Iran's networks is not the same as rebuilding the states they hollowed out; the real question is whether Lebanon and Iraq can reclaim powers their states lost over many years.\n\nLebanon's crisis, he writes, began before Iran and Hezbollah, with the 1969 Cairo Agreement that let armed Palestinian groups operate on its soil. The 1989 Taif Accord promised to dissolve the militias, but Syrian domination and Iran's sponsorship left Hezbollah the only major wartime militia to keep its weapons. Damascus and Tehran needed a constrained Lebanese state, not a failed one. Iraq reached a similar point after 2003, with Iran-backed militias embedded in state institutions yet autonomous. Iran's greatest achievement, in his view, was creating environments where armed allies could override state authority.\n\nIraq, he argues, keeps a tradition of centralised power that can absorb rival centres; Lebanon must reverse half a century of incomplete state-building. He faults Washington and Arab allies for never building a sustained strategy, and says the reported Lebanon Sovereignty Initiative should extend to Iraq.",
+    "ar": "يرى شربل أنطون أن صانعي السياسة الأميركيين محقّون في رؤية فرصة لتقليص النفوذ الإيراني، لكن إضعاف شبكات إيران لا يعني إعادة بناء الدول التي أفرغتها من مضمونها؛ فالسؤال الحقيقي هو هل يستطيع لبنان والعراق استعادة صلاحيات فقدتها الدولة على مدى سنوات طويلة.\n\nويكتب أن أزمة لبنان سبقت إيران و«حزب الله»، وبدأت مع اتفاق القاهرة عام 1969 الذي أتاح للتنظيمات الفلسطينية المسلّحة العمل على أرضه. ووعد اتفاق الطائف عام 1989 بحلّ الميليشيات، لكن الهيمنة السورية والرعاية الإيرانية جعلتا «حزب الله» الميليشيا الكبرى الوحيدة من زمن الحرب التي احتفظت بسلاحها. فدمشق وطهران احتاجتا إلى دولة لبنانية مقيَّدة لا إلى دولة فاشلة. وبلغ العراق نقطة مماثلة بعد 2003، مع ميليشيات مدعومة من إيران متغلغلة في مؤسسات الدولة ومحتفظة باستقلاليتها. ويرى أن أعظم إنجازات إيران خلق بيئات يستطيع فيها حلفاؤها المسلّحون تجاوز سلطة الدولة.\n\nويعتبر أن العراق يملك تقليداً من السلطة المركزية قادراً على استيعاب المراكز المنافسة، فيما على لبنان أن يعالج نصف قرن من بناء دولة لم يكتمل. ويأخذ على واشنطن وحلفائها العرب أنهم لم يضعوا استراتيجية مستدامة، ويرى أن «مبادرة سيادة لبنان» المتداولة ينبغي أن تشمل العراق."
+   },
+   "quote": {
+    "text": "Until then, pressure on Iran’s allies should not be confused with the restoration of sovereignty.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261216-ali-ahmed-al-zubaidi-between-prostration-applause-tahrir-friday",
+   "slug": "ali-ahmed-al-zubaidi-between-prostration-applause-tahrir-friday",
+   "date": "2026-12-16",
+   "writer": "ali-ahmed-al-zubaidi",
+   "type": "opinion",
+   "theater": "iraq",
+   "lang": "ar",
+   "title": {
+    "en": "Between prostration and applause: the story of Tahrir Friday",
+    "ar": "بين السجود والتطبيل: حكاية جمعة التحرير"
+   },
+   "outlet": {
+    "en": "Shafaq News",
+    "ar": "شفق نيوز"
+   },
+   "url": "https://shafaq.com/ar/%D9%85%D9%82%D9%80%D8%A7%D9%84%D8%A7%D8%AA/%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D8%AC%D9%88%D8%AF-%D9%88%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%84-%D8%AD%D9%83%D8%A7%D9%8A%D8%A9-%D8%AC%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1",
+   "summary": {
+    "en": "Ali Ahmed Al-Zubaidi writes that Baghdad's Tahrir Square, the city's beating heart, is by turns quiet, a protest space and a site of mass prayer, and that peaceful assembly is a constitutional right. Thousands of citizens and Sadrist supporters gathered there for a unified Friday prayer at the call of the movement's leader, many travelling from the provinces a day or two early.\n\nSuch scenes are familiar, he argues, but this one carries a different political meaning, tied to the current government's position and its relations with influential forces on the street: the government, in his reading, seeks to strengthen its standing with partners and the public by appearing aligned with a broad movement led by an influential religious figure. He asks what comes after the crowds and the political messages, and urges parties and officials to put serious institutional work for citizens first.\n\nHe also describes participants, mostly young or impulsive, whose conduct strayed from the prayer's purpose, and asks whether display is overshadowing its spiritual essence. Such gatherings need organising rules, he concludes; discipline is a shared responsibility, and the nation and its citizens must come above shifting interests.",
+    "ar": "يكتب علي أحمد الزبيدي أن ساحة التحرير في بغداد، قلب المدينة النابض، تكون هادئة حيناً وساحةً للاحتجاج حيناً ومكاناً لصلاة جماعية حيناً آخر، وأن التجمّع السلمي حقّ دستوري. وقد احتشد فيها آلاف المواطنين وأنصار التيار الصدري لأداء صلاة جمعة موحّدة تلبيةً لدعوة زعيم التيار، وجاء كثيرون من المحافظات قبل يوم أو يومين.\n\nويرى أن هذه المشاهد مألوفة، لكن المشهد هذه المرّة يحمل دلالة سياسية مختلفة مرتبطة بموقع الحكومة الحالية وعلاقتها بالقوى المؤثّرة في الشارع: فالحكومة، في قراءته، تسعى إلى تعزيز موقعها لدى شركائها والرأي العام بالظهور منسجمةً مع تيار واسع يقوده مرجع ديني مؤثّر. ويسأل عمّا بعد الحشود والرسائل السياسية، داعياً الأحزاب والمسؤولين إلى تقديم العمل المؤسّسي الجادّ في خدمة المواطنين.\n\nويصف مشاركين، أغلبهم من الشباب أو المندفعين، ابتعد سلوكهم عن غاية الصلاة، متسائلاً إن كان الاستعراض يطغى على جوهرها الروحي. ويخلص إلى أن مثل هذه التجمّعات تحتاج إلى ضوابط تنظيمية، وأن الانضباط مسؤولية مشتركة، وأن الوطن والمواطن يجب أن يتقدّما على المصالح المتغيّرة."
+   },
+   "quote": {
+    "text": "فالانضباط وحفظ النظام العام مسؤولية مشتركة تحمي قدسية الشعيرة وتحفظ حق الجميع في الأمن والسكينة.",
+    "lang": "ar"
+   }
+  },
+  {
    "id": "20261216-al-khaleej-editorial-uae-g20-summit",
    "slug": "al-khaleej-editorial-uae-g20-summit",
    "date": "2026-12-16",
@@ -1136,6 +1451,32 @@
    "summary": {
     "en": "Al-Khaleej's editorial reviews the G20 summit that President Trump opened at his Florida resort, attended by fourteen invited countries alongside the members, among them the UAE, with the wars in Ukraine and Iran, the governance of artificial intelligence, energy access, supply chains and debt on the agenda; Putin joined by video and Zelensky was not invited.\n\nIt highlights the address of Sheikh Khaled bin Mohamed bin Zayed, Crown Prince of Abu Dhabi, who presented the UAE's model of ease of doing business built on integrated, proactive government services, argued that growth rests on trust, openness and partnership, and stressed artificial intelligence's potential to raise productivity.\n\nThe editorial notes Trump's stated wish for agreements ending the US-Iran and Russia-Ukraine wars, his interest in working with Beijing on oil refining and his criticism of the Federal Reserve. It records Xi Jinping's warning against protectionism and his call to keep supply chains stable, linking it to the continued closure of the Strait of Hormuz, and Putin's call for peaceful settlements, readiness to work on Ukraine and plea for human control of AI. It concludes that the UAE, taking part for the seventh time, attends as a rising economic and political power offering practical initiatives in line with its 'UAE 2031' vision.",
     "ar": "تستعرض افتتاحية «الخليج» قمة مجموعة العشرين التي افتتحها الرئيس ترامب في منتجعه في فلوريدا، بمشاركة أربع عشرة دولة مدعوّة إلى جانب الأعضاء، من بينها الإمارات، وعلى جدول أعمالها حربا أوكرانيا وإيران وحوكمة الذكاء الاصطناعي والوصول إلى الطاقة وسلاسل الإمداد والديون، فيما شارك بوتين عبر الفيديو ولم يُدعَ زيلينسكي.\n\nوتتوقف عند كلمة الشيخ خالد بن محمد بن زايد، ولي عهد أبوظبي، الذي عرض النموذج الإماراتي في سهولة ممارسة الأعمال القائم على خدمات حكومية استباقية متكاملة، وأكد أن النمو يقوم على الثقة والانفتاح والشراكة، وأبرز قدرة الذكاء الاصطناعي على رفع الإنتاجية.\n\nوتشير إلى رغبة ترامب المعلنة في اتفاقات تنهي الحرب الأميركية الإيرانية والحرب الروسية الأوكرانية، واهتمامه بالتعاون مع بكين في تكرير النفط، وانتقاده الاحتياطي الفدرالي. وتسجّل تحذير شي جين بينغ من الحمائية ودعوته إلى استقرار سلاسل الإمداد، رابطةً ذلك باستمرار إغلاق مضيق هرمز، ودعوة بوتين إلى التسويات السلمية واستعداده للعمل على ملف أوكرانيا ومطالبته بإبقاء الذكاء الاصطناعي تحت سيطرة الإنسان. وتخلص إلى أن الإمارات تشارك للمرة السابعة بوصفها قوة اقتصادية وسياسية صاعدة تقدّم مبادرات عملية منسجمة مع رؤية «الإمارات 2031»."
+   }
+  },
+  {
+   "id": "20261216-aharon-lapidot-game-over-israel-f35-superiority",
+   "slug": "aharon-lapidot-game-over-israel-f35-superiority",
+   "date": "2026-12-16",
+   "writer": "aharon-lapidot",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "en",
+   "title": {
+    "en": "Game over for Israel's F-35 superiority: How Trump's decision complicates regional dynamics",
+    "ar": "انتهى تفوّق إسرائيل في مقاتلات إف-35: كيف يعقّد قرار ترامب المعادلات الإقليمية"
+   },
+   "outlet": {
+    "en": "Israel Hayom",
+    "ar": "يسرائيل هيوم"
+   },
+   "url": "https://www.israelhayom.com/2026/12/16/f-35-sales-saudi-arabia-turkey-israel-air-superiority/",
+   "summary": {
+    "en": "Aharon Lapidot argues that the Trump administration's decision to allow F-35 sales to Saudi Arabia and Turkey ends Israel's decade-long monopoly on stealth air power in the region.\n\nHe sets out the deals: Riyadh has signed a letter of offer and acceptance for up to 48 F-35As worth up to $24.3 billion, paid from its own funds, with first jets in the early 2030s; Trump announced the Turkish deal at the G20 in Miami, saying Erdoğan agreed to give up the Russian S-400s. Lapidot separates the buyers. Saudi Arabia, a partner against Iran and the Houthis, could become a defensive wall if its jets stay under American alliance control; Turkey under Erdoğan is a hostile rival whose ambitions clash with Israel's in Syria and the eastern Mediterranean.\n\nThe export jets will be downgraded and the US will control maintenance and software, but even they create detection gaps, and Turkish flights could gather intelligence or leak technology. Air combat is very unlikely, he writes, yet the IDF must invest billions in detection, expand its F-35 fleet and buy new jets and munitions, because Israel's room for manoeuvre has shrunk.",
+    "ar": "يرى أهارون لابيدوت أن قرار إدارة ترامب السماح ببيع مقاتلات إف-35 للسعودية وتركيا ينهي احتكار إسرائيل للتفوّق الجوي الشبحي في المنطقة، وهو احتكار دام نحو عقد.\n\nويعرض الصفقتين: وقّعت الرياض خطاب عرض وقبول لما يصل إلى 48 طائرة إف-35A بقيمة تبلغ 24.3 مليار دولار، تدفعها من أموالها، على أن تصل الطائرات الأولى مطلع ثلاثينيات القرن؛ وأعلن ترامب الصفقة التركية في قمة العشرين في ميامي، قائلاً إن أردوغان وافق على التخلّي عن منظومة إس-400 الروسية. ويميّز لابيدوت بين المشتريين: فالسعودية، الشريكة في مواجهة إيران والحوثيين، قد تتحوّل إلى جدار دفاعي إذا بقيت طائراتها تحت مظلّة التحالف الأميركي، أما تركيا في عهد أردوغان فخصم عدائي تتصادم طموحاته مع مصالح إسرائيل في سوريا وشرق المتوسط.\n\nويقول إن الطائرات المصدَّرة ستكون نسخاً مخفَّضة تتحكّم واشنطن بصيانتها وبرمجياتها، لكنها مع ذلك تُحدث ثغرات في الرصد، وقد تجمع الطلعات التركية معلومات استخبارية أو تسرّب تقنيات. ويرى أن المواجهة الجوية مستبعدة جداً، غير أن الجيش الإسرائيلي مضطر إلى استثمار المليارات في أنظمة الرصد وتوسيع أسطول إف-35 وشراء طائرات وذخائر جديدة، لأن هامش المناورة الإسرائيلي ضاق."
+   },
+   "quote": {
+    "text": "The bottom line is that Israel's monopoly in the region's skies has ended.",
+    "lang": "en"
    }
   },
   {
