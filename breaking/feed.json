@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-17T16:06:52Z",
+ "updated": "2026-12-17T17:08:07Z",
  "items": [
+  {
+   "id": "20261217-1706-unsc-renews-undof-israel-withdraw",
+   "time": "2026-12-17T17:06:00Z",
+   "theater": "mideast",
+   "status": "confirmed",
+   "en": "The UN Security Council unanimously renews the UNDOF mandate on the Golan as Russia and France urge Israel to leave Syria's buffer zone after the strike that killed four peacekeepers.",
+   "ar": "مجلس الأمن الدولي يجدّد بالإجماع ولاية قوة «أندوف» في الجولان، فيما تطالب روسيا وفرنسا إسرائيل بالانسحاب من المنطقة العازلة في سوريا بعد الضربة التي قتلت أربعة من جنود حفظ السلام.",
+   "source": {
+    "name": "Reuters via L'Orient Today",
+    "url": "https://today.lorientlejour.com/article/1558119/envoys-call-on-israel-to-withdraw-from-syria-un-maintained-buffer-zone-after-deadly-strike.html"
+   }
+  },
+  {
+   "id": "20261217-1627-beirut-garbage-collection-resumes",
+   "time": "2026-12-17T16:27:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Garbage collection resumes in Beirut on Prime Minister Nawaf Salam's order, with waste stored on municipal land, while Hezbollah supporters keep blockading the Costa Brava landfill.",
+   "ar": "استئناف رفع النفايات من شوارع بيروت بأمر من رئيس الحكومة نواف سلام وتخزينها مؤقتاً على أراضٍ بلدية، فيما يواصل مناصرو حزب الله قطع الطريق إلى مطمر الكوستا برافا.",
+   "source": {
+    "name": "L'Orient Today",
+    "url": "https://today.lorientlejour.com/article/1558114/beirut-resumes-garbage-collection-as-costa-brava-landfill-blockade-continues.html"
+   }
+  },
   {
    "id": "20261217-1548-house-overrides-epstein-veto",
    "time": "2026-12-17T15:48:00Z",
@@ -35,6 +59,18 @@
    "source": {
     "name": "AP via The Philadelphia Inquirer",
     "url": "https://www.inquirer.com/politics/nation/howard-lutnick-nvidia-congress-alice-huang-20261217.html"
+   }
+  },
+  {
+   "id": "20261217-1317-ecb-hikes-to-275",
+   "time": "2026-12-17T13:17:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "The European Central Bank raises its deposit rate by a quarter point to 2.75%, its third hike this year, citing the persistent energy shock from the Iran war.",
+   "ar": "البنك المركزي الأوروبي يرفع سعر الفائدة على الودائع ربع نقطة إلى 2.75%، في ثالث زيادة هذا العام، مشيراً إلى استمرار صدمة الطاقة الناجمة عن حرب إيران.",
+   "source": {
+    "name": "AP via ABC News",
+    "url": "https://abcnews.com/International/wireStory/european-central-bank-raises-rates-quarter-point-inflation-139002251"
    }
   },
   {
@@ -190,6 +226,18 @@
    "source": {
     "name": "L'Orient Today",
     "url": "https://today.lorientlejour.com/article/1558044/escalation-in-israeli-attacks-on-south-lebanon-overnight.html"
+   }
+  },
+  {
+   "id": "20261217-0750-loyalty-bloc-foreign-force-hostile",
+   "time": "2026-12-17T07:50:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Hezbollah's parliamentary bloc, Loyalty to the Resistance, says it rejects any foreign military force in Lebanon outside Resolution 1701 and will treat such a force as hostile.",
+   "ar": "كتلة الوفاء للمقاومة النيابية التابعة لحزب الله تعلن رفضها أي قوة عسكرية أجنبية في لبنان خارج إطار القرار 1701، وتقول إنها ستعتبرها قوات معادية.",
+   "source": {
+    "name": "Al Jadeed",
+    "url": "https://www.aljadeed.tv/news/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%84%D8%A8%D9%86%D8%A7%D9%86/599721/%D9%83%D8%AA%D9%84%D8%A9-%D8%A7%D9%84%D9%88%D9%81%D8%A7%D8%A1-%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%A9-%D9%86%D8%B1%D9%81%D8%B6-%D8%A8%D8%B4%D9%83%D9%84-%D9%88%D8%AC%D9%88%D8%AF-%D8%A3%D9%8A-%D9%82%D9%88%D8%A9-%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%AE%D8%A7%D8%B1%D8%AC-%D9%85%D9%86%D8%B7%D9%82-%D8%A7%D9%84%D9%82/ar"
    }
   },
   {
@@ -1528,42 +1576,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/bodyguard-to-hamas-chief-sinwar-killed-in-israeli-airstrike-in-gaza-says-idf/"
-   }
-  },
-  {
-   "id": "20261214-1707-ukmto-tanker-khasab",
-   "time": "2026-12-14T17:07:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "Qatar Gas Transport says its LNG carrier Al Kharsaah was hit by an unidentified object in the Strait of Hormuz near Oman's Khasab; damage was minor and no crew were hurt.",
-   "ar": "شركة ناقلات قطر تعلن أن ناقلة الغاز المسال «الخرسعة» أُصيبت بجسم مجهول في مضيق هرمز قرب خصب العُمانية؛ الأضرار طفيفة ولم يُصب أيّ من أفراد الطاقم.",
-   "source": {
-    "name": "Qatar Gas Transport via Yeni Şafak",
-    "url": "https://en.yenisafak.com/world/qatari-lng-carrier-al-kharsaah-hit-in-strait-of-hormuz-3726720"
-   }
-  },
-  {
-   "id": "20261214-1647-mbs-g20-hormuz",
-   "time": "2026-12-14T16:47:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi Crown Prince Mohammed bin Salman, addressing the G20 by video, calls for restoring normal shipping through the Strait of Hormuz and says protecting energy corridors is essential to global stability.",
-   "ar": "وليّ العهد السعودي الأمير محمد بن سلمان، في كلمة عبر الفيديو أمام قمة العشرين، يدعو إلى إعادة الملاحة الطبيعية في مضيق هرمز ويؤكد أن حماية ممرات الطاقة أساسية لاستقرار الاقتصاد العالمي.",
-   "source": {
-    "name": "Arab News",
-    "url": "https://www.arabnews.com/saudi-arabia/saudi-crown-prince-calls-for-normal-shipping-in-hormuz-during-g20-video-address-3016460"
-   }
-  },
-  {
-   "id": "20261214-1625-tajani-host-lebanon-israel-talks",
-   "time": "2026-12-14T16:25:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Italy's Antonio Tajani says Rome is ready to host more Lebanon-Israel talks and will lead the military pillar of the EU's new mission in Lebanon, per L'Orient Today.",
-   "ar": "أنطونيو تاياني يقول إن إيطاليا مستعدة لاستضافة جولات جديدة من المحادثات بين لبنان وإسرائيل وإنها ستقود الركن العسكري في بعثة الاتحاد الأوروبي الجديدة في لبنان، وفق «لوريان توداي».",
-   "source": {
-    "name": "L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1557736/italy-ready-to-host-new-round-of-talks-between-lebanon-and-israel.html"
    }
   }
  ]
