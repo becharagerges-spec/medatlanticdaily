@@ -1,15 +1,40 @@
 {
- "updated": "2026-12-17T04:07:10Z",
+ "updated": "2026-12-17T05:07:34Z",
  "items": [
+  {
+   "id": "20261217-0447-house-rejects-ndaa-216-205",
+   "time": "2026-12-17T04:47:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US House votes 216 to 205 against the $1.15 trillion defence policy bill, with 15 Republicans opposed, putting Congress at risk of failing to pass it for the first time in 65 years.",
+   "ar": "مجلس النواب الأميركي يصوّت بـ216 صوتاً مقابل 205 ضد مشروع قانون السياسة الدفاعية البالغ 1.15 تريليون دولار، بمعارضة 15 جمهورياً، ما يهدد بفشل الكونغرس في إقراره لأول مرة منذ 65 عاماً.",
+   "source": {
+    "name": "Reuters via The Gazette",
+    "url": "https://gazette.com/2026/12/16/u-s-house-rejects-defense-policy-bill-ndaa-may-fail-for-first-time/"
+   }
+  },
+  {
+   "id": "20261217-0406-johnson-fisa-deal",
+   "time": "2026-12-17T04:06:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Speaker Mike Johnson strikes a deal with Democrats to extend the FISA Section 702 warrantless surveillance programme until June 2027, and the House votes to pass the extension.",
+   "ar": "رئيس مجلس النواب مايك جونسون يبرم اتفاقاً مع الديمقراطيين لتمديد برنامج المراقبة من دون مذكرة قضائية بموجب المادة 702 من قانون «فيسا» حتى حزيران 2027، ومجلس النواب يقرّ التمديد.",
+   "source": {
+    "name": "The Hill",
+    "url": "https://thehill.com/homenews/house/6286626-house-extends-fisa-section-702/"
+   }
+  },
   {
    "id": "20261217-0252-trump-weighs-epstein-veto",
    "time": "2026-12-17T02:52:00Z",
    "theater": "usa",
-   "status": "reported",
-   "en": "Trump is strongly considering vetoing the new Epstein files bill, which would force the Justice Department to release more records, hours before it becomes law at midnight, two sources tell CNN.",
-   "ar": "ترامب يدرس بجدية استخدام الفيتو ضد مشروع القانون الجديد لملفات إبستين، الذي يُلزم وزارة العدل بنشر مزيد من السجلات، قبل ساعات من تحوّله قانوناً عند منتصف الليل، بحسب مصدرين لـ«سي إن إن».",
+   "status": "confirmed",
+   "en": "Trump vetoes the new Epstein files bill shortly before the midnight deadline; the House plans a Thursday override vote after the bill passed the Senate unanimously.",
+   "ar": "ترامب يستخدم الفيتو ضد مشروع القانون الجديد لملفات إبستين قبيل مهلة منتصف الليل، ومجلس النواب يعتزم التصويت الخميس على تجاوز الفيتو بعدما أقرّ مجلس الشيوخ المشروع بالإجماع.",
    "source": {
-    "name": "CNN"
+    "name": "AP via KSAT",
+    "url": "https://www.ksat.com/news/politics/2026/12/17/trump-vetoes-jeffrey-epstein-files-bill-rejecting-bipartisan-demands-for-more-transparency/"
    }
   },
   {
