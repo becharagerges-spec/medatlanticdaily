@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:07:26Z",
+ "updated": "2026-12-17T08:07:43Z",
  "items": [
   {
    "id": "20261217-0704-russia-152-drones-ukraine",
@@ -110,15 +110,27 @@
    }
   },
   {
+   "id": "20261217-0209-saudi-intercepts-cruise-riyadh",
+   "time": "2026-12-17T02:09:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says Saudi air defences intercepted a cruise missile the Houthis launched toward the Riyadh region.",
+   "ar": "التحالف بقيادة السعودية يعلن أن الدفاعات الجوية السعودية اعترضت صاروخ كروز أطلقه الحوثيون باتجاه منطقة الرياض.",
+   "source": {
+    "name": "Reuters via GMA News",
+    "url": "https://www.gmanetwork.com/news/topstories/world/1012907/saudi-arabia-intercepts-cruise-missile-launched-by-yemen-s-houthis-towards-riyadh/story/"
+   }
+  },
+  {
    "id": "20261217-0204-nikkei-up-2pct",
    "time": "2026-12-17T02:04:00Z",
    "theater": "markets",
-   "status": "reported",
-   "en": "Japan's Nikkei 225 rises 2.32% to 59,377 and South Korea's Kospi gains 1.87% to 5,133.75 in early Thursday trading, tracking a Wall Street technology rally.",
-   "ar": "مؤشر نيكاي 225 الياباني يرتفع 2.32% إلى 59,377 نقطة وكوسبي الكوري الجنوبي يكسب 1.87% إلى 5,133.75 نقطة في مستهل تداولات الخميس، متأثرَين بصعود أسهم التكنولوجيا في وول ستريت.",
+   "status": "confirmed",
+   "en": "Japan's Nikkei 225 closes up 2.99% at 59,765.96 and the Topix gains 1.8% to 3,815.97, as technology shares track a Wall Street rally and banks rebound.",
+   "ar": "مؤشر نيكاي 225 الياباني يُغلق مرتفعاً 2.99% عند 59,765.96 نقطة ومؤشر توبكس يكسب 1.8% إلى 3,815.97 نقطة، مع تتبّع أسهم التكنولوجيا لصعود وول ستريت وانتعاش أسهم المصارف.",
    "source": {
-    "name": "Kaohoon International",
-    "url": "https://www.kaohooninternational.com/markets/596594"
+    "name": "Reuters via Business Recorder",
+    "url": "https://www.brecorder.com/news/40454071/japans-nikkei-ends-higher-as-tech-shares-track-us-rally-banks-rebound"
    }
   },
   {
@@ -1660,54 +1672,6 @@
    "source": {
     "name": "Reuters",
     "url": "https://www.usnews.com/news/world/articles/2026-12-14/yemens-houthis-say-saudi-strike-on-hodeidah-hospital-kills-seven-people"
-   }
-  },
-  {
-   "id": "20261214-0740-bdl-depositor-payments",
-   "time": "2026-12-14T07:40:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Banque du Liban says it will keep paying depositors under circulars 158 and 166 on schedule and help fund public salaries, and threatens legal action over false news aimed at the currency.",
-   "ar": "مصرف لبنان يعلن مواصلة دفع مستحقات المودعين وفق التعميمين 158 و166 في مواعيدها والمساعدة في تأمين رواتب القطاع العام، ويلوّح بملاحقة قانونية لمروّجي الأخبار الكاذبة المستهدفة لليرة.",
-   "source": {
-    "name": "Waradana",
-    "url": "https://waradana.com/article/279970-%D8%A8%D9%8A%D8%A7%D9%86-%D9%84%D9%85%D8%B5%D8%B1%D9%81-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%87%D8%B0%D8%A7-%D9%85%D8%A7-%D8%AC%D8%A7%D8%A1-%D9%81%D9%8A%D9%87-1"
-   }
-  },
-  {
-   "id": "20261214-0735-russia-123-drones-ukraine",
-   "time": "2026-12-14T07:35:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukraine's Air Force says Russia launched 123 attack drones overnight, 99 of them jet-powered Shaheds; 93 were downed or neutralised, with hits recorded at 21 locations.",
-   "ar": "سلاح الجو الأوكراني يقول إن روسيا أطلقت 123 مسيّرة هجومية ليلاً، بينها 99 من طراز «شاهد» النفاثة؛ أُسقطت أو حُيّدت 93 منها، وسُجّلت إصابات في 21 موقعاً.",
-   "source": {
-    "name": "Ukrinform",
-    "url": "https://www.ukrinform.net/rubric-ato/4194919-air-defences-shoot-down-93-russian-drones-targeting-ukraine-since-evening.html"
-   }
-  },
-  {
-   "id": "20261214-0712-hezbollah-blocks-central-bank",
-   "time": "2026-12-14T07:12:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Hezbollah supporters block the entrances to Lebanon's central bank in west Beirut, raise Hezbollah flags on a flagpole there and post a sign saying the bank is 'closed by order of the resistance'.",
-   "ar": "مناصرو حزب الله يقطعون مداخل مصرف لبنان في غرب بيروت، ويرفعون رايات الحزب على سارية هناك، ويعلّقون لافتة تقول إن المصرف «مقفل بأمر من المقاومة».",
-   "source": {
-    "name": "The National",
-    "url": "https://www.thenationalnews.com/news/mena/2026/12/14/hezbollah-supporters-lay-siege-to-lebanons-central-bank-as-protests-expand/"
-   }
-  },
-  {
-   "id": "20261214-0709-taganrog-drone-fires",
-   "time": "2026-12-14T07:09:00Z",
-   "theater": "russia",
-   "status": "reported",
-   "en": "Rostov governor Yuri Slyusar says falling drone debris set fire to a grain hangar, warehouses and a plant in Taganrog, with no injuries; Russia's defence ministry claims 248 Ukrainian drones downed overnight.",
-   "ar": "حاكم روستوف يوري سليوسار يقول إن حطام مسيّرات أشعل حرائق في مستودع حبوب ومخازن ومصنع في تاغانروغ من دون إصابات، ووزارة الدفاع الروسية تعلن إسقاط 248 مسيّرة أوكرانية ليلاً.",
-   "source": {
-    "name": "Meduza",
-    "url": "https://meduza.io/en/news/2026/12/14/ukrainian-drones-strike-russia-s-taganrog-again-sparking-warehouse-and-factory-fires-industrial-plant-catches-fire-in-voronezh"
    }
   }
  ]
