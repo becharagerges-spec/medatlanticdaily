@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-17T06:07:41Z",
+ "updated": "2026-12-17T07:07:26Z",
  "items": [
+  {
+   "id": "20261217-0704-russia-152-drones-ukraine",
+   "time": "2026-12-17T07:04:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukraine's Air Force says Russia launched 152 attack drones overnight, 90 of them jet-powered; 105 were downed and strikes hit 19 locations.",
+   "ar": "سلاح الجو الأوكراني يعلن أن روسيا أطلقت 152 مسيّرة هجومية ليلاً، بينها 90 نفاثة؛ أُسقطت 105 منها وأصابت الضربات 19 موقعاً.",
+   "source": {
+    "name": "Interfax-Ukraine",
+    "url": "https://en.interfax.com.ua/news/general/1253664.html"
+   }
+  },
+  {
+   "id": "20261217-0640-burnham-60bn-council-homes",
+   "time": "2026-12-17T06:40:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "UK Prime Minister Andy Burnham announces a £60 billion, 10-year fund for council and affordable housing, adding £20 billion taken from carbon-capture spending.",
+   "ar": "رئيس الوزراء البريطاني آندي بورنهام يعلن صندوقاً بقيمة 60 مليار جنيه على 10 سنوات للمساكن البلدية والميسّرة، يضيف 20 ملياراً مقتطعة من إنفاق احتجاز الكربون.",
+   "source": {
+    "name": "UK Government",
+    "url": "https://www.gov.uk/government/news/pm-announces-60bn-fund-for-biggest-council-house-building-revolution-in-40-years-17-december-2026"
+   }
+  },
+  {
+   "id": "20261217-0612-shaked-defense-ministry-dg",
+   "time": "2026-12-17T06:12:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israeli Defence Minister Avigdor Liberman's office names former justice minister Ayelet Shaked as Defence Ministry director-general, replacing Amir Baram; she is the first woman in the post.",
+   "ar": "مكتب وزير الدفاع الإسرائيلي أفيغدور ليبرمان يعيّن وزيرة العدل السابقة أييليت شاكيد مديرة عامة لوزارة الدفاع خلفاً لأمير برعام، وهي أول امرأة تتولى المنصب.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/liberman-taps-former-justice-minister-shaked-to-lead-defense-ministry/"
+   }
+  },
   {
    "id": "20261217-0510-ryazan-drone-attack",
    "time": "2026-12-17T05:10:00Z",
@@ -1672,30 +1708,6 @@
    "source": {
     "name": "Meduza",
     "url": "https://meduza.io/en/news/2026/12/14/ukrainian-drones-strike-russia-s-taganrog-again-sparking-warehouse-and-factory-fires-industrial-plant-catches-fire-in-voronezh"
-   }
-  },
-  {
-   "id": "20261214-0703-uk-fsb-energy-cyberattack",
-   "time": "2026-12-14T07:03:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "UK Prime Minister Andy Burnham says Britain is 'almost certain' Russia's FSB hacked its energy sector in June, and sanctions the FSB's Centre 16 unit; supply was not threatened.",
-   "ar": "رئيس الوزراء البريطاني آندي بورنهام يقول إن بريطانيا «شبه متأكدة» من أن جهاز الأمن الفدرالي الروسي اخترق قطاع الطاقة في حزيران، ويفرض عقوبات على وحدته «المركز 16»؛ ولم تتعرّض الإمدادات للخطر.",
-   "source": {
-    "name": "Reuters",
-    "url": "https://uk.news.yahoo.com/uk-almost-certain-russia-behind-070345036.html"
-   }
-  },
-  {
-   "id": "20261214-0636-meta-apps-outage",
-   "time": "2026-12-14T06:36:00Z",
-   "theater": "world",
-   "status": "confirmed",
-   "en": "Meta's Instagram, Facebook and WhatsApp are hit by a widespread disruption, with user error reports seen around the world.",
-   "ar": "اضطراب واسع يضرب «إنستغرام» و«فيسبوك» و«واتساب» التابعة لشركة «ميتا»، مع بلاغات أعطال من مستخدمين حول العالم.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/instagram-facebook-whatsapp-user-reports-signal-broad-outage"
    }
   }
  ]
