@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:07:43Z",
+ "updated": "2026-12-17T09:08:40Z",
  "items": [
   {
    "id": "20261217-0704-russia-152-drones-ukraine",
@@ -11,6 +11,18 @@
    "source": {
     "name": "Interfax-Ukraine",
     "url": "https://en.interfax.com.ua/news/general/1253664.html"
+   }
+  },
+  {
+   "id": "20261217-0704-idf-halts-artillery-north",
+   "time": "2026-12-17T07:04:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Israel's Northern Command chief Maj. Gen. Rafi Milo halts all artillery and mortar fire on the Lebanese and Syrian fronts until a probe of the shell that killed four UN peacekeepers ends.",
+   "ar": "قائد المنطقة الشمالية في الجيش الإسرائيلي اللواء رافي ميلو يوقف كل القصف المدفعي وبالهاون على جبهتَي لبنان وسوريا إلى حين انتهاء التحقيق في القذيفة التي قتلت أربعة من جنود حفظ السلام الأمميين.",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/idf-halts-all-artillery-fire-in-north-until-fatal-strike-on-un-base-probed"
    }
   },
   {
@@ -47,6 +59,18 @@
    "source": {
     "name": "The Kyiv Independent",
     "url": "https://kyivindependent.com/fires-burn-in-ryazan-after-ukrainian-forces-launch-drone-strikes/"
+   }
+  },
+  {
+   "id": "20261217-0508-fujairah-three-tankers-drones",
+   "time": "2026-12-17T05:08:00Z",
+   "theater": "gulf",
+   "status": "reported",
+   "en": "Drones struck three tankers near the UAE's Fujairah anchorage, damaging two crude carriers and setting a third ship on fire; one crew member was injured, per maritime security firm Marisks.",
+   "ar": "مسيّرات تضرب ثلاث ناقلات قرب مرسى الفجيرة في الإمارات، فتُلحق أضراراً بناقلتَي نفط خام وتُشعل النار في ثالثة، وإصابة أحد أفراد الطاقم، بحسب شركة الأمن البحري «ماريسكس».",
+   "source": {
+    "name": "Reuters via Business Recorder",
+    "url": "https://www.brecorder.com/news/40454060/drones-attack-three-tankers-near-uaes-fujairah-port"
    }
   },
   {
@@ -107,6 +131,18 @@
    "source": {
     "name": "Saudi Press Agency via TASS",
     "url": "https://tass.com/world/2236591"
+   }
+  },
+  {
+   "id": "20261217-0240-zaporizhzhia-strikes",
+   "time": "2026-12-17T02:40:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Russian overnight strikes on Zaporizhzhia kill one person and injure 23, including two children, says regional governor Mykhailo Semikin.",
+   "ar": "غارات روسية ليلية على زابوريجيا تقتل شخصاً وتجرح 23 بينهم طفلان، بحسب حاكم المنطقة ميخايلو سيميكين.",
+   "source": {
+    "name": "Reuters via Yahoo News",
+    "url": "https://www.yahoo.com/news/world/articles/more-20-injured-russian-strikes-024052518.html"
    }
   },
   {
@@ -1624,54 +1660,6 @@
    "source": {
     "name": "Waradana",
     "url": "https://waradana.com/article/279979-%D9%86%D8%A7%D8%A6%D8%A8-%D8%A7%D9%84%D8%AD%D8%B2%D8%A8-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9%D9%88%D8%A7-%D8%B9%D9%86-%D9%82%D8%B1%D8%A7%D8%B1%D9%83%D9%85-%D9%88%D8%A5%D9%84%D8%A7"
-   }
-  },
-  {
-   "id": "20261214-0905-hajj-hassan-escalation",
-   "time": "2026-12-14T09:05:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Hezbollah MP Hussein Hajj Hassan says 'the confrontation with the authority is escalating' and announces 'major peaceful mobilisations' are coming, speaking in Tamnin al-Tahta.",
-   "ar": "النائب في «حزب الله» حسين الحاج حسن يقول من تمنين التحتا إن «المواجهة مع السلطة متصاعدة»، ويعلن أن «تحركات سلمية كبرى قادمة».",
-   "source": {
-    "name": "Lebanon24",
-    "url": "https://lebanon24.com/news/lebanon/1606825/%D8%A7%D9%84%D8%AD%D8%A7%D8%AC-%D8%AD%D8%B3%D9%86-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9-%D9%85%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF%D8%A9"
-   }
-  },
-  {
-   "id": "20261214-0850-eu-22nd-sanctions-package",
-   "time": "2026-12-14T08:50:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "EU countries reach political agreement on a 22nd sanctions package against Russia, including a visa ban on current and former Russian combatants and curbs on Russian athletes, EU diplomats tell Reuters.",
-   "ar": "دول الاتحاد الأوروبي تتوصّل إلى اتفاق سياسي على الحزمة الثانية والعشرين من العقوبات على روسيا، تشمل حظر تأشيرات على المقاتلين الروس الحاليين والسابقين وقيوداً على الرياضيين الروس، بحسب دبلوماسيين أوروبيين لـ«رويترز».",
-   "source": {
-    "name": "Reuters via Global Banking & Finance Review",
-    "url": "https://globalbankingandfinance.com/eu-countries-politically-agree-22nd-package-russia-sanctions"
-   }
-  },
-  {
-   "id": "20261214-0836-iran-navy-three-more-tankers",
-   "time": "2026-12-14T08:36:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's navy says a fifth oil tanker hit a mine and caught fire in the eastern Strait of Hormuz on Monday, naming no vessels; CENTCOM has called earlier mine claims false.",
-   "ar": "البحرية الإيرانية تقول إن ناقلة نفط خامسة اصطدمت بلغم واشتعلت فيها النيران شرق مضيق هرمز الاثنين، من دون تسمية أي سفينة، فيما وصفت القيادة المركزية الأميركية ادعاءات سابقة عن الألغام بأنها كاذبة.",
-   "source": {
-    "name": "Iran International",
-    "url": "https://www.iranintl.com/en/202612140760"
-   }
-  },
-  {
-   "id": "20261214-0829-hodeidah-hospital-strike",
-   "time": "2026-12-14T08:29:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Yemen's Houthis say a Saudi airstrike hit a hospital in Hodeidah province, killing 7 people and wounding 9; there was no immediate Saudi comment.",
-   "ar": "الحوثيون في اليمن يقولون إن غارة سعودية أصابت مستشفى في محافظة الحديدة فقتلت 7 أشخاص وجرحت 9، من دون تعليق سعودي فوري.",
-   "source": {
-    "name": "Reuters",
-    "url": "https://www.usnews.com/news/world/articles/2026-12-14/yemens-houthis-say-saudi-strike-on-hodeidah-hospital-kills-seven-people"
    }
   }
  ]
