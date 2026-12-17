@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-17T17:08:07Z",
+ "updated": "2026-12-17T18:07:48Z",
  "items": [
+  {
+   "id": "20261217-1742-liberman-centcom-cooper",
+   "time": "2026-12-17T17:42:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israeli Defence Minister Avigdor Liberman meets US Central Command chief Adm. Brad Cooper; his office says they discussed Iran, arrangements on Lebanon and disarming Hamas under Trump's Gaza plan.",
+   "ar": "وزير الدفاع الإسرائيلي أفيغدور ليبرمان يلتقي قائد القيادة المركزية الأميركية الأدميرال براد كوبر، ومكتبه يقول إنهما بحثا إيران والترتيبات في لبنان ونزع سلاح حماس وفق خطة ترامب لغزة.",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/liberman-meets-visiting-centcom-chief-cooper"
+   }
+  },
+  {
+   "id": "20261217-1726-putin-offensive-pace",
+   "time": "2026-12-17T17:26:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "Putin tells Russia's top military commanders that achieving the goals in Ukraine is the army's top priority, says 'the pace of the offensive is increasing', and outlines new nuclear-capable missiles and submarines.",
+   "ar": "بوتين يقول لكبار القادة العسكريين الروس إن تحقيق الأهداف في أوكرانيا أولوية الجيش الأولى، وإن «وتيرة الهجوم تتسارع»، ويعرض خططاً لصواريخ وغواصات جديدة قادرة على حمل رؤوس نووية.",
+   "source": {
+    "name": "AP via Yahoo News",
+    "url": "https://ca.news.yahoo.com/putin-outlines-ambitious-military-modernization-172639756.html"
+   }
+  },
+  {
+   "id": "20261217-1716-lapid-uae-visit",
+   "time": "2026-12-17T17:16:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "Israeli Foreign Minister Yair Lapid makes an unannounced visit to the UAE and meets Sheikh Abdullah bin Zayed; Lapid says they agreed to work to revive the Negev Forum and I2U2.",
+   "ar": "وزير الخارجية الإسرائيلي يائير لابيد يزور الإمارات في زيارة غير معلنة ويلتقي الشيخ عبدالله بن زايد، ولابيد يقول إنهما اتفقا على العمل لإحياء منتدى النقب وإطار I2U2.",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/lapid-makes-unannounced-trip-to-uae-to-meet-emirati-counterpart"
+   }
+  },
   {
    "id": "20261217-1706-unsc-renews-undof-israel-withdraw",
    "time": "2026-12-17T17:06:00Z",
@@ -142,6 +178,18 @@
    "source": {
     "name": "AFP via Channels Television",
     "url": "https://www.channelstv.com/2026/12/17/zelensky-meets-eu-chiefs-after-saying-trump-is-taking-russias-side/"
+   }
+  },
+  {
+   "id": "20261217-1034-eu-3bn-ukraine",
+   "time": "2026-12-17T10:34:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "European Commission President Ursula von der Leyen announces €3 billion for Ukraine from the Ukraine Facility, tied to completed reforms, during Zelensky's visit to Brussels.",
+   "ar": "رئيسة المفوضية الأوروبية أورسولا فون دير لاين تعلن 3 مليارات يورو لأوكرانيا من «مرفق أوكرانيا»، مرتبطة بإصلاحات منجزة، خلال زيارة زيلينسكي إلى بروكسل.",
+   "source": {
+    "name": "The Kyiv Independent",
+    "url": "https://kyivindependent.com/eu-greenlights-3-billion-euros-for-ukraine-during-zelensky-visit-to-brussels/"
    }
   },
   {
@@ -1541,41 +1589,6 @@
    "source": {
     "name": "Reuters via WHTC",
     "url": "https://whtc.com/2026/12/14/top-vatican-cardinal-holds-call-with-iranian-president-urges-dialogue-for-peace/"
-   }
-  },
-  {
-   "id": "20261214-1740-putin-g20-not-invasion",
-   "time": "2026-12-14T17:40:00Z",
-   "theater": "russia",
-   "status": "confirmed",
-   "en": "In a video address to the G20 in Miami, Putin says the war in Ukraine is 'not an invasion', demands Kyiv's leadership 'confirm its legitimacy' and blames sanctions for Europe's deindustrialisation.",
-   "ar": "بوتين، في كلمة عبر الفيديو أمام قمة العشرين في ميامي، يقول إن الحرب في أوكرانيا «ليست غزواً»، ويطالب قيادة كييف بـ«تأكيد شرعيتها»، ويحمّل العقوبات مسؤولية تراجع الصناعة في أوروبا.",
-   "source": {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely"
-   }
-  },
-  {
-   "id": "20261214-1737-irgc-sixth-tanker-fire",
-   "time": "2026-12-14T17:37:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards say a sixth oil tanker caught fire east of the Strait of Hormuz on Monday, per Mehr News; there is no independent confirmation.",
-   "ar": "الحرس الثوري الإيراني يقول إن ناقلة نفط سادسة اشتعلت فيها النيران شرق مضيق هرمز يوم الإثنين، بحسب وكالة «مهر»، من دون أي تأكيد مستقل.",
-   "source": {
-    "name": "Mehr News"
-   }
-  },
-  {
-   "id": "20261214-1722-idf-sinwar-bodyguard-killed",
-   "time": "2026-12-14T17:22:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Israel's army says it killed a former bodyguard of slain Hamas leader Yahya Sinwar in an airstrike in Khan Younis, among three Hamas operatives it says violated the Gaza ceasefire.",
-   "ar": "الجيش الإسرائيلي يقول إنه قتل حارساً شخصياً سابقاً لقائد حماس الراحل يحيى السنوار بغارة في خان يونس، ضمن ثلاثة عناصر من حماس يتّهمهم بخرق وقف النار في غزة.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/bodyguard-to-hamas-chief-sinwar-killed-in-israeli-airstrike-in-gaza-says-idf/"
    }
   }
  ]
