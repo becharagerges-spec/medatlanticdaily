@@ -1,6 +1,402 @@
 {
- "updated": "2026-12-16T17:26:52Z",
+ "updated": "2026-12-17T00:23:37Z",
  "items": [
+  {
+   "id": "20261217-R1-usa-lutnick-hearing-puts-commerce-on-trial",
+   "time": "2026-12-17T00:23:37Z",
+   "round": "R1",
+   "theater": "usa",
+   "confidence": "moderate",
+   "head": {
+    "en": "Commerce Secretary Howard Lutnick's Senate appearance on 17 December will be fought over his department's enforcement of chip export controls, which makes Commerce, not Nvidia alone, the object of congressional oversight of sales to China.",
+    "ar": "ستدور جلسة وزير التجارة هوارد لوتنيك أمام مجلس الشيوخ في 17 كانون الأول حول تطبيق وزارته لقيود تصدير الرقائق، ما يجعل وزارة التجارة، لا «إنفيديا» وحدها، هدف الرقابة التشريعية على المبيعات إلى الصين."
+   },
+   "text": {
+    "en": "Speaking to Bloomberg Television, Brookings senior fellow Elaine Kamarck said the point is that Commerce \"is the department responsible for export controls\", and set out the evidence she believes lawmakers should seek from it; her claims about who knew what are her own reading. On CNN, anchor Dana Bash said Lutnick will be \"the first Trump administration official\" to \"answer questions under oath\" on the affair; CNN quoted Lutnick's claim of a 50% rise in enforcement staff over two years. Our assessment: senators will use the hearing to demand licence records and enforcement timelines, and Lutnick will answer with staffing figures. Alternative reading: the session stays partisan and produces no document demand.",
+    "ar": "قالت إيلين كامارك، الباحثة الأولى في معهد بروكينغز، لتلفزيون «بلومبرغ» إن المسألة أن وزارة التجارة «هي الوزارة المسؤولة عن قيود التصدير»، وعدّدت الأدلة التي ترى أن على المشرّعين طلبها منها؛ وما تقوله عمّن علم بماذا قراءتها الخاصة. وعلى «سي إن إن» قالت المذيعة دانا باش إن لوتنيك سيكون «أول مسؤول في إدارة ترامب» «يجيب عن الأسئلة تحت القسم» في هذه القضية؛ ونقلت القناة قول لوتنيك إن عدد موظفي التطبيق ارتفع 50% في عامين. تقديرنا: سيستخدم الشيوخ الجلسة للمطالبة بسجلات التراخيص وتسلسل التطبيق الزمني، وسيردّ لوتنيك بأرقام التوظيف. القراءة البديلة: تبقى الجلسة حزبية ولا تنتهي بطلب وثائق."
+   },
+   "watch": {
+    "en": "Whether senators formally request Commerce licence files or threaten a subpoena during or after the 17 December session.",
+    "ar": "هل يطلب الشيوخ رسمياً ملفات تراخيص وزارة التجارة أو يلوّحون بمذكرة استدعاء خلال جلسة 17 كانون الأول أو بعدها."
+   },
+   "basis": [
+    {
+     "channel": "Bloomberg Television",
+     "title": {
+      "en": "What to Expect When Howard Lutnick Comes Before Congress",
+      "ar": "ما الذي يُنتظر حين يمثل هوارد لوتنيك أمام الكونغرس"
+     },
+     "date": "16 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=hRTXWsuEoNc",
+     "speaker": {
+      "en": "Elaine Kamarck, Brookings Governance Studies senior fellow",
+      "ar": "إيلين كامارك، باحثة أولى في دراسات الحوكمة في بروكينغز"
+     },
+     "quote": {
+      "en": "is the commerce department is the department responsible for export controls.",
+      "ar": "أن وزارة التجارة هي الوزارة المسؤولة عن قيود التصدير."
+     },
+     "at": "00:13",
+     "length": "06:22"
+    },
+    {
+     "channel": "CNN",
+     "title": {
+      "en": "Nvidia latest: Lutnick under fire, Huang admits more affairs & Trump's defense",
+      "ar": "آخر مستجدات «إنفيديا»: لوتنيك تحت النار، وهوانغ يقرّ بعلاقات إضافية، ودفاع ترامب"
+     },
+     "date": "16 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=7becGqzFV7I",
+     "speaker": {
+      "en": "Dana Bash, CNN Inside Politics anchor",
+      "ar": "دانا باش، مقدّمة «إنسايد بوليتيكس» على «سي إن إن»"
+     },
+     "quote": {
+      "en": "The first Trump administration official will answer questions under oath",
+      "ar": "أول مسؤول في إدارة ترامب سيجيب عن الأسئلة تحت القسم"
+     },
+     "at": "01:15",
+     "length": "20:16"
+    }
+   ]
+  },
+  {
+   "id": "20261217-R1-usa-intel-democrat-widens-nvidia-inquiry",
+   "time": "2026-12-17T00:23:37Z",
+   "round": "R1",
+   "theater": "usa",
+   "confidence": "low",
+   "head": {
+    "en": "House Intelligence Committee Democrat Raja Krishnamoorthi wants more Nvidia executives and board members to testify and the company to disclose records, moving the inquiry from Jensen Huang personally to the company's governance.",
+    "ar": "يريد النائب الديمقراطي في لجنة الاستخبارات في مجلس النواب راجا كريشنامورثي أن يدلي مزيد من مديري «إنفيديا» وأعضاء مجلس إدارتها بشهاداتهم وأن تكشف الشركة سجلاتها، فينتقل التحقيق من جنسن هوانغ شخصياً إلى حوكمة الشركة."
+   },
+   "text": {
+    "en": "Asked by Kristen Welker on NBC's Meet the Press what questions the matter raises, Representative Raja Krishnamoorthi said \"I can't get into the details\" and did not confirm the confidential testimony, but said he wants testimony from additional executives and board members and disclosure of company records. NBC's headline quotes him calling Huang a 'walking, talking national security risk'; that is his charge, not a finding. Our assessment: Democrats are building a governance case that can outlast the Lutnick hearing and feed the investigations an incoming House majority can open in January. Alternative reading: without subpoena power before January, the demand stays a statement.",
+    "ar": "سألته كريستن ويلكر في برنامج «ميت ذا برس» على «إن بي سي» عن الأسئلة التي تثيرها القضية، فقال النائب راجا كريشنامورثي: «لا أستطيع الدخول في التفاصيل»، ولم يؤكد الشهادة السرية، لكنه قال إنه يريد شهادات من مديرين وأعضاء مجلس إدارة آخرين وكشف سجلات الشركة. وينقل عنوان «إن بي سي» عنه وصف هوانغ بأنه «خطر متنقل على الأمن القومي»؛ وهذا اتهامه لا نتيجة تحقيق. تقديرنا: يبني الديمقراطيون ملفاً عن الحوكمة يمكن أن يتجاوز جلسة لوتنيك ويغذّي التحقيقات التي تستطيع أغلبية جديدة في مجلس النواب فتحها في كانون الثاني. القراءة البديلة: من دون صلاحية الاستدعاء قبل كانون الثاني يبقى الطلب تصريحاً."
+   },
+   "watch": {
+    "en": "A formal letter from House Democrats to Nvidia's board, or a request for testimony from named executives.",
+    "ar": "رسالة رسمية من ديمقراطيي مجلس النواب إلى مجلس إدارة «إنفيديا»، أو طلب شهادة من مديرين بالاسم."
+   },
+   "basis": [
+    {
+     "channel": "NBC News",
+     "title": {
+      "en": "House Intel Dem: Nvidia's Jensen Huang is 'walking, talking national security risk'",
+      "ar": "ديمقراطي في لجنة الاستخبارات: جنسن هوانغ من «إنفيديا» «خطر متنقل على الأمن القومي»"
+     },
+     "date": "17 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=UUyODY0GEM8",
+     "speaker": {
+      "en": "Raja Krishnamoorthi, Democratic U.S. representative, House Intelligence Committee",
+      "ar": "راجا كريشنامورثي، نائب ديمقراطي في الكونغرس وعضو لجنة الاستخبارات"
+     },
+     "quote": {
+      "en": "Well, look, I can't get into the details",
+      "ar": "حسناً، انظري، لا أستطيع الدخول في التفاصيل"
+     },
+     "at": "00:34",
+     "length": "09:58"
+    }
+   ]
+  },
+  {
+   "id": "20261217-R1-ukraine-trump-claims-christmas-pause-as-his",
+   "time": "2026-12-17T00:23:37Z",
+   "round": "R1",
+   "theater": "ukraine",
+   "confidence": "moderate",
+   "head": {
+    "en": "Trump is presenting the Christmas pause as a deal he asked for and obtained, naming 24, 25 and 26 December, which ties his credibility to whether Russia observes those three days.",
+    "ar": "يقدّم ترامب هدنة الميلاد على أنها اتفاق طلبه وحصل عليه، محدّداً 24 و25 و26 كانون الأول، ما يربط صدقيته بمدى التزام روسيا بهذه الأيام الثلاثة."
+   },
+   "text": {
+    "en": "In remarks shown by Bloomberg Television, President Donald Trump said \"I'd like to make a deal\", recounted \"I said, see if you can do a Christmas ceasefire\", and added \"So we got a Christmas ceasefire\", naming 24, 25 and 26 December. Kyiv has announced three holiday periods; Trump's account names only the Christmas days and presents the pause as his request. His remarks alone do not show Moscow's confirmation. Our assessment: Trump now owns the pause publicly, so a Russian strike in that window would be a direct test of his leverage with Putin rather than a breach between the two parties alone. Alternative reading: he is claiming credit for an arrangement others brokered.",
+    "ar": "في تصريحات بثّها تلفزيون «بلومبرغ» قال الرئيس دونالد ترامب: «أودّ أن أبرم اتفاقاً»، وروى: «قلت: انظروا إن كان بإمكانكم إجراء وقف لإطلاق النار في الميلاد»، وأضاف: «فحصلنا على وقف لإطلاق النار في الميلاد»، محدّداً 24 و25 و26 كانون الأول. أعلنت كييف ثلاث فترات للأعياد؛ أما رواية ترامب فتسمّي أيام الميلاد وحدها وتقدّم الهدنة على أنها طلبه. ولا تُظهر تصريحاته وحدها تأكيد موسكو. تقديرنا: بات ترامب يتبنّى الهدنة علناً، فأي ضربة روسية في تلك الفترة ستكون اختباراً مباشراً لنفوذه على بوتين لا مجرد خرق بين الطرفين. القراءة البديلة: ينسب إلى نفسه ترتيباً توسّط فيه آخرون."
+   },
+   "watch": {
+    "en": "Russian and Ukrainian strike reports for 24–26 December, and any Kremlin statement on who requested the pause.",
+    "ar": "تقارير الضربات الروسية والأوكرانية بين 24 و26 كانون الأول، وأي بيان للكرملين عمّن طلب الهدنة."
+   },
+   "basis": [
+    {
+     "channel": "Bloomberg Television",
+     "title": {
+      "en": "Trump Says He Wasn't Positive or Negative on Putin",
+      "ar": "ترامب يقول إنه لم يكن إيجابياً ولا سلبياً تجاه بوتين"
+     },
+     "date": "16 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=Cs7VHt64o4g",
+     "speaker": {
+      "en": "Donald Trump, President of the United States",
+      "ar": "دونالد ترامب، رئيس الولايات المتحدة"
+     },
+     "quote": {
+      "en": "I said, see if you can do a Christmas ceasefire.",
+      "ar": "قلت: انظروا إن كان بإمكانكم إجراء وقف لإطلاق النار في الميلاد."
+     },
+     "at": "00:36",
+     "length": "05:10"
+    }
+   ]
+  },
+  {
+   "id": "20261217-R1-russia-readiness-gap-drives-cost-argument",
+   "time": "2026-12-17T00:23:37Z",
+   "round": "R1",
+   "theater": "russia",
+   "confidence": "low",
+   "head": {
+    "en": "A former CIA station chief's judgment that Russia is better prepared for war than NATO argues that Europe's answer to hybrid attacks must impose costs on Moscow rather than only absorb and repair damage.",
+    "ar": "يعني تقدير رئيس محطة سابق في وكالة الاستخبارات المركزية بأن روسيا أكثر استعداداً للحرب من حلف الأطلسي أن ردّ أوروبا على الهجمات الهجينة يجب أن يفرض كلفة على موسكو لا أن يكتفي بامتصاص الضرر وإصلاحه."
+   },
+   "text": {
+    "en": "Speaking to FRANCE 24, former CIA chief of station Sean Wiswesser said hybrid war is \"for the Russians, of course\", not new, and, asked whether Russia is ahead, answered: \"I think that unfortunately Russia is more prepared for war right now than NATO is.\" FRANCE 24 titled the interview with his call for \"consequences that matter to Russia\". Our assessment: the argument shifts the European debate from defending infrastructure to retaliation options, sanctions, expulsions or cyber responses, at a moment when Washington is negotiating holiday pauses with Moscow. Alternative reading: it is one former official's view and does not show a change in any NATO government's policy.",
+    "ar": "قال رئيس المحطة السابق في وكالة الاستخبارات المركزية شون ويزويسر لقناة «فرانس 24» إن الحرب الهجينة «بالنسبة إلى الروس طبعاً» ليست جديدة، وردّاً على سؤال هل روسيا متقدّمة أجاب: «أعتقد للأسف أن روسيا أكثر استعداداً للحرب الآن من حلف الأطلسي». وعنونت القناة المقابلة بدعوته إلى «عواقب ذات وزن بالنسبة إلى روسيا». تقديرنا: تنقل هذه الحجة النقاش الأوروبي من حماية البنى التحتية إلى خيارات الردّ، كالعقوبات أو الطرد أو الردود السيبرانية، في وقت تفاوض فيه واشنطن موسكو على هدنات الأعياد. القراءة البديلة: إنه رأي مسؤول سابق واحد ولا يُظهر تغييراً في سياسة أي حكومة أطلسية."
+   },
+   "watch": {
+    "en": "Any European government naming a specific retaliatory measure for a sabotage or cyber incident attributed to Russia.",
+    "ar": "أي حكومة أوروبية تعلن إجراءً انتقامياً محدداً ردّاً على عملية تخريب أو هجوم سيبراني يُنسب إلى روسيا."
+   },
+   "basis": [
+    {
+     "channel": "FRANCE 24 English",
+     "title": {
+      "en": "Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says",
+      "ar": "الحرب الهجينة: «يجب أن تكون هناك عواقب ذات وزن بالنسبة إلى روسيا»، يقول ضابط سابق في الاستخبارات المركزية الأميركية"
+     },
+     "date": "16 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=QGFaIka96RI",
+     "speaker": {
+      "en": "Sean Wiswesser, former CIA chief of station",
+      "ar": "شون ويزويسر، رئيس محطة سابق في وكالة الاستخبارات المركزية"
+     },
+     "quote": {
+      "en": "Yes, I do. I think that unfortunately Russia is more prepared for war right now than NATO is.",
+      "ar": "نعم. أعتقد للأسف أن روسيا أكثر استعداداً للحرب الآن من حلف الأطلسي."
+     },
+     "at": "01:25",
+     "length": "08:35"
+    }
+   ]
+  },
+  {
+   "id": "20261217-R1-china-chip-cooperation-claim-one-sided",
+   "time": "2026-12-17T00:23:37Z",
+   "round": "R1",
+   "theater": "china",
+   "confidence": "moderate",
+   "head": {
+    "en": "Beijing's account that Trump and Xi agreed to cooperate on chips stands alone until Washington publishes its own, so no change to US export rules should be read into the Doral talks before the 10 January truce date.",
+    "ar": "تبقى رواية بكين بأن ترامب وشي اتفقا على التعاون في الرقائق رواية منفردة إلى أن تنشر واشنطن روايتها، فلا ينبغي استنتاج أي تغيير في قيود التصدير الأميركية من محادثات دورال قبل موعد الهدنة في 10 كانون الثاني."
+   },
+   "text": {
+    "en": "On Bloomberg Television, anchor Vonnie Quinn said, citing Chinese state media, that the \"leaders agreed to cooperate on chips but the U.S. has yet to release its own account\". Correspondent Oliver Crook separated opening a discussion from concrete progress: \"There is this question of chip export over to China\", and cited 10 January in discussing the current arrangement. Our assessment: Beijing is fixing a cooperative version on record first to frame any later US licence decision as a concession already agreed; Washington's silence keeps the export-control lever free while Commerce faces Senate questions. Alternative reading: a US readout confirming chip language would make this a real opening.",
+    "ar": "قالت المذيعة فوني كوين على تلفزيون «بلومبرغ»، نقلاً عن الإعلام الرسمي الصيني، إن «القائدين اتفقا على التعاون في الرقائق لكن الولايات المتحدة لم تنشر روايتها بعد». وميّز المراسل أوليفر كروك بين فتح النقاش وتحقيق تقدّم ملموس: «ثمة مسألة تصدير الرقائق إلى الصين»، وذكر 10 كانون الثاني في حديثه عن الترتيب القائم. تقديرنا: تثبّت بكين أولاً رواية تعاونية في السجل لتقدّم أي قرار ترخيص أميركي لاحق على أنه تنازل متّفق عليه؛ ويُبقي صمت واشنطن ورقة قيود التصدير حرة فيما تواجه وزارة التجارة أسئلة مجلس الشيوخ. القراءة البديلة: إذا أكد محضر أميركي صيغة عن الرقائق يصبح الأمر انفتاحاً فعلياً."
+   },
+   "watch": {
+    "en": "A White House or Commerce readout mentioning chips, or any new licence decision for China before 10 January.",
+    "ar": "محضر من البيت الأبيض أو وزارة التجارة يذكر الرقائق، أو أي قرار ترخيص جديد للصين قبل 10 كانون الثاني."
+   },
+   "basis": [
+    {
+     "channel": "Bloomberg Television",
+     "title": {
+      "en": "Tech Leads Stock Recovery; Huang Faces New Affair Reports; Trump-Xi Chip Talks",
+      "ar": "التكنولوجيا تقود تعافي الأسهم؛ هوانغ يواجه تقارير جديدة عن علاقات؛ محادثات ترامب وشي حول الرقائق"
+     },
+     "date": "16 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=digqYzeW6tA",
+     "speaker": {
+      "en": "Vonnie Quinn, Bloomberg Brief anchor",
+      "ar": "فوني كوين، مقدّمة «بلومبرغ بريف»"
+     },
+     "quote": {
+      "en": "leaders agreed to cooperate on chips but the U.S. has yet to release its own account",
+      "ar": "القائدان اتفقا على التعاون في الرقائق لكن الولايات المتحدة لم تنشر روايتها بعد"
+     },
+     "at": "09:49",
+     "length": "43:32"
+    },
+    {
+     "channel": "Bloomberg Television",
+     "title": {
+      "en": "Tech Leads Stock Recovery; Huang Faces New Affair Reports; Trump-Xi Chip Talks",
+      "ar": "التكنولوجيا تقود تعافي الأسهم؛ هوانغ يواجه تقارير جديدة عن علاقات؛ محادثات ترامب وشي حول الرقائق"
+     },
+     "date": "16 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=digqYzeW6tA",
+     "speaker": {
+      "en": "Oliver Crook, Bloomberg correspondent",
+      "ar": "أوليفر كروك، مراسل «بلومبرغ»"
+     },
+     "quote": {
+      "en": "There is this question of chip export over to China",
+      "ar": "ثمة مسألة تصدير الرقائق إلى الصين"
+     },
+     "at": "10:33",
+     "length": "43:32"
+    }
+   ]
+  },
+  {
+   "id": "20261217-R1-china-state-tv-sells-interdependence",
+   "time": "2026-12-17T00:23:37Z",
+   "round": "R1",
+   "theater": "china",
+   "confidence": "moderate",
+   "head": {
+    "en": "China's state broadcaster is pressing an interdependence message after the Doral talks, pointing to US farm exports and Tesla's Chinese supply chain as the costs Washington would bear from new restrictions.",
+    "ar": "يروّج التلفزيون الرسمي الصيني رسالة الترابط بعد محادثات دورال، مشيراً إلى الصادرات الزراعية الأميركية وسلسلة توريد «تسلا» في الصين باعتبارها الكلفة التي ستتحمّلها واشنطن من أي قيود جديدة."
+   },
+   "text": {
+    "en": "CGTN gave airtime to NYU Stern economics professor Joseph Foudy, who said \"China is critically important to Tesla\", put about a quarter of Tesla's sales in China, and named US agriculture as exposed. A second CGTN report on a Beijing round table said participants sought wider agricultural trade and \"welcomed signs of a recovery\", citing customs data of over US$20 billion and an 8% annual decline against 25% earlier; the figures are CGTN's. Our assessment: Beijing is speaking to US farm-state and corporate audiences to raise the domestic price of new chip or tariff measures before the 10 January truce date. Alternative reading: the coverage is routine and carries no policy signal.",
+    "ar": "استضافت «سي جي تي إن» أستاذ الاقتصاد في كلية ستيرن بجامعة نيويورك جوزيف فودي، فقال إن «الصين بالغة الأهمية لتسلا»، وقدّر أن نحو ربع مبيعاتها في الصين، وذكر الزراعة الأميركية بين القطاعات المعرّضة. وفي تقرير ثانٍ للقناة عن طاولة مستديرة في بكين قال المشاركون إنهم يسعون إلى توسيع التجارة الزراعية و«رحّبوا بمؤشرات التعافي»، مع أرقام جمركية تفوق 20 مليار دولار وتراجع سنوي بنسبة 8% مقابل 25% سابقاً؛ والأرقام للقناة. تقديرنا: تخاطب بكين جمهور الولايات الزراعية والشركات الأميركية لرفع الكلفة الداخلية لأي إجراءات جديدة على الرقائق أو الرسوم قبل موعد الهدنة في 10 كانون الثاني. القراءة البديلة: تغطية روتينية بلا إشارة سياسية."
+   },
+   "watch": {
+    "en": "Chinese purchases of US soybeans or other farm goods announced before 10 January, or a US farm-state lawmaker citing China trade against new restrictions.",
+    "ar": "إعلان مشتريات صينية من فول الصويا أو سلع زراعية أميركية أخرى قبل 10 كانون الثاني، أو نائب من ولاية زراعية يحتج بالتجارة مع الصين ضد قيود جديدة."
+   },
+   "basis": [
+    {
+     "channel": "CGTN",
+     "title": {
+      "en": "Looking into China: US economist says China and US deeply connected through supply chains",
+      "ar": "نظرة إلى الصين: اقتصادي أميركي يقول إن الصين والولايات المتحدة مترابطتان بعمق عبر سلاسل التوريد"
+     },
+     "date": "16 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=Wnluf1pfK20",
+     "speaker": {
+      "en": "Joseph Foudy, economics professor, NYU Stern School of Business",
+      "ar": "جوزيف فودي، أستاذ الاقتصاد في كلية ستيرن للأعمال بجامعة نيويورك"
+     },
+     "quote": {
+      "en": "So, China is critically important to Tesla",
+      "ar": "إذن، الصين بالغة الأهمية لتسلا"
+     },
+     "at": "00:04",
+     "length": "02:46"
+    },
+    {
+     "channel": "CGTN",
+     "title": {
+      "en": "China, US agribusinesses seek new cooperation opportunities",
+      "ar": "شركات زراعية صينية وأميركية تبحث عن فرص تعاون جديدة"
+     },
+     "date": "16 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=bskusLg6i84",
+     "speaker": {
+      "en": "CGTN narrator",
+      "ar": "راوي تقرير «سي جي تي إن»"
+     },
+     "quote": {
+      "en": "They also welcomed signs of a recovery",
+      "ar": "ورحّبوا أيضاً بمؤشرات التعافي"
+     },
+     "at": "00:22",
+     "length": "02:46"
+    }
+   ]
+  },
+  {
+   "id": "20261217-R1-markets-listings-wait-for-january",
+   "time": "2026-12-17T00:23:37Z",
+   "round": "R1",
+   "theater": "markets",
+   "confidence": "moderate",
+   "head": {
+    "en": "New US share listings are likely to wait for January: Barclays' equity capital markets head says volatility keeps issuers out now, even after the 16 December tech-led rebound.",
+    "ar": "يُرجّح أن تنتظر الإدراجات الجديدة في الأسهم الأميركية كانون الثاني: يقول رئيس أسواق رأس المال في «باركليز» إن التقلّب يُبقي المصدّرين خارج السوق الآن، حتى بعد انتعاش 16 كانون الأول بقيادة التكنولوجيا."
+   },
+   "text": {
+    "en": "On Bloomberg Television, Jamie Turturici, Barclays' head of technology, media and telecoms equity capital markets, said with the VIX at 25 that the picture \"really hasn't changed\" and that the \"turn of the calendar, could actually set up for a better risk environment.\" The host said US listings have raised more than $258 billion this year, nearly 80% of it from three groups. On CNBC, Jill Schneider reported the day's rebound, with \"Micron jumping nearly 8%.\" Our assessment: one strong session does not reopen the window; issuers will hold deals until volatility falls in January, so the year's total is set. Alternative reading: a quick drop in the VIX could bring late-December pricings.",
+    "ar": "قال جيمي تورتوريتشي، رئيس أسواق رأس المال للأسهم في قطاع التكنولوجيا والإعلام والاتصالات في «باركليز»، لتلفزيون «بلومبرغ»، فيما مؤشر التقلّب «في آي إكس» عند 25، إن الصورة «لم تتغيّر فعلاً»، وإن «تبدّل السنة قد يهيّئ فعلاً بيئة مخاطر أفضل». وقالت المذيعة إن الإدراجات الأميركية جمعت هذا العام أكثر من 258 مليار دولار، نحو 80% منها من ثلاث مجموعات. وعلى «سي إن بي سي» نقلت جيل شنايدر انتعاش اليوم مع «قفزة مايكرون بنحو 8%». تقديرنا: جلسة قوية واحدة لا تعيد فتح النافذة؛ سيؤجّل المصدّرون صفقاتهم حتى يتراجع التقلّب في كانون الثاني، فحصيلة العام شبه نهائية. القراءة البديلة: هبوط سريع في المؤشر قد يجلب تسعيرات في أواخر كانون الأول."
+   },
+   "watch": {
+    "en": "The VIX level through Christmas week and any large US listing priced before 31 December.",
+    "ar": "مستوى مؤشر «في آي إكس» خلال أسبوع الميلاد وأي إدراج أميركي كبير يُسعَّر قبل 31 كانون الأول."
+   },
+   "basis": [
+    {
+     "channel": "Bloomberg Television",
+     "title": {
+      "en": "It's Not a Great Time to Bring Companies to Market, Says Barclays' Turturici",
+      "ar": "ليس وقتاً مناسباً لطرح الشركات في السوق، يقول تورتوريتشي من «باركليز»"
+     },
+     "date": "16 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=9YrivDUe2Ls",
+     "speaker": {
+      "en": "Jamie Turturici, Barclays head of TMT equity capital markets",
+      "ar": "جيمي تورتوريتشي، رئيس أسواق رأس المال للأسهم في قطاع التكنولوجيا والإعلام والاتصالات في «باركليز»"
+     },
+     "quote": {
+      "en": "turn of the calendar, could actually set up for a better risk environment.",
+      "ar": "تبدّل السنة قد يهيّئ فعلاً بيئة مخاطر أفضل."
+     },
+     "at": "02:10",
+     "length": "06:57"
+    },
+    {
+     "channel": "CNBC Television",
+     "title": {
+      "en": "Market Close: Stocks Rebound, Apple & Micron Strike Deal, Lutnick Set To Testify 12/16/26",
+      "ar": "إغلاق السوق: الأسهم تنتعش، «آبل» و«مايكرون» تبرمان صفقة، ولوتنيك يستعد للإدلاء بشهادته 16/12/26"
+     },
+     "date": "17 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=YeSA4xy-PkQ",
+     "speaker": {
+      "en": "Jill Schneider, CNBC presenter",
+      "ar": "جيل شنايدر، مقدّمة على «سي إن بي سي»"
+     },
+     "quote": {
+      "en": "Micron jumping nearly 8%.",
+      "ar": "قفزة مايكرون بنحو 8%."
+     },
+     "at": "00:34",
+     "length": "03:37"
+    }
+   ]
+  },
+  {
+   "id": "20261217-R1-europe-india-deal-diversifies-eu-trade",
+   "time": "2026-12-17T00:23:37Z",
+   "round": "R1",
+   "theater": "europe",
+   "confidence": "moderate",
+   "head": {
+    "en": "The EU–India trade agreement signed on 16 December completes a run of deals that spreads Europe's trade beyond the US, but tariffs fall only once ratification and the staged schedule start.",
+    "ar": "يُكمل اتفاق التجارة بين الاتحاد الأوروبي والهند الموقّع في 16 كانون الأول سلسلة اتفاقات توزّع تجارة أوروبا خارج الولايات المتحدة، لكن الرسوم لن تنخفض إلا بعد التصديق وبدء الجدول المرحلي."
+   },
+   "text": {
+    "en": "FRANCE 24's Monte Francis said the agreement has been called \"the mother of all trade deals\"; business presenter Kate Moody said it \"took on new urgency\", and reporter Juliet Brown placed it \"After securing trade agreements with Canada and the United States\". The broadcast described a market of nearly two billion people and about a quarter of world GDP, and reported an Indian expectation on timing, not a fixed start date. Our assessment: Brussels is building weight against US tariff pressure by locking in Asian access, but the benefit is deferred by ratification and staged cuts. Alternative reading: sensitive sectors could slow ratification in Europe's parliaments.",
+    "ar": "قال مونتي فرانسيس على «فرانس 24» إن الاتفاق وُصف بأنه «أمّ الاتفاقات التجارية»؛ وقالت مقدّمة الأخبار الاقتصادية كيت مودي إنه «اكتسب إلحاحاً جديداً»، ووضعته المراسلة جولييت براون «بعد إبرام اتفاقات تجارية مع كندا والولايات المتحدة». ووصف البثّ سوقاً من نحو ملياري نسمة ونحو ربع الناتج العالمي، ونقل توقعاً هندياً بشأن التوقيت لا موعد بدء محدداً. تقديرنا: تبني بروكسل ثقلاً في وجه الضغط الجمركي الأميركي بتثبيت النفاذ إلى آسيا، لكن العائد مؤجّل بالتصديق والتخفيضات المرحلية. القراءة البديلة: قد تبطئ القطاعات الحساسة التصديق في البرلمانات الأوروبية."
+   },
+   "watch": {
+    "en": "The date the European Parliament schedules its consent vote, and the first tariff stage either side names.",
+    "ar": "الموعد الذي يحدّده البرلمان الأوروبي للتصويت على الموافقة، وأول مرحلة جمركية يعلنها أي من الطرفين."
+   },
+   "basis": [
+    {
+     "channel": "FRANCE 24 English",
+     "title": {
+      "en": "EU, India sign 'mother of all trade deals'",
+      "ar": "الاتحاد الأوروبي والهند يوقّعان «أمّ الاتفاقات التجارية»"
+     },
+     "date": "17 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=pLWYKd2N8V4",
+     "speaker": {
+      "en": "Juliet Brown, FRANCE 24 reporter",
+      "ar": "جولييت براون، مراسلة «فرانس 24»"
+     },
+     "quote": {
+      "en": "After securing trade agreements with Canada and the United States",
+      "ar": "بعد إبرام اتفاقات تجارية مع كندا والولايات المتحدة"
+     },
+     "at": "00:33",
+     "length": "05:59"
+    }
+   ]
+  },
   {
    "id": "20261216-R3-iran-pezeshkian-missiles-off-the-table",
    "time": "2026-12-16T17:26:52Z",
@@ -7750,463 +8146,6 @@
     }
    ],
    "time": "2026-12-14T00:23:39Z"
-  },
-  {
-   "id": "20261214-R1-iran-former-envoy-says-should-have-struck-knesset",
-   "round": "R1",
-   "theater": "iran",
-   "confidence": "low",
-   "head": {
-    "en": "A former Iranian envoy to Lebanon's call to have struck Israel's Knesset shows a hardline current pressing Tehran to restore deterrence by force, a pressure that raises the risk of Iranian escalation after any new strike on Iran.",
-    "ar": "دعوة ممثل إيراني سابق في لبنان إلى ضرب الكنيست تكشف تياراً متشدداً يضغط على طهران لاستعادة الردع بالقوة، وهو ضغط يرفع خطر التصعيد الإيراني بعد أي ضربة جديدة على إيران."
-   },
-   "text": {
-    "en": "In a clip carried by Iran International, Allahkaram Moshtaghi, a former Islamic Republic foreign ministry representative in Lebanon, said the side that breaks more red lines wins, that \"we should have struck the Knesset\" during its recent gathering even if the missile were intercepted, and that Iran's deterrence is broken and blood must be shed to restore it. Our assessment: he holds no office, but the line matches what hardliners want from the leadership after the war, and it narrows the leadership's room to absorb a future strike quietly. It is his opinion, not Iranian policy, and the clip does not name where he spoke.",
-    "ar": "قال الله‌كرم مشتاقي، الممثل السابق لوزارة خارجية الجمهورية الإسلامية في لبنان، في مقطع بثّته «إيران إنترناشونال»، إن الطرف الذي يكسر خطوطاً حمراء أكثر هو المنتصر، وإنه «كان علينا أن نضرب الكنيست» خلال اجتماعه الأخير ولو اعتُرض الصاروخ، وإن ردع إيران انكسر ولا بد من دماء لاستعادته. تقديرنا: لا يشغل منصباً، لكن خطابه يطابق ما يريده المتشددون من القيادة بعد الحرب، ويضيّق هامشها لامتصاص أي ضربة مقبلة بصمت. إنه رأيه لا سياسة إيرانية، والمقطع لا يذكر أين تحدّث."
-   },
-   "watch": {
-    "en": "Whether officials of the Supreme National Security Council or IRGC commanders repeat the call to strike Israeli state targets.",
-    "ar": "هل يكرر مسؤولون في المجلس الأعلى للأمن القومي أو قادة في الحرس الثوري الدعوة إلى ضرب أهداف رسمية إسرائيلية."
-   },
-   "basis": [
-    {
-     "channel": "Iran International",
-     "title": {
-      "en": "Former Islamic Republic representative in Lebanon: we should have targeted the Knesset",
-      "ar": "الممثل السابق للجمهورية الإسلامية في لبنان: كان يجب أن نستهدف الكنيست"
-     },
-     "date": "13 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=fVpEALvJf7I",
-     "speaker": {
-      "en": "Allahkaram Moshtaghi, former Iranian foreign ministry representative in Lebanon",
-      "ar": "الله‌كرم مشتاقي، الممثل السابق لوزارة الخارجية الإيرانية في لبنان"
-     },
-     "quote": {
-      "en": "I believe we should have struck the Knesset. We should have struck it. If the missile was hit midway, no matter.",
-      "ar": "أعتقد أنه كان علينا أن نضرب الكنيست. كان يجب أن نضربه. لا بأس إن أُصيب الصاروخ في منتصف الطريق."
-     },
-     "at": "0:44",
-     "length": "1:29"
-    }
-   ],
-   "time": "2026-12-14T00:23:34Z"
-  },
-  {
-   "id": "20261214-R1-iraq-budget-used-to-force-army-on-kurdish-borders",
-   "round": "R1",
-   "theater": "iraq",
-   "confidence": "moderate",
-   "head": {
-    "en": "Baghdad is using the 2027 budget to force army deployment on the Kurdistan Region's international borders, and Erbil's refusal, despite flexibility on oil and crossings, leaves the issue open for a third round with no date.",
-    "ar": "تستخدم بغداد موازنة 2027 لفرض انتشار الجيش على الحدود الدولية لإقليم كردستان، ورفض أربيل، رغم مرونتها في النفط والمنافذ، يُبقي المسألة مفتوحة لجولة ثالثة بلا موعد."
-   },
-   "text": {
-    "en": "Al Hadath, citing its sources, said Erbil showed flexibility on crossings and handing over oil revenues but rejected army deployment on its international borders, that Prime Minister Ali al-Zaidi seeks four conditions in the federal budget bill, and that a third round was agreed. Former Kurdistan MP Abdulsalam Barwari said the constitution bars using the army in internal disputes. On Al Sumaria, the host said \"Baghdad conditions army deployment on the borders in exchange for the budget\" and Erbil holds to joint management. Our assessment: tying salaries to sovereignty gives al-Zaidi leverage before the cabinet budget vote; Erbil's counter is the Federal Court ruling that salaries cannot be delayed by disputes.",
-    "ar": "نقلت الحدث عن مصادرها أن أربيل أبدت مرونة في المنافذ وتسليم إيرادات النفط لكنها رفضت انتشار الجيش على حدودها الدولية، وأن رئيس الوزراء علي الزيدي يسعى إلى أربعة شروط في مشروع الموازنة الاتحادية، وأنه اتُّفق على جولة ثالثة. وقال النائب السابق في برلمان كردستان عبد السلام برواري إن الدستور يمنع استخدام الجيش في الخلافات الداخلية. وقال مقدّم برنامج على السومرية إن «بغداد تشترط انتشار الجيش على الحدود مقابل الموازنة» وإن أربيل تتمسك بالإدارة المشتركة. تقديرنا: ربط الرواتب بالسيادة يمنح الزيدي ورقة قبل تصويت الحكومة على الموازنة؛ وورقة أربيل المقابلة حكم المحكمة الاتحادية بعدم تأخير الرواتب بسبب الخلافات."
-   },
-   "watch": {
-    "en": "The cabinet's budget vote and whether the four conditions appear in the text; the date of the third Baghdad-Erbil round.",
-    "ar": "تصويت الحكومة على الموازنة وهل ترد الشروط الأربعة في النص؛ وموعد الجولة الثالثة بين بغداد وأربيل."
-   },
-   "basis": [
-    {
-     "channel": "Al Hadath",
-     "title": {
-      "en": "Al Hadath sources: Erbil showed flexibility on crossings and oil",
-      "ar": "مصادر \"الحدث\": أربيل أبدت مرونة بملفي المنافذ والنفط"
-     },
-     "date": "14 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=0n2xaTGIGwU",
-     "speaker": {
-      "en": "Abdulsalam Barwari, former member of the Kurdistan Region parliament",
-      "ar": "عبد السلام برواري، النائب السابق في برلمان إقليم كردستان"
-     },
-     "quote": {
-      "en": "the Iraqi constitution, in a very explicit article, prevents using the army or the army's intervention in internal disputes",
-      "ar": "الدستور العراقي في مادة صريحة جداً تمنا استخدام الجيش أو تدخل الجيش في الخلافات الداخلية"
-     },
-     "at": "2:57",
-     "length": "21:57"
-    },
-    {
-     "channel": "Al Sumaria",
-     "title": {
-      "en": "The army, the crossings and the Kurds' share: where is the knot? - Ishreen, episode 91",
-      "ar": "الجيش والمنافذ وحصة الكرد ... أين تكمن العقدة؟ - عشرين م٥ - الحلقة ٩١"
-     },
-     "date": "13 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=dxw4B2f2Syo",
-     "speaker": {
-      "en": "Al Sumaria host ('Ishreen')",
-      "ar": "مقدّم برنامج «عشرين» على السومرية"
-     },
-     "quote": {
-      "en": "and the reason is clear: Baghdad conditions army deployment on the borders in exchange for the budget",
-      "ar": "والسبب واضح فغداد تشترطوا انتشار الجيش على الحدود مقابل الموازنة"
-     },
-     "at": "0:27",
-     "length": "53:24"
-    }
-   ],
-   "time": "2026-12-14T00:23:29Z"
-  },
-  {
-   "id": "20261214-R1-saudi-riyadh-denies-israel-condition-on-nuclear-deal",
-   "round": "R1",
-   "theater": "saudi",
-   "confidence": "moderate",
-   "head": {
-    "en": "Riyadh's denial that ties with Israel are a condition of the US civil nuclear agreement sets up an open dispute with Washington on 14 December, the date the agreement can take effect, and keeps normalisation tied to a Palestinian-state path.",
-    "ar": "نفي الرياض أن تكون العلاقات مع إسرائيل شرطاً في الاتفاق النووي المدني مع واشنطن يفتح خلافاً علنياً مع الإدارة الأميركية في 14 كانون الأول، موعد إمكان سريان الاتفاق، ويُبقي التطبيع مرتبطاً بمسار الدولة الفلسطينية."
-   },
-   "text": {
-    "en": "Al Arabiya, citing a Saudi source familiar with the Kingdom's foreign policy, said relations with Israel are not part of the civil nuclear agreement, which is limited to technical cooperation, and restated: \"no relations with Israel without a clear, credible and irreversible path\" to a Palestinian state. Saudi writer Jasser al-Jasser said the Kingdom \"will not normalise with Israel at all, whatever the circumstances\" without that path. This answers a US official's condition reported by Reuters. Our assessment: both sides now hold public positions on the same text, so either the exchange of notes is delayed or Washington drops the condition quietly. Eisenkot's government does not change Riyadh's price.",
-    "ar": "نقلت العربية عن مصدر سعودي مطّلع على السياسة الخارجية للمملكة أن العلاقات مع إسرائيل ليست جزءاً من الاتفاق النووي المدني، المقتصر على تعاون تقني، وأعادت التأكيد: «لا علاقات مع إسرائيل من دون مسار واضح وموثوق ولا رجعة فيه» نحو دولة فلسطينية. وقال الكاتب السعودي جاسر الجاسر إن المملكة «لن تطبّع مع إسرائيل إطلاقاً مهما كانت الظروف» من دون هذا المسار. وهذا ردّ على شرط نقلته رويترز عن مسؤول أميركي. تقديرنا: بات للطرفين موقفان علنيان من النص نفسه، فإمّا يتأخر تبادل المذكرات وإمّا تتخلى واشنطن عن الشرط بهدوء. وحكومة آيزنكوت لا تغيّر ثمن الرياض."
-   },
-   "watch": {
-    "en": "Whether the exchange of notes bringing the agreement into force happens on or after 14 December, and what the Saudi defence minister says after meeting Trump in Miami.",
-    "ar": "هل يجري تبادل المذكرات الذي يُدخل الاتفاق حيّز التنفيذ في 14 كانون الأول أو بعده، وماذا يقول وزير الدفاع السعودي بعد لقائه ترامب في ميامي."
-   },
-   "basis": [
-    {
-     "channel": "Al Arabiya",
-     "title": {
-      "en": "Out of the Box | Saudi official denies linking the nuclear agreement with America to relations with Israel",
-      "ar": "خارج الصندوق | مسؤول سعودي ينفي ربط الاتفاق النووي مع أميركا بإقامة علاقات مع إسرائيل"
-     },
-     "date": "13 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=zpknt44BcQc",
-     "speaker": {
-      "en": "Al Arabiya presenter, citing a Saudi source",
-      "ar": "مقدّم العربية، نقلاً عن مصدر سعودي"
-     },
-     "quote": {
-      "en": "no relations with Israel without a clear, credible and irreversible path",
-      "ar": "لا علاقات مع إسرائيل من دون مسار واضح وموتوق ولا رجعت فيه"
-     },
-     "at": "0:52",
-     "length": "12:01"
-    }
-   ],
-   "time": "2026-12-14T00:23:24Z"
-  },
-  {
-   "id": "20261214-R1-china-greer-plans-miami-as-success",
-   "round": "R1",
-   "theater": "china",
-   "confidence": "moderate",
-   "head": {
-    "en": "US Trade Representative Jamieson Greer's statement that Washington is 'already planning on it being a success' signals the administration wants a truce extension it can present as a win at the 15 December Trump-Xi dinner, not a new trade framework.",
-    "ar": "قول الممثل التجاري الأميركي جيميسون غرير إن واشنطن «تخطط منذ الآن لأن تكون ناجحة» يشير إلى أن الإدارة تريد تمديداً للهدنة تقدّمه انتصاراً في عشاء ترامب وشي في 15 كانون الأول، لا إطاراً تجارياً جديداً."
-   },
-   "text": {
-    "en": "On Fox News Sunday, US Trade Representative Jamieson Greer rejected the premise that China holds the upper hand, said \"we're already planning on it being a success\", that \"President Trump has a good relationship with President Xi\", and that bilateral meetings with China and Türkiye are expected. He described a Vietnam deal as prospective. Our assessment: by fixing success in advance, Washington lowers the bar to an extension of the truce that ends on 10 January; the chip-export and Nvidia disputes stay outside the dinner. The alternative reading is that Greer's confidence covers a weaker US hand on rare earths, which would show if the extension comes with fewer Chinese purchases.",
-    "ar": "رفض الممثل التجاري الأميركي جيميسون غرير، في «فوكس نيوز صنداي»، فرضية أن الصين تملك اليد العليا، وقال «نحن نخطط منذ الآن لأن تكون ناجحة»، وإن «الرئيس ترامب تربطه علاقة جيدة بالرئيس شي»، وإن لقاءات ثنائية مع الصين وتركيا متوقعة. ووصف اتفاقاً مع فيتنام بأنه مرتقب. تقديرنا: بتثبيت النجاح مسبقاً، تخفّض واشنطن السقف إلى تمديد الهدنة التي تنتهي في 10 كانون الثاني؛ ويبقى خلاف تصدير الرقائق وقضية إنفيديا خارج العشاء. والقراءة البديلة أن ثقة غرير تغطي يداً أميركية أضعف في المعادن النادرة، وهو ما يظهر إذا جاء التمديد بمشتريات صينية أقل."
-   },
-   "watch": {
-    "en": "The terms of any truce extension announced after the 15 December dinner, especially Chinese purchase commitments and rare-earth export licences.",
-    "ar": "شروط أي تمديد للهدنة يُعلن بعد عشاء 15 كانون الأول، ولا سيما التزامات الشراء الصينية وتراخيص تصدير المعادن النادرة."
-   },
-   "basis": [
-    {
-     "channel": "Fox News",
-     "title": {
-      "en": "US trade rep REJECTS claim China has upper hand on Trump",
-      "ar": "الممثل التجاري الأميركي يرفض القول إن للصين اليد العليا على ترامب"
-     },
-     "date": "13 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=fwnljghsoTM",
-     "speaker": {
-      "en": "Jamieson Greer, US Trade Representative",
-      "ar": "جيميسون غرير، الممثل التجاري الأميركي"
-     },
-     "quote": {
-      "en": "Well, we're already planning on it being a success.",
-      "ar": "حسناً، نحن نخطط منذ الآن لأن تكون ناجحة."
-     },
-     "at": "00:18",
-     "length": "4:28"
-    }
-   ],
-   "time": "2026-12-14T00:23:19Z"
-  },
-  {
-   "id": "20261214-R1-china-two-month-truce-extension-likeliest",
-   "round": "R1",
-   "theater": "china",
-   "confidence": "moderate",
-   "head": {
-    "en": "A short extension of the US-China trade truce that ends on 10 January is the likeliest Miami outcome: Al Arabiya's Washington bureau chief says Trump wants two months, and Nicholas Burns says Beijing wants the détente to continue.",
-    "ar": "تمديد قصير لهدنة التجارة الأميركية-الصينية التي تنتهي في 10 كانون الثاني هو النتيجة الأرجح في ميامي: تقول مديرة مكتب العربية في واشنطن إن ترامب يريد شهرين، ويقول نيكولاس بيرنز إن بكين تريد استمرار التهدئة."
-   },
-   "text": {
-    "en": "On Al Arabiya, Washington bureau chief Nadia al-Bilbisi, reporting from Miami, said US officials ruled out a tangible breakthrough at the leaders' dinner, that Trump wants to extend the truce for two months and that otherwise tariffs of up to 20% could return; she said Putin joins the summit remotely. On Bloomberg Television, former ambassador Nicholas Burns said \"China wants a continuation of the detente\", favoured leader meetings and doubted short meetings can resolve major differences. Our assessment: both sides gain from buying time, Washington before its chip-export decisions and Beijing amid its 2027 plan, so an extension without structural concessions is the base case.",
-    "ar": "قالت مديرة مكتب العربية في واشنطن نادية البلبيسي، من ميامي، إن مسؤولين أميركيين استبعدوا اختراقاً ملموساً في عشاء الزعيمين، وإن ترامب يريد تمديد الهدنة شهرين وإلا قد تعود رسوم جمركية تصل إلى 20%؛ وقالت إن بوتين يشارك في القمة عن بُعد. وقال السفير السابق نيكولاس بيرنز على «بلومبرغ» إن «الصين تريد استمرار التهدئة»، وأيّد لقاءات القادة وشكّك في أن تحسم لقاءات قصيرة خلافات كبرى. تقديرنا: للطرفين مصلحة في كسب الوقت، واشنطن قبل قراراتها بشأن تصدير الرقائق وبكين في ظل خطتها لعام 2027، فالتمديد بلا تنازلات بنيوية هو السيناريو الأساسي."
-   },
-   "watch": {
-    "en": "The joint readout after the 15 December dinner: the length of any extension and whether tariff snapback dates are named.",
-    "ar": "البيان المشترك بعد عشاء 15 كانون الأول: مدة أي تمديد وهل تُحدَّد مواعيد لعودة الرسوم."
-   },
-   "basis": [
-    {
-     "channel": "Al Arabiya",
-     "title": {
-      "en": "The World Tonight | China and America face a new test: will Trump and Xi agree?",
-      "ar": "العالم الليلة | الصين وأميركا أمام اختبار جديد.. هل يتفق ترمب وشي؟"
-     },
-     "date": "14 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=WSlaYd5b65c",
-     "speaker": {
-      "en": "Nadia al-Bilbisi, Al Arabiya Washington bureau chief",
-      "ar": "نادية البلبيسي، مديرة مكتب العربية في واشنطن"
-     },
-     "quote": {
-      "en": "of course the talk is that it may be extended; President Trump wants to extend it for two months",
-      "ar": "طبعا الحديث بأنه قد تمدد الرئيس ترامب يريد أن يمددها لمدة شهرين"
-     },
-     "at": "3:05",
-     "length": "7:24"
-    },
-    {
-     "channel": "Bloomberg Television",
-     "title": {
-      "en": "G20 in Miami, Lutnick in the Hot Seat",
-      "ar": "قمة العشرين في ميامي ولوتنيك تحت الضغط"
-     },
-     "date": "13 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=rjWceZ_Wnbs",
-     "speaker": {
-      "en": "Nicholas Burns, former US ambassador to China",
-      "ar": "نيكولاس بيرنز، السفير الأميركي السابق لدى الصين"
-     },
-     "quote": {
-      "en": "China wants a continuation of the detente",
-      "ar": "الصين تريد استمرار التهدئة"
-     },
-     "at": "1:07:46",
-     "length": "2:25:33"
-    }
-   ],
-   "time": "2026-12-14T00:23:14Z"
-  },
-  {
-   "id": "20261214-R1-usa-duckworth-iran-limit-moves-to-ndaa",
-   "round": "R1",
-   "theater": "usa",
-   "confidence": "moderate",
-   "head": {
-    "en": "Senate Democrats will try to carry a limit on offensive operations against Iran into the defence policy bill, Senator Tammy Duckworth said, after the signed stopgap carried none; the House Rules Committee takes up the bill on 14 December.",
-    "ar": "سيحاول الديمقراطيون في مجلس الشيوخ إدراج قيد على العمليات الهجومية ضد إيران في قانون السياسة الدفاعية، بحسب السناتورة تامي داكوورث، بعدما خلا التمويل المؤقت الموقّع من أي قيد؛ وتنظر لجنة القواعد في مجلس النواب في القانون في 14 كانون الأول."
-   },
-   "text": {
-    "en": "On Face the Nation, Senator Tammy Duckworth explained her vote against authorising the defence bill, said \"I would like it to be part of the defense bill\", and drew the line: \"So don't start another bombing campaign. We can still defend ourselves.\" She said a compromise is possible. Our assessment: the restriction she describes keeps defensive operations funded, which makes it harder for Republicans to frame as disarming US forces and raises its chance of attracting votes. It remains her proposal, not an adopted provision; the Rules Committee's markup sets whether amendments on Iran reach the floor.",
-    "ar": "شرحت السناتورة تامي داكوورث، في «فيس ذا نيشن»، تصويتها ضد قانون تفويض الدفاع، وقالت «أريد أن يكون جزءاً من قانون الدفاع»، ورسمت الحدّ: «فلا تبدأوا حملة قصف أخرى. ما زال بإمكاننا الدفاع عن أنفسنا». وقالت إن تسوية ممكنة. تقديرنا: القيد الذي تصفه يُبقي تمويل العمليات الدفاعية، ما يصعّب على الجمهوريين تصويره نزعاً لسلاح القوات الأميركية ويرفع فرص حصوله على أصوات. ويبقى اقتراحها لا بنداً معتمداً؛ وجلسة لجنة القواعد تحدد هل تصل تعديلات إيران إلى التصويت."
-   },
-   "watch": {
-    "en": "The House Rules Committee's rule for the FY2027 defence bill (14 December, 16:00 Washington) and whether an Iran amendment is made in order.",
-    "ar": "قاعدة لجنة القواعد في مجلس النواب لقانون الدفاع للسنة المالية 2027 (14 كانون الأول، 16:00 بتوقيت واشنطن) وهل يُسمح بتعديل يخص إيران."
-   },
-   "basis": [
-    {
-     "channel": "Face the Nation",
-     "title": {
-      "en": "Sen. Duckworth explains her vote against authorizing the annual defense policy bill",
-      "ar": "السناتورة داكوورث تشرح تصويتها ضد قانون السياسة الدفاعية السنوي"
-     },
-     "date": "13 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=tDE1EDfDQQg",
-     "speaker": {
-      "en": "Tammy Duckworth, US senator (D-IL)",
-      "ar": "تامي داكوورث، سناتورة أميركية (ديمقراطية، إلينوي)"
-     },
-     "quote": {
-      "en": "So don't start another bombing campaign.",
-      "ar": "فلا تبدأوا حملة قصف أخرى."
-     },
-     "at": "02:34",
-     "length": "9:45"
-    }
-   ],
-   "time": "2026-12-14T00:23:09Z"
-  },
-  {
-   "id": "20261214-R1-usa-house-democrats-oversight-subpoenas",
-   "round": "R1",
-   "theater": "usa",
-   "confidence": "moderate",
-   "head": {
-    "en": "House Democrats' incoming majority will be able to open investigations of the administration without a single Republican vote, so subpoenas are likely in the new Congress even as Trump says there is 'a real good chance' of working together.",
-    "ar": "ستتمكن الأغلبية الديمقراطية المقبلة في مجلس النواب من فتح تحقيقات في الإدارة من دون صوت جمهوري واحد، لذلك يُرجَّح صدور مذكرات استدعاء في الكونغرس الجديد، رغم قول ترامب إن هناك «فرصة جيدة جداً» للعمل معاً."
-   },
-   "text": {
-    "en": "On ABC's This Week, President Trump said in a clip \"there's a real good chance we're going to work together\" with Democrats. Host Jonathan Karl previewed Jamie Raskin's role as incoming Judiciary chairman and said committees can move \"to investigate. They don't need a single Republican vote\"; a later report predicted subpoenas. Our assessment: committee control gives Democrats the instrument, so the Nvidia export case, Lutnick's 17 December Senate appearance and the Iran-war funding become likely early targets. Trump's offer to cooperate points to bargaining on spending before the 19 March funding deadline, not to restraint on oversight.",
-    "ar": "قال الرئيس ترامب في مقطع على برنامج «ذيس ويك» على «إيه بي سي» إن «هناك فرصة جيدة جداً لأن نعمل معاً» مع الديمقراطيين. وعرض المقدّم جوناثان كارل دور جيمي راسكين رئيساً مقبلاً للجنة القضائية، وقال إن اللجان تستطيع التحرك «للتحقيق، ولا تحتاج إلى صوت جمهوري واحد»؛ وتوقّع تقرير لاحق مذكرات استدعاء. تقديرنا: السيطرة على اللجان تمنح الديمقراطيين الأداة، فتصبح قضية تصدير إنفيديا ومثول لوتنيك أمام مجلس الشيوخ في 17 كانون الأول وتمويل حرب إيران أهدافاً مبكرة مرجحة. وعرض ترامب للتعاون يشير إلى مساومة على الإنفاق قبل استحقاق التمويل في 19 آذار، لا إلى تقييد الرقابة."
-   },
-   "watch": {
-    "en": "The first subpoena announcements by incoming committee chairs, and Lutnick's Senate testimony on chip exports on 17 December.",
-    "ar": "أول إعلانات مذكرات الاستدعاء من رؤساء اللجان المقبلين، وشهادة لوتنيك أمام مجلس الشيوخ حول تصدير الرقائق في 17 كانون الأول."
-   },
-   "basis": [
-    {
-     "channel": "ABC News",
-     "title": {
-      "en": "This Week with George Stephanopoulos Full Broadcast - Sunday, December 13, 2026",
-      "ar": "برنامج «ذيس ويك» مع جورج ستيفانوبولوس كاملاً - الأحد 13 كانون الأول 2026"
-     },
-     "date": "13 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=w0Kn0v8vZ2I",
-     "speaker": {
-      "en": "President Donald Trump",
-      "ar": "الرئيس دونالد ترامب"
-     },
-     "quote": {
-      "en": "There's a real good chance we're going to work together",
-      "ar": "هناك فرصة جيدة جداً لأن نعمل معاً"
-     },
-     "at": "00:32",
-     "length": "47:50"
-    }
-   ],
-   "time": "2026-12-14T00:23:04Z"
-  },
-  {
-   "id": "20261214-R1-markets-kashkari-inflation-too-high",
-   "round": "R1",
-   "theater": "markets",
-   "confidence": "moderate",
-   "head": {
-    "en": "Minneapolis Fed president Neel Kashkari's view that inflation is 'still way too high' points against rate cuts early in 2027 after the Fed's quarter-point rise, whatever the political pressure on the central bank.",
-    "ar": "رأي رئيس الاحتياطي الفيدرالي في مينيابوليس نيل كاشكاري بأن التضخم «لا يزال مرتفعاً جداً» يستبعد خفض الفائدة في مطلع 2027 بعد رفعها ربع نقطة، مهما كان الضغط السياسي على البنك المركزي."
-   },
-   "text": {
-    "en": "On Face the Nation, Minneapolis Fed president Neel Kashkari said \"the bottom line is inflation is still way too high\", that \"Congress has given us our dual mandate\" and that the Fed is designed to work without responding to \"short-term political pressure\". Moderator Margaret Brennan said the Fed raised rates a quarter point. Our assessment: a regional president defending the hike on television signals that the committee's centre is not near easing, which keeps borrowing costs high into the 19 March funding fight. His remarks do not commit the next decision; a weak jobs report would test this line first.",
-    "ar": "قال رئيس الاحتياطي الفيدرالي في مينيابوليس نيل كاشكاري، في «فيس ذا نيشن»، إن «الخلاصة أن التضخم لا يزال مرتفعاً جداً»، وإن «الكونغرس منحنا تفويضنا المزدوج»، وإن الفيدرالي مصمَّم ليعمل من دون الاستجابة «للضغط السياسي القصير الأمد». وقالت المحاورة مارغريت برينان إن الفيدرالي رفع الفائدة ربع نقطة. تقديرنا: دفاع رئيس فرع إقليمي عن الرفع على التلفزيون يشير إلى أن وسط اللجنة بعيد عن التيسير، ما يُبقي كلفة الاقتراض مرتفعة حتى معركة التمويل في 19 آذار. وتصريحاته لا تُلزم القرار المقبل؛ وتقرير وظائف ضعيف سيكون أول اختبار لهذا الخط."
-   },
-   "watch": {
-    "en": "The next US jobs and consumer-price reports, and whether other Fed officials echo or soften Kashkari's line.",
-    "ar": "تقريرا الوظائف وأسعار المستهلك المقبلان في الولايات المتحدة، وهل يكرر مسؤولون آخرون في الفيدرالي خط كاشكاري أو يليّنونه."
-   },
-   "basis": [
-    {
-     "channel": "Face the Nation",
-     "title": {
-      "en": "Neel Kashkari says Fed is \"focused on long-term success of the U.S. economy\"",
-      "ar": "نيل كاشكاري: الفيدرالي «يركّز على النجاح الطويل الأمد للاقتصاد الأميركي»"
-     },
-     "date": "13 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=TH2AOjVUJ6A",
-     "speaker": {
-      "en": "Neel Kashkari, president of the Federal Reserve Bank of Minneapolis",
-      "ar": "نيل كاشكاري، رئيس الاحتياطي الفيدرالي في مينيابوليس"
-     },
-     "quote": {
-      "en": "Overall, the bottom line is inflation is still way too high.",
-      "ar": "إجمالاً، الخلاصة أن التضخم لا يزال مرتفعاً جداً."
-     },
-     "at": "01:36",
-     "length": "7:54"
-    }
-   ],
-   "time": "2026-12-14T00:22:59Z"
-  },
-  {
-   "id": "20261214-R1-ukraine-kyiv-holds-out-against-pre-summit-pressure",
-   "round": "R1",
-   "theater": "ukraine",
-   "confidence": "moderate",
-   "head": {
-    "en": "Kyiv is unlikely to accept Trump's terms before the Miami G20 as European backing gives it room to refuse, Sir Robin Niblett said; Trump's 'you got to make a deal' keeps the pressure on Zelensky rather than Moscow.",
-    "ar": "يُستبعد أن تقبل كييف الشروط التي يضغط بها ترامب قبل قمة العشرين في ميامي لأن الدعم الأوروبي يمنحها هامش الرفض، بحسب السير روبن نيبليت؛ وعبارة ترامب «عليك أن تعقد صفقة» تُبقي الضغط على زيلينسكي لا على موسكو."
-   },
-   "text": {
-    "en": "On Times Radio, former Chatham House director Sir Robin Niblett described Friday's phone call before the summit as testy and said Kyiv is not \"ready to do that deal just yet\", since European support lets it hold out; he saw little progress. A Times Radio correspondent said the UK will press for continued support at the G20. In a White House clip filmed on 12 December, President Trump said of Ukraine, \"You got to make a deal.\" Our assessment: with Putin attending by video, Miami gives Trump no counterpart to press, so pressure lands on Kyiv; the 15-16 December prisoner exchange is the only concrete deliverable in view.",
-    "ar": "وصف المدير السابق لـ«تشاتام هاوس» السير روبن نيبليت، على «تايمز راديو»، الاتصال الهاتفي يوم الجمعة قبل القمة بأنه متوتر، وقال إن كييف ليست «مستعدة لهذه الصفقة بعد»، لأن الدعم الأوروبي يتيح لها الصمود؛ ورأى تقدماً ضئيلاً. وقال مراسل «تايمز راديو» إن بريطانيا ستضغط لاستمرار الدعم في قمة العشرين. وقال الرئيس ترامب عن أوكرانيا، في مقطع للبيت الأبيض صُوّر في 12 كانون الأول: «عليك أن تعقد صفقة». تقديرنا: مع مشاركة بوتين عبر الفيديو، لا تمنح ميامي ترامب نظيراً يضغط عليه، فيقع الضغط على كييف؛ وتبادل الأسرى في 15 و16 كانون الأول هو الإنجاز الملموس الوحيد المنظور."
-   },
-   "watch": {
-    "en": "Whether the 15-16 December prisoner exchange takes place, and Zelensky's meeting with António Costa in Brussels on 17 December.",
-    "ar": "هل يجري تبادل الأسرى في 15 و16 كانون الأول، ولقاء زيلينسكي مع أنطونيو كوستا في بروكسل في 17 كانون الأول."
-   },
-   "basis": [
-    {
-     "channel": "Times Radio",
-     "title": {
-      "en": "Trump Keeps Pressure On Zelensky In 'Testy' Phone Call Ahead Of G20 Summit | Sir Robin Niblett",
-      "ar": "ترامب يواصل الضغط على زيلينسكي في اتصال «متوتر» قبل قمة العشرين | السير روبن نيبليت"
-     },
-     "date": "13 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=A_NF39YaO78",
-     "speaker": {
-      "en": "Sir Robin Niblett, former director of Chatham House",
-      "ar": "السير روبن نيبليت، المدير السابق لـ«تشاتام هاوس»"
-     },
-     "quote": {
-      "en": "Ready to do that deal just yet",
-      "ar": "مستعدة لهذه الصفقة بعد"
-     },
-     "at": "00:24",
-     "length": "8:32"
-    },
-    {
-     "channel": "The White House",
-     "title": {
-      "en": "President Trump Gaggles with Press Upon Arrival at Palm Beach, FL, Dec. 12, 2026",
-      "ar": "الرئيس ترامب يتحدث إلى الصحافيين لدى وصوله إلى بالم بيتش، فلوريدا، 12 كانون الأول 2026"
-     },
-     "date": "13 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=Af6rKUTPq7Y",
-     "speaker": {
-      "en": "President Donald Trump",
-      "ar": "الرئيس دونالد ترامب"
-     },
-     "quote": {
-      "en": "You got to make a deal.",
-      "ar": "عليك أن تعقد صفقة."
-     },
-     "at": "03:37",
-     "length": "4:56"
-    }
-   ],
-   "time": "2026-12-14T00:22:54Z"
-  },
-  {
-   "id": "20261214-R1-ukraine-tillis-backs-conditions-on-future-aid",
-   "round": "R1",
-   "theater": "ukraine",
-   "confidence": "moderate",
-   "head": {
-    "en": "Republican Senator Thom Tillis backs Congress attaching terms to future Ukraine spending, a sign that US money for Kyiv in 2027 will come with conditions written by Congress rather than open-ended support.",
-    "ar": "يؤيد السناتور الجمهوري توم تيليس أن يضع الكونغرس شروطاً على الإنفاق المستقبلي لأوكرانيا، ما يشير إلى أن الأموال الأميركية لكييف في 2027 ستأتي بشروط يكتبها الكونغرس لا بدعم مفتوح."
-   },
-   "text": {
-    "en": "On NBC's Meet the Press, asked why the president is putting more pressure on Kyiv before the G20, Republican Senator Thom Tillis said Congress should act \"to condition future spending and I agree with it\", argued that long-term European support strengthens Kyiv, and, per NBC's title, said President Trump \"made a bad bet early\" with Putin. Our assessment: a Republican critic of Trump's Russia approach backing conditions shows that the congressional route for Ukraine money now runs through terms, not volume; the terms would decide whether conditions bind Kyiv or Moscow. His position is not a bill.",
-    "ar": "سُئل السناتور الجمهوري توم تيليس في برنامج «ميت ذا برس» على «إن بي سي» لماذا يزيد الرئيس الضغط على كييف قبل قمة العشرين، فقال إن على الكونغرس أن يتحرك «لوضع شروط على الإنفاق المستقبلي، وأنا أوافق على ذلك»، ورأى أن الدعم الأوروبي الطويل الأمد يقوّي كييف، وقال، بحسب عنوان «إن بي سي»، إن الرئيس ترامب «راهن رهاناً خاطئاً مبكراً» على بوتين. تقديرنا: تأييد ناقد جمهوري لنهج ترامب تجاه روسيا للشروط يُظهر أن طريق أموال أوكرانيا في الكونغرس بات يمرّ بالشروط لا بالحجم؛ ومضمون الشروط سيحدد هل تُلزم كييف أم موسكو. وموقفه ليس مشروع قانون."
-   },
-   "watch": {
-    "en": "Any Senate text on Ukraine aid conditions in the new session, and Trump's reply to Tillis.",
-    "ar": "أي نص في مجلس الشيوخ حول شروط المساعدات لأوكرانيا في الدورة الجديدة، وردّ ترامب على تيليس."
-   },
-   "basis": [
-    {
-     "channel": "NBC News",
-     "title": {
-      "en": "Thom Tillis: President Trump 'made a bad bet early' with Putin",
-      "ar": "توم تيليس: الرئيس ترامب «راهن رهاناً خاطئاً مبكراً» على بوتين"
-     },
-     "date": "13 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=T1Gg6S2e6Xo",
-     "speaker": {
-      "en": "Thom Tillis, US senator (R-NC)",
-      "ar": "توم تيليس، سناتور أميركي (جمهوري، كارولاينا الشمالية)"
-     },
-     "quote": {
-      "en": "To condition future spending and I agree with it.",
-      "ar": "لوضع شروط على الإنفاق المستقبلي، وأنا أوافق على ذلك."
-     },
-     "at": "01:13",
-     "length": "1:50"
-    }
-   ],
-   "time": "2026-12-14T00:22:49Z"
   }
  ]
 }
