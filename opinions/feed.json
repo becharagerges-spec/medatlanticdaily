@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:25:20Z",
+ "updated": "2026-12-18T05:24:53Z",
  "writers": [
   {
    "slug": "aaron-t-walter",
@@ -36,6 +36,14 @@
    "name": {
     "en": "Abdul Latif Al-Sheikh",
     "ar": "عبداللطيف آل الشيخ"
+   },
+   "role": {}
+  },
+  {
+   "slug": "abdulaziz-al-abdullatif",
+   "name": {
+    "en": "Abdulaziz Al-Abdullatif",
+    "ar": "عبدالعزيز العبداللطيف"
    },
    "role": {}
   },
@@ -230,6 +238,17 @@
    }
   },
   {
+   "slug": "assaf-orion",
+   "name": {
+    "en": "Assaf Orion",
+    "ar": "أساف أوريون"
+   },
+   "role": {
+    "en": "Brig. Gen. (res.); Rueven International Fellow, The Washington Institute; senior research fellow, INSS",
+    "ar": "عميد احتياط؛ زميل دولي في معهد واشنطن؛ باحث أول في معهد دراسات الأمن القومي"
+   }
+  },
+  {
    "slug": "avi-bareli",
    "name": {
     "en": "Avi Bareli",
@@ -317,6 +336,17 @@
    "role": {
     "en": "Specialist in Middle Eastern Affairs, Congressional Research Service",
     "ar": "اختصاصي في شؤون الشرق الأوسط، دائرة أبحاث الكونغرس"
+   }
+  },
+  {
+   "slug": "dafna-liel",
+   "name": {
+    "en": "Dafna Liel",
+    "ar": "دفنا ليئيل"
+   },
+   "role": {
+    "en": "Political correspondent, N12 Magazine",
+    "ar": "مراسلة سياسية في مجلة N12"
    }
   },
   {
@@ -549,6 +579,14 @@
     "en": "Columnist, Okaz",
     "ar": "كاتب في عكاظ"
    }
+  },
+  {
+   "slug": "hayat-al-hariri",
+   "name": {
+    "en": "Hayat Al-Hariri",
+    "ar": "حياة الحريري"
+   },
+   "role": {}
   },
   {
    "slug": "heidi-crebo-rediker",
@@ -876,6 +914,17 @@
    }
   },
   {
+   "slug": "ofer-shelah",
+   "name": {
+    "en": "Ofer Shelah",
+    "ar": "عوفر شيلح"
+   },
+   "role": {
+    "en": "Former Knesset member; director of the 'Israel's National Security Policy' research program, INSS",
+    "ar": "عضو كنيست سابق؛ مدير برنامج أبحاث «سياسة الأمن القومي الإسرائيلية» في معهد دراسات الأمن القومي"
+   }
+  },
+  {
    "slug": "pesach-wolicki",
    "name": {
     "en": "Pesach Wolicki",
@@ -913,6 +962,14 @@
    "name": {
     "en": "Raed Barqawi",
     "ar": "رائد برقاوي"
+   },
+   "role": {}
+  },
+  {
+   "slug": "ragheb-jaber",
+   "name": {
+    "en": "Ragheb Jaber",
+    "ar": "راغب جابر"
    },
    "role": {}
   },
@@ -1012,6 +1069,17 @@
    "role": {}
   },
   {
+   "slug": "soner-cagaptay",
+   "name": {
+    "en": "Soner Cagaptay",
+    "ar": "سونر جاغابتاي"
+   },
+   "role": {
+    "en": "Beyer Family Senior Fellow and director of the Turkish Research Program, The Washington Institute",
+    "ar": "زميل أول ومدير برنامج الأبحاث التركية في معهد واشنطن"
+   }
+  },
+  {
    "slug": "steven-a-cook",
    "name": {
     "en": "Steven A. Cook",
@@ -1096,6 +1164,120 @@
  ],
  "items": [
   {
+   "id": "20261218-ragheb-jaber-repealing-israel-boycott-law-mistimed",
+   "slug": "ragheb-jaber-repealing-israel-boycott-law-mistimed",
+   "date": "2026-12-18",
+   "writer": "ragheb-jaber",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "Repealing the Israel boycott law is out of its time",
+    "ar": "إلغاء قانون مقاطعة إسرائيل ...خارج وقته"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/annahar-writers/376099/%D8%A5%D9%84%D8%BA%D8%A7-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%85%D9%82%D8%A7%D8%B7%D8%B9%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AE%D8%A7%D8%B1%D8%AC-%D9%88%D9%82%D8%AA%D9%87",
+   "summary": {
+    "en": "Jaber asks whether the idea of repealing Lebanon's law boycotting Israel has become a new political obstacle or has been shelved because conditions do not suit it, and places it in history: the Arab League boycott office of 1951, effective at first, then eroded by inter-Arab disputes, the 1973 war and Egypt's path after Sadat's visit to Jerusalem.\n\nLebanon, he notes, still applies its 1955 law; many breached it during the Israeli occupations, yet no major political force ever made it an issue. It resurfaced with reports of a US request, backed by Ambassador Michel Issa, who called repeal a confidence-building step while overlooking that the Penal Code also criminalises dealings with Israel.\n\nSpeaker Nabih Berri rejected the idea outright, with support from many blocs. Jaber argues that the timing is wrong, the justifications weak and that trust is not built this way while Israel offers nothing in return. Washington, he writes, is rushing Lebanon onto a track shaped by the regional war, and even debating repeal could inflame the street. Since Lebanon is in no peace process and Israel still occupies Lebanese land, repeal would be a concession without return.",
+    "ar": "يتساءل جابر هل صار طرح إلغاء قانون مقاطعة إسرائيل عقبة سياسية جديدة أم طُوي لأنّ الظروف لا تناسبه، ويضعه في سياقه التاريخي: مكتب المقاطعة الذي أنشأته جامعة الدول العربية عام 1951، وكان فعّالًا في البداية ثم تآكل بفعل الخلافات العربية وحرب 1973 ومسار مصر بعد زيارة السادات للقدس.\n\nويلاحظ أنّ لبنان ما زال يطبّق قانون 1955، وأنّ كثيرين خرقوه في زمن الاحتلالات الإسرائيلية، لكنّ أي قوة سياسية كبرى لم تجعله قضية. وقد عاد الموضوع إلى الواجهة مع أنباء عن طلب أميركي دعمه السفير ميشال عيسى الذي وصف الإلغاء بأنه خطوة لبناء الثقة، متجاهلًا أنّ قانون العقوبات يجرّم بدوره التعامل مع إسرائيل.\n\nورفض رئيس مجلس النواب نبيه بري الفكرة فورًا، بتأييد من كتل كثيرة. ويرى جابر أنّ التوقيت خاطئ والمبررات ضعيفة، وأنّ الثقة لا تُبنى بهذه الطريقة فيما لا تقدّم إسرائيل أي خطوة مقابلة. ويكتب أنّ واشنطن تستعجل إدخال لبنان في مسار ترسمه الحرب الإقليمية، وأنّ مجرد النقاش في الإلغاء قد يؤجّج الشارع. وبما أنّ لبنان ليس في عملية سلام وإسرائيل ما زالت تحتل أرضًا لبنانية، فالإلغاء تنازل بلا مقابل."
+   }
+  },
+  {
+   "id": "20261218-hayat-al-hariri-beirut-scene-changing",
+   "slug": "hayat-al-hariri-beirut-scene-changing",
+   "date": "2026-12-18",
+   "writer": "hayat-al-hariri",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "Beirut's scene is changing",
+    "ar": "مشهد بيروت يتبدّل"
+   },
+   "outlet": {
+    "en": "Okaz",
+    "ar": "عكاظ"
+   },
+   "url": "https://www.okaz.com.sa/articles/authors/2281251",
+   "summary": {
+    "en": "Al-Hariri writes that Beirut is fighting several battles under one banner, resisting the \"coup-like\" drive led by Hezbollah in a contest between the state and the non-state, and that a less visible battle matters as much: whether Lebanon's traditional concept of rule and leadership can change.\n\nShe places Prime Minister Nawaf Salam's government before one of the hardest internal tests since the civil war. Since Rafic Hariri's assassination in 2005 and the end of the Syrian era, she argues, governments wasted chances for reform, on weapons and on basic services alike, while sectarian bargains and the pairing of arms and corruption tied leadership to individuals rather than institutions.\n\nSalam, she contends, breaks that pattern: his stance on Hezbollah's arms rests only on the constitution and the law, and it has won cross-sectarian support. Unlike Rafic Hariri, who relied on personal standing and vast resources, Salam has only the constitution. He faces Iran, which she says seeks to inherit Syria's old role through Hezbollah, and a deep state of corruption networks and traditional leaders who obstruct his decisions. His institutional model, she concludes, is the greatest threat to the old political class, and his failure would bury the idea of a real state for a long time.",
+    "ar": "تكتب الحريري أنّ بيروت تخوض معارك عدة تحت عنوان واحد، هو مواجهة الحراك «الانقلابي» الذي يقوده حزب الله في صراع بين الدولة واللادولة، وأنّ معركة أقل ظهورًا لا تقلّ أهمية: هل يمكن أن يتغيّر المفهوم التقليدي للحكم والزعامة في لبنان.\n\nوتضع حكومة الرئيس نواف سلام أمام واحد من أصعب الاختبارات الداخلية منذ الحرب الأهلية. فمنذ اغتيال رفيق الحريري عام 2005 ونهاية الحقبة السورية، ترى أنّ الحكومات المتعاقبة أضاعت فرص الإصلاح، في ملف السلاح وفي الخدمات الأساسية معًا، فيما ربطت التسويات الطائفية ومعادلة «السلاح والفساد» الزعامة بالأشخاص لا بالمؤسسات.\n\nوتعتبر أنّ سلام يكسر هذا النمط: فموقفه من سلاح حزب الله يستند إلى الدستور والقانون وحدهما، وقد نال تأييدًا عابرًا للطوائف. وبخلاف رفيق الحريري الذي اعتمد على مكانته الشخصية وإمكاناته الواسعة، لا يملك سلام إلا الدستور. وهو يواجه إيران التي تسعى، بحسبها، إلى وراثة الدور السوري عبر حزب الله، ودولة عميقة من شبكات الفساد والزعامات التقليدية التي تعرقل قراراته. وتخلص إلى أنّ نموذجه المؤسساتي هو الخطر الأكبر على الطبقة السياسية التقليدية، وأنّ فشله سيدفن فكرة الدولة الحقيقية لزمن طويل."
+   }
+  },
+  {
+   "id": "20261218-al-khaleej-editorial-settler-terrorism-crosses-red-lines",
+   "slug": "al-khaleej-editorial-settler-terrorism-crosses-red-lines",
+   "date": "2026-12-18",
+   "writer": "al-khaleej-editorial",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "ar",
+   "title": {
+    "en": "'Settler terrorism' crosses the red lines",
+    "ar": "«إرهاب المستوطنين» يتجاوز الخطوط الحمر"
+   },
+   "outlet": {
+    "en": "Al-Khaleej",
+    "ar": "الخليج"
+   },
+   "url": "https://www.alkhaleej.ae/2026-12-18/%D8%B1%D8%A3%D9%8A/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/%D8%A5%D8%B1%D9%87%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D8%B7%D9%86%D9%8A%D9%86-%D9%8A%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%A7%D9%84%D8%AE%D8%B7%D9%88%D8%B7-%D8%A7%D9%84%D8%AD%D9%85%D8%B1",
+   "summary": {
+    "en": "Al-Khaleej's editorial notes that Israel long labelled Palestinians resisting occupation as terrorists, and that the label is now being applied to Jewish extremists who attack Palestinian villages, burn homes, uproot olive trees and seize land, with several Israeli leaders calling it \"Jewish terrorism\".\n\nIt cites the protests Benjamin Netanyahu called in Tel Aviv, Jerusalem and other cities against Prime Minister Gadi Eisenkot's government, where demonstrators chanted \"death to Arabs\", assaulted three Arab citizens and smashed cars and buses. National Security Minister Yair Golan called this Jewish terrorism, Eisenkot called the racist attacks a red line, and the Joint Arab List described them as a dangerous pattern fuelled by Netanyahu's incitement. The paper argues that Netanyahu accuses the government of backing supporters of terrorism while himself inciting violence.\n\nThe editorial traces the term through history, from the Zealots to the Irgun and Lehi under the British Mandate, Kach and the Jewish Defense League, and today's Hilltop Youth. It concludes that the officials' new language reveals nothing new and aims to repair Israel's image after the Gaza war and the Western penalties imposed on violent settlers and settlement goods.",
+    "ar": "تلاحظ افتتاحية «الخليج» أنّ إسرائيل طالما وصمت الفلسطينيين المقاومين للاحتلال بالإرهاب، وأنّ الوصف بات يُطلق اليوم على المتطرفين اليهود الذين يهاجمون القرى الفلسطينية ويحرقون البيوت ويقتلعون أشجار الزيتون ويستولون على الأرض، إذ وصفه عدد من القادة الإسرائيليين بـ«الإرهاب اليهودي».\n\nوتستشهد بالتظاهرات التي دعا إليها بنيامين نتنياهو في تل أبيب والقدس ومدن أخرى ضد حكومة رئيس الوزراء غادي آيزنكوت، حيث هتف المتظاهرون «الموت للعرب» واعتدوا على ثلاثة مواطنين عرب وحطّموا سيارات وحافلات. وقد وصف وزير الأمن القومي يائير غولان ذلك بالإرهاب اليهودي، واعتبر آيزنكوت الاعتداءات العنصرية خطًا أحمر، ورأت القائمة العربية المشتركة فيها نمطًا خطيرًا يغذّيه تحريض نتنياهو. وتعتبر الصحيفة أنّ نتنياهو يتّهم الحكومة بدعم أنصار الإرهاب فيما يحرّض هو على العنف.\n\nوتتتبّع الافتتاحية المصطلح تاريخيًا، من «الغيورين» إلى «الإرغون» و«ليحي» في عهد الانتداب البريطاني، ثم «كاخ» و«رابطة الدفاع اليهودية»، وصولًا إلى «شبيبة التلال» اليوم. وتخلص إلى أنّ اللغة الجديدة للمسؤولين لا تكشف جديدًا، وأنّ غايتها ترميم صورة إسرائيل بعد حرب غزة والعقوبات الغربية على المستوطنين العنيفين وبضائع المستوطنات."
+   }
+  },
+  {
+   "id": "20261218-abdulaziz-al-abdullatif-iraq-between-two-eras",
+   "slug": "abdulaziz-al-abdullatif-iraq-between-two-eras",
+   "date": "2026-12-18",
+   "writer": "abdulaziz-al-abdullatif",
+   "type": "opinion",
+   "theater": "iraq",
+   "lang": "ar",
+   "title": {
+    "en": "Iraq between two eras",
+    "ar": "العراق بين زمنين…"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/annahar-writers/376086/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A8%D9%8A%D9%86-%D8%B2%D9%85%D9%86%D9%8A%D9%86",
+   "summary": {
+    "en": "Al-Abdullatif opens with the Marshall Plan and Germany's recovery, which he attributes to surviving knowledge and industry and to economic and institutional reform, and applies the lesson to an Iraq divided between nostalgia for the old regime, defence of the current one and a wish to move beyond both.\n\nHe relies on World Bank figures: GDP per capita at constant prices stood at $4,173 in 2000, $3,661 in 2002 under sanctions and $2,250 in 2003, and reached only $4,005 in 2025. The population grew by more than 80 percent, from about 26 million in 2002 to 47 million in 2025, with some 2.3 million Iraqis abroad. Oil revenues approached $100 billion in 2024, yet sectarian quotas, poor management and corruption squandered them, and he fears corruption is becoming permanent. He also calls for auditing two decades of naturalisation records.\n\nHe argues that later governments did not close the chapters of the past, leaving Iraq weaker against regional expansionist projects, and that Iraqis abroad, including about 170,000 in the UAE, show the problem is management, not capability. He proposes studying a constitutional presidential system with a directly elected president, an independent judiciary and accountability, and hopes 2027 brings sovereignty, citizenship and an end to sectarianism.",
+    "ar": "يفتتح العبداللطيف بخطة مارشال ونهوض ألمانيا الذي يردّه إلى بقاء المعرفة والقاعدة الصناعية وإلى الإصلاح الاقتصادي والمؤسسي، ثم يطبّق الدرس على عراق منقسم بين الحنين إلى النظام السابق والدفاع عن النظام الحالي والرغبة في تجاوزهما معًا.\n\nويعتمد على أرقام البنك الدولي: بلغ نصيب الفرد من الناتج المحلي بالأسعار الثابتة 4173 دولارًا عام 2000، و3661 عام 2002 في ظل العقوبات، و2250 عام 2003، ولم يتجاوز 4005 دولارات عام 2025. وارتفع عدد السكان بأكثر من 80% من نحو 26 مليونًا عام 2002 إلى 47 مليونًا عام 2025، فيما يعيش نحو 2.3 مليون عراقي في الخارج. واقتربت الإيرادات النفطية من 100 مليار دولار عام 2024، لكنّ المحاصصة الطائفية وسوء الإدارة والفساد بدّدتها، وهو يخشى أن يصير الفساد دائمًا. ويدعو كذلك إلى تدقيق سجلات التجنيس خلال عقدين.\n\nويرى أنّ الحكومات اللاحقة لم تطوِ صفحات الماضي، ما أضعف العراق أمام المشاريع التوسعية في الإقليم، وأنّ العراقيين في الخارج، ومنهم نحو 170 ألفًا في الإمارات، يثبتون أنّ المشكلة في الإدارة لا في القدرات. ويقترح دراسة نظام رئاسي دستوري برئيس منتخب مباشرة وقضاء مستقل ومساءلة، ويأمل أن يحمل عام 2027 السيادة والمواطنة ونهاية الطائفية."
+   }
+  },
+  {
+   "id": "20261217-soner-cagaptay-offloading-s-400s-key-unlock-us-turkey",
+   "slug": "soner-cagaptay-offloading-s-400s-key-unlock-us-turkey",
+   "date": "2026-12-17",
+   "writer": "soner-cagaptay",
+   "type": "analysis",
+   "theater": "usa",
+   "lang": "en",
+   "title": {
+    "en": "Offloading S-400s Is the Key to Unlock U.S.-Turkey Ties",
+    "ar": "التخلّص من منظومة «إس-400» مفتاح إعادة فتح العلاقات الأميركية-التركية"
+   },
+   "outlet": {
+    "en": "The Washington Institute for Near East Policy",
+    "ar": "معهد واشنطن لسياسة الشرق الأدنى"
+   },
+   "url": "https://www.washingtoninstitute.org/policy-analysis/offloading-s-400s-key-unlock-us-turkey-ties",
+   "summary": {
+    "en": "Cagaptay argues that Turkey's reported move to offload its Russian S-400 systems, announced by President Trump with Indonesia as the rumored buyer, could end the decade-long standoff that has frozen core U.S.-Turkey defense ties since Ankara's 2017 purchase led to sanctions, its removal from the F-35 program and the 2020 NDAA restrictions.\n\nHe presents the transfer as an off-ramp for all sides. Indonesia, Turkey's partner in the Badr Pact signed on October 21, is a suitable buyer; Russia might consent in return for Turkish concessions elsewhere, possibly on the Akkuyu nuclear plant; and the administration could show that sanctions paired with an exit work.\n\nRemoving the obstacle, he writes, would let Washington transfer the first six F-35s Turkey already paid for and open the way to wider defense and industrial cooperation. He flags hurdles, including skepticism in Congress, certification requirements for further F-35 sales and Israeli concerns. He urges Washington to encourage Turkish-Israeli dialogue under Prime Minister Gadi Eisenkot and to treat Turkey as a force multiplier from the Middle East and the Black Sea to Africa and Eurasia wherever its activity serves American interests.",
+    "ar": "يرى جاغابتاي أنّ ما أُفيد عن عزم تركيا التخلّص من منظومات «إس-400» الروسية، وهو ما أعلنه الرئيس ترامب مع ترجيح إندونيسيا مشتريًا، قد ينهي مأزقًا عمره عقد جمّد التعاون الدفاعي الأميركي-التركي منذ أن أدّت صفقة أنقرة عام 2017 إلى العقوبات وإخراجها من برنامج «إف-35» وقيود قانون تفويض الدفاع الوطني لعام 2020.\n\nويقدّم الصفقة مخرجًا لكل الأطراف: فإندونيسيا، شريكة تركيا في «حلف بدر» الموقّع في 21 أكتوبر، مشترٍ مناسب، وروسيا قد توافق مقابل تنازلات تركية في ملفات أخرى، ربما في محطة «أكويو» النووية، والإدارة الأميركية تثبت أنّ العقوبات المقرونة بمخرج تنجح.\n\nويكتب أنّ إزالة هذه العقبة ستسمح لواشنطن بتسليم أول ست طائرات «إف-35» دفعت تركيا ثمنها، وتفتح الباب أمام تعاون دفاعي وصناعي أوسع. وينبّه إلى عقبات، منها تشكيك الكونغرس وشروط المصادقة على صفقات «إف-35» إضافية ومخاوف إسرائيل. ويحثّ واشنطن على تشجيع الحوار التركي-الإسرائيلي في عهد رئيس الوزراء غادي آيزنكوت، والتعامل مع تركيا قوةً مضاعِفة من الشرق الأوسط والبحر الأسود إلى أفريقيا وأوراسيا حيثما خدم نشاطها المصالح الأميركية."
+   },
+   "quote": {
+    "text": "In many respects, offloading the S-400s would be a game changer.",
+    "lang": "en"
+   }
+  },
+  {
    "id": "20261217-salah-al-ghoul-gulf-security-age-new-threats",
    "slug": "salah-al-ghoul-gulf-security-age-new-threats",
    "date": "2026-12-17",
@@ -1119,6 +1301,58 @@
    "quote": {
     "text": "لم تعد التحديات الأمنية التي تواجه منطقة الخليج قابلة للمعالجة بالأدوات التقليدية",
     "lang": "ar"
+   }
+  },
+  {
+   "id": "20261217-raz-zimmt-israel-military-gains-iran-not-enough",
+   "slug": "raz-zimmt-israel-military-gains-iran-not-enough",
+   "date": "2026-12-17",
+   "writer": "raz-zimmt",
+   "type": "analysis",
+   "theater": "iran",
+   "lang": "en",
+   "title": {
+    "en": "Israel's military gains against Iran are not enough: Time to rethink the strategy",
+    "ar": "المكاسب العسكرية الإسرائيلية ضد إيران لا تكفي: حان وقت مراجعة الاستراتيجية"
+   },
+   "outlet": {
+    "en": "Ynetnews",
+    "ar": "واي نت نيوز"
+   },
+   "url": "https://www.ynetnews.com/opinions-analysis/article/rywljgbbmx",
+   "summary": {
+    "en": "Zimmt argues that Israel's new government inherits an unstable strategic deadlock with Iran: it is unclear how long the Trump administration can sustain the naval blockade as Congress changes, another round of fighting guarantees nothing, and Tehran refuses nuclear concessions in the first phase of a deal.\n\nAny reassessment, he writes, must start by recognising that the war achieved neither regime change, nor the elimination of the nuclear program, nor a lasting degradation of the missile arsenal. The blockade hurts Iran's economy but need not produce concessions within months; it may push Tehran toward escalation while giving it time to rebuild.\n\nHe urges Israel to offer Washington a way out: define the minimum nuclear concessions that would justify even a partial, temporary agreement, such as lifting the blockade in return for reopening the Strait of Hormuz and verifiable nuclear steps, with a timetable, monitoring and snapback conditions, possibly through a written commitment deposited with a third party such as China. In the longer term he recommends military and covert capabilities without planning on regime change, confidential channels to Tehran, and regional diplomacy from the Abraham Accords to Syria, Lebanon and pressure on Iraq's militias.",
+    "ar": "يرى تسيمت أنّ حكومة إسرائيل الجديدة ترث مأزقًا استراتيجيًا غير مستقرّ مع إيران: فلا يُعرف إلى متى تستطيع إدارة ترامب مواصلة الحصار البحري مع تبدّل تركيبة الكونغرس، وجولة قتال أخرى لا تضمن شيئًا، وطهران ترفض تقديم تنازلات نووية في المرحلة الأولى من أي اتفاق.\n\nويكتب أنّ أي مراجعة يجب أن تبدأ بالاعتراف بأنّ الحرب لم تحقّق تغيير النظام ولا إزالة البرنامج النووي ولا إضعافًا دائمًا لترسانة الصواريخ. فالحصار يضرب الاقتصاد الإيراني، لكنه لا يُنتج بالضرورة تنازلات خلال أشهر، وقد يدفع طهران إلى التصعيد ويمنحها وقتًا لإعادة البناء.\n\nويدعو إسرائيل إلى أن تقدّم لواشنطن مخرجًا: تحديد الحدّ الأدنى من التنازلات النووية الذي يبرّر اتفاقًا جزئيًا ومؤقتًا، كرفع الحصار مقابل إعادة فتح مضيق هرمز وخطوات نووية قابلة للتحقق، مع جدول زمني ورقابة وشروط لإعادة الضغط، وربما عبر التزام مكتوب يُودَع لدى طرف ثالث كالصين. وعلى المدى البعيد يوصي بقدرات عسكرية وسرّية من دون البناء على تغيير النظام، وبقنوات اتصال سرّية مع طهران، وبدبلوماسية إقليمية من اتفاقات أبراهام إلى سوريا ولبنان والضغط على ميليشيات العراق."
+   },
+   "quote": {
+    "text": "Rethinking Israel’s approach to Iran does not require abandoning its vital strategic objectives.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261217-ofer-shelah-state-commission-inquiry-public-necessity",
+   "slug": "ofer-shelah-state-commission-inquiry-public-necessity",
+   "date": "2026-12-17",
+   "writer": "ofer-shelah",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "en",
+   "title": {
+    "en": "State Commission of Inquiry – A Public Necessity That Will Neither Heal the Wounds Nor Prevent the Next Failure",
+    "ar": "لجنة التحقيق الرسمية: ضرورة عامة لن تداوي الجراح ولن تمنع الإخفاق المقبل"
+   },
+   "outlet": {
+    "en": "INSS (Institute for National Security Studies)",
+    "ar": "معهد دراسات الأمن القومي الإسرائيلي"
+   },
+   "url": "https://www.inss.org.il/publication/commission-of-inquiry/",
+   "summary": {
+    "en": "Shelah writes that the new government's first major decision, a state commission of inquiry into October 7 and the years before it, keeps a campaign promise by Prime Minister Gadi Eisenkot and answers a public demand: 75% supported it in an INSS survey, with majorities on both sides of the political divide.\n\nHe argues that expectations must be calibrated. The Agranat Commission absolved the political echelon, fuelled the protests that brought down Golda Meir's government, and most of its systemic recommendations were never implemented. The Kahan Commission set the precedent that such a commission exists to hold to account an officeholder who refuses accountability. The government-appointed Winograd Commission achieved more systemic change, but a panel of that kind would now be seen as political.\n\nShelah lists the obstacles: a mandate reaching back more than a decade, an immense volume of recordings and footage, witnesses prepared for years with legal counsel, and a public in which 40% believe in \"treason from within\". All the officials of October 7 have left office, and he doubts a ruling barring Netanyahu would carry weight. The commission, he concludes, will uncover little, resolve less and heal nothing, yet it had to be established, and its testimonies must be public.",
+    "ar": "يكتب شيلح أنّ أول قرار كبير للحكومة الجديدة، وهو تشكيل لجنة تحقيق رسمية في أحداث السابع من أكتوبر والسنوات التي سبقتها، يفي بوعد انتخابي لرئيس الوزراء غادي آيزنكوت ويلبّي مطلبًا شعبيًا، إذ أيّده 75% في استطلاع لمعهد دراسات الأمن القومي، مع أغلبية في المعسكرين السياسيين.\n\nويرى أنّ التوقعات يجب أن تُضبط. فلجنة أغرانات برّأت المستوى السياسي، فأشعلت الاحتجاجات التي أسقطت حكومة غولدا مائير، وبقيت معظم توصياتها البنيوية حبرًا على ورق. ولجنة كاهان أرست سابقة أنّ وظيفة هذه اللجان محاسبة مسؤول أخفق ويرفض تحمّل المسؤولية. أما لجنة فينوغراد التي عيّنتها الحكومة فأحدثت تغييرًا بنيويًا أكبر، لكنّ لجنة من هذا النوع ستُعدّ اليوم سياسية.\n\nويعدّد شيلح العقبات: تفويض يمتد إلى أكثر من عقد، وكمّ هائل من التسجيلات والمواد المصوّرة، وشهود استعدّوا لسنوات مع محامين، وجمهور يؤمن 40% منه بنظرية «الخيانة من الداخل». وقد غادر جميع مسؤولي السابع من أكتوبر مناصبهم، وهو يشكّ في أن يكون لأي قرار يمنع نتنياهو من تولّي المنصب وزنٌ فعلي. ويخلص إلى أنّ اللجنة ستكشف القليل وتحسم الأقل ولن تداوي شيئًا، لكنّ تشكيلها كان واجبًا، ويجب أن تكون شهاداتها علنية."
+   },
+   "quote": {
+    "text": "The bottom line is clear: the state commission of inquiry will uncover very little, resolve even less, and heal nothing.",
+    "lang": "en"
    }
   },
   {
@@ -1171,6 +1405,85 @@
    "quote": {
     "text": "أستغربُ ممن يستغرب من وقوع الحروب، وكأنها أمر غريب على حياة الناس ومسيرة التاريخ.",
     "lang": "ar"
+   }
+  },
+  {
+   "id": "20261217-giorgio-cafiero-what-eisenkots-israel-means-middle-east",
+   "slug": "giorgio-cafiero-what-eisenkots-israel-means-middle-east",
+   "date": "2026-12-17",
+   "writer": "giorgio-cafiero",
+   "type": "analysis",
+   "theater": "mideast",
+   "lang": "en",
+   "title": {
+    "en": "What Eisenkot's Israel means for the Middle East",
+    "ar": "ماذا تعني إسرائيل في عهد آيزنكوت للشرق الأوسط"
+   },
+   "outlet": {
+    "en": "The New Arab",
+    "ar": "العربي الجديد"
+   },
+   "url": "https://www.newarab.com/analysis/what-eisenkots-israel-means-middle-east",
+   "summary": {
+    "en": "Cafiero argues that Gadi Eisenkot's replacement of Benjamin Netanyahu gives Israel a chance at a diplomatic makeover in Washington and Europe, but that its fundamental positions on the Palestinians, Iran and the wider region are unlikely to change.\n\nHe points to early signals of a new tone: Foreign Minister Yair Lapid speaking of the \"terrible human tragedy\" in Gaza, condemning settler violence and moving to restore ties with Ireland and Spain. Drawing on Nader Hashemi, he presents these shifts as largely public relations meant to let Western governments resume closer ties without demanding a change in behaviour.\n\nIn Washington, Cafiero writes, Eisenkot must build rapport with President Trump while repairing Israel's standing among Democrats. On Gaza and the West Bank, the analysts he cites expect continued Israeli control and opposition to Palestinian statehood, constrained further by a fragile coalition, so Saudi Arabia is unlikely to normalise relations without movement toward a Palestinian state. On Iran he expects a more cautious tone but the same confrontational goals. He concludes that Israel may become more approachable, but any lasting diplomatic rehabilitation will require substantive policy change.",
+    "ar": "يرى كافييرو أنّ حلول غادي آيزنكوت محلّ بنيامين نتنياهو يمنح إسرائيل فرصة لتجميل صورتها الدبلوماسية في واشنطن وأوروبا، لكنّ مواقفها الجوهرية من الفلسطينيين وإيران والمنطقة الأوسع لن تتغيّر على الأرجح.\n\nويشير إلى إشارات مبكرة على نبرة جديدة: حديث وزير الخارجية يائير لابيد عن «مأساة إنسانية رهيبة» في غزة، وإدانته عنف المستوطنين، وتحرّكه لترميم العلاقات مع إيرلندا وإسبانيا. ويستند إلى نادر هاشمي ليقدّم هذه التحوّلات على أنها في معظمها علاقات عامة تتيح للحكومات الغربية استعادة علاقات أوثق من دون مطالبة إسرائيل بتغيير سلوكها.\n\nويكتب أنّ على آيزنكوت في واشنطن بناء علاقة شخصية مع الرئيس ترامب وترميم مكانة إسرائيل لدى الديمقراطيين. وفي غزة والضفة الغربية يتوقّع المحلّلون الذين يستشهد بهم استمرار السيطرة الإسرائيلية ورفض الدولة الفلسطينية، مع قيود إضافية يفرضها ائتلاف هشّ، ولذلك يُستبعد أن تطبّع السعودية من دون تقدّم نحو دولة فلسطينية. وفي الملف الإيراني يتوقّع نبرة أكثر حذرًا مع الأهداف المواجِهة نفسها. ويخلص إلى أنّ إسرائيل قد تصبح أيسر في التعامل، لكنّ أي تأهيل دبلوماسي دائم يتطلّب تغييرًا جوهريًا في سياساتها."
+   },
+   "quote": {
+    "text": "Nonetheless, any sustainable diplomatic rehabilitation will require substantive changes in Israeli policy.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261217-dafna-liel-survive-lesson-bennett-collapse-eisenkot",
+   "slug": "dafna-liel-survive-lesson-bennett-collapse-eisenkot",
+   "date": "2026-12-17",
+   "writer": "dafna-liel",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "Will he survive it? The lesson from Bennett's collapse that Eisenkot still hasn't learned",
+    "ar": "هل سينجو؟ الدرس من انهيار حكومة بينيت الذي لم يتعلّمه آيزنكوت بعد"
+   },
+   "outlet": {
+    "en": "N12",
+    "ar": "N12 (القناة 12 الإسرائيلية)"
+   },
+   "url": "https://www.mako.co.il/news-columns/2026_q4/Article-91fa55e968382a1034.htm",
+   "summary": {
+    "en": "Liel credits Gadi Eisenkot's government with an active first week: a state commission of inquiry into October 7, restored administrative orders, the repeal of more judicial-overhaul laws, and an effort to bring United Torah Judaism's Meir Porush and Eliakim Stark into the coalition.\n\nYet she argues that, exactly as under Naftali Bennett, the prime minister and his ministers have buried themselves in policy work and neglected the public arena, leaving Benjamin Netanyahu free to shape the narrative and brand the coalition as dependent on Arab Knesset members.\n\nShe reports that before the government was formed, a staff effort drew up survival rules from Bennett's fall, among them a single daily government spokesperson, dedicated management of coalition backbenchers, and keeping ministers inside the Knesset. Those rules, she writes, are already being ignored: ten ministers have resigned their seats under the Norwegian Law, while Ra'am's Mansour Abbas presses for formal entry into the coalition. Liel describes Netanyahu as playing a dangerous double game, inciting the street while condemning the violence, and warns that Eisenkot must give the Arab members respect and room if he wants their votes as a safety net.",
+    "ar": "تُشيد ليئيل بأسبوع أول حافل لحكومة غادي آيزنكوت: لجنة تحقيق رسمية في السابع من أكتوبر، وإعادة الأوامر الإدارية، وإلغاء قوانين إضافية من خطة الإصلاح القضائي، ومسعى لضمّ مئير بوروش وإلياكيم شتارك من «يهدوت هتوراه» إلى الائتلاف.\n\nلكنها ترى أنّ رئيس الحكومة ووزراءه، تمامًا كما في عهد نفتالي بينيت، انغمسوا في العمل المهني وأهملوا الساحة العامة، ما ترك لبنيامين نتنياهو حرية صياغة الرواية ووسم الائتلاف بالاعتماد على النواب العرب.\n\nوتكشف أنّه قبل تشكيل الحكومة جرى إعداد قواعد للبقاء مستخلصة من سقوط بينيت، منها متحدث يومي واحد باسم الحكومة، وإدارة مخصّصة لنواب الائتلاف، وإبقاء الوزراء داخل الكنيست. غير أنّ هذه القواعد، بحسبها، تُتجاهل منذ الآن: فقد استقال عشرة وزراء من مقاعدهم بموجب «القانون النرويجي»، فيما يضغط منصور عباس زعيم «القائمة الموحّدة» لدخول الائتلاف رسميًا. وتصف ليئيل نتنياهو بأنه يلعب لعبة مزدوجة خطرة، يحرّض الشارع ويدين العنف في آن، وتحذّر من أنّ على آيزنكوت أن يمنح النواب العرب الاحترام والمساحة إن أراد أصواتهم شبكة أمان."
+   },
+   "orig_title": "ישרוד את זה? הלקח מהמפולת של בנט שאיזנקוט עוד לא למד",
+   "quote": {
+    "text": "נתניהו משחק משחק כפול מסוכן - ביד אחת הוא מבעיר את הרחובות עם דברי הסתה חסרי בסיס ונטולי רסן, וביד השנייה הוא מגנה אותם בניסיון לרחוץ בניקיון כפיו.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261217-assaf-orion-israel-new-syria-sustainable-security",
+   "slug": "assaf-orion-israel-new-syria-sustainable-security",
+   "date": "2026-12-17",
+   "writer": "assaf-orion",
+   "type": "analysis",
+   "theater": "syria",
+   "lang": "en",
+   "title": {
+    "en": "Israel and the New Syria: From Operational Response Toward Sustainable Security",
+    "ar": "إسرائيل وسوريا الجديدة: من الاستجابة العملياتية إلى الأمن المستدام"
+   },
+   "outlet": {
+    "en": "The Washington Institute for Near East Policy",
+    "ar": "معهد واشنطن لسياسة الشرق الأدنى"
+   },
+   "url": "https://www.washingtoninstitute.org/policy-analysis/israel-and-new-syria-operational-response-toward-sustainable-security",
+   "summary": {
+    "en": "Orion argues that Prime Minister Gadi Eisenkot's government must adjust the \"forward defense\" doctrine Israel adopted in southern Syria after October 7, a need sharpened by the December 4 infiltration attempt from Syria and by an errant IDF shell that killed four Nepalese UNDOF peacekeepers.\n\nHe grants that Assad's fall weakened Iran and Hezbollah and improved Israel's position, but lists continuing threats: Sunni jihadists, possible friction with the Syrian military, assaults on Druze communities, and possible Turkish air and air-defense deployments that could constrain Israeli action in Syria and Iran.\n\nHolding Syrian territory indefinitely, he contends, carries growing costs: it strains reserve forces stretched across several fronts, creates local friction, and contradicts Israel's demand that President Ahmed al-Sharaa's government prevent terrorism while limiting its security forces. He proposes updating the 1974 disengagement agreement with broader force-limitation zones and monitored Syrian internal-security deployments, understandings on Turkish activity, phased and conditional IDF redeployments backed by U.S. guarantees and a revised UNDOF mandate, close coordination with Jordan, and a Druze-Damascus settlement pursued on a track separate from any Golan accord.",
+    "ar": "يرى أوريون أنّ على حكومة رئيس الوزراء غادي آيزنكوت تعديل عقيدة «الدفاع المتقدّم» التي اعتمدتها إسرائيل في جنوب سوريا بعد السابع من أكتوبر، وهي حاجة زادتها إلحاحًا محاولة التسلل من سوريا في الرابع من ديسمبر وقذيفة إسرائيلية طائشة قتلت أربعة من جنود حفظ السلام النيباليين في قوة «أندوف».\n\nويقرّ بأنّ سقوط الأسد أضعف إيران وحزب الله وحسّن موقع إسرائيل، لكنه يعدّد تهديدات قائمة: الجهاديون السنّة، واحتكاك محتمل مع الجيش السوري، والاعتداءات على المجتمعات الدرزية، وانتشار محتمل لطائرات ودفاعات جوية تركية قد يقيّد حرية العمل الإسرائيلي في سوريا وإيران.\n\nويعتبر أنّ البقاء في الأراضي السورية إلى أجل غير مسمّى يرتّب أثمانًا متزايدة: يرهق قوات الاحتياط الموزّعة على جبهات عدة، ويولّد احتكاكًا محليًا، ويناقض مطالبة إسرائيل حكومة الرئيس أحمد الشرع بمنع الإرهاب فيما تقيّد قواتها الأمنية. ويقترح تحديث اتفاق فكّ الاشتباك لعام 1974 بتوسيع مناطق الحدّ من القوات ونشر قوات أمن داخلي سورية تحت الرقابة، وتفاهمات بشأن النشاط التركي، وإعادة انتشار مرحلية مشروطة للجيش الإسرائيلي بضمانات أميركية وتفويض محدّث لـ«أندوف»، وتنسيقًا وثيقًا مع الأردن، وتسوية درزية مع دمشق على مسار منفصل عن أي اتفاق بشأن الجولان."
+   },
+   "quote": {
+    "text": "A weak Syrian state may not be able to prevent Iranian penetration.",
+    "lang": "en"
    }
   },
   {
