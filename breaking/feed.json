@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-18T00:07:36Z",
+ "updated": "2026-12-18T03:08:10Z",
  "items": [
+  {
+   "id": "20261218-0038-crimean-bridge-strikes",
+   "time": "2026-12-18T00:38:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "Explosions were heard near the Crimean Bridge overnight, with local Crimean channels reporting five or six strikes on its railway arch; Ukraine has not commented, per the Kyiv Independent.",
+   "ar": "دويّ انفجارات قرب جسر القرم ليلاً، وقنوات محلية في القرم تتحدث عن خمس أو ست ضربات على قوسه السككي، فيما لم تعلّق أوكرانيا، بحسب «كييف إندبندنت».",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/"
+   }
+  },
   {
    "id": "20261217-2100-wall-street-best-day-nvidia",
    "time": "2026-12-17T21:00:00Z",
@@ -1505,30 +1517,6 @@
    "source": {
     "name": "Arutz Sheva",
     "url": "https://www.israelnationalnews.com/news/438672"
-   }
-  },
-  {
-   "id": "20261215-0203-china-november-data",
-   "time": "2026-12-15T02:03:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "China's industrial output grows 4.6% in November, below the 5% forecast, retail sales rise 0.5%, and fixed-asset investment falls 8.9% in January–November, official data show.",
-   "ar": "الإنتاج الصناعي في الصين ينمو 4.6% في تشرين الثاني، دون التوقعات البالغة 5%، ومبيعات التجزئة ترتفع 0.5%، والاستثمار في الأصول الثابتة يتراجع 8.9% بين كانون الثاني وتشرين الثاني، وفق البيانات الرسمية.",
-   "source": {
-    "name": "Reuters via Investing.com",
-    "url": "https://www.investing.com/news/economy-news/chinas-factory-output-slows-in-november-retail-sales-pick-up-slightly-5086103"
-   }
-  },
-  {
-   "id": "20261215-0102-houthi-missile-riyadh",
-   "time": "2026-12-15T01:02:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The Saudi-led coalition says air defences intercepted and destroyed a Houthi ballistic missile fired at Riyadh early Tuesday; a loud boom was heard and no damage was reported.",
-   "ar": "التحالف بقيادة السعودية يعلن أن الدفاعات الجوية اعترضت ودمّرت صاروخاً بالستياً أطلقه الحوثيون باتجاه الرياض فجر الثلاثاء؛ سُمع دويّ انفجار قوي ولم تُسجَّل أضرار.",
-   "source": {
-    "name": "Reuters via Yahoo News",
-    "url": "https://www.yahoo.com/news/world/articles/boom-heard-riyadh-saudi-coalition-010258377.html"
    }
   }
  ]
