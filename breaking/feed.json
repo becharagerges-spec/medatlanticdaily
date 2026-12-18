@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-18T09:07:59Z",
+ "updated": "2026-12-18T10:07:43Z",
  "items": [
+  {
+   "id": "20261218-0922-hezbollah-sunday-sitin",
+   "time": "2026-12-18T09:22:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah announces a large central rally and sit-in in Beirut on Sunday, where Naim Qassem is expected to speak, as its protests enter a third week, per The National.",
+   "ar": "حزب الله يعلن تجمّعاً شعبياً مركزياً واعتصاماً واسعاً في بيروت يوم الأحد يُتوقَّع أن يتحدّث فيه نعيم قاسم، مع دخول احتجاجاته أسبوعها الثالث، بحسب «ذا ناشونال».",
+   "source": {
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/18/beirut-finds-temporary-rubbish-solution-as-fires-burn-and-protests-escalate/"
+   }
+  },
   {
    "id": "20261218-0826-navig8-prestige-hormuz-projectile",
    "time": "2026-12-18T08:26:00Z",
@@ -11,6 +23,18 @@
    "source": {
     "name": "ANI via Business Standard",
     "url": "https://www.business-standard.com/amp/world-news/tanker-with-15-indian-seafarers-targeted-in-hormuz-attack-all-safe-126121800454_1.html"
+   }
+  },
+  {
+   "id": "20261218-0805-pezeshkian-neither-war-nor-peace",
+   "time": "2026-12-18T08:05:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iranian President Masoud Pezeshkian says his government is working to end the state of 'neither war nor peace' with the US, blaming people inside and outside Iran for obstructing it.",
+   "ar": "الرئيس الإيراني مسعود بزشكيان يقول إن حكومته تعمل على إنهاء حالة «لا حرب ولا سلم» مع الولايات المتحدة، متّهماً جهات داخل إيران وخارجها بعرقلة ذلك.",
+   "source": {
+    "name": "Iranian presidency via Yeni Şafak",
+    "url": "https://en.yenisafak.com/world/tehran-works-to-end-neither-war-nor-peace-with-us-pezeshkian-says-3726853"
    }
   },
   {
@@ -98,6 +122,18 @@
    }
   },
   {
+   "id": "20261218-0340-nepal-fm-israel-visit",
+   "time": "2026-12-18T03:40:00Z",
+   "theater": "mideast",
+   "status": "confirmed",
+   "en": "Nepal's Foreign Minister Shisir Khanal leaves for Israel on Friday with a 10-member delegation to visit the Golan site where an Israeli shell killed four Nepali peacekeepers and meet Israeli, Syrian and UN officials.",
+   "ar": "وزير خارجية نيبال شيشير خانال يتوجّه إلى إسرائيل الجمعة مع وفد من 10 أعضاء لزيارة موقع الجولان حيث قتلت قذيفة إسرائيلية أربعة جنود حفظ سلام نيباليين، ولقاء مسؤولين إسرائيليين وسوريين وأمميين.",
+   "source": {
+    "name": "The Kathmandu Post",
+    "url": "https://kathmandupost.com/national/2026/12/18/foreign-minister-to-visit-israel-on-friday-to-assess-deadly-strike-on-nepali-peacekeepers"
+   }
+  },
+  {
    "id": "20261218-0314-boj-hikes-to-1-5",
    "time": "2026-12-18T03:14:00Z",
    "theater": "markets",
@@ -119,6 +155,18 @@
    "source": {
     "name": "Gulf News",
     "url": "https://gulfnews.com/world/americas/iran-releases-first-footage-of-naval-mines-in-strait-of-hormuz-warns-shipping-1.500788053"
+   }
+  },
+  {
+   "id": "20261218-0143-eu-ukraine-loan-2027",
+   "time": "2026-12-18T01:43:00Z",
+   "theater": "europe",
+   "status": "reported",
+   "en": "EU leaders end their Brussels summit without a decision on Ukraine funding for 2027, deferring it to January; von der Leyen says a new €45 billion loan will be discussed, per Xinhua.",
+   "ar": "القادة الأوروبيون يختتمون قمّتهم في بروكسل من دون قرار بشأن تمويل أوكرانيا لعام 2027 ويرجئونه إلى كانون الثاني؛ وفون دير لاين تقول إن قرضاً جديداً بقيمة 45 مليار يورو سيُبحث، بحسب «شينخوا».",
+   "source": {
+    "name": "Xinhua via China Daily",
+    "url": "https://www.chinadaily.com.cn/a/202612/18/WS6b248fcae4b03ebf851a30cc.html"
    }
   },
   {
@@ -1601,30 +1649,6 @@
    "source": {
     "name": "AFP via L'Orient Today",
     "url": "https://today.lorientlejour.com/article/1557818/coalition-says-forces-intercept-6-drones-fired-by-houthis.html"
-   }
-  },
-  {
-   "id": "20261215-0959-koretskyi-ten-regions-hit",
-   "time": "2026-12-15T09:59:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukrainian Prime Minister Sergii Koretskyi says overnight Russian attacks damaged energy, transport, port and residential sites in ten regions, injuring 11 people including a child.",
-   "ar": "رئيس الوزراء الأوكراني سيرغي كوريتسكي يقول إن الهجمات الروسية ليلاً ألحقت أضراراً بمنشآت طاقة ونقل وموانئ ومبانٍ سكنية في عشر مناطق، وأصابت 11 شخصاً بينهم طفل.",
-   "source": {
-    "name": "Ukrinform",
-    "url": "https://www.ukrinform.net/rubric-ato/4195369-ten-regions-targeted-in-russian-attacks-overnight-11-people-injured-koretskyi.html"
-   }
-  },
-  {
-   "id": "20261215-0942-kallas-meets-lapid",
-   "time": "2026-12-15T09:42:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "EU foreign policy chief Kaja Kallas, meeting Foreign Minister Yair Lapid in Israel, says the new government wants 'change from the extremist policies' of its predecessor, opening a reset of EU ties.",
-   "ar": "مسؤولة السياسة الخارجية في الاتحاد الأوروبي كايا كالاس، خلال لقائها وزير الخارجية يائير لابيد في إسرائيل، تقول إن الحكومة الجديدة تريد «التغيير عن السياسات المتطرفة» لسابقتها، ما يفتح الباب لإعادة ضبط العلاقات مع الاتحاد.",
-   "source": {
-    "name": "AFP via France 24",
-    "url": "https://france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west"
    }
   }
  ]
