@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-18T20:07:36Z",
+ "updated": "2026-12-18T22:07:37Z",
  "items": [
+  {
+   "id": "20261218-2134-mangione-sentenced",
+   "time": "2026-12-18T21:34:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "A New York court sentences Luigi Mangione to more than 35 years in prison for the 2024 killing of UnitedHealthcare chief executive Brian Thompson in Manhattan.",
+   "ar": "محكمة في نيويورك تحكم على لويجي مانجوني بالسجن أكثر من 35 عاماً بتهمة قتل الرئيس التنفيذي لشركة «يونايتد هيلث كير» براين طومسون في مانهاتن عام 2024.",
+   "source": {
+    "name": "AP",
+    "url": "https://apnews.com/article/mangione-thompson-unitedhealthcare-ceo-killing-ee1e853f43af4cd3f3f21c3b84447299"
+   }
+  },
+  {
+   "id": "20261218-2030-us-cuba-sanctions",
+   "time": "2026-12-18T20:30:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "US Secretary of State Marco Rubio sanctions five individuals and 11 entities in Cuba's finance, manufacturing and energy sectors, including a UK-based bank majority-owned by Cuba's central bank.",
+   "ar": "وزير الخارجية الأميركي ماركو روبيو يفرض عقوبات على خمسة أفراد و11 كياناً في قطاعات المال والصناعة والطاقة في كوبا، بينها مصرف في بريطانيا يملك البنك المركزي الكوبي غالبيته.",
+   "source": {
+    "name": "US State Department",
+    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/"
+   }
+  },
+  {
+   "id": "20261218-1951-hamas-four-months",
+   "time": "2026-12-18T19:51:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Israel's Channel 12 reports the Eisenkot government plans to give Hamas four months to disarm under the Board of Peace plan or face a new major Israeli offensive in Gaza.",
+   "ar": "القناة 12 الإسرائيلية تفيد بأن حكومة آيزنكوت تعتزم منح «حماس» أربعة أشهر لنزع سلاحها وفق خطة «مجلس السلام»، وإلا واجهت هجوماً إسرائيلياً واسعاً جديداً في غزة.",
+   "source": {
+    "name": "Channel 12 via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/report-eisenkot-plans-to-give-hamas-4-months-to-disarm-or-face-another-idf-op-in-gaza"
+   }
+  },
   {
    "id": "20261218-1741-us-sanctions-iran-petroleum",
    "time": "2026-12-18T17:41:00Z",
@@ -1637,77 +1673,6 @@
    "source": {
     "name": "Breaking Defense",
     "url": "https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill/"
-   }
-  },
-  {
-   "id": "20261215-2123-nvidia-half-value",
-   "time": "2026-12-15T21:23:00Z",
-   "theater": "markets",
-   "status": "reported",
-   "en": "Nvidia's stock has lost half its value since its early-October record, wiping out $2.9 trillion as scrutiny of CEO Jensen Huang weighs on the shares, per Bloomberg.",
-   "ar": "سهم إنفيديا خسر نصف قيمته منذ ذروته القياسية مطلع تشرين الأول، ما محا 2.9 تريليون دولار، في ظل التدقيق المتواصل في رئيسها التنفيذي جنسن هوانغ، بحسب «بلومبرغ».",
-   "source": {
-    "name": "Bloomberg"
-   }
-  },
-  {
-   "id": "20261215-2100-dow-erases-2026-gains",
-   "time": "2026-12-15T21:00:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "The Dow falls 786 points, or 1.6%, to 47,719 and erases all its 2026 gains, the S&P 500 drops 1.3%, and gold rises 1.1% to $3,706 an ounce.",
-   "ar": "مؤشر داو جونز يتراجع 786 نقطة أو 1.6% إلى 47,719 ويمحو كل مكاسبه لعام 2026، فيما يهبط مؤشر ستاندرد آند بورز 500 بنسبة 1.3% ويرتفع الذهب 1.1% إلى 3,706 دولارات للأونصة.",
-   "source": {
-    "name": "investingLive",
-    "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
-   }
-  },
-  {
-   "id": "20261215-2037-zelensky-ready-step-aside",
-   "time": "2026-12-15T20:37:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelensky tells Reuters he is ready to step aside and not contest future elections if Russia stops the war, and rules out going to Moscow for talks with Putin.",
-   "ar": "زيلينسكي يقول لرويترز إنه مستعد للتنحي وعدم الترشح في أي انتخابات مقبلة إذا أوقفت روسيا الحرب، ويستبعد التوجه إلى موسكو للتفاوض مع بوتين.",
-   "source": {
-    "name": "Reuters via Yahoo News",
-    "url": "https://www.yahoo.com/news/articles/exclusive-zelenskiy-says-ready-step-203718896.html"
-   }
-  },
-  {
-   "id": "20261215-2022-eisenkot-denies-gaza-police",
-   "time": "2026-12-15T20:22:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Prime Minister Gadi Eisenkot's office calls 'completely false' a Haaretz report that he approved sending thousands of Gazans to Egypt for police training, contradicting Likud's account.",
-   "ar": "مكتب رئيس الوزراء الإسرائيلي غادي آيزنكوت ينفي «كلياً» تقريراً لـ«هآرتس» عن موافقته على إرسال آلاف الغزيين إلى مصر لتدريبهم كشرطة، خلافاً لرواية الليكود.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkots-office-denies-gaza-police-training-approved-contradicting-likud-and-board-of-peace-versions/"
-   }
-  },
-  {
-   "id": "20261215-2020-rezaei-blockade-in-stages",
-   "time": "2026-12-15T20:20:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iran's security chief Mohsen Rezaei says steps to break the US naval blockade are under way, orders have gone to the armed forces, and the operation will proceed in stages.",
-   "ar": "أمين الأمن الإيراني محسن رضائي يقول إن خطوات كسر الحصار البحري الأميركي بدأت، وإن الأوامر صدرت للقوات المسلحة، وإن العملية ستجري على مراحل.",
-   "source": {
-    "name": "Reuters via Arab News",
-    "url": "https://www.arabnews.com/middle-east/iran-taking-concrete-steps-to-break-us-blockade-top-security-official-rezaei-says-3016611"
-   }
-  },
-  {
-   "id": "20261215-2018-iraq-disbands-kh-brigades",
-   "time": "2026-12-15T20:18:00Z",
-   "theater": "iraq",
-   "status": "confirmed",
-   "en": "Iraqi Prime Minister Ali al-Zaidi orders three Kataib Hezbollah-linked brigades disbanded and gives their fighters 72 hours to register elsewhere; the group calls it an 'impulsive' breach of a deal.",
-   "ar": "رئيس الوزراء العراقي علي الزيدي يأمر بحلّ ثلاثة ألوية مرتبطة بكتائب حزب الله ويمهل عناصرها 72 ساعة للالتحاق بقيادة أخرى، والكتائب تصف القرار بـ«المتسرّع» وتعتبره خرقاً لاتفاق.",
-   "source": {
-    "name": "Rudaw",
-    "url": "https://www.rudaw.net/english/categories/iraq/1080624/sistani-linked-pmf-unit-to-absorb-kata-ib-hezbollah-brigades-as-group-accuses-zaidi-of"
    }
   }
  ]
