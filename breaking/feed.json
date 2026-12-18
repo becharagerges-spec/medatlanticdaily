@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:07:26Z",
+ "updated": "2026-12-18T17:07:59Z",
  "items": [
   {
    "id": "20261218-1548-us-farm-bill-senate",
@@ -11,6 +11,30 @@
    "source": {
     "name": "USA Today",
     "url": "https://www.yahoo.com/news/politics/articles/congress-passes-farm-bill-first-154802137.html"
+   }
+  },
+  {
+   "id": "20261218-1548-us-fto-maniac-murder-cult",
+   "time": "2026-12-18T15:48:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US State Department designates the Maniac Murder Cult, a transnational online extremist group it links to attack plots in the United States, as a Foreign Terrorist Organization.",
+   "ar": "وزارة الخارجية الأميركية تصنّف جماعة «Maniac Murder Cult»، وهي جماعة متطرفة عابرة للحدود تنشط عبر الإنترنت وتربطها بمخططات هجمات في الولايات المتحدة، منظمةً إرهابية أجنبية.",
+   "source": {
+    "name": "US State Department",
+    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/terrorist-designation-of-maniac-murder-cult/"
+   }
+  },
+  {
+   "id": "20261218-1508-zelensky-extend-holiday-truce",
+   "time": "2026-12-18T15:08:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "Zelensky says Ukraine has proposed extending the holiday ceasefires with Russia beyond 8 January so the war does not resume, and asked Washington to help; Moscow has not responded, per the Kyiv Independent.",
+   "ar": "زيلينسكي يقول إن أوكرانيا اقترحت تمديد هدنات الأعياد مع روسيا إلى ما بعد 8 كانون الثاني كي لا تُستأنف الحرب، وطلب مساعدة واشنطن؛ ولم ترد موسكو بعد، بحسب «كييف إندبندنت».",
+   "source": {
+    "name": "The Kyiv Independent",
+    "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/"
    }
   },
   {
@@ -1647,78 +1671,6 @@
    "source": {
     "name": "The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/likud-smotrich-blast-government-accusing-it-of-bungling-their-gaza-war-achievements-in-just-a-few-days/"
-   }
-  },
-  {
-   "id": "20261215-1659-israel-cpi-november",
-   "time": "2026-12-15T16:59:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israel's consumer prices fall 0.2% in November and annual inflation eases to 1.4%, inside the 1–3% target range, the Central Bureau of Statistics says.",
-   "ar": "أسعار المستهلك في إسرائيل تتراجع 0.2% في تشرين الثاني والتضخم السنوي ينخفض إلى 1.4%، ضمن النطاق المستهدف بين 1 و3%، بحسب دائرة الإحصاء المركزية.",
-   "source": {
-    "name": "Israel Central Bureau of Statistics via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/consumer-price-index-falls-by-0-2-annual-inflation-at-1-4/"
-   }
-  },
-  {
-   "id": "20261215-1658-salam-not-who-destroyed-south",
-   "time": "2026-12-15T16:58:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Prime Minister Nawaf Salam says 'I am not the one who caused the destruction of the South', blaming Hezbollah's unilateral war decision and Israeli aggression, as Hezbollah rallies in Riad al-Solh Square.",
-   "ar": "رئيس الحكومة نواف سلام يقول «لستُ من تسبّب بدمار الجنوب»، محمّلاً المسؤولية لقرار حزب الله الأحادي بالحرب وللعدوان الإسرائيلي، فيما يحتشد مناصرو الحزب في ساحة رياض الصلح.",
-   "source": {
-    "name": "Asharq Al-Awsat",
-    "url": "https://english.aawsat.com/arab-world/5353066-salam-i-am-not-one-who-caused-destruction-south-lebanon"
-   }
-  },
-  {
-   "id": "20261215-1657-brent-falls-2pct",
-   "time": "2026-12-15T16:57:00Z",
-   "theater": "markets",
-   "status": "reported",
-   "en": "Brent crude falls $1.92, or 2.3%, to $82.86 a barrel as growth and demand worries outweigh Middle East shipping threats, per PiQ Markets.",
-   "ar": "خام برنت يتراجع 1.92 دولار، أي 2.3%، إلى 82.86 دولاراً للبرميل، إذ تطغى المخاوف على النمو والطلب على تهديدات الملاحة في الشرق الأوسط، بحسب «PiQ Markets».",
-   "source": {
-    "name": "PiQ Markets",
-    "url": "https://piqmarkets.com/story/brent-falls-2-3-to-82-86-as-demand-worries-outweigh-shipping-threats"
-   }
-  },
-  {
-   "id": "20261215-1654-no10-leak-inquiry-turner-memo",
-   "time": "2026-12-15T16:54:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "Downing Street opens a leak inquiry after The Times publishes ambassador Sir Christian Turner's memo to Prime Minister Andy Burnham saying Trump's 'friendship' with Putin blocks a Ukraine peace.",
-   "ar": "داونينغ ستريت يفتح تحقيقاً في تسريب مذكرة السفير البريطاني في واشنطن كريستيان تيرنر إلى رئيس الوزراء آندي بورنهام، التي نشرتها «التايمز» وتقول إن «صداقة» ترامب مع بوتين تعرقل السلام في أوكرانيا.",
-   "source": {
-    "name": "BBC",
-    "url": "https://www.yahoo.com/news/world/articles/no-10-launches-inquiry-leak-165303321.html"
-   }
-  },
-  {
-   "id": "20261215-1623-hezbollah-justice-palace",
-   "time": "2026-12-15T16:23:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Hezbollah supporters surround Beirut's Palace of Justice, then gather outside the Grand Serail, demanding release of 13 members charged in the Dahr al-Baidar explosives case referred to the Judicial Council.",
-   "ar": "مناصرو حزب الله يطوّقون قصر العدل في بيروت ثم يتجمّعون أمام السراي الحكومي، مطالبين بالإفراج عن 13 عنصراً متّهمين في قضية متفجّرات ضهر البيدر المحالة إلى المجلس العدلي.",
-   "source": {
-    "name": "The National",
-    "url": "https://www.thenationalnews.com/news/mena/2026/12/15/hezbollah-targets-lebanon-justice-ministry-in-expanded-protest-campaign/"
-   }
-  },
-  {
-   "id": "20261215-1615-trump-eisenkot-warrior",
-   "time": "2026-12-15T16:15:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump says he will likely meet Israeli Prime Minister Gadi Eisenkot next week, calls him 'a great warrior' and says he 'will not allow Iran to have a nuclear weapon'.",
-   "ar": "ترامب يقول إنه سيلتقي على الأرجح رئيس الوزراء الإسرائيلي غادي آيزنكوت الأسبوع المقبل، ويصفه بـ«المحارب العظيم» ويؤكد أنه «لن يسمح لإيران بامتلاك سلاح نووي».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/trump-ill-likely-meet-great-warrior-eisenkot-next-week-he-will-not-allow-iran-to-have-a-nuclear-weapon"
    }
   }
  ]
