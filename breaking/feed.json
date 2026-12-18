@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-18T06:07:54Z",
+ "updated": "2026-12-18T07:08:15Z",
  "items": [
+  {
+   "id": "20261218-0456-brent-weekly-gain-5pct",
+   "time": "2026-12-18T04:56:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Brent crude trades at $89.49 a barrel and heads for a weekly gain of more than 5% after Iran hit at least eight tankers on Thursday, per Reuters.",
+   "ar": "خام برنت يُتداول عند 89.49 دولاراً للبرميل ويتّجه نحو مكسب أسبوعي يتجاوز 5% بعدما أصابت إيران ثماني ناقلات على الأقل يوم الخميس، بحسب رويترز.",
+   "source": {
+    "name": "Reuters via ARY News",
+    "url": "https://arynews.tv/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium"
+   }
+  },
   {
    "id": "20261218-0453-bitar-port-file-documents-missing",
    "time": "2026-12-18T04:53:00Z",
@@ -11,6 +23,18 @@
    "source": {
     "name": "MTV Lebanon",
     "url": "https://www.mtv.com.lb/news/1769221"
+   }
+  },
+  {
+   "id": "20261218-0441-serail-garden-fire",
+   "time": "2026-12-18T04:41:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah supporters set fire to the garden of the Moawad Palace next to the Grand Serail in Beirut before civil defence teams put out the blaze, per MTV.",
+   "ar": "مناصرون لحزب الله يُضرمون النار في حديقة قصر معوّض المحاذي للسراي الحكومي في بيروت قبل أن يُخمد الدفاع المدني الحريق، بحسب MTV.",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/news/1769213"
    }
   },
   {
@@ -50,6 +74,18 @@
    }
   },
   {
+   "id": "20261218-0019-jerusalem-haredi-light-rail-riot",
+   "time": "2026-12-18T00:19:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israeli police say ultra-Orthodox rioters set fire to light rail stations on Jerusalem's Bar-Ilan Street, overturned a vehicle and threw stones at officers.",
+   "ar": "الشرطة الإسرائيلية تقول إن مشاغبين من الحريديم أحرقوا محطات للقطار الخفيف في شارع بار إيلان في القدس وقلبوا سيارة ورشقوا عناصرها بالحجارة.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/police-say-haredi-rioters-damage-light-rail-infrastructure-set-fire-to-stations-in-jerusalem"
+   }
+  },
+  {
    "id": "20261217-2327-israel-right-wing-protests-20-arrested",
    "time": "2026-12-17T23:27:00Z",
    "theater": "israel",
@@ -74,6 +110,18 @@
    }
   },
   {
+   "id": "20261217-2124-micron-forecast-shares-fall",
+   "time": "2026-12-17T21:24:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Micron shares fall 4.4% after hours despite record quarterly revenue of $63.61 billion and a $68 billion forecast for next quarter, dragging US stock futures lower.",
+   "ar": "سهم ميكرون يتراجع 4.4% في التداولات اللاحقة رغم إيرادات فصلية قياسية بلغت 63.61 مليار دولار وتوقّعات بـ68 ملياراً للفصل المقبل، ما يضغط على العقود الآجلة الأميركية.",
+   "source": {
+    "name": "Proactive via Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/articles/micron-shares-fall-despite-earnings-212400328.html"
+   }
+  },
+  {
    "id": "20261217-2100-wall-street-best-day-nvidia",
    "time": "2026-12-17T21:00:00Z",
    "theater": "markets",
@@ -94,6 +142,18 @@
    "source": {
     "name": "Reuters via Arab News",
     "url": "https://www.arabnews.com/middle-east/iran-says-no-serious-negotiation-process-with-us-underway-3016906"
+   }
+  },
+  {
+   "id": "20261217-1945-zelensky-invites-eisenkot",
+   "time": "2026-12-17T19:45:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Zelensky says he invited Israeli Prime Minister Gadi Eisenkot to visit Ukraine in their first phone call, which focused on security cooperation.",
+   "ar": "زيلينسكي يقول إنه دعا رئيس الوزراء الإسرائيلي غادي آيزنكوت إلى زيارة أوكرانيا خلال أول اتصال هاتفي بينهما تركّز على التعاون الأمني.",
+   "source": {
+    "name": "Ukrinform",
+    "url": "https://www.ukrinform.net/rubric-polytics/4196492-zelensky-invites-new-israeli-pm-to-visit-ukraine.html"
    }
   },
   {
@@ -1517,18 +1577,6 @@
    "source": {
     "name": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
-   }
-  },
-  {
-   "id": "20261215-0656-kfar-tebnit-strike",
-   "time": "2026-12-15T06:56:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Lebanese media report two Israeli airstrikes on Kfar Tebnit near Nabatieh in south Lebanon, with Israeli jets flying low over the area; no casualties reported and Israel's army has not commented.",
-   "ar": "وسائل إعلام لبنانية تفيد بغارتين إسرائيليتين على كفرتبنيت قرب النبطية جنوب لبنان، وسط تحليق منخفض للطيران الحربي الإسرائيلي، من دون إصابات، ولم يعلّق الجيش الإسرائيلي.",
-   "source": {
-    "name": "IMLebanon",
-    "url": "https://www.imlebanon.org/2026/12/15/south-lebanon-israel-130/"
    }
   }
  ]
