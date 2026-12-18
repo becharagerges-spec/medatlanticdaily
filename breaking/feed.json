@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-18T14:07:33Z",
+ "updated": "2026-12-18T15:07:04Z",
  "items": [
+  {
+   "id": "20261218-1440-us-africa-deals",
+   "time": "2026-12-18T14:40:00Z",
+   "theater": "africa",
+   "status": "confirmed",
+   "en": "The US State Department says $5.9 billion in deals and financing commitments were secured at the US-Africa Business Summit in Mauritius, $1.9 billion more than last year.",
+   "ar": "وزارة الخارجية الأميركية تعلن تأمين صفقات والتزامات تمويل بقيمة 5.9 مليارات دولار في قمة الأعمال الأميركية الأفريقية في موريشيوس، بزيادة 1.9 مليار عن العام الماضي.",
+   "source": {
+    "name": "US Department of State",
+    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-announces-5-9-billion-in-commercial-deals-and-commitments-at-the-u-s-africa-business-summit/"
+   }
+  },
+  {
+   "id": "20261218-1433-eisenkot-witch-hunt-arabs",
+   "time": "2026-12-18T14:33:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israeli Prime Minister Gadi Eisenkot condemns a 'violent witch hunt' against Arab citizens at anti-government protests, warning that efforts to 'set the streets ablaze' could lead to bloodshed.",
+   "ar": "رئيس الوزراء الإسرائيلي غادي آيزنكوت يدين «مطاردة ساحرات عنيفة» ضد المواطنين العرب في الاحتجاجات المناهضة للحكومة، محذّراً من أن محاولات «إشعال الشوارع» قد تقود إلى سفك دماء.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-condemns-violent-witch-hunt-against-arab-israelis-vows-crackdown-on-incitement"
+   }
+  },
+  {
+   "id": "20261218-1345-irgc-sts-transfers-warning",
+   "time": "2026-12-18T13:45:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iran's Revolutionary Guards navy warns that vessels carrying out unauthorised ship-to-ship oil transfers in the Strait of Hormuz will face monitoring and measures 'without any limitation'.",
+   "ar": "بحرية الحرس الثوري الإيراني تحذّر من أن السفن التي تنفّذ عمليات نقل نفط غير مرخّصة من سفينة إلى أخرى في مضيق هرمز ستخضع لمراقبة وإجراءات «من دون أي قيود».",
+   "source": {
+    "name": "IANS via Ommcom News",
+    "url": "https://ommcomnews.com/world-news/irans-irgc-warns-of-greater-seriousness-against-vessels-involved-in-sts-oil-transfer-in-hormuz-strait/"
+   }
+  },
   {
    "id": "20261218-1334-miller-visa-units-europe",
    "time": "2026-12-18T13:34:00Z",
@@ -316,11 +352,11 @@
    "time": "2026-12-17T21:24:00Z",
    "theater": "markets",
    "status": "confirmed",
-   "en": "Micron shares fall 4.4% after hours despite record quarterly revenue of $63.61 billion and a $68 billion forecast for next quarter, dragging US stock futures lower.",
-   "ar": "سهم ميكرون يتراجع 4.4% في التداولات اللاحقة رغم إيرادات فصلية قياسية بلغت 63.61 مليار دولار وتوقّعات بـ68 ملياراً للفصل المقبل، ما يضغط على العقود الآجلة الأميركية.",
+   "en": "Micron shares slide more than 8% after the largest US memory-chip maker's sales forecast fails to impress investors, despite record quarterly revenue of $63.61 billion, per Bloomberg.",
+   "ar": "سهم ميكرون يتراجع أكثر من 8% بعدما خيّبت توقّعات مبيعات أكبر صانع أميركي لرقائق الذاكرة آمال المستثمرين، رغم إيرادات فصلية قياسية بلغت 63.61 مليار دولار، بحسب بلومبرغ.",
    "source": {
-    "name": "Proactive via Yahoo Finance",
-    "url": "https://finance.yahoo.com/technology/articles/micron-shares-fall-despite-earnings-212400328.html"
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally"
    }
   },
   {
@@ -1671,18 +1707,6 @@
    "source": {
     "name": "APA",
     "url": "https://en.apa.az/official-news/declaration-on-trump-route-agreements-signed-in-miami-live-updated-542435"
-   }
-  },
-  {
-   "id": "20261215-1438-hezbollah-bekaa-statement",
-   "time": "2026-12-15T14:38:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Hezbollah says the overnight Israeli strikes on the Bekaa show Israel's 'aggression' continues, and accuses Lebanese authorities of failing to condemn them and of 'criminalizing the resistance'.",
-   "ar": "حزب الله يقول إن الغارات الإسرائيلية الليلية على البقاع تُظهر استمرار «العدوان»، ويتّهم السلطات اللبنانية بعدم إدانتها و«تجريم المقاومة».",
-   "source": {
-    "name": "Naharnet",
-    "url": "https://naharnet.com/stories/en/324456-hezbollah-cites-israeli-strike-on-bekaa-to-fiercely-attack-lebanese-authorities"
    }
   }
  ]
