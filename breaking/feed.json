@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-18T08:08:16Z",
+ "updated": "2026-12-18T09:07:59Z",
  "items": [
+  {
+   "id": "20261218-0826-navig8-prestige-hormuz-projectile",
+   "time": "2026-12-18T08:26:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "India's Shipping Minister Sarbananda Sonowal says the Singapore-flagged tanker Navig8 Prestige was hit by an unknown projectile in the Strait of Hormuz on Thursday; all crew, including 15 Indians, are safe.",
+   "ar": "وزير الشحن الهندي سارباناندا سونوال يقول إن ناقلة النفط «نافيغ8 برستيج» التي ترفع علم سنغافورة أُصيبت بمقذوف مجهول في مضيق هرمز الخميس، وجميع أفراد طاقمها، ومنهم 15 هندياً، بخير.",
+   "source": {
+    "name": "ANI via Business Standard",
+    "url": "https://www.business-standard.com/amp/world-news/tanker-with-15-indian-seafarers-targeted-in-hormuz-attack-all-safe-126121800454_1.html"
+   }
+  },
+  {
+   "id": "20261218-0757-qatar-pm-mediation-continues",
+   "time": "2026-12-18T07:57:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "Qatar's Prime Minister Sheikh Mohammed bin Abdulrahman Al Thani says Doha is still mediating between the US and Iran, seeking a comprehensive deal that protects shipping and energy supplies, and urges maximum restraint.",
+   "ar": "رئيس الوزراء القطري الشيخ محمد بن عبد الرحمن آل ثاني يقول إن الدوحة ماضية في الوساطة بين واشنطن وطهران سعياً إلى اتفاق شامل يحمي الملاحة وإمدادات الطاقة، ويدعو إلى أقصى درجات ضبط النفس.",
+   "source": {
+    "name": "Qatar News Agency via Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says"
+   }
+  },
+  {
+   "id": "20261218-0737-south-lebanon-airstrikes-khiam",
+   "time": "2026-12-18T07:37:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Israeli warplanes strike the outskirts of Kfar Tebnit and Ayta al-Jabal and near a school in Khiam, as Israeli forces carry out a large demolition in al-Tiri, Lebanon's National News Agency says.",
+   "ar": "الطيران الحربي الإسرائيلي يغير على أطراف كفرتبنيت وعيتا الجبل ومحيط مدرسة في الخيام، فيما تنفّذ القوات الإسرائيلية تفجيراً كبيراً في الطيري، بحسب الوكالة الوطنية للإعلام.",
+   "source": {
+    "name": "NNA via Sputnik Arabic",
+    "url": "https://sarabic.ae/20261218/%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A3%D8%B7%D8%B1%D8%A7%D9%81-%D8%A8%D9%84%D8%AF%D8%A7%D8%AA-%D9%83%D9%81%D8%B1-%D8%AA%D8%A8%D9%86%D9%8A%D8%AA-%D9%88%D8%B9%D9%8A%D8%AA%D8%A7-%D8%A7%D9%84%D8%AC%D8%A8%D9%84-%D9%88%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D9%85-%D9%81%D9%8A-%D8%AC%D9%86%D9%88%D8%A8-%D9%84%D8%A8%D9%86%D8%A7%D9%86-1119605309.html"
+   }
+  },
+  {
+   "id": "20261218-0659-luhansk-minibus-strike",
+   "time": "2026-12-18T06:59:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "Russian-installed Luhansk leader Leonid Pasechnik says a Ukrainian strike hit a minibus during the morning rush hour, killing three people and wounding eight, per Euronews.",
+   "ar": "زعيم لوغانسك المعيّن من موسكو ليونيد باسيتشنيك يقول إن ضربة أوكرانية أصابت حافلة صغيرة في ساعة الذروة الصباحية، فقتلت ثلاثة أشخاص وجرحت ثمانية، بحسب «يورونيوز».",
+   "source": {
+    "name": "Euronews",
+    "url": "https://www.euronews.com/2026/12/18/three-killed-in-ukrainian-strike-on-occupied-territory-as-explosions-heard-near-crimean-br"
+   }
+  },
   {
    "id": "20261218-0640-russia-192-drones-ukraine",
    "time": "2026-12-18T06:40:00Z",
@@ -77,12 +125,12 @@
    "id": "20261218-0038-crimean-bridge-strikes",
    "time": "2026-12-18T00:38:00Z",
    "theater": "ukraine",
-   "status": "reported",
-   "en": "Explosions were heard near the Crimean Bridge overnight, with local Crimean channels reporting five or six strikes on its railway arch; Ukraine has not commented, per the Kyiv Independent.",
-   "ar": "دويّ انفجارات قرب جسر القرم ليلاً، وقنوات محلية في القرم تتحدث عن خمس أو ست ضربات على قوسه السككي، فيما لم تعلّق أوكرانيا، بحسب «كييف إندبندنت».",
+   "status": "confirmed",
+   "en": "Crimea's Russian-installed head Sergei Aksyonov confirms a new Ukrainian attack on the Crimean Bridge overnight; train service between Kerch and Taman is suspended in both directions.",
+   "ar": "رئيس القرم المعيّن من موسكو سيرغي أكسيونوف يؤكد هجوماً أوكرانياً جديداً على جسر القرم ليلاً، وتعليق حركة القطارات بين كيرتش وتامان في الاتجاهين.",
    "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/"
+    "name": "Meduza",
+    "url": "https://meduza.io/en/news/2026/12/18/ukrainian-forces-attack-crimean-bridge-again-train-service-across-it-suspended"
    }
   },
   {
