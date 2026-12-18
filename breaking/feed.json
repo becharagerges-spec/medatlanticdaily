@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-18T10:07:43Z",
+ "updated": "2026-12-18T13:08:26Z",
  "items": [
+  {
+   "id": "20261218-1229-china-mers-urumqi",
+   "time": "2026-12-18T12:29:00Z",
+   "theater": "china",
+   "status": "confirmed",
+   "en": "China confirms its first MERS cases since 2015: three patients in Urumqi, Xinjiang, one of them a 79-year-old woman who died; no further cases among contacts, health officials say.",
+   "ar": "الصين تؤكد أول إصابات بمتلازمة الشرق الأوسط التنفسية (ميرس) منذ 2015: ثلاثة مرضى في أورومتشي بإقليم شينجيانغ، توفيت منهم امرأة في الـ79، ولا إصابات إضافية بين المخالطين بحسب السلطات الصحية.",
+   "source": {
+    "name": "Reuters via Free Malaysia Today",
+    "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/18/china-confirms-first-mers-cases-since-2015-with-one-death"
+   }
+  },
+  {
+   "id": "20261218-1100-peskov-bridge-proposals",
+   "time": "2026-12-18T11:00:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "Kremlin spokesman Dmitry Peskov says the Crimean Bridge will be restored as fast as possible and that Moscow knows nothing of the US peace proposals Witkoff and Kushner gave Kyiv.",
+   "ar": "المتحدث باسم الكرملين دميتري بيسكوف يقول إن جسر القرم سيُرمَّم بأسرع وقت، وإن موسكو لا تعلم شيئاً عن مقترحات السلام الأميركية التي سلّمها ويتكوف وكوشنر إلى كييف.",
+   "source": {
+    "name": "APA",
+    "url": "https://en.apa.az/cis-countries/moscow-announces-crimean-bridge-will-be-restored-as-soon-as-possible-543111"
+   }
+  },
   {
    "id": "20261218-0922-hezbollah-sunday-sitin",
    "time": "2026-12-18T09:22:00Z",
@@ -11,6 +35,17 @@
    "source": {
     "name": "The National",
     "url": "https://www.thenationalnews.com/news/mena/2026/12/18/beirut-finds-temporary-rubbish-solution-as-fires-burn-and-protests-escalate/"
+   }
+  },
+  {
+   "id": "20261218-0832-lebanon-bahrain-fugitive",
+   "time": "2026-12-18T08:32:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "A man convicted of terrorism in Bahrain is held in Lebanon after entering on an Iraqi passport; Bahrain seeks his extradition while Iraq objects, per MTV.",
+   "ar": "توقيف رجل مدان بالإرهاب في البحرين داخل لبنان بعدما دخل بجواز سفر عراقي؛ المنامة تطلب تسليمه وبغداد تعترض، بحسب «إم تي في».",
+   "source": {
+    "name": "MTV Lebanon"
    }
   },
   {
@@ -1625,30 +1660,6 @@
    "source": {
     "name": "Reuters via WHBL",
     "url": "https://whbl.com/2026/12/15/us-producer-prices-ease-in-november-amid-lower-energy-prices/"
-   }
-  },
-  {
-   "id": "20261215-1152-berri-parliament-division",
-   "time": "2026-12-15T11:52:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Speaker Nabih Berri calls a reported move by opposition MPs to back Hezbollah's disarmament 'an attempt to divide Parliament' and says Amal's cabinet boycott is open-ended, per Naharnet.",
-   "ar": "رئيس مجلس النواب نبيه بري يصف تحرّكاً منسوباً لنواب معارضين لدعم نزع سلاح حزب الله بأنه «محاولة لتقسيم المجلس»، ويترك مقاطعة «أمل» لجلسات الحكومة مفتوحة، بحسب «نهارنت».",
-   "source": {
-    "name": "Naharnet",
-    "url": "https://naharnet.com/stories/en/324441-berri-warns-against-division-in-parliament-as-report-cites-anti-hezbollah-meeting"
-   }
-  },
-  {
-   "id": "20261215-1044-coalition-six-houthi-drones",
-   "time": "2026-12-15T10:44:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi-led coalition spokesman Turki al-Malki says air defences intercepted six Houthi drones on Tuesday, three launched toward the Riyadh area and three toward the kingdom's western region.",
-   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يقول إن الدفاعات الجوية اعترضت الثلاثاء ست مسيّرات حوثية، ثلاث منها أُطلقت نحو منطقة الرياض وثلاث نحو المنطقة الغربية للمملكة.",
-   "source": {
-    "name": "AFP via L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1557818/coalition-says-forces-intercept-6-drones-fired-by-houthis.html"
    }
   }
  ]
