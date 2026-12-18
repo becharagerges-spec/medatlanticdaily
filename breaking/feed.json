@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:07:42Z",
+ "updated": "2026-12-18T05:07:09Z",
  "items": [
   {
    "id": "20261218-0314-boj-hikes-to-1-5",
@@ -11,6 +11,18 @@
    "source": {
     "name": "Jiji Press",
     "url": "https://www.nippon.com/en/articles/-/59163"
+   }
+  },
+  {
+   "id": "20261218-0314-iran-mine-footage",
+   "time": "2026-12-18T03:14:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iranian state TV airs its first footage of Revolutionary Guards speedboats laying sea mines in the Strait of Hormuz; a commander claims large numbers of mines are in place, per Gulf News.",
+   "ar": "التلفزيون الرسمي الإيراني يبثّ أول مشاهد لزوارق الحرس الثوري وهي تزرع ألغاماً بحرية في مضيق هرمز، وقائد يزعم أن أعداداً كبيرة من الألغام باتت مزروعة، بحسب «غلف نيوز».",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/world/americas/iran-releases-first-footage-of-naval-mines-in-strait-of-hormuz-warns-shipping-1.500788053"
    }
   },
   {
@@ -106,6 +118,18 @@
    "source": {
     "name": "The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/liberman-meets-visiting-centcom-chief-cooper"
+   }
+  },
+  {
+   "id": "20261217-1735-blanche-huang-indictment",
+   "time": "2026-12-17T17:35:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "US Attorney General Blanche says he has no knowledge of an imminent indictment of Alice Huang, distancing himself from Commerce Secretary Howard Lutnick's testimony in the Nvidia scandal.",
+   "ar": "وزير العدل الأميركي بلانش يقول إنه لا علم لديه بتوجيه اتهام وشيك إلى أليس هوانغ، متمايزاً عن شهادة وزير التجارة هوارد لوتنيك في فضيحة «إنفيديا».",
+   "source": {
+    "name": "Axios",
+    "url": "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony"
    }
   },
   {
@@ -1529,18 +1553,6 @@
    "source": {
     "name": "Reuters via Yahoo Finance",
     "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
-   }
-  },
-  {
-   "id": "20261215-0455-bitcoin-below-45000",
-   "time": "2026-12-15T04:55:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Bitcoin falls below $45,000 to about $44,860, down 5.1% in 24 hours and nearly 31% over 30 days, per CoinMarketCap data.",
-   "ar": "البيتكوين يهبط دون 45 ألف دولار إلى نحو 44,860 دولاراً، متراجعاً 5.1% خلال 24 ساعة ونحو 31% خلال 30 يوماً، وفق بيانات CoinMarketCap.",
-   "source": {
-    "name": "APA",
-    "url": "https://en.apa.az/cryptocurrency/bitcoin-price-falls-below-45000-as-monthly-decline-exceeds-30-542256"
    }
   }
  ]
