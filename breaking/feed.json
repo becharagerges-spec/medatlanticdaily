@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-18T17:07:59Z",
+ "updated": "2026-12-18T18:07:38Z",
  "items": [
+  {
+   "id": "20261218-1741-us-sanctions-iran-petroleum",
+   "time": "2026-12-18T17:41:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "The US State Department sanctions a customs broker, a shipping agent, two vessel managers, eight other entities and four individuals over Iran's petroleum and petrochemical trade, and blocks one vessel.",
+   "ar": "وزارة الخارجية الأميركية تفرض عقوبات على مخلّص جمركي ووكيل شحن وشركتين لإدارة السفن وثماني جهات أخرى وأربعة أفراد بسبب تجارة إيران بالمنتجات النفطية والبتروكيميائية، وتجمّد سفينة واحدة.",
+   "source": {
+    "name": "US Department of State",
+    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/"
+   }
+  },
   {
    "id": "20261218-1548-us-farm-bill-senate",
    "time": "2026-12-18T15:48:00Z",
@@ -208,11 +220,11 @@
    "time": "2026-12-18T08:24:00Z",
    "theater": "lebanon",
    "status": "confirmed",
-   "en": "The UN Security Council is due to vote on a French text confirming UNIFIL's mission ends on 31 December with a gradual drawdown; it drops a call for Israel to withdraw north of the Blue Line.",
-   "ar": "مجلس الأمن الدولي يصوّت على نص فرنسي يؤكد انتهاء مهمة «اليونيفيل» في 31 كانون الأول مع انسحاب تدريجي، ويُسقط الدعوة إلى انسحاب إسرائيل شمال الخط الأزرق.",
+   "en": "The UN Security Council adopts France's resolution ending UNIFIL's mandate on 31 December while letting peacekeepers keep limited support roles during a withdrawal running to the end of 2027.",
+   "ar": "مجلس الأمن الدولي يتبنّى القرار الفرنسي الذي ينهي ولاية اليونيفيل في 31 كانون الأول، مع السماح لقوات حفظ السلام بأدوار دعم محدودة خلال انسحاب يمتد حتى نهاية 2027.",
    "source": {
-    "name": "AP via Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324524-un-to-vote-on-drawdown-of-nearly-50-year-peacekeeping-force-in-lebanon"
+    "name": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-security-council-adopts-resolution-gradual-withdrawal-peacekeepers"
    }
   },
   {
@@ -1659,18 +1671,6 @@
    "source": {
     "name": "White House",
     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
-   }
-  },
-  {
-   "id": "20261215-1804-smotrich-topple-eisenkot",
-   "time": "2026-12-15T18:04:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Bezalel Smotrich urges bringing down Eisenkot's government, accusing it of letting multinational forces into Gaza, while Likud says the government is 'succumbing to pressure' on Gaza (Times of Israel).",
-   "ar": "بتسلئيل سموتريتش يدعو إلى إسقاط حكومة آيزنكوت متهماً إياها بالسماح بدخول قوات متعددة الجنسيات إلى غزة، فيما يقول الليكود إن الحكومة «ترضخ للضغوط» بشأن غزة («تايمز أوف إسرائيل»).",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/likud-smotrich-blast-government-accusing-it-of-bungling-their-gaza-war-achievements-in-just-a-few-days/"
    }
   }
  ]
