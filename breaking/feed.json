@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-18T15:07:04Z",
+ "updated": "2026-12-18T16:07:26Z",
  "items": [
+  {
+   "id": "20261218-1548-us-farm-bill-senate",
+   "time": "2026-12-18T15:48:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US Senate passes the first farm bill since 2018 by 88 to 9, sending it to Trump; it delays SNAP cost shifts to states by two years but omits a ban on Chinese farmland purchases.",
+   "ar": "مجلس الشيوخ الأميركي يقرّ أول قانون زراعي منذ 2018 بأغلبية 88 مقابل 9 ويحيله إلى ترامب؛ يؤجّل نقل كلفة برنامج المساعدات الغذائية إلى الولايات عامين، لكنه يخلو من حظر شراء الصين أراضي زراعية.",
+   "source": {
+    "name": "USA Today",
+    "url": "https://www.yahoo.com/news/politics/articles/congress-passes-farm-bill-first-154802137.html"
+   }
+  },
   {
    "id": "20261218-1440-us-africa-deals",
    "time": "2026-12-18T14:40:00Z",
@@ -61,6 +73,18 @@
    }
   },
   {
+   "id": "20261218-1303-zamir-artillery-halt",
+   "time": "2026-12-18T13:03:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israeli army chief Eyal Zamir halts artillery and mortar fire on all fronts except against confirmed enemy targets until further notice, after a misfired shell killed four UN peacekeepers in Syria.",
+   "ar": "رئيس أركان الجيش الإسرائيلي إيال زامير يوقف القصف المدفعي وبالهاون على كل الجبهات إلا ضد أهداف معادية مؤكدة حتى إشعار آخر، بعد قذيفة طائشة قتلت أربعة من جنود حفظ السلام الأمميين في سوريا.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/after-un-site-strike-in-syria-zamir-restricts-artillery-shelling-to-confirmed-enemy-across-all-fronts/"
+   }
+  },
+  {
    "id": "20261218-1237-eisenkot-hamas-18-months",
    "time": "2026-12-18T12:37:00Z",
    "theater": "israel",
@@ -106,6 +130,18 @@
    "source": {
     "name": "Naharnet",
     "url": "https://www.naharnet.com/stories/en/324529-araghchi-denies-meddling-in-lebanon-vows-continued-support-for-hezbollah"
+   }
+  },
+  {
+   "id": "20261218-1037-ben-gvir-police-letter",
+   "time": "2026-12-18T10:37:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Former Israeli minister Itamar Ben Gvir urges police in a letter to disobey 'clearly illegal' orders from Public Security Minister Yair Golan, accusing him of seeking 'a civil war'.",
+   "ar": "الوزير الإسرائيلي السابق إيتمار بن غفير يدعو الشرطة في رسالة إلى عصيان أوامر «غير قانونية بوضوح» من وزير الأمن العام يائير غولان، متّهماً إياه بالسعي إلى «حرب أهلية».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/ben-gvir-tells-police-to-disobey-illegal-orders-from-yair-golan-after-otzma-yehudit-mk-says-cops-broke-her-wrist-at-protest/"
    }
   },
   {
@@ -1683,30 +1719,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/trump-ill-likely-meet-great-warrior-eisenkot-next-week-he-will-not-allow-iran-to-have-a-nuclear-weapon"
-   }
-  },
-  {
-   "id": "20261215-1530-isf-is-cell-west-bekaa",
-   "time": "2026-12-15T15:30:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Lebanon's Internal Security Forces say they dismantled an eight-member cell loyal to the Islamic State that carried out armed robberies in West Bekaa to buy weapons and explosives.",
-   "ar": "قوى الأمن الداخلي اللبنانية تعلن تفكيك خلية من ثمانية أشخاص موالية لتنظيم «الدولة الإسلامية» نفّذت عمليات سلب مسلّح في البقاع الغربي لشراء أسلحة ومتفجرات.",
-   "source": {
-    "name": "Lebanese Internal Security Forces via Enab Baladi",
-    "url": "https://www.enabbaladi.net/838387/%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%AA%D9%81%D9%83%D9%8A%D9%83-%D8%AE%D9%84%D9%8A%D8%A9-%D8%AA%D8%AD%D9%85%D9%84-%D9%81%D9%83/"
-   }
-  },
-  {
-   "id": "20261215-1516-trump-route-declaration",
-   "time": "2026-12-15T15:16:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump, Aliyev, Pashinyan, Erdogan, Tokayev and Mirziyoyev sign the Declaration on Trump Route Accords in Miami, adding Turkey, Kazakhstan and Uzbekistan to the corridor through southern Armenia.",
-   "ar": "ترامب وعلييف وباشينيان وأردوغان وتوكاييف وميرزيوييف يوقّعون في ميامي «إعلان اتفاقات طريق ترامب»، فتنضمّ تركيا وكازاخستان وأوزبكستان إلى الممرّ العابر لجنوب أرمينيا.",
-   "source": {
-    "name": "APA",
-    "url": "https://en.apa.az/official-news/declaration-on-trump-route-agreements-signed-in-miami-live-updated-542435"
    }
   }
  ]
