@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-18T13:08:26Z",
+ "updated": "2026-12-18T14:07:33Z",
  "items": [
+  {
+   "id": "20261218-1334-miller-visa-units-europe",
+   "time": "2026-12-18T13:34:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "Politico reports that White House chief of staff Stephen Miller had up to 60 US immigration agents posted in London, Rome and Paris to review, and possibly deny, visas already approved by consuls.",
+   "ar": "«بوليتيكو» تفيد بأن كبير موظفي البيت الأبيض ستيفن ميلر أمر بنشر حتى 60 عنصراً من الهجرة الأميركية في لندن وروما وباريس لمراجعة تأشيرات وافق عليها القناصل، وربما رفضها.",
+   "source": {
+    "name": "POLITICO"
+   }
+  },
+  {
+   "id": "20261218-1322-aoun-multinational-force",
+   "time": "2026-12-18T13:22:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Lebanese President Joseph Aoun calls for a multinational force to help the army deploy in the south after UNIFIL's mission ends on 31 December, the presidency says.",
+   "ar": "الرئيس اللبناني جوزاف عون يدعو إلى قوة متعددة الجنسيات تساعد الجيش على الانتشار في الجنوب بعد انتهاء مهمة «اليونيفيل» في 31 كانون الأول، وفق الرئاسة.",
+   "source": {
+    "name": "AFP via Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324535-aoun-hopes-for-new-multinational-force-as-un-mandate-nears-end"
+   }
+  },
+  {
+   "id": "20261218-1237-eisenkot-hamas-18-months",
+   "time": "2026-12-18T12:37:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Israeli Prime Minister Gadi Eisenkot, visiting the army's Gaza Division, sets a goal of dismantling Hamas's military command structure within 18 months, per Ynet.",
+   "ar": "رئيس الوزراء الإسرائيلي غادي آيزنكوت، خلال زيارته فرقة غزة في الجيش، يحدد هدف تفكيك البنية القيادية العسكرية لـ«حماس» خلال 18 شهراً، وفق «يديعوت – واي نت».",
+   "source": {
+    "name": "Ynet via APA",
+    "url": "https://en.apa.az/asia/israeli-pm-hamas-will-be-eliminated-543123"
+   }
+  },
   {
    "id": "20261218-1229-china-mers-urumqi",
    "time": "2026-12-18T12:29:00Z",
@@ -23,6 +58,18 @@
    "source": {
     "name": "APA",
     "url": "https://en.apa.az/cis-countries/moscow-announces-crimean-bridge-will-be-restored-as-soon-as-possible-543111"
+   }
+  },
+  {
+   "id": "20261218-1056-araghchi-lebanon-hezbollah",
+   "time": "2026-12-18T10:56:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Iranian Foreign Minister Abbas Araghchi denies Iran interferes in Lebanon's affairs but says Tehran has always supported Hezbollah and will continue to, per Naharnet.",
+   "ar": "وزير الخارجية الإيراني عباس عراقجي ينفي تدخّل إيران في الشؤون اللبنانية، لكنه يؤكد أن طهران دعمت «حزب الله» دائماً وستواصل دعمه، وفق «نهارنت».",
+   "source": {
+    "name": "Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324529-araghchi-denies-meddling-in-lebanon-vows-continued-support-for-hezbollah"
    }
   },
   {
@@ -58,6 +105,18 @@
    "source": {
     "name": "ANI via Business Standard",
     "url": "https://www.business-standard.com/amp/world-news/tanker-with-15-indian-seafarers-targeted-in-hormuz-attack-all-safe-126121800454_1.html"
+   }
+  },
+  {
+   "id": "20261218-0824-unsc-unifil-draft-vote",
+   "time": "2026-12-18T08:24:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "The UN Security Council is due to vote on a French text confirming UNIFIL's mission ends on 31 December with a gradual drawdown; it drops a call for Israel to withdraw north of the Blue Line.",
+   "ar": "مجلس الأمن الدولي يصوّت على نص فرنسي يؤكد انتهاء مهمة «اليونيفيل» في 31 كانون الأول مع انسحاب تدريجي، ويُسقط الدعوة إلى انسحاب إسرائيل شمال الخط الأزرق.",
+   "source": {
+    "name": "AP via Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324524-un-to-vote-on-drawdown-of-nearly-50-year-peacekeeping-force-in-lebanon"
    }
   },
   {
@@ -1624,42 +1683,6 @@
    "source": {
     "name": "Naharnet",
     "url": "https://naharnet.com/stories/en/324456-hezbollah-cites-israeli-strike-on-bekaa-to-fiercely-attack-lebanese-authorities"
-   }
-  },
-  {
-   "id": "20261215-1406-sherrod-brown-senate",
-   "time": "2026-12-15T14:06:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Ohio Democrat Sherrod Brown is sworn into the US Senate early, cutting the Republican majority to 52-48; Democrats take a 56-44 majority on 3 January.",
-   "ar": "الديمقراطي عن أوهايو شيرود براون يؤدّي اليمين في مجلس الشيوخ الأميركي مبكراً، فتتقلّص الأغلبية الجمهورية إلى 52 مقابل 48؛ ويتسلّم الديمقراطيون أغلبية 56 مقابل 44 في 3 كانون الثاني.",
-   "source": {
-    "name": "AP via Click2Houston",
-    "url": "https://www.click2houston.com/news/politics/2026/12/15/ohio-democrat-sherrod-brown-sworn-into-office-cutting-the-gops-senate-majority-in-final-days/"
-   }
-  },
-  {
-   "id": "20261215-1405-aoun-burning-beirut",
-   "time": "2026-12-15T14:05:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "President Joseph Aoun, without naming Hezbollah, asks whether foreign negotiating positions can be strengthened 'by burning Beirut', and tells the army and security agencies to do their job.",
-   "ar": "الرئيس جوزاف عون يسأل، من دون تسمية حزب الله، إن كان يمكن تقوية مواقف تفاوضية خارجية «بإحراق بيروت»، ويطلب من الجيش والأجهزة الأمنية القيام بعملها.",
-   "source": {
-    "name": "Naharnet",
-    "url": "https://naharnet.com/stories/en/324451-aoun-accuses-hezbollah-of-burning-beirut-to-strengthen-iran-s-position-in-negotiations"
-   }
-  },
-  {
-   "id": "20261215-1330-us-ppi-november",
-   "time": "2026-12-15T13:30:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "US producer prices fall 0.1% in November, and annual PPI inflation eases to 5.7% from 6.3% in October as energy prices drop.",
-   "ar": "أسعار المنتجين في الولايات المتحدة تتراجع 0.1% في تشرين الثاني، ويتباطأ التضخم السنوي لأسعار المنتجين إلى 5.7% من 6.3% في تشرين الأول مع انخفاض أسعار الطاقة.",
-   "source": {
-    "name": "Reuters via WHBL",
-    "url": "https://whbl.com/2026/12/15/us-producer-prices-ease-in-november-amid-lower-energy-prices/"
    }
   }
  ]
