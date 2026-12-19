@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:24:53Z",
+ "updated": "2026-12-19T05:24:32Z",
  "writers": [
   {
    "slug": "aaron-t-walter",
@@ -100,6 +100,17 @@
     "ar": "أحمد محمود عجاج"
    },
    "role": {}
+  },
+  {
+   "slug": "ahmed-nagi",
+   "name": {
+    "en": "Ahmed Nagi",
+    "ar": "أحمد ناجي"
+   },
+   "role": {
+    "en": "Senior Analyst, Yemen, International Crisis Group",
+    "ar": "كبير محللي الشأن اليمني في مجموعة الأزمات الدولية"
+   }
   },
   {
    "slug": "al-hussein-al-zawi",
@@ -238,6 +249,17 @@
    }
   },
   {
+   "slug": "armenak-tokmajyan",
+   "name": {
+    "en": "Armenak Tokmajyan",
+    "ar": "أرمناك توكماجيان"
+   },
+   "role": {
+    "en": "Nonresident Scholar, Malcolm H. Kerr Carnegie Middle East Center",
+    "ar": "باحث غير مقيم في مركز مالكوم كير–كارنيغي للشرق الأوسط"
+   }
+  },
+  {
    "slug": "assaf-orion",
    "name": {
     "en": "Assaf Orion",
@@ -262,7 +284,10 @@
     "en": "Ben Caspit",
     "ar": "بن كسبيت"
    },
-   "role": {}
+   "role": {
+    "en": "Senior political columnist, Maariv",
+    "ar": "كاتب عمود سياسي بارز في معاريف"
+   }
   },
   {
    "slug": "boaz-ganor-lior-lotan",
@@ -292,6 +317,17 @@
    "role": {
     "en": "Editor and founder, The Correspondent",
     "ar": "محرّرة ومؤسِّسة «ذا كورسبوندنت»"
+   }
+  },
+  {
+   "slug": "caitlin-talmadge",
+   "name": {
+    "en": "Caitlin Talmadge",
+    "ar": "كيتلين تالمادج"
+   },
+   "role": {
+    "en": "Nonresident Senior Fellow, Foreign Policy, Brookings Institution",
+    "ar": "زميلة أولى غير مقيمة في برنامج السياسة الخارجية، معهد بروكينغز"
    }
   },
   {
@@ -478,6 +514,14 @@
     "en": "Professor of Islamic and Middle Eastern Studies; board member, Mitvim",
     "ar": "أستاذ في قسم الدراسات الإسلامية والشرق أوسطية وعضو مجلس إدارة معهد «ميتفيم»"
    }
+  },
+  {
+   "slug": "elizabeth-hagedorn",
+   "name": {
+    "en": "Elizabeth Hagedorn",
+    "ar": "إليزابيث هاغدورن"
+   },
+   "role": {}
   },
   {
    "slug": "elizabeth-tsurkov",
@@ -1061,6 +1105,17 @@
    }
   },
   {
+   "slug": "sinan-ciddi-ahmad-sharawi",
+   "name": {
+    "en": "Sinan Ciddi and Ahmad Sharawi",
+    "ar": "سنان جدّي وأحمد شعراوي"
+   },
+   "role": {
+    "en": "Foundation for Defense of Democracies",
+    "ar": "مؤسسة الدفاع عن الديمقراطيات"
+   }
+  },
+  {
    "slug": "sirwan-anwar-majid",
    "name": {
     "en": "Sirwan Anwar Majid",
@@ -1113,6 +1168,28 @@
    }
   },
   {
+   "slug": "tarek-mitri",
+   "name": {
+    "en": "Tarek Mitri",
+    "ar": "طارق متري"
+   },
+   "role": {
+    "en": "Deputy Prime Minister of Lebanon",
+    "ar": "نائب رئيس مجلس الوزراء اللبناني"
+   }
+  },
+  {
+   "slug": "the-national-editorial",
+   "name": {
+    "en": "The National Editorial",
+    "ar": "افتتاحية ذا ناشونال"
+   },
+   "role": {
+    "en": "Editorial board, The National",
+    "ar": "هيئة تحرير ذا ناشونال"
+   }
+  },
+  {
    "slug": "thomas-s-warrick",
    "name": {
     "en": "Thomas S. Warrick",
@@ -1143,6 +1220,17 @@
    }
   },
   {
+   "slug": "yaakov-katz",
+   "name": {
+    "en": "Yaakov Katz",
+    "ar": "يعقوب كاتس"
+   },
+   "role": {
+    "en": "Senior fellow, Jewish People Policy Institute",
+    "ar": "زميل أول في معهد سياسات الشعب اليهودي"
+   }
+  },
+  {
    "slug": "yair-kraus",
    "name": {
     "en": "Yair Kraus",
@@ -1164,6 +1252,76 @@
  ],
  "items": [
   {
+   "id": "20261218-yaakov-katz-israel-diplomatic-renaissance-eisenkot-government",
+   "slug": "yaakov-katz-israel-diplomatic-renaissance-eisenkot-government",
+   "date": "2026-12-18",
+   "writer": "yaakov-katz",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "en",
+   "title": {
+    "en": "Israel's diplomatic renaissance: What the world expects from Eisenkot's government",
+    "ar": "النهضة الدبلوماسية لإسرائيل: ما الذي ينتظره العالم من حكومة آيزنكوت"
+   },
+   "outlet": {
+    "en": "The Jerusalem Post",
+    "ar": "جيروزاليم بوست"
+   },
+   "url": "https://www.jpost.com/opinion/article-918550",
+   "summary": {
+    "en": "Katz writes that Israel is living a diplomatic renaissance, with foreign leaders and envoys, the UAE ambassador among them, embracing Prime Minister Gadi Eisenkot and Foreign Minister Yair Lapid. The embrace, he argues, carries two messages: the world's disenchantment with Netanyahu's government, and an expectation of substantive change once the congratulations end.\n\nHe calls the coalition the most diverse in Israel's history and, for that reason, fragile. He sees a new doctrine in Lapid's line that diplomacy is not a zero-sum game: inviting Kaja Kallas, reopening the Dublin embassy, returning the ambassador to Madrid. The same applies to the Palestinians: no state in the coming years, but stronger security coordination, PA institutions and West Bank economics. On Gaza, Eisenkot should implement measures Netanyahu approved but never carried out, and not let Netanyahu's attacks dictate policy.\n\nKatz warns that a new government will not end antisemitism, but that this does not absolve Israel of acting differently; the current embrace is an opportunity, not yet an accomplishment.",
+    "ar": "يكتب كاتس أن إسرائيل تعيش نهضة دبلوماسية، إذ يتسابق قادة ومبعوثون أجانب، بينهم سفير الإمارات، إلى احتضان رئيس الحكومة غادي آيزنكوت ووزير الخارجية يائير لابيد. ويرى أن هذا الاحتضان يحمل رسالتين: خيبة العالم من حكومة نتنياهو، وانتظار تغيير جوهري حين تنتهي التهاني.\n\nويصف الائتلاف بأنه الأكثر تنوعاً في تاريخ إسرائيل، ولهذا السبب بالذات هشّ. ويرى عقيدة جديدة في قول لابيد إن الدبلوماسية ليست لعبة صفرية: دعوة كايا كالاس، وإعادة فتح السفارة في دبلن، وإعادة السفير إلى مدريد. والمبدأ نفسه ينطبق على الفلسطينيين: لا دولة في السنوات المقبلة، لكن تعزيز التنسيق الأمني ومؤسسات السلطة واقتصاد الضفة. وفي غزة، على آيزنكوت تنفيذ إجراءات أقرّها نتنياهو ولم ينفّذها، وألّا يترك هجمات نتنياهو تملي السياسة.\n\nويحذّر كاتس من أن حكومة جديدة لن تنهي معاداة السامية، لكن ذلك لا يعفي إسرائيل من التصرّف على نحو مختلف؛ فالاحتضان الحالي فرصة لا إنجاز بعد."
+   }
+  },
+  {
+   "id": "20261218-the-national-editorial-lebanon-iraq-must-win-battle-sovereignty",
+   "slug": "the-national-editorial-lebanon-iraq-must-win-battle-sovereignty",
+   "date": "2026-12-18",
+   "writer": "the-national-editorial",
+   "type": "opinion",
+   "theater": "iraq",
+   "lang": "en",
+   "title": {
+    "en": "Lebanon and Iraq must win their battle for sovereignty",
+    "ar": "على لبنان والعراق أن يكسبا معركتهما من أجل السيادة"
+   },
+   "outlet": {
+    "en": "The National",
+    "ar": "ذا ناشونال"
+   },
+   "url": "https://www.thenationalnews.com/opinion/editorial/2026/12/18/hezbollah-iraq-lebanon-iran/",
+   "summary": {
+    "en": "The editorial links two simultaneous confrontations: Hezbollah's continuing protests against a Lebanese government decision, and a similar standoff in Iraq between the government and Kataib Hezbollah. The two groups share a name, an ideology and Iranian backing, it notes, but arose from different conflicts; Kataib Hezbollah refuses to join Iraq's political system while Hezbollah sits in Lebanon's parliament.\n\nBoth countries, it argues, have long suffered fractured sovereignty, economic paralysis and instability caused by heavily armed, Iran-backed factions beyond the state's control. In Lebanon, Hezbollah escalated after Prime Minister Nawaf Salam's cabinet referred a case of seized explosives to the Judicial Council; in Iraq, Kataib Hezbollah used similar street tactics after Prime Minister Ali Al Zaidi ordered three of its brigades in the Popular Mobilisation Forces abolished.\n\nThe editorial traces both to the Quds Force, which with Lebanese Hezbollah trained Iraqi militias after 2003, and contrasts a party wielding a veto inside government with a group embedded in the state-funded PMF. Leaders in both capitals, it concludes, must not yield to armed intimidation.",
+    "ar": "تربط الافتتاحية بين مواجهتين متزامنتين: احتجاجات حزب الله المستمرة على قرار للحكومة اللبنانية، ومواجهة مماثلة في العراق بين الحكومة وكتائب حزب الله. وتلاحظ أن التنظيمين يتشاركان الاسم والعقيدة والدعم الإيراني، لكنهما نشآ من صراعين مختلفين؛ فالكتائب ترفض الانخراط في النظام السياسي العراقي، فيما يجلس حزب الله في البرلمان اللبناني.\n\nوترى أن البلدين عانيا طويلاً سيادةً منقوصة وشللاً اقتصادياً وعدم استقرار بفعل فصائل مدجّجة بالسلاح ومدعومة من إيران خارج سلطة الدولة. ففي لبنان صعّد حزب الله بعد إحالة حكومة نواف سلام قضية متفجرات مضبوطة إلى المجلس العدلي، وفي العراق لجأت الكتائب إلى أساليب الشارع نفسها بعد أمر رئيس الوزراء علي الزيدي بحلّ ثلاثة من ألويتها في الحشد الشعبي.\n\nوتردّ الافتتاحية الجذور إلى فيلق القدس الذي درّب مع حزب الله اللبناني الميليشيات العراقية بعد ٢٠٠٣، وتميّز بين حزب يمارس حق النقض من داخل الحكومة وتنظيم متغلغل في الحشد الممول من الدولة. وتخلص إلى أن على القادة في العاصمتين ألّا يرضخوا للترهيب المسلّح."
+   }
+  },
+  {
+   "id": "20261218-sinan-ciddi-ahmad-sharawi-not-give-turkey-most-advanced-fighter-jets",
+   "slug": "sinan-ciddi-ahmad-sharawi-not-give-turkey-most-advanced-fighter-jets",
+   "date": "2026-12-18",
+   "writer": "sinan-ciddi-ahmad-sharawi",
+   "type": "opinion",
+   "theater": "usa",
+   "lang": "en",
+   "title": {
+    "en": "Let's not give Turkey our most advanced fighter jets",
+    "ar": "لا نمنح تركيا أحدث مقاتلاتنا"
+   },
+   "outlet": {
+    "en": "The Dispatch",
+    "ar": "ذا ديسباتش"
+   },
+   "url": "https://thedispatch.com/newsletter/dispatch-national-security/turkey-erdogan-g20-f35-fighter-jets-nato/",
+   "summary": {
+    "en": "Ciddi and Sharawi argue that President Trump's G20 announcement that the United States will sell F-35s to Turkey risks rewarding a NATO ally that is undermining American interests, and that Erdoğan pressed for the commitment before a Democratic-led Congress takes office in January.\n\nThey recall Turkey's removal from the programme in 2019 and CAATSA sanctions in 2020 over the Russian S-400, and note that nothing in Ankara's possession of the system has changed to justify lifting the statutory restrictions. Even if Turkey divests it, they contend, reasons remain: support for Hamas and hostility to Israel, with the risk of friction inside Syria; the Blue Homeland claims against Greece and Cyprus; and the erosion of Israel's edge and of the eastern Mediterranean balance.\n\nThey add that Turkey keeps giving Iran access to markets, through a gas deal extended to 2032, flights by sanctioned Iranian carriers and petroleum trade across its border. Trump, they conclude, should use his leverage rather than reward a leader seeking strategic autonomy from Washington.",
+    "ar": "يرى جدّي وشعراوي أن إعلان الرئيس ترامب في قمة العشرين بيع مقاتلات إف-٣٥ لتركيا يهدّد بمكافأة حليف في الناتو يقوّض المصالح الأميركية، وأن أردوغان استعجل الالتزام قبل تسلّم كونغرس بغالبية ديمقراطية في كانون الثاني.\n\nويذكّران بإخراج تركيا من البرنامج عام ٢٠١٩ وبعقوبات «كاتسا» عام ٢٠٢٠ بسبب منظومة إس-٤٠٠ الروسية، ويلاحظان أن شيئاً لم يتغيّر في حيازة أنقرة لها يبرّر رفع القيود القانونية. وحتى لو تخلّت عنها، تبقى أسباب أخرى: دعمها لحماس وعداؤها لإسرائيل مع خطر الاحتكاك داخل سوريا، ومطالب «الوطن الأزرق» بحق اليونان وقبرص، وتآكل التفوّق الإسرائيلي وتوازن شرق المتوسط.\n\nويضيفان أن تركيا تواصل فتح الأسواق أمام إيران، عبر اتفاق غاز مُدّد حتى ٢٠٣٢ ورحلات لشركات طيران إيرانية خاضعة للعقوبات وتجارة نفطية عبر حدودها. ويخلصان إلى أن على ترامب استخدام ورقة الضغط بدل مكافأة زعيم يسعى إلى استقلال استراتيجي عن واشنطن."
+   },
+   "quote": {
+    "text": "Ankara’s desire to acquire the F-35 gives Trump leverage over Erdoğan.",
+    "lang": "en"
+   }
+  },
+  {
    "id": "20261218-ragheb-jaber-repealing-israel-boycott-law-mistimed",
    "slug": "ragheb-jaber-repealing-israel-boycott-law-mistimed",
    "date": "2026-12-18",
@@ -1183,6 +1341,28 @@
    "summary": {
     "en": "Jaber asks whether the idea of repealing Lebanon's law boycotting Israel has become a new political obstacle or has been shelved because conditions do not suit it, and places it in history: the Arab League boycott office of 1951, effective at first, then eroded by inter-Arab disputes, the 1973 war and Egypt's path after Sadat's visit to Jerusalem.\n\nLebanon, he notes, still applies its 1955 law; many breached it during the Israeli occupations, yet no major political force ever made it an issue. It resurfaced with reports of a US request, backed by Ambassador Michel Issa, who called repeal a confidence-building step while overlooking that the Penal Code also criminalises dealings with Israel.\n\nSpeaker Nabih Berri rejected the idea outright, with support from many blocs. Jaber argues that the timing is wrong, the justifications weak and that trust is not built this way while Israel offers nothing in return. Washington, he writes, is rushing Lebanon onto a track shaped by the regional war, and even debating repeal could inflame the street. Since Lebanon is in no peace process and Israel still occupies Lebanese land, repeal would be a concession without return.",
     "ar": "يتساءل جابر هل صار طرح إلغاء قانون مقاطعة إسرائيل عقبة سياسية جديدة أم طُوي لأنّ الظروف لا تناسبه، ويضعه في سياقه التاريخي: مكتب المقاطعة الذي أنشأته جامعة الدول العربية عام 1951، وكان فعّالًا في البداية ثم تآكل بفعل الخلافات العربية وحرب 1973 ومسار مصر بعد زيارة السادات للقدس.\n\nويلاحظ أنّ لبنان ما زال يطبّق قانون 1955، وأنّ كثيرين خرقوه في زمن الاحتلالات الإسرائيلية، لكنّ أي قوة سياسية كبرى لم تجعله قضية. وقد عاد الموضوع إلى الواجهة مع أنباء عن طلب أميركي دعمه السفير ميشال عيسى الذي وصف الإلغاء بأنه خطوة لبناء الثقة، متجاهلًا أنّ قانون العقوبات يجرّم بدوره التعامل مع إسرائيل.\n\nورفض رئيس مجلس النواب نبيه بري الفكرة فورًا، بتأييد من كتل كثيرة. ويرى جابر أنّ التوقيت خاطئ والمبررات ضعيفة، وأنّ الثقة لا تُبنى بهذه الطريقة فيما لا تقدّم إسرائيل أي خطوة مقابلة. ويكتب أنّ واشنطن تستعجل إدخال لبنان في مسار ترسمه الحرب الإقليمية، وأنّ مجرد النقاش في الإلغاء قد يؤجّج الشارع. وبما أنّ لبنان ليس في عملية سلام وإسرائيل ما زالت تحتل أرضًا لبنانية، فالإلغاء تنازل بلا مقابل."
+   }
+  },
+  {
+   "id": "20261218-joe-hammoura-no-tripartism-lebanon-arms-street",
+   "slug": "joe-hammoura-no-tripartism-lebanon-arms-street",
+   "date": "2026-12-18",
+   "writer": "joe-hammoura",
+   "type": "analysis",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "No tripartism in Lebanon... neither by arms nor by the street",
+    "ar": "لا مثالثة في لبنان... لا بالسلاح ولا بالشارع"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/376374/%D9%84%D8%A7-%D9%85%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D9%81%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%84%D8%A7-%D8%A8%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D9%88%D9%84%D8%A7-%D8%A8%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D8%B9",
+   "summary": {
+    "en": "Hammoura argues that renewed talk of turning Lebanon's system into a tripartite one, revived by protests of Hezbollah supporters, is unrealistic, and distinguishes the wish to redistribute power from the capacity to impose it.\n\nEven at its peak, he writes, Hezbollah won only the \"third signature\" through the Finance Ministry at Doha in 2008 and could not change the system's core; it cannot demand a full re-foundation now. A community's desire does not make a system, and protests and slogans cannot impose a national settlement. The war in the south, he adds, left the party without the standing to claim more of the state, and the tripartite idea has been buried.\n\nHistory shows, he notes, that Lebanon's formulas, from the emirate to Taif, came out of wars and regional upheavals. Christians will not give up parity and Sunnis will not accept a rebalancing at their expense, as leaders' insistence on Taif shows. He concludes that one group cannot re-found Lebanon and that the street cannot force constitutional change.",
+    "ar": "يرى حمورة أن الحديث المتجدّد عن تحويل النظام اللبناني إلى المثالثة، الذي أعادته احتجاجات مناصري حزب الله، غير واقعي، ويميّز بين الرغبة في إعادة توزيع السلطة والقدرة على فرضها.\n\nفحتى في ذروة قوته، يكتب، لم ينل الحزب في الدوحة عام ٢٠٠٨ سوى «التوقيع الثالث» عبر وزارة المال، وعجز عن تغيير جوهر النظام، فلا يمكنه اليوم المطالبة بإعادة تأسيس كاملة. فرغبة طائفة لا تصنع نظاماً، والتظاهرات والشعارات لا تفرض تسوية وطنية. ويضيف أن الحرب في الجنوب جرّدت الحزب من الموقع الذي يتيح له المطالبة بحصة أكبر من الدولة، وأن فكرة المثالثة دُفنت.\n\nويلفت إلى أن صيغ لبنان، من الإمارة إلى الطائف، وُلدت من حروب وتحوّلات إقليمية كبرى. فالمسيحيون لن يتخلّوا عن المناصفة، والسنّة لن يقبلوا بإعادة توازن على حسابهم، كما يدلّ تمسّك القادة بالطائف. ويخلص إلى أن فئة واحدة لا تستطيع إعادة تأسيس لبنان، وأن الشارع لا يفرض تعديلاً دستورياً."
    }
   },
   {
@@ -1208,6 +1388,85 @@
    }
   },
   {
+   "id": "20261218-elizabeth-hagedorn-israel-new-government-trump-saudi-normalization",
+   "slug": "elizabeth-hagedorn-israel-new-government-trump-saudi-normalization",
+   "date": "2026-12-18",
+   "writer": "elizabeth-hagedorn",
+   "type": "analysis",
+   "theater": "saudi",
+   "lang": "en",
+   "title": {
+    "en": "Israel's new government gives Trump fresh shot at Saudi normalization deal",
+    "ar": "حكومة إسرائيل الجديدة تمنح ترامب فرصة جديدة لاتفاق تطبيع مع السعودية"
+   },
+   "outlet": {
+    "en": "Al-Monitor",
+    "ar": "المونيتور"
+   },
+   "url": "https://www.al-monitor.com/originals/2026/12/israels-new-government-gives-trump-fresh-shot-saudi-normalization-deal?gift_code=-7P7BvkF4J7_89GrNVrU540GKt8",
+   "summary": {
+    "en": "Hagedorn writes that President Trump wants a Saudi-Israeli normalization deal before leaving office and that analysts see an opening. Crown Prince Mohammed bin Salman ties joining the Abraham Accords to a clear path to a two-state solution, which collides with Israeli resistance hardened since 7 October.\n\nTwo factors work in Trump's favour, she reports. Prime Minister Gadi Eisenkot has promised to curb settler violence and implement the Gaza plan, making him an easier partner for Arab governments; former ambassador Daniel Shapiro sees room for interim steps such as exchanges, public visits and CENTCOM-led exercises. And the pending US-Saudi civil nuclear agreement gives Washington leverage; the Wall Street Journal reported that Trump is holding it up pending normalization.\n\nThe obstacles are domestic on both sides: Saudi public opposition and the Kingdom's Islamic standing, and an Israeli coalition and public that reject statehood. Ghaith al-Omari expects Eisenkot to stabilise the Palestinian Authority but not go near a state, which is not enough for Riyadh.",
+    "ar": "تكتب هاغدورن أن الرئيس ترامب يريد اتفاق تطبيع سعودياً–إسرائيلياً قبل مغادرته المنصب، وأن محللين يرون نافذة لذلك. فولي العهد الأمير محمد بن سلمان يربط الانضمام إلى اتفاقات أبراهام بمسار واضح نحو حل الدولتين، وهو ما يصطدم برفض إسرائيلي تصلّب منذ ٧ تشرين الأول.\n\nوتورد عاملين يعملان لمصلحة ترامب: تعهّد رئيس الحكومة غادي آيزنكوت كبح عنف المستوطنين وتنفيذ خطة غزة، ما يجعله شريكاً أسهل للحكومات العربية، ويرى السفير السابق دانيال شابيرو مجالاً لخطوات مرحلية كالتبادلات والزيارات العلنية ومناورات بقيادة القيادة المركزية الأميركية؛ واتفاق التعاون النووي المدني الأميركي–السعودي المعلّق الذي يمنح واشنطن ورقة ضغط، إذ أفادت وول ستريت جورنال بأن ترامب يؤخّره إلى حين التطبيع.\n\nأما العقبات فداخلية لدى الطرفين: معارضة الرأي العام السعودي ومكانة المملكة الإسلامية، وائتلاف وجمهور إسرائيليان يرفضان الدولة. ويتوقع غيث العمري أن تعمل حكومة آيزنكوت على تثبيت السلطة الفلسطينية من دون الاقتراب من الدولة، وهو ما لا يكفي الرياض."
+   },
+   "quote": {
+    "text": "President Donald Trump is eyeing a historic Saudi-Israeli normalization deal before he leaves office.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261218-ben-caspit-eisenkot-team-entered-netanyahu-former-office",
+   "slug": "ben-caspit-eisenkot-team-entered-netanyahu-former-office",
+   "date": "2026-12-18",
+   "writer": "ben-caspit",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "Eisenkot and his team entered Netanyahu's former office and saw black: \"Their jaws dropped\"",
+    "ar": "آيزنكوت وفريقه دخلوا مكتب نتنياهو السابق فأظلمت الدنيا في أعينهم: «سقطت فكوكهم»"
+   },
+   "outlet": {
+    "en": "Maariv",
+    "ar": "معاريف"
+   },
+   "url": "https://www.maariv.co.il/news/opinions/article-1399936",
+   "summary": {
+    "en": "Caspit argues that Benjamin Netanyahu left Gadi Eisenkot a \"scorched earth\" in every ministry, worse than what Bennett, Lapid and Gantz found in 2021, and that, in hindsight, Bennett's break only helped Eisenkot take office.\n\nHe contends that Netanyahu's camp is trying to ignite Jewish-Arab violence, a repeat of Guardian of the Walls, to break the Arab MKs who pledged not to topple the government. The protests, he writes, target Arab citizens although the government has yet to make any concession; the Haredim, who broke with Netanyahu's bloc, recoil at the scenes.\n\nCaspit describes a Prime Minister's Office stripped bare, drawers and cabinets emptied, outgoing staff refusing a handover, and lists Eisenkot's method: move fast inside the office, replacing appointees at once, and move slowly before the public. He closes with attacks on Itamar Ben-Gvir, a Channel 14 presenter, Avishai Ben Haim and Gideon Sa'ar, whose public jab at an old friend he reads as a warning to all who trust him.",
+    "ar": "يرى كسبيت أن بنيامين نتنياهو ترك لغادي آيزنكوت «أرضاً محروقة» في كل الوزارات، أسوأ مما وجده بينيت ولابيد وغانتس عام ٢٠٢١، وأن انشقاق بينيت لم يفعل، بأثر رجعي، سوى مساعدة آيزنكوت على تولّي المنصب.\n\nويعتبر أن معسكر نتنياهو يسعى إلى إشعال عنف بين اليهود والعرب، على غرار «حارس الأسوار»، لكسر عزيمة النواب العرب الذين تعهّدوا عدم إسقاط الحكومة. فالاحتجاجات، بحسبه، تستهدف المواطنين العرب مع أن الحكومة لم تقدّم بعد أي تنازل، فيما يرتدّ الحريديم الذين انفصلوا عن كتلة نتنياهو من هذه المشاهد.\n\nويصف كسبيت مكتب رئيس الحكومة وقد أُفرغ تماماً، أدراجاً وخزائن، مع رفض الموظفين المغادرين تسليم مهامهم، ويعرض أسلوب آيزنكوت: سرعة في الداخل باستبدال المعيّنين فوراً، وتمهّل أمام الجمهور. ويختم بهجوم على إيتمار بن غفير ومقدّمة في القناة ١٤ وأفيشاي بن حاييم وجدعون ساعر، ويقرأ في تهكّم ساعر العلني على صديق قديم تحذيراً لكل من يثق به."
+   },
+   "quote": {
+    "text": "בנימין נתניהו השאיר לגדי איזנקוט אדמה חרוכה",
+    "lang": "he"
+   },
+   "orig_title": "איזנקוט ואנשיו נכנסו ללשכה לשעבר של נתניהו וראו שחור בעיניים: \"נשמטו לסתותיהם\""
+  },
+  {
+   "id": "20261218-armenak-tokmajyan-connectivity-isnt-prosperity",
+   "slug": "armenak-tokmajyan-connectivity-isnt-prosperity",
+   "date": "2026-12-18",
+   "writer": "armenak-tokmajyan",
+   "type": "analysis",
+   "theater": "syria",
+   "lang": "en",
+   "title": {
+    "en": "When connectivity isn't prosperity",
+    "ar": "عندما لا يعني الربط ازدهاراً"
+   },
+   "outlet": {
+    "en": "Carnegie Endowment for International Peace",
+    "ar": "مؤسسة كارنيغي للسلام الدولي"
+   },
+   "url": "https://carnegieendowment.org/middle-east/diwan/2026/12/when-connectivity-isnt-prosperity",
+   "summary": {
+    "en": "Tokmajyan argues that connectivity should be judged by where along a route economic value is generated and who benefits, and uses the Syria-Jordan border to show that booming trade brings little to borderland communities.\n\nSince Assad's fall, he notes, traffic through the Nassib-Jaber crossing hit a record 383,000 trucks in 2025 and bilateral trade neared $1 billion. Yet transit trucks are designed to pass through quickly, leaving fees mainly to the Jordanian state; cement, nearly half of Jordan's domestic exports to Syria, benefits large producers and the budget; and reexports such as new vehicles yield limited, one-off gains.\n\nWhat has nearly vanished, he writes, is the small-scale trade of Ramtha's bahhara drivers, whose tolerated semi-formal traffic through the Ramtha-Daraa crossing spread cheap Syrian goods and livelihoods across northern Jordan. Connectivity, he concludes, should do more than fill state coffers and move goods.",
+    "ar": "يرى توكماجيان أن الربط الإقليمي يُقاس بموضع توليد القيمة الاقتصادية على الطريق وبمن يستفيد منها، ويتّخذ الحدود السورية–الأردنية مثالاً على أن ازدهار التجارة لا يعود إلا بالقليل على مجتمعات الحدود.\n\nفمنذ سقوط الأسد، بحسبه، بلغ عبور الشاحنات في معبر نصيب–جابر رقماً قياسياً هو ٣٨٣ ألف شاحنة عام ٢٠٢٥، واقتربت التجارة الثنائية من مليار دولار. غير أن شاحنات الترانزيت مصمّمة لتعبر سريعاً، فتذهب الرسوم أساساً إلى الدولة الأردنية؛ والإسمنت، قرابة نصف الصادرات الأردنية المحلية إلى سوريا، يفيد كبار المنتجين والخزينة؛ وإعادة التصدير، كالسيارات الجديدة، تدرّ مكاسب محدودة لمرة واحدة.\n\nويكتب أن ما كاد يختفي هو التجارة الصغيرة لسائقي «البحّارة» من الرمثا، الذين نشرت حركتهم شبه الرسمية المتسامَح معها عبر معبر الرمثا–درعا سلعاً سورية رخيصة وأرزاقاً في شمال الأردن. ويخلص إلى أن الربط يجب أن يفعل أكثر من ملء خزائن الدولة ونقل البضائع."
+   },
+   "quote": {
+    "text": "But connectivity should do more than fill state coffers and facilitate the movement of goods.",
+    "lang": "en"
+   }
+  },
+  {
    "id": "20261218-al-khaleej-editorial-settler-terrorism-crosses-red-lines",
    "slug": "al-khaleej-editorial-settler-terrorism-crosses-red-lines",
    "date": "2026-12-18",
@@ -1230,6 +1489,32 @@
    }
   },
   {
+   "id": "20261218-ahmed-nagi-yemen-war-houthis-tighten-siege-taiz",
+   "slug": "ahmed-nagi-yemen-war-houthis-tighten-siege-taiz",
+   "date": "2026-12-18",
+   "writer": "ahmed-nagi",
+   "type": "analysis",
+   "theater": "gulf",
+   "lang": "en",
+   "title": {
+    "en": "Yemen at war: The Houthis tighten their siege on Taiz",
+    "ar": "اليمن في الحرب: الحوثيون يشدّدون حصارهم على تعز"
+   },
+   "outlet": {
+    "en": "International Crisis Group",
+    "ar": "مجموعة الأزمات الدولية"
+   },
+   "url": "https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz",
+   "summary": {
+    "en": "Nagi writes that the conflict between Saudi Arabia and the Yemeni government on one side and the Houthis on the other has again become open warfare, with ground combat and cross-border missile and drone fire. The Houthis have made major gains and hit targets in the Kingdom but cannot turn them into a decisive victory, while an expanded Saudi air campaign has not forced them to stand down; both sides rely on military pressure to strengthen their hand in future talks.\n\nTaiz, he argues, is now the primary front. Since their September offensive took Mokha and the approaches to Bab al-Mandab, the Houthis hold almost the whole governorate; only Taiz city, about 4 percent of its territory, remains with the government, fully encircled. The city matters as a crossroads between north, south, east and west, and as a symbol of resistance to the Houthis since 2015.\n\nThe siege, he notes, is causing shortages, price rises and collapsing services. He urges the Houthis to loosen their chokehold, all sides to open humanitarian corridors, and regional states to back the UN envoy.",
+    "ar": "يكتب ناجي أن الصراع بين السعودية والحكومة اليمنية من جهة والحوثيين من جهة أخرى عاد حرباً مفتوحة، بمعارك برية وقصف صاروخي ومسيّرات عبر الحدود. فقد حقّق الحوثيون مكاسب كبيرة وأصابوا أهدافاً في المملكة لكنهم عجزوا عن تحويلها إلى نصر حاسم، فيما لم تجبرهم الحملة الجوية السعودية الموسّعة على التراجع، ويعوّل الطرفان على الضغط العسكري لتعزيز موقعهما في أي مفاوضات مقبلة.\n\nويرى أن تعز باتت الجبهة الرئيسية. فمنذ هجومهم في أيلول الذي أسقط المخا ومداخل باب المندب، يسيطر الحوثيون على المحافظة كلها تقريباً، ولم يبقَ بيد الحكومة سوى مدينة تعز، نحو ٤ في المئة من مساحتها، وهي مطوّقة بالكامل. وتكتسب المدينة أهميتها من موقعها عقدةً بين الشمال والجنوب والشرق والغرب، ومن رمزيتها في مقاومة الحوثيين منذ ٢٠١٥.\n\nويلفت إلى أن الحصار يسبّب نقصاً في السلع وارتفاعاً في الأسعار وانهياراً في الخدمات، ويدعو الحوثيين إلى تخفيف قبضتهم، وجميع الأطراف إلى فتح ممرات إنسانية، والدول الإقليمية إلى دعم المبعوث الأممي."
+   },
+   "quote": {
+    "text": "Today, the city is fully encircled by Houthi forces, which sit on all the access routes, and thus control the movement of people and goods in and out.",
+    "lang": "en"
+   }
+  },
+  {
    "id": "20261218-abdulaziz-al-abdullatif-iraq-between-two-eras",
    "slug": "abdulaziz-al-abdullatif-iraq-between-two-eras",
    "date": "2026-12-18",
@@ -1249,6 +1534,32 @@
    "summary": {
     "en": "Al-Abdullatif opens with the Marshall Plan and Germany's recovery, which he attributes to surviving knowledge and industry and to economic and institutional reform, and applies the lesson to an Iraq divided between nostalgia for the old regime, defence of the current one and a wish to move beyond both.\n\nHe relies on World Bank figures: GDP per capita at constant prices stood at $4,173 in 2000, $3,661 in 2002 under sanctions and $2,250 in 2003, and reached only $4,005 in 2025. The population grew by more than 80 percent, from about 26 million in 2002 to 47 million in 2025, with some 2.3 million Iraqis abroad. Oil revenues approached $100 billion in 2024, yet sectarian quotas, poor management and corruption squandered them, and he fears corruption is becoming permanent. He also calls for auditing two decades of naturalisation records.\n\nHe argues that later governments did not close the chapters of the past, leaving Iraq weaker against regional expansionist projects, and that Iraqis abroad, including about 170,000 in the UAE, show the problem is management, not capability. He proposes studying a constitutional presidential system with a directly elected president, an independent judiciary and accountability, and hopes 2027 brings sovereignty, citizenship and an end to sectarianism.",
     "ar": "يفتتح العبداللطيف بخطة مارشال ونهوض ألمانيا الذي يردّه إلى بقاء المعرفة والقاعدة الصناعية وإلى الإصلاح الاقتصادي والمؤسسي، ثم يطبّق الدرس على عراق منقسم بين الحنين إلى النظام السابق والدفاع عن النظام الحالي والرغبة في تجاوزهما معًا.\n\nويعتمد على أرقام البنك الدولي: بلغ نصيب الفرد من الناتج المحلي بالأسعار الثابتة 4173 دولارًا عام 2000، و3661 عام 2002 في ظل العقوبات، و2250 عام 2003، ولم يتجاوز 4005 دولارات عام 2025. وارتفع عدد السكان بأكثر من 80% من نحو 26 مليونًا عام 2002 إلى 47 مليونًا عام 2025، فيما يعيش نحو 2.3 مليون عراقي في الخارج. واقتربت الإيرادات النفطية من 100 مليار دولار عام 2024، لكنّ المحاصصة الطائفية وسوء الإدارة والفساد بدّدتها، وهو يخشى أن يصير الفساد دائمًا. ويدعو كذلك إلى تدقيق سجلات التجنيس خلال عقدين.\n\nويرى أنّ الحكومات اللاحقة لم تطوِ صفحات الماضي، ما أضعف العراق أمام المشاريع التوسعية في الإقليم، وأنّ العراقيين في الخارج، ومنهم نحو 170 ألفًا في الإمارات، يثبتون أنّ المشكلة في الإدارة لا في القدرات. ويقترح دراسة نظام رئاسي دستوري برئيس منتخب مباشرة وقضاء مستقل ومساءلة، ويأمل أن يحمل عام 2027 السيادة والمواطنة ونهاية الطائفية."
+   }
+  },
+  {
+   "id": "20261217-tarek-mitri-lebanon-restoring-sovereignty-securing-justice",
+   "slug": "tarek-mitri-lebanon-restoring-sovereignty-securing-justice",
+   "date": "2026-12-17",
+   "writer": "tarek-mitri",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "en",
+   "title": {
+    "en": "Lebanon: Restoring sovereignty and securing justice",
+    "ar": "لبنان: استعادة السيادة وتحقيق العدالة"
+   },
+   "outlet": {
+    "en": "Al Jazeera",
+    "ar": "الجزيرة"
+   },
+   "url": "https://www.aljazeera.com/opinions/2026/12/17/lebanon-restoring-sovereignty-and-securing-justice",
+   "summary": {
+    "en": "Mitri argues that the UN human rights office's assessment report on Lebanon must open a path to accountability, civilian protection and the return of the displaced, not merely document violations since 2 March 2026. He cites its finding of reasonable grounds to believe Israeli forces committed war crimes and crimes against humanity, the forced displacement of at least 200,000 people and the destruction of at least 23,000 homes in 60 villages, and Health Ministry figures of 4,390 killed.\n\nIsraeli statements and practice, he writes, point to an intent to empty some 700 square kilometres of the south, which security claims cannot justify. The government's commitment to extend state authority and a state monopoly on arms is inseparable from its right to sovereignty against external aggression.\n\nHe calls on the international community to end the attacks and secure Israel's full withdrawal, raises Lebanese detainees held incommunicado, and says Lebanon must incorporate war crimes into domestic law, build judicial cooperation, debate ICC jurisdiction and document violations.",
+    "ar": "يرى متري أن تقرير بعثة التقييم التابعة لمفوضية الأمم المتحدة لحقوق الإنسان بشأن لبنان يجب أن يفتح طريق المساءلة وحماية المدنيين وعودة النازحين، لا أن يكتفي بتوثيق الانتهاكات منذ ٢ آذار ٢٠٢٦. ويستشهد بخلاصته وجود أسباب معقولة للاعتقاد بأن القوات الإسرائيلية ارتكبت جرائم حرب وجرائم ضد الإنسانية، وبتهجير ٢٠٠ ألف مدني على الأقل وتدمير ٢٣ ألف منزل على الأقل في ٦٠ قرية، وبأرقام وزارة الصحة عن ٤٣٩٠ قتيلاً.\n\nويكتب أن التصريحات والممارسات الإسرائيلية تدلّ على نية إخلاء نحو ٧٠٠ كيلومتر مربع من الجنوب، وهو ما لا تبرّره الذرائع الأمنية، وأن التزام الحكومة بسط سلطة الدولة وحصر السلاح بيدها لا ينفصل عن حقها في السيادة بوجه العدوان الخارجي.\n\nويدعو المجتمع الدولي إلى وقف الاعتداءات وضمان الانسحاب الإسرائيلي الكامل، ويثير قضية المعتقلين اللبنانيين المجهول مصيرهم، ويرى أن على لبنان إدراج جرائم الحرب في قانونه الوطني وتطوير التعاون القضائي ومناقشة اختصاص المحكمة الجنائية الدولية وتوثيق الانتهاكات."
+   },
+   "quote": {
+    "text": "The restoration of full state authority at home is inseparable from the state’s right to exercise its sovereignty in the face of external aggression.",
+    "lang": "en"
    }
   },
   {
@@ -1458,6 +1769,32 @@
    "quote": {
     "text": "נתניהו משחק משחק כפול מסוכן - ביד אחת הוא מבעיר את הרחובות עם דברי הסתה חסרי בסיס ונטולי רסן, וביד השנייה הוא מגנה אותם בניסיון לרחוץ בניקיון כפיו.",
     "lang": "he"
+   }
+  },
+  {
+   "id": "20261217-caitlin-talmadge-restore-sustain-access-strait-hormuz",
+   "slug": "caitlin-talmadge-restore-sustain-access-strait-hormuz",
+   "date": "2026-12-17",
+   "writer": "caitlin-talmadge",
+   "type": "analysis",
+   "theater": "iran",
+   "lang": "en",
+   "title": {
+    "en": "What would it take to restore and sustain access to the Strait of Hormuz?",
+    "ar": "ما الذي يتطلّبه استعادة الوصول إلى مضيق هرمز وضمان استمراره؟"
+   },
+   "outlet": {
+    "en": "Brookings Institution",
+    "ar": "معهد بروكينغز"
+   },
+   "url": "https://www.brookings.edu/articles/what-would-it-take-to-restore-and-sustain-access-to-the-strait-of-hormuz/",
+   "summary": {
+    "en": "Talmadge argues that three conditions now form a new status quo around the Strait of Hormuz. After Operation Epic Fury, Iran likely sees US and Israeli aims as unlimited and believes it is fighting for regime survival, widening the risks it will take. Iran has shown it can sustain a threat to shipping through geography, indigenous production, decentralised command and preparation. And US kinetic options are poor: air strikes erode capabilities that Iran regenerates, while occupying the coast would mean a quagmire and wider escalation.\n\nA durable reopening, she concludes, must have Iranian consent. That will require coercion, perhaps through the blockade, rather than brute force; it also requires credible assurances that compliance will reduce US pressure on the regime, on which Washington should spend as much effort as on strike planning. Finally, the United States should reduce Iran's leverage by developing alternative export routes out of the Gulf and prepare for Iranian escalation in response to pressure.",
+    "ar": "ترى تالمادج أن ثلاثة شروط باتت تشكّل وضعاً قائماً جديداً حول مضيق هرمز. فبعد عملية «الغضب الملحمي» باتت إيران على الأرجح ترى أهداف واشنطن وإسرائيل بلا حدود، وتعتقد أنها تقاتل من أجل بقاء النظام، ما يوسّع المخاطر التي تقبل بها. وقد أثبتت قدرتها على إدامة التهديد للملاحة بفضل الجغرافيا والإنتاج المحلي والقيادة اللامركزية والإعداد المسبق. أما الخيارات العسكرية الأميركية فسيّئة: الضربات الجوية تستنزف قدرات تعيد إيران بناءها، واحتلال الساحل يعني مستنقعاً وتصعيداً أوسع.\n\nوتخلص إلى أن أي إعادة فتح دائمة تتطلّب موافقة إيرانية، ما يستلزم إكراهاً، ربما عبر الحصار، لا فرضاً بالقوة، كما يستلزم ضمانات موثوقة بأن الامتثال سيخفّف الضغط الأميركي على النظام، وعلى واشنطن أن تبذل في ذلك جهداً يعادل جهدها في التخطيط للضربات. وأخيراً على الولايات المتحدة تقليص ورقة إيران بتطوير طرق تصدير بديلة من الخليج، والاستعداد لتصعيد إيراني رداً على الضغط."
+   },
+   "quote": {
+    "text": "Without credible assurances of U.S. restraint, Iran has no incentive to refrain from exercising its leverage over the strait.",
+    "lang": "en"
    }
   },
   {
