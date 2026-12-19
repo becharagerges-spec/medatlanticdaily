@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-18T22:07:37Z",
+ "updated": "2026-12-19T00:07:08Z",
  "items": [
+  {
+   "id": "20261218-2242-us-soldier-polymarket-maduro",
+   "time": "2026-12-18T22:42:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "A Manhattan federal jury convicts US Special Forces soldier Gannon Van Dyke of wire fraud over Polymarket bets on Maduro's capture, acquitting him on four other counts.",
+   "ar": "هيئة محلفين فدرالية في مانهاتن تدين جندي القوات الخاصة الأميركية غانون فان دايك بالاحتيال الإلكتروني بسبب رهانات على «بوليماركت» حول القبض على مادورو، وتبرّئه من أربع تهم أخرى.",
+   "source": {
+    "name": "AP",
+    "url": "https://www.ksat.com/news/2026/12/18/us-soldier-convicted-of-wire-fraud-in-case-involving-polymarket-bets-on-maduros-ouster-in-venezuela/"
+   }
+  },
   {
    "id": "20261218-2134-mangione-sentenced",
    "time": "2026-12-18T21:34:00Z",
@@ -11,6 +23,18 @@
    "source": {
     "name": "AP",
     "url": "https://apnews.com/article/mangione-thompson-unitedhealthcare-ceo-killing-ee1e853f43af4cd3f3f21c3b84447299"
+   }
+  },
+  {
+   "id": "20261218-2117-gaza-shejaiya-two-teens",
+   "time": "2026-12-18T21:17:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Palestinian media say an Israeli strike in Shejaiya, east of Gaza City, killed two boys aged 15 and 13; the Israeli army says it hit suspects who crossed the ceasefire line.",
+   "ar": "وسائل إعلام فلسطينية تقول إن غارة إسرائيلية في الشجاعية شرق مدينة غزة قتلت فتيين في الخامسة عشرة والثالثة عشرة، والجيش الإسرائيلي يقول إنه استهدف مشتبهين عبروا خط وقف إطلاق النار.",
+   "source": {
+    "name": "WAFA",
+    "url": "https://english.wafa.ps/Pages/Details/177933"
    }
   },
   {
@@ -1626,53 +1650,6 @@
    "source": {
     "name": "Gray News",
     "url": "https://www.alaskasnewssource.com/2026/12/16/trump-says-he-believes-putin-wants-end-war-ukraine/"
-   }
-  },
-  {
-   "id": "20261215-2310-houthis-six-saudi-attacks",
-   "time": "2026-12-15T23:10:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Houthi military spokesman Yahya Saree claims six attacks on Saudi Arabia, targeting a Riyadh tower, refinery and power station, Jeddah port, a Jubail petrochemical plant and a Jazan camp.",
-   "ar": "المتحدث العسكري باسم الحوثيين يحيى سريع يعلن تنفيذ ست هجمات على السعودية استهدفت برجاً ومصفاة ومحطة كهرباء في الرياض وميناء جدة ومصنعاً للبتروكيماويات في الجبيل ومعسكراً في جازان.",
-   "source": {
-    "name": "The New Arab",
-    "url": "https://www.newarab.com/news/yemens-houthis-say-launched-six-attacks-saudi-arabia"
-   }
-  },
-  {
-   "id": "20261215-2236-board-of-peace-netanyahu-agreed",
-   "time": "2026-12-15T22:36:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Trump's Board of Peace says Israel agreed to its 20-point Gaza plan under Netanyahu, after Likud accused Prime Minister Gadi Eisenkot of 'capitulating' over training Palestinian police recruits.",
-   "ar": "«مجلس السلام» الذي يرعاه ترامب يقول إن إسرائيل وافقت على خطته لغزة من 20 بنداً في عهد نتنياهو، بعدما اتّهم الليكود رئيس الوزراء غادي آيزنكوت بـ«الاستسلام» في ملف تدريب عناصر شرطة فلسطينية.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/board-of-peace-says-netanyahu-already-agreed-to-its-gaza-plan-after-he-accused-eisenkot-of-capitulating"
-   }
-  },
-  {
-   "id": "20261215-2213-comey-grand-jury-declined",
-   "time": "2026-12-15T22:13:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "A federal grand jury declined last week to indict former FBI Director James Comey in the classified leak case, a prosecutor tells a judge.",
-   "ar": "هيئة محلفين فدرالية رفضت الأسبوع الماضي توجيه اتهام إلى مدير مكتب التحقيقات الفدرالي السابق جيمس كومي في قضية تسريب معلومات سرّية، وفق ما أبلغ مدّعٍ عام القاضي.",
-   "source": {
-    "name": "AP"
-   }
-  },
-  {
-   "id": "20261215-2208-house-ndaa-fails",
-   "time": "2026-12-15T22:08:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The House rejects, 212 to 216, a procedural vote to open debate on the $1.14 trillion defence policy bill, as four Republicans join Democrats, leaving the bill likely dead this Congress.",
-   "ar": "مجلس النواب الأميركي يرفض بـ216 صوتاً مقابل 212 تصويتاً إجرائياً لفتح النقاش في مشروع قانون السياسة الدفاعية البالغ 1.14 تريليون دولار، بعد انضمام أربعة جمهوريين إلى الديمقراطيين، ما يرجّح سقوطه في هذه الدورة.",
-   "source": {
-    "name": "Breaking Defense",
-    "url": "https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill/"
    }
   }
  ]
