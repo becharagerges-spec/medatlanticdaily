@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-19T08:06:45Z",
+ "updated": "2026-12-19T09:07:04Z",
  "items": [
+  {
+   "id": "20261219-0755-west-bank-alert-closures",
+   "time": "2026-12-19T07:55:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israel's army reinforces West Bank forces and shuts entrances to Ramallah, Nablus, Qalqilya, Salfit and Tubas, citing security threats; Channel 12 says intelligence warned of a possible large attack.",
+   "ar": "الجيش الإسرائيلي يعزّز قواته في الضفة الغربية ويغلق مداخل رام الله ونابلس وقلقيلية وسلفيت وطوباس متذرّعاً بتهديدات أمنية، والقناة 12 تقول إن الاستخبارات حذّرت من هجوم واسع محتمل.",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank"
+   }
+  },
   {
    "id": "20261219-0600-gaza-maghazi-strike",
    "time": "2026-12-19T06:00:00Z",
@@ -47,6 +59,18 @@
    "source": {
     "name": "IANS via Telangana Today",
     "url": "https://telanganatoday.com/iran-says-tankers-hit-naval-mines-2"
+   }
+  },
+  {
+   "id": "20261219-0230-iran-500-weapons-seized",
+   "time": "2026-12-19T02:30:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Intelligence Ministry says it seized nearly 500 smuggled weapons over the past month and accuses the United States of arming dissidents, per Iranian state media.",
+   "ar": "وزارة الاستخبارات الإيرانية تقول إنها ضبطت نحو 500 قطعة سلاح مهرّبة خلال الشهر الماضي وتتهم الولايات المتحدة بتسليح معارضين، بحسب الإعلام الرسمي الإيراني.",
+   "source": {
+    "name": "Iranian state media via Al Jazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
    }
   },
   {
