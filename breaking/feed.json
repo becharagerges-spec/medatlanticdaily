@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-19T12:08:04Z",
+ "updated": "2026-12-19T13:08:13Z",
  "items": [
+  {
+   "id": "20261219-1236-south-lebanon-drone-car-two-killed",
+   "time": "2026-12-19T12:36:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "An Israeli drone strike on a car in south Lebanon kills two people, Lebanon's National News Agency says; Israel's army says it is checking the report.",
+   "ar": "غارة بمسيّرة إسرائيلية على سيارة في جنوب لبنان تقتل شخصين، بحسب الوكالة الوطنية للإعلام؛ والجيش الإسرائيلي يقول إنه يتحقّق من الخبر.",
+   "source": {
+    "name": "AFP via Arab News",
+    "url": "https://www.arabnews.com/middle-east/israeli-strike-kills-two-in-southern-lebanon-state-media-3017068"
+   }
+  },
+  {
+   "id": "20261219-1202-iran-army-offensive-blockade-warning",
+   "time": "2026-12-19T12:02:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iranian army strategist Brig. Gen. Ahmadreza Pourdastan says operations against the US naval blockade have begun and warns US vessels in the region will become targets if it continues, per Fars.",
+   "ar": "العميد أحمد رضا بوردستان من الجيش الإيراني يقول إن عمليات التصدّي للحصار البحري الأميركي بدأت، ويحذّر من أن السفن الأميركية في المنطقة ستصبح أهدافاً إذا استمر، بحسب «فارس».",
+   "source": {
+    "name": "Asharq Al-Awsat",
+    "url": "https://english.aawsat.com/world/5354522-iran-warns-offensive-operations-counter-us-naval-blockade"
+   }
+  },
   {
    "id": "20261219-1006-ukraine-daily-toll-8-killed",
    "time": "2026-12-19T10:06:00Z",
@@ -54,11 +78,11 @@
    "time": "2026-12-19T06:00:00Z",
    "theater": "israel",
    "status": "confirmed",
-   "en": "An Israeli strike on Gaza's Maghazi camp kills a woman and a 15-year-old girl, health officials say; Israel's army says it targeted a Hamas militant and is reviewing the strike.",
-   "ar": "غارة إسرائيلية على مخيم المغازي في غزة تقتل امرأة وفتاة في الخامسة عشرة، بحسب مسؤولين صحيين؛ والجيش الإسرائيلي يقول إنه استهدف مسلحاً من حماس ويراجع نتائج الغارة.",
+   "en": "The toll from an Israeli strike on Gaza's Maghazi camp rises to 3, a father, mother and 14-year-old daughter, hospital officials say; Israel's army says it targeted a militant and is reviewing the strike.",
+   "ar": "حصيلة الغارة الإسرائيلية على مخيم المغازي في غزة ترتفع إلى 3 قتلى، أب وأم وابنتهما ابنة 14 عاماً، بحسب مسؤولي المستشفى؛ والجيش الإسرائيلي يقول إنه استهدف مسلحاً ويراجع نتائج الغارة.",
    "source": {
-    "name": "AP",
-    "url": "https://www.wsls.com/news/world/2026/12/19/israeli-strike-kills-2-in-gaza-as-army-ramps-up-forces-in-west-bank-and-other-mideast-news/"
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/death-toll-from-central-gaza-strike-targeting-terror-operative-rises-to-3/"
    }
   },
   {
@@ -1579,41 +1603,6 @@
    "source": {
     "name": "Gulf News",
     "url": "https://gulfnews.com/uae/middle-east-conflict-key-updates-for-uae-residents-this-evening-december-16-1.500786384"
-   }
-  },
-  {
-   "id": "20261216-1305-burnham-bank-cyber-warning",
-   "time": "2026-12-16T13:05:00Z",
-   "theater": "europe",
-   "status": "reported",
-   "en": "UK Prime Minister Andy Burnham says a cyberattack could cut off bank withdrawals, calling the scenario hypothetical but urging firms to move quickly on cyber-defences, per Politico.",
-   "ar": "رئيس الوزراء البريطاني آندي بورنهام يقول إن هجوماً سيبرانياً قد يقطع سحب الأموال من المصارف، ويصف السيناريو بالافتراضي لكنه يدعو الشركات إلى التحرك سريعاً لتعزيز دفاعاتها السيبرانية، بحسب «بوليتيكو».",
-   "source": {
-    "name": "Politico Europe",
-    "url": "https://www.politico.eu/article/andy-burnham-uk-bank-withdrawals-cut-off-cyberattack/"
-   }
-  },
-  {
-   "id": "20261216-1305-iraq-drones-two-tankers-basra",
-   "time": "2026-12-16T13:05:00Z",
-   "theater": "iraq",
-   "status": "confirmed",
-   "en": "Iraq's Security Media Cell says drones targeted two foreign oil tankers about 7–8 km west of Basra port; Baghdad condemns the attacks on tankers contracted by state marketer SOMO.",
-   "ar": "خلية الإعلام الأمني العراقية تقول إن مسيّرات استهدفت ناقلتي نفط أجنبيتين على بُعد نحو 7–8 كلم غرب ميناء البصرة، وبغداد تدين الهجمات على ناقلات متعاقدة مع شركة «سومو» الحكومية.",
-   "source": {
-    "name": "Iraqi News Agency via The New Arab",
-    "url": "https://www.newarab.com/news/tankers-attacked-gulf-israeli-forces-kill-un-staff-syria"
-   }
-  },
-  {
-   "id": "20261216-1300-states-sue-ai-labs",
-   "time": "2026-12-16T13:00:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Four US states, led by Rhode Island, sue nine US and Chinese artificial-intelligence companies in federal court, seeking to halt training and release of high-risk models until independent experts verify their safety.",
-   "ar": "أربع ولايات أميركية بقيادة رود آيلاند تقاضي تسع شركات ذكاء اصطناعي أميركية وصينية أمام القضاء الفدرالي، مطالبةً بوقف تدريب النماذج عالية الخطورة وإطلاقها حتى يثبت خبراء مستقلون سلامتها.",
-   "source": {
-    "name": "NPR"
    }
   }
  ]
