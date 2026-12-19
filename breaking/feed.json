@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-19T19:07:22Z",
+ "updated": "2026-12-19T20:07:31Z",
  "items": [
+  {
+   "id": "20261219-1945-ayalon-barrier-kaplan",
+   "time": "2026-12-19T19:45:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Dozens of youths at the right-wing rally in Tel Aviv try to break through a police barrier toward the Ayalon Highway before mounted police move in, per The Times of Israel.",
+   "ar": "عشرات الشبان في تجمّع اليمين في تل أبيب يحاولون اختراق حاجز للشرطة باتجاه طريق أيالون السريع قبل تدخّل الشرطة الخيّالة، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/right-wing-anti-government-protesters-try-to-break-down-barricade-to-tel-avivs-ayalon-highway"
+   }
+  },
   {
    "id": "20261219-1743-netanyahu-kaplan-remote",
    "time": "2026-12-19T17:43:00Z",
    "theater": "israel",
-   "status": "reported",
-   "en": "Opposition leader Benjamin Netanyahu will address tonight's right-wing rally against the Eisenkot government at Kaplan in Tel Aviv by live video, not in person, citing security concerns, Hebrew media report.",
-   "ar": "زعيم المعارضة بنيامين نتنياهو سيخاطب الليلة تظاهرة اليمين ضد حكومة آيزنكوت في شارع كابلان بتل أبيب عبر بثّ مباشر لا حضورياً، لدواعٍ أمنية، بحسب وسائل إعلام عبرية.",
+   "status": "confirmed",
+   "en": "Opposition leader Benjamin Netanyahu, addressing thousands at the Kaplan rally in Tel Aviv by live video, vows to keep fighting the Eisenkot government, calling it a 'government of fraud and treachery'.",
+   "ar": "زعيم المعارضة بنيامين نتنياهو، متحدثاً عبر الفيديو إلى الآلاف في تجمّع كابلان في تل أبيب، يتعهّد بمواصلة المعركة ضد حكومة آيزنكوت واصفاً إياها بـ«حكومة الاحتيال والخيانة».",
    "source": {
     "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/report-netanyahu-wont-attend-kaplan-protest-will-deliver-address-remotely"
+    "url": "https://www.timesofisrael.com/liveblog_entry/addressing-protest-by-live-broadcast-netanyahu-vows-to-keep-fighting-eisenkot-government-for-relying-on-terror-supporting-mks"
    }
   },
   {
@@ -1579,42 +1591,6 @@
    "source": {
     "name": "Israeli Defence Ministry via The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/israel-green-lights-new-settlement-construction-for-first-time-under-eisenkot-government/"
-   }
-  },
-  {
-   "id": "20261216-2003-thune-no-path-iran-war-limits",
-   "time": "2026-12-16T20:03:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Senate Majority Leader John Thune says there is no path to a deal on limiting Trump's Iran war in the $1.15 trillion defence bill, which Democrats vowed to oppose without such limits.",
-   "ar": "زعيم الأغلبية في مجلس الشيوخ جون ثون يقول إن لا طريق لاتفاق على تقييد حرب ترامب على إيران في قانون الدفاع البالغ 1.15 تريليون دولار، والديمقراطيون تعهّدوا معارضته من دون هذه القيود.",
-   "source": {
-    "name": "Reuters via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/top-us-senate-republican-sees-no-path-for-iran-war-restrictions-in-funding-talks/"
-   }
-  },
-  {
-   "id": "20261216-1958-houthi-projectile-jazan-power-plant",
-   "time": "2026-12-16T19:58:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi Arabia's Energy Ministry says a hostile projectile hit a Jazan power station, causing no injuries and cutting power to a limited number of customers, most now restored; the coalition blames the Houthis.",
-   "ar": "وزارة الطاقة السعودية تقول إن مقذوفاً معادياً أصاب محطة توليد كهرباء في جازان من دون إصابات، وقطع التيار عن عدد محدود من المشتركين أُعيد لمعظمهم، والتحالف يحمّل الحوثيين المسؤولية.",
-   "source": {
-    "name": "Saudi Energy Ministry via Sabq",
-    "url": "https://sabq.org/en/article/energy-ministry-attack-on-jazan-power-station-disrupts-service-to-limited-number"
-   }
-  },
-  {
-   "id": "20261216-1958-csis-iran-canada-shootings",
-   "time": "2026-12-16T19:58:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Canada's spy agency CSIS says shootings at synagogues and the US consulate bear the 'hallmarks' of Iranian tradecraft, per The Times of Israel.",
-   "ar": "جهاز الاستخبارات الكندي يقول إن عمليات إطلاق النار على كُنُس يهودية وعلى القنصلية الأميركية تحمل «بصمات» الأساليب الإيرانية، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/canadas-spy-chief-points-to-possible-iranian-role-in-shootings-at-synagogues-and-us-consulate/"
    }
   }
  ]
