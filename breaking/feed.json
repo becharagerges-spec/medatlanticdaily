@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:07:04Z",
+ "updated": "2026-12-19T10:07:25Z",
  "items": [
   {
    "id": "20261219-0755-west-bank-alert-closures",
@@ -17,12 +17,12 @@
    "id": "20261219-0600-gaza-maghazi-strike",
    "time": "2026-12-19T06:00:00Z",
    "theater": "israel",
-   "status": "reported",
-   "en": "Palestinian media say an Israeli strike on a house in central Gaza's Maghazi camp killed two people and wounded several; the Israeli army has not commented.",
-   "ar": "وسائل إعلام فلسطينية تقول إن غارة إسرائيلية على منزل في مخيم المغازي وسط غزة قتلت شخصين وأصابت عدداً آخر؛ والجيش الإسرائيلي لم يعلّق.",
+   "status": "confirmed",
+   "en": "An Israeli strike on Gaza's Maghazi camp kills a woman and a 15-year-old girl, health officials say; Israel's army says it targeted a Hamas militant and is reviewing the strike.",
+   "ar": "غارة إسرائيلية على مخيم المغازي في غزة تقتل امرأة وفتاة في الخامسة عشرة، بحسب مسؤولين صحيين؛ والجيش الإسرائيلي يقول إنه استهدف مسلحاً من حماس ويراجع نتائج الغارة.",
    "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/two-said-killed-by-idf-in-central-gazas-maghazi-no-immediate-comment-from-idf/"
+    "name": "AP",
+    "url": "https://www.wsls.com/news/world/2026/12/19/israeli-strike-kills-2-in-gaza-as-army-ramps-up-forces-in-west-bank-and-other-mideast-news/"
    }
   },
   {
@@ -1662,42 +1662,6 @@
    "source": {
     "name": "The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/supreme-court-president-meets-with-former-justices-esther-hayut-and-uzi-vogelman-as-possible-candidates-to-lead-oct-7-inquiry/"
-   }
-  },
-  {
-   "id": "20261216-0956-idf-medical-profile-70",
-   "time": "2026-12-16T09:56:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "The Israeli army creates a new medical profile, 70, to let some recruits rated 64 serve in combat roles, saying it urgently needs about 12,000 more soldiers (per Times of Israel).",
-   "ar": "الجيش الإسرائيلي يستحدث تصنيفاً طبياً جديداً (70) يتيح لبعض المجنّدين المصنّفين 64 الخدمة في وحدات قتالية، ويقول إنه يحتاج بشكل عاجل إلى نحو 12,000 جندي إضافي («تايمز أوف إسرائيل»).",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/amid-personnel-shortages-idf-launches-new-medical-profile-to-allow-more-troops-into-combat-service/"
-   }
-  },
-  {
-   "id": "20261216-0947-pow-swap-gomel-3404",
-   "time": "2026-12-16T09:47:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukraine and Russia each bring home 502 prisoners of war on the second day of the war's largest swap in Belarus, taking Ukraine's two-day total to 1,002, Zelensky says.",
-   "ar": "أوكرانيا وروسيا تستعيدان 502 أسير حرب لكل منهما في اليوم الثاني من أكبر عملية تبادل في الحرب في بيلاروسيا، ليرتفع مجموع من استعادتهم أوكرانيا خلال يومين إلى 1,002، بحسب زيلينسكي.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/"
-   }
-  },
-  {
-   "id": "20261216-0929-iran-army-preemptive-us-ships",
-   "time": "2026-12-16T09:29:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iranian army strategic studies chief Ahmadreza Pourdastan says Iran may soon carry out a preemptive operation against US ships enforcing the blockade of its southern ports.",
-   "ar": "رئيس مركز الدراسات الاستراتيجية في الجيش الإيراني أحمد رضا بوردستان يقول إن إيران قد تنفّذ قريباً عملية استباقية ضد السفن الأميركية التي تفرض الحصار على موانئها الجنوبية.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/tehran-may-soon-launch-preemptive-attack-on-us-ships-enforcing-blockade-iranian-army-official-says/"
    }
   }
  ]
