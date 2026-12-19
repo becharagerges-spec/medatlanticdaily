@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-19T15:07:29Z",
+ "updated": "2026-12-19T16:07:25Z",
  "items": [
+  {
+   "id": "20261219-1531-beirut-nightclub-arson",
+   "time": "2026-12-19T15:31:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Armed Hezbollah supporters set fire to the entrance of a nightclub in central Beirut and fire shots and fireworks at staff, calling music 'haram'; no one is hurt, per MTV Lebanon.",
+   "ar": "مسلّحون من مناصري حزب الله يضرمون النار عند مدخل ملهى ليلي في وسط بيروت ويطلقون النار والمفرقعات باتجاه الموظفين بحجة أن الموسيقى «حرام»، من دون إصابات، بحسب «MTV».",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/news/1769639"
+   }
+  },
   {
    "id": "20261219-1446-zelensky-no-patriots-abu-dhabi",
    "time": "2026-12-19T14:46:00Z",
@@ -30,11 +42,11 @@
    "time": "2026-12-19T12:36:00Z",
    "theater": "lebanon",
    "status": "reported",
-   "en": "An Israeli drone strike on a car in south Lebanon kills two people, Lebanon's National News Agency says; Israel's army says it is checking the report.",
-   "ar": "غارة بمسيّرة إسرائيلية على سيارة في جنوب لبنان تقتل شخصين، بحسب الوكالة الوطنية للإعلام؛ والجيش الإسرائيلي يقول إنه يتحقّق من الخبر.",
+   "en": "An Israeli drone strike between Jarmaq and Aishiyeh in south Lebanon kills two people, Lebanon's National News Agency says; Israel's army says it hit two Hezbollah members.",
+   "ar": "غارة بمسيّرة إسرائيلية بين جرمق والعيشية في جنوب لبنان تقتل شخصين، بحسب الوكالة الوطنية للإعلام؛ والجيش الإسرائيلي يقول إنه استهدف عنصرين من حزب الله.",
    "source": {
-    "name": "AFP via Arab News",
-    "url": "https://www.arabnews.com/middle-east/israeli-strike-kills-two-in-southern-lebanon-state-media-3017068"
+    "name": "AFP via Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit"
    }
   },
   {
@@ -1603,30 +1615,6 @@
    "source": {
     "name": "Reuters via Yahoo Finance",
     "url": "https://finance.yahoo.com/technology/ai/articles/google-let-schools-opt-ai-165615222.html"
-   }
-  },
-  {
-   "id": "20261216-1534-ny-ag-investigates-nvidia",
-   "time": "2026-12-16T15:34:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "New York Attorney General Letitia James opens a civil investigation into what Nvidia's board knew of CEO Jensen Huang's relationship with a woman linked to the Chinese government.",
-   "ar": "المدعية العامة في نيويورك ليتيشا جيمس تفتح تحقيقاً مدنياً فيما كان مجلس إدارة «إنفيديا» يعرفه عن علاقة رئيسها التنفيذي جنسن هوانغ بامرأة مرتبطة بالحكومة الصينية.",
-   "source": {
-    "name": "ABC News",
-    "url": "https://abcnews.com/US/new-york-attorney-general-investigating-nvidias-jensen-huang/story?id=138972119"
-   }
-  },
-  {
-   "id": "20261216-1534-scotus-nj-magazine-ban",
-   "time": "2026-12-16T15:34:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US Supreme Court agrees to hear New Jersey's case on its ban on gun magazines holding more than 10 rounds; 15 states and Washington DC limit magazine size.",
-   "ar": "المحكمة العليا الأميركية توافق على النظر في قضية نيوجيرسي بشأن حظرها مخازن الأسلحة التي تتسع لأكثر من 10 طلقات؛ و15 ولاية إضافةً إلى العاصمة واشنطن تقيّد سعة المخازن.",
-   "source": {
-    "name": "AP",
-    "url": "https://www.clickorlando.com/news/politics/2026/12/16/supreme-court-will-weigh-state-bans-on-large-capacity-magazines-in-the-latest-major-gun-case/"
    }
   }
  ]
