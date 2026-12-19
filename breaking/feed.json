@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-19T03:07:38Z",
+ "updated": "2026-12-19T04:07:17Z",
  "items": [
+  {
+   "id": "20261219-0242-iran-army-two-tankers-mines",
+   "time": "2026-12-19T02:42:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's army navy says two 'violating' oil tankers caught fire and stopped after hitting naval mines east of the Strait of Hormuz; it names no vessels.",
+   "ar": "بحرية الجيش الإيراني تقول إن ناقلتَي نفط «مخالفتين» اشتعلت فيهما النيران وتوقفتا بعد اصطدامهما بألغام بحرية شرق مضيق هرمز، من دون أن تسمّي السفينتين.",
+   "source": {
+    "name": "IANS via Telangana Today",
+    "url": "https://telanganatoday.com/iran-says-tankers-hit-naval-mines-2"
+   }
+  },
+  {
+   "id": "20261219-0221-un-caretaker-secretary-general",
+   "time": "2026-12-19T02:21:00Z",
+   "theater": "world",
+   "status": "reported",
+   "en": "Diplomats say the UN Security Council will appoint a caretaker to lead the UN after failing in 11 votes to agree on a successor to Antonio Guterres, whose term ends 31 December.",
+   "ar": "دبلوماسيون يقولون إن مجلس الأمن الدولي سيعيّن قائماً بالأعمال على رأس الأمم المتحدة بعد فشله في 11 جولة تصويت في التوافق على خلف لأنطونيو غوتيريش الذي تنتهي ولايته في 31 كانون الأول.",
+   "source": {
+    "name": "Reuters via Kyiv Independent",
+    "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/"
+   }
+  },
   {
    "id": "20261219-0130-us-israel-arms-7bn",
    "time": "2026-12-19T01:30:00Z",
@@ -11,6 +35,18 @@
    "source": {
     "name": "The New York Times via Ynet",
     "url": "https://www.ynetnews.com/article/hjz00wm11xx"
+   }
+  },
+  {
+   "id": "20261219-0018-romania-drones-three-ships",
+   "time": "2026-12-19T00:18:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "Drones strike three commercial ships off Romania's Black Sea coast near Sulina, setting one on fire; Romania's Foreign Ministry blames Russia's war for an 'irresponsible escalation'.",
+   "ar": "مسيّرات تضرب ثلاث سفن تجارية قبالة ساحل رومانيا على البحر الأسود قرب سولينا وتشعل النار في إحداها، والخارجية الرومانية تحمّل حرب روسيا مسؤولية «تصعيد غير مسؤول».",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/"
    }
   },
   {
@@ -1650,18 +1686,6 @@
    "source": {
     "name": "Xinhua via Bloomingbit",
     "url": "https://en.bloomingbit.io/feed/news/126702"
-   }
-  },
-  {
-   "id": "20261216-0350-perm-missile-strike",
-   "time": "2026-12-16T03:50:00Z",
-   "theater": "russia",
-   "status": "confirmed",
-   "en": "Perm regional governor Dmitry Manokhin says a missile attack damaged an industrial facility in Perm Krai overnight, injuring five of its employees.",
-   "ar": "حاكم إقليم بيرم دميتري مانوخين يقول إن هجوماً صاروخياً ليلياً ألحق أضراراً بمنشأة صناعية في الإقليم وأصاب خمسة من عمّالها.",
-   "source": {
-    "name": "Kommersant",
-    "url": "https://www.kommersant.ru/doc/9186008"
    }
   }
  ]
