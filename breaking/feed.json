@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-19T05:08:18Z",
+ "updated": "2026-12-19T07:07:29Z",
  "items": [
+  {
+   "id": "20261219-0600-gaza-maghazi-strike",
+   "time": "2026-12-19T06:00:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Palestinian media say an Israeli strike on a house in central Gaza's Maghazi camp killed two people and wounded several; the Israeli army has not commented.",
+   "ar": "وسائل إعلام فلسطينية تقول إن غارة إسرائيلية على منزل في مخيم المغازي وسط غزة قتلت شخصين وأصابت عدداً آخر؛ والجيش الإسرائيلي لم يعلّق.",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/two-said-killed-by-idf-in-central-gazas-maghazi-no-immediate-comment-from-idf/"
+   }
+  },
+  {
+   "id": "20261219-0550-rostov-rostvertol-attack",
+   "time": "2026-12-19T05:50:00Z",
+   "theater": "russia",
+   "status": "reported",
+   "en": "Smoke rises near the Rostvertol helicopter plant in Rostov-on-Don during a Ukrainian drone attack, per Russian Telegram channels; Rostov's governor says three people were injured.",
+   "ar": "دخان يتصاعد قرب مصنع «روستفيرتول» للمروحيات في روستوف على الدون خلال هجوم بمسيّرات أوكرانية، بحسب قنوات روسية على «تلغرام»؛ وحاكم روستوف يقول إن ثلاثة أشخاص أُصيبوا.",
+   "source": {
+    "name": "The Kyiv Independent",
+    "url": "https://www.yahoo.com/news/world/articles/smoke-seen-near-aviation-plant-055047656.html"
+   }
+  },
+  {
+   "id": "20261219-0541-ukraine-airforce-overnight",
+   "time": "2026-12-19T05:41:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukraine's Air Force says Russia attacked overnight with 3 ballistic missiles and 155 drones, 127 of them jet-powered Shaheds; 126 drones were downed or suppressed, with strikes at 14 locations.",
+   "ar": "سلاح الجو الأوكراني يقول إن روسيا هاجمت ليلاً بـ3 صواريخ باليستية و155 مسيّرة، منها 127 «شاهد» نفّاثة؛ وأُسقطت أو عُطّلت 126 مسيّرة، فيما سُجّلت إصابات في 14 موقعاً.",
+   "source": {
+    "name": "Ukrainian Air Force via LB.ua",
+    "url": "https://en.lb.ua/news/2026/12/19/55260_russia_attacks_ukraine_overnight.html"
+   }
+  },
   {
    "id": "20261219-0242-iran-army-two-tankers-mines",
    "time": "2026-12-19T02:42:00Z",
@@ -1674,42 +1710,6 @@
    "source": {
     "name": "Tasnim via Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/irans-navy-says-tanker-struck-naval-mine-in-strait-of-hormuz/"
-   }
-  },
-  {
-   "id": "20261216-0700-uk-cpi-november",
-   "time": "2026-12-16T07:00:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "UK consumer price inflation holds at 3.6% in November, below the 3.7% economists expected, a day before the Bank of England's rate decision, official figures show.",
-   "ar": "التضخم في أسعار المستهلك في بريطانيا يستقر عند 3.6% في تشرين الثاني، دون توقعات الاقتصاديين البالغة 3.7%، قبل يوم من قرار بنك إنكلترا بشأن الفائدة، بحسب الأرقام الرسمية.",
-   "source": {
-    "name": "dpa via Yahoo Finance",
-    "url": "https://finance.yahoo.com/economy/policy/articles/uk-inflation-unexpectedly-holds-3-081830392.html"
-   }
-  },
-  {
-   "id": "20261216-0648-trump-greenland-ours",
-   "time": "2026-12-16T06:48:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump tells reporters after the G20 summit in Miami that 'Greenland is now ours', thanking Denmark's government, after Denmark's parliament approved the September agreement with the US.",
-   "ar": "ترامب يقول للصحافيين بعد قمة مجموعة العشرين في ميامي إن «غرينلاند أصبحت لنا الآن»، شاكراً الحكومة الدنماركية، بعدما أقرّ البرلمان الدنماركي اتفاق أيلول مع الولايات المتحدة.",
-   "source": {
-    "name": "The Irish Times",
-    "url": "https://www.irishtimes.com/world/2026/12/16/greenland-still-part-of-denmark-or-forever-belonging-to-the-us/"
-   }
-  },
-  {
-   "id": "20261216-0636-eisenkot-jerusalem-riot-red-line",
-   "time": "2026-12-16T06:36:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Prime Minister Gadi Eisenkot calls attacks on Arab drivers during an anti-government riot in Jerusalem 'severe and racist', says they crossed a red line; three people were arrested.",
-   "ar": "رئيس الحكومة الإسرائيلية غادي آيزنكوت يصف الاعتداءات على سائقين عرب خلال أعمال شغب مناهضة للحكومة في القدس بأنها «خطيرة وعنصرية» وتجاوزت خطاً أحمر، واعتُقل ثلاثة أشخاص.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-attacks-on-arabs-during-protest-last-night-crossed-red-line-we-will-not-allow-anarchy-in-the-streets/"
    }
   }
  ]
