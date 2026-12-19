@@ -1,16 +1,40 @@
 {
- "updated": "2026-12-19T20:07:31Z",
+ "updated": "2026-12-19T22:07:14Z",
  "items": [
+  {
+   "id": "20261219-2136-turkey-van-earthquake",
+   "time": "2026-12-19T21:36:00Z",
+   "theater": "world",
+   "status": "confirmed",
+   "en": "A magnitude 5.7 earthquake at a depth of about 10 km strikes Muradiye in Turkey's eastern Van province, near the Iranian border, Turkey's disaster agency AFAD says.",
+   "ar": "زلزال بقوة 5.7 درجات على عمق نحو 10 كلم يضرب منطقة مرادية في ولاية وان شرق تركيا قرب الحدود الإيرانية، بحسب هيئة الكوارث التركية «آفاد».",
+   "source": {
+    "name": "AFAD via Anadolu Agency",
+    "url": "https://www.haberler.com/guncel/van-muradiye-de-5-7-buyuklugundeki-deprem-afad-20542942-haberi/"
+   }
+  },
+  {
+   "id": "20261219-2002-houthis-saudi-ports-evacuate",
+   "time": "2026-12-19T20:02:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Houthi military spokesman Yahya Saree claims strikes on three power stations in Saudi Arabia's Jazan and calls for the evacuation of all Saudi ports on the Red Sea coast.",
+   "ar": "المتحدث العسكري باسم الحوثيين يحيى سريع يعلن استهداف ثلاث محطات كهرباء في جازان السعودية ويدعو إلى إخلاء جميع الموانئ السعودية على ساحل البحر الأحمر.",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+   }
+  },
   {
    "id": "20261219-1945-ayalon-barrier-kaplan",
    "time": "2026-12-19T19:45:00Z",
    "theater": "israel",
-   "status": "reported",
-   "en": "Dozens of youths at the right-wing rally in Tel Aviv try to break through a police barrier toward the Ayalon Highway before mounted police move in, per The Times of Israel.",
-   "ar": "عشرات الشبان في تجمّع اليمين في تل أبيب يحاولون اختراق حاجز للشرطة باتجاه طريق أيالون السريع قبل تدخّل الشرطة الخيّالة، بحسب «تايمز أوف إسرائيل».",
+   "status": "confirmed",
+   "en": "Six Israeli police officers are hurt, one seriously, as rioters from the right-wing rally in Tel Aviv throw stones, light fires and set off fireworks on the Ayalon Highway.",
+   "ar": "إصابة ستة عناصر من الشرطة الإسرائيلية، أحدهم بجروح خطرة، بعدما رشق مشاركون في تظاهرة اليمين في تل أبيب الحجارة وأشعلوا النيران والمفرقعات على طريق أيالون السريع.",
    "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/right-wing-anti-government-protesters-try-to-break-down-barricade-to-tel-avivs-ayalon-highway"
+    "name": "The Media Line",
+    "url": "https://themedialine.org/headlines/6-police-officers-injured-in-tel-aviv-riots-bullet-found-near-public-security-ministers-home/"
    }
   },
   {
@@ -1555,42 +1579,6 @@
    "source": {
     "name": "The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/knesset-repeals-controversial-law-expanding-government-control-over-broadcast-media/"
-   }
-  },
-  {
-   "id": "20261216-2140-north-riots-10-arrested",
-   "time": "2026-12-16T21:40:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israeli police arrest 10 people in Nahariya and Kiryat Ata as anti-government rioters block roads and target Arab drivers in northern Israel.",
-   "ar": "الشرطة الإسرائيلية تعتقل 10 أشخاص في نهاريا وكريات آتا بعدما قطع مشاغبون معارضون للحكومة طرقاً واستهدفوا سائقين عرباً في شمال إسرائيل.",
-   "source": {
-    "name": "Israel Police via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/10-arrested-as-rioters-block-roads-target-arab-drivers-in-north-golan-slams-jewish-terror/"
-   }
-  },
-  {
-   "id": "20261216-2130-liberman-hegseth-iran-contact",
-   "time": "2026-12-16T21:30:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israeli Defence Minister Avigdor Liberman's office says he and US Defense Secretary Pete Hegseth agreed by phone to keep continuous contact focused on Iran and to meet soon.",
-   "ar": "مكتب وزير الدفاع الإسرائيلي أفيغدور ليبرمان يقول إنه اتفق هاتفياً مع وزير الدفاع الأميركي بيت هيغسيث على تواصل مستمر يركّز على إيران وعلى لقاء قريب.",
-   "source": {
-    "name": "Israeli Defence Ministry via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/liberman-speaks-with-us-counterpart-hegseth-agrees-to-maintain-continuous-contact-on-iran/"
-   }
-  },
-  {
-   "id": "20261216-2046-settlements-938-units",
-   "time": "2026-12-16T20:46:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "An Israeli Defence Ministry panel gives final approval to 938 West Bank settlement homes and advances 2,090 more, the first such approvals under Eisenkot's government.",
-   "ar": "لجنة تابعة لوزارة الدفاع الإسرائيلية تمنح موافقة نهائية على 938 وحدة استيطانية في الضفة الغربية وتدفع 2,090 وحدة أخرى، في أول موافقات من نوعها في عهد حكومة آيزنكوت.",
-   "source": {
-    "name": "Israeli Defence Ministry via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/israel-green-lights-new-settlement-construction-for-first-time-under-eisenkot-government/"
    }
   }
  ]
