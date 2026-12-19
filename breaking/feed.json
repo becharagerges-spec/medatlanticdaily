@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-19T14:07:22Z",
+ "updated": "2026-12-19T15:07:29Z",
  "items": [
+  {
+   "id": "20261219-1446-zelensky-no-patriots-abu-dhabi",
+   "time": "2026-12-19T14:46:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Zelensky says Ukraine has received no US Patriot interceptors since September and the next peace talks could be held in Abu Dhabi after the holidays if Washington agrees.",
+   "ar": "زيلينسكي يقول إن أوكرانيا لم تتسلّم أي صواريخ اعتراضية أميركية من طراز باتريوت منذ أيلول، وإن جولة المفاوضات المقبلة قد تُعقد في أبوظبي بعد الأعياد إذا وافقت واشنطن.",
+   "source": {
+    "name": "Reuters via CP24",
+    "url": "https://www.cp24.com/news/world/2026/12/19/zelenskyy-denies-that-us-is-ignoring-his-calls-says-hell-keep-asking-for-support/"
+   }
+  },
   {
    "id": "20261219-1316-coons-iran-war-hearing",
    "time": "2026-12-19T13:16:00Z",
@@ -59,6 +71,18 @@
    "source": {
     "name": "Asharq Al-Awsat",
     "url": "https://english.aawsat.com/world/5354522-iran-warns-offensive-operations-counter-us-naval-blockade"
+   }
+  },
+  {
+   "id": "20261219-1120-us-officials-security-iran-threats",
+   "time": "2026-12-19T11:20:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "The US has tightened security for senior officials after intelligence on possible Iranian plots, though no specific plot was identified, CNN reports.",
+   "ar": "الولايات المتحدة تشدّد الحماية على كبار المسؤولين بعد معلومات استخباراتية عن مخططات إيرانية محتملة، من دون تحديد أي مخطط بعينه، بحسب «سي إن إن».",
+   "source": {
+    "name": "CNN via Iran International",
+    "url": "https://www.iranintl.com/en/liveblog/202612126297"
    }
   },
   {
@@ -1603,30 +1627,6 @@
    "source": {
     "name": "AP",
     "url": "https://www.clickorlando.com/news/politics/2026/12/16/supreme-court-will-weigh-state-bans-on-large-capacity-magazines-in-the-latest-major-gun-case/"
-   }
-  },
-  {
-   "id": "20261216-1458-israeli-shell-un-facility-syria",
-   "time": "2026-12-16T14:58:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "The Israeli army confirms four Nepalese UN peacekeepers were killed by its shell in southern Syria, with 12 wounded per the UN; an initial probe finds the shell deviated about 1.3 km.",
-   "ar": "الجيش الإسرائيلي يؤكد مقتل أربعة من جنود حفظ السلام النيباليين بقذيفته جنوب سوريا وإصابة 12 بحسب الأمم المتحدة، وتحقيق أولي يُظهر أن القذيفة انحرفت نحو 1.3 كلم.",
-   "source": {
-    "name": "Reuters via Arab News",
-    "url": "https://www.arabnews.pk/middle-east/israeli-military-strike-kills-four-un-peacekeepers-at-a-un-facility-in-syria-3010181"
-   }
-  },
-  {
-   "id": "20261216-1448-scotus-carroll-appeal",
-   "time": "2026-12-16T14:48:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US Supreme Court agrees to hear Trump's appeal of the $83.3 million defamation verdict won by E. Jean Carroll, after Trump and the Justice Department argued a president cannot be sued for such remarks.",
-   "ar": "المحكمة العليا الأميركية توافق على النظر في استئناف ترامب حكم التشهير البالغ 83.3 مليون دولار لصالح إي. جين كارول، بعدما دفع ترامب ووزارة العدل بأن الرئيس لا يُلاحَق بسبب تصريحات كهذه.",
-   "source": {
-    "name": "AP via WBTV",
-    "url": "https://www.wbtv.com/2026/12/16/supreme-court-will-hear-appeal-83-million-verdict-won-by-writer-e-jean-carroll-against-trump/"
    }
   }
  ]
