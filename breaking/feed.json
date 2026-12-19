@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-19T00:07:08Z",
+ "updated": "2026-12-19T03:07:38Z",
  "items": [
+  {
+   "id": "20261219-0130-us-israel-arms-7bn",
+   "time": "2026-12-19T01:30:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "The Trump administration notifies Congress of about $7 billion in arms sales to Israel, including a $2.8 billion bomb package, bypassing holds by senior Democrats, per The New York Times.",
+   "ar": "إدارة ترامب تُبلغ الكونغرس بصفقات أسلحة لإسرائيل بنحو 7 مليارات دولار، بينها حزمة قنابل بـ2.8 مليار دولار، متجاوزةً اعتراضات كبار الديمقراطيين، بحسب «نيويورك تايمز».",
+   "source": {
+    "name": "The New York Times via Ynet",
+    "url": "https://www.ynetnews.com/article/hjz00wm11xx"
+   }
+  },
+  {
+   "id": "20261219-0017-rubio-somali-refugees",
+   "time": "2026-12-19T00:17:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "US Secretary of State Marco Rubio determines that Somali refugees without permanent residency harm US foreign policy, clearing the way for Homeland Security to begin deporting thousands.",
+   "ar": "وزير الخارجية الأميركي ماركو روبيو يقرّر أن اللاجئين الصوماليين غير الحاصلين على الإقامة الدائمة يضرّون بالسياسة الخارجية الأميركية، ما يمهّد لبدء وزارة الأمن الداخلي ترحيل الآلاف منهم.",
+   "source": {
+    "name": "US State Department",
+    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/"
+   }
+  },
   {
    "id": "20261218-2242-us-soldier-polymarket-maduro",
    "time": "2026-12-18T22:42:00Z",
@@ -23,6 +47,18 @@
    "source": {
     "name": "AP",
     "url": "https://apnews.com/article/mangione-thompson-unitedhealthcare-ceo-killing-ee1e853f43af4cd3f3f21c3b84447299"
+   }
+  },
+  {
+   "id": "20261218-2134-trump-lee-kim-troops",
+   "time": "2026-12-18T21:34:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump, meeting South Korea's Lee Jae Myung at Mar-a-Lago, says he will meet Kim Jong Un next year and warns US troops could leave South Korea without a trade deal.",
+   "ar": "ترامب، خلال لقائه الرئيس الكوري الجنوبي لي جاي ميونغ في مارالاغو، يعلن أنه سيلتقي كيم جونغ أون العام المقبل ويحذّر من سحب القوات الأميركية من كوريا الجنوبية من دون اتفاق تجاري.",
+   "source": {
+    "name": "AP via Gulf News",
+    "url": "https://gulfnews.com/world/americas/trump-threatens-to-withdraw-us-troops-from-south-korea-plans-kim-jong-un-meeting-in-2027-1.500789230"
    }
   },
   {
@@ -1626,30 +1662,6 @@
    "source": {
     "name": "Kommersant",
     "url": "https://www.kommersant.ru/doc/9186008"
-   }
-  },
-  {
-   "id": "20261216-0206-asia-shares-slide",
-   "time": "2026-12-16T02:06:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Asian shares slide as MSCI's Asia-Pacific index falls 1.9% to its lowest since April; Taiwan drops 3% and the Nikkei and Kospi lose more than 2%.",
-   "ar": "الأسهم الآسيوية تتراجع بحدّة: مؤشر MSCI لآسيا والمحيط الهادئ يهبط 1.9% إلى أدنى مستوى منذ نيسان، وتايوان تخسر 3%، ونيكاي وكوسبي يتراجعان أكثر من 2%.",
-   "source": {
-    "name": "Reuters via AOL",
-    "url": "https://www.aol.com/articles/asian-stocks-fall-sharply-worries-020653000.html"
-   }
-  },
-  {
-   "id": "20261216-0144-trump-putin-wants-deal",
-   "time": "2026-12-16T01:44:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "Trump says after the G20 in Miami that he believes Putin 'wants to make a deal' on Ukraine but does not believe Zelensky does, per Gray News.",
-   "ar": "ترامب يقول بعد قمة العشرين في ميامي إنه يعتقد أن بوتين «يريد إبرام صفقة» بشأن أوكرانيا، لكنه لا يعتقد أن زيلينسكي يريد ذلك، بحسب «غراي نيوز».",
-   "source": {
-    "name": "Gray News",
-    "url": "https://www.alaskasnewssource.com/2026/12/16/trump-says-he-believes-putin-wants-end-war-ukraine/"
    }
   }
  ]
