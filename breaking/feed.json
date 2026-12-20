@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-20T10:07:55Z",
+ "updated": "2026-12-20T11:07:14Z",
  "items": [
+  {
+   "id": "20261220-0929-qlayaat-airport-test-flight",
+   "time": "2026-12-20T09:29:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "The first test flight lands at Rene Moawad Airport in Qlayaat, north Lebanon, carrying Transport Minister Fayez Rasamny, ahead of a first commercial flight to Cairo planned for 23 December.",
+   "ar": "أول رحلة تجريبية تهبط في مطار رينيه معوض في القليعات شمال لبنان وعلى متنها وزير الأشغال فايز رسامني، تمهيداً لأول رحلة تجارية إلى القاهرة مقرّرة في 23 كانون الأول.",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.net/news/2026/12/20/%D8%B9%D8%A7%D8%AC%D9%84-%D9%85%D8%B1%D8%A7%D8%B3%D9%84-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D9%88%D8%B5%D9%88%D9%84-%D8%A3%D9%88%D9%84-%D8%B1%D8%AD%D9%84%D8%A9"
+   }
+  },
   {
    "id": "20261220-0924-senate-ndaa-fails",
    "time": "2026-12-20T09:24:00Z",
@@ -138,11 +150,11 @@
    "time": "2026-12-20T01:53:00Z",
    "theater": "ukraine",
    "status": "confirmed",
-   "en": "Russian airstrikes on Zaporizhzhia killed 3 people and injured 20 on Saturday, Ukraine's Interior Ministry says, with buildings damaged and eight cars set on fire.",
-   "ar": "وزارة الداخلية الأوكرانية تقول إن غارات جوية روسية على زابوريجيا قتلت 3 أشخاص وأصابت 20 يوم السبت، وألحقت أضراراً بمبانٍ وأحرقت ثماني سيارات.",
+   "en": "Zelensky says Russian strikes on Zaporizhzhia killed 4 people and wounded 65, including two children, over the past 24 hours.",
+   "ar": "زيلينسكي يقول إن ضربات روسية على زابوريجيا قتلت 4 أشخاص وأصابت 65، بينهم طفلان، خلال الساعات الأربع والعشرين الماضية.",
    "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russian-airstrikes-kill-3-injure-20-in-zaporizhzhia/"
+    "name": "France 24",
+    "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says"
    }
   },
   {
@@ -1459,42 +1471,6 @@
    "source": {
     "name": "European Commission",
     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
-   }
-  },
-  {
-   "id": "20261217-1040-zelensky-brussels-costa-vdl",
-   "time": "2026-12-17T10:40:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelensky meets EU Council President Antonio Costa and Commission President Ursula von der Leyen in Brussels, a day after saying Trump is 'taking Russia's side'; he is due to see NATO's Mark Rutte.",
-   "ar": "زيلينسكي يلتقي رئيس المجلس الأوروبي أنطونيو كوستا ورئيسة المفوضية أورسولا فون دير لايين في بروكسل، غداة قوله إن ترامب «ينحاز إلى روسيا»، ويلتقي لاحقاً الأمين العام للناتو مارك روته.",
-   "source": {
-    "name": "AFP via Channels Television",
-    "url": "https://www.channelstv.com/2026/12/17/zelensky-meets-eu-chiefs-after-saying-trump-is-taking-russias-side/"
-   }
-  },
-  {
-   "id": "20261217-1034-eu-3bn-ukraine",
-   "time": "2026-12-17T10:34:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "European Commission President Ursula von der Leyen announces €3 billion for Ukraine from the Ukraine Facility, tied to completed reforms, during Zelensky's visit to Brussels.",
-   "ar": "رئيسة المفوضية الأوروبية أورسولا فون دير لاين تعلن 3 مليارات يورو لأوكرانيا من «مرفق أوكرانيا»، مرتبطة بإصلاحات منجزة، خلال زيارة زيلينسكي إلى بروكسل.",
-   "source": {
-    "name": "The Kyiv Independent",
-    "url": "https://kyivindependent.com/eu-greenlights-3-billion-euros-for-ukraine-during-zelensky-visit-to-brussels/"
-   }
-  },
-  {
-   "id": "20261217-1020-yemen-taiz-offensive",
-   "time": "2026-12-17T10:20:00Z",
-   "theater": "mideast",
-   "status": "reported",
-   "en": "Yemeni government forces fight the Houthis on several Taiz fronts; their spokesman claims 254 Houthi fighters and leaders were 'neutralised' and 53 vehicles damaged, per Al Jazeera.",
-   "ar": "القوات الحكومية اليمنية تقاتل الحوثيين على عدة جبهات في تعز، ومتحدثها يزعم «تحييد» 254 من قادة الحوثيين ومقاتليهم وتدمير 53 آلية، بحسب الجزيرة.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia"
    }
   }
  ]
