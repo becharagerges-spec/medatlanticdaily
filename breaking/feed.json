@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-20T18:07:41Z",
+ "updated": "2026-12-20T19:07:11Z",
  "items": [
+  {
+   "id": "20261220-1827-salam-referendum-qassem",
+   "time": "2026-12-20T18:27:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "PM Nawaf Salam challenges Naim Qassem to test Hezbollah's claimed support from half of Lebanon in a referendum, saying no one's existence is threatened and nothing justifies arms among Lebanese, per This is Beirut.",
+   "ar": "رئيس الحكومة نواف سلام يتحدى نعيم قاسم أن يختبر في استفتاء ادعاء حزب الله تأييد نصف اللبنانيين له، مؤكداً أن وجود أحد غير مهدد وأن لا شيء يبرر السلاح بين اللبنانيين («هذا بيروت»).",
+   "source": {
+    "name": "This is Beirut",
+    "url": "https://thisisbeirut.com.lb/news/politics/salam-defends-state-authority-challenges-qassem-to-put-hezbollahs-popular-support-to-a-referendum"
+   }
+  },
   {
    "id": "20261220-1617-gaza-deir-balah-tanks",
    "time": "2026-12-20T16:17:00Z",
@@ -11,6 +23,18 @@
    "source": {
     "name": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
+   }
+  },
+  {
+   "id": "20261220-1552-basra-tankers-drone",
+   "time": "2026-12-20T15:52:00Z",
+   "theater": "iraq",
+   "status": "confirmed",
+   "en": "A drone strikes the Marshall Islands-flagged tanker SHT2 at Basra's ship-to-ship loading area with no casualties, Iraq's military says; a Basra Oil source says crude pumping was halted as a precaution.",
+   "ar": "مسيّرة تضرب الناقلة SHT2 التي ترفع علم جزر مارشال في منطقة التحميل بين السفن في موانئ البصرة من دون إصابات، بحسب الجيش العراقي؛ ومصدر في نفط البصرة يقول إن ضخ الخام أُوقف احترازياً.",
+   "source": {
+    "name": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40454505/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports-say-sources"
    }
   },
   {
@@ -1448,18 +1472,6 @@
    "source": {
     "name": "Reuters via Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
-   }
-  },
-  {
-   "id": "20261217-1905-senate-overrides-epstein-veto",
-   "time": "2026-12-17T19:05:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US Senate votes 98 to 1 to override Trump's veto of the second Epstein files bill, making it law after the House override; only Republican Tommy Tuberville voted no.",
-   "ar": "مجلس الشيوخ الأميركي يصوّت بأغلبية 98 مقابل صوت واحد لإسقاط فيتو ترامب على قانون ملفات إبستين الثاني، فيصبح قانوناً بعد تصويت مجلس النواب؛ والجمهوري تومي توبرفيل وحده صوّت ضده.",
-   "source": {
-    "name": "Reuters",
-    "url": "https://x.com/Reuters/status/2133636675473457210"
    }
   }
  ]
