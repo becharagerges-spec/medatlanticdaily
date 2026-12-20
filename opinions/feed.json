@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:24:32Z",
+ "updated": "2026-12-20T05:24:55Z",
  "writers": [
   {
    "slug": "aaron-t-walter",
@@ -83,7 +83,10 @@
     "en": "Abdulrahman Al-Turairi",
     "ar": "عبدالرحمن الطريري"
    },
-   "role": {}
+   "role": {
+    "en": "Columnist",
+    "ar": "كاتب عمود"
+   }
   },
   {
    "slug": "aharon-lapidot",
@@ -770,6 +773,17 @@
    }
   },
   {
+   "slug": "kobi-barda",
+   "name": {
+    "en": "Kobi Barda",
+    "ar": "كوبي بردا"
+   },
+   "role": {
+    "en": "Lecturer, Holon Institute of Technology; senior fellow, Jewish People Policy Institute",
+    "ar": "محاضر في معهد حولون للتكنولوجيا، وباحث أول في معهد سياسات الشعب اليهودي"
+   }
+  },
+  {
    "slug": "ksenia-svetlova",
    "name": {
     "en": "Ksenia Svetlova",
@@ -786,6 +800,28 @@
    "role": {
     "en": "Senior Editor, The American Conservative",
     "ar": "محرر أول في «ذي أميركان كونسرفاتيف»"
+   }
+  },
+  {
+   "slug": "mahmoud-hassouna",
+   "name": {
+    "en": "Mahmoud Hassouna",
+    "ar": "محمود حسونة"
+   },
+   "role": {
+    "en": "Columnist",
+    "ar": "كاتب عمود"
+   }
+  },
+  {
+   "slug": "mati-tuchfeld",
+   "name": {
+    "en": "Mati Tuchfeld",
+    "ar": "ماتي توخفيلد"
+   },
+   "role": {
+    "en": "Political columnist",
+    "ar": "كاتب عمود سياسي"
    }
   },
   {
@@ -904,6 +940,17 @@
     "ar": "نبيل بومنصف"
    },
    "role": {}
+  },
+  {
+   "slug": "nadim-shehadi",
+   "name": {
+    "en": "Nadim Shehadi",
+    "ar": "نديم شحادة"
+   },
+   "role": {
+    "en": "Economist and political adviser",
+    "ar": "اقتصادي ومستشار سياسي"
+   }
   },
   {
    "slug": "nasser-zeidan",
@@ -1209,6 +1256,17 @@
    "role": {}
   },
   {
+   "slug": "tom-blackburn",
+   "name": {
+    "en": "Tom Blackburn",
+    "ar": "توم بلاكبيرن"
+   },
+   "role": {
+    "en": "Writer; founding co-editor of New Socialist",
+    "ar": "كاتب، وأحد مؤسّسي مجلة New Socialist ومحرّريها"
+   }
+  },
+  {
    "slug": "trita-parsi-rawan-abhari",
    "name": {
     "en": "Trita Parsi and Rawan Abhari",
@@ -1239,6 +1297,17 @@
    "role": {}
   },
   {
+   "slug": "yaniv-roznai",
+   "name": {
+    "en": "Yaniv Roznai",
+    "ar": "يانيف روزناي"
+   },
+   "role": {
+    "en": "Professor, Harry Radzyner Law School, Reichman University; Laurance S. Rockefeller Visiting Professor, Princeton University",
+    "ar": "أستاذ في كلية هاري رادزينر للحقوق بجامعة رايخمان، وأستاذ زائر في جامعة برينستون"
+   }
+  },
+  {
    "slug": "yitzhak-brick",
    "name": {
     "en": "Yitzhak Brick",
@@ -1251,6 +1320,230 @@
   }
  ],
  "items": [
+  {
+   "id": "20261220-mahmoud-hassouna-lebanon-between-two-fires",
+   "slug": "mahmoud-hassouna-lebanon-between-two-fires",
+   "date": "2026-12-20",
+   "writer": "mahmoud-hassouna",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "Lebanon between two fires",
+    "ar": "لبنان بين ناريْن"
+   },
+   "outlet": {
+    "en": "Al-Khaleej",
+    "ar": "الخليج"
+   },
+   "url": "https://www.alkhaleej.ae/2026-12-20/%D8%B1%D8%A3%D9%8A/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A8%D9%8A%D9%86-%D9%86%D8%A7%D8%B1%D9%8A%D9%86",
+   "summary": {
+    "en": "Hassouna argues that Lebanon is caught between two fires that both threaten the state: Israeli attacks and occupation, and Hezbollah's refusal to place its weapons under state authority.\n\nDespite the June 2026 framework agreement, he writes, Israel keeps violating it and holds a security zone of about 700 square kilometres in the south, citing a UN human rights report, and makes withdrawal conditional on Hezbollah's disarmament, exploiting the internal crisis and leaving the Lebanese a choice between occupation and internal strife. Opposing occupation, he insists, does not give Hezbollah a free hand to act as a rival authority.\n\nThe explosives truck seized at Dahr al-Baidar exposed the crisis: after Hezbollah acknowledged the truck was its own and the government referred the case to the Judicial Council, its supporters took to the streets, blocked roads and attacked the army and security forces, though the party sits in cabinet and parliament. Lebanon cannot bear another civil war, which would be a gift to Israel. He calls for no occupation, no weapons outside the state, and one army with one decision on war and peace.",
+    "ar": "يرى حسونة أن لبنان عالق بين نارين تهدّدان الدولة كلتاهما: الاعتداءات والاحتلال الإسرائيليان، ورفض حزب الله إخضاع سلاحه لسلطة الدولة.\n\nفرغم اتفاق الإطار الموقّع في حزيران 2026، يكتب أن إسرائيل تواصل خرقه وتحتفظ بمنطقة أمنية تقارب 700 كيلومتر مربع في الجنوب، مستشهداً بتقرير أممي لحقوق الإنسان، وتربط انسحابها بنزع سلاح حزب الله، مستغلّة الأزمة الداخلية ومخيّرة اللبنانيين بين الاحتلال والفتنة الداخلية. ويؤكد أن رفض الاحتلال لا يمنح حزب الله يداً مطلقة ليكون سلطة موازية.\n\nويعتبر أن شاحنة المتفجرات المضبوطة في ضهر البيدر كشفت عمق الأزمة: فبعدما أقرّ حزب الله بأن الشاحنة له وأحالت الحكومة القضية إلى المجلس العدلي، نزل مناصروه إلى الشارع وقطعوا الطرق واعتدوا على الجيش والقوى الأمنية، مع أن الحزب ممثَّل في الحكومة والبرلمان. ويرى أن لبنان لا يحتمل حرباً أهلية جديدة ستكون هدية لإسرائيل، ويدعو إلى معادلة: لا احتلال، ولا سلاح خارج الدولة، وجيش واحد وقرار واحد في الحرب والسلم."
+   }
+  },
+  {
+   "id": "20261220-al-khaleej-editorial-uae-palestine-pledge-position",
+   "slug": "al-khaleej-editorial-uae-palestine-pledge-position",
+   "date": "2026-12-20",
+   "writer": "al-khaleej-editorial",
+   "type": "opinion",
+   "theater": "uae",
+   "lang": "ar",
+   "title": {
+    "en": "The UAE and Palestine: a pledge and a position",
+    "ar": "الإمارات وفلسطين.. عهد وموقف"
+   },
+   "outlet": {
+    "en": "Al-Khaleej",
+    "ar": "الخليج"
+   },
+   "url": "https://www.alkhaleej.ae/2026-12-20/%D8%B1%D8%A3%D9%8A/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86-%D8%B9%D9%87%D8%AF-%D9%88%D9%85%D9%88%D9%82%D9%81",
+   "summary": {
+    "en": "Al-Khaleej's editorial argues that the UAE's position on the Palestinian cause is fixed, rooted in principle, brotherhood and humanitarian solidarity, and built on the view that regional stability depends on ending Palestinian suffering and securing Palestinians' legitimate rights.\n\nIt cites President Sheikh Mohamed bin Zayed's directive for 37 million dirhams in urgent relief for Gaza through Operation Chivalrous Knight 3, which has delivered food, medicine and medical care for more than three years despite field, security and logistical obstacles.\n\nAlongside relief, the editorial says, the UAE uses its wide regional and international relationships, including with Israel, as a diplomatic tool to get aid through without obstruction, to protect civilians, to de-escalate and to pursue a just and comprehensive peace. It points to the recent meeting between Sheikh Abdullah bin Zayed and Israeli Foreign Minister Yair Lapid, and to positive signals from the new Israeli government.\n\nLasting peace, it concludes, requires genuine political will, adherence to commitments and recognition of Palestinian rights, above all an independent sovereign Palestinian state; otherwise the region's conflicts will burden future generations.",
+    "ar": "ترى افتتاحية «الخليج» أن موقف الإمارات من القضية الفلسطينية ثابت، نابع من المبادئ والأخوّة والتضامن الإنساني، وقائم على أن استقرار المنطقة رهن بإنهاء معاناة الفلسطينيين وضمان حقوقهم المشروعة.\n\nوتستشهد بتوجيه رئيس الدولة الشيخ محمد بن زايد بتقديم مساعدات إغاثية عاجلة لغزة بقيمة 37 مليون درهم عبر عملية «الفارس الشهم 3»، التي توفّر الغذاء والدواء والرعاية الطبية منذ أكثر من ثلاث سنوات رغم العقبات الميدانية والأمنية واللوجستية.\n\nوتقول إن الإمارات، إلى جانب الإغاثة، توظّف شبكة علاقاتها الإقليمية والدولية الواسعة، ومنها علاقتها بإسرائيل، أداة دبلوماسية لإيصال المساعدات من دون عوائق، وحماية المدنيين، وخفض التصعيد، والسعي إلى سلام عادل وشامل. وتشير إلى اللقاء الأخير بين الشيخ عبدالله بن زايد ووزير الخارجية الإسرائيلي يائير لبيد، وإلى إشارات إيجابية من الحكومة الإسرائيلية الجديدة.\n\nوتخلص إلى أن السلام الدائم يتطلّب إرادة سياسية صادقة والتزاماً بالتعهدات واعترافاً بحقوق الفلسطينيين، وفي مقدّمها دولة فلسطينية مستقلة ذات سيادة، وإلا فإن صراعات المنطقة ستثقل كاهل الأجيال المقبلة."
+   }
+  },
+  {
+   "id": "20261220-abdulrahman-al-turairi-hezbollah-caves-history",
+   "slug": "abdulrahman-al-turairi-hezbollah-caves-history",
+   "date": "2026-12-20",
+   "writer": "abdulrahman-al-turairi",
+   "type": "opinion",
+   "theater": "saudi",
+   "lang": "ar",
+   "title": {
+    "en": "Hezbollah and the caves of history",
+    "ar": "حزب الله وكهوف التاريخ"
+   },
+   "outlet": {
+    "en": "Okaz",
+    "ar": "عكاظ"
+   },
+   "url": "https://www.okaz.com.sa/articles/authors/2281540",
+   "summary": {
+    "en": "Al-Turairi argues that Iran is trying to limit its losses after a series of shocks since October 2023, keeping its home front stable under US economic pressure on its oil exports in a state of neither war nor peace, while protecting its allies, chiefly Hezbollah and Iraq's Popular Mobilisation Forces.\n\nHaving lost Bashar al-Assad, he writes, Tehran promotes a narrative that Syria intends to intervene in Lebanon, although President Ahmed al-Sharaa has said he treats Lebanon as a neighbour and does not interfere. He calls Hezbollah's position contradictory and says recent street clashes showed its weapons turned on the Lebanese.\n\nHe traces a pattern of street pressure: against Fouad Siniora's government in 2006, the armed takeover of parts of Beirut and Mount Lebanon in May 2008 that led to the Doha agreement and a blocking third, and the 2022 Tayouneh incident linked to the port investigation. The party's recent moves, he argues, reflect its loss of influence inside the state: the president and prime minister are not its allies, it no longer holds a blocking third, and Nabih Berri's stance shows the Shia base is not fully united behind it.",
+    "ar": "يرى الطريري أن إيران تحاول الحدّ من خسائرها بعد سلسلة صدمات منذ تشرين الأول 2023، فتحافظ على استقرارها الداخلي تحت الضغط الاقتصادي الأميركي على صادراتها النفطية في حالة «لا حرب ولا سلم»، وتحمي حلفاءها، ولا سيما حزب الله والحشد الشعبي في العراق.\n\nويكتب أن طهران، بعد خسارة بشار الأسد، تروّج لرواية عن نية سورية للتدخل في لبنان، مع أن الرئيس أحمد الشرع أعلن أنه يتعامل مع لبنان كجار ولا يتدخل في شؤونه. ويصف موقف حزب الله بالمتناقض، ويرى أن مواجهات الشارع الأخيرة كشفت سلاحه موجّهاً إلى اللبنانيين.\n\nويتتبّع نمطاً من الضغط بالشارع: ضد حكومة فؤاد السنيورة عام 2006، والسيطرة المسلحة على أجزاء من بيروت وجبل لبنان في أيار 2008 التي أفضت إلى اتفاق الدوحة والثلث المعطّل، وحادثة الطيونة عام 2022 المرتبطة بالتحقيق في انفجار المرفأ. ويرى أن تحرّكات الحزب الأخيرة تعكس فقدانه النفوذ داخل الدولة: فالرئيس ورئيس الحكومة ليسا حليفيه، ولم يعد يملك الثلث المعطّل، وموقف نبيه بري يُظهر أن القاعدة الشيعية ليست موحّدة خلفه بالكامل."
+   }
+  },
+  {
+   "id": "20261219-yaniv-roznai-rebuild-democracy-without-harming-democracy",
+   "slug": "yaniv-roznai-rebuild-democracy-without-harming-democracy",
+   "date": "2026-12-19",
+   "writer": "yaniv-roznai",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "How to rebuild democracy without harming democracy",
+    "ar": "كيف تُرمَّم الديمقراطية من دون الإضرار بالديمقراطية"
+   },
+   "orig_title": "איך משקמים דמוקרטיה מבלי לפגוע בדמוקרטיה",
+   "outlet": {
+    "en": "N12",
+    "ar": "N12"
+   },
+   "url": "https://www.mako.co.il/news-columns/2026_q4/Article-9f2b5ee80d382a1034.htm",
+   "summary": {
+    "en": "Roznai argues that a change of government is necessary but not sufficient to repair an eroded democracy, because an outgoing government can leave behind \"constitutional landmines\": captured institutions, political appointees and legal arrangements meant to preserve its influence. He draws his answer from a Venice Commission opinion published this week on Hungary's 17th constitutional amendment after some 16 years of Viktor Orbán.\n\nThe first lesson is a \"normative asymmetry\": steps that undo the capture of courts and gatekeepers are not equivalent to the capture itself, but they are no blank cheque and require factual grounding, urgency, proportionality and public reasoning. The second is a two-stage repair: urgent fixes first, then a broad constitutional reform built on public participation and the opposition's involvement. Roznai lists the judiciary, gatekeepers, police, public broadcasting and the Bar Association as urgent, and proposes an independent authority to investigate government corruption.\n\nThe real test, he concludes, is looking forward: entrenching the rules of the game so that they bind the new government as much as its rivals.",
+    "ar": "يرى روزناي أن تغيير الحكومة شرط ضروري لترميم ديمقراطية تآكلت، لكنه ليس كافياً، لأن الحكومة الراحلة قد تترك وراءها «ألغاماً دستورية»: مؤسسات استولت عليها السلطة، وتعيينات سياسية، وترتيبات قانونية وُضعت لإبقاء نفوذها. ويستقي جوابه من رأي أصدرته لجنة البندقية هذا الأسبوع بشأن التعديل السابع عشر لدستور المجر بعد نحو ستة عشر عاماً من حكم فيكتور أوربان.\n\nالدرس الأول هو «اللاتماثل المعياري»: الخطوات التي تُلغي الاستيلاء على المحاكم وأجهزة الرقابة لا تعادل الاستيلاء نفسه، لكنها ليست شيكاً على بياض، وتستلزم إثباتاً للوقائع وإلحاحاً وتناسباً وتعليلاً علنياً. والدرس الثاني هو الترميم على مرحلتين: إصلاحات عاجلة أولاً، ثم إصلاح دستوري واسع قائم على مشاركة عامة وإشراك المعارضة. ويعدّ القضاء وأجهزة الرقابة والشرطة والبثّ العام ونقابة المحامين أولويات عاجلة، ويقترح هيئة مستقلة للتحقيق في فساد الحكم.\n\nويخلص إلى أن الامتحان الحقيقي هو النظر إلى الأمام: تحصين قواعد اللعبة بحيث تقيّد الحكومة الجديدة بقدر ما تقيّد خصومها."
+   },
+   "quote": {
+    "text": "חילופי שלטון הם תנאי הכרחי לשיקום דמוקרטיה שנשחקה, אך אינם תנאי מספיק.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261219-nadim-shehadi-watching-israel-vote-across-border-lebanon",
+   "slug": "nadim-shehadi-watching-israel-vote-across-border-lebanon",
+   "date": "2026-12-19",
+   "writer": "nadim-shehadi",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "en",
+   "title": {
+    "en": "Watching Israel vote, from across the border in Lebanon",
+    "ar": "مشاهدة إسرائيل تقترع، من الجهة الأخرى للحدود في لبنان"
+   },
+   "outlet": {
+    "en": "Arab News",
+    "ar": "عرب نيوز"
+   },
+   "url": "https://www.arabnews.com/opinion/watching-israel-vote-from-across-the-border-in-lebanon-3016965",
+   "summary": {
+    "en": "Shehadi reads Israel's elections as \"one dysfunctional political system watching another\". He contrasts the deep cultural and religious diversity behind Israel's many parties with Lebanon, whose 18 communities, he argues, share one history, language and cuisine and are less diverse than they think. Citing Israeli political scientist Galia Golan, he says secular voters' grievances over military service, ultra-Orthodox exemptions and subsidised settlements shaped the vote.\n\nThe real surprise for him was the Arab vote: instead of the third intifada once feared, three Arab groupings won 19 Knesset seats that may decide the government's survival, a tactical move against Netanyahu but still a sign of integration. From Lebanon, he adds, it is hard to see the difference between the two camps, since Gadi Eisenkot fathered the Dahiya doctrine.\n\nHe compares the two economies: Lebanon was ahead in the 1950s, while Israel's economy is now at least 20 times larger, and Lebanon risks irreversible decline if war and the Gulf boycott continue. Both countries, he concludes, face existential crises tied to their conflict and to the regional confrontation with Iran.",
+    "ar": "يقرأ شحادة الانتخابات الإسرائيلية بوصفها «نظاماً سياسياً مختلاً يراقب نظاماً آخر». ويقارن التنوّع الثقافي والديني العميق وراء كثرة الأحزاب في إسرائيل بلبنان، الذي يرى أن طوائفه الثماني عشرة تتقاسم تاريخاً ولغة ومطبخاً واحداً، وأنها أقلّ تنوعاً مما تظن. ونقلاً عن الباحثة الإسرائيلية غاليا غولان، يقول إن تظلّمات الناخبين العلمانيين من الخدمة العسكرية وإعفاء الحريديم والمستوطنات المدعومة طبعت الاقتراع.\n\nأما المفاجأة الحقيقية في نظره فكانت الصوت العربي: بدلاً من الانتفاضة الثالثة التي خُشي منها يوماً، نالت ثلاث كتل عربية 19 مقعداً في الكنيست قد تحسم بقاء الحكومة، في خطوة تكتيكية ضد نتنياهو لكنها مع ذلك علامة اندماج. ويضيف أنه يصعب من لبنان رؤية الفارق بين المعسكرين، فغادي آيزنكوت هو أبو «عقيدة الضاحية».\n\nويقارن بين الاقتصادين: كان لبنان متقدماً في الخمسينيات، أما اليوم فاقتصاد إسرائيل أكبر بعشرين مرة على الأقل، ولبنان مهدّد بانحدار لا رجعة فيه إذا استمرت الحرب والمقاطعة الخليجية. ويخلص إلى أن البلدين يواجهان أزمتين وجوديتين مرتبطتين بصراعهما وبالمواجهة الإقليمية مع إيران."
+   },
+   "quote": {
+    "text": "Both countries are going through a severe existential political crisis, the elements of which are not fully under their control.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261219-mati-tuchfeld-man-who-could-bring-netanyahu-back-power",
+   "slug": "mati-tuchfeld-man-who-could-bring-netanyahu-back-power",
+   "date": "2026-12-19",
+   "writer": "mati-tuchfeld",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "en",
+   "title": {
+    "en": "The man who could bring Netanyahu back to power is sitting in Israel's new coalition",
+    "ar": "الرجل القادر على إعادة نتنياهو إلى السلطة يجلس في الائتلاف الإسرائيلي الجديد"
+   },
+   "outlet": {
+    "en": "The Jerusalem Post",
+    "ar": "جيروزاليم بوست"
+   },
+   "url": "https://www.jpost.com/opinion/article-918705",
+   "summary": {
+    "en": "Tuchfeld opens with the Israeli artillery fire that killed four Nepali UN peacekeepers in Syria and argues that, unlike its predecessor, the Eisenkot government will not stand up for soldiers who err, and that some of its members want Israel out of Syria altogether.\n\nHe contends that the government's outreach to EU foreign policy chief Kaja Kallas, Ireland and Britain's Ed Miliband reflects a genuine worldview: that Israel's isolation was caused by the previous government, rather than by the war Hamas started on October 7. He accuses the coalition of favouring withdrawals from Gaza, Lebanon and Syria, of dishonesty on several issues, and of dropping a clause on public diplomacy from the October 7 commission of inquiry. He predicts Eisenkot will agree to all of Donald Trump's demands.\n\nThe government, he argues, is far more fragile than it looks. Its weak link is United Torah Judaism leader Yaakov Asher, whose community is seething over joining the coalition; if the High Court strikes down the freeze on arrests of draft evaders, Asher may run out of reasons to stay, and Netanyahu intends to fight on.",
+    "ar": "يستهلّ توخفيلد بقصف المدفعية الإسرائيلية الذي قتل أربعة جنود نيباليين من قوات الأمم المتحدة في سوريا، ويرى أن حكومة آيزنكوت، خلافاً لسابقتها، لن تدافع عن الجنود الذين يخطئون، وأن بعض أعضائها يريدون خروج إسرائيل من سوريا كلياً.\n\nويعتبر أن انفتاح الحكومة على مسؤولة السياسة الخارجية الأوروبية كايا كالاس وعلى إيرلندا ووزير الخارجية البريطاني إد ميليباند يعبّر عن رؤية صادقة لديها: أن عزلة إسرائيل سببها الحكومة السابقة، لا الحرب التي بدأتها حماس في السابع من أكتوبر. ويتّهم الائتلاف بتفضيل الانسحاب من غزة ولبنان وسوريا، وبعدم الصدق في مسائل عدة، وبحذف بند عن الدبلوماسية العامة من لجنة التحقيق في أحداث السابع من أكتوبر. ويتوقّع أن يوافق آيزنكوت على كل مطالب دونالد ترامب.\n\nويرى أن الحكومة أهشّ بكثير مما تبدو. وحلقتها الأضعف زعيم «يهدوت هتوراه» يعقوب آشر، إذ يغلي جمهوره الحريدي غضباً من الانضمام إلى الائتلاف؛ وإذا أبطلت المحكمة العليا تجميد اعتقال المتهرّبين من التجنيد فقد لا يجد آشر مبرراً للبقاء، فيما يعتزم نتنياهو مواصلة المعركة."
+   },
+   "quote": {
+    "text": "The truth is that Asher and his party are the weak link in this government.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261219-kobi-barda-what-really-awaits-eisenkot-trump-mar-a-lago",
+   "slug": "kobi-barda-what-really-awaits-eisenkot-trump-mar-a-lago",
+   "date": "2026-12-19",
+   "writer": "kobi-barda",
+   "type": "analysis",
+   "theater": "usa",
+   "lang": "he",
+   "title": {
+    "en": "What really awaits Gadi Eisenkot at his meeting with Trump at Mar-a-Lago",
+    "ar": "ما الذي ينتظر غادي آيزنكوت فعلاً في لقائه مع ترامب في مارالاغو"
+   },
+   "orig_title": "מה באמת מחכה לגדי איזנקוט בפגישה עם טראמפ במאר-א-לאגו",
+   "outlet": {
+    "en": "Ynet",
+    "ar": "واي نت"
+   },
+   "url": "https://www.ynet.co.il/news/article/syif837wqx",
+   "summary": {
+    "en": "Barda sets out the agenda awaiting Prime Minister Gadi Eisenkot at his first meeting with Donald Trump. Washington has opened with a bipartisan House bill backing the IMEC corridor, which names Israel, Greece, Cyprus and Egypt as eastern Mediterranean anchor states and leaves Turkey out, along with a $7 billion arms sale and moves against UNRWA; Israel brings its own gestures against Hilltop Youth violence and a commitment to Trump's 20-point plan.\n\nHe argues Trump will press for a breakthrough on the Gaza plan and Saudi normalisation, partly to blunt Democratic anger in the new Congress. Beyond that, he expects Syria to come up: Washington values Ahmed al-Sharaa and sees an Israel-Syria deal close, at the likely price of withdrawal from captured territory, perhaps eased by a tax-free industrial zone near Quneitra. On Lebanon, after the explosives affair and the end of UNIFIL's mandate, a new multinational force to support Hezbollah's disarmament is under consideration.\n\nFinally, Barda advises on the personal side: formal dress, bringing former hostage Omer Shem Tov, and a gift speaking to Trump's evangelical outlook.",
+    "ar": "يعرض بردا جدول الأعمال الذي ينتظر رئيس الوزراء غادي آيزنكوت في لقائه الأول مع دونالد ترامب. فقد افتتحت واشنطن بمشروع قانون من الحزبين في مجلس النواب يدعم ممرّ «إيمك»، ويسمّي إسرائيل واليونان وقبرص ومصر دولاً محورية في شرق المتوسط ويُبقي تركيا خارجه، إلى جانب صفقة سلاح بسبعة مليارات دولار وخطوات ضد «الأونروا»؛ فيما تحمل إسرائيل بادراتها الخاصة ضد عنف «شبيبة التلال» والتزاماً بخطة ترامب ذات النقاط العشرين.\n\nويرى أن ترامب سيضغط لتحقيق اختراق في خطة غزة وفي التطبيع مع السعودية، جزئياً لاحتواء غضب الديمقراطيين في الكونغرس الجديد. ويتوقّع أن تُطرح سوريا أيضاً: فواشنطن تقدّر أحمد الشرع وترى اتفاقاً إسرائيلياً سورياً قريباً، ثمنه المرجّح انسحاب من أراضٍ محتلة، قد تخفّفه منطقة صناعية معفاة من الضرائب قرب القنيطرة. وفي لبنان، بعد قضية المتفجرات وانتهاء ولاية «اليونيفيل»، يُدرس إنشاء قوة متعددة الجنسيات لدعم نزع سلاح حزب الله.\n\nويختم بردا بنصائح في الجانب الشخصي: لباس رسمي، واصطحاب الأسير المحرَّر عومر شيم طوف، وهدية تخاطب نظرة ترامب الإنجيلية."
+   },
+   "quote": {
+    "text": "אצל טראמפ לקוד לבוש יש משמעות פוליטית, ולא חוזרים על הטעות הזו.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261219-hussain-abdul-hussain-disarming-hezbollah-cannot-put-off-any-longer",
+   "slug": "hussain-abdul-hussain-disarming-hezbollah-cannot-put-off-any-longer",
+   "date": "2026-12-19",
+   "writer": "hussain-abdul-hussain",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "en",
+   "title": {
+    "en": "Disarming Hezbollah cannot be put off any longer",
+    "ar": "نزع سلاح حزب الله لم يعد يحتمل التأجيل"
+   },
+   "outlet": {
+    "en": "This Is Beirut",
+    "ar": "هذا بيروت"
+   },
+   "url": "https://thisisbeirut.com.lb/opinion/op-ed/disarming-hezbollah-cannot-be-put-off-any-longer",
+   "summary": {
+    "en": "Abdul-Hussain rebuts a CSIS paper by Paul Salem and Mona Yacoubian proposing a \"whole-of-government approach\" to Hezbollah, which he says gained voice after Democrats won Congress. He argues the plan defers disarmament indefinitely: calibrated pressure starting in non-Shia areas means beginning where the militia is absent, with no guaranteed next step.\n\nGovernance reform, the paper's second pillar, is impossible, he argues, while a militia can block cabinet meetings, intimidate judges and veto investigations, as with the Beirut port explosion probe. He disputes the premise that the Shia are Lebanon's poorest community, citing World Bank and ESCWA poverty data that put the Sunni governorates of Akkar and the North at the bottom, and voter rolls suggesting Sunnis are the largest community.\n\nSending aid to the Shia before disarmament would, in his view, finance Hezbollah's parallel state and teach it that its weapons keep the money flowing. He rejects the Colombian model and calls for a broad coalition like the one that defeated ISIS, after forty years in which patience produced a militia stronger than the state.",
+    "ar": "يردّ عبد الحسين على ورقة لمركز الدراسات الاستراتيجية والدولية أعدّها بول سالم ومنى يعقوبيان تقترح «مقاربة حكومية شاملة» لحزب الله، ويقول إنها اكتسبت صدى بعد فوز الديمقراطيين بالكونغرس. ويرى أن الخطة تؤجّل نزع السلاح إلى أجل غير مسمّى: فالضغط المتدرّج الذي يبدأ في المناطق غير الشيعية يعني البدء حيث لا وجود للميليشيا، من دون خطوة تالية مضمونة.\n\nويعتبر أن إصلاح الحوكمة، الركيزة الثانية في الورقة، مستحيل ما دامت ميليشيا قادرة على تعطيل اجتماعات الحكومة وترهيب القضاة ونقض التحقيقات، كما في التحقيق في انفجار مرفأ بيروت. وينقض فرضية أن الشيعة أفقر طوائف لبنان، مستنداً إلى بيانات البنك الدولي والإسكوا عن الفقر التي تضع محافظتي عكار والشمال السنّيتين في أسفل الترتيب، وإلى لوائح الناخبين التي تشير إلى أن السنّة هم الطائفة الأكبر.\n\nويرى أن توجيه المساعدات إلى الشيعة قبل نزع السلاح سيموّل دولة حزب الله الموازية ويعلّمه أن سلاحه هو ما يُبقي الأموال متدفقة. ويرفض النموذج الكولومبي، ويدعو إلى تحالف واسع كالذي هزم «داعش»، بعد أربعين عاماً أنتج فيها الصبر ميليشيا أقوى من الدولة."
+   },
+   "quote": {
+    "text": "Simply put, a state that cannot disarm a militia cannot restore itself.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261219-abdel-aziz-aluwaisheg-international-help-needed-defeat-outlaw-armed-groups",
+   "slug": "abdel-aziz-aluwaisheg-international-help-needed-defeat-outlaw-armed-groups",
+   "date": "2026-12-19",
+   "writer": "abdel-aziz-aluwaisheg",
+   "type": "opinion",
+   "theater": "iraq",
+   "lang": "en",
+   "title": {
+    "en": "International help needed to defeat outlaw armed groups",
+    "ar": "هزيمة الجماعات المسلحة الخارجة على القانون تحتاج إلى مساعدة دولية"
+   },
+   "outlet": {
+    "en": "Arab News",
+    "ar": "عرب نيوز"
+   },
+   "url": "https://www.arabnews.com/opinion/international-help-needed-to-defeat-outlaw-armed-groups-3017109",
+   "summary": {
+    "en": "Aluwaisheg, writing in a personal capacity, argues that Iraq, Lebanon and Yemen face the same challenge: reclaiming state authority from militias acting outside the law and attacking neighbours on Iran's behalf.\n\nIraq has gone furthest. Government forces ended the 12-year standoff at Jurf Al-Sakhar, where armed groups stole oil from state pipelines and kept tens of thousands of displaced people from returning, and Prime Minister Ali Al-Zaidi visited the area. He notes that Kataib Hezbollah's leaders ignored an order to disband three brigades and that the group claims it never left, so the story may not be over.\n\nIn Lebanon, President Joseph Aoun and Prime Minister Nawaf Salam are determined to disarm Hezbollah, which has defied the Hariri tribunal, the port blast investigation and now the referral of the explosives case to court, with supporters blocking roads. In Yemen, the Houthis broke a decade-long truce this summer.\n\nThese groups, he argues, threaten regional and international security, and the three governments need help: a coalition like the one that defeated Daesh could defeat them.",
+    "ar": "يرى العويشق، كاتباً بصفته الشخصية، أن العراق ولبنان واليمن تواجه التحدّي نفسه: استعادة سلطة الدولة من ميليشيات تعمل خارج القانون وتهاجم الجيران لحساب إيران.\n\nوقد قطع العراق الشوط الأبعد. فقد أنهت القوات الحكومية مواجهة استمرت اثني عشر عاماً في جرف الصخر، حيث سرقت الجماعات المسلحة النفط من الأنابيب الحكومية ومنعت عشرات الآلاف من النازحين من العودة، وزارها رئيس الوزراء علي الزيدي. ويشير إلى أن قادة كتائب حزب الله تجاهلوا أمراً بحلّ ثلاثة ألوية، وأن الجماعة تزعم أنها لم تغادر، فالقصة قد لا تكون انتهت.\n\nوفي لبنان، يصمّم الرئيس جوزاف عون ورئيس الحكومة نواف سلام على نزع سلاح حزب الله، الذي تحدّى المحكمة الخاصة بلبنان والتحقيق في انفجار المرفأ، والآن إحالة قضية المتفجرات إلى القضاء، فيما يقطع مناصروه الطرق. وفي اليمن، خرق الحوثيون هذا الصيف هدنة دامت نحو عقد.\n\nويرى أن هذه الجماعات تهدّد الأمن الإقليمي والدولي، وأن الحكومات الثلاث تحتاج إلى العون: فتحالف كالذي هزم «داعش» قادر على هزيمتها."
+   },
+   "quote": {
+    "text": "The Global Coalition Against Daesh succeeded in defeating a much stronger group; a similar coalition could do the same for these smaller entities.",
+    "lang": "en"
+   }
+  },
   {
    "id": "20261218-yaakov-katz-israel-diplomatic-renaissance-eisenkot-government",
    "slug": "yaakov-katz-israel-diplomatic-renaissance-eisenkot-government",
@@ -1271,6 +1564,32 @@
    "summary": {
     "en": "Katz writes that Israel is living a diplomatic renaissance, with foreign leaders and envoys, the UAE ambassador among them, embracing Prime Minister Gadi Eisenkot and Foreign Minister Yair Lapid. The embrace, he argues, carries two messages: the world's disenchantment with Netanyahu's government, and an expectation of substantive change once the congratulations end.\n\nHe calls the coalition the most diverse in Israel's history and, for that reason, fragile. He sees a new doctrine in Lapid's line that diplomacy is not a zero-sum game: inviting Kaja Kallas, reopening the Dublin embassy, returning the ambassador to Madrid. The same applies to the Palestinians: no state in the coming years, but stronger security coordination, PA institutions and West Bank economics. On Gaza, Eisenkot should implement measures Netanyahu approved but never carried out, and not let Netanyahu's attacks dictate policy.\n\nKatz warns that a new government will not end antisemitism, but that this does not absolve Israel of acting differently; the current embrace is an opportunity, not yet an accomplishment.",
     "ar": "يكتب كاتس أن إسرائيل تعيش نهضة دبلوماسية، إذ يتسابق قادة ومبعوثون أجانب، بينهم سفير الإمارات، إلى احتضان رئيس الحكومة غادي آيزنكوت ووزير الخارجية يائير لابيد. ويرى أن هذا الاحتضان يحمل رسالتين: خيبة العالم من حكومة نتنياهو، وانتظار تغيير جوهري حين تنتهي التهاني.\n\nويصف الائتلاف بأنه الأكثر تنوعاً في تاريخ إسرائيل، ولهذا السبب بالذات هشّ. ويرى عقيدة جديدة في قول لابيد إن الدبلوماسية ليست لعبة صفرية: دعوة كايا كالاس، وإعادة فتح السفارة في دبلن، وإعادة السفير إلى مدريد. والمبدأ نفسه ينطبق على الفلسطينيين: لا دولة في السنوات المقبلة، لكن تعزيز التنسيق الأمني ومؤسسات السلطة واقتصاد الضفة. وفي غزة، على آيزنكوت تنفيذ إجراءات أقرّها نتنياهو ولم ينفّذها، وألّا يترك هجمات نتنياهو تملي السياسة.\n\nويحذّر كاتس من أن حكومة جديدة لن تنهي معاداة السامية، لكن ذلك لا يعفي إسرائيل من التصرّف على نحو مختلف؛ فالاحتضان الحالي فرصة لا إنجاز بعد."
+   }
+  },
+  {
+   "id": "20261218-tom-blackburn-eisenkot-israel-quick-rebrand-avoid-deeper-reckoning",
+   "slug": "tom-blackburn-eisenkot-israel-quick-rebrand-avoid-deeper-reckoning",
+   "date": "2026-12-18",
+   "writer": "tom-blackburn",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "en",
+   "title": {
+    "en": "Eisenkot is Israel's quick rebrand to avoid a deeper reckoning",
+    "ar": "آيزنكوت: تجميل سريع لصورة إسرائيل تفادياً لمحاسبة أعمق"
+   },
+   "outlet": {
+    "en": "Middle East Eye",
+    "ar": "ميدل إيست آي"
+   },
+   "url": "https://www.middleeasteye.net/opinion/eisenkot-israels-quick-rebrand-avoid-deeper-reckoning",
+   "summary": {
+    "en": "Blackburn argues that the relief in Western and liberal Zionist circles at Gadi Eisenkot replacing Benjamin Netanyahu is wishful thinking, focused more on making Israel look respectable again than on what the new government will actually do.\n\nHe points to Eisenkot's record: one of the architects of the Dahiya doctrine in Lebanon, which he said in March \"must be implemented\" there; a member of the emergency war cabinet during the Gaza war; army chief during the 2018 Great March of Return; a supporter of West Bank settlements who called the two-state solution \"delusional\". He cites past statements by Avigdor Lieberman, Yair Golan and Yair Lapid, and faults Kaja Kallas and Ed Miliband for their quick praise.\n\nNetanyahu's long dominance, he contends, reflected deeper tendencies in Israeli society that his removal does not change. The differences between the two men lie in timing, strategy and presentation; the occupations of southern Lebanon and Syria continue, and Palestinians have been killed in Gaza since Eisenkot took office. The change, he concludes, is a rebrand to avoid a deeper reckoning.",
+    "ar": "يرى بلاكبيرن أن الارتياح في الأوساط الغربية والصهيونية الليبرالية لحلول غادي آيزنكوت محلّ بنيامين نتنياهو تمنٍّ لا أكثر، يهتمّ بإعادة إسرائيل إلى صورة مقبولة أكثر مما يهتمّ بما ستفعله الحكومة الجديدة فعلاً.\n\nويستند إلى سجلّ آيزنكوت: أحد واضعي «عقيدة الضاحية» في لبنان، وقد قال في آذار إنها «يجب أن تُطبَّق» هناك؛ وعضو في حكومة الحرب الطارئة خلال حرب غزة؛ ورئيس الأركان خلال «مسيرة العودة الكبرى» عام 2018؛ ومؤيّد لمستوطنات الضفة الغربية وصف حلّ الدولتين بأنه «وهم». ويستشهد بتصريحات سابقة لأفيغدور ليبرمان ويائير غولان ويائير لبيد، ويأخذ على كايا كالاس وإد ميليباند تسرّعهما في الإشادة.\n\nويرى أن هيمنة نتنياهو الطويلة عكست نزعات أعمق في المجتمع الإسرائيلي لا يغيّرها رحيله. فالفوارق بين الرجلين تتعلّق بالتوقيت والاستراتيجية والعرض، فيما يستمرّ احتلال جنوب لبنان وسوريا، وقُتل فلسطينيون في غزة منذ تولّي آيزنكوت. ويخلص إلى أن التغيير تجميل للصورة تفادياً لمحاسبة أعمق."
+   },
+   "quote": {
+    "text": "The most consequential differences between Netanyahu and Eisenkot have more to do with timing, strategy and presentation than with underlying objectives.",
+    "lang": "en"
    }
   },
   {
