@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-20T15:07:34Z",
+ "updated": "2026-12-20T16:07:15Z",
  "items": [
+  {
+   "id": "20261220-1546-defence-ministry-civil-peace",
+   "time": "2026-12-20T15:46:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Lebanon's Defence Ministry says the army will not tolerate any individual or group undermining civil peace and urges all sides to show maximum restraint after the deadly Cola shooting.",
+   "ar": "وزارة الدفاع اللبنانية تؤكد أن الجيش لن يتهاون مع أي فرد أو جهة تمسّ بالسلم الأهلي، وتدعو جميع الأطراف إلى أقصى درجات ضبط النفس بعد حادثة الكولا الدامية.",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/news/1769946"
+   }
+  },
+  {
+   "id": "20261220-1509-eu-985bn-ukraine",
+   "time": "2026-12-20T15:09:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "Zelensky says the EU will pay Ukraine a further 9.85 billion euros before the end of 2026, more than 8 billion of it for defence, per the Kyiv Independent.",
+   "ar": "زيلينسكي يعلن أن الاتحاد الأوروبي سيدفع لأوكرانيا 9.85 مليارات يورو إضافية قبل نهاية 2026، أكثر من 8 مليارات منها للدفاع، بحسب «كييف إندبندنت».",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/"
+   }
+  },
   {
    "id": "20261220-1448-presidency-rejects-qassem",
    "time": "2026-12-20T14:48:00Z",
@@ -18,11 +42,11 @@
    "time": "2026-12-20T14:09:00Z",
    "theater": "lebanon",
    "status": "confirmed",
-   "en": "Gunfire near Beirut's Cola area kills one person and wounds three as Hezbollah supporters leave the rally; Prime Minister Nawaf Salam asks the public prosecutor to speed up the investigation.",
-   "ar": "إطلاق نار قرب منطقة الكولا في بيروت يقتل شخصاً ويصيب ثلاثة أثناء مغادرة مناصري حزب الله التظاهرة، ورئيس الحكومة نواف سلام يطلب من النيابة العامة الإسراع في التحقيق.",
+   "en": "Gunfire in Beirut's Cola area as Hezbollah supporters leave the rally kills 2 people and wounds 5, security officials tell Reuters; the army says it arrested the shooter.",
+   "ar": "إطلاق نار في منطقة الكولا في بيروت أثناء مغادرة مناصري حزب الله التظاهرة يقتل شخصين ويجرح 5، بحسب مسؤولين أمنيين لرويترز، والجيش يعلن توقيف مطلق النار.",
    "source": {
-    "name": "Reuters via The Jerusalem Post",
-    "url": "https://www.jpost.com/middle-east/article-918775"
+    "name": "Reuters via Cyprus Mail",
+    "url": "https://cyprus-mail.com/2026/12/20/two-killed-after-hezbollah-stages-largest-anti-government-rally-yet-in-beirut"
    }
   },
   {
@@ -1496,18 +1520,6 @@
    "source": {
     "name": "AP via The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/trump-fires-his-deputy-un-ambassador-who-vows-to-soon-tell-my-story/"
-   }
-  },
-  {
-   "id": "20261217-1548-house-overrides-epstein-veto",
-   "time": "2026-12-17T15:48:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US House votes 415 to 5 to override Trump's veto of the second Epstein files bill; Senate Majority Leader John Thune says the Senate will also override it.",
-   "ar": "مجلس النواب الأميركي يصوّت بأغلبية 415 مقابل 5 لإسقاط فيتو ترامب على قانون ملفات إبستين الثاني، وزعيم الأغلبية في مجلس الشيوخ جون ثون يؤكد أن المجلس سيُسقطه أيضاً.",
-   "source": {
-    "name": "AP",
-    "url": "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105"
    }
   }
  ]
