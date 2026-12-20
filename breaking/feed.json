@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-20T09:07:27Z",
+ "updated": "2026-12-20T10:07:55Z",
  "items": [
+  {
+   "id": "20261220-0924-senate-ndaa-fails",
+   "time": "2026-12-20T09:24:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US Senate fails 56 to 42 to advance the roughly $1 trillion defence policy bill, short of 60 votes, as Democrats seek limits on further offensive action against Iran.",
+   "ar": "مجلس الشيوخ الأميركي يفشل بأغلبية 56 مقابل 42 في تمرير مشروع قانون السياسة الدفاعية بنحو تريليون دولار، دون عتبة الستين صوتاً، إذ يسعى الديمقراطيون لتقييد أي عمل هجومي جديد ضد إيران.",
+   "source": {
+    "name": "AP",
+    "url": "https://www.yahoo.com/news/politics/articles/defense-bill-fails-advance-despite-092421297.html"
+   }
+  },
+  {
+   "id": "20261220-0916-hezbollah-riad-solh-rally",
+   "time": "2026-12-20T09:16:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Hezbollah supporters, bused in from south and east Lebanon, gather at Beirut's Riad al-Solh Square near the prime minister's office, where Naim Qassem is due to give a televised address.",
+   "ar": "أنصار حزب الله، الذين نُقلوا بالحافلات من الجنوب والبقاع، يتجمّعون في ساحة رياض الصلح في بيروت قرب السراي الحكومي، حيث يُنتظر أن يلقي نعيم قاسم كلمة متلفزة.",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/en/news/1769821"
+   }
+  },
+  {
+   "id": "20261220-0815-senate-fisa-702",
+   "time": "2026-12-20T08:15:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US Senate passes a short-term extension of the FISA Section 702 surveillance law by 73 to 25, running to 17 June 2027, sending it to Trump after House approval.",
+   "ar": "مجلس الشيوخ الأميركي يقرّ بأغلبية 73 مقابل 25 تمديداً قصير الأمد للمادة 702 من قانون مراقبة الاستخبارات الأجنبية حتى 17 حزيران 2027، ويحيله إلى ترامب بعد إقراره في مجلس النواب.",
+   "source": {
+    "name": "Political.org",
+    "url": "https://political.org/2026/12/20/senate-passes-short-term-fisa-section-702-extension-73-25-sending-bill-to-trump"
+   }
+  },
   {
    "id": "20261220-0704-golan-netanyahu-incitement",
    "time": "2026-12-20T07:04:00Z",
@@ -1459,54 +1495,6 @@
    "source": {
     "name": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia"
-   }
-  },
-  {
-   "id": "20261217-0939-netanyahu-condemns-protest-violence",
-   "time": "2026-12-17T09:39:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Former Israeli prime minister Benjamin Netanyahu condemns right-wing protest violence for the first time as 'grave and unacceptable' and calls supporters to a Tel Aviv rally on Saturday, per The Times of Israel.",
-   "ar": "رئيس الوزراء الإسرائيلي السابق بنيامين نتنياهو يدين للمرة الأولى عنف المحتجين اليمينيين ويصفه بأنه «خطير وغير مقبول»، ويدعو مناصريه إلى تظاهرة في تل أبيب السبت، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-condemns-protest-violence-for-first-time-calls-for-backers-to-return-to-streets-saturday/"
-   }
-  },
-  {
-   "id": "20261217-0931-eisenkot-trump-dec22",
-   "time": "2026-12-17T09:31:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israeli Prime Minister Gadi Eisenkot will meet US President Donald Trump at Mar-a-Lago on Tuesday, 22 December, at 4 p.m. ET in a one-day introductory working visit, his office says.",
-   "ar": "رئيس الوزراء الإسرائيلي غادي آيزنكوت يلتقي الرئيس الأميركي دونالد ترامب في مارالاغو الثلاثاء 22 كانون الأول عند الرابعة عصراً بتوقيت نيويورك، في زيارة عمل تعارفية خاطفة، بحسب مكتبه.",
-   "source": {
-    "name": "Reuters via Al Arabiya",
-    "url": "https://english.alarabiya.net/News/middle-east/2026/12/17/israeli-pm-eisenkot-to-meet-trump-on-december-22-his-office-says"
-   }
-  },
-  {
-   "id": "20261217-0930-china-us-truce-extension",
-   "time": "2026-12-17T09:30:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "China's Commerce Ministry says Beijing and Washington will work to extend their trade truce, which expires on 10 January, citing an 'important consensus' between Xi and Trump.",
-   "ar": "وزارة التجارة الصينية تقول إن بكين وواشنطن ستعملان على تمديد الهدنة التجارية التي تنتهي في 10 كانون الثاني، مستندةً إلى «توافق مهم» بين شي وترامب.",
-   "source": {
-    "name": "Reuters via ThePrint",
-    "url": "https://theprint.in/world/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says/3129248/"
-   }
-  },
-  {
-   "id": "20261217-0928-macron-eisenkot-call",
-   "time": "2026-12-17T09:28:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israeli Prime Minister Gadi Eisenkot and French President Emmanuel Macron hold their first call; Eisenkot's office says he stressed Hezbollah's disarmament, ahead of Macron's visit to Israel next week.",
-   "ar": "رئيس الوزراء الإسرائيلي غادي آيزنكوت والرئيس الفرنسي إيمانويل ماكرون يجريان أول اتصال بينهما؛ ومكتب آيزنكوت يقول إنه شدّد على نزع سلاح حزب الله، قبيل زيارة ماكرون لإسرائيل الأسبوع المقبل.",
-   "source": {
-    "name": "L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1558049/first-macron-eisenkot-call-lebanon-and-hezbollahs-disarmament-on-the-agenda.html"
    }
   }
  ]
