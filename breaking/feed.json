@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-20T20:07:10Z",
+ "updated": "2026-12-20T22:07:32Z",
  "items": [
+  {
+   "id": "20261220-1958-liberman-hamas-three-months",
+   "time": "2026-12-20T19:58:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israeli Defence Minister Avigdor Liberman tells Board of Peace officials Nickolay Mladenov and Tony Blair that Hamas has three months to disarm or face Israeli military action.",
+   "ar": "وزير الدفاع الإسرائيلي أفيغدور ليبرمان يبلغ مسؤولَي «مجلس السلام» نيكولاي ملادينوف وتوني بلير أن أمام حماس ثلاثة أشهر لنزع سلاحها وإلا واجهت عملاً عسكرياً إسرائيلياً.",
+   "source": {
+    "name": "The Jerusalem Post",
+    "url": "https://www.jpost.com/israel-news/article-918819"
+   }
+  },
   {
    "id": "20261220-1948-kerch-bridge-general-staff",
    "time": "2026-12-20T19:48:00Z",
@@ -23,6 +35,18 @@
    "source": {
     "name": "This is Beirut",
     "url": "https://thisisbeirut.com.lb/news/politics/salam-defends-state-authority-challenges-qassem-to-put-hezbollahs-popular-support-to-a-referendum"
+   }
+  },
+  {
+   "id": "20261220-1702-us-senate-chip-export-controls",
+   "time": "2026-12-20T17:02:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US Senate unanimously passes a package of AI chip export-control bills limiting China's access to advanced chips and chipmaking tools, sending it to the House.",
+   "ar": "مجلس الشيوخ الأميركي يقرّ بالإجماع حزمة قوانين لضبط تصدير رقائق الذكاء الاصطناعي تحدّ من وصول الصين إلى الرقائق المتقدمة ومعدات تصنيعها، وتُحال إلى مجلس النواب.",
+   "source": {
+    "name": "The Hill",
+    "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/"
    }
   },
   {
@@ -1425,41 +1449,6 @@
    "source": {
     "name": "CNN via KEYT",
     "url": "https://keyt.com/politics/cnn-us-politics/2026/12/17/high-level-military-planning-is-underway-for-a-potential-us-operation-in-cuba-sources-say/"
-   }
-  },
-  {
-   "id": "20261217-2124-micron-forecast-shares-fall",
-   "time": "2026-12-17T21:24:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Micron shares slide more than 8% after the largest US memory-chip maker's sales forecast fails to impress investors, despite record quarterly revenue of $63.61 billion, per Bloomberg.",
-   "ar": "سهم ميكرون يتراجع أكثر من 8% بعدما خيّبت توقّعات مبيعات أكبر صانع أميركي لرقائق الذاكرة آمال المستثمرين، رغم إيرادات فصلية قياسية بلغت 63.61 مليار دولار، بحسب بلومبرغ.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally"
-   }
-  },
-  {
-   "id": "20261217-2100-wall-street-best-day-nvidia",
-   "time": "2026-12-17T21:00:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "US stocks close with their best day since Jensen Huang's reinstatement at Nvidia: the S&P 500 rises 3.2%, the Nasdaq 100 4.4%, and Nvidia jumps 12% to $137.95.",
-   "ar": "الأسهم الأميركية تُغلق على أفضل يوم لها منذ إعادة جنسن هوانغ إلى رئاسة إنفيديا: مؤشر S&P 500 يرتفع 3.2% و«ناسداك 100» 4.4%، وسهم إنفيديا يقفز 12% إلى 137.95 دولاراً.",
-   "source": {
-    "name": "Bloomberg"
-   }
-  },
-  {
-   "id": "20261217-2022-araghchi-no-serious-talks",
-   "time": "2026-12-17T20:22:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iranian Foreign Minister Abbas Araghchi tells state TV that messages have been exchanged with the US but no serious negotiation is under way, warning Iran could toughen its conditions.",
-   "ar": "وزير الخارجية الإيراني عباس عراقجي يقول للتلفزيون الرسمي إن رسائل تُبودلت مع الولايات المتحدة لكن لا مفاوضات جدية جارية، محذّراً من أن إيران قد تشدّد شروطها.",
-   "source": {
-    "name": "Reuters via Arab News",
-    "url": "https://www.arabnews.com/middle-east/iran-says-no-serious-negotiation-process-with-us-underway-3016906"
    }
   }
  ]
