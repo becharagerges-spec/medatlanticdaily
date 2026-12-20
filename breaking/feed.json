@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-20T05:07:28Z",
+ "updated": "2026-12-20T06:07:23Z",
  "items": [
+  {
+   "id": "20261220-0414-rubio-eisenkot-lebanon-peace",
+   "time": "2026-12-20T04:14:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "US Secretary of State Marco Rubio says Trump will meet Israeli Prime Minister Gadi Eisenkot next week, with a permanent Israel-Lebanon peace and a potential peace with Syria on the agenda.",
+   "ar": "وزير الخارجية الأميركي ماركو روبيو يقول إن ترامب سيلتقي رئيس الوزراء الإسرائيلي غادي آيزنكوت الأسبوع المقبل، وعلى جدول الأعمال سلام دائم بين إسرائيل ولبنان وسلام محتمل مع سوريا.",
+   "source": {
+    "name": "US State Department",
+    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-on-fox-news-channels-my-view-with-lara-trump-2/"
+   }
+  },
+  {
+   "id": "20261220-0414-rubio-hormuz-80-percent",
+   "time": "2026-12-20T04:14:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Rubio says energy flows through the Strait of Hormuz are restored to about 80%, with 20 to 30 laden ships leaving nightly and only Iranian oil blocked.",
+   "ar": "روبيو يقول إن تدفقات الطاقة عبر مضيق هرمز استعادت نحو 80%، مع خروج 20 إلى 30 سفينة محمّلة كل ليلة، فيما يبقى النفط الإيراني وحده محاصراً.",
+   "source": {
+    "name": "US State Department",
+    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-on-fox-news-channels-my-view-with-lara-trump-2/"
+   }
+  },
   {
    "id": "20261220-0403-gaza-saturday-toll-11",
    "time": "2026-12-20T04:03:00Z",
@@ -1471,54 +1495,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/liberman-taps-former-justice-minister-shaked-to-lead-defense-ministry/"
-   }
-  },
-  {
-   "id": "20261217-0531-iraq-181-drones-seized",
-   "time": "2026-12-17T05:31:00Z",
-   "theater": "iraq",
-   "status": "confirmed",
-   "en": "Iraqi counter-terrorism forces seize 181 drones and other military equipment from three warehouses on Baghdad's outskirts, the commander-in-chief's office says, without naming their owners.",
-   "ar": "قوات مكافحة الإرهاب العراقية تضبط 181 طائرة مسيّرة ومعدات عسكرية أخرى في ثلاثة مستودعات على أطراف بغداد، بحسب مكتب القائد العام، من دون تحديد الجهة المالكة.",
-   "source": {
-    "name": "Reuters",
-    "url": "https://whtc.com/2026/12/17/iraqi-forces-seize-181-drones-on-outskirts-of-baghdad/"
-   }
-  },
-  {
-   "id": "20261217-0528-salam-beirut-no-retreat",
-   "time": "2026-12-17T05:28:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Prime Minister Nawaf Salam tells Beirut residents the government will not back down from its decisions and that lifting the siege on Tehran cannot come by besieging Beirut.",
-   "ar": "رئيس الحكومة نواف سلام يقول لأهل بيروت إن الحكومة لن تتراجع عن قراراتها، وإن فكّ الحصار عن طهران لا يكون بمحاصرة بيروت.",
-   "source": {
-    "name": "LBCI",
-    "url": "https://www.lbcgroup.tv/news/breaking-news/973050/سلام-لأهل-بيروت-وسكانها-فكّ-الحصار-عن-طهران-لا-يكون-بمحاولة-محاصرة-أهل/ar"
-   }
-  },
-  {
-   "id": "20261217-0510-ryazan-drone-attack",
-   "time": "2026-12-17T05:10:00Z",
-   "theater": "russia",
-   "status": "confirmed",
-   "en": "Ryazan governor Pavel Malkov says a massive Ukrainian drone attack damaged a residential building and set an industrial facility on fire, injuring five people.",
-   "ar": "حاكم ريازان بافل مالكوف يقول إن هجوماً أوكرانياً واسعاً بالمسيّرات ألحق أضراراً بمبنى سكني وأشعل النار في منشأة صناعية، ما أدى إلى إصابة خمسة أشخاص.",
-   "source": {
-    "name": "The Kyiv Independent",
-    "url": "https://kyivindependent.com/fires-burn-in-ryazan-after-ukrainian-forces-launch-drone-strikes/"
-   }
-  },
-  {
-   "id": "20261217-0508-fujairah-three-tankers-drones",
-   "time": "2026-12-17T05:08:00Z",
-   "theater": "gulf",
-   "status": "reported",
-   "en": "Drones struck three tankers near the UAE's Fujairah anchorage, damaging two crude carriers and setting a third ship on fire; one crew member was injured, per maritime security firm Marisks.",
-   "ar": "مسيّرات تضرب ثلاث ناقلات قرب مرسى الفجيرة في الإمارات، فتُلحق أضراراً بناقلتَي نفط خام وتُشعل النار في ثالثة، وإصابة أحد أفراد الطاقم، بحسب شركة الأمن البحري «ماريسكس».",
-   "source": {
-    "name": "Reuters via Business Recorder",
-    "url": "https://www.brecorder.com/news/40454060/drones-attack-three-tankers-near-uaes-fujairah-port"
    }
   }
  ]
