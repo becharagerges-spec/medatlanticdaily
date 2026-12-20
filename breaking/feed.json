@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-20T14:07:18Z",
+ "updated": "2026-12-20T15:07:34Z",
  "items": [
+  {
+   "id": "20261220-1448-presidency-rejects-qassem",
+   "time": "2026-12-20T14:48:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Lebanon's presidency calls Naim Qassem's claim that President Aoun acts under foreign pressure baseless, says the state is not confronting its people and must alone decide on war and peace.",
+   "ar": "رئاسة الجمهورية اللبنانية تصف اتهام نعيم قاسم للرئيس عون بالخضوع لضغوط خارجية بأنه عارٍ من الصحة، وتؤكد أن الدولة ليست في مواجهة شعبها وأن قرار الحرب والسلم لها وحدها.",
+   "source": {
+    "name": "Annahar",
+    "url": "https://www.annahar.com/lebanon/376903/%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D9%86%D8%B9%D9%8A%D9%85-%D9%82%D8%A7%D8%B3%D9%85-%D8%B9%D9%88%D9%86-%D9%84%D8%A7-%D9%8A%D8%AA%D9%84%D9%82%D9%89-%D8%A3%D9%88%D8%A7%D9%85%D8%B1-%D9%85%D9%86-%D8%A3%D8%AD%D8%AF"
+   }
+  },
+  {
+   "id": "20261220-1409-beirut-cola-shooting",
+   "time": "2026-12-20T14:09:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Gunfire near Beirut's Cola area kills one person and wounds three as Hezbollah supporters leave the rally; Prime Minister Nawaf Salam asks the public prosecutor to speed up the investigation.",
+   "ar": "إطلاق نار قرب منطقة الكولا في بيروت يقتل شخصاً ويصيب ثلاثة أثناء مغادرة مناصري حزب الله التظاهرة، ورئيس الحكومة نواف سلام يطلب من النيابة العامة الإسراع في التحقيق.",
+   "source": {
+    "name": "Reuters via The Jerusalem Post",
+    "url": "https://www.jpost.com/middle-east/article-918775"
+   }
+  },
   {
    "id": "20261220-1300-beirut-rally-crowd",
    "time": "2026-12-20T13:00:00Z",
@@ -1484,30 +1508,6 @@
    "source": {
     "name": "AP",
     "url": "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105"
-   }
-  },
-  {
-   "id": "20261217-1430-nvidia-open-rally",
-   "time": "2026-12-17T14:30:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Nvidia shares jump about 6% at the Wall Street open and the Nasdaq gains 1.8%, as chip stocks extend their rally during Lutnick's Senate testimony.",
-   "ar": "أسهم إنفيديا تقفز نحو 6% عند افتتاح وول ستريت ومؤشر ناسداك يرتفع 1.8%، مع مواصلة أسهم الرقائق صعودها خلال شهادة لوتنيك أمام مجلس الشيوخ.",
-   "source": {
-    "name": "EconoTimes",
-    "url": "https://econotimes.com/Nasdaq-Leads-U-S-Stocks-Higher-as-Nvidia-Gains-6-at-the-Open-1787703"
-   }
-  },
-  {
-   "id": "20261217-1412-lutnick-alice-huang-indictment",
-   "time": "2026-12-17T14:12:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "US Commerce Secretary Howard Lutnick tells the Senate Banking Committee he expects Alice Huang, the Chinese businesswoman in the Nvidia scandal, and associate Kang Wei to be indicted 'very, very soon'.",
-   "ar": "وزير التجارة الأميركي هوارد لوتنيك يقول أمام لجنة المصارف في مجلس الشيوخ إنه يتوقع توجيه الاتهام «قريباً جداً» إلى أليس هوانغ، سيدة الأعمال الصينية في فضيحة إنفيديا، وشريكها كانغ وي.",
-   "source": {
-    "name": "AP via The Philadelphia Inquirer",
-    "url": "https://www.inquirer.com/politics/nation/howard-lutnick-nvidia-congress-alice-huang-20261217.html"
    }
   }
  ]
