@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-20T06:07:23Z",
+ "updated": "2026-12-20T07:07:05Z",
  "items": [
+  {
+   "id": "20261220-0556-ukraine-311-drones",
+   "time": "2026-12-20T05:56:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukraine's Air Force says Russia launched 311 attack drones overnight, 125 of them jet-powered; 230 were downed or suppressed by morning, with strikes at 12 locations.",
+   "ar": "سلاح الجو الأوكراني يقول إن روسيا أطلقت 311 مسيّرة هجومية خلال الليل، بينها 125 نفاثة؛ أُسقطت أو عُطّلت 230 منها حتى الصباح، وسُجّلت إصابات في 12 موقعاً.",
+   "source": {
+    "name": "Ukrainian Air Force via LB.ua",
+    "url": "https://en.lb.ua/news/2026/12/20/55402_russia_attacks_ukraine_311.html"
+   }
+  },
   {
    "id": "20261220-0414-rubio-eisenkot-lebanon-peace",
    "time": "2026-12-20T04:14:00Z",
@@ -59,6 +71,18 @@
    "source": {
     "name": "AFAD via Anadolu Agency",
     "url": "https://www.haberler.com/guncel/van-muradiye-de-5-7-buyuklugundeki-deprem-afad-20542942-haberi/"
+   }
+  },
+  {
+   "id": "20261219-2111-coalition-riyadh-intercept",
+   "time": "2026-12-19T21:11:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi-led coalition spokesman Turki al-Maliki says air defences intercepted a Houthi drone and a cruise missile targeting Riyadh.",
+   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يقول إن الدفاعات الجوية اعترضت مسيّرة وصاروخ كروز أطلقهما الحوثيون باتجاه الرياض.",
+   "source": {
+    "name": "ANI",
+    "url": "https://news.webindia123.com/news/Articles/World/20261220/4535158.html"
    }
   },
   {
@@ -1447,54 +1471,6 @@
    "source": {
     "name": "Al Jadeed",
     "url": "https://www.aljadeed.tv/news/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%84%D8%A8%D9%86%D8%A7%D9%86/599721/%D9%83%D8%AA%D9%84%D8%A9-%D8%A7%D9%84%D9%88%D9%81%D8%A7%D8%A1-%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%A9-%D9%86%D8%B1%D9%81%D8%B6-%D8%A8%D8%B4%D9%83%D9%84-%D9%88%D8%AC%D9%88%D8%AF-%D8%A3%D9%8A-%D9%82%D9%88%D8%A9-%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%AE%D8%A7%D8%B1%D8%AC-%D9%85%D9%86%D8%B7%D9%82-%D8%A7%D9%84%D9%82/ar"
-   }
-  },
-  {
-   "id": "20261217-0704-russia-152-drones-ukraine",
-   "time": "2026-12-17T07:04:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukraine's Air Force says Russia launched 152 attack drones overnight, 90 of them jet-powered; 105 were downed and strikes hit 19 locations.",
-   "ar": "سلاح الجو الأوكراني يعلن أن روسيا أطلقت 152 مسيّرة هجومية ليلاً، بينها 90 نفاثة؛ أُسقطت 105 منها وأصابت الضربات 19 موقعاً.",
-   "source": {
-    "name": "Interfax-Ukraine",
-    "url": "https://en.interfax.com.ua/news/general/1253664.html"
-   }
-  },
-  {
-   "id": "20261217-0704-idf-halts-artillery-north",
-   "time": "2026-12-17T07:04:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Israel's Northern Command chief Maj. Gen. Rafi Milo halts all artillery and mortar fire on the Lebanese and Syrian fronts until a probe of the shell that killed four UN peacekeepers ends.",
-   "ar": "قائد المنطقة الشمالية في الجيش الإسرائيلي اللواء رافي ميلو يوقف كل القصف المدفعي وبالهاون على جبهتَي لبنان وسوريا إلى حين انتهاء التحقيق في القذيفة التي قتلت أربعة من جنود حفظ السلام الأمميين.",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/idf-halts-all-artillery-fire-in-north-until-fatal-strike-on-un-base-probed"
-   }
-  },
-  {
-   "id": "20261217-0640-burnham-60bn-council-homes",
-   "time": "2026-12-17T06:40:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "UK Prime Minister Andy Burnham announces a £60 billion, 10-year fund for council and affordable housing, adding £20 billion taken from carbon-capture spending.",
-   "ar": "رئيس الوزراء البريطاني آندي بورنهام يعلن صندوقاً بقيمة 60 مليار جنيه على 10 سنوات للمساكن البلدية والميسّرة، يضيف 20 ملياراً مقتطعة من إنفاق احتجاز الكربون.",
-   "source": {
-    "name": "UK Government",
-    "url": "https://www.gov.uk/government/news/pm-announces-60bn-fund-for-biggest-council-house-building-revolution-in-40-years-17-december-2026"
-   }
-  },
-  {
-   "id": "20261217-0612-shaked-defense-ministry-dg",
-   "time": "2026-12-17T06:12:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israeli Defence Minister Avigdor Liberman's office names former justice minister Ayelet Shaked as Defence Ministry director-general, replacing Amir Baram; she is the first woman in the post.",
-   "ar": "مكتب وزير الدفاع الإسرائيلي أفيغدور ليبرمان يعيّن وزيرة العدل السابقة أييليت شاكيد مديرة عامة لوزارة الدفاع خلفاً لأمير برعام، وهي أول امرأة تتولى المنصب.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/liberman-taps-former-justice-minister-shaked-to-lead-defense-ministry/"
    }
   }
  ]
