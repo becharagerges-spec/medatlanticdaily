@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-20T00:07:39Z",
+ "updated": "2026-12-20T03:07:58Z",
  "items": [
+  {
+   "id": "20261220-0153-zaporizhzhia-airstrikes",
+   "time": "2026-12-20T01:53:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Russian airstrikes on Zaporizhzhia killed 3 people and injured 20 on Saturday, Ukraine's Interior Ministry says, with buildings damaged and eight cars set on fire.",
+   "ar": "وزارة الداخلية الأوكرانية تقول إن غارات جوية روسية على زابوريجيا قتلت 3 أشخاص وأصابت 20 يوم السبت، وألحقت أضراراً بمبانٍ وأحرقت ثماني سيارات.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/russian-airstrikes-kill-3-injure-20-in-zaporizhzhia/"
+   }
+  },
   {
    "id": "20261219-2136-turkey-van-earthquake",
    "time": "2026-12-19T21:36:00Z",
@@ -30,11 +42,11 @@
    "time": "2026-12-19T19:45:00Z",
    "theater": "israel",
    "status": "confirmed",
-   "en": "Six Israeli police officers are hurt, one seriously, as rioters from the right-wing rally in Tel Aviv throw stones, light fires and set off fireworks on the Ayalon Highway.",
-   "ar": "إصابة ستة عناصر من الشرطة الإسرائيلية، أحدهم بجروح خطرة، بعدما رشق مشاركون في تظاهرة اليمين في تل أبيب الحجارة وأشعلوا النيران والمفرقعات على طريق أيالون السريع.",
+   "en": "Israeli police say 43 officers were hurt, 13 taken to hospital, and 45 people arrested as right-wing rioters closed Tel Aviv's Ayalon Highway for six hours after the Kaplan rally.",
+   "ar": "الشرطة الإسرائيلية تقول إن 43 عنصراً أُصيبوا، نُقل 13 منهم إلى المستشفى، واعتُقل 45 شخصاً بعدما أغلق مشاغبون يمينيون طريق أيالون في تل أبيب ست ساعات إثر تظاهرة كابلان.",
    "source": {
-    "name": "The Media Line",
-    "url": "https://themedialine.org/headlines/6-police-officers-injured-in-tel-aviv-riots-bullet-found-near-public-security-ministers-home/"
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/ayalon-highway-reopens-to-traffic-after-6-hours-police-45-arrested-43-police-officers-hurt"
    }
   },
   {
@@ -47,6 +59,18 @@
    "source": {
     "name": "Yonhap via SBS",
     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008901043"
+   }
+  },
+  {
+   "id": "20261219-1821-coalition-ras-isa-ships",
+   "time": "2026-12-19T18:21:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says it struck Houthi facilities at Yemen's Ras Isa port and took action against three ships it accuses of smuggling supplies there without UN inspection permits.",
+   "ar": "التحالف بقيادة السعودية يقول إنه استهدف منشآت للحوثيين في ميناء رأس عيسى اليمني واتخذ إجراءات ضد ثلاث سفن يتهمها بتهريب إمدادات إليه من دون تصاريح آلية التفتيش الأممية.",
+   "source": {
+    "name": "Saudi Press Agency via Anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-targets-houthi-resources-at-yemen-s-port-of-ras-isa-acts-against-3-ships/4164790"
    }
   },
   {
@@ -1519,78 +1543,6 @@
    "source": {
     "name": "The Kyiv Independent",
     "url": "https://kyivindependent.com/these-are-dangerous-signals-zelensky-slams-trump-for-saying-kyiv-doesnt-want-peace/"
-   }
-  },
-  {
-   "id": "20261217-0252-trump-weighs-epstein-veto",
-   "time": "2026-12-17T02:52:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump vetoes the new Epstein files bill shortly before the midnight deadline; the House plans a Thursday override vote after the bill passed the Senate unanimously.",
-   "ar": "ترامب يستخدم الفيتو ضد مشروع القانون الجديد لملفات إبستين قبيل مهلة منتصف الليل، ومجلس النواب يعتزم التصويت الخميس على تجاوز الفيتو بعدما أقرّ مجلس الشيوخ المشروع بالإجماع.",
-   "source": {
-    "name": "AP via KSAT",
-    "url": "https://www.ksat.com/news/politics/2026/12/17/trump-vetoes-jeffrey-epstein-files-bill-rejecting-bipartisan-demands-for-more-transparency/"
-   }
-  },
-  {
-   "id": "20261217-0247-saudi-intercepts-two-ballistic",
-   "time": "2026-12-17T02:47:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The Saudi-led coalition says its air defences intercepted and destroyed two ballistic missiles the Houthis fired toward eastern Saudi Arabia, spokesman Turki al-Maliki says.",
-   "ar": "التحالف بقيادة السعودية يعلن أن دفاعاته الجوية اعترضت ودمّرت صاروخين باليستيين أطلقهما الحوثيون باتجاه المنطقة الشرقية في المملكة، بحسب المتحدث تركي المالكي.",
-   "source": {
-    "name": "Saudi Press Agency via TASS",
-    "url": "https://tass.com/world/2236591"
-   }
-  },
-  {
-   "id": "20261217-0240-zaporizhzhia-strikes",
-   "time": "2026-12-17T02:40:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Russian overnight strikes on Zaporizhzhia kill one person and injure 23, including two children, says regional governor Mykhailo Semikin.",
-   "ar": "غارات روسية ليلية على زابوريجيا تقتل شخصاً وتجرح 23 بينهم طفلان، بحسب حاكم المنطقة ميخايلو سيميكين.",
-   "source": {
-    "name": "Reuters via Yahoo News",
-    "url": "https://www.yahoo.com/news/world/articles/more-20-injured-russian-strikes-024052518.html"
-   }
-  },
-  {
-   "id": "20261217-0209-saudi-intercepts-cruise-riyadh",
-   "time": "2026-12-17T02:09:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The Saudi-led coalition says Saudi air defences intercepted a cruise missile the Houthis launched toward the Riyadh region.",
-   "ar": "التحالف بقيادة السعودية يعلن أن الدفاعات الجوية السعودية اعترضت صاروخ كروز أطلقه الحوثيون باتجاه منطقة الرياض.",
-   "source": {
-    "name": "Reuters via GMA News",
-    "url": "https://www.gmanetwork.com/news/topstories/world/1012907/saudi-arabia-intercepts-cruise-missile-launched-by-yemen-s-houthis-towards-riyadh/story/"
-   }
-  },
-  {
-   "id": "20261217-0204-nikkei-up-2pct",
-   "time": "2026-12-17T02:04:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Japan's Nikkei 225 closes up 2.99% at 59,765.96 and the Topix gains 1.8% to 3,815.97, as technology shares track a Wall Street rally and banks rebound.",
-   "ar": "مؤشر نيكاي 225 الياباني يُغلق مرتفعاً 2.99% عند 59,765.96 نقطة ومؤشر توبكس يكسب 1.8% إلى 3,815.97 نقطة، مع تتبّع أسهم التكنولوجيا لصعود وول ستريت وانتعاش أسهم المصارف.",
-   "source": {
-    "name": "Reuters via Business Recorder",
-    "url": "https://www.brecorder.com/news/40454071/japans-nikkei-ends-higher-as-tech-shares-track-us-rally-banks-rebound"
-   }
-  },
-  {
-   "id": "20261217-0103-eu-accession-clusters",
-   "time": "2026-12-17T01:03:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "EU leaders back opening the last two of six accession clusters for Ukraine and Moldova by the end of 2026, the European Council says; Hungary and Slovakia remain holdouts.",
-   "ar": "قادة الاتحاد الأوروبي يؤيدون فتح آخر مجموعتين من ست مجموعات تفاوض انضمام لأوكرانيا ومولدوفا قبل نهاية 2026، بحسب المجلس الأوروبي، فيما تبقى المجر وسلوفاكيا معترضتين.",
-   "source": {
-    "name": "European Council via The Kyiv Independent",
-    "url": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/"
    }
   }
  ]
