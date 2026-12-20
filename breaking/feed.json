@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-20T12:07:40Z",
+ "updated": "2026-12-20T13:07:03Z",
  "items": [
+  {
+   "id": "20261220-1300-beirut-rally-crowd",
+   "time": "2026-12-20T13:00:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "More than 150,000 people have gathered in central Beirut for Hezbollah's rally, possibly reaching 200,000, a security source tells AFP.",
+   "ar": "أكثر من 150 ألف شخص تجمّعوا في وسط بيروت في تظاهرة حزب الله، وقد يصل العدد إلى 200 ألف، بحسب مصدر أمني لوكالة الصحافة الفرنسية.",
+   "source": {
+    "name": "AFP via L'Orient Today",
+    "url": "https://today.lorientlejour.com/article/1558332/hezbollah-supporters-begin-flocking-to-downtown-beirut-who-is-threatening-the-existence-of-the-shiites-aoun-asks-qassem-live.html"
+   }
+  },
+  {
+   "id": "20261220-1227-qassem-expel-us-envoy",
+   "time": "2026-12-20T12:27:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Hezbollah leader Naim Qassem demands the expulsion of US Ambassador Michel Issa and says the party's protest moves will have 'no limits', some of them 'surprising', until its demands are met.",
+   "ar": "الأمين العام لحزب الله نعيم قاسم يطالب بطرد السفير الأميركي ميشال عيسى، ويقول إن تحرّكات الحزب «بلا سقف» وبعضها «مفاجئ» حتى تتحقق مطالبه.",
+   "source": {
+    "name": "AFP via Arab News",
+    "url": "https://www.arabnews.com/middle-east/hezbollah-gathers-for-show-of-force-in-major-beirut-rally-3017126"
+   }
+  },
+  {
+   "id": "20261220-1219-qassem-aoun-pressure",
+   "time": "2026-12-20T12:19:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Qassem accuses President Aoun of acting under US pressure, asks 'do you kill your own people?', and names the US ambassador and Saudi envoy Yazid bin Farhan as pressing him, per L'Orient Today.",
+   "ar": "قاسم يتّهم الرئيس عون بالرضوخ لضغوط أميركية ويسأله «هل تقتل شعبك؟»، ويسمّي السفير الأميركي والموفد السعودي يزيد بن فرحان بين الضاغطين عليه، بحسب «لوريان توداي».",
+   "source": {
+    "name": "L'Orient Today",
+    "url": "https://today.lorientlejour.com/article/1558332/hezbollah-supporters-begin-flocking-to-downtown-beirut-who-is-threatening-the-existence-of-the-shiites-aoun-asks-qassem-live.html"
+   }
+  },
   {
    "id": "20261220-1151-qassem-speech-riad-solh",
    "time": "2026-12-20T11:51:00Z",
@@ -1460,17 +1496,6 @@
    "source": {
     "name": "AP via ABC News",
     "url": "https://abcnews.com/International/wireStory/european-central-bank-raises-rates-quarter-point-inflation-139002251"
-   }
-  },
-  {
-   "id": "20261217-1230-uk-abolish-house-of-lords",
-   "time": "2026-12-17T12:30:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "UK Prime Minister Andy Burnham says the unelected House of Lords will be abolished and replaced by an elected 'Senate of the Nations and Regions' at the next election, due by 2029.",
-   "ar": "رئيس الوزراء البريطاني آندي بورنهام يعلن إلغاء مجلس اللوردات غير المنتخب واستبداله بـ«مجلس شيوخ للأمم والأقاليم» منتخب في الانتخابات المقبلة المقرّرة قبل 2029.",
-   "source": {
-    "name": "AP"
    }
   }
  ]
