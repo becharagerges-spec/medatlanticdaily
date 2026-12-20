@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-20T03:07:58Z",
+ "updated": "2026-12-20T05:07:28Z",
  "items": [
+  {
+   "id": "20261220-0403-gaza-saturday-toll-11",
+   "time": "2026-12-20T04:03:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Israeli strikes and fire killed 11 people across Gaza on Saturday, including 3 in Maghazi camp and 4 at a Khan Younis police post, Gaza's civil defence and hospitals say.",
+   "ar": "الغارات والنيران الإسرائيلية قتلت 11 شخصاً في أنحاء غزة يوم السبت، بينهم 3 في مخيم المغازي و4 في مركز للشرطة في خان يونس، بحسب الدفاع المدني والمستشفيات في غزة.",
+   "source": {
+    "name": "AFP via 24 News HD",
+    "url": "https://www.24newshd.tv/20-Dec-2026/israeli-forces-kill-11-hamas-accuses-eisenkot-blatant-disregard-gaza-ceasefire"
+   }
+  },
   {
    "id": "20261220-0153-zaporizhzhia-airstrikes",
    "time": "2026-12-20T01:53:00Z",
@@ -54,11 +66,11 @@
    "time": "2026-12-19T19:14:00Z",
    "theater": "iran",
    "status": "reported",
-   "en": "The IRGC Navy says two more 'violating' oil tankers exploded and caught fire during ship-to-ship crude transfers east of Hormuz on Saturday evening, bringing its day's count to four.",
-   "ar": "بحرية الحرس الثوري تقول إن ناقلتَي نفط «مخالفتين» إضافيتين انفجرتا واشتعلتا خلال نقل نفط خام من سفينة إلى سفينة شرق هرمز مساء السبت، ليبلغ عددها في يوم واحد أربع ناقلات.",
+   "en": "The IRGC Navy says two more 'violating' tankers caught fire during ship-to-ship transfers east of Hormuz on Saturday evening, four for the day, and warns such vessels face 'decisive measures'.",
+   "ar": "بحرية الحرس الثوري تقول إن ناقلتين «مخالفتين» إضافيتين اشتعلتا خلال نقل نفط من سفينة إلى سفينة شرق هرمز مساء السبت، ليبلغ العدد أربعاً في يوم واحد، وتحذّر هذه السفن من «إجراءات حاسمة».",
    "source": {
-    "name": "Yonhap via SBS",
-    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008901043"
+    "name": "IRNA via Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-tankers-fire-hormuz-after-explosions"
    }
   },
   {
@@ -1507,42 +1519,6 @@
    "source": {
     "name": "Reuters via Business Recorder",
     "url": "https://www.brecorder.com/news/40454060/drones-attack-three-tankers-near-uaes-fujairah-port"
-   }
-  },
-  {
-   "id": "20261217-0447-house-rejects-ndaa-216-205",
-   "time": "2026-12-17T04:47:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US House votes 216 to 205 against the $1.15 trillion defence policy bill, with 15 Republicans opposed, putting Congress at risk of failing to pass it for the first time in 65 years.",
-   "ar": "مجلس النواب الأميركي يصوّت بـ216 صوتاً مقابل 205 ضد مشروع قانون السياسة الدفاعية البالغ 1.15 تريليون دولار، بمعارضة 15 جمهورياً، ما يهدد بفشل الكونغرس في إقراره لأول مرة منذ 65 عاماً.",
-   "source": {
-    "name": "Reuters via The Gazette",
-    "url": "https://gazette.com/2026/12/16/u-s-house-rejects-defense-policy-bill-ndaa-may-fail-for-first-time/"
-   }
-  },
-  {
-   "id": "20261217-0406-johnson-fisa-deal",
-   "time": "2026-12-17T04:06:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Speaker Mike Johnson strikes a deal with Democrats to extend the FISA Section 702 warrantless surveillance programme until June 2027, and the House votes to pass the extension.",
-   "ar": "رئيس مجلس النواب مايك جونسون يبرم اتفاقاً مع الديمقراطيين لتمديد برنامج المراقبة من دون مذكرة قضائية بموجب المادة 702 من قانون «فيسا» حتى حزيران 2027، ومجلس النواب يقرّ التمديد.",
-   "source": {
-    "name": "The Hill",
-    "url": "https://thehill.com/homenews/house/6286626-house-extends-fisa-section-702/"
-   }
-  },
-  {
-   "id": "20261217-0317-zelensky-trump-dangerous-signals",
-   "time": "2026-12-17T03:17:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelensky calls Trump's claim that Putin wants peace and Kyiv does not 'nonsense', saying these are 'dangerous signals that certainly do not resemble mediation'.",
-   "ar": "زيلينسكي يصف قول ترامب إن بوتين يريد السلام وكييف لا تريده بأنه «هراء»، معتبراً أنها «إشارات خطيرة لا تشبه الوساطة بأي حال».",
-   "source": {
-    "name": "The Kyiv Independent",
-    "url": "https://kyivindependent.com/these-are-dangerous-signals-zelensky-slams-trump-for-saying-kyiv-doesnt-want-peace/"
    }
   }
  ]
