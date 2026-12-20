@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-20T16:07:15Z",
+ "updated": "2026-12-20T18:07:41Z",
  "items": [
+  {
+   "id": "20261220-1617-gaza-deir-balah-tanks",
+   "time": "2026-12-20T16:17:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Israeli tanks advance into southeast Deir el-Balah in central Gaza, where displaced people live in tents, and Israeli attacks kill 4 people across Gaza on Sunday, per Al Jazeera.",
+   "ar": "دبابات إسرائيلية تتقدّم إلى جنوب شرق دير البلح وسط غزة حيث يقيم نازحون في خيام، والهجمات الإسرائيلية تقتل 4 أشخاص في القطاع يوم الأحد، بحسب «الجزيرة».",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
+   }
+  },
   {
    "id": "20261220-1546-defence-ministry-civil-peace",
    "time": "2026-12-20T15:46:00Z",
@@ -42,11 +54,35 @@
    "time": "2026-12-20T14:09:00Z",
    "theater": "lebanon",
    "status": "confirmed",
-   "en": "Gunfire in Beirut's Cola area as Hezbollah supporters leave the rally kills 2 people and wounds 5, security officials tell Reuters; the army says it arrested the shooter.",
-   "ar": "إطلاق نار في منطقة الكولا في بيروت أثناء مغادرة مناصري حزب الله التظاهرة يقتل شخصين ويجرح 5، بحسب مسؤولين أمنيين لرويترز، والجيش يعلن توقيف مطلق النار.",
+   "en": "Gunfire in Beirut's Cola area as Hezbollah supporters leave the rally kills 2 people and wounds 11, per LBCI; the army says it arrested a gunman, and PM Salam demands the harshest punishment.",
+   "ar": "إطلاق نار في منطقة الكولا في بيروت أثناء مغادرة مناصري حزب الله التظاهرة يقتل شخصين ويجرح 11 بحسب «LBCI»؛ الجيش يعلن توقيف مطلق نار، ورئيس الحكومة سلام يطالب بأشد العقوبات.",
    "source": {
-    "name": "Reuters via Cyprus Mail",
-    "url": "https://cyprus-mail.com/2026/12/20/two-killed-after-hezbollah-stages-largest-anti-government-rally-yet-in-beirut"
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/"
+   }
+  },
+  {
+   "id": "20261220-1409-iran-government-shutdown",
+   "time": "2026-12-20T14:09:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iran's cabinet orders a nationwide one-day shutdown of government offices on Tuesday to save energy amid gas shortages under sanctions and the US blockade, state media say.",
+   "ar": "الحكومة الإيرانية تقرّر تعطيل الدوائر الرسمية في أنحاء البلاد يوم الثلاثاء لتوفير الطاقة وسط نقص الغاز في ظل العقوبات والحصار الأميركي، بحسب الإعلام الرسمي.",
+   "source": {
+    "name": "AFP via CBS News",
+    "url": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/"
+   }
+  },
+  {
+   "id": "20261220-1334-mqg-netanyahu-probe",
+   "time": "2026-12-20T13:34:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "The Movement for Quality Government in Israel asks the Attorney General and police to open a criminal probe into Netanyahu for incitement to violence and sedition, per Times of Israel.",
+   "ar": "«الحركة من أجل جودة الحكم» في إسرائيل تطالب المستشارة القضائية والشرطة بفتح تحقيق جنائي مع نتنياهو بتهمة التحريض على العنف والفتنة، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/watchdog-calls-on-ag-prosecutors-to-open-criminal-probe-into-netanyahu-for-incitement-to-violence-sedition/"
    }
   },
   {
@@ -1424,102 +1460,6 @@
    "source": {
     "name": "Reuters",
     "url": "https://x.com/Reuters/status/2133636675473457210"
-   }
-  },
-  {
-   "id": "20261217-1742-liberman-centcom-cooper",
-   "time": "2026-12-17T17:42:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israeli Defence Minister Avigdor Liberman meets US Central Command chief Adm. Brad Cooper; his office says they discussed Iran, arrangements on Lebanon and disarming Hamas under Trump's Gaza plan.",
-   "ar": "وزير الدفاع الإسرائيلي أفيغدور ليبرمان يلتقي قائد القيادة المركزية الأميركية الأدميرال براد كوبر، ومكتبه يقول إنهما بحثا إيران والترتيبات في لبنان ونزع سلاح حماس وفق خطة ترامب لغزة.",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/liberman-meets-visiting-centcom-chief-cooper"
-   }
-  },
-  {
-   "id": "20261217-1735-blanche-huang-indictment",
-   "time": "2026-12-17T17:35:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "US Attorney General Blanche says he has no knowledge of an imminent indictment of Alice Huang, distancing himself from Commerce Secretary Howard Lutnick's testimony in the Nvidia scandal.",
-   "ar": "وزير العدل الأميركي بلانش يقول إنه لا علم لديه بتوجيه اتهام وشيك إلى أليس هوانغ، متمايزاً عن شهادة وزير التجارة هوارد لوتنيك في فضيحة «إنفيديا».",
-   "source": {
-    "name": "Axios",
-    "url": "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony"
-   }
-  },
-  {
-   "id": "20261217-1726-putin-offensive-pace",
-   "time": "2026-12-17T17:26:00Z",
-   "theater": "russia",
-   "status": "confirmed",
-   "en": "Putin tells Russia's top military commanders that achieving the goals in Ukraine is the army's top priority, says 'the pace of the offensive is increasing', and outlines new nuclear-capable missiles and submarines.",
-   "ar": "بوتين يقول لكبار القادة العسكريين الروس إن تحقيق الأهداف في أوكرانيا أولوية الجيش الأولى، وإن «وتيرة الهجوم تتسارع»، ويعرض خططاً لصواريخ وغواصات جديدة قادرة على حمل رؤوس نووية.",
-   "source": {
-    "name": "AP via Yahoo News",
-    "url": "https://ca.news.yahoo.com/putin-outlines-ambitious-military-modernization-172639756.html"
-   }
-  },
-  {
-   "id": "20261217-1716-lapid-uae-visit",
-   "time": "2026-12-17T17:16:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "Israeli Foreign Minister Yair Lapid makes an unannounced visit to the UAE and meets Sheikh Abdullah bin Zayed; Lapid says they agreed to work to revive the Negev Forum and I2U2.",
-   "ar": "وزير الخارجية الإسرائيلي يائير لابيد يزور الإمارات في زيارة غير معلنة ويلتقي الشيخ عبدالله بن زايد، ولابيد يقول إنهما اتفقا على العمل لإحياء منتدى النقب وإطار I2U2.",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/lapid-makes-unannounced-trip-to-uae-to-meet-emirati-counterpart"
-   }
-  },
-  {
-   "id": "20261217-1706-unsc-renews-undof-israel-withdraw",
-   "time": "2026-12-17T17:06:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "The UN Security Council unanimously renews the UNDOF mandate on the Golan as Russia and France urge Israel to leave Syria's buffer zone after the strike that killed four peacekeepers.",
-   "ar": "مجلس الأمن الدولي يجدّد بالإجماع ولاية قوة «أندوف» في الجولان، فيما تطالب روسيا وفرنسا إسرائيل بالانسحاب من المنطقة العازلة في سوريا بعد الضربة التي قتلت أربعة من جنود حفظ السلام.",
-   "source": {
-    "name": "Reuters via L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1558119/envoys-call-on-israel-to-withdraw-from-syria-un-maintained-buffer-zone-after-deadly-strike.html"
-   }
-  },
-  {
-   "id": "20261217-1645-liberman-outposts-evacuation",
-   "time": "2026-12-17T16:45:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israeli Defence Minister Avigdor Liberman orders the evacuation of illegal settler outposts in West Bank Areas A and B and asks the Shin Bet for a list of violent settlers to detain.",
-   "ar": "وزير الدفاع الإسرائيلي أفيغدور ليبرمان يأمر بإخلاء البؤر الاستيطانية غير القانونية في المنطقتين (أ) و(ب) في الضفة الغربية، ويطلب من الشاباك لائحة بالمستوطنين العنيفين لاعتقالهم إدارياً.",
-   "source": {
-    "name": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/liberman-orders-demolition-of-illegal-outposts-seeks-list-of-suspected-violent-settlers-to-detain/"
-   }
-  },
-  {
-   "id": "20261217-1627-beirut-garbage-collection-resumes",
-   "time": "2026-12-17T16:27:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Garbage collection resumes in Beirut on Prime Minister Nawaf Salam's order, with waste stored on municipal land, while Hezbollah supporters keep blockading the Costa Brava landfill.",
-   "ar": "استئناف رفع النفايات من شوارع بيروت بأمر من رئيس الحكومة نواف سلام وتخزينها مؤقتاً على أراضٍ بلدية، فيما يواصل مناصرو حزب الله قطع الطريق إلى مطمر الكوستا برافا.",
-   "source": {
-    "name": "L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1558114/beirut-resumes-garbage-collection-as-costa-brava-landfill-blockade-continues.html"
-   }
-  },
-  {
-   "id": "20261217-1616-trump-fires-tammy-bruce",
-   "time": "2026-12-17T16:16:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump fires Tammy Bruce, the deputy US ambassador to the UN, effective immediately after reports of turmoil at the US mission, an administration official says; Bruce says she will tell her story.",
-   "ar": "ترامب يُقيل تامي بروس، نائبة السفير الأميركي لدى الأمم المتحدة، بمفعول فوري بعد تقارير عن اضطراب في البعثة الأميركية، وفق مسؤول في الإدارة؛ وبروس تقول إنها سترويه بنفسها.",
-   "source": {
-    "name": "AP via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/trump-fires-his-deputy-un-ambassador-who-vows-to-soon-tell-my-story/"
    }
   }
  ]
