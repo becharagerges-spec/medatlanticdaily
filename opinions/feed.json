@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:24:55Z",
+ "updated": "2026-12-21T05:25:38Z",
  "writers": [
   {
    "slug": "aaron-t-walter",
@@ -282,6 +282,17 @@
    "role": {}
   },
   {
+   "slug": "bader-bin-saud",
+   "name": {
+    "en": "Bader bin Saud",
+    "ar": "بدر بن سعود"
+   },
+   "role": {
+    "en": "Saudi columnist, researcher and university professor",
+    "ar": "كاتب وباحث وأستاذ جامعي سعودي"
+   }
+  },
+  {
    "slug": "ben-caspit",
    "name": {
     "en": "Ben Caspit",
@@ -560,6 +571,17 @@
    }
   },
   {
+   "slug": "freddy-eytan",
+   "name": {
+    "en": "Freddy Eytan",
+    "ar": "فريدي إيتان"
+   },
+   "role": {
+    "en": "Former Israeli ambassador to Mauritania and researcher at the Jerusalem Center for Security and Foreign Affairs",
+    "ar": "سفير إسرائيل السابق لدى موريتانيا وباحث في مركز القدس للشؤون الأمنية والخارجية"
+   }
+  },
+  {
    "slug": "fuad-matar",
    "name": {
     "en": "Fuad Matar",
@@ -625,6 +647,17 @@
    "role": {
     "en": "Columnist, Okaz",
     "ar": "كاتب في عكاظ"
+   }
+  },
+  {
+   "slug": "hassan-al-mustafa",
+   "name": {
+    "en": "Hassan Al-Mustafa",
+    "ar": "حسن المصطفى"
+   },
+   "role": {
+    "en": "Saudi writer and researcher interested in Islamic movements",
+    "ar": "كاتب وباحث سعودي مهتم بالحركات الإسلامية"
    }
   },
   {
@@ -942,6 +975,17 @@
    "role": {}
   },
   {
+   "slug": "nadim-koteich",
+   "name": {
+    "en": "Nadim Koteich",
+    "ar": "نديم قطيش"
+   },
+   "role": {
+    "en": "Lebanese journalist and policy adviser, former general manager of Sky News Arabia",
+    "ar": "صحافي ومستشار سياسات لبناني، المدير العام السابق لـ«سكاي نيوز عربية»"
+   }
+  },
+  {
    "slug": "nadim-shehadi",
    "name": {
     "en": "Nadim Shehadi",
@@ -1133,6 +1177,14 @@
    "role": {}
   },
   {
+   "slug": "sarkis-naoum",
+   "name": {
+    "en": "Sarkis Naoum",
+    "ar": "سركيس نعوم"
+   },
+   "role": {}
+  },
+  {
    "slug": "seth-mandel",
    "name": {
     "en": "Seth Mandel",
@@ -1297,6 +1349,17 @@
    "role": {}
   },
   {
+   "slug": "yaki-dayan",
+   "name": {
+    "en": "Yaki Dayan",
+    "ar": "ياكي ديان"
+   },
+   "role": {
+    "en": "Former Israeli consul general in Los Angeles and former political counselor in Washington",
+    "ar": "قنصل إسرائيل العام السابق في لوس أنجليس ومستشار سياسي سابق في واشنطن"
+   }
+  },
+  {
    "slug": "yaniv-roznai",
    "name": {
     "en": "Yaniv Roznai",
@@ -1317,9 +1380,196 @@
     "en": "Major General (res.), Israel Defense Forces",
     "ar": "لواء احتياط في الجيش الإسرائيلي"
    }
+  },
+  {
+   "slug": "yoel-guzansky-ram-erez",
+   "name": {
+    "en": "Yoel Guzansky and Ram Erez",
+    "ar": "يوئيل غوزانسكي ورام إيرز"
+   },
+   "role": {
+    "en": "Senior researchers at the Institute for National Security Studies (INSS)",
+    "ar": "باحثان كبيران في معهد دراسات الأمن القومي الإسرائيلي"
+   }
+  },
+  {
+   "slug": "younes-al-sayed",
+   "name": {
+    "en": "Younes Al-Sayed",
+    "ar": "يونس السيد"
+   },
+   "role": {}
   }
  ],
  "items": [
+  {
+   "id": "20261221-younes-al-sayed-lebanon-after-unifil",
+   "slug": "younes-al-sayed-lebanon-after-unifil",
+   "date": "2026-12-21",
+   "writer": "younes-al-sayed",
+   "type": "analysis",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "Lebanon after UNIFIL",
+    "ar": "لبنان ما بعد «اليونيفيل»"
+   },
+   "outlet": {
+    "en": "Al-Khaleej",
+    "ar": "الخليج"
+   },
+   "url": "https://www.alkhaleej.ae/2026-12-21/%D8%B1%D8%A3%D9%8A/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%85%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%8A%D9%88%D9%86%D9%8A%D9%81%D9%8A%D9%84",
+   "summary": {
+    "en": "Al-Sayed notes that the Security Council has ended UNIFIL's mandate at the end of 2026, with a phased withdrawal by 31 December 2027 and no agreed successor force. The French draft that became Resolution 2844 was meant to slow the withdrawal and avoid a security vacuum, and the Council set 31 March as the deadline to consider what comes next.\n\nHe argues that the resolution's language on the period after UNIFIL remains vague and that its compromises came at a real cost to Lebanon's sovereignty, security and stability. The most serious problem, in his reading, is what was dropped to win American approval: any reference to Israeli withdrawal from the south and a clear commitment to the Blue Line. The UN's role is pushed aside in favour of a \"Trilateral Framework\" under US control, tying the south's future to US-sponsored Lebanese-Israeli talks and turning Israeli withdrawal from a right into a bargaining chip.\n\nRussian and Chinese objections kept Resolution 1701 as the reference, but he argues this has not stopped it being emptied of substance. He ends with a US-French contest: Washington building a \"Sovereignty of Lebanon\" coalition outside the UN, Paris working on a multinational force under UN cover, with the outcome due by the March deadline.",
+    "ar": "يشير السيد إلى أن مجلس الأمن أنهى ولاية «اليونيفيل» مع نهاية 2026، على أن يتم الانسحاب تدريجياً حتى 31 كانون الأول 2027، من دون قوة بديلة متفق عليها. فالمشروع الفرنسي الذي صار القرار 2844 أُريد به إبطاء الانسحاب وتفادي فراغ أمني، وحدّد المجلس 31 آذار موعداً للنظر في مرحلة ما بعد «اليونيفيل».\n\nويرى أن صياغة القرار بشأن تلك المرحلة لا تزال ملتبسة، وأن التسويات التي أفضت إليه جاءت بكلفة باهظة على سيادة لبنان وأمنه واستقراره. والأخطر في قراءته هو ما حُذف لنيل الموافقة الأميركية: أي إشارة إلى الانسحاب الإسرائيلي من الجنوب، والالتزام الواضح بالخط الأزرق. فدور الأمم المتحدة يُهمَّش لمصلحة «الإطار الثلاثي» الخاضع للسيطرة الأميركية، فيُربط مستقبل الجنوب بالمفاوضات اللبنانية-الإسرائيلية برعاية أميركية، ويتحوّل الانسحاب الإسرائيلي من حقّ إلى ورقة مساومة.\n\nويقول إن الاعتراض الروسي والصيني أبقى القرار 1701 مرجعاً، لكنه لم يمنع إفراغه من مضمونه. ويختم بتنافس أميركي-فرنسي: واشنطن تبني تحالفاً باسم «سيادة لبنان» خارج الأمم المتحدة، وباريس تعمل على قوة متعددة الجنسيات تحت مظلتها، على أن تتضح النتيجة مع مهلة آذار."
+   }
+  },
+  {
+   "id": "20261221-sarkis-naoum-no-exit-america-iran-accept-less-victory",
+   "slug": "sarkis-naoum-no-exit-america-iran-accept-less-victory",
+   "date": "2026-12-21",
+   "writer": "sarkis-naoum",
+   "type": "analysis",
+   "theater": "iran",
+   "lang": "ar",
+   "title": {
+    "en": "No exit until America and Iran accept less than victory",
+    "ar": "لا مخرج قبل قبول أميركا وإيران أقلّ من الانتصار"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/annahar-writers/376898/%D9%84%D8%A7-%D9%85%D8%AE%D8%B1%D8%AC-%D9%82%D8%A8%D9%84-%D9%82%D8%A8%D9%88%D9%84-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D9%88%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A3%D9%82%D9%84-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1",
+   "summary": {
+    "en": "Naoum builds his analysis on the reading of a retired American ambassador. The Democrats' capture of Congress has weakened Donald Trump but has not removed him from the White House or from command of the military. Congress will not act before January, and even then it can investigate and restrict him but cannot undo strikes already carried out; restoring its war powers would take more than one election.\n\nHe argues that Washington cannot reach its stated aims, toppling Iran's government and removing its nuclear capacity, without a large ground force, since Iran's terrain and dispersal make bombing alone insufficient and reopening the Strait of Hormuz is costly. Iran, for its part, can win by denying the United States any exit short of a humiliating withdrawal, and can damage Trump as the 1979 hostage crisis damaged Carter.\n\nThe Gulf states, he writes, would bear the brunt of Iranian retaliation against oil, gas and desalination plants, while the Houthis add pressure in the Red Sea and Bab al-Mandab. Netanyahu, though weakened, remains a threat as he mobilises against his rival's government.\n\nHe expects a long period of neither war nor peace, with periodic strikes and talks. Diplomacy can work only if both sides accept less than total victory, and Trump's ego, in his reading, is the obstacle.",
+    "ar": "يبني نعوم تحليله على قراءة سفير أميركي متقاعد. فسيطرة الديموقراطيين على الكونغرس أضعفت دونالد ترامب، لكنها لم تُخرجه من البيت الأبيض ولا من قيادة الجيش. والكونغرس لن يتحرّك قبل كانون الثاني، وحتى عندها يستطيع التحقيق معه وتقييده لكنه لا يستطيع إلغاء ضربات نُفّذت؛ واستعادة صلاحياته في الحرب تحتاج إلى أكثر من انتخابات واحدة.\n\nويرى أن واشنطن لا تستطيع بلوغ أهدافها المعلنة، أي إسقاط النظام الإيراني وإزالة قدرته النووية، من دون قوة برية كبيرة، إذ تجعل جغرافيا إيران وانتشار منشآتها القصف وحده غير كافٍ، وإعادة فتح مضيق هرمز مكلفة. أما إيران فيمكنها أن تنتصر بحرمان الولايات المتحدة من أي مخرج غير انسحاب مهين، وأن تؤذي ترامب كما آذت أزمة الرهائن عام 1979 كارتر.\n\nويكتب أن دول الخليج ستتحمّل العبء الأكبر من الردّ الإيراني على منشآت النفط والغاز وتحلية المياه، فيما يضيف الحوثيون ضغطاً في البحر الأحمر وباب المندب. ونتنياهو، رغم ضعفه، يبقى خطراً وهو يحشد ضد حكومة منافسه.\n\nويتوقع مرحلة طويلة من «لا حرب ولا سلم» تتخللها ضربات ومفاوضات. ولا تنجح الديبلوماسية إلا إذا قبل الطرفان بأقلّ من الانتصار الكامل، و«أنا» ترامب، في قراءته، هي العائق."
+   }
+  },
+  {
+   "id": "20261221-raed-barqawi-when-britons-choose-what-press-criticizes",
+   "slug": "raed-barqawi-when-britons-choose-what-press-criticizes",
+   "date": "2026-12-21",
+   "writer": "raed-barqawi",
+   "type": "opinion",
+   "theater": "uae",
+   "lang": "ar",
+   "title": {
+    "en": "When Britons choose what their press criticises",
+    "ar": "حين يختار البريطانيون ما تنتقده صحافتهم"
+   },
+   "outlet": {
+    "en": "Al-Khaleej",
+    "ar": "الخليج"
+   },
+   "url": "https://www.alkhaleej.ae/2026-12-21/%D8%B1%D8%A3%D9%8A/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D8%AD%D9%8A%D9%86-%D9%8A%D8%AE%D8%AA%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D9%88%D9%86-%D9%85%D8%A7-%D8%AA%D9%86%D8%AA%D9%82%D8%AF%D9%87-%D8%B5%D8%AD%D8%A7%D9%81%D8%AA%D9%87%D9%85",
+   "summary": {
+    "en": "Barqawi argues that when journalism moves from watching power to exercising guardianship, it reveals a deeper failure to understand a changed world, and he sees this in parts of the British press's coverage of the UAE. British papers write about the country almost daily, much of it negative, at times sliding from professional criticism into unfair judgement. He calls it a recurring pattern, not yellow journalism, and asks whether it stems from professional standards, economic or political interests, or a historical legacy some institutions have not shed.\n\nHe contrasts it with Italian journalists he met at an Arab-Italian media forum, whom he found working from knowledge and dialogue rather than preconception. The bias, he writes, extends from domestic affairs to the UAE's foreign policy.\n\nAgainst that coverage he sets what Britons do: eight of the 350 wealthiest Britons on the Sunday Times 2026 rich list live in the UAE; wealth leaving Britain often heads there; a British community of about 250,000; and bilateral trade of £25.1 billion in the year to June 2026. The UAE, he says, asks for neither praise nor silence on its shortcomings, only fair coverage. When the gap widens between what papers write and what Britons do, he concludes, the question is the credibility of the narrative, not of the UAE's experience.",
+    "ar": "يرى برقاوي أن الصحافة حين تنتقل من مراقبة السلطة إلى ممارسة الوصاية تكشف أزمة أعمق في فهم عالم تغيّر، ويلمس ذلك في جانب من تغطية الصحافة البريطانية للإمارات. فالصحف البريطانية تكتب عن البلاد شبه يومياً، وكثير مما تكتبه سلبي، ينزلق أحياناً من النقد المهني إلى الحكم الجائر. ويعدّه نمطاً متكرراً لا صحافة صفراء، متسائلاً إن كان مصدره المعايير المهنية أم المصالح الاقتصادية والسياسية أم إرثاً تاريخياً لم تتخلّص منه بعض المؤسسات.\n\nويقارن ذلك بصحافيين إيطاليين التقاهم في منتدى إعلامي عربي-إيطالي، وجدهم ينطلقون من المعرفة والحوار لا من الأحكام المسبقة. ويكتب أن هذا الانحياز يمتد من الشأن الداخلي إلى السياسة الخارجية للإمارات.\n\nوفي مقابل هذه التغطية يضع ما يفعله البريطانيون: ثمانية من أغنى 350 بريطانياً في قائمة «صنداي تايمز» لعام 2026 يقيمون في الإمارات؛ والثروات المغادرة لبريطانيا تتجه إليها كثيراً؛ وجالية بريطانية تقارب 250 ألفاً؛ وتجارة ثنائية بلغت 25.1 مليار جنيه في العام المنتهي في حزيران 2026. ويقول إن الإمارات لا تطلب مديحاً ولا سكوتاً عن أخطائها، بل تغطية منصفة. ويخلص إلى أنه حين تتسع الهوة بين ما تكتبه الصحف وما يفعله البريطانيون، يصبح السؤال عن صدقية الرواية لا عن التجربة الإماراتية."
+   }
+  },
+  {
+   "id": "20261220-yoel-guzansky-ram-erez-us-saudi-nuclear-agreement-proliferation-risks-opportunities",
+   "slug": "yoel-guzansky-ram-erez-us-saudi-nuclear-agreement-proliferation-risks-opportunities",
+   "date": "2026-12-20",
+   "writer": "yoel-guzansky-ram-erez",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "The US-Saudi nuclear agreement: between proliferation risks and strategic opportunities",
+    "ar": "الاتفاق النووي الأميركي-السعودي: بين مخاطر الانتشار والفرص الاستراتيجية"
+   },
+   "outlet": {
+    "en": "INSS",
+    "ar": "معهد دراسات الأمن القومي"
+   },
+   "url": "https://www.inss.org.il/he/publication/nuclear-agreement/",
+   "summary": {
+    "en": "Guzansky and Erez, who differ on the deal, set their two views side by side. The 30-year US-Saudi civil nuclear agreement cleared congressional review on 14 December, but entry into force awaits an exchange of notes that the Trump administration says will wait for Saudi entry into the Abraham Accords, a condition not written into the text. It departs from the US \"gold standard\": it does not bar future enrichment or reprocessing on Saudi soil, adds a joint feasibility study on civilian enrichment, and replaces the IAEA Additional Protocol with a bespoke safeguards arrangement; two side documents remain classified.\n\nThe risk case: the deal fits a logic of nuclear hedging, sharpened by the 2025 and 2026 wars with Iran; the bespoke inspections are weaker on undeclared sites; a \"black box\" enrichment model cannot guarantee control over decades; and the precedent may embolden the UAE, Turkey and Egypt.\n\nThe opportunity case: Riyadh's alternatives in Russia, China or Pakistan are real leverage but not equivalent, and US reactors would create decades of structural dependence on Washington.\n\nThey conclude that Israel should not oppose a Saudi civil programme in principle but should focus on implementation: stronger inspection, clarity on the classified documents, external fuel supply and deferral of any enrichment plant. On normalisation, Israel should prepare for pressure on the Palestinian track.",
+    "ar": "يعرض غوزانسكي وإيرز، وهما مختلفان في تقييم الاتفاق، رأييهما جنباً إلى جنب. فاتفاق التعاون النووي المدني الأميركي-السعودي الممتد ثلاثين عاماً اجتاز مراجعة الكونغرس في 14 كانون الأول، لكن دخوله حيّز التنفيذ ينتظر تبادل مذكرات تقول إدارة ترامب إنه مرهون بانضمام المملكة إلى اتفاقات أبراهام، وهو شرط غير مدوّن في النص. ويخرج الاتفاق عن «المعيار الذهبي» الأميركي: لا يمنع التخصيب أو فصل البلوتونيوم مستقبلاً على الأرض السعودية، ويتضمن دراسة جدوى مشتركة للتخصيب المدني، ويستبدل البروتوكول الإضافي للوكالة الدولية للطاقة الذرية بترتيب رقابي خاص، فيما يبقى ملحقان سرّيين.\n\nحجة المخاطر: الاتفاق ينسجم مع منطق التحوّط النووي الذي عزّزته حربا 2025 و2026 مع إيران؛ والرقابة الخاصة أضعف إزاء المواقع غير المعلنة؛ ونموذج «الصندوق الأسود» للتخصيب لا يضمن السيطرة على مدى عقود؛ والسابقة قد تشجّع الإمارات وتركيا ومصر.\n\nحجة الفرص: بدائل الرياض لدى روسيا والصين وباكستان ورقة ضغط فعلية لكنها ليست مكافئة، والمفاعلات الأميركية تخلق تبعية بنيوية لواشنطن لعقود.\n\nويخلصان إلى أن على إسرائيل ألا تعارض مبدئياً برنامجاً سعودياً مدنياً، بل أن تركّز على التطبيق: رقابة أقوى، ووضوح بشأن الملحقين السرّيين، وتوريد الوقود من الخارج، وتأجيل أي منشأة تخصيب. وفي التطبيع، عليها الاستعداد لضغط على المسار الفلسطيني."
+   },
+   "orig_title": "הסכם הגרעין האמריקאי-סעודי: בין סיכוני תפוצה להזדמנויות אסטרטגיות",
+   "quote": {
+    "text": "ההישג הסעודי הוא אפוא מדיני ונורמטיבי עוד בטרם הפך לטכנולוגי.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261220-yaki-dayan-iran-gaza-eisenkot-american-test",
+   "slug": "yaki-dayan-iran-gaza-eisenkot-american-test",
+   "date": "2026-12-20",
+   "writer": "yaki-dayan",
+   "type": "analysis",
+   "theater": "usa",
+   "lang": "he",
+   "title": {
+    "en": "From Iran to Gaza: Eisenkot's American test",
+    "ar": "من إيران إلى غزة: الاختبار الأميركي لآيزنكوت"
+   },
+   "outlet": {
+    "en": "N12",
+    "ar": "N12"
+   },
+   "url": "https://www.mako.co.il/news-columns/2026_q4/Article-122e0954fc292a1033.htm",
+   "summary": {
+    "en": "Dayan writes that Donald Trump, a pragmatist despite his earlier posts backing Netanyahu, is preparing a warm welcome for Gadi Eisenkot at Mar-a-Lago because he needs Israel's prime minister for his Middle East legacy in his last two years. Eisenkot's first task, he argues, is to stop the embrace becoming a bear hug: choose where to say yes, and where interests differ use the \"positive no\", \"yes, but\".\n\nOn Iran, the goal has narrowed from regime change to stopping the nuclear programme, and Eisenkot prefers coordinated action without urgency; he should set benchmarks within the two years that also cover missiles and chemical-biological weapons. On Gaza and Saudi Arabia, Trump links the Saudi civil nuclear deal to normalisation and will press Israel to implement the 20-point plan before Hamas is disarmed; Eisenkot should set benchmarks and draw Riyadh into Gaza's reconstruction.\n\nIn the West Bank, action against Jewish terrorism and halting E1 earn credit. In Syria, Turkey's role and envoy Tom Barrack complicate matters, and Israel should keep the Hermon summit. In Lebanon, he wants a buffer zone, an early end to UNIFIL and continued freedom of action. On Israel's qualitative military edge, he advises a quiet request list over public opposition to F-35 sales. Israel, he concludes, must not miss these two years.",
+    "ar": "يكتب ديان أن دونالد ترامب، البراغماتي رغم منشوراته السابقة الداعمة لنتنياهو، يُعدّ استقبالاً حاراً لغادي آيزنكوت في مارالاغو لأنه يحتاج رئيس وزراء إسرائيل لإرثه في الشرق الأوسط خلال عاميه الأخيرين. ومهمة آيزنكوت الأولى، برأيه، ألا يتحوّل العناق إلى «عناق دبّ»: أن يختار أين يقول نعم، وحيث تختلف المصالح أن يستخدم «لا الإيجابية»، أي «نعم، ولكن».\n\nفي إيران، ضاق الهدف من إسقاط النظام إلى منع البرنامج النووي، ويفضّل آيزنكوت عملاً منسّقاً بلا استعجال؛ وعليه أن يضع معالم قياس خلال العامين تشمل الصواريخ والسلاح الكيميائي-البيولوجي. وفي غزة والسعودية، يربط ترامب الاتفاق النووي المدني السعودي بالتطبيع وسيضغط لتنفيذ خطة النقاط العشرين قبل نزع سلاح حماس؛ وعلى آيزنكوت وضع معالم قياس وإشراك الرياض في إعادة إعمار غزة.\n\nفي الضفة الغربية، تُحسب لإسرائيل خطواتها ضد الإرهاب اليهودي ووقف البناء في E1. وفي سوريا، يعقّد الدور التركي والمبعوث توم باراك الأمور، وعلى إسرائيل البقاء في قمة جبل الشيخ. وفي لبنان، يريد منطقة عازلة وإنهاء «اليونيفيل» مبكراً واستمرار حرية العمل. وفي التفوّق النوعي، ينصح بقائمة طلبات هادئة بدل معارضة علنية لبيع طائرات F-35. ويخلص إلى أن على إسرائيل ألا تضيّع هذين العامين."
+   },
+   "orig_title": "מאיראן ועד עזה: המבחן האמריקני של איזנקוט",
+   "quote": {
+    "text": "האתגר הראשון של גדי איזנקוט יהיה לוודא שהחיבוק החם לא יהפוך לחיבוק דב.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261220-raghida-dergham-baghdad-beirut-confront-iran-proxy-doctrine",
+   "slug": "raghida-dergham-baghdad-beirut-confront-iran-proxy-doctrine",
+   "date": "2026-12-20",
+   "writer": "raghida-dergham",
+   "type": "opinion",
+   "theater": "iraq",
+   "lang": "ar",
+   "title": {
+    "en": "Baghdad and Beirut confront Iran's proxy doctrine, and Tehran collides with siege and encirclement",
+    "ar": "بغداد وبيروت تواجهان عقيدة الوكلاء الإيرانية، وطهران تصطدم بالحصار والمحاصرة"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/annahar-writers/376591/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%AA%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D9%86-%D8%B9%D9%82%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D9%88%D9%83%D9%84%D8%A7-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D9%88%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%B5%D8%B7%D8%AF%D9%85-%D8%A8%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B5%D8%B1%D8%A9",
+   "summary": {
+    "en": "Dergham argues that Iran's proxy doctrine may be starting to erode from inside the states it worked to weaken, and that Iraq and Lebanon, despite their fragility, may be bolder in challenging it than the major powers.\n\nShe distinguishes three rings around Iran: the US naval blockade of its ports; a reshaping of influence in the South Caucasus and Central Asia that opens routes to Europe bypassing Iran and Russia; and the prospect of wider Arab-Israeli peace.\n\nIn Iraq, she writes, Prime Minister Ali Falih al-Zaidi dissolved Kataib Hezbollah brigades inside the Popular Mobilization Forces and merged their fighters into other units, using the PMF itself to loosen their tie to the IRGC. Tehran says it respects Baghdad's decisions, and it now acts as a mediator between its proxy and the Iraqi state. In Lebanon, Prime Minister Nawaf Salam has confined legitimate arms to the state, and she asks what the IRGC keeps after four decades of investment if the decision on war returns to the state.\n\nShe holds that Eisenkot differs from Netanyahu but not on core policy, and could help by setting a plan to end Israel's occupation of Lebanese land. A Saudi-Israeli opening tied to a Palestinian horizon would form the third ring. The blockade may end with the war, she concludes, but what could prolong the siege of Iran's influence is peace.",
+    "ar": "ترى درغام أن عقيدة الوكلاء الإيرانية ربما بدأت تتآكل من داخل الدول التي عملت طهران على إضعافها، وأن العراق ولبنان، على هشاشتهما، قد يكونان أجرأ من الدول الكبرى في تحدّيها.\n\nوتميّز بين ثلاث حلقات حول إيران: الحصار البحري الأميركي لموانئها؛ وإعادة رسم النفوذ في جنوب القوقاز وآسيا الوسطى بما يفتح طرقاً إلى أوروبا تتجاوز إيران وروسيا؛ واحتمال اتساع السلام العربي-الإسرائيلي.\n\nفي العراق، تكتب أن رئيس الوزراء علي فالح الزيدي حلّ ألوية كتائب حزب الله داخل الحشد الشعبي ودمج مقاتليها في وحدات أخرى، مستخدماً الحشد نفسه لفكّ ارتباطها بالحرس الثوري، فيما تقول طهران إنها تحترم قرار بغداد وصارت وسيطاً بين وكيلها والدولة العراقية. وفي لبنان، حصر رئيس الحكومة نواف سلام السلاح الشرعي بالدولة، وتسأل الكاتبة ماذا يبقى للحرس الثوري من استثمار أربعة عقود إذا عاد قرار الحرب إلى الدولة.\n\nوترى أن آيزنكوت يختلف عن نتنياهو لكن ليس في جوهر السياسة، ويمكنه المساعدة بوضع خطة لإنهاء احتلال الأراضي اللبنانية. وانفتاح سعودي-إسرائيلي مرتبط بأفق فلسطيني يشكّل الحلقة الثالثة. وتخلص إلى أن الحصار قد ينتهي بانتهاء الحرب، لكن ما قد يطيل محاصرة النفوذ الإيراني هو السلام."
+   }
+  },
+  {
+   "id": "20261220-nadim-koteich-shiite-southern-lebanon-want-peace-israel",
+   "slug": "nadim-koteich-shiite-southern-lebanon-want-peace-israel",
+   "date": "2026-12-20",
+   "writer": "nadim-koteich",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "en",
+   "title": {
+    "en": "I'm a Shi'ite from southern Lebanon, I want peace with Israel",
+    "ar": "أنا شيعي من جنوب لبنان وأريد السلام مع إسرائيل"
+   },
+   "outlet": {
+    "en": "The Jerusalem Post",
+    "ar": "جيروزاليم بوست"
+   },
+   "url": "https://www.jpost.com/opinion/article-918806",
+   "summary": {
+    "en": "Koteich opens with his family's search for a burial place: like hundreds of southern families, they have had to use \"temporary graves\", which he blames on Iran's regional project.\n\nResponding to Maha Yahya's Foreign Affairs essay \"The End of Lebanon\", he shares her pessimism about the erosion of the state but rejects her symmetry between Iran and Israel. Tehran, he argues, has spent four decades building a Lebanon functional enough to carry Hezbollah's costs and too weak to control its decisions, and will not give that up. Israel's interest, by contrast, is overwhelmingly about security: it built no civilian settlement in the south between 1978 and 2000, and Prime Minister Gadi Eisenkot has called the southern security zones temporary leverage until Hezbollah is dismantled or integrated south of the Litani.\n\nHe recalls that armed struggle from Lebanon preceded the Israeli occupation, that Hezbollah inherited the south after 2000, and that it took the south into the Gaza war on 8 October 2023 without asking anyone. The line between Hezbollah's supporters and opponents has exhausted its use, he concludes; peace with Israel and integration into the regional economy, set against Iran's collapsing rial, should become Lebanon's main political divide, and he calls for a movement to campaign for it openly at the ballot box.",
+    "ar": "يستهلّ قطيش مقاله ببحث عائلته عن مكان لدفن أحد كبارها: فكمئات العائلات الجنوبية اضطرت إلى «القبور المؤقتة»، وهو ما يحمّل مسؤوليته للمشروع الإقليمي الإيراني.\n\nوفي ردّه على مقالة مها يحيى في «فورين أفيرز» بعنوان «نهاية لبنان»، يشاركها تشاؤمها حيال تآكل الدولة، لكنه يرفض مساواتها بين إيران وإسرائيل. فطهران، بحسبه، أنفقت أربعة عقود لبناء لبنان قادر على تحمّل كلفة حزب الله وأضعف من أن يتحكّم بقراراته، ولن تتخلى عن ذلك. أما مصلحة إسرائيل فأمنية في الغالب: لم تبنِ مستوطنة مدنية واحدة في الجنوب بين 1978 و2000، ورئيس الحكومة غادي آيزنكوت وصف المناطق الأمنية في الجنوب بأنها ورقة ضغط مؤقتة إلى حين تفكيك حزب الله أو دمجه جنوب الليطاني.\n\nويذكّر بأن الكفاح المسلّح من لبنان سبق الاحتلال الإسرائيلي، وبأن حزب الله ورث الجنوب بعد عام 2000، وزجّ به في حرب غزة في 8 تشرين الأول 2023 من دون أن يسأل أحداً. ويخلص إلى أن الانقسام بين مؤيدي الحزب ومعارضيه استنفد جدواه، وأن السلام مع إسرائيل والاندماج في الاقتصاد الإقليمي، في مقابل انهيار الريال الإيراني، يجب أن يصبحا خطّ الانقسام الأساسي في السياسة اللبنانية، داعياً إلى حركة تخوض معركة السلام علناً في صناديق الاقتراع."
+   },
+   "quote": {
+    "text": "Peace with Israel and Lebanon’s integration into the emerging regional economy should become the principal fault line in Lebanese politics.",
+    "lang": "en"
+   }
+  },
   {
    "id": "20261220-mahmoud-hassouna-lebanon-between-two-fires",
    "slug": "mahmoud-hassouna-lebanon-between-two-fires",
@@ -1340,6 +1590,76 @@
    "summary": {
     "en": "Hassouna argues that Lebanon is caught between two fires that both threaten the state: Israeli attacks and occupation, and Hezbollah's refusal to place its weapons under state authority.\n\nDespite the June 2026 framework agreement, he writes, Israel keeps violating it and holds a security zone of about 700 square kilometres in the south, citing a UN human rights report, and makes withdrawal conditional on Hezbollah's disarmament, exploiting the internal crisis and leaving the Lebanese a choice between occupation and internal strife. Opposing occupation, he insists, does not give Hezbollah a free hand to act as a rival authority.\n\nThe explosives truck seized at Dahr al-Baidar exposed the crisis: after Hezbollah acknowledged the truck was its own and the government referred the case to the Judicial Council, its supporters took to the streets, blocked roads and attacked the army and security forces, though the party sits in cabinet and parliament. Lebanon cannot bear another civil war, which would be a gift to Israel. He calls for no occupation, no weapons outside the state, and one army with one decision on war and peace.",
     "ar": "يرى حسونة أن لبنان عالق بين نارين تهدّدان الدولة كلتاهما: الاعتداءات والاحتلال الإسرائيليان، ورفض حزب الله إخضاع سلاحه لسلطة الدولة.\n\nفرغم اتفاق الإطار الموقّع في حزيران 2026، يكتب أن إسرائيل تواصل خرقه وتحتفظ بمنطقة أمنية تقارب 700 كيلومتر مربع في الجنوب، مستشهداً بتقرير أممي لحقوق الإنسان، وتربط انسحابها بنزع سلاح حزب الله، مستغلّة الأزمة الداخلية ومخيّرة اللبنانيين بين الاحتلال والفتنة الداخلية. ويؤكد أن رفض الاحتلال لا يمنح حزب الله يداً مطلقة ليكون سلطة موازية.\n\nويعتبر أن شاحنة المتفجرات المضبوطة في ضهر البيدر كشفت عمق الأزمة: فبعدما أقرّ حزب الله بأن الشاحنة له وأحالت الحكومة القضية إلى المجلس العدلي، نزل مناصروه إلى الشارع وقطعوا الطرق واعتدوا على الجيش والقوى الأمنية، مع أن الحزب ممثَّل في الحكومة والبرلمان. ويرى أن لبنان لا يحتمل حرباً أهلية جديدة ستكون هدية لإسرائيل، ويدعو إلى معادلة: لا احتلال، ولا سلاح خارج الدولة، وجيش واحد وقرار واحد في الحرب والسلم."
+   }
+  },
+  {
+   "id": "20261220-hassan-al-mustafa-us-iran-war-reshaping-regional-security",
+   "slug": "hassan-al-mustafa-us-iran-war-reshaping-regional-security",
+   "date": "2026-12-20",
+   "writer": "hassan-al-mustafa",
+   "type": "analysis",
+   "theater": "gulf",
+   "lang": "en",
+   "title": {
+    "en": "How the US-Iran war is reshaping regional security",
+    "ar": "كيف تعيد الحرب الأميركية-الإيرانية رسم الأمن الإقليمي"
+   },
+   "outlet": {
+    "en": "Arab News",
+    "ar": "عرب نيوز"
+   },
+   "url": "https://www.arabnews.com/opinion/how-the-us-iran-war-is-reshaping-regional-security-3015748",
+   "summary": {
+    "en": "Al-Mustafa sets Tehran's vow to make the US naval blockade costly against Washington's claim that economic isolation is working, and argues that nine months into the war these positions reveal deeper disputes over influence, shipping lanes and great-power ties, with the Gulf states caught in the middle.\n\nHe writes that the regime has held up militarily and kept its institutions after Khamenei's killing and Mojtaba's succession, but decides more slowly and needs broad consensus for any deal; the nuclear file hinges on verification after the IAEA lost track of enriched uranium, and the economy is in crisis. President Pezeshkian's government has sought pragmatic ties with neighbours, especially Saudi Arabia, but Iranian attacks on the Gulf and Jordan have eroded trust.\n\nThe Gulf states, he argues, should strengthen their defences, diversify partners and integrate GCC defence, citing the Makkah Joint Defense Agreement with Pakistan and Turkiye and a Chatham House study urging self-reliance and nonaggression understandings with Iran. Oil disruption threatens the Gulf's development model, Hormuz and Bab al-Mandab security are linked, and Iran-linked groups in Iraq, Lebanon and Yemen require state monopoly of arms.\n\nHe sees outcomes into 2027 ranging from attrition to an interim settlement or renewed war, and concludes that policy must recognise Gulf interests and set realistic goals for any use of force.",
+    "ar": "يضع المصطفى تعهّد طهران بجعل الحصار البحري الأميركي مكلفاً في مقابل قول واشنطن إن العزل الاقتصادي يؤتي ثماره، ويرى أن هذين الموقفين، بعد تسعة أشهر من الحرب، يكشفان خلافات أعمق على النفوذ وممرات الملاحة والعلاقة مع القوى الكبرى، فيما دول الخليج عالقة في الوسط.\n\nويكتب أن النظام صمد عسكرياً وحافظ على مؤسساته بعد مقتل خامنئي وخلافة مجتبى، لكنه بات أبطأ في القرار ويحتاج إلى توافق واسع لأي اتفاق؛ والملف النووي رهن التحقق بعدما فقدت الوكالة الدولية أثر اليورانيوم المخصّب، والاقتصاد في أزمة. وسعت حكومة الرئيس بزشكيان إلى علاقات براغماتية مع الجيران، ولا سيما السعودية، لكن الهجمات الإيرانية على الخليج والأردن قوّضت الثقة.\n\nويرى أن على دول الخليج تعزيز دفاعاتها وتنويع شركائها وتكامل دفاعها الخليجي، مستشهداً باتفاقية مكة للدفاع المشترك مع باكستان وتركيا وبدراسة لـ«تشاتام هاوس» تدعو إلى الاعتماد على الذات وتفاهمات عدم اعتداء مع إيران. فاضطراب النفط يهدّد النموذج التنموي الخليجي، وأمن هرمز وباب المندب مترابط، والجماعات المرتبطة بإيران في العراق ولبنان واليمن تستلزم حصر السلاح بالدولة.\n\nويرى أن مآلات 2027 تتراوح بين الاستنزاف والتسوية المرحلية وتجدّد الحرب، ويخلص إلى أن السياسة يجب أن تعترف بمصالح الخليج وتضع أهدافاً واقعية لأي استخدام للقوة."
+   }
+  },
+  {
+   "id": "20261220-freddy-eytan-new-israeli-diplomacy",
+   "slug": "freddy-eytan-new-israeli-diplomacy",
+   "date": "2026-12-20",
+   "writer": "freddy-eytan",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "en",
+   "title": {
+    "en": "The new Israeli diplomacy",
+    "ar": "الدبلوماسية الإسرائيلية الجديدة"
+   },
+   "outlet": {
+    "en": "Israel Hayom",
+    "ar": "يسرائيل هيوم"
+   },
+   "url": "https://www.israelhayom.com/opinions/the-new-israeli-diplomacy-in-the-face-of-international-pressure/",
+   "summary": {
+    "en": "Eytan expects international pressure and sanctions on Israel to grow, and argues that Prime Minister Gadi Eisenkot must set clear objectives, give his ministers a coherent roadmap and stop them, Yair Golan among them, from airing their own views in the foreign press.\n\nHe criticises Foreign Minister Yair Lapid: his mea culpa over the humanitarian tragedy in Gaza wins coverage abroad, but in his view such statements are clumsy and lend weight to unjustified condemnations of the army. Diplomacy, he writes, needs an action plan and credible solutions rather than speeches, and Lapid treats it as a spectacle.\n\nHe welcomes Eisenkot's calls with world leaders, including Zelensky, but faults Lapid for breaking with Netanyahu's neutrality on Ukraine to court Europe, recalling the 2022 crisis with Moscow. With more than a million immigrants from the former Soviet Union, Russian interests in Syria and Libya and a Trump administration that does not condemn Putin, Israel must keep a cautious relationship with Russia.\n\nHe calls ties with Morocco a strategic asset against Algeria, Iran's ally, which with Saudi Arabia could reduce the Palestinians' role in peace deals, and urges discreet, staged dealings with Arab states. He warns of Erdogan's standing with Trump and commends Eisenkot's insistence on dismantling Hamas before any withdrawal from Gaza.",
+    "ar": "يتوقع إيتان أن تشتد الضغوط والعقوبات الدولية على إسرائيل، ويرى أن على رئيس الحكومة غادي آيزنكوت تحديد أهدافه بوضوح، وتزويد وزرائه بخريطة طريق متماسكة، ومنعهم، ومنهم يائير غولان، من إبداء آرائهم الخاصة في الصحافة الأجنبية.\n\nوينتقد وزير الخارجية يائير لابيد: فاعترافه بالمأساة الإنسانية في غزة يلقى صدى في الخارج، لكن مثل هذه التصريحات في نظره خرقاء وتمنح وزناً لإدانات غير مبرّرة للجيش. فالدبلوماسية، كما يكتب، تحتاج خطة عمل وحلولاً موثوقة لا خطباً، فيما يتعامل معها لابيد كعرض استعراضي.\n\nويرحّب باتصالات آيزنكوت بقادة العالم، ومنهم زيلينسكي، لكنه يأخذ على لابيد خروجه عن حياد نتنياهو في الأزمة الأوكرانية لاستمالة أوروبا، مذكّراً بأزمة 2022 مع موسكو. ومع وجود أكثر من مليون مهاجر من الاتحاد السوفياتي السابق، ومصالح روسية في سوريا وليبيا، وإدارة ترامب التي لا تدين بوتين، على إسرائيل الحفاظ على علاقة حذرة مع روسيا.\n\nويعدّ العلاقة مع المغرب رصيداً استراتيجياً في مواجهة الجزائر حليفة إيران، ويرى أنها مع السعودية قد تقلّص دور الفلسطينيين في اتفاقات السلام، داعياً إلى تعامل متدرّج وهادئ مع الدول العربية. ويحذّر من مكانة أردوغان لدى ترامب، ويشيد بإصرار آيزنكوت على تفكيك حماس قبل أي انسحاب من غزة."
+   },
+   "quote": {
+    "text": "Diplomacy is not a spectacle.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261220-bader-bin-saud-riyadh-independent-path-credible-crisis-mediation",
+   "slug": "bader-bin-saud-riyadh-independent-path-credible-crisis-mediation",
+   "date": "2026-12-20",
+   "writer": "bader-bin-saud",
+   "type": "opinion",
+   "theater": "saudi",
+   "lang": "en",
+   "title": {
+    "en": "Riyadh's independent path to credible crisis mediation",
+    "ar": "طريق الرياض المستقل إلى وساطة موثوقة في الأزمات"
+   },
+   "outlet": {
+    "en": "Arab News",
+    "ar": "عرب نيوز"
+   },
+   "url": "https://www.arabnews.com/opinion/riyadhs-independent-path-to-credible-crisis-mediation-3016652",
+   "summary": {
+    "en": "Bader bin Saud argues that Saudi diplomacy rests on what he calls negotiating legitimacy: regional crises cannot be managed while their root causes are ignored, and this sets Riyadh apart from great powers that treat crises as arenas for influence.\n\nHe draws on research to show that stand-alone ceasefires and partial deals usually fail, that few mediation efforts produce agreements, and that externally imposed settlements survive less often than those with local consent and broad domestic representation.\n\nHe describes Saudi Arabia working on parallel tracks: easing US-Iran tensions alongside Cairo and Doha, backing the Quartet framework on Sudan and gaining G7 support, and he cites the UAE's withdrawal from the Quartet as an example of the cost of fragmented responses. Riyadh, he writes, links political talks to economic recovery and the rebuilding of institutions, pointing to its development programme in Yemen and to KSrelief.\n\nLebanon is his historical example: the 1983 US-brokered agreement with Israel collapsed within a year, while the Saudi-sponsored Taif Agreement has lasted 37 years. He concludes that durable peace requires legitimacy, attention to root causes, institution-building and local ownership, and that Saudi diplomacy treats negotiation as a path to lasting stability rather than a pause between wars.",
+    "ar": "يرى بدر بن سعود أن الدبلوماسية السعودية تقوم على ما يسمّيه «شرعية التفاوض»: لا يمكن إدارة الأزمات الإقليمية مع تجاهل جذورها، وهذا ما يميّز الرياض عن قوى كبرى تتعامل مع الأزمات كساحات نفوذ.\n\nويستند إلى أبحاث تُظهر أن وقف إطلاق النار المنفرد والصفقات الجزئية تفشل في الغالب، وأن قلة من جهود الوساطة تنتج اتفاقات، وأن التسويات المفروضة من الخارج تصمد أقل من تلك التي تحظى بقبول محلي وتمثيل داخلي واسع.\n\nويصف عمل السعودية على مسارات متوازية: تخفيف التوتر الأميركي-الإيراني مع القاهرة والدوحة، ودعم إطار «الرباعية» بشأن السودان ونيل تأييد مجموعة السبع، ويعدّ انسحاب الإمارات من الرباعية مثالاً على كلفة الاستجابات المشتّتة. ويكتب أن الرياض تربط المحادثات السياسية بالتعافي الاقتصادي وإعادة بناء المؤسسات، مستشهداً ببرنامجها التنموي في اليمن وبمركز الملك سلمان للإغاثة.\n\nولبنان مثاله التاريخي: اتفاق 1983 مع إسرائيل برعاية أميركية انهار خلال عام، فيما صمد اتفاق الطائف برعاية سعودية 37 عاماً. ويخلص إلى أن السلام الدائم يحتاج إلى الشرعية ومعالجة الجذور وبناء المؤسسات والملكية المحلية، وأن الدبلوماسية السعودية ترى في التفاوض طريقاً إلى استقرار دائم لا استراحة بين حربين."
    }
   },
   {
