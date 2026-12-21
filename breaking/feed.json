@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-21T20:07:30Z",
+ "updated": "2026-12-21T22:11:35Z",
  "items": [
+  {
+   "id": "20261221-2136-house-chip-export-controls",
+   "time": "2026-12-21T21:36:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US House votes 331-0 to pass the Export Controls Modernization Act, sending AI chip export curbs aimed at China to President Trump for signature a day after the Senate.",
+   "ar": "مجلس النواب الأميركي يقرّ بأغلبية 331 مقابل صفر قانون تحديث ضوابط التصدير، ويرسل قيود تصدير رقائق الذكاء الاصطناعي الموجّهة ضد الصين إلى الرئيس ترامب بعد يوم من مجلس الشيوخ.",
+   "source": {
+    "name": "Axios",
+    "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+   }
+  },
+  {
+   "id": "20261221-2051-jerusalem-riot-molotov",
+   "time": "2026-12-21T20:51:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israeli police arrest 4 people at an anti-government riot at Jerusalem's Chords Bridge after rocks and a Molotov cocktail are thrown at officers.",
+   "ar": "الشرطة الإسرائيلية تعتقل 4 أشخاص في أعمال شغب مناهضة للحكومة عند جسر الأوتار في القدس بعد رشق عناصرها بالحجارة وزجاجة مولوتوف.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog-december-21-2026/"
+   }
+  },
+  {
+   "id": "20261221-2040-israel-defence-budget-hole",
+   "time": "2026-12-21T20:40:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israeli Finance Minister Liran Avisar Ben Horin tells the Knesset she found a shortfall of many billions of shekels from unauthorised defence spending.",
+   "ar": "وزيرة المالية الإسرائيلية ليران أفيسار بن حورين تقول أمام الكنيست إنها وجدت عجزاً بمليارات الشواكل ناجماً عن إنفاق دفاعي غير مُجاز.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog-december-21-2026/"
+   }
+  },
+  {
+   "id": "20261221-2031-eisenkot-aid-extension",
+   "time": "2026-12-21T20:31:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Israeli Prime Minister Gadi Eisenkot will ask Trump to extend US military aid by 5 to 10 years beyond the deal expiring at the end of 2028, Israel's Channel 12 reports.",
+   "ar": "رئيس الوزراء الإسرائيلي غادي آيزنكوت سيطلب من ترامب تمديد المساعدات العسكرية الأميركية 5 إلى 10 سنوات بعد الاتفاق الذي ينتهي أواخر 2028، بحسب «القناة 12» الإسرائيلية.",
+   "source": {
+    "name": "Channel 12 via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/report-eisenkot-to-ask-trump-to-extend-us-military-aid-for-up-to-a-decade"
+   }
+  },
   {
    "id": "20261221-1943-zelensky-new-long-range-strikes",
    "time": "2026-12-21T19:43:00Z",
@@ -11,6 +59,42 @@
    "source": {
     "name": "Kyiv Independent",
     "url": "https://kyivindependent.com/zelensky-approves-new-long-range-strikes-against-russia/"
+   }
+  },
+  {
+   "id": "20261221-1942-liberman-illegal-order",
+   "time": "2026-12-21T19:42:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israeli Defence Minister Avigdor Liberman says Netanyahu's Iran strike order was 'manifestly illegal' and would have meant the killing of thousands of civilians and soldiers.",
+   "ar": "وزير الدفاع الإسرائيلي أفيغدور ليبرمان يقول إن أمر نتنياهو بضرب إيران كان «غير قانوني بشكل واضح» وكان سيعني مقتل آلاف المدنيين والجنود.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/liberman-says-netanyahu-gave-manifestly-illegal-order-to-idf-would-have-meant-the-killing-of-thousands-of-civilians-and-idf-soldiers-after-ex-pm-claims-his-plan-to-attack-iran-was-canceled/"
+   }
+  },
+  {
+   "id": "20261221-1924-macron-multinational-mission",
+   "time": "2026-12-21T19:24:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Macron, visiting French troops in Lebanon, calls for a 'new multinational mission' to back the Lebanese army after UNIFIL leaves, and calls Israeli withdrawal and Hezbollah disarmament prerequisites.",
+   "ar": "ماكرون، خلال زيارته الجنود الفرنسيين في لبنان، يدعو إلى «مهمة متعددة الجنسيات جديدة» لدعم الجيش اللبناني بعد رحيل «اليونيفيل»، ويعدّ الانسحاب الإسرائيلي ونزع سلاح حزب الله شرطين مسبقين.",
+   "source": {
+    "name": "AFP via Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324595-macron-in-lebanon-calls-for-new-multinational-mission-after-un-peacekeeping-force"
+   }
+  },
+  {
+   "id": "20261221-1835-white-house-rejects-netanyahu-claim",
+   "time": "2026-12-21T18:35:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "A senior White House official tells Channel 12 Washington knew of no concrete Israeli plan to strike Iran in mid-December, rejecting Netanyahu's claim; a US military official says CENTCOM got no such directive.",
+   "ar": "مسؤول رفيع في البيت الأبيض يقول لـ«القناة 12» إن واشنطن لم تعلم بأي خطة إسرائيلية ملموسة لضرب إيران منتصف كانون الأول، رافضاً رواية نتنياهو؛ ومسؤول عسكري أميركي يقول إن «سنتكوم» لم تتلقَّ توجيهاً بذلك.",
+   "source": {
+    "name": "Channel 12 via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/white-house-official-said-to-reject-netanyahu-claim-of-planned-mid-december-iran-strike"
    }
   },
   {
@@ -29,12 +113,12 @@
    "id": "20261221-1806-us-strike-iraq-highway",
    "time": "2026-12-21T18:06:00Z",
    "theater": "iraq",
-   "status": "reported",
-   "en": "A drone strike on the Baghdad–Basra highway in southern Iraq kills 4, including Iranians, per local media; a US official tells Axios that US forces carried it out.",
-   "ar": "غارة بطائرة مسيّرة على طريق بغداد–البصرة في جنوب العراق تقتل 4 أشخاص بينهم إيرانيون بحسب وسائل إعلام محلية، ومسؤول أميركي يقول لـ«أكسيوس» إن القوات الأميركية نفّذتها.",
+   "status": "confirmed",
+   "en": "A drone strike in southern Iraq kills a Kataeb Hezbollah commander and 3 Iranians; a US official tells Axios US forces carried it out, and PM Ali al-Zaidi orders an immediate investigation.",
+   "ar": "غارة بمسيّرة في جنوب العراق تقتل قيادياً في كتائب حزب الله و3 إيرانيين؛ مسؤول أميركي يقول لـ«أكسيوس» إن القوات الأميركية نفّذتها، ورئيس الوزراء علي الزيدي يأمر بتحقيق فوري.",
    "source": {
-    "name": "Axios via Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/us-was-behind-drone-strike-in-iraq-american-official-says"
+    "name": "AFP via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/iraqi-pm-orders-immediate-investigation-into-drone-strike-that-killed-militia-commander-3-iranians"
    }
   },
   {
@@ -59,6 +143,18 @@
    "source": {
     "name": "Tayyar.org",
     "url": "https://www.tayyar.org/News/Lebanon/753692/_guid=753692"
+   }
+  },
+  {
+   "id": "20261221-1523-bitar-diab-warrant",
+   "time": "2026-12-21T15:23:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Judge Tarek Bitar issues an in-absentia arrest warrant for former PM Hassan Diab and warrants for ex-ministers Ali Hassan Khalil, Ghazi Zoaiter and Youssef Fenianos, a judicial source tells AFP.",
+   "ar": "القاضي طارق البيطار يصدر مذكرة توقيف غيابية بحق رئيس الحكومة السابق حسان دياب ومذكرات بحق الوزراء السابقين علي حسن خليل وغازي زعيتر ويوسف فنيانوس، بحسب مصدر قضائي لوكالة الصحافة الفرنسية.",
+   "source": {
+    "name": "AFP via Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324590-bitar-refers-michel-aoun-to-parliament-issues-arrest-warrant-for-diab"
    }
   },
   {
@@ -1319,78 +1415,6 @@
    "source": {
     "name": "ANI via Tribune India",
     "url": "https://www.tribuneindia.com/news/usa-news/us-president-donald-trump-calls-for-defence-bill-to-finish-the-job-with-iran"
-   }
-  },
-  {
-   "id": "20261218-2134-mangione-sentenced",
-   "time": "2026-12-18T21:34:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "A New York court sentences Luigi Mangione to more than 35 years in prison for the 2024 killing of UnitedHealthcare chief executive Brian Thompson in Manhattan.",
-   "ar": "محكمة في نيويورك تحكم على لويجي مانجوني بالسجن أكثر من 35 عاماً بتهمة قتل الرئيس التنفيذي لشركة «يونايتد هيلث كير» براين طومسون في مانهاتن عام 2024.",
-   "source": {
-    "name": "AP",
-    "url": "https://apnews.com/article/mangione-thompson-unitedhealthcare-ceo-killing-ee1e853f43af4cd3f3f21c3b84447299"
-   }
-  },
-  {
-   "id": "20261218-2134-trump-lee-kim-troops",
-   "time": "2026-12-18T21:34:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump, meeting South Korea's Lee Jae Myung at Mar-a-Lago, says he will meet Kim Jong Un next year and warns US troops could leave South Korea without a trade deal.",
-   "ar": "ترامب، خلال لقائه الرئيس الكوري الجنوبي لي جاي ميونغ في مارالاغو، يعلن أنه سيلتقي كيم جونغ أون العام المقبل ويحذّر من سحب القوات الأميركية من كوريا الجنوبية من دون اتفاق تجاري.",
-   "source": {
-    "name": "AP via Gulf News",
-    "url": "https://gulfnews.com/world/americas/trump-threatens-to-withdraw-us-troops-from-south-korea-plans-kim-jong-un-meeting-in-2027-1.500789230"
-   }
-  },
-  {
-   "id": "20261218-2117-gaza-shejaiya-two-teens",
-   "time": "2026-12-18T21:17:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Palestinian media say an Israeli strike in Shejaiya, east of Gaza City, killed two boys aged 15 and 13; the Israeli army says it hit suspects who crossed the ceasefire line.",
-   "ar": "وسائل إعلام فلسطينية تقول إن غارة إسرائيلية في الشجاعية شرق مدينة غزة قتلت فتيين في الخامسة عشرة والثالثة عشرة، والجيش الإسرائيلي يقول إنه استهدف مشتبهين عبروا خط وقف إطلاق النار.",
-   "source": {
-    "name": "WAFA",
-    "url": "https://english.wafa.ps/Pages/Details/177933"
-   }
-  },
-  {
-   "id": "20261218-2030-us-cuba-sanctions",
-   "time": "2026-12-18T20:30:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "US Secretary of State Marco Rubio sanctions five individuals and 11 entities in Cuba's finance, manufacturing and energy sectors, including a UK-based bank majority-owned by Cuba's central bank.",
-   "ar": "وزير الخارجية الأميركي ماركو روبيو يفرض عقوبات على خمسة أفراد و11 كياناً في قطاعات المال والصناعة والطاقة في كوبا، بينها مصرف في بريطانيا يملك البنك المركزي الكوبي غالبيته.",
-   "source": {
-    "name": "US State Department",
-    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/"
-   }
-  },
-  {
-   "id": "20261218-2026-france-budget-adopted",
-   "time": "2026-12-18T20:26:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "France adopts its 2027 state and social security budgets after Prime Minister Sébastien Lecornu's government survives two no-confidence motions that won 120 and 142 votes, short of the 288 needed.",
-   "ar": "فرنسا تقرّ موازنة الدولة والضمان الاجتماعي لعام 2027 بعد نجاة حكومة رئيس الوزراء سيباستيان لوكورنو من مذكرتي حجب ثقة نالتا 120 و142 صوتاً، دون الـ288 المطلوبة.",
-   "source": {
-    "name": "Xinhua",
-    "url": "https://english.news.cn/20261219/827bed6132ee4a75941a795bdf29f4c3/c.html"
-   }
-  },
-  {
-   "id": "20261218-2023-kataib-hezbollah-defies-zaidi",
-   "time": "2026-12-18T20:23:00Z",
-   "theater": "iraq",
-   "status": "confirmed",
-   "en": "Kataib Hezbollah refuses Iraqi Prime Minister Ali al-Zaidi's 72-hour order to leave Jurf al-Sakhar, disarm and disband, calling it a breach of an arms agreement, as the deadline expires.",
-   "ar": "كتائب حزب الله ترفض مهلة الـ72 ساعة التي حدّدها رئيس الوزراء العراقي علي الزيدي لإخلاء جرف الصخر ونزع سلاحها وحلّ نفسها، معتبرةً إياها خرقاً لاتفاق على السلاح، مع انتهاء المهلة.",
-   "source": {
-    "name": "Reuters via Al-Monitor",
-    "url": "https://www.al-monitor.com/originals/2026/12/iraq-militia-rejects-weapons-confiscations-defying-prime-minister"
    }
   }
  ]
