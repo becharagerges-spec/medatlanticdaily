@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:08:08Z",
+ "updated": "2026-12-21T09:07:54Z",
  "items": [
   {
    "id": "20261221-0746-bitar-arrests-kahwaji-daher",
@@ -86,6 +86,18 @@
    }
   },
   {
+   "id": "20261221-0230-seoul-no-troop-cut-talks",
+   "time": "2026-12-21T02:30:00Z",
+   "theater": "world",
+   "status": "confirmed",
+   "en": "South Korea's defence ministry says it has not discussed withdrawing or reducing US troops with US defence officials, after Trump raised a pullout in talks with President Lee Jae Myung.",
+   "ar": "وزارة الدفاع الكورية الجنوبية تقول إنها لم تبحث مع المسؤولين الدفاعيين الأميركيين سحب القوات الأميركية أو خفضها، بعدما طرح ترامب الانسحاب في محادثاته مع الرئيس لي جاي ميونغ.",
+   "source": {
+    "name": "Reuters via ThePrint",
+    "url": "https://theprint.in/world/south-korea-says-it-held-no-talks-with-us-on-troop-withdrawal-or-cuts/3132127/"
+   }
+  },
+  {
    "id": "20261221-0200-white-house-trump-eisenkot-mar-a-lago",
    "time": "2026-12-21T02:00:00Z",
    "theater": "israel",
@@ -119,6 +131,18 @@
    "source": {
     "name": "Reuters via KRRO",
     "url": "https://krro.com/2026/12/20/saudi-led-coalition-says-houthis-attack-pier-at-jazan-city-industrial-port/"
+   }
+  },
+  {
+   "id": "20261220-2303-centcom-174-vessels-blockade",
+   "time": "2026-12-20T23:03:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "US Central Command says its forces have redirected 174 commercial vessels and disabled 7 that tried to breach the blockade on Iran, while letting 122 through for humanitarian reasons.",
+   "ar": "القيادة المركزية الأميركية تقول إن قواتها حوّلت مسار 174 سفينة تجارية وعطّلت 7 حاولت خرق الحصار على إيران، فيما سمحت بمرور 122 سفينة لأسباب إنسانية.",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/world/mena/174-ships-turned-back-us-tightens-naval-blockade-on-iran-as-uss-levin-patrols-arabian-sea-1.500790917"
    }
   },
   {
@@ -1402,41 +1426,6 @@
    "source": {
     "name": "The National",
     "url": "https://www.thenationalnews.com/news/mena/2026/12/18/beirut-finds-temporary-rubbish-solution-as-fires-burn-and-protests-escalate/"
-   }
-  },
-  {
-   "id": "20261218-0832-lebanon-bahrain-fugitive",
-   "time": "2026-12-18T08:32:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "A man convicted of terrorism in Bahrain is held in Lebanon after entering on an Iraqi passport; Bahrain seeks his extradition while Iraq objects, per MTV.",
-   "ar": "توقيف رجل مدان بالإرهاب في البحرين داخل لبنان بعدما دخل بجواز سفر عراقي؛ المنامة تطلب تسليمه وبغداد تعترض، بحسب «إم تي في».",
-   "source": {
-    "name": "MTV Lebanon"
-   }
-  },
-  {
-   "id": "20261218-0826-navig8-prestige-hormuz-projectile",
-   "time": "2026-12-18T08:26:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "India's Shipping Minister Sarbananda Sonowal says the Singapore-flagged tanker Navig8 Prestige was hit by an unknown projectile in the Strait of Hormuz on Thursday; all crew, including 15 Indians, are safe.",
-   "ar": "وزير الشحن الهندي سارباناندا سونوال يقول إن ناقلة النفط «نافيغ8 برستيج» التي ترفع علم سنغافورة أُصيبت بمقذوف مجهول في مضيق هرمز الخميس، وجميع أفراد طاقمها، ومنهم 15 هندياً، بخير.",
-   "source": {
-    "name": "ANI via Business Standard",
-    "url": "https://www.business-standard.com/amp/world-news/tanker-with-15-indian-seafarers-targeted-in-hormuz-attack-all-safe-126121800454_1.html"
-   }
-  },
-  {
-   "id": "20261218-0824-unsc-unifil-draft-vote",
-   "time": "2026-12-18T08:24:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "The UN Security Council adopts France's resolution ending UNIFIL's mandate on 31 December while letting peacekeepers keep limited support roles during a withdrawal running to the end of 2027.",
-   "ar": "مجلس الأمن الدولي يتبنّى القرار الفرنسي الذي ينهي ولاية اليونيفيل في 31 كانون الأول، مع السماح لقوات حفظ السلام بأدوار دعم محدودة خلال انسحاب يمتد حتى نهاية 2027.",
-   "source": {
-    "name": "Middle East Eye",
-    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-security-council-adopts-resolution-gradual-withdrawal-peacekeepers"
    }
   }
  ]
