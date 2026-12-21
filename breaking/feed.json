@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-21T12:08:06Z",
+ "updated": "2026-12-21T13:08:08Z",
  "items": [
+  {
+   "id": "20261221-1238-macron-arrives-beirut",
+   "time": "2026-12-21T12:38:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "French President Emmanuel Macron lands at Beirut's Rafic Hariri International Airport, starting with French UNIFIL troops in the south before talks with Aoun, Berri and Salam on Tuesday.",
+   "ar": "الرئيس الفرنسي إيمانويل ماكرون يصل إلى مطار رفيق الحريري الدولي في بيروت، ويبدأ بزيارة الجنود الفرنسيين في «اليونيفيل» جنوباً قبل محادثات مع عون وبري وسلام الثلاثاء.",
+   "source": {
+    "name": "National News Agency via Anadolu",
+    "url": "https://www.aa.com.tr/en/europe/french-president-arrives-in-lebanon-for-talks-with-top-officials/4166057"
+   }
+  },
   {
    "id": "20261221-1152-kerch-rail-resumes",
    "time": "2026-12-21T11:52:00Z",
@@ -30,11 +42,11 @@
    "time": "2026-12-21T10:55:00Z",
    "theater": "israel",
    "status": "confirmed",
-   "en": "Israeli strikes kill at least 7 people in Gaza on Monday, 6 of them in Gaza City's Tuffah and Zeitoun districts and 1 in Nuseirat, per hospital officials.",
-   "ar": "غارات إسرائيلية تقتل 7 أشخاص على الأقل في غزة الاثنين، 6 منهم في حيَّي التفاح والزيتون بمدينة غزة وواحد في النصيرات، بحسب مصادر المستشفيات.",
+   "en": "Israeli strikes kill at least 7 people in Gaza on Monday; UNRWA says 2 shells hit its closed aid centre in Tuffah, where civil defence recovered 3 bodies, including a child.",
+   "ar": "غارات إسرائيلية تقتل 7 أشخاص على الأقل في غزة الاثنين، والأونروا تقول إن قذيفتين أصابتا مركزها المغلق في حي التفاح حيث انتشل الدفاع المدني 3 جثث بينها طفل.",
    "source": {
-    "name": "AP",
-    "url": "https://www.yahoo.com/news/world/articles/frances-foreign-minister-visits-gaza-105531764.html"
+    "name": "Reuters via ThePrint",
+    "url": "https://theprint.in/world/israeli-shells-hit-un-warehouse-in-gaza-killing-three-gaza-civil-defence-says/3132652/"
    }
   },
   {
@@ -1390,54 +1402,6 @@
    "source": {
     "name": "AFP via Naharnet",
     "url": "https://www.naharnet.com/stories/en/324535-aoun-hopes-for-new-multinational-force-as-un-mandate-nears-end"
-   }
-  },
-  {
-   "id": "20261218-1303-zamir-artillery-halt",
-   "time": "2026-12-18T13:03:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israeli army chief Eyal Zamir halts artillery and mortar fire on all fronts except against confirmed enemy targets until further notice, after a misfired shell killed four UN peacekeepers in Syria.",
-   "ar": "رئيس أركان الجيش الإسرائيلي إيال زامير يوقف القصف المدفعي وبالهاون على كل الجبهات إلا ضد أهداف معادية مؤكدة حتى إشعار آخر، بعد قذيفة طائشة قتلت أربعة من جنود حفظ السلام الأمميين في سوريا.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/after-un-site-strike-in-syria-zamir-restricts-artillery-shelling-to-confirmed-enemy-across-all-fronts/"
-   }
-  },
-  {
-   "id": "20261218-1237-eisenkot-hamas-18-months",
-   "time": "2026-12-18T12:37:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Israeli Prime Minister Gadi Eisenkot, visiting the army's Gaza Division, sets a goal of dismantling Hamas's military command structure within 18 months, per Ynet.",
-   "ar": "رئيس الوزراء الإسرائيلي غادي آيزنكوت، خلال زيارته فرقة غزة في الجيش، يحدد هدف تفكيك البنية القيادية العسكرية لـ«حماس» خلال 18 شهراً، وفق «يديعوت – واي نت».",
-   "source": {
-    "name": "Ynet via APA",
-    "url": "https://en.apa.az/asia/israeli-pm-hamas-will-be-eliminated-543123"
-   }
-  },
-  {
-   "id": "20261218-1229-china-mers-urumqi",
-   "time": "2026-12-18T12:29:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "China confirms its first MERS cases since 2015: three patients in Urumqi, Xinjiang, one of them a 79-year-old woman who died; no further cases among contacts, health officials say.",
-   "ar": "الصين تؤكد أول إصابات بمتلازمة الشرق الأوسط التنفسية (ميرس) منذ 2015: ثلاثة مرضى في أورومتشي بإقليم شينجيانغ، توفيت منهم امرأة في الـ79، ولا إصابات إضافية بين المخالطين بحسب السلطات الصحية.",
-   "source": {
-    "name": "Reuters via Free Malaysia Today",
-    "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/18/china-confirms-first-mers-cases-since-2015-with-one-death"
-   }
-  },
-  {
-   "id": "20261218-1223-e4-r4-berlin-shipping",
-   "time": "2026-12-18T12:23:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "Germany, France, Britain, Italy, Egypt, Pakistan, Saudi Arabia and Turkey, meeting in Berlin, call for an end to attacks on ships and safe navigation through Hormuz and Bab al-Mandab; Araghchi calls the talks escalatory.",
-   "ar": "ألمانيا وفرنسا وبريطانيا وإيطاليا ومصر وباكستان والسعودية وتركيا تدعو من برلين إلى وقف الهجمات على السفن وضمان الملاحة الآمنة في هرمز وباب المندب، وعراقجي يصف الاجتماع بالتصعيدي.",
-   "source": {
-    "name": "Reuters via Arab News",
-    "url": "https://www.arabnews.pk/world/eight-nations-including-saudi-arabia-call-for-freedom-of-navigation-in-hormuz-and-bab-al-mandeb-3010383"
    }
   }
  ]
