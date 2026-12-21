@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-21T07:07:21Z",
+ "updated": "2026-12-21T08:08:08Z",
  "items": [
+  {
+   "id": "20261221-0746-bitar-arrests-kahwaji-daher",
+   "time": "2026-12-21T07:46:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Beirut port blast investigator Judge Tarek Bitar orders the arrest of former army commander Jean Kahwaji and former army intelligence chief Kamil Daher, per MTV and LBCI.",
+   "ar": "المحقق العدلي في انفجار مرفأ بيروت القاضي طارق البيطار يصدر مذكرتَي توقيف بحق قائد الجيش السابق جان قهوجي ومدير المخابرات السابق كميل ضاهر، بحسب «إم تي في» و«إل بي سي آي».",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/news/1770067"
+   }
+  },
+  {
+   "id": "20261221-0732-golan-top-threat-level",
+   "time": "2026-12-21T07:32:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Israeli Public Security Minister Yair Golan says rising assassination threats have put him at the highest threat level and his security detail is being significantly reinforced.",
+   "ar": "وزير الأمن العام الإسرائيلي يائير غولان يقول إن تزايد تهديدات الاغتيال رفع مستوى الخطر عليه إلى الدرجة القصوى، وإن حمايته الشخصية تُعزَّز بشكل كبير.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog-december-21-2026"
+   }
+  },
   {
    "id": "20261221-0643-asian-shares-taiex",
    "time": "2026-12-21T06:43:00Z",
@@ -11,6 +35,18 @@
    "source": {
     "name": "AP",
     "url": "https://abcnews.com/US/wireStory/asian-shares-advance-after-us-stocks-rally-best-139084488"
+   }
+  },
+  {
+   "id": "20261221-0634-zaporizhzhia-six-killed",
+   "time": "2026-12-21T06:34:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Zaporizhzhia's regional administration says Russian attacks killed 6 people and injured 17, including a child, with 782 strikes on 46 settlements in 24 hours.",
+   "ar": "الإدارة العسكرية لمنطقة زابوريجيا تقول إن الهجمات الروسية قتلت 6 أشخاص وجرحت 17 بينهم طفل، مع 782 ضربة على 46 بلدة خلال 24 ساعة.",
+   "source": {
+    "name": "APA",
+    "url": "https://en.apa.az/europe/russian-attacks-on-ukraines-zaporizhzhia-region-kill-six-injure-17-543393"
    }
   },
   {
@@ -1401,42 +1437,6 @@
    "source": {
     "name": "Middle East Eye",
     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-security-council-adopts-resolution-gradual-withdrawal-peacekeepers"
-   }
-  },
-  {
-   "id": "20261218-0805-pezeshkian-neither-war-nor-peace",
-   "time": "2026-12-18T08:05:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iranian President Masoud Pezeshkian says his government is working to end the state of 'neither war nor peace' with the US, blaming people inside and outside Iran for obstructing it.",
-   "ar": "الرئيس الإيراني مسعود بزشكيان يقول إن حكومته تعمل على إنهاء حالة «لا حرب ولا سلم» مع الولايات المتحدة، متّهماً جهات داخل إيران وخارجها بعرقلة ذلك.",
-   "source": {
-    "name": "Iranian presidency via Yeni Şafak",
-    "url": "https://en.yenisafak.com/world/tehran-works-to-end-neither-war-nor-peace-with-us-pezeshkian-says-3726853"
-   }
-  },
-  {
-   "id": "20261218-0757-qatar-pm-mediation-continues",
-   "time": "2026-12-18T07:57:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "Qatar's Prime Minister Sheikh Mohammed bin Abdulrahman Al Thani says Doha is still mediating between the US and Iran, seeking a comprehensive deal that protects shipping and energy supplies, and urges maximum restraint.",
-   "ar": "رئيس الوزراء القطري الشيخ محمد بن عبد الرحمن آل ثاني يقول إن الدوحة ماضية في الوساطة بين واشنطن وطهران سعياً إلى اتفاق شامل يحمي الملاحة وإمدادات الطاقة، ويدعو إلى أقصى درجات ضبط النفس.",
-   "source": {
-    "name": "Qatar News Agency via Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says"
-   }
-  },
-  {
-   "id": "20261218-0737-south-lebanon-airstrikes-khiam",
-   "time": "2026-12-18T07:37:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Israeli warplanes strike the outskirts of Kfar Tebnit and Ayta al-Jabal and near a school in Khiam, as Israeli forces carry out a large demolition in al-Tiri, Lebanon's National News Agency says.",
-   "ar": "الطيران الحربي الإسرائيلي يغير على أطراف كفرتبنيت وعيتا الجبل ومحيط مدرسة في الخيام، فيما تنفّذ القوات الإسرائيلية تفجيراً كبيراً في الطيري، بحسب الوكالة الوطنية للإعلام.",
-   "source": {
-    "name": "NNA via Sputnik Arabic",
-    "url": "https://sarabic.ae/20261218/%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A3%D8%B7%D8%B1%D8%A7%D9%81-%D8%A8%D9%84%D8%AF%D8%A7%D8%AA-%D9%83%D9%81%D8%B1-%D8%AA%D8%A8%D9%86%D9%8A%D8%AA-%D9%88%D8%B9%D9%8A%D8%AA%D8%A7-%D8%A7%D9%84%D8%AC%D8%A8%D9%84-%D9%88%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D9%85-%D9%81%D9%8A-%D8%AC%D9%86%D9%88%D8%A8-%D9%84%D8%A8%D9%86%D8%A7%D9%86-1119605309.html"
    }
   }
  ]
