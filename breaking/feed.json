@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-20T22:07:32Z",
+ "updated": "2026-12-21T03:08:35Z",
  "items": [
+  {
+   "id": "20261221-0045-hormuz-tanker-projectile",
+   "time": "2026-12-21T00:45:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "UKMTO says a tanker was struck by an unidentified projectile in the Strait of Hormuz, the second ship hit there overnight; the fire was put out with no casualties.",
+   "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إن ناقلة أُصيبت بمقذوف مجهول في مضيق هرمز، وهي السفينة الثانية التي تُستهدف هناك خلال الليل؛ وقد أُخمد الحريق من دون إصابات.",
+   "source": {
+    "name": "UKMTO via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog-december-21-2026"
+   }
+  },
+  {
+   "id": "20261220-2307-houthis-jazan-port-pier",
+   "time": "2026-12-20T23:07:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says Yemen's Houthis attacked a pier at Jazan's industrial port in southern Saudi Arabia and vows a decisive response; it gave no damage or casualty figures.",
+   "ar": "التحالف بقيادة السعودية يقول إن الحوثيين في اليمن هاجموا رصيفاً في الميناء الصناعي بجازان جنوب المملكة، ويتوعّد بردّ حازم، من دون ذكر أضرار أو إصابات.",
+   "source": {
+    "name": "Reuters via KRRO",
+    "url": "https://krro.com/2026/12/20/saudi-led-coalition-says-houthis-attack-pier-at-jazan-city-industrial-port/"
+   }
+  },
+  {
+   "id": "20261220-2145-hormuz-bulk-carrier-projectile",
+   "time": "2026-12-20T21:45:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "UKMTO says an unknown projectile struck a bulk carrier in the Strait of Hormuz late Sunday, setting it on fire; the vessel and its flag were not named.",
+   "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إن مقذوفاً مجهولاً أصاب سفينة شحن سائب في مضيق هرمز ليل الأحد وأشعل فيها النار، من دون تسمية السفينة أو علمها.",
+   "source": {
+    "name": "Reuters",
+    "url": "https://www.reuters.com/world/middle-east/bulk-carrier-struck-by-projectile-strait-hormuz-ukmto-says-2026-12-20/"
+   }
+  },
   {
    "id": "20261220-1958-liberman-hamas-three-months",
    "time": "2026-12-20T19:58:00Z",
@@ -35,6 +71,18 @@
    "source": {
     "name": "This is Beirut",
     "url": "https://thisisbeirut.com.lb/news/politics/salam-defends-state-authority-challenges-qassem-to-put-hezbollahs-popular-support-to-a-referendum"
+   }
+  },
+  {
+   "id": "20261220-1756-irgc-two-tankers-mines",
+   "time": "2026-12-20T17:56:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards navy says two 'violating' oil tankers exploded and caught fire on Sunday evening after hitting naval mines, one north of Oman's Al Ghanam Island; it names no vessels.",
+   "ar": "بحرية الحرس الثوري الإيراني تقول إن ناقلتَي نفط «مخالفتين» انفجرتا واشتعلت فيهما النيران مساء الأحد بعد اصطدامهما بألغام بحرية، إحداهما شمال جزيرة الغنم العُمانية، من دون تسمية السفينتين.",
+   "source": {
+    "name": "Xinhua",
+    "url": "https://english.news.cn/20261221/c9da779af0e144c1bb84a4b88a31d7d4/c.html"
    }
   },
   {
@@ -1389,66 +1437,6 @@
    "source": {
     "name": "Gulf News",
     "url": "https://gulfnews.com/world/americas/iran-releases-first-footage-of-naval-mines-in-strait-of-hormuz-warns-shipping-1.500788053"
-   }
-  },
-  {
-   "id": "20261218-0143-eu-ukraine-loan-2027",
-   "time": "2026-12-18T01:43:00Z",
-   "theater": "europe",
-   "status": "reported",
-   "en": "EU leaders end their Brussels summit without a decision on Ukraine funding for 2027, deferring it to January; von der Leyen says a new €45 billion loan will be discussed, per Xinhua.",
-   "ar": "القادة الأوروبيون يختتمون قمّتهم في بروكسل من دون قرار بشأن تمويل أوكرانيا لعام 2027 ويرجئونه إلى كانون الثاني؛ وفون دير لاين تقول إن قرضاً جديداً بقيمة 45 مليار يورو سيُبحث، بحسب «شينخوا».",
-   "source": {
-    "name": "Xinhua via China Daily",
-    "url": "https://www.chinadaily.com.cn/a/202612/18/WS6b248fcae4b03ebf851a30cc.html"
-   }
-  },
-  {
-   "id": "20261218-0038-crimean-bridge-strikes",
-   "time": "2026-12-18T00:38:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Crimea's Russian-installed head Sergei Aksyonov confirms a new Ukrainian attack on the Crimean Bridge overnight; train service between Kerch and Taman is suspended in both directions.",
-   "ar": "رئيس القرم المعيّن من موسكو سيرغي أكسيونوف يؤكد هجوماً أوكرانياً جديداً على جسر القرم ليلاً، وتعليق حركة القطارات بين كيرتش وتامان في الاتجاهين.",
-   "source": {
-    "name": "Meduza",
-    "url": "https://meduza.io/en/news/2026/12/18/ukrainian-forces-attack-crimean-bridge-again-train-service-across-it-suspended"
-   }
-  },
-  {
-   "id": "20261218-0019-jerusalem-haredi-light-rail-riot",
-   "time": "2026-12-18T00:19:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israeli police say ultra-Orthodox rioters set fire to light rail stations on Jerusalem's Bar-Ilan Street, overturned a vehicle and threw stones at officers.",
-   "ar": "الشرطة الإسرائيلية تقول إن مشاغبين من الحريديم أحرقوا محطات للقطار الخفيف في شارع بار إيلان في القدس وقلبوا سيارة ورشقوا عناصرها بالحجارة.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/police-say-haredi-rioters-damage-light-rail-infrastructure-set-fire-to-stations-in-jerusalem"
-   }
-  },
-  {
-   "id": "20261217-2327-israel-right-wing-protests-20-arrested",
-   "time": "2026-12-17T23:27:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "More than 20 people are arrested at right-wing protests against the Eisenkot government across Israel; police use stun grenades in Jerusalem and a Ynet reporter is attacked in Beersheba, per The Jerusalem Post.",
-   "ar": "توقيف أكثر من 20 شخصاً في احتجاجات يمينية ضد حكومة آيزنكوت في أنحاء إسرائيل، والشرطة تستخدم القنابل الصوتية في القدس، والاعتداء على مراسلة «يديعوت» في بئر السبع، بحسب «جيروزاليم بوست».",
-   "source": {
-    "name": "The Jerusalem Post",
-    "url": "https://www.jpost.com/israel-news/article-918612"
-   }
-  },
-  {
-   "id": "20261217-2309-us-military-planning-cuba",
-   "time": "2026-12-17T23:09:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "Senior US military officials, including the Southern Command and special operations chiefs, are holding high-level planning for a potential operation in Cuba, CNN reports citing US officials; the Pentagon declined to comment.",
-   "ar": "كبار المسؤولين العسكريين الأميركيين، بينهم قائدا القيادة الجنوبية والعمليات الخاصة، يجرون تخطيطاً رفيع المستوى لعملية محتملة في كوبا، بحسب «سي إن إن» نقلاً عن مسؤولين أميركيين، والبنتاغون يرفض التعليق.",
-   "source": {
-    "name": "CNN via KEYT",
-    "url": "https://keyt.com/politics/cnn-us-politics/2026/12/17/high-level-military-planning-is-underway-for-a-potential-us-operation-in-cuba-sources-say/"
    }
   }
  ]
