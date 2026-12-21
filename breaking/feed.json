@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-21T15:07:44Z",
+ "updated": "2026-12-21T16:07:50Z",
  "items": [
+  {
+   "id": "20261221-1517-us-visas-palestine-action",
+   "time": "2026-12-21T15:17:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US State Department imposes visa restrictions on four UK-based members of Palestine Action, citing major damage they caused to an Elbit Systems factory in Britain in 2024.",
+   "ar": "وزارة الخارجية الأميركية تفرض قيوداً على تأشيرات أربعة أعضاء في «بالستاين أكشن» مقيمين في بريطانيا، بسبب أضرار جسيمة ألحقوها بمصنع لشركة «إلبيت سيستمز» في بريطانيا عام 2024.",
+   "source": {
+    "name": "US State Department",
+    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/announcement-of-3c-visa-restrictions-on-four-uk-members-of-palestine-action"
+   }
+  },
+  {
+   "id": "20261221-1456-trump-ndaa-iran-hope-certificate",
+   "time": "2026-12-21T14:56:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump says Democrats gave Iran a 'hope certificate' by blocking the $1.15 trillion defence bill, which fell 56–42 in the Senate, short of 60 votes, and vows Iran will never get a nuclear weapon.",
+   "ar": "ترامب يقول إن الديمقراطيين منحوا إيران «شهادة أمل» بعرقلتهم مشروع قانون الدفاع البالغ 1.15 تريليون دولار، الذي سقط في مجلس الشيوخ بـ56 مقابل 42 دون الـ60 المطلوبة، ويتعهّد بألّا تملك إيران سلاحاً نووياً.",
+   "source": {
+    "name": "The Hill",
+    "url": "https://thehill.com/homenews/administration/6294746-trump-criticizes-senate-ndaa-failure"
+   }
+  },
   {
    "id": "20261221-1444-netanyahu-iran-strike-claim",
    "time": "2026-12-21T14:44:00Z",
@@ -1319,54 +1343,6 @@
    "source": {
     "name": "Iran International",
     "url": "https://www.iranintl.com/en/202612182730"
-   }
-  },
-  {
-   "id": "20261218-1606-iran-zirkuh-mosque-shooting",
-   "time": "2026-12-18T16:06:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "A gunman kills four people and wounds eight at a mosque during Friday prayers in Zirkuh, South Khorasan, eastern Iran; the governor says the arrested suspect had psychological issues.",
-   "ar": "مسلّح يقتل أربعة أشخاص ويجرح ثمانية في مسجد خلال صلاة الجمعة في زيركوه بمحافظة خراسان الجنوبية شرق إيران، والمحافظ يقول إن المشتبه به الموقوف يعاني اضطرابات نفسية.",
-   "source": {
-    "name": "AFP via Arab News",
-    "url": "https://www.arabnews.com/world/gunman-kills-4-in-attack-at-mosque-in-iran-local-authorities-3016986"
-   }
-  },
-  {
-   "id": "20261218-1548-us-farm-bill-senate",
-   "time": "2026-12-18T15:48:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US Senate passes the first farm bill since 2018 by 88 to 9, sending it to Trump; it delays SNAP cost shifts to states by two years but omits a ban on Chinese farmland purchases.",
-   "ar": "مجلس الشيوخ الأميركي يقرّ أول قانون زراعي منذ 2018 بأغلبية 88 مقابل 9 ويحيله إلى ترامب؛ يؤجّل نقل كلفة برنامج المساعدات الغذائية إلى الولايات عامين، لكنه يخلو من حظر شراء الصين أراضي زراعية.",
-   "source": {
-    "name": "USA Today",
-    "url": "https://www.yahoo.com/news/politics/articles/congress-passes-farm-bill-first-154802137.html"
-   }
-  },
-  {
-   "id": "20261218-1548-us-fto-maniac-murder-cult",
-   "time": "2026-12-18T15:48:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US State Department designates the Maniac Murder Cult, a transnational online extremist group it links to attack plots in the United States, as a Foreign Terrorist Organization.",
-   "ar": "وزارة الخارجية الأميركية تصنّف جماعة «Maniac Murder Cult»، وهي جماعة متطرفة عابرة للحدود تنشط عبر الإنترنت وتربطها بمخططات هجمات في الولايات المتحدة، منظمةً إرهابية أجنبية.",
-   "source": {
-    "name": "US State Department",
-    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/terrorist-designation-of-maniac-murder-cult/"
-   }
-  },
-  {
-   "id": "20261218-1508-zelensky-extend-holiday-truce",
-   "time": "2026-12-18T15:08:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Zelensky says Ukraine has proposed extending the holiday ceasefires with Russia beyond 8 January so the war does not resume, and asked Washington to help; Moscow has not responded, per the Kyiv Independent.",
-   "ar": "زيلينسكي يقول إن أوكرانيا اقترحت تمديد هدنات الأعياد مع روسيا إلى ما بعد 8 كانون الثاني كي لا تُستأنف الحرب، وطلب مساعدة واشنطن؛ ولم ترد موسكو بعد، بحسب «كييف إندبندنت».",
-   "source": {
-    "name": "The Kyiv Independent",
-    "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/"
    }
   }
  ]
