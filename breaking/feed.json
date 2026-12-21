@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-21T06:07:51Z",
+ "updated": "2026-12-21T07:07:21Z",
  "items": [
+  {
+   "id": "20261221-0643-asian-shares-taiex",
+   "time": "2026-12-21T06:43:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Asian shares rise Monday, led by Taiwan's Taiex up 2.9%, Seoul's Kospi up 1.8% and Tokyo's Nikkei up 1.3%, while Brent crude gains 0.6% to $90.52 a barrel.",
+   "ar": "الأسهم الآسيوية ترتفع الإثنين، يتقدّمها مؤشر تايكس التايواني بنسبة 2.9% وكوسبي في سيول 1.8% ونيكاي في طوكيو 1.3%، فيما يرتفع خام برنت 0.6% إلى 90.52 دولاراً للبرميل.",
+   "source": {
+    "name": "AP",
+    "url": "https://abcnews.com/US/wireStory/asian-shares-advance-after-us-stocks-rally-best-139084488"
+   }
+  },
   {
    "id": "20261221-0545-russia-164-drones",
    "time": "2026-12-21T05:45:00Z",
@@ -11,6 +23,18 @@
    "source": {
     "name": "Kyiv Independent",
     "url": "https://kyivindependent.com/drone-attacks-reported-across-southern-russia-krasnodar-advises-children-to-stay-home-from-school/"
+   }
+  },
+  {
+   "id": "20261221-0543-ukraine-126-drones",
+   "time": "2026-12-21T05:43:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukraine's Air Force says Russia launched 126 attack drones overnight; 101 were downed or suppressed by morning, with hits at 10 locations and debris at 5 others.",
+   "ar": "سلاح الجو الأوكراني يقول إن روسيا أطلقت 126 مسيّرة هجومية خلال الليل، أُسقطت أو عُطّلت 101 منها حتى الصباح، مع إصابات في 10 مواقع وسقوط حطام في 5 أخرى.",
+   "source": {
+    "name": "LB.ua",
+    "url": "https://en.lb.ua/news/2026/12/21/55524_ukraines_air_defences_neutralise.html"
    }
   },
   {
@@ -1413,30 +1437,6 @@
    "source": {
     "name": "NNA via Sputnik Arabic",
     "url": "https://sarabic.ae/20261218/%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A3%D8%B7%D8%B1%D8%A7%D9%81-%D8%A8%D9%84%D8%AF%D8%A7%D8%AA-%D9%83%D9%81%D8%B1-%D8%AA%D8%A8%D9%86%D9%8A%D8%AA-%D9%88%D8%B9%D9%8A%D8%AA%D8%A7-%D8%A7%D9%84%D8%AC%D8%A8%D9%84-%D9%88%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D9%85-%D9%81%D9%8A-%D8%AC%D9%86%D9%88%D8%A8-%D9%84%D8%A8%D9%86%D8%A7%D9%86-1119605309.html"
-   }
-  },
-  {
-   "id": "20261218-0659-luhansk-minibus-strike",
-   "time": "2026-12-18T06:59:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Russian-installed Luhansk leader Leonid Pasechnik says a Ukrainian strike hit a minibus during the morning rush hour, killing three people and wounding eight, per Euronews.",
-   "ar": "زعيم لوغانسك المعيّن من موسكو ليونيد باسيتشنيك يقول إن ضربة أوكرانية أصابت حافلة صغيرة في ساعة الذروة الصباحية، فقتلت ثلاثة أشخاص وجرحت ثمانية، بحسب «يورونيوز».",
-   "source": {
-    "name": "Euronews",
-    "url": "https://www.euronews.com/2026/12/18/three-killed-in-ukrainian-strike-on-occupied-territory-as-explosions-heard-near-crimean-br"
-   }
-  },
-  {
-   "id": "20261218-0640-russia-192-drones-ukraine",
-   "time": "2026-12-18T06:40:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukraine's Air Force says Russia launched 192 attack drones overnight, 131 of them jet-powered; 153 were downed or suppressed, and strikes hit 19 locations.",
-   "ar": "سلاح الجو الأوكراني يعلن أن روسيا أطلقت 192 مسيّرة هجومية ليلاً، بينها 131 نفاثة؛ أُسقطت أو عُطّلت 153 منها، وأصابت الضربات 19 موقعاً.",
-   "source": {
-    "name": "Ukrinform",
-    "url": "https://www.ukrinform.net/rubric-ato/4196563-air-defenses-down-153-of-192-russian-drones-launched-against-ukraine-overnight.html"
    }
   }
  ]
