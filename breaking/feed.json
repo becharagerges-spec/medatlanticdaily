@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-21T04:07:38Z",
+ "updated": "2026-12-21T05:08:16Z",
  "items": [
+  {
+   "id": "20261221-0200-white-house-trump-eisenkot-mar-a-lago",
+   "time": "2026-12-21T02:00:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "The White House schedules Trump's meeting with Israeli Prime Minister Gadi Eisenkot for Tuesday at 5 p.m. EST at Mar-a-Lago in Florida, closed to the press, per Arutz Sheva.",
+   "ar": "البيت الأبيض يحدّد لقاء ترامب برئيس الوزراء الإسرائيلي غادي آيزنكوت يوم الثلاثاء عند الخامسة مساءً بتوقيت شرق الولايات المتحدة في مارالاغو بفلوريدا، بعيداً عن الصحافة، بحسب «عروتس شيفع».",
+   "source": {
+    "name": "Arutz Sheva",
+    "url": "https://www.israelnationalnews.com/news/439144"
+   }
+  },
   {
    "id": "20261221-0045-hormuz-tanker-projectile",
    "time": "2026-12-21T00:45:00Z",
@@ -23,6 +35,18 @@
    "source": {
     "name": "Reuters via KRRO",
     "url": "https://krro.com/2026/12/20/saudi-led-coalition-says-houthis-attack-pier-at-jazan-city-industrial-port/"
+   }
+  },
+  {
+   "id": "20261220-2155-macron-visit-unifil-lebanon",
+   "time": "2026-12-20T21:55:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "French President Emmanuel Macron will visit French UNIFIL peacekeepers in Lebanon on Monday and share Christmas dinner with some of the 700 French troops, sources tell AFP; the visit is unannounced.",
+   "ar": "الرئيس الفرنسي إيمانويل ماكرون يزور جنود حفظ السلام الفرنسيين في «اليونيفيل» في لبنان الاثنين ويتناول عشاء الميلاد مع بعض الجنود الفرنسيين البالغ عددهم 700، بحسب مصادر لوكالة فرانس برس، من دون إعلان رسمي.",
+   "source": {
+    "name": "AFP via Free Malaysia Today",
+    "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/21/macron-to-visit-french-un-peacekeepers-in-lebanon-after-israel-row"
    }
   },
   {
@@ -71,6 +95,18 @@
    "source": {
     "name": "DPA via Yahoo News",
     "url": "https://www.yahoo.com/news/world/articles/ukraine-launches-drone-missile-attack-194830615.html"
+   }
+  },
+  {
+   "id": "20261220-1943-houthis-146-coalition-airstrikes",
+   "time": "2026-12-20T19:43:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Houthi military spokesman Yahya Saree claims Saudi-led coalition jets carried out 146 airstrikes across Yemen in 24 hours, including Sanaa and Hodeidah; Houthi media say 9 people were killed.",
+   "ar": "المتحدث العسكري باسم الحوثيين يحيى سريع يزعم أن طائرات التحالف بقيادة السعودية شنّت 146 غارة على اليمن خلال 24 ساعة، بينها صنعاء والحديدة، وإعلام الحوثيين يتحدث عن 9 قتلى.",
+   "source": {
+    "name": "ANI via The Tribune",
+    "url": "https://www.tribuneindia.com/news/world/houthi-military-spokesperson-claims-saudi-coalition-conducted-146-airstrikes-across-yemen-in-24-hours/"
    }
   },
   {
@@ -1377,42 +1413,6 @@
    "source": {
     "name": "Ukrinform",
     "url": "https://www.ukrinform.net/rubric-ato/4196563-air-defenses-down-153-of-192-russian-drones-launched-against-ukraine-overnight.html"
-   }
-  },
-  {
-   "id": "20261218-0456-brent-weekly-gain-5pct",
-   "time": "2026-12-18T04:56:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Brent crude trades at $89.49 a barrel and heads for a weekly gain of more than 5% after Iran hit at least eight tankers on Thursday, per Reuters.",
-   "ar": "خام برنت يُتداول عند 89.49 دولاراً للبرميل ويتّجه نحو مكسب أسبوعي يتجاوز 5% بعدما أصابت إيران ثماني ناقلات على الأقل يوم الخميس، بحسب رويترز.",
-   "source": {
-    "name": "Reuters via ARY News",
-    "url": "https://arynews.tv/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium"
-   }
-  },
-  {
-   "id": "20261218-0453-bitar-port-file-documents-missing",
-   "time": "2026-12-18T04:53:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Beirut port blast judge Tarek Bitar cannot find documents in the cassation prosecution archive, including rulings tied to warrants for Ali Hassan Khalil and Youssef Fenianos, per MTV Lebanon.",
-   "ar": "المحقق العدلي في انفجار المرفأ طارق البيطار لا يجد مستندات في أرشيف النيابة العامة التمييزية، بينها قرارات مرتبطة بمذكرات توقيف علي حسن خليل ويوسف فنيانوس، بحسب «MTV».",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1769221"
-   }
-  },
-  {
-   "id": "20261218-0441-serail-garden-fire",
-   "time": "2026-12-18T04:41:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Hezbollah supporters set fire to the garden of the Moawad Palace next to the Grand Serail in Beirut before civil defence teams put out the blaze, per MTV.",
-   "ar": "مناصرون لحزب الله يُضرمون النار في حديقة قصر معوّض المحاذي للسراي الحكومي في بيروت قبل أن يُخمد الدفاع المدني الحريق، بحسب MTV.",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1769213"
    }
   }
  ]
