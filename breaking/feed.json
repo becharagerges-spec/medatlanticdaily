@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-22T16:07:48Z",
+ "updated": "2026-12-22T17:07:27Z",
  "items": [
+  {
+   "id": "20261222-1611-macron-civil-war-warning",
+   "time": "2026-12-22T16:11:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Macron warns that failing to bring all weapons under the Lebanese army's sole control risks civil war, and calls Israel's occupation of south Lebanon 'intolerable', per Arab News.",
+   "ar": "ماكرون يحذّر من أن الفشل في حصر كل السلاح بيد الجيش اللبناني يهدّد بحرب أهلية، ويصف الاحتلال الإسرائيلي لجنوب لبنان بأنه «وضع لا يُحتمل»، بحسب «عرب نيوز».",
+   "source": {
+    "name": "Arab News",
+    "url": "https://www.arabnews.com/middle-east/macron-urges-israeli-withdrawal-from-lebanon-warns-of-security-vacuum-after-unifil-exit-3017418"
+   }
+  },
   {
    "id": "20261222-1533-macron-eisenkot-withdrawal",
    "time": "2026-12-22T15:33:00Z",
@@ -23,6 +35,17 @@
    "source": {
     "name": "APA",
     "url": "https://en.apa.az/cis-countries/kremlin-no-phone-call-between-putin-and-trump-planned-before-end-of-year-543818"
+   }
+  },
+  {
+   "id": "20261222-1508-wall-street-chips-slide",
+   "time": "2026-12-22T15:08:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "US chip stocks slide after Congress passes China export curbs: a broad chips index falls 6.2%, AMD 8%, Intel 6% and Nvidia 4%, while the Nasdaq drops 1.4% in early trading.",
+   "ar": "أسهم الرقائق الأميركية تتراجع بعد إقرار الكونغرس قيود التصدير إلى الصين: مؤشر الرقائق يهبط 6.2% و«إيه إم دي» 8% و«إنتل» 6% و«إنفيديا» 4%، وناسداك يتراجع 1.4% في مستهل التداول.",
+   "source": {
+    "name": "Reuters"
    }
   },
   {
@@ -1614,30 +1637,6 @@
    "source": {
     "name": "French Interior Ministry via LaPresse",
     "url": "https://uk.lapresse.it/world-en/2026/12/19/france-ministry-of-the-interior-reports-370-arrests-during-protests-44-in-paris/"
-   }
-  },
-  {
-   "id": "20261219-1646-hamas-naim-eisenkot-ceasefire",
-   "time": "2026-12-19T16:46:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Hamas politburo member Bassem Naim accuses Israeli Prime Minister Gadi Eisenkot of 'blatant disregard' for the Gaza ceasefire after Eisenkot said Israeli forces will stay in Gaza 'a very long time'.",
-   "ar": "عضو المكتب السياسي لحماس باسم نعيم يتهم رئيس الوزراء الإسرائيلي غادي آيزنكوت بـ«تجاهل صارخ» لوقف إطلاق النار في غزة، بعدما قال آيزنكوت إن القوات الإسرائيلية ستبقى في غزة «لوقت طويل جداً».",
-   "source": {
-    "name": "AFP via France 24",
-    "url": "https://www.france24.com/en/live-news/20261219-hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire"
-   }
-  },
-  {
-   "id": "20261219-1614-us-welcomes-japan-strategy",
-   "time": "2026-12-19T16:14:00Z",
-   "theater": "world",
-   "status": "confirmed",
-   "en": "The US State Department welcomes Japan's adoption of its revised National Security Strategy, National Defense Strategy and Defense Buildup Program, calling the US commitment to Japan's defence 'ironclad'.",
-   "ar": "وزارة الخارجية الأميركية ترحّب بتبنّي اليابان استراتيجيتها المعدّلة للأمن القومي واستراتيجية الدفاع الوطني وبرنامج تعزيز القدرات الدفاعية، وتصف التزام واشنطن بالدفاع عن اليابان بأنه «راسخ».",
-   "source": {
-    "name": "US State Department",
-    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/"
    }
   }
  ]
