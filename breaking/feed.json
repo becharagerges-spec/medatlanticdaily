@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:07:40Z",
+ "updated": "2026-12-22T15:08:11Z",
  "items": [
   {
    "id": "20261222-1336-gaza-city-car-strike-3",
@@ -14,6 +14,18 @@
    }
   },
   {
+   "id": "20261222-1330-eisenkot-lands-florida",
+   "time": "2026-12-22T13:30:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israeli Prime Minister Gadi Eisenkot lands in West Palm Beach, Florida, ahead of a 5 p.m. local-time meeting with Trump at Mar-a-Lago expected to last about 90 minutes.",
+   "ar": "رئيس الوزراء الإسرائيلي غادي آيزنكوت يصل إلى وست بالم بيتش في فلوريدا قبيل لقائه ترامب في مارالاغو عند الخامسة مساءً بالتوقيت المحلي، ويُتوقّع أن يستمر نحو 90 دقيقة.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-lands-in-florida-ahead-of-meeting-at-mar-a-lago-with-trump/"
+   }
+  },
+  {
    "id": "20261222-1318-houthis-sanaa-camp-17-killed",
    "time": "2026-12-22T13:18:00Z",
    "theater": "saudi",
@@ -23,6 +35,30 @@
    "source": {
     "name": "DPA via Yahoo News",
     "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-17-killed-30-131828542.html"
+   }
+  },
+  {
+   "id": "20261222-1306-ukraine-central-bank-pyshnyi",
+   "time": "2026-12-22T13:06:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "Ukraine's parliament approves the resignation of central bank governor Andriy Pyshnyi by 294 votes, after he cited a lack of trust with President Zelensky, per the Kyiv Independent.",
+   "ar": "البرلمان الأوكراني يوافق بـ294 صوتاً على استقالة حاكم المصرف المركزي أندريه بيشني، بعدما تحدّث عن غياب الثقة مع الرئيس زيلينسكي، بحسب «كييف إندبندنت».",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/ukraines-parliament-clears-central-bank-chiefs-resignation/"
+   }
+  },
+  {
+   "id": "20261222-1234-eu-ukraine-982bn-tranche",
+   "time": "2026-12-22T12:34:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "The European Commission disburses €9.82 billion to Ukraine, €8.37 billion of it for drones, ammunition and air defence including Patriot interceptors, a Commission spokesperson says.",
+   "ar": "المفوضية الأوروبية تصرف 9.82 مليار يورو لأوكرانيا، منها 8.37 مليار للمسيّرات والذخائر والدفاع الجوي بما فيها صواريخ باتريوت الاعتراضية، بحسب متحدث باسم المفوضية.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/ukraine-gets-99-5-of-2026-eu-loans-but-remaining-0-5-points-to-reform-challenges-ahead/"
    }
   },
   {
@@ -1554,30 +1590,6 @@
    "source": {
     "name": "MTV Lebanon",
     "url": "https://www.mtv.com.lb/news/1769639"
-   }
-  },
-  {
-   "id": "20261219-1446-zelensky-no-patriots-abu-dhabi",
-   "time": "2026-12-19T14:46:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelensky says Ukraine has received no US Patriot interceptors since September and the next peace talks could be held in Abu Dhabi after the holidays if Washington agrees.",
-   "ar": "زيلينسكي يقول إن أوكرانيا لم تتسلّم أي صواريخ اعتراضية أميركية من طراز باتريوت منذ أيلول، وإن جولة المفاوضات المقبلة قد تُعقد في أبوظبي بعد الأعياد إذا وافقت واشنطن.",
-   "source": {
-    "name": "Reuters via CP24",
-    "url": "https://www.cp24.com/news/world/2026/12/19/zelenskyy-denies-that-us-is-ignoring-his-calls-says-hell-keep-asking-for-support/"
-   }
-  },
-  {
-   "id": "20261219-1415-sanaa-saudi-strikes-seven-killed",
-   "time": "2026-12-19T14:15:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "The Houthi health ministry raises the toll from Saturday's strike on a gas station north of Sanaa, which it blames on Saudi Arabia, to 10 killed and 33 wounded; the coalition reports no Sanaa strikes.",
-   "ar": "وزارة الصحة التابعة للحوثيين ترفع حصيلة غارة السبت على محطة غاز شمال صنعاء، التي تنسبها إلى السعودية، إلى 10 قتلى و33 جريحاً، فيما لا يعلن التحالف أي غارات على صنعاء.",
-   "source": {
-    "name": "AFP via Euronews",
-    "url": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say"
    }
   }
  ]
