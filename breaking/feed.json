@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-22T00:07:40Z",
+ "updated": "2026-12-22T03:07:24Z",
  "items": [
+  {
+   "id": "20261221-2334-coalition-taiz-strikes",
+   "time": "2026-12-21T23:34:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi-led coalition spokesman Turki al-Maliki says coalition airstrikes hit Houthi supply depots and mobilisation sites in Yemen's Taiz province.",
+   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يقول إن غارات التحالف أصابت مستودعات إمداد ومواقع تعبئة للحوثيين في محافظة تعز اليمنية.",
+   "source": {
+    "name": "Saudi-led coalition via Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-iran-claims-strike-on-us-base-in-kuwait-saudi-port-attack-kills-one-1.500792090"
+   }
+  },
+  {
+   "id": "20261221-2311-irgc-kuwait-patriot-strike",
+   "time": "2026-12-21T23:11:00Z",
+   "theater": "gulf",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards say they fired surface-to-surface missiles at a US Patriot site at Kuwait's Ali Al Salem air base over an alleged failed US incursion near Jask; Kuwait's army reports no casualties.",
+   "ar": "الحرس الثوري الإيراني يقول إنه أطلق صواريخ أرض-أرض على موقع «باتريوت» أميركي في قاعدة علي السالم الكويتية ردّاً على توغّل أميركي فاشل مزعوم قرب جاسك؛ والجيش الكويتي لا يُبلغ عن إصابات.",
+   "source": {
+    "name": "Reuters via The Korea Times",
+    "url": "https://www.koreatimes.co.kr/world/20261222/irans-revolutionary-guards-say-they-struck-us-patriot-system-at-kuwait-airbase"
+   }
+  },
   {
    "id": "20261221-2303-eisenkot-departs-us-liberman-acting",
    "time": "2026-12-21T23:03:00Z",
@@ -11,6 +35,18 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-before-flying-to-us-we-will-discuss-joint-action-to-advance-mutual-interests/"
+   }
+  },
+  {
+   "id": "20261221-2216-saudi-intercepts-missile-drones",
+   "time": "2026-12-21T22:16:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says air defences intercepted a Houthi ballistic missile fired toward eastern Saudi Arabia and two drones aimed at the Riyadh region; no casualties or damage were reported.",
+   "ar": "التحالف بقيادة السعودية يقول إن الدفاعات الجوية اعترضت صاروخاً باليستياً حوثياً أُطلق نحو شرق المملكة ومسيّرتين باتجاه منطقة الرياض، من دون الإبلاغ عن إصابات أو أضرار.",
+   "source": {
+    "name": "Xinhua",
+    "url": "https://english.news.cn/20261222/8ae47e2286494cf0806a4640b798fd69/c.html"
    }
   },
   {
@@ -1343,78 +1379,6 @@
    "source": {
     "name": "Ukrainian Air Force via LB.ua",
     "url": "https://en.lb.ua/news/2026/12/19/55260_russia_attacks_ukraine_overnight.html"
-   }
-  },
-  {
-   "id": "20261219-0242-iran-army-two-tankers-mines",
-   "time": "2026-12-19T02:42:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's army navy says two 'violating' oil tankers caught fire and stopped after hitting naval mines east of the Strait of Hormuz; it names no vessels.",
-   "ar": "بحرية الجيش الإيراني تقول إن ناقلتَي نفط «مخالفتين» اشتعلت فيهما النيران وتوقفتا بعد اصطدامهما بألغام بحرية شرق مضيق هرمز، من دون أن تسمّي السفينتين.",
-   "source": {
-    "name": "IANS via Telangana Today",
-    "url": "https://telanganatoday.com/iran-says-tankers-hit-naval-mines-2"
-   }
-  },
-  {
-   "id": "20261219-0230-iran-500-weapons-seized",
-   "time": "2026-12-19T02:30:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Intelligence Ministry says it seized nearly 500 smuggled weapons over the past month and accuses the United States of arming dissidents, per Iranian state media.",
-   "ar": "وزارة الاستخبارات الإيرانية تقول إنها ضبطت نحو 500 قطعة سلاح مهرّبة خلال الشهر الماضي وتتهم الولايات المتحدة بتسليح معارضين، بحسب الإعلام الرسمي الإيراني.",
-   "source": {
-    "name": "Iranian state media via Al Jazeera",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
-   }
-  },
-  {
-   "id": "20261219-0221-un-caretaker-secretary-general",
-   "time": "2026-12-19T02:21:00Z",
-   "theater": "world",
-   "status": "reported",
-   "en": "Diplomats say the UN Security Council will appoint a caretaker to lead the UN after failing in 11 votes to agree on a successor to Antonio Guterres, whose term ends 31 December.",
-   "ar": "دبلوماسيون يقولون إن مجلس الأمن الدولي سيعيّن قائماً بالأعمال على رأس الأمم المتحدة بعد فشله في 11 جولة تصويت في التوافق على خلف لأنطونيو غوتيريش الذي تنتهي ولايته في 31 كانون الأول.",
-   "source": {
-    "name": "Reuters via Kyiv Independent",
-    "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/"
-   }
-  },
-  {
-   "id": "20261219-0130-us-israel-arms-7bn",
-   "time": "2026-12-19T01:30:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "The Trump administration notifies Congress of about $7 billion in arms sales to Israel, including a $2.8 billion bomb package, bypassing holds by senior Democrats, per The New York Times.",
-   "ar": "إدارة ترامب تُبلغ الكونغرس بصفقات أسلحة لإسرائيل بنحو 7 مليارات دولار، بينها حزمة قنابل بـ2.8 مليار دولار، متجاوزةً اعتراضات كبار الديمقراطيين، بحسب «نيويورك تايمز».",
-   "source": {
-    "name": "The New York Times via Ynet",
-    "url": "https://www.ynetnews.com/article/hjz00wm11xx"
-   }
-  },
-  {
-   "id": "20261219-0018-romania-drones-three-ships",
-   "time": "2026-12-19T00:18:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "Drones strike three commercial ships off Romania's Black Sea coast near Sulina, setting one on fire; Romania's Foreign Ministry blames Russia's war for an 'irresponsible escalation'.",
-   "ar": "مسيّرات تضرب ثلاث سفن تجارية قبالة ساحل رومانيا على البحر الأسود قرب سولينا وتشعل النار في إحداها، والخارجية الرومانية تحمّل حرب روسيا مسؤولية «تصعيد غير مسؤول».",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/"
-   }
-  },
-  {
-   "id": "20261219-0017-rubio-somali-refugees",
-   "time": "2026-12-19T00:17:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "US Secretary of State Marco Rubio determines that Somali refugees without permanent residency harm US foreign policy, clearing the way for Homeland Security to begin deporting thousands.",
-   "ar": "وزير الخارجية الأميركي ماركو روبيو يقرّر أن اللاجئين الصوماليين غير الحاصلين على الإقامة الدائمة يضرّون بالسياسة الخارجية الأميركية، ما يمهّد لبدء وزارة الأمن الداخلي ترحيل الآلاف منهم.",
-   "source": {
-    "name": "US State Department",
-    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/"
    }
   }
  ]
