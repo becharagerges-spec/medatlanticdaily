@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-21T22:11:35Z",
+ "updated": "2026-12-22T00:07:40Z",
  "items": [
+  {
+   "id": "20261221-2303-eisenkot-departs-us-liberman-acting",
+   "time": "2026-12-21T23:03:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israeli Prime Minister Gadi Eisenkot leaves for Mar-a-Lago, saying he and Trump will discuss joint US-Israeli action; Defence Minister Avigdor Liberman serves as acting prime minister in his absence.",
+   "ar": "رئيس الوزراء الإسرائيلي غادي آيزنكوت يغادر إلى مارالاغو قائلاً إنه سيبحث مع ترامب عملاً أميركياً-إسرائيلياً مشتركاً، ووزير الدفاع أفيغدور ليبرمان يتولى رئاسة الحكومة بالوكالة خلال غيابه.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-before-flying-to-us-we-will-discuss-joint-action-to-advance-mutual-interests/"
+   }
+  },
+  {
+   "id": "20261221-2209-irgc-two-tankers-mines-tuesday",
+   "time": "2026-12-21T22:09:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards navy says two 'violating' oil tankers exploded and caught fire after hitting naval mines early Tuesday, one east and one west of the Strait of Hormuz; it names no vessels.",
+   "ar": "بحرية الحرس الثوري الإيراني تقول إن ناقلتي نفط «مخالفتين» انفجرتا واشتعلت فيهما النيران بعد اصطدامهما بألغام بحرية فجر الثلاثاء، واحدة شرق مضيق هرمز وأخرى غربه، من دون أن تسمّيهما.",
+   "source": {
+    "name": "Anadolu Agency",
+    "url": "https://www.aa.com.tr/en/us-israel-iran-war/iran-reports-2-oil-tankers-ablaze-after-striking-naval-mines-near-strait-of-hormuz/4166642"
+   }
+  },
   {
    "id": "20261221-2136-house-chip-export-controls",
    "time": "2026-12-21T21:36:00Z",
@@ -1391,30 +1415,6 @@
    "source": {
     "name": "US State Department",
     "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/"
-   }
-  },
-  {
-   "id": "20261218-2242-us-soldier-polymarket-maduro",
-   "time": "2026-12-18T22:42:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "A Manhattan federal jury convicts US Special Forces soldier Gannon Van Dyke of wire fraud over Polymarket bets on Maduro's capture, acquitting him on four other counts.",
-   "ar": "هيئة محلفين فدرالية في مانهاتن تدين جندي القوات الخاصة الأميركية غانون فان دايك بالاحتيال الإلكتروني بسبب رهانات على «بوليماركت» حول القبض على مادورو، وتبرّئه من أربع تهم أخرى.",
-   "source": {
-    "name": "AP",
-    "url": "https://www.ksat.com/news/2026/12/18/us-soldier-convicted-of-wire-fraud-in-case-involving-polymarket-bets-on-maduros-ouster-in-venezuela/"
-   }
-  },
-  {
-   "id": "20261218-2242-trump-iran-finish-job",
-   "time": "2026-12-18T22:42:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump, speaking at Mar-a-Lago, urges Congress to pass a defence bill letting the US 'finish the job' with Iran, saying Iran will have no oil in about two weeks.",
-   "ar": "ترامب يدعو من مارالاغو الكونغرس إلى إقرار قانون دفاع يتيح للولايات المتحدة «إنهاء المهمة» مع إيران، قائلاً إن إيران لن يبقى لديها نفط خلال نحو أسبوعين.",
-   "source": {
-    "name": "ANI via Tribune India",
-    "url": "https://www.tribuneindia.com/news/usa-news/us-president-donald-trump-calls-for-defence-bill-to-finish-the-job-with-iran"
    }
   }
  ]
