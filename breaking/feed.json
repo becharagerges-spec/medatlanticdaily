@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-22T09:07:15Z",
+ "updated": "2026-12-22T10:07:59Z",
  "items": [
+  {
+   "id": "20261222-1000-euro-yearly-drop",
+   "time": "2026-12-22T10:00:00Z",
+   "theater": "markets",
+   "status": "reported",
+   "en": "The euro is on course for its biggest yearly drop in more than a decade as France's bond sell-off and high energy prices erase most of last year's gains, per the Financial Times.",
+   "ar": "اليورو يتّجه نحو أكبر تراجع سنوي له منذ أكثر من عقد، مع موجة بيع السندات الفرنسية وارتفاع أسعار الطاقة اللذين محوا معظم مكاسب العام الماضي، بحسب «فايننشال تايمز».",
+   "source": {
+    "name": "Financial Times"
+   }
+  },
+  {
+   "id": "20261222-0850-coalition-drone-west",
+   "time": "2026-12-22T08:50:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says it destroyed a Houthi drone launched toward western Saudi Arabia, after strikes on Houthi supply sites and troop concentrations in Yemen's Taiz.",
+   "ar": "التحالف بقيادة السعودية يعلن تدمير مسيّرة حوثية أُطلقت باتجاه غرب المملكة، بعد غارات على مواقع إمداد وتجمّعات للحوثيين في تعز اليمنية.",
+   "source": {
+    "name": "Al Arabiya",
+    "url": "https://english.alarabiya.net/News/middle-east/2026/12/22/saudiled-coalition-strikes-houthi-positions-in-taiz-intercepts-missile-and-drones"
+   }
+  },
   {
    "id": "20261222-0835-kushner-ukraine-guarantee",
    "time": "2026-12-22T08:35:00Z",
@@ -13,6 +36,18 @@
    }
   },
   {
+   "id": "20261222-0751-iran-army-tanker-mine",
+   "time": "2026-12-22T07:51:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's army says another oil tanker struck a naval mine in the eastern Strait of Hormuz on Tuesday, caught fire and was immobilised; it says the ship had its trackers off.",
+   "ar": "الجيش الإيراني يقول إن ناقلة نفط أخرى اصطدمت بلغم بحري شرق مضيق هرمز الثلاثاء فاشتعلت وتوقّفت عن الحركة، ويقول إن أجهزة تتبّعها كانت مطفأة.",
+   "source": {
+    "name": "IRNA via Trend",
+    "url": "https://www.trend.az/iran/4260398.html"
+   }
+  },
+  {
    "id": "20261222-0726-iraq-pm-drone-violation",
    "time": "2026-12-22T07:26:00Z",
    "theater": "iraq",
@@ -22,6 +57,18 @@
    "source": {
     "name": "Reuters via Cyprus Mail",
     "url": "https://cyprus-mail.com/2026/12/22/iraq-pm-says-drone-hit-vehicle-after-report-of-us-strike-targeting-iranians"
+   }
+  },
+  {
+   "id": "20261222-0654-ukraine-daily-toll",
+   "time": "2026-12-22T06:54:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukrainian officials say Russian attacks killed 7 people and injured 71 across Ukraine in the past day, including 36 injured in Zaporizhzhia Oblast.",
+   "ar": "مسؤولون أوكرانيون يقولون إن الهجمات الروسية قتلت 7 أشخاص وجرحت 71 في أنحاء أوكرانيا خلال اليوم الماضي، بينهم 36 جريحاً في مقاطعة زابوريجيا.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-71-across-ukraine-over-past-day-as-russian-forces-launch-6-missile-strikes-on-zaporizhzhia-oblast/"
    }
   },
   {
@@ -80,6 +127,18 @@
    "source": {
     "name": "Reuters via Yahoo News",
     "url": "https://ca.news.yahoo.com/china-summons-chipmakers-over-threat-052857031.html"
+   }
+  },
+  {
+   "id": "20261222-0510-zelensky-christmas-missiles",
+   "time": "2026-12-22T05:10:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "Zelensky says, citing intelligence, that Russia is preparing new missile strikes on Ukraine ahead of Christmas and urges people to heed air-raid alerts.",
+   "ar": "زيلينسكي يقول، استناداً إلى معلومات استخبارية، إن روسيا تحضّر لضربات صاروخية جديدة على أوكرانيا قبيل عيد الميلاد، ويدعو المواطنين إلى التزام إنذارات الغارات.",
+   "source": {
+    "name": "Yahoo News UK",
+    "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-zelensky-052502018.html"
    }
   },
   {
@@ -1447,42 +1506,6 @@
    "source": {
     "name": "CNN via Iran International",
     "url": "https://www.iranintl.com/en/liveblog/202612126297"
-   }
-  },
-  {
-   "id": "20261219-1006-ukraine-daily-toll-8-killed",
-   "time": "2026-12-19T10:06:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Russian attacks killed 8 people and injured 39, including four children, across Ukraine over the past day, regional authorities say; a Ka-52 helicopter attack killed two in Sumy region.",
-   "ar": "الهجمات الروسية قتلت 8 أشخاص وجرحت 39 بينهم أربعة أطفال في أنحاء أوكرانيا خلال اليوم الأخير، بحسب السلطات المحلية؛ وهجوم بمروحية «كا-52» قتل اثنين في منطقة سومي.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russian-attacks-kill-8-injure-at-least-39-across-ukraine-over-past-day-as-russia-deploys-attack-helicopter-against-civilians/"
-   }
-  },
-  {
-   "id": "20261219-1006-amal-rejects-unifil-resolution",
-   "time": "2026-12-19T10:06:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Speaker Nabih Berri's Amal Movement rejects UN Security Council Resolution 2844 on UNIFIL's withdrawal, saying it ignores Israel's occupation and warning against any non-UN force in south Lebanon.",
-   "ar": "حركة أمل برئاسة نبيه بري ترفض قرار مجلس الأمن 2844 بشأن انسحاب اليونيفيل، معتبرةً أنه يتجاهل الاحتلال الإسرائيلي، ومحذّرةً من أي قوة غير أممية في جنوب لبنان.",
-   "source": {
-    "name": "Anadolu Agency",
-    "url": "https://www.aa.com.tr/en/middle-east/lebanons-amal-movement-rejects-un-resolution-on-unifil-withdrawal/4164523"
-   }
-  },
-  {
-   "id": "20261219-0946-hezbollah-unsc-unifil-dangerous",
-   "time": "2026-12-19T09:46:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Hezbollah says the Security Council's resolution on UNIFIL's phased withdrawal ignores Israel's occupation of south Lebanon and marks 'an extremely dangerous turning point'.",
-   "ar": "حزب الله يقول إن قرار مجلس الأمن بشأن الانسحاب التدريجي لـ«اليونيفيل» يتجاهل الاحتلال الإسرائيلي لجنوب لبنان ويشكّل «منعطفاً بالغ الخطورة».",
-   "source": {
-    "name": "Middle East Eye",
-    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-says-un-resolution-disregards-israels-occupation-south-lebanon"
    }
   }
  ]
