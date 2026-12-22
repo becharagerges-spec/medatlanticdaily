@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-22T15:08:11Z",
+ "updated": "2026-12-22T16:07:48Z",
  "items": [
+  {
+   "id": "20261222-1533-macron-eisenkot-withdrawal",
+   "time": "2026-12-22T15:33:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Macron says France is working with Israeli Prime Minister Eisenkot to secure Israel's withdrawal from south Lebanon, which he says must be gradual to restore the Lebanese army's authority.",
+   "ar": "ماكرون يقول إن فرنسا تعمل مع رئيس الوزراء الإسرائيلي آيزنكوت لضمان انسحاب إسرائيل من جنوب لبنان، مؤكداً أنه يجب أن يكون تدريجياً لاستعادة سلطة الجيش اللبناني.",
+   "source": {
+    "name": "Daily Beirut",
+    "url": "https://dailybeirut.com/en/lebanon-news/macron-working-with-eisenkot-ensure-israeli-withdrawal-south/"
+   }
+  },
+  {
+   "id": "20261222-1532-peskov-no-putin-trump-call",
+   "time": "2026-12-22T15:32:00Z",
+   "theater": "russia",
+   "status": "reported",
+   "en": "Kremlin spokesman Dmitry Peskov says no phone call between Putin and Trump is planned before the end of the year, per APA.",
+   "ar": "المتحدث باسم الكرملين دميتري بيسكوف يقول إنه لا اتصال هاتفياً مقرراً بين بوتين وترامب قبل نهاية العام، بحسب وكالة APA.",
+   "source": {
+    "name": "APA",
+    "url": "https://en.apa.az/cis-countries/kremlin-no-phone-call-between-putin-and-trump-planned-before-end-of-year-543818"
+   }
+  },
+  {
+   "id": "20261222-1429-brent-jumps-houthi-hormuz",
+   "time": "2026-12-22T14:29:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Brent crude rises $2.61, or 2.9%, to $93.22 a barrel and WTI gains 3.2% to $84.27 after Houthi attacks on Saudi energy sites and Hormuz tanker fires.",
+   "ar": "خام برنت يرتفع 2.61 دولار أو 2.9% إلى 93.22 دولاراً للبرميل، وغرب تكساس 3.2% إلى 84.27 دولاراً، بعد هجمات الحوثيين على منشآت طاقة سعودية وحرائق ناقلات في هرمز.",
+   "source": {
+    "name": "Reuters via Investing.com",
+    "url": "https://investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-5099288"
+   }
+  },
+  {
+   "id": "20261222-1425-irgc-four-tankers-fire",
+   "time": "2026-12-22T14:25:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards navy says four oil tankers are on fire: two east of Hormuz during an unauthorised ship-to-ship transfer and two after hitting mines in the strait's west.",
+   "ar": "بحرية الحرس الثوري الإيراني تقول إن 4 ناقلات نفط تحترق: اثنتان شرق هرمز خلال نقل نفط غير مرخّص بين سفينتين، واثنتان بعد اصطدامهما بألغام غرب المضيق.",
+   "source": {
+    "name": "Press TV",
+    "url": "https://www.presstv.co.uk/Detail/2026/12/22/783814/four-oil-tankers-catch-fire-in-strait-of-hormuz-over-illegal-crude-oil-transfers-irgc"
+   }
+  },
   {
    "id": "20261222-1336-gaza-city-car-strike-3",
    "time": "2026-12-22T13:36:00Z",
@@ -47,6 +95,18 @@
    "source": {
     "name": "Kyiv Independent",
     "url": "https://kyivindependent.com/ukraines-parliament-clears-central-bank-chiefs-resignation/"
+   }
+  },
+  {
+   "id": "20261222-1300-houthis-claim-uthmaniyah-aramco",
+   "time": "2026-12-22T13:00:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Houthi spokesman Yahya Saree claims strikes on Saudi Arabia's Uthmaniyah gas plant, Aramco facilities in Riyadh and Jazan port; Saudi Arabia has not confirmed any damage.",
+   "ar": "المتحدث باسم الحوثيين يحيى سريع يعلن استهداف معمل غاز العثمانية ومنشآت أرامكو في الرياض وميناء جازان؛ والسعودية لم تؤكد وقوع أي أضرار.",
+   "source": {
+    "name": "Türkiye Today",
+    "url": "https://www.turkiyetoday.com/region/houthis-claim-strike-sparks-fire-at-saudi-arabias-uthmaniyah-gas-plant-3235056"
    }
   },
   {
@@ -1578,18 +1638,6 @@
    "source": {
     "name": "US State Department",
     "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/"
-   }
-  },
-  {
-   "id": "20261219-1531-beirut-nightclub-arson",
-   "time": "2026-12-19T15:31:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Armed Hezbollah supporters set fire to the entrance of a nightclub in central Beirut and fire shots and fireworks at staff, calling music 'haram'; no one is hurt, per MTV Lebanon.",
-   "ar": "مسلّحون من مناصري حزب الله يضرمون النار عند مدخل ملهى ليلي في وسط بيروت ويطلقون النار والمفرقعات باتجاه الموظفين بحجة أن الموسيقى «حرام»، من دون إصابات، بحسب «MTV».",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1769639"
    }
   }
  ]
