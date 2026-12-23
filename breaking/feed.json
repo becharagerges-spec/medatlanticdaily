@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-23T15:07:57Z",
+ "updated": "2026-12-23T16:07:24Z",
  "items": [
+  {
+   "id": "20261223-1539-us-habibi-death-taliban",
+   "time": "2026-12-23T15:39:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US State Department confirms the death of American Mahmood Habibi, detained by the Taliban in Afghanistan more than four years ago, and says it is working to bring his remains home.",
+   "ar": "الخارجية الأميركية تؤكّد وفاة الأميركي محمود حبيبي الذي احتجزته طالبان في أفغانستان قبل أكثر من أربع سنوات، وتقول إنها تعمل على إعادة رفاته.",
+   "source": {
+    "name": "US State Department",
+    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/on-the-death-of-mahmood-habibi/"
+   }
+  },
+  {
+   "id": "20261223-1518-france-election-dates-advanced",
+   "time": "2026-12-23T15:18:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "The Élysée moves France's 2027 presidential election forward to 11 April for the first round and 25 April for the runoff, from 18 April and 2 May.",
+   "ar": "الإليزيه يقدّم موعد الانتخابات الرئاسية الفرنسية لعام 2027 إلى 11 نيسان للدورة الأولى و25 نيسان للدورة الثانية، بدلاً من 18 نيسان و2 أيار.",
+   "source": {
+    "name": "LCP",
+    "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee"
+   }
+  },
   {
    "id": "20261223-1400-liberman-seek-netanyahu-prosecution",
    "time": "2026-12-23T14:00:00Z",
@@ -1706,42 +1730,6 @@
    "source": {
     "name": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
-   }
-  },
-  {
-   "id": "20261220-1552-basra-tankers-drone",
-   "time": "2026-12-20T15:52:00Z",
-   "theater": "iraq",
-   "status": "confirmed",
-   "en": "A drone strikes the Marshall Islands-flagged tanker SHT2 at Basra's ship-to-ship loading area with no casualties, Iraq's military says; a Basra Oil source says crude pumping was halted as a precaution.",
-   "ar": "مسيّرة تضرب الناقلة SHT2 التي ترفع علم جزر مارشال في منطقة التحميل بين السفن في موانئ البصرة من دون إصابات، بحسب الجيش العراقي؛ ومصدر في نفط البصرة يقول إن ضخ الخام أُوقف احترازياً.",
-   "source": {
-    "name": "Business Recorder",
-    "url": "https://www.brecorder.com/news/40454505/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports-say-sources"
-   }
-  },
-  {
-   "id": "20261220-1546-defence-ministry-civil-peace",
-   "time": "2026-12-20T15:46:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Lebanon's Defence Ministry says the army will not tolerate any individual or group undermining civil peace and urges all sides to show maximum restraint after the deadly Cola shooting.",
-   "ar": "وزارة الدفاع اللبنانية تؤكد أن الجيش لن يتهاون مع أي فرد أو جهة تمسّ بالسلم الأهلي، وتدعو جميع الأطراف إلى أقصى درجات ضبط النفس بعد حادثة الكولا الدامية.",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1769946"
-   }
-  },
-  {
-   "id": "20261220-1509-eu-985bn-ukraine",
-   "time": "2026-12-20T15:09:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Zelensky says the EU will pay Ukraine a further 9.85 billion euros before the end of 2026, more than 8 billion of it for defence, per the Kyiv Independent.",
-   "ar": "زيلينسكي يعلن أن الاتحاد الأوروبي سيدفع لأوكرانيا 9.85 مليارات يورو إضافية قبل نهاية 2026، أكثر من 8 مليارات منها للدفاع، بحسب «كييف إندبندنت».",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/"
    }
   }
  ]
