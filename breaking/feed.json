@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-23T00:07:51Z",
+ "updated": "2026-12-23T03:07:57Z",
  "items": [
+  {
+   "id": "20261223-0002-trump-saudis-close-normalization",
+   "time": "2026-12-23T00:02:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "After meeting Israeli Prime Minister Eisenkot, Trump says Saudi Arabia is 'very close' to normalising ties with Israel and that 'many other countries are close too'.",
+   "ar": "بعد لقائه رئيس الوزراء الإسرائيلي آيزنكوت، ترامب يقول إن السعودية «قريبة جداً» من تطبيع العلاقات مع إسرائيل وإن «دولاً كثيرة أخرى قريبة أيضاً».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/trump-claims-saudis-very-close-to-normalization-with-israel-eisenkot-opts-not-to-take-questions"
+   }
+  },
   {
    "id": "20261222-2358-trump-eisenkot-no-immediate-iran-plan",
    "time": "2026-12-22T23:58:00Z",
@@ -26,15 +38,27 @@
    }
   },
   {
+   "id": "20261222-2321-centcom-disables-ken-g",
+   "time": "2026-12-22T23:21:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "US Central Command says a US aircraft struck the Panama-flagged cargo ship Ken G in the Gulf of Oman, disabling its propulsion after it repeatedly tried to breach the blockade on Iran.",
+   "ar": "القيادة المركزية الأميركية تقول إن طائرة أميركية ضربت سفينة الشحن «كين جي» التي ترفع علم بنما في خليج عُمان وعطّلت محركها بعد محاولاتها المتكررة خرق الحصار على إيران.",
+   "source": {
+    "name": "US Central Command",
+    "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-"
+   }
+  },
+  {
    "id": "20261222-2306-kyiv-ballistic-missile-attack",
    "time": "2026-12-22T23:06:00Z",
    "theater": "ukraine",
    "status": "confirmed",
-   "en": "Russian ballistic missiles hit Kyiv on Tuesday evening, striking infrastructure, homes and a school, killing at least 1 person and injuring 6, Mayor Vitali Klitschko says.",
-   "ar": "صواريخ باليستية روسية تضرب كييف مساء الثلاثاء وتصيب بنى تحتية ومنازل ومدرسة، ما أدى إلى مقتل شخص على الأقل وإصابة 6، بحسب رئيس البلدية فيتالي كليتشكو.",
+   "en": "Russian ballistic missiles hit Kyiv on Tuesday evening, striking homes and a school, killing at least 1 person and wounding 14, at least 8 of them hospitalised, city officials say.",
+   "ar": "صواريخ باليستية روسية تضرب كييف مساء الثلاثاء وتصيب منازل ومدرسة، ما أدى إلى مقتل شخص على الأقل وإصابة 14، نُقل 8 منهم على الأقل إلى المستشفى، بحسب مسؤولي المدينة.",
    "source": {
-    "name": "Reuters",
-    "url": "https://www.arabnews.com/world/russian-forces-attack-kyiv-with-ballistic-missiles-hit-infrastructure-and-homes-3017470"
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
    }
   },
   {
@@ -59,6 +83,18 @@
    "source": {
     "name": "Iran International",
     "url": "https://www.iranintl.com/en/liveblog/202612223424"
+   }
+  },
+  {
+   "id": "20261222-1917-nakilat-al-shamal-hit",
+   "time": "2026-12-22T19:17:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "Qatar's Nakilat says its LNG carrier Al Shamal was hit by an unidentified object in the Gulf on Tuesday and damaged, with no crew injured.",
+   "ar": "شركة ناقلات القطرية تقول إن ناقلة الغاز الطبيعي المسال «الشمال» أصيبت بجسم مجهول في الخليج الثلاثاء وتضررت، من دون إصابات بين أفراد الطاقم.",
+   "source": {
+    "name": "Qatar Tribune",
+    "url": "https://www.qatar-tribune.com/article/270974/latest-news/nakilat-says-its-al-shamal-vessel-hit-by-unidentified-object-in-arabian-gulf"
    }
   },
   {
@@ -1624,42 +1660,6 @@
    "source": {
     "name": "AFP via 24 News HD",
     "url": "https://www.24newshd.tv/20-Dec-2026/israeli-forces-kill-11-hamas-accuses-eisenkot-blatant-disregard-gaza-ceasefire"
-   }
-  },
-  {
-   "id": "20261220-0153-zaporizhzhia-airstrikes",
-   "time": "2026-12-20T01:53:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelensky says Russian strikes on Zaporizhzhia killed 4 people and wounded 65, including two children, over the past 24 hours.",
-   "ar": "زيلينسكي يقول إن ضربات روسية على زابوريجيا قتلت 4 أشخاص وأصابت 65، بينهم طفلان، خلال الساعات الأربع والعشرين الماضية.",
-   "source": {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says"
-   }
-  },
-  {
-   "id": "20261220-0026-mbz-eisenkot-call",
-   "time": "2026-12-20T00:26:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "UAE President Mohamed bin Zayed holds his first call with Israeli Prime Minister Gadi Eisenkot, who pledges wider security, energy, water and technology cooperation, per WAM and Eisenkot's office.",
-   "ar": "رئيس الإمارات محمد بن زايد يجري أول اتصال مع رئيس الوزراء الإسرائيلي غادي آيزنكوت، الذي يتعهد بتوسيع التعاون الأمني وفي الطاقة والمياه والتكنولوجيا، بحسب «وام» ومكتب آيزنكوت.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/eisenkot-speaks-with-uae-president-mbz-as-ties-between-nations-continue-to-warm/"
-   }
-  },
-  {
-   "id": "20261220-0014-crimean-bridge-attack",
-   "time": "2026-12-20T00:14:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Russian-installed Crimea head Sergei Aksyonov says Ukraine fired more than 200 drones and missiles at the Crimean Bridge, halting rail traffic for the second time in two days.",
-   "ar": "رئيس القرم المعيّن من موسكو سيرغي أكسيونوف يقول إن أوكرانيا أطلقت أكثر من 200 مسيّرة وصاروخ على جسر القرم، ما أوقف حركة القطارات للمرة الثانية خلال يومين.",
-   "source": {
-    "name": "AFP via Free Malaysia Today",
-    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/ukraine-stages-new-attack-on-crimea-bridge-says-russia"
    }
   }
  ]
