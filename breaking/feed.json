@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-23T13:07:47Z",
+ "updated": "2026-12-23T14:07:31Z",
  "items": [
+  {
+   "id": "20261223-1339-us-core-pce-0-2",
+   "time": "2026-12-23T13:39:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "US core PCE prices, the Fed's preferred gauge of underlying inflation, rise 0.2% as consumer spending picks up, Bloomberg reports.",
+   "ar": "ارتفع مؤشر أسعار نفقات الاستهلاك الشخصي الأساسي في الولايات المتحدة، المقياس المفضّل لدى الاحتياطي الفيدرالي للتضخم الأساسي، بنسبة 0.2% مع تحسّن إنفاق المستهلكين، بحسب بلومبرغ.",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-consumer-spending-picks-up-core-pce-inflation-rises-0-2"
+   }
+  },
+  {
+   "id": "20261223-1303-zamir-pilots-iran-soon",
+   "time": "2026-12-23T13:03:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "IDF chief Eyal Zamir tells graduating air force pilots they may be needed for action soon, hinting at renewed war with Iran, per Times of Israel.",
+   "ar": "رئيس أركان الجيش الإسرائيلي إيال زامير يبلغ الطيارين المتخرجين أنه قد تكون هناك حاجة إليهم قريباً في عمليات، ملمّحاً إلى تجدد الحرب مع إيران، بحسب تايمز أوف إسرائيل.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog-december-23-2026/"
+   }
+  },
+  {
+   "id": "20261223-1216-lavrov-iran-gulf-dialogue",
+   "time": "2026-12-23T12:16:00Z",
+   "theater": "mideast",
+   "status": "reported",
+   "en": "Russian Foreign Minister Sergei Lavrov says Moscow is ready to facilitate dialogue between Iran and the Gulf states, after a Russia-Arab forum meeting in Moscow, per Anadolu.",
+   "ar": "وزير الخارجية الروسي سيرغي لافروف يقول إن موسكو مستعدة لتسهيل الحوار بين إيران ودول الخليج، بعد اجتماع منتدى التعاون الروسي العربي في موسكو، بحسب الأناضول.",
+   "source": {
+    "name": "Anadolu",
+    "url": "https://www.anews.com.tr/world/2026/12/23/russia-offers-to-facilitate-dialogue-between-iran-gulf-states"
+   }
+  },
+  {
+   "id": "20261223-1208-irgc-three-tankers-us-drone",
+   "time": "2026-12-23T12:08:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards say three oil tankers exploded after hitting mines in Hormuz early Wednesday and claim they downed a US MQM-170 drone, their 13th; CENTCOM has not commented.",
+   "ar": "الحرس الثوري الإيراني يقول إن ثلاث ناقلات نفط انفجرت بعد اصطدامها بألغام في هرمز فجر الأربعاء، ويؤكد إسقاط مسيّرة أميركية من طراز MQM-170 هي الثالثة عشرة؛ ولم تعلّق القيادة المركزية الأميركية.",
+   "source": {
+    "name": "Euronews",
+    "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
+   }
+  },
   {
    "id": "20261223-1139-kremlin-observe-holiday-truce",
    "time": "2026-12-23T11:39:00Z",
@@ -1718,18 +1766,6 @@
    "source": {
     "name": "AFP via CBS News",
     "url": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/"
-   }
-  },
-  {
-   "id": "20261220-1334-mqg-netanyahu-probe",
-   "time": "2026-12-20T13:34:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "The Movement for Quality Government in Israel asks the Attorney General and police to open a criminal probe into Netanyahu for incitement to violence and sedition, per Times of Israel.",
-   "ar": "«الحركة من أجل جودة الحكم» في إسرائيل تطالب المستشارة القضائية والشرطة بفتح تحقيق جنائي مع نتنياهو بتهمة التحريض على العنف والفتنة، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/watchdog-calls-on-ag-prosecutors-to-open-criminal-probe-into-netanyahu-for-incitement-to-violence-sedition/"
    }
   }
  ]
