@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:08:00Z",
+ "updated": "2026-12-23T13:07:47Z",
  "items": [
   {
    "id": "20261223-1139-kremlin-observe-holiday-truce",
@@ -14,6 +14,18 @@
    }
   },
   {
+   "id": "20261223-1124-eisenkot-threat-suspect-charges",
+   "time": "2026-12-23T11:24:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israeli prosecutors say they will charge a 32-year-old Kiryat Ata man suspected of threatening to kill Prime Minister Gadi Eisenkot, a case run by police and the Shin Bet.",
+   "ar": "النيابة العامة الإسرائيلية تعلن أنها ستوجّه اتهاماً لرجل من كريات آتا عمره 32 عاماً يُشتبه بتهديده بقتل رئيس الوزراء غادي آيزنكوت، في قضية تولّتها الشرطة والشاباك.",
+   "source": {
+    "name": "The Jerusalem Post",
+    "url": "https://www.jpost.com/israel-news/article-919128"
+   }
+  },
+  {
    "id": "20261223-1118-israel-strikes-bekaa-weapons-site",
    "time": "2026-12-23T11:18:00Z",
    "theater": "lebanon",
@@ -23,6 +35,17 @@
    "source": {
     "name": "AFP via Naharnet",
     "url": "https://www.naharnet.com/stories/en/324627-israel-says-launched-new-strikes-on-hezbollah-s-weapons-site-in-east-bekaa"
+   }
+  },
+  {
+   "id": "20261223-1109-gaza-strikes-kill-five",
+   "time": "2026-12-23T11:09:00Z",
+   "theater": "mideast",
+   "status": "confirmed",
+   "en": "Israeli strikes kill 5 people in Gaza on Wednesday, Gaza's Health Ministry says, bringing to at least 49 the Palestinians killed since Eisenkot took office on 10 December.",
+   "ar": "غارات إسرائيلية تقتل 5 أشخاص في غزة يوم الأربعاء بحسب وزارة الصحة في القطاع، ليرتفع إلى 49 على الأقل عدد الفلسطينيين الذين قُتلوا منذ تولّي آيزنكوت منصبه في 10 كانون الأول.",
+   "source": {
+    "name": "Reuters"
    }
   },
   {
@@ -1707,54 +1730,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/watchdog-calls-on-ag-prosecutors-to-open-criminal-probe-into-netanyahu-for-incitement-to-violence-sedition/"
-   }
-  },
-  {
-   "id": "20261220-1300-beirut-rally-crowd",
-   "time": "2026-12-20T13:00:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "More than 150,000 people have gathered in central Beirut for Hezbollah's rally, possibly reaching 200,000, a security source tells AFP.",
-   "ar": "أكثر من 150 ألف شخص تجمّعوا في وسط بيروت في تظاهرة حزب الله، وقد يصل العدد إلى 200 ألف، بحسب مصدر أمني لوكالة الصحافة الفرنسية.",
-   "source": {
-    "name": "AFP via L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1558332/hezbollah-supporters-begin-flocking-to-downtown-beirut-who-is-threatening-the-existence-of-the-shiites-aoun-asks-qassem-live.html"
-   }
-  },
-  {
-   "id": "20261220-1300-tehran-blast-specialist",
-   "time": "2026-12-20T13:00:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Tasnim agency says a car blast in Safadasht, west of Tehran, killed a senior technology specialist and his driver; Fars calls it a targeted assassination.",
-   "ar": "وكالة «تسنيم» الإيرانية تقول إن انفجاراً استهدف سيارة في صفادشت غرب طهران قتل خبيراً تقنياً بارزاً وسائقه، و«فارس» تصفه باغتيال موجَّه.",
-   "source": {
-    "name": "Tasnim via Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/iranian-technological-specialist-driver-killed-in-blast-near-tehran-local-news-agency-assassination"
-   }
-  },
-  {
-   "id": "20261220-1227-qassem-expel-us-envoy",
-   "time": "2026-12-20T12:27:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Hezbollah leader Naim Qassem demands the expulsion of US Ambassador Michel Issa and says the party's protest moves will have 'no limits', some of them 'surprising', until its demands are met.",
-   "ar": "الأمين العام لحزب الله نعيم قاسم يطالب بطرد السفير الأميركي ميشال عيسى، ويقول إن تحرّكات الحزب «بلا سقف» وبعضها «مفاجئ» حتى تتحقق مطالبه.",
-   "source": {
-    "name": "AFP via Arab News",
-    "url": "https://www.arabnews.com/middle-east/hezbollah-gathers-for-show-of-force-in-major-beirut-rally-3017126"
-   }
-  },
-  {
-   "id": "20261220-1219-qassem-aoun-pressure",
-   "time": "2026-12-20T12:19:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Qassem accuses President Aoun of acting under US pressure, asks 'do you kill your own people?', and names the US ambassador and Saudi envoy Yazid bin Farhan as pressing him, per L'Orient Today.",
-   "ar": "قاسم يتّهم الرئيس عون بالرضوخ لضغوط أميركية ويسأله «هل تقتل شعبك؟»، ويسمّي السفير الأميركي والموفد السعودي يزيد بن فرحان بين الضاغطين عليه، بحسب «لوريان توداي».",
-   "source": {
-    "name": "L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1558332/hezbollah-supporters-begin-flocking-to-downtown-beirut-who-is-threatening-the-existence-of-the-shiites-aoun-asks-qassem-live.html"
    }
   }
  ]
