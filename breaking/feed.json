@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T19:08:28Z",
+ "updated": "2026-12-23T20:08:07Z",
  "items": [
+  {
+   "id": "20261223-1938-judge-halts-somali-deportations",
+   "time": "2026-12-23T19:38:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "US District Judge Myong Joun halts the Trump administration's plan to deport thousands of Somali refugees, granting an administrative stay through 8 January.",
+   "ar": "القاضي الفدرالي الأميركي ميونغ جون يوقف خطة إدارة ترامب لترحيل آلاف اللاجئين الصوماليين، ويمنح وقفاً إدارياً حتى 8 كانون الثاني.",
+   "source": {
+    "name": "AP"
+   }
+  },
   {
    "id": "20261223-1620-ukraine-truce-schedule-arakhamia",
    "time": "2026-12-23T16:20:00Z",
@@ -62,6 +73,18 @@
    }
   },
   {
+   "id": "20261223-1456-iran-gas-tanker-mine",
+   "time": "2026-12-23T14:56:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards navy says a tanker carrying natural gas hit a mine and caught fire at the eastern end of the Strait of Hormuz after defying Iran's crossing orders.",
+   "ar": "بحرية الحرس الثوري الإيراني تقول إن ناقلة غاز طبيعي اصطدمت بلغم واشتعلت فيها النيران عند الطرف الشرقي لمضيق هرمز بعد مخالفتها أوامر العبور الإيرانية.",
+   "source": {
+    "name": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-another-vessel-hits-mine-catches-fire-near-hormuz"
+   }
+  },
+  {
    "id": "20261223-1400-liberman-seek-netanyahu-prosecution",
    "time": "2026-12-23T14:00:00Z",
    "theater": "israel",
@@ -95,6 +118,18 @@
    "source": {
     "name": "Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-consumer-spending-picks-up-core-pce-inflation-rises-0-2"
+   }
+  },
+  {
+   "id": "20261223-1334-basra-tankers-drones",
+   "time": "2026-12-23T13:34:00Z",
+   "theater": "iraq",
+   "status": "confirmed",
+   "en": "Drones attack two oil tankers in waters south of Iraq's Basra port, damaging one with no casualties, Iraq's state security information service says.",
+   "ar": "مسيّرات تستهدف ناقلتَي نفط في المياه جنوب ميناء البصرة العراقي، ما أدى إلى تضرّر إحداهما من دون إصابات، بحسب خلية الإعلام الأمني العراقية.",
+   "source": {
+    "name": "Reuters via Al Arabiya",
+    "url": "https://english.alarabiya.net/News/middle-east/2026/12/23/two-oil-tankers-attacked-off-iraq-s-basra-port"
    }
   },
   {
@@ -226,6 +261,18 @@
    "ar": "غارات إسرائيلية تقتل 5 أشخاص في غزة يوم الأربعاء بحسب وزارة الصحة في القطاع، ليرتفع إلى 49 على الأقل عدد الفلسطينيين الذين قُتلوا منذ تولّي آيزنكوت منصبه في 10 كانون الأول.",
    "source": {
     "name": "Reuters"
+   }
+  },
+  {
+   "id": "20261223-1044-israel-warns-aoun-via-mediators",
+   "time": "2026-12-23T10:44:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Israel warned President Joseph Aoun through US and European mediators that it would resume full-scale strikes, including on Beirut's southern suburbs, if Hezbollah tries to seize state institutions, per Asharq Al-Awsat.",
+   "ar": "إسرائيل حذّرت الرئيس جوزاف عون عبر وسطاء أميركيين وأوروبيين من أنها ستستأنف ضرباتها الواسعة، بما فيها الضاحية الجنوبية، إذا حاول حزب الله السيطرة على مؤسسات الدولة، بحسب الشرق الأوسط.",
+   "source": {
+    "name": "Asharq Al-Awsat via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/report-israel-warned-beirut-it-could-resume-war-if-hezbollah-protests-threaten-to-overrun-regime"
    }
   },
   {
@@ -1742,54 +1789,6 @@
    "source": {
     "name": "Reuters",
     "url": "https://www.reuters.com/world/middle-east/bulk-carrier-struck-by-projectile-strait-hormuz-ukmto-says-2026-12-20/"
-   }
-  },
-  {
-   "id": "20261220-2036-houthis-east-west-pipeline",
-   "time": "2026-12-20T20:36:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Houthi spokesman Yahya Saree claims Sunday attacks on Jeddah port, a gas company there, Jizan port and an East-West pipeline pump station in the Riyadh region; Saudi authorities have not commented.",
-   "ar": "المتحدث العسكري باسم الحوثيين يحيى سريع يزعم شنّ هجمات الأحد على ميناء جدة وشركة غاز فيه وميناء جيزان ومحطة ضخ على خط أنابيب شرق-غرب في منطقة الرياض، ولم تعلّق السلطات السعودية.",
-   "source": {
-    "name": "Tafs",
-    "url": "https://tafs.uz/en/2026/12/21/houthis-claim-three-attacks-on-saudi-arabias-ports-and-energy-facilities"
-   }
-  },
-  {
-   "id": "20261220-1958-liberman-hamas-three-months",
-   "time": "2026-12-20T19:58:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israeli Defence Minister Avigdor Liberman tells Board of Peace officials Nickolay Mladenov and Tony Blair that Hamas has three months to disarm or face Israeli military action.",
-   "ar": "وزير الدفاع الإسرائيلي أفيغدور ليبرمان يبلغ مسؤولَي «مجلس السلام» نيكولاي ملادينوف وتوني بلير أن أمام حماس ثلاثة أشهر لنزع سلاحها وإلا واجهت عملاً عسكرياً إسرائيلياً.",
-   "source": {
-    "name": "The Jerusalem Post",
-    "url": "https://www.jpost.com/israel-news/article-918819"
-   }
-  },
-  {
-   "id": "20261220-1948-kerch-bridge-general-staff",
-   "time": "2026-12-20T19:48:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukraine's General Staff says more than 20 hits, including Flamingo cruise missiles, made the Kerch Bridge's railway section unusable; Crimea's Russian-installed head Aksyonov says over 200 drones and missiles were used.",
-   "ar": "هيئة الأركان الأوكرانية تعلن أن أكثر من 20 إصابة، بينها صواريخ «فلامينغو» الجوالة، جعلت القسم الحديدي من جسر كيرتش غير صالح للعبور؛ ورئيس القرم المعيَّن من روسيا أكسيونوف يقول إن أكثر من 200 مسيّرة وصاروخ استُخدمت.",
-   "source": {
-    "name": "DPA via Yahoo News",
-    "url": "https://www.yahoo.com/news/world/articles/ukraine-launches-drone-missile-attack-194830615.html"
-   }
-  },
-  {
-   "id": "20261220-1943-houthis-146-coalition-airstrikes",
-   "time": "2026-12-20T19:43:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Houthi military spokesman Yahya Saree claims Saudi-led coalition jets carried out 146 airstrikes across Yemen in 24 hours, including Sanaa and Hodeidah; Houthi media say 9 people were killed.",
-   "ar": "المتحدث العسكري باسم الحوثيين يحيى سريع يزعم أن طائرات التحالف بقيادة السعودية شنّت 146 غارة على اليمن خلال 24 ساعة، بينها صنعاء والحديدة، وإعلام الحوثيين يتحدث عن 9 قتلى.",
-   "source": {
-    "name": "ANI via The Tribune",
-    "url": "https://www.tribuneindia.com/news/world/houthi-military-spokesperson-claims-saudi-coalition-conducted-146-airstrikes-across-yemen-in-24-hours/"
    }
   }
  ]
