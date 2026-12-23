@@ -1,6 +1,792 @@
 {
- "updated": "2026-12-22T17:27:59Z",
+ "updated": "2026-12-23T00:25:39Z",
  "items": [
+  {
+   "id": "20261223-R1-lebanon-bassil-threat-aoun-referral",
+   "time": "2026-12-23T00:25:39Z",
+   "round": "R1",
+   "theater": "lebanon",
+   "confidence": "moderate",
+   "head": {
+    "en": "The port indictment's referral of former President Michel Aoun has put the Free Patriotic Movement in open confrontation with the judicial track, beside Berri's camp, while President Joseph Aoun says the state will not retreat.",
+    "ar": "وضعت إحالة الرئيس السابق ميشال عون في القرار الاتهامي بملف المرفأ «التيار الوطني الحر» في مواجهة علنية مع المسار القضائي إلى جانب فريق بري، فيما يؤكد الرئيس جوزاف عون أن الدولة لن تتراجع."
+   },
+   "text": {
+    "en": "Al Jadeed's evening editorial on 22 December reported that FPM leader MP Gebran Bassil warned the party has means of confrontation if it or its symbol is touched, quoting him: \"don't try to play games, we will break your noses.\" It said compromise ideas from Ain el-Tineh had failed. MTV's editorial reported President Joseph Aoun saying the state will not retreat from its decisions under any circumstances and that amending the Constitution is not on the table. Our assessment: Judge Bitar's referrals now face two parliamentary blocs at once, Speaker Berri's defending his former ministers and Bassil's defending the former president, which makes a stalled Parliament likelier than a vote. The alternative reading: Bassil is addressing his own base, and the threat stays rhetorical once the referral reaches committee.",
+    "ar": "أفادت مقدمة نشرة «الجديد» المسائية في 22 كانون الأول بأن رئيس «التيار الوطني الحر» النائب جبران باسيل حذّر من أن لدى التيار وسائل المواجهة إذا جرى المسّ به وبرمزه، ونقلت عنه: «أوعى تجربوا اللعب ورح نكسر لكم خشمكم». وقالت إن أفكار التسوية التي طُرحت من عين التينة سقطت. ونقلت مقدمة MTV عن الرئيس جوزاف عون تأكيده أن الدولة لن تتراجع عن قراراتها تحت أي ظرف وأن تعديل الدستور غير وارد في المرحلة الراهنة. تقديرنا: تواجه إحالات القاضي طارق البيطار الآن كتلتين نيابيتين معاً، كتلة الرئيس بري التي تدافع عن وزرائها السابقين وكتلة باسيل التي تدافع عن الرئيس السابق، ما يرجّح تعطيل المجلس على التصويت. القراءة البديلة: يخاطب باسيل قاعدته، ويبقى التهديد كلامياً متى بلغت الإحالة اللجان."
+   },
+   "basis": [
+    {
+     "channel": "Al Jadeed",
+     "title": {
+      "en": "Evening news intro, 22 December 2026",
+      "ar": "مقدمة النشرة المسائية - 22-12-2026"
+     },
+     "date": "22 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=HWe7yWuQZfI",
+     "speaker": {
+      "en": "Al Jadeed evening news editorial",
+      "ar": "مقدمة نشرة أخبار الجديد المسائية"
+     },
+     "quote": {
+      "en": "FPM leader MP Gebran Bassil warned the party has means of confrontation if it or its symbol is touched... don't try to play games, we will break your noses",
+      "ar": "حذر رئيس التيار النائب جبران بسيل من ان للتيار وسائل المواجهه في حال جرى المس فيه وبرمزه... اوعى تجربوا اللعب ورح نكسر لكم خشمكم"
+     },
+     "at": "01:35",
+     "length": "4:38"
+    },
+    {
+     "channel": "MTV Lebanon News",
+     "title": {
+      "en": "Prime Time News, 22 December 2026: the intro",
+      "ar": "Prime Time News - 22/12/2026 - المقدمة"
+     },
+     "date": "22 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=9fNQOyiYLcU",
+     "speaker": {
+      "en": "MTV Prime Time News editorial",
+      "ar": "مقدمة نشرة MTV المسائية"
+     },
+     "quote": {
+      "en": "President Gen. Joseph Aoun affirmed the state will not retreat from its decisions under any circumstances and amending the Constitution is not on the table",
+      "ar": "رئيس الجمهوريه العماد جوزيف عون اكد ان الدوله لن تتراجع عن قراراتها تحت اي ظرف وان تعديل الدستور غير وارد في المرحله الراهنه"
+     },
+     "at": "00:40",
+     "length": "1:42"
+    }
+   ],
+   "watch": {
+    "en": "Whether Parliament's bureau schedules the indictment's referrals, and whether FPM and Amal MPs attend or boycott the session.",
+    "ar": "هل يُدرج مكتب المجلس النيابي إحالات القرار الاتهامي على جدول أعماله، وهل يحضر نواب «التيار» و«أمل» الجلسة أم يقاطعونها."
+   }
+  },
+  {
+   "id": "20261223-R1-lebanon-issa-ignores-qassem",
+   "time": "2026-12-23T00:25:39Z",
+   "round": "R1",
+   "theater": "lebanon",
+   "confidence": "moderate",
+   "head": {
+    "en": "The US ambassador has chosen to dismiss rather than answer Hezbollah's demand for his expulsion, leaving the reply to the Lebanese presidency and denying Naim Qassem a US-versus-resistance contest during his street campaign.",
+    "ar": "اختار السفير الأميركي تجاهل مطالبة «حزب الله» بطرده بدل الردّ عليها، تاركاً الجواب لرئاسة الجمهورية، وحارماً الشيخ نعيم قاسم من مواجهة «أميركا ضد المقاومة» في خضم حملته في الشارع."
+   },
+   "text": {
+    "en": "MTV's evening bulletin on 22 December quoted US Ambassador Michel Issa, speaking to the channel, answering Hezbollah Secretary-General Naim Qassem's call to expel him: \"If I answer him, I'd be giving him value.\" The same bulletin carried President Joseph Aoun's statement that the state will not retreat from its decisions under any circumstances. Our assessment: by refusing to argue, the embassy keeps the confrontation between Hezbollah and the Lebanese state, which serves Washington's line that disarmament is a Lebanese decision, not a US demand. The alternative reading: the silence holds only while Baabda carries the response; any Hezbollah action against the embassy would force a US statement.",
+    "ar": "نقلت نشرة MTV المسائية في 22 كانون الأول ردّ السفير الأميركي ميشال عيسى، عبر القناة، على مطالبة الأمين العام لـ«حزب الله» الشيخ نعيم قاسم بطرده: «إذا بردّ عليه بكون عم بعطيه قيمة». وحملت النشرة نفسها تأكيد الرئيس جوزاف عون أن الدولة لن تتراجع عن قراراتها تحت أي ظرف. تقديرنا: برفضها السجال، تُبقي السفارة المواجهة بين «حزب الله» والدولة اللبنانية، بما يخدم خط واشنطن القائل إن حصر السلاح قرار لبناني لا مطلب أميركي. القراءة البديلة: يصمد هذا الصمت ما دامت بعبدا تتولى الرد؛ وأي تحرك لـ«حزب الله» ضد السفارة سيفرض موقفاً أميركياً."
+   },
+   "basis": [
+    {
+     "channel": "MTV Lebanon News",
+     "title": {
+      "en": "Prime Time News, 22 December 2026: the intro",
+      "ar": "Prime Time News - 22/12/2026 - المقدمة"
+     },
+     "date": "22 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=9fNQOyiYLcU",
+     "speaker": {
+      "en": "MTV Prime Time News editorial",
+      "ar": "مقدمة نشرة MTV المسائية"
+     },
+     "quote": {
+      "en": "'If I answer him, I'd be giving him value'—thus US Ambassador Michel Issa responded via MTV to Sheikh Naim Qassem's demand to expel him from Lebanon",
+      "ar": "اذا برد عليه بكون عم بعطيه قيمه هكذا رد السفير الامريكي ميشيل عيسى عبر الام تي في على مطالبه الشيخ نعيم قاسم بطرده من لبنان"
+     },
+     "at": "00:00",
+     "length": "1:42"
+    }
+   ],
+   "watch": {
+    "en": "Any Hezbollah protest at the US embassy in Awkar, or a State Department statement naming Qassem.",
+    "ar": "أي تحرك لـ«حزب الله» أمام السفارة الأميركية في عوكر، أو بيان من الخارجية الأميركية يسمّي قاسم."
+   }
+  },
+  {
+   "id": "20261223-R1-lebanon-port-charge-twenty-year-cap",
+   "time": "2026-12-23T00:25:39Z",
+   "round": "R1",
+   "theater": "lebanon",
+   "confidence": "moderate",
+   "head": {
+    "en": "The port indictment rests on probable-intent homicide with a 20-year maximum, and the victims' lawyers will defend that charge before the Judicial Council, so the fight over ministers turns on the charge itself, not only on procedure.",
+    "ar": "يقوم القرار الاتهامي في ملف المرفأ على القتل بالقصد الاحتمالي بعقوبة قصوى 20 سنة، وسيدافع محامو الضحايا عن هذا الوصف أمام المجلس العدلي، فينتقل الصراع على الوزراء إلى وصف الجرم نفسه لا إلى الإجراءات وحدها."
+   },
+   "text": {
+    "en": "On Al Jadeed's Huna Beirut, Youssef Lahoud of the Beirut Bar Association's port-blast prosecution office said: \"We are facing intentional homicide... carrying a maximum penalty of 20 years, to be decided by the Judicial Council.\" He cited Article 189 and argued that Internal Bylaw Article 97 allows MPs to be prosecuted outside session. On MTV, Cecile Roukoz, lawyer for victims' families, said the judge dismissed charges against 13 people, indicted 63 and charged two with lesser offences, and that the families will review all 1,525 pages. Our assessment: by framing ministers' conduct as homicide, the families' lawyers aim to keep them out of the parliamentary High Council; a reduction to negligence would hand the file back to Parliament. The alternative reading: the Judicial Council narrows the charge itself.",
+    "ar": "قال يوسف لحود من مكتب الادعاء في ملف انفجار المرفأ في نقابة محامي بيروت، في برنامج «هنا بيروت» على «الجديد»: «نحن اليوم أمام جريمة قتل مقصودة وليست عمدية، العقوبة القصوى فيها 20 سنة، والأمر يعود إلى المجلس العدلي». واستند إلى المادة 189، وقال إن المادة 97 من النظام الداخلي تتيح ملاحقة النواب خارج دورة الانعقاد. وقالت المحامية سيسيل روكز، وكيلة أهالي الضحايا، على MTV إن القاضي منع المحاكمة عن 13 شخصاً واتهم 63 وظنّ باثنين، وإن الأهالي سيدرسون الصفحات الـ1525 كلها. تقديرنا: بتوصيف سلوك الوزراء قتلاً، يسعى محامو الأهالي إلى إبقائهم خارج المجلس الأعلى لمحاكمة الرؤساء والوزراء؛ أما تخفيف الوصف إلى إهمال فيعيد الملف إلى المجلس النيابي. القراءة البديلة: يضيّق المجلس العدلي نفسه وصف الجرم."
+   },
+   "basis": [
+    {
+     "channel": "Al Jadeed",
+     "title": {
+      "en": "Huna Beirut: Youssef Lahoud, Ibrahim Awad, Antoine Mansa, 22 December 2026",
+      "ar": "هنا بيروت | يوسف لحود - إبراهيم عوض - أنطوان منسى | 22-12-2026"
+     },
+     "date": "22 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=aaqtE0K-vmc",
+     "speaker": {
+      "en": "Youssef Lahoud, Beirut Bar Association port-blast prosecution office",
+      "ar": "يوسف لحود، مكتب الادعاء في ملف المرفأ في نقابة المحامين"
+     },
+     "quote": {
+      "en": "We are facing intentional homicide (non-premeditated)... carrying a maximum penalty of 20 years, to be decided by the Judicial Council",
+      "ar": "نحن اليوم امام جريمه قتل مقصوده وليست عمديه العقوبه القصوى فيها 20 سنه والامر بيعود الى المجلس العدلي"
+     },
+     "at": "06:22",
+     "length": "56:34"
+    },
+    {
+     "channel": "MTV Lebanon News",
+     "title": {
+      "en": "The port indictment upends the balance and Macron sketches the south's future after UNIFIL",
+      "ar": "القرار الاتهامي في ملف المرفأ يقلب الموازين وماكرون يرسم مستقبل الجنوب بعد اليونيفيل"
+     },
+     "date": "22 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=Brwamy60gA0",
+     "speaker": {
+      "en": "Cecile Roukoz, lawyer for port-blast victims' families",
+      "ar": "سيسيل روكز، محامية أهالي ضحايا انفجار المرفأ"
+     },
+     "quote": {
+      "en": "He dismissed charges against 13 people, indicted 63, and charged two with misdemeanors",
+      "ar": "هو منع المحاكمه عن 13 شخص واتهم 63 وفي اثنين ظنين يعني ظن فيهم مش اتهام"
+     },
+     "at": "27:09",
+     "length": "1:08:00"
+    }
+   ],
+   "watch": {
+    "en": "The Judicial Council's first session date, and any motion in Parliament to refer ministers to the High Council instead.",
+    "ar": "موعد أولى جلسات المجلس العدلي، وأي اقتراح في المجلس النيابي لإحالة الوزراء إلى المجلس الأعلى بدلاً منه."
+   }
+  },
+  {
+   "id": "20261223-R1-lebanon-post-unifil-three-tracks-march",
+   "time": "2026-12-23T00:25:39Z",
+   "round": "R1",
+   "theater": "lebanon",
+   "confidence": "moderate",
+   "head": {
+    "en": "Three formulas compete to follow UNIFIL before a Security Council resolution a Lebanese commentator expects in late March: a smaller UN mission of 1,500 to 7,500 troops, an EU support force, or a French-Italian-Spanish multinational force.",
+    "ar": "تتنافس ثلاث صيغ لخلافة «اليونيفيل» قبل قرار لمجلس الأمن يتوقعه كاتب لبناني أواخر آذار: بعثة أممية مصغّرة من 1500 إلى 7500 عنصر، أو قوة دعم أوروبية، أو قوة متعددة الجنسيات فرنسية-إيطالية-إسبانية."
+   },
+   "text": {
+    "en": "On MTV's Beirut Al Yawm, political writer Daoud Rammal set out three tracks: a \"mini-UNIFIL\" proposed by Secretary-General Guterres of 1,500, 5,500 or 7,500 troops; a European support force; and a multinational force France, Italy and Spain are working on, ahead of a Security Council resolution he expects in late March. On Al Jadeed, Antoine Mansa of the Lebanese-French Business Council said France \"will not abandon Lebanon even after UNIFIL's mandate ends.\" Our assessment: the gap between the end of UNIFIL's mandate on 31 December and a resolution in late March leaves about three months in which only the Lebanese army and bilateral European support hold the south. The alternative reading: the Council moves faster if Washington backs the smaller UN option.",
+    "ar": "عرض الكاتب السياسي داود رمال في برنامج «بيروت اليوم» على MTV ثلاثة مسارات: «ميني يونيفيل» اقترحه الأمين العام غوتيريش من 1500 أو 5500 أو 7500 عنصر، وقوة دعم أوروبية، وقوة متعددة الجنسيات تعمل عليها فرنسا وإيطاليا وإسبانيا، قبل قرار لمجلس الأمن يتوقعه أواخر آذار. وقال أنطوان منسى من مجلس الأعمال اللبناني-الفرنسي على «الجديد» إن فرنسا «لن تتخلى عن لبنان حتى بعد انتهاء مهمة اليونيفيل». تقديرنا: الفجوة بين انتهاء ولاية «اليونيفيل» في 31 كانون الأول وقرار أواخر آذار تترك نحو ثلاثة أشهر لا يمسك فيها الجنوبَ إلا الجيش اللبناني والدعم الأوروبي الثنائي. القراءة البديلة: يتحرك المجلس أسرع إذا دعمت واشنطن الصيغة الأممية المصغّرة."
+   },
+   "basis": [
+    {
+     "channel": "MTV Lebanon News",
+     "title": {
+      "en": "The port indictment upends the balance and Macron sketches the south's future after UNIFIL",
+      "ar": "القرار الاتهامي في ملف المرفأ يقلب الموازين وماكرون يرسم مستقبل الجنوب بعد اليونيفيل"
+     },
+     "date": "22 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=Brwamy60gA0",
+     "speaker": {
+      "en": "Daoud Rammal, political writer",
+      "ar": "داود رمال، كاتب سياسي"
+     },
+     "quote": {
+      "en": "Track 1 is Guterres's proposed mini-UNIFIL (1,500, 5,500, or 7,500 troops)",
+      "ar": "المسار الاول هو سبق ما اقترحه الامين عام للامم المتحده جوتيرش اللي حكي عن ميني يونيفيل... 1500 عنصر او 5500 عنصر او 7500 عنصر"
+     },
+     "at": "30:17",
+     "length": "1:08:00"
+    },
+    {
+     "channel": "Al Jadeed",
+     "title": {
+      "en": "Huna Beirut: Youssef Lahoud, Ibrahim Awad, Antoine Mansa, 22 December 2026",
+      "ar": "هنا بيروت | يوسف لحود - إبراهيم عوض - أنطوان منسى | 22-12-2026"
+     },
+     "date": "22 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=aaqtE0K-vmc",
+     "speaker": {
+      "en": "Antoine Mansa, founder, Lebanese-French Business Council (Paris)",
+      "ar": "أنطوان منسى، مؤسس مجلس الأعمال اللبناني-الفرنسي (باريس)"
+     },
+     "quote": {
+      "en": "President Macron's visit carries major political and diplomatic significance... France will not abandon Lebanon even after UNIFIL's mandate ends",
+      "ar": "زياره الرئيس الفرنسي امانويل ماكرون لها دلاله سياسيه ودبلوماسيه كثير مهمه... فرنسا لن تتخلى عن لبنان حتى بعد انتهاء مهمه اليونيفيل"
+     },
+     "at": "50:01",
+     "length": "56:34"
+    }
+   ],
+   "watch": {
+    "en": "A draft Security Council text or a Franco-Italian-Spanish announcement on a multinational force before 31 December.",
+    "ar": "مسودة نص في مجلس الأمن أو إعلان فرنسي-إيطالي-إسباني عن قوة متعددة الجنسيات قبل 31 كانون الأول."
+   }
+  },
+  {
+   "id": "20261223-R1-lebanon-us-iran-talks-exclude-lebanon",
+   "time": "2026-12-23T00:25:39Z",
+   "round": "R1",
+   "theater": "lebanon",
+   "confidence": "low",
+   "head": {
+    "en": "A Lebanese commentator says Washington told Tehran it would discuss six of Iran's seven points but not Lebanon; if accurate, Hezbollah's weapons cannot be traded inside a US–Iran package and stay on the US–Beirut track.",
+    "ar": "يقول كاتب لبناني إن واشنطن أبلغت طهران استعدادها لبحث ست من النقاط الإيرانية السبع باستثناء لبنان؛ وإن صحّ ذلك، فلا يمكن مقايضة سلاح «حزب الله» داخل صفقة أميركية-إيرانية ويبقى على المسار الأميركي-اللبناني."
+   },
+   "text": {
+    "en": "On MTV's Beirut Al Yawm, political writer Daoud Rammal said the Americans informed the Iranians they were ready to discuss six of seven proposed points positively, \"except one item barred from discussion, the Lebanese file.\" He also said Presidents Macron and Aoun discussed TotalEnergies returning to offshore drilling. Neither claim was attributed on air to a named official. Our assessment: if Washington holds Lebanon outside its Iran channel, Tehran loses the option of trading Hezbollah's arsenal for sanctions relief, which raises the cost of Hezbollah's street campaign against the state. The alternative reading: the account reflects Beirut's preference rather than a US position, and Lebanon re-enters any final package.",
+    "ar": "قال الكاتب السياسي داود رمال في «بيروت اليوم» على MTV إن الأميركيين أبلغوا الإيرانيين استعدادهم لبحث ست من سبع نقاط مطروحة بإيجابية «إلا ببند واحد ممنوع البحث فيه هو الملف اللبناني». وقال أيضاً إن الرئيسين ماكرون وعون بحثا عودة «توتال» إلى التنقيب في البحر اللبناني. لم يُنسب أي من الادعاءين على الهواء إلى مسؤول مسمّى. تقديرنا: إذا أبقت واشنطن لبنان خارج قناتها مع إيران، تفقد طهران خيار مقايضة ترسانة «حزب الله» بتخفيف العقوبات، ما يرفع كلفة حملة الحزب في الشارع على الدولة. القراءة البديلة: تعكس الرواية رغبة بيروت لا موقفاً أميركياً، ويعود لبنان إلى أي صفقة نهائية."
+   },
+   "basis": [
+    {
+     "channel": "MTV Lebanon News",
+     "title": {
+      "en": "The port indictment upends the balance and Macron sketches the south's future after UNIFIL",
+      "ar": "القرار الاتهامي في ملف المرفأ يقلب الموازين وماكرون يرسم مستقبل الجنوب بعد اليونيفيل"
+     },
+     "date": "22 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=Brwamy60gA0",
+     "speaker": {
+      "en": "Daoud Rammal, political writer",
+      "ar": "داود رمال، كاتب سياسي"
+     },
+     "quote": {
+      "en": "The US told Iran it is open to discussing 6 of 7 proposed points, excluding one off-limits item: Lebanon",
+      "ar": "ان الامريكي ابلغوا للايراني... جاهزين للبحث هو طرح سبع نقاط الايراني جاهزين للبحث بايجابيه بنقاط سته الا ببند واحد ممنوع البحث فيه هو الملف اللبناني"
+     },
+     "at": "59:42",
+     "length": "1:08:00"
+    }
+   ],
+   "watch": {
+    "en": "Any US or Iranian official statement on the agenda of indirect talks, and whether Lebanon appears in it.",
+    "ar": "أي تصريح رسمي أميركي أو إيراني عن جدول المحادثات غير المباشرة، وهل يرد فيه لبنان."
+   }
+  },
+  {
+   "id": "20261223-R1-israel-trump-puts-aid-end-on-predecessor",
+   "time": "2026-12-23T00:25:39Z",
+   "round": "R1",
+   "theater": "israel",
+   "confidence": "moderate",
+   "head": {
+    "en": "Trump opened his first meeting with Eisenkot by saying the end of US military aid had been settled with Israel's former prime minister and is up for discussion, which lets Eisenkot seek renewal without contradicting Trump.",
+    "ar": "افتتح ترامب لقاءه الأول مع آيزنكوت بالقول إن إنهاء المساعدات العسكرية الأميركية اتُّفق عليه مع رئيس الوزراء الإسرائيلي السابق وإنه مطروح للبحث، ما يتيح لآيزنكوت طلب تجديدها من دون مناقضة ترامب."
+   },
+   "text": {
+    "en": "At the Mar-a-Lago arrival on 22 December, carried by C-SPAN, President Donald Trump said of Gadi Eisenkot, \"Looks like a nice man to me,\" and, asked about ending military aid, said the arrangement dated from Israel's former prime minister and that they would \"be talking about that.\" Previewing the meeting on Bloomberg, Galit Altstein said the $4 billion a year was \"supposed to run through 2028\" and that Trump had recently said he would cut it off. Our assessment: by placing the end of aid on Netanyahu, Trump gives Eisenkot room to ask for a new memorandum as a correction, not a confrontation; no outcome had been published by early 23 December. The alternative reading: Trump uses the opening to tie any renewal to Iran or Gaza commitments.",
+    "ar": "في استقبال مارالاغو في 22 كانون الأول، الذي بثّته C-SPAN، قال الرئيس دونالد ترامب عن غادي آيزنكوت: «يبدو لي رجلاً لطيفاً»، وردّاً على سؤال عن إنهاء المساعدات العسكرية قال إن الترتيب يعود إلى رئيس الوزراء الإسرائيلي السابق وإنهما «سيتحدثان في ذلك». وقالت غاليت ألتشتاين على «بلومبرغ» في استعراضها للقاء إن الأربعة مليارات دولار سنوياً كان «يُفترض أن تستمر حتى 2028»، وإن ترامب قال مؤخراً إنه سيوقفها. تقديرنا: بتحميل نتنياهو مسؤولية إنهاء المساعدات، يمنح ترامب آيزنكوت هامشاً لطلب مذكرة جديدة بوصفها تصحيحاً لا مواجهة؛ ولم تُنشر أي نتيجة حتى فجر 23 كانون الأول. القراءة البديلة: يستخدم ترامب هذا المدخل لربط أي تجديد بالتزامات في إيران أو غزة."
+   },
+   "basis": [
+    {
+     "channel": "C-SPAN",
+     "title": {
+      "en": "President Donald Trump meets with Israeli Prime Minister Gadi Eisenkot",
+      "ar": "الرئيس دونالد ترامب يلتقي رئيس الوزراء الإسرائيلي غادي آيزنكوت"
+     },
+     "date": "22 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=-qZ4-Hpeev4",
+     "speaker": {
+      "en": "Donald Trump, President of the United States",
+      "ar": "دونالد ترامب، رئيس الولايات المتحدة"
+     },
+     "quote": {
+      "en": "be talking about that",
+      "ar": "سنتحدث في ذلك"
+     },
+     "at": "00:31",
+     "length": "0:54"
+    },
+    {
+     "channel": "Bloomberg Television",
+     "title": {
+      "en": "Trump, Israel's Eisenkot Set to Discuss Iran, Regional Security",
+      "ar": "ترامب وآيزنكوت يستعدان لبحث إيران والأمن الإقليمي"
+     },
+     "date": "22 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=AgkghLT8bgs",
+     "speaker": {
+      "en": "Galit Altstein, Bloomberg",
+      "ar": "غاليت ألتشتاين، بلومبرغ"
+     },
+     "quote": {
+      "en": "we're also expecting them to discuss U.S., um, military aid to Israel. That's $4 billion a year that was supposed to run through 2028.",
+      "ar": "نتوقع أيضاً أن يبحثا المساعدات العسكرية الأميركية لإسرائيل، وهي 4 مليارات دولار سنوياً كان يُفترض أن تستمر حتى 2028."
+     },
+     "length": "3:52"
+    }
+   ],
+   "watch": {
+    "en": "A White House or Prime Minister's Office readout naming aid, Iran or Gaza; any figure for a new memorandum.",
+    "ar": "بيان من البيت الأبيض أو مكتب رئيس الوزراء يذكر المساعدات أو إيران أو غزة؛ وأي رقم لمذكرة تفاهم جديدة."
+   }
+  },
+  {
+   "id": "20261223-R1-israel-protest-violence-coalition-test",
+   "time": "2026-12-23T00:25:39Z",
+   "round": "R1",
+   "theater": "israel",
+   "confidence": "moderate",
+   "head": {
+    "en": "Protests against Eisenkot's government have produced highway and rail blockades and attacks on Arab citizens and journalists in its second week, making internal order an early test the opposition can turn against the coalition.",
+    "ar": "أفضت الاحتجاجات على حكومة آيزنكوت في أسبوعها الثاني إلى قطع طرق سريعة وسكك حديد واعتداءات على مواطنين عرب وصحافيين، ما يجعل الأمن الداخلي اختباراً مبكراً قد توظّفه المعارضة ضد الائتلاف."
+   },
+   "text": {
+    "en": "Previewing Eisenkot's trip on Bloomberg Television, Galit Altstein said: \"We've seen rioters blocking highways and railroad tracks in Tel Aviv. We've also seen attacks on Israeli Arabs and on journalists during these protests.\" She noted Eisenkot has been in office just under two weeks. Our assessment: the government's handling, through Internal Security Minister Yair Golan, decides whether the blockades are treated as protest or as violence, and every arrest feeds the opposition's claim that the coalition is persecuting its rivals. The alternative reading: the violent fringe stays small and the protests lose force after the Mar-a-Lago meeting.",
+    "ar": "قالت غاليت ألتشتاين على «بلومبرغ» في استعراضها لزيارة آيزنكوت: «رأينا مثيري شغب يقطعون الطرق السريعة وسكك الحديد في تل أبيب، ورأينا أيضاً اعتداءات على عرب إسرائيل وعلى صحافيين خلال هذه الاحتجاجات». وأشارت إلى أن آيزنكوت في منصبه منذ أقل من أسبوعين. تقديرنا: طريقة تعامل الحكومة، عبر وزير الأمن الداخلي يائير غولان، تحدد ما إذا كانت قطع الطرق تُعامَل احتجاجاً أم عنفاً، وكل توقيف يغذّي رواية المعارضة عن ملاحقة الائتلاف لخصومه. القراءة البديلة: يبقى الهامش العنيف محدوداً وتخبو الاحتجاجات بعد لقاء مارالاغو."
+   },
+   "basis": [
+    {
+     "channel": "Bloomberg Television",
+     "title": {
+      "en": "Trump, Israel's Eisenkot Set to Discuss Iran, Regional Security",
+      "ar": "ترامب وآيزنكوت يستعدان لبحث إيران والأمن الإقليمي"
+     },
+     "date": "22 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=AgkghLT8bgs",
+     "speaker": {
+      "en": "Galit Altstein, Bloomberg",
+      "ar": "غاليت ألتشتاين، بلومبرغ"
+     },
+     "quote": {
+      "en": "We've seen rioters blocking highways and railroad tracks in Tel Aviv. We've also seen attacks on Israeli Arabs and on journalists during these protests.",
+      "ar": "رأينا مثيري شغب يقطعون الطرق السريعة وسكك الحديد في تل أبيب، ورأينا أيضاً اعتداءات على عرب إسرائيل وعلى صحافيين خلال هذه الاحتجاجات."
+     },
+     "length": "3:52"
+    }
+   ],
+   "watch": {
+    "en": "Police arrest figures from the next weekend of protests, and whether Golan or Eisenkot address the attacks on camera.",
+    "ar": "أرقام التوقيفات في عطلة الاحتجاجات المقبلة، وهل يتحدث غولان أو آيزنكوت عن الاعتداءات أمام الكاميرا."
+   }
+  },
+  {
+   "id": "20261223-R1-usa-reed-summons-hegseth-jan12",
+   "time": "2026-12-23T00:25:39Z",
+   "round": "R1",
+   "theater": "usa",
+   "confidence": "moderate",
+   "head": {
+    "en": "The incoming Senate Armed Services chair, Jack Reed, has summoned Pete Hegseth to testify on the Iran war on 12 January, the first instrument the new Democratic majority will use before any funding vote.",
+    "ar": "استدعى رئيس لجنة القوات المسلحة المقبل في مجلس الشيوخ جاك ريد الوزير بيت هيغسيث للإدلاء بشهادته عن حرب إيران في 12 كانون الثاني، وهي أول أداة تستخدمها الأغلبية الديمقراطية الجديدة قبل أي تصويت على التمويل."
+   },
+   "text": {
+    "en": "WPRI aired Senator Jack Reed criticising the absence of information to Congress, saying the administration owes answers \"not just Congress but the American people\"; the station reported the hearing is set for 12 January. On CNN, senior reporter Annie Grayer described the request from \"the incoming chair of the Senate Armed Services Committee\" and said \"this is just one of the hearings.\" No attendance has been confirmed. Our assessment: the hearing forces the Pentagon to state its war aims and costs on the record before Democrats decide how to condition Iran money; a refusal to appear would move the fight straight to appropriations. The alternative reading: Hegseth attends, gives little, and the hearing changes no vote.",
+    "ar": "بثّت محطة WPRI انتقاد السيناتور جاك ريد لغياب المعلومات عن الكونغرس، وقوله إن الإدارة مدينة بأجوبة «ليس للكونغرس فقط بل للشعب الأميركي»، وأفادت بأن الجلسة محددة في 12 كانون الثاني. وعلى CNN، تحدثت المراسلة آني غرير عن طلب «الرئيس المقبل للجنة القوات المسلحة في مجلس الشيوخ»، وقالت إن «هذه واحدة فقط من الجلسات». لم يتأكد حضور هيغسيث بعد. تقديرنا: تُلزم الجلسة البنتاغون بإعلان أهداف الحرب وكلفتها رسمياً قبل أن يقرر الديمقراطيون كيفية تقييد أموال إيران؛ ورفض المثول ينقل المعركة مباشرة إلى الاعتمادات. القراءة البديلة: يحضر هيغسيث ولا يقدّم الكثير، فلا تغيّر الجلسة أي تصويت."
+   },
+   "basis": [
+    {
+     "channel": "WPRI",
+     "title": {
+      "en": "Reed summons Hegseth to appear before Armed Services Committee",
+      "ar": "ريد يستدعي هيغسيث للمثول أمام لجنة القوات المسلحة"
+     },
+     "date": "22 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=--Xf-np3dn8",
+     "speaker": {
+      "en": "Senator Jack Reed, incoming chair, Senate Armed Services Committee",
+      "ar": "السيناتور جاك ريد، الرئيس المقبل للجنة القوات المسلحة في مجلس الشيوخ"
+     },
+     "quote": {
+      "en": "not just Congress but the American people",
+      "ar": "ليس للكونغرس فقط بل للشعب الأميركي"
+     },
+     "at": "00:40",
+     "length": "0:51"
+    },
+    {
+     "channel": "CNN",
+     "title": {
+      "en": "Dems to kick off new Congress with Hegseth testimony",
+      "ar": "الديمقراطيون يفتتحون الكونغرس الجديد بشهادة هيغسيث"
+     },
+     "date": "22 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=VPCRcD9UPHQ",
+     "speaker": {
+      "en": "Annie Grayer, CNN senior reporter",
+      "ar": "آني غرير، مراسلة أولى في CNN"
+     },
+     "quote": {
+      "en": "The incoming chair of the Senate Armed Services Committee",
+      "ar": "الرئيس المقبل للجنة القوات المسلحة في مجلس الشيوخ"
+     },
+     "at": "00:21",
+     "length": "11:05"
+    }
+   ],
+   "watch": {
+    "en": "Whether the Pentagon confirms Hegseth's attendance on 12 January or sends a deputy.",
+    "ar": "هل يؤكد البنتاغون حضور هيغسيث في 12 كانون الثاني أم يوفد نائباً عنه."
+   }
+  },
+  {
+   "id": "20261223-R1-usa-iran-money-tied-to-funding",
+   "time": "2026-12-23T00:25:39Z",
+   "round": "R1",
+   "theater": "usa",
+   "confidence": "moderate",
+   "head": {
+    "en": "Democrats taking over Congress plan to trade government funding for limits on offensive strikes on Iran, putting Trump's request for more Iran war money on the same table as the debt limit.",
+    "ar": "يعتزم الديمقراطيون الذين يتسلمون الكونغرس مقايضة تمويل الحكومة بقيود على الضربات الهجومية ضد إيران، ما يضع طلب ترامب أموالاً إضافية لحرب إيران على الطاولة نفسها مع سقف الدين."
+   },
+   "text": {
+    "en": "On NBC News, senior national political reporter Sahil Kapur said \"President Trump has asked for more Iran war funding\" and that Democrats want limits on offensive Iran strikes in exchange for funding: \"These two have gotten tied together.\" He listed the six-month funding extension, FISA renewal and a \"debt limit increase\" among the deadlines the new Congress inherits. No agreement or vote has been set. Our assessment: tying Iran money to must-pass bills gives Democrats a veto point that a war-powers resolution, which Trump could veto, does not; the next funding deadline becomes the date the campaign's budget is tested. The alternative reading: the administration funds operations from existing defence accounts and avoids the bargain.",
+    "ar": "قال كبير المراسلين السياسيين في NBC News ساحل كابور إن «الرئيس ترامب طلب مزيداً من تمويل حرب إيران»، وإن الديمقراطيين يريدون قيوداً على الضربات الهجومية ضد إيران مقابل التمويل: «لقد رُبط الأمران معاً». وعدّد بين المواعيد التي يرثها الكونغرس الجديد تمديد التمويل ستة أشهر وتجديد قانون FISA و«رفع سقف الدين». لم يُحدَّد أي اتفاق أو تصويت. تقديرنا: ربط أموال إيران بقوانين لا بد من إقرارها يمنح الديمقراطيين نقطة نقض لا يوفرها قرار صلاحيات الحرب الذي يستطيع ترامب نقضه؛ ويصبح موعد التمويل المقبل تاريخ اختبار ميزانية الحملة. القراءة البديلة: تموّل الإدارة العمليات من حسابات دفاعية قائمة وتتجنب المقايضة."
+   },
+   "basis": [
+    {
+     "channel": "NBC News",
+     "title": {
+      "en": "What's next for Congress as Democrats prepare to take control of the agenda?",
+      "ar": "ما التالي للكونغرس فيما يستعد الديمقراطيون لتولي جدول الأعمال؟"
+     },
+     "date": "23 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=dz5z8g2vqGo",
+     "speaker": {
+      "en": "Sahil Kapur, NBC News senior national political reporter",
+      "ar": "ساحل كابور، كبير المراسلين السياسيين في NBC News"
+     },
+     "quote": {
+      "en": "President Trump has asked for more Iran war funding",
+      "ar": "الرئيس ترامب طلب مزيداً من تمويل حرب إيران"
+     },
+     "at": "01:28",
+     "length": "4:06"
+    }
+   ],
+   "watch": {
+    "en": "The text of the administration's supplemental Iran request, and whether Democratic leaders attach strike limits to the next funding bill.",
+    "ar": "نص طلب الإدارة التمويل الإضافي لإيران، وهل يربط القادة الديمقراطيون قيود الضربات بمشروع التمويل المقبل."
+   }
+  },
+  {
+   "id": "20261223-R1-usa-red-cross-sale-appraisal-gap",
+   "time": "2026-12-23T00:25:39Z",
+   "round": "R1",
+   "theater": "usa",
+   "confidence": "moderate",
+   "head": {
+    "en": "Trump's library foundation has a signed agreement to buy the Red Cross headquarters at about $25 million against a $17 million appraisal, and that gap is the concrete target Democrats' oversight will pursue before any closing.",
+    "ar": "لدى مؤسسة مكتبة ترامب اتفاق موقّع لشراء مقر الصليب الأحمر بنحو 25 مليون دولار مقابل تقييم بـ17 مليوناً، وهذه الفجوة هي الهدف الملموس لرقابة الديمقراطيين قبل إتمام أي صفقة."
+   },
+   "text": {
+    "en": "On CBS News, reporter Jennifer Jacobs said Trump confirmed a signed purchase agreement, with a proposed price of $25 million, while \"the property was assessed at about $17 million.\" She cited an official saying the Red Cross could keep \"its headquarters in this property in perpetuity.\" No closing or transfer has been reported. Our assessment: an $8 million premium over appraisal and a perpetual tenancy clause make the deal look generous to the seller, which complicates the self-dealing charge but invites questions about who funds the foundation's payment; the funding sources are what committee subpoenas will seek. The alternative reading: the sale closes before 3 January and oversight becomes retrospective.",
+    "ar": "قالت مراسلة CBS News جينيفر جايكوبس إن ترامب أكد وجود اتفاق شراء موقّع بسعر مقترح قدره 25 مليون دولار، فيما «قُدّرت قيمة العقار بنحو 17 مليوناً». ونقلت عن مسؤول أن الصليب الأحمر يمكنه الإبقاء على «مقره في هذا العقار إلى الأبد». لم يُعلَن عن إتمام البيع أو نقل الملكية. تقديرنا: علاوة بثمانية ملايين دولار فوق التقييم وبند إشغال دائم يجعلان الصفقة سخية للبائع، ما يُضعف تهمة المحاباة الذاتية لكنه يفتح السؤال عن مصادر تمويل المؤسسة؛ وهذه المصادر هي ما ستطلبه مذكرات استدعاء اللجان. القراءة البديلة: يُنجز البيع قبل 3 كانون الثاني فتصبح الرقابة لاحقة."
+   },
+   "basis": [
+    {
+     "channel": "CBS News",
+     "title": {
+      "en": "Trump confirms deal to sell Red Cross headquarters to his library foundation",
+      "ar": "ترامب يؤكد صفقة بيع مقر الصليب الأحمر لمؤسسة مكتبته"
+     },
+     "date": "22 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=5Zl4-DBCfXE",
+     "speaker": {
+      "en": "Jennifer Jacobs, CBS News reporter",
+      "ar": "جينيفر جايكوبس، مراسلة CBS News"
+     },
+     "quote": {
+      "en": "the property was assessed at about $17 million",
+      "ar": "قُدّرت قيمة العقار بنحو 17 مليون دولار"
+     },
+     "at": "01:48",
+     "length": "2:34"
+    }
+   ],
+   "watch": {
+    "en": "Disclosure of the foundation's donors for the purchase, and the closing date.",
+    "ar": "الكشف عن مموّلي المؤسسة في عملية الشراء، وموعد إتمام البيع."
+   }
+  },
+  {
+   "id": "20261223-R1-china-taiwan-foundries-due-diligence",
+   "time": "2026-12-23T00:25:39Z",
+   "round": "R1",
+   "theater": "china",
+   "confidence": "moderate",
+   "head": {
+    "en": "If the US chip-export bill takes effect, Taiwan's foundries become the practical enforcement point against Chinese buyers through stricter customer checks, though Taiwan is not its target, a Taipei economic-security analyst says.",
+    "ar": "إذا دخل قانون تصدير الرقائق الأميركي حيّز التنفيذ، تصبح مسابك تايوان نقطة التطبيق العملية ضد المشترين الصينيين عبر تدقيق أشد في الزبائن، رغم أن تايوان ليست المستهدفة، بحسب محلل في الأمن الاقتصادي في تايبيه."
+   },
+   "text": {
+    "en": "On TaiwanPlus News, Chiang Min-yen, deputy director for economic security at DSET, said \"we are talking about the so-called semiconductor supply chain\" and that Taiwanese firms \"are not the target of the restrictions,\" but that customers and foundries \"have to be more cautious.\" On Bloomberg, reporter Rose Henderson said European governments are \"going to press the US for exemptions.\" Our assessment: compliance shifts from US licensing to foundry contracts, so Taipei's firms carry the cost of screening Chinese orders while Europe bargains for carve-outs Taiwan has not sought publicly; all of this depends on signature and implementing rules. The alternative reading: Taipei seeks the same exemptions once the rules are drafted.",
+    "ar": "قال تشيانغ مين-يين، نائب مدير الأمن الاقتصادي في مركز DSET، على TaiwanPlus News: «نحن نتحدث عن ما يسمى سلسلة توريد أشباه الموصلات»، وإن الشركات التايوانية «ليست هدف القيود»، لكن الزبائن والمسابك «عليهم أن يكونوا أكثر حذراً». وقالت المراسلة روز هندرسون على «بلومبرغ» إن الحكومات الأوروبية «ستضغط على الولايات المتحدة للحصول على استثناءات». تقديرنا: ينتقل الامتثال من التراخيص الأميركية إلى عقود المسابك، فتتحمل شركات تايبيه كلفة تدقيق الطلبات الصينية بينما تفاوض أوروبا على استثناءات لم تطلبها تايوان علناً؛ وكل ذلك رهن التوقيع وقواعد التنفيذ. القراءة البديلة: تطلب تايبيه الاستثناءات نفسها متى صيغت القواعد."
+   },
+   "basis": [
+    {
+     "channel": "TaiwanPlus News",
+     "title": {
+      "en": "Analysis: Impact of New US Export Controls on Taiwan's Chip Industry",
+      "ar": "تحليل: أثر ضوابط التصدير الأميركية الجديدة على صناعة الرقائق في تايوان"
+     },
+     "date": "22 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=Kjg5-IssXfo",
+     "speaker": {
+      "en": "Chiang Min-yen, deputy director for economic security, DSET",
+      "ar": "تشيانغ مين-يين، نائب مدير الأمن الاقتصادي، DSET"
+     },
+     "quote": {
+      "en": "they are not the target of the restrictions",
+      "ar": "ليست هدف القيود"
+     },
+     "at": "01:21",
+     "length": "4:01"
+    },
+    {
+     "channel": "Bloomberg Podcasts",
+     "title": {
+      "en": "ASML Dips, Reckitt Down, BKW Drops | Stock Movers",
+      "ar": "تراجع ASML وريكيت وBKW | محركات الأسهم"
+     },
+     "date": "22 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=53lppISEldU",
+     "speaker": {
+      "en": "Rose Henderson, Bloomberg reporter",
+      "ar": "روز هندرسون، مراسلة بلومبرغ"
+     },
+     "quote": {
+      "en": "going to press the US for exemptions",
+      "ar": "ستضغط على الولايات المتحدة للحصول على استثناءات"
+     },
+     "at": "01:10",
+     "length": "4:21"
+    }
+   ],
+   "watch": {
+    "en": "Whether Trump signs the bill, and the Commerce Department's implementing rules on foundry due diligence.",
+    "ar": "هل يوقّع ترامب القانون، وقواعد التنفيذ التي تصدرها وزارة التجارة بشأن تدقيق المسابك."
+   }
+  },
+  {
+   "id": "20261223-R1-markets-chip-bill-rotation-from-hardware",
+   "time": "2026-12-23T00:25:39Z",
+   "round": "R1",
+   "theater": "markets",
+   "confidence": "moderate",
+   "head": {
+    "en": "Investors are treating the US chip-export bill as a drag on technology shares into January earnings, and strategists are steering money toward sectors that use AI rather than those that build its hardware.",
+    "ar": "يتعامل المستثمرون مع قانون تصدير الرقائق الأميركي كعبء على أسهم التكنولوجيا حتى نتائج كانون الثاني، ويوجّه الاستراتيجيون الأموال نحو قطاعات تستخدم الذكاء الاصطناعي لا تلك التي تصنع عتاده."
+   },
+   "text": {
+    "en": "On Bloomberg Television, markets correspondent Norah Mulinda said \"Investors are trying to grapple\" with the export curbs, pointing to the \"Information technology sector with the S&P\"; the bill is not yet signed. On CNBC, ASA chief global equity strategist Ralph Davidson pointed to \"themes and sectors that we would consider to be AI impacted,\" naming media and biotech, and said volatility has not yet given way to a confirmed recovery. Our assessment: the bill shifts the AI trade from chipmakers exposed to China toward users of the technology, a rotation that lasts as long as signature and rules stay uncertain. The alternative reading: a veto or narrow implementing rules restore the chip trade quickly.",
+    "ar": "قالت مراسلة الأسواق في «بلومبرغ» نورا موليندا إن «المستثمرين يحاولون استيعاب» قيود التصدير، مشيرة إلى «قطاع تكنولوجيا المعلومات في مؤشر S&P»؛ ولم يُوقَّع القانون بعد. وقال كبير استراتيجيي الأسهم العالمية في ASA رالف ديفيدسون على CNBC إنه يراقب «موضوعات وقطاعات نعتبرها متأثرة بالذكاء الاصطناعي»، مسمّياً الإعلام والتكنولوجيا الحيوية، وقال إن التقلبات لم تتحول بعد إلى تعافٍ مؤكد. تقديرنا: ينقل القانون رهان الذكاء الاصطناعي من صانعي الرقائق المكشوفين على الصين إلى مستخدمي التقنية، وهو تدوير يدوم ما دام التوقيع والقواعد غامضين. القراءة البديلة: يعيد نقض القانون أو تضييق قواعده رهان الرقائق سريعاً."
+   },
+   "basis": [
+    {
+     "channel": "Bloomberg Television",
+     "title": {
+      "en": "US Chip Export Curbs Sour Market Mood",
+      "ar": "قيود تصدير الرقائق الأميركية تعكّر مزاج الأسواق"
+     },
+     "date": "23 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=FBYNVmCL0GI",
+     "speaker": {
+      "en": "Norah Mulinda, Bloomberg markets correspondent",
+      "ar": "نورا موليندا، مراسلة الأسواق في بلومبرغ"
+     },
+     "quote": {
+      "en": "Investors are trying to grapple",
+      "ar": "المستثمرون يحاولون استيعاب"
+     },
+     "at": "01:40",
+     "length": "47:52"
+    },
+    {
+     "channel": "CNBC Television",
+     "title": {
+      "en": "Media and biotech are top AI-adjacent plays, says ASA's Ralph Davidson",
+      "ar": "الإعلام والتكنولوجيا الحيوية أبرز رهانات محيطة بالذكاء الاصطناعي بحسب رالف ديفيدسون من ASA"
+     },
+     "date": "23 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=rMNT4ydx9yc",
+     "speaker": {
+      "en": "Ralph Davidson, ASA chief global equity strategist",
+      "ar": "رالف ديفيدسون، كبير استراتيجيي الأسهم العالمية في ASA"
+     },
+     "quote": {
+      "en": "themes and sectors that we would consider to be AI impacted",
+      "ar": "موضوعات وقطاعات نعتبرها متأثرة بالذكاء الاصطناعي"
+     },
+     "at": "01:11",
+     "length": "5:21"
+    }
+   ],
+   "watch": {
+    "en": "Technology-sector performance against the S&P 500 in early January, and any White House decision on the bill.",
+    "ar": "أداء قطاع التكنولوجيا مقابل مؤشر S&P 500 مطلع كانون الثاني، وأي قرار للبيت الأبيض بشأن القانون."
+   }
+  },
+  {
+   "id": "20261223-R1-markets-us-population-may-be-shrinking",
+   "time": "2026-12-23T00:25:39Z",
+   "round": "R1",
+   "theater": "markets",
+   "confidence": "low",
+   "head": {
+    "en": "The US population may already be shrinking as immigration falls, a Brookings economist says, which would cap labour-force and potential GDP growth even while official Census figures still show slow growth.",
+    "ar": "قد يكون عدد سكان الولايات المتحدة بدأ يتراجع مع انخفاض الهجرة، بحسب اقتصادية في معهد بروكينغز، ما يحدّ من نمو القوى العاملة والناتج المحتمل حتى فيما تُظهر أرقام مكتب الإحصاء الرسمية نمواً بطيئاً."
+   },
+   "text": {
+    "en": "On Bloomberg's Big Take podcast, Brookings senior fellow Wendy Edelberg said \"We have very good evidence\" on the direction of immigration but that forecasters \"are dealing with some really uncertain incomplete data.\" The Census Bureau reports slower growth in the year to July 2026, while Brookings and AEI estimates suggest the population may already be falling. Our assessment: if the estimates hold, the Federal Reserve faces a lower ceiling for non-inflationary job growth, and monthly payroll gains that look weak may be consistent with full employment. The alternative reading: the Census series is right, and the model estimates overstate emigration.",
+    "ar": "قالت ويندي إدلبرغ، الباحثة الأولى في معهد بروكينغز، في بودكاست Big Take على «بلومبرغ»: «لدينا أدلة جيدة جداً» على اتجاه الهجرة، لكن المتوقعين «يتعاملون مع بيانات غير مؤكدة وناقصة حقاً». ويفيد مكتب الإحصاء بتباطؤ النمو في السنة المنتهية في تموز 2026، فيما تشير تقديرات بروكينغز ومعهد AEI إلى أن عدد السكان ربما بدأ يتراجع. تقديرنا: إذا صحّت التقديرات، يواجه الاحتياطي الفيدرالي سقفاً أدنى لنمو الوظائف من دون تضخم، وقد تكون أرقام التوظيف الشهرية التي تبدو ضعيفة متسقة مع التوظيف الكامل. القراءة البديلة: سلسلة مكتب الإحصاء صحيحة، والتقديرات النموذجية تبالغ في الهجرة المعاكسة."
+   },
+   "basis": [
+    {
+     "channel": "Bloomberg Podcasts",
+     "title": {
+      "en": "The Economic Stakes of a Smaller America | Big Take",
+      "ar": "الرهانات الاقتصادية لأميركا أصغر | Big Take"
+     },
+     "date": "23 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=Ls3gnH3IJLY",
+     "speaker": {
+      "en": "Wendy Edelberg, Brookings senior fellow",
+      "ar": "ويندي إدلبرغ، باحثة أولى في بروكينغز"
+     },
+     "quote": {
+      "en": "We have very good evidence",
+      "ar": "لدينا أدلة جيدة جداً"
+     },
+     "at": "01:46",
+     "length": "18:11"
+    }
+   ]
+  },
+  {
+   "id": "20261223-R1-ukraine-zelenskyy-90bn-secured",
+   "time": "2026-12-23T00:25:39Z",
+   "round": "R1",
+   "theater": "ukraine",
+   "confidence": "moderate",
+   "head": {
+    "en": "Zelenskyy says Ukraine secured more than €90 billion in support this year, over €70 billion of it from the EU, a figure meant to show Moscow and Washington that Kyiv is financed into 2027 whatever US terms bring.",
+    "ar": "يقول زيلينسكي إن أوكرانيا أمّنت هذا العام أكثر من 90 مليار يورو من الدعم، منها أكثر من 70 ملياراً من الاتحاد الأوروبي، وهو رقم يُراد به إفهام موسكو وواشنطن أن كييف مموّلة حتى 2027 أياً تكن الشروط الأميركية."
+   },
+   "text": {
+    "en": "Addressing Ukraine's ambassadors in a video released by his office, President Volodymyr Zelenskyy said \"First, Ukraine retains the necessary support\" and that \"in total this year more than €90 billion has been secured for Ukraine,\" with over €70 billion from the EU. UATV reported that Ukraine has received nearly €10 billion in recent transfers and quoted a European Commission spokesperson putting cumulative EU aid at €266 billion. These are sums secured, not all disbursed. Our assessment: Europe's share now outweighs anything Washington is offering, which gives Kyiv room to resist a US guarantee conditioned on a Europe–Russia settlement. The alternative reading: commitments outrun disbursement, and winter power shortages, which Zelenskyy also acknowledged, matter more than the headline figure.",
+    "ar": "قال الرئيس فولوديمير زيلينسكي، في كلمة أمام السفراء الأوكرانيين نشرها مكتبه، «أولاً، تحتفظ أوكرانيا بالدعم اللازم»، وإنه «تم تأمين أكثر من 90 مليار يورو لأوكرانيا هذا العام إجمالاً»، منها أكثر من 70 ملياراً من الاتحاد الأوروبي. وأفادت قناة UATV بأن أوكرانيا تلقت نحو 10 مليارات يورو في التحويلات الأخيرة، ونقلت عن متحدث باسم المفوضية الأوروبية أن مجمل المساعدات الأوروبية بلغ 266 مليار يورو. هذه مبالغ مؤمَّنة لا مصروفة كلها. تقديرنا: باتت حصة أوروبا تفوق أي عرض أميركي، ما يمنح كييف هامشاً لرفض ضمانة أميركية مشروطة بتسوية أوروبية-روسية. القراءة البديلة: تتجاوز الالتزامات الصرف الفعلي، ونقص الكهرباء الشتوي الذي أقرّ به زيلينسكي أهم من الرقم الإجمالي."
+   },
+   "basis": [
+    {
+     "channel": "Office of the President of Ukraine",
+     "title": {
+      "en": "Volodymyr Zelenskyy's address to the annual meeting with Ukrainian ambassadors",
+      "ar": "كلمة فولوديمير زيلينسكي في الاجتماع السنوي مع السفراء الأوكرانيين"
+     },
+     "date": "22 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=3ZVN9MwaYvI",
+     "speaker": {
+      "en": "Volodymyr Zelenskyy, President of Ukraine",
+      "ar": "فولوديمير زيلينسكي، رئيس أوكرانيا"
+     },
+     "quote": {
+      "en": "In total this year more than €90 billion has been secured for Ukraine",
+      "ar": "تم تأمين أكثر من 90 مليار يورو لأوكرانيا هذا العام إجمالاً"
+     },
+     "at": "04:04",
+     "length": "26:50"
+    },
+    {
+     "channel": "UATV English",
+     "title": {
+      "en": "10 BILLION EUROS for Ukraine? EU boosts support for Kyiv as U.S. prepares 100 fighter jets",
+      "ar": "10 مليارات يورو لأوكرانيا؟ الاتحاد الأوروبي يعزّز دعمه لكييف"
+     },
+     "date": "23 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=dyJ4_ayY9bE",
+     "speaker": {
+      "en": "UATV narrator, citing European Commission spokesperson Thomas Regnier",
+      "ar": "راوي UATV نقلاً عن المتحدث باسم المفوضية الأوروبية توماس رينييه"
+     },
+     "quote": {
+      "en": "aid totaling €266 billion",
+      "ar": "مساعدات مجموعها 266 مليار يورو"
+     },
+     "at": "01:32",
+     "length": "6:09"
+    }
+   ],
+   "watch": {
+    "en": "The EU's first 2027 disbursement date, and whether Kyiv accepts or rejects the US guarantee terms before the Christmas pause.",
+    "ar": "موعد أول دفعة أوروبية لعام 2027، وهل تقبل كييف شروط الضمانة الأميركية أو ترفضها قبل هدنة الميلاد."
+   }
+  },
+  {
+   "id": "20261223-R1-russia-taylor-kushner-condition-deadlock",
+   "time": "2026-12-23T00:25:39Z",
+   "round": "R1",
+   "theater": "russia",
+   "confidence": "moderate",
+   "head": {
+    "en": "A former US ambassador to Kyiv says Europe's security structure already exists in NATO, so Kushner's condition that Europe first settle with Russia would give Moscow a say over European security and is likely to stall the US guarantee.",
+    "ar": "يقول سفير أميركي سابق في كييف إن البنية الأمنية لأوروبا قائمة أصلاً في حلف الناتو، فشرط كوشنر بأن تتفاهم أوروبا مع روسيا أولاً يمنح موسكو كلمة في أمن أوروبا ويرجّح تعطيل الضمانة الأميركية."
+   },
+   "text": {
+    "en": "On Times Radio, William B. Taylor, former US ambassador to Ukraine, said NATO is Europe's \"historic security structure\" and that tying a US guarantee to new arrangements with Russia would impose \"constraints on European security.\" He said he prefers a full Article 5-type commitment, an opinion rather than any US or NATO decision. No Christmas ceasefire has been confirmed by Moscow or Kyiv. Our assessment: the condition asks European capitals to negotiate their own force posture with Russia, which none has agreed to do, so the guarantee is likely to stay on paper while fighting continues. The alternative reading: Washington drops the condition once European financing for Kyiv is locked in.",
+    "ar": "قال ويليام ب. تايلور، السفير الأميركي السابق في أوكرانيا، على «تايمز راديو» إن حلف الناتو هو «البنية الأمنية التاريخية» لأوروبا، وإن ربط الضمانة الأميركية بترتيبات جديدة مع روسيا يفرض «قيوداً على الأمن الأوروبي». وقال إنه يفضّل التزاماً كاملاً على غرار المادة الخامسة، وهو رأي لا قرار أميركي أو أطلسي. ولم تؤكد موسكو أو كييف أي هدنة ميلادية. تقديرنا: يطلب الشرط من العواصم الأوروبية التفاوض مع روسيا على انتشار قواتها، وهو ما لم توافق عليه أي منها، فتبقى الضمانة حبراً على ورق فيما يستمر القتال. القراءة البديلة: تتخلى واشنطن عن الشرط متى تأمّن التمويل الأوروبي لكييف."
+   },
+   "basis": [
+    {
+     "channel": "Times Radio",
+     "title": {
+      "en": "'It Makes No Sense': Ex-US Ambassador Tears Apart Kushner's Ukraine Ultimatum",
+      "ar": "«لا معنى له»: سفير أميركي سابق يفنّد إنذار كوشنر بشأن أوكرانيا"
+     },
+     "date": "23 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=ak_uYVZVJM0",
+     "speaker": {
+      "en": "William B. Taylor, former US ambassador to Ukraine",
+      "ar": "ويليام ب. تايلور، السفير الأميركي السابق في أوكرانيا"
+     },
+     "quote": {
+      "en": "constraints on European security",
+      "ar": "قيود على الأمن الأوروبي"
+     },
+     "at": "02:30",
+     "length": "8:01"
+    }
+   ],
+   "watch": {
+    "en": "Kremlin and Kyiv statements on the 24–26 December pause, and any European reply to the Kushner condition at ministerial level.",
+    "ar": "تصريحات الكرملين وكييف بشأن هدنة 24-26 كانون الأول، وأي رد أوروبي على شرط كوشنر على المستوى الوزاري."
+   }
+  },
+  {
+   "id": "20261223-R1-europe-badenoch-3pct-dividing-line",
+   "time": "2026-12-23T00:25:39Z",
+   "round": "R1",
+   "theater": "europe",
+   "confidence": "moderate",
+   "head": {
+    "en": "The UK Conservative leader has made 3% of GDP for defence by 2030, funded by welfare cuts, her central charge against the government, turning defence spending into Britain's main fiscal dividing line.",
+    "ar": "جعلت زعيمة حزب المحافظين البريطاني إنفاق 3% من الناتج على الدفاع بحلول 2030، بتمويل من خفض الرعاية الاجتماعية، تهمتها الأساسية للحكومة، فتحوّل الإنفاق الدفاعي إلى خط الانقسام المالي الأول في بريطانيا."
+   },
+   "text": {
+    "en": "Speaking to Sky News' Deborah Haynes in Estonia after a trench exercise she called \"actually a terrifying experience,\" Kemi Badenoch said the Conservatives would \"get to 3% of GDP by 2030,\" paid for by welfare cuts, and said: \"I'm very concerned that the prime minister has the wrong priorities.\" Haynes noted the government would dispute her claims. Our assessment: by naming welfare as the source, the Conservatives force the government to choose between matching the defence figure and protecting social spending, a choice that sharpens as NATO allies are pressed for higher targets. The alternative reading: the government matches the pledge on a later date and the line loses force.",
+    "ar": "قالت كيمي بادينوك لمراسلة «سكاي نيوز» ديبورا هاينز في إستونيا، بعد تمرين في الخنادق وصفته بأنه «تجربة مرعبة فعلاً»، إن المحافظين سيصلون إلى «3% من الناتج المحلي بحلول 2030» بتمويل من خفض الإنفاق على الرعاية، وأضافت: «أنا قلقة جداً من أن رئيس الوزراء لديه أولويات خاطئة». وأشارت هاينز إلى أن الحكومة ستعترض على ادعاءاتها. تقديرنا: بتسمية الرعاية الاجتماعية مصدراً للتمويل، يجبر المحافظون الحكومة على الاختيار بين مجاراة الرقم الدفاعي وحماية الإنفاق الاجتماعي، وهو خيار يشتد مع الضغط على حلفاء الناتو لرفع أهدافهم. القراءة البديلة: تتبنى الحكومة التعهد بموعد لاحق فيفقد هذا الخط قوته."
+   },
+   "basis": [
+    {
+     "channel": "Sky News",
+     "title": {
+      "en": "Kemi Badenoch charges at Russian-style trenches in Estonia",
+      "ar": "كيمي بادينوك تقتحم خنادق على الطراز الروسي في إستونيا"
+     },
+     "date": "22 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=euKpTbpLmTQ",
+     "speaker": {
+      "en": "Kemi Badenoch, leader of the UK Conservative Party",
+      "ar": "كيمي بادينوك، زعيمة حزب المحافظين البريطاني"
+     },
+     "quote": {
+      "en": "get to 3% of GDP by 2030",
+      "ar": "الوصول إلى 3% من الناتج المحلي بحلول 2030"
+     },
+     "at": "01:08",
+     "length": "3:40"
+    }
+   ],
+   "watch": {
+    "en": "The government's defence spending path in its next fiscal statement.",
+    "ar": "مسار الإنفاق الدفاعي في البيان المالي المقبل للحكومة."
+   }
+  },
   {
    "id": "20261222-R3-lebanon-macron-eisenkot-call-after-maralago",
    "time": "2026-12-22T17:27:58Z",
@@ -7017,1170 +7803,6 @@
    "watch": {
     "en": "Whether the White House sets a date or condition for talks with Havana, or announces new measures beyond the Guantánamo exercise.",
     "ar": "ما إذا كان البيت الأبيض سيحدد موعداً أو شرطاً للمحادثات مع هافانا، أو يعلن إجراءات جديدة تتجاوز تمرين غوانتانامو."
-   }
-  },
-  {
-   "id": "20261220-R1-usa-trump-calls-override-expected",
-   "time": "2026-12-20T00:22:47Z",
-   "round": "R1",
-   "theater": "usa",
-   "confidence": "moderate",
-   "head": {
-    "en": "Trump is presenting Congress's override of his Epstein-files veto as a defeat he expected and a stand on principle, which limits the political cost while the Republican defections stay on the record.",
-    "ar": "يقدّم ترامب إسقاط الكونغرس للفيتو الذي استخدمه على ملفات إبستين بوصفه هزيمة كان يتوقعها وموقفاً مبدئياً، بما يحدّ من كلفتها السياسية فيما تبقى انشقاقات الجمهوريين مسجّلة."
-   },
-   "text": {
-    "en": "In a clip aired by C-SPAN, President Donald Trump called it an \"override we expected\", said \"expected that, but I had to do that\" and added \"But sometimes you have to do things.\" In a CBS News report on Republicans breaking with him, he said he is \"More popular now than I've ever been with the Republican party.\" Our assessment: calling the defeat foreseen turns a near-unanimous loss into a matter of principle and spares him an open fight with members he needs after the midterms; the popularity claim is his own and the votes do not bear it out. The alternative reading: by treating the outcome as settled, he signals he will not contest the law, leaving the fight over the records to the deadline and the courts.",
-    "ar": "في مقطع بثّته قناة C-SPAN، وصف الرئيس دونالد ترامب ما جرى بأنه «إسقاط كنا نتوقعه»، وقال: «توقعنا ذلك، لكن كان عليّ أن أفعل ذلك»، وأضاف: «لكن أحياناً عليك أن تفعل أموراً». وفي تقرير لشبكة CBS News عن انشقاق جمهوريين عنه، قال إنه «أكثر شعبية الآن من أي وقت مضى لدى الحزب الجمهوري». تقديرنا: وصف الهزيمة بأنها متوقعة يحوّل خسارة شبه إجماعية إلى مسألة مبدأ، ويجنّبه مواجهة علنية مع نواب يحتاج إليهم بعد الانتخابات النصفية؛ أما ادعاء الشعبية فهو له وحده ولا تسنده نتائج التصويت. القراءة البديلة: بالتعامل مع النتيجة على أنها محسومة، يلمّح إلى أنه لن يطعن في القانون، تاركاً المعركة على السجلات للمهلة القانونية وللقضاء."
-   },
-   "watch": {
-    "en": "Whether the Justice Department releases the records within the law's deadline, or whether the administration challenges the law in court.",
-    "ar": "ما إذا كانت وزارة العدل ستنشر السجلات ضمن المهلة التي يحددها القانون، أو ما إذا كانت الإدارة ستطعن فيه أمام القضاء."
-   },
-   "basis": [
-    {
-     "channel": "C-SPAN",
-     "title": {
-      "en": "President Trump Defends Veto",
-      "ar": "الرئيس ترامب يدافع عن الفيتو"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=yK7VRTDOukk",
-     "speaker": {
-      "en": "Donald Trump, President of the United States",
-      "ar": "دونالد ترامب، رئيس الولايات المتحدة"
-     },
-     "quote": {
-      "en": "expected that, but I had to do that",
-      "ar": "توقعنا ذلك، لكن كان عليّ أن أفعل ذلك"
-     },
-     "at": "00:45",
-     "length": "1:38"
-    },
-    {
-     "channel": "CBS News",
-     "title": {
-      "en": "Republicans break with Trump in Epstein files rebuke",
-      "ar": "جمهوريون ينشقّون عن ترامب في توبيخ بشأن ملفات إبستين"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=cQEL60ZSINg",
-     "speaker": {
-      "en": "Donald Trump, President of the United States",
-      "ar": "دونالد ترامب، رئيس الولايات المتحدة"
-     },
-     "quote": {
-      "en": "More popular now than I've ever been with the Republican party.",
-      "ar": "أكثر شعبية الآن من أي وقت مضى لدى الحزب الجمهوري."
-     },
-     "at": "00:36",
-     "length": "3:39"
-    }
-   ]
-  },
-  {
-   "id": "20261220-R1-usa-vance-concedes-midterms-sovereignty",
-   "time": "2026-12-20T00:22:47Z",
-   "round": "R1",
-   "theater": "usa",
-   "confidence": "moderate",
-   "head": {
-    "en": "Vice President Vance has publicly conceded a 'pretty tough' midterm result and is redefining the Trump movement as a sovereignty project, a line likely to frame the party's message through the next two years.",
-    "ar": "أقرّ نائب الرئيس فانس علناً بنتيجة «صعبة جداً» في الانتخابات النصفية، ويعيد تعريف حركة ترامب بوصفها مشروع سيادة، وهو خط يُرجَّح أن يؤطّر خطاب الحزب في العامين المقبلين."
-   },
-   "text": {
-    "en": "Speaking at Turning Point USA's AmericaFest, in remarks carried by Fox News, Vice President JD Vance spoke of \"one month after a pretty tough midterm election\" and said: \"What the Trump movement always represented ... It was sovereignty.\" Our assessment: an open admission of the setback by the administration's second figure is rare; tying the movement to an idea rather than to one leader gives Vance a platform that outlasts the President's term and fits a base facing a Democratic Senate. The passages do not show which policies he attached to the word, so this reading rests on framing alone. The alternative reading: a rally speech to a youth audience, not a change of line.",
-    "ar": "في كلمة أمام مؤتمر AmericaFest لمنظمة Turning Point USA، نقلتها قناة Fox News، تحدّث نائب الرئيس جي دي فانس عن مرور «شهر على انتخابات نصفية صعبة جداً»، وقال: «ما مثّلته حركة ترامب دائماً... كان السيادة». تقديرنا: اعتراف الرجل الثاني في الإدارة علناً بالانتكاسة أمر نادر؛ وربط الحركة بفكرة لا بزعيم واحد يمنح فانس منصة تتجاوز ولاية الرئيس وتلائم قاعدة تواجه مجلس شيوخ ديمقراطياً. لا تُظهر المقاطع السياسات التي ربطها بالكلمة، لذا تستند هذه القراءة إلى التأطير وحده. القراءة البديلة: خطاب تعبوي أمام جمهور شبابي، لا تغيير في الخط."
-   },
-   "watch": {
-    "en": "Whether Vance repeats the sovereignty line in policy terms, on trade, migration or foreign commitments, in his next interviews or speeches.",
-    "ar": "ما إذا كان فانس سيكرر خط السيادة بصيغة سياسات، في التجارة أو الهجرة أو الالتزامات الخارجية، في مقابلاته أو خطاباته المقبلة."
-   },
-   "basis": [
-    {
-     "channel": "Fox News",
-     "title": {
-      "en": "WATCH: Vice President JD Vance delivers remarks at TPUSA's AmericaFest",
-      "ar": "شاهد: نائب الرئيس جي دي فانس يلقي كلمة في مؤتمر AmericaFest لمنظمة TPUSA"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=jtDgqVUIGII",
-     "speaker": {
-      "en": "JD Vance, Vice President of the United States",
-      "ar": "جي دي فانس، نائب رئيس الولايات المتحدة"
-     },
-     "quote": {
-      "en": "one month after a pretty tough midterm election",
-      "ar": "بعد شهر على انتخابات نصفية صعبة جداً"
-     },
-     "at": "00:16",
-     "length": "41:57"
-    }
-   ]
-  },
-  {
-   "id": "20261220-R1-iran-pressure-case-before-mar-a-lago",
-   "time": "2026-12-20T00:22:47Z",
-   "round": "R1",
-   "theater": "iran",
-   "confidence": "low",
-   "head": {
-    "en": "Ahead of the 22 December Trump–Eisenkot meeting, pro-administration voices on Fox News credit economic pressure on Iran, an argument for keeping the blockade as the main instrument with a strike held as leverage.",
-    "ar": "قبيل لقاء ترامب وآيزنكوت في 22 كانون الأول، تنسب أصوات مؤيدة للإدارة على قناة Fox News الفضل إلى الضغط الاقتصادي على إيران، وهي حجة لإبقاء الحصار أداةً رئيسية مع الاحتفاظ بالضربة ورقةَ ضغط."
-   },
-   "text": {
-    "en": "On Fox News, in a segment headlined as Trump vowing to 'finish the job' in Iran, host Kayleigh McEnany said \"All this as President Trump is expected to meet\", her expectation of the coming meeting, not a confirmed outcome. Gordon Sondland, former US ambassador to the EU, said: \"I think the economic strangulation has been extraordinary.\" Our assessment: Sondland holds no office, but the case that the squeeze is working gives Trump grounds to keep the blockade at the centre at Mar-a-Lago and to treat a strike as leverage rather than a decision. The alternative reading, carried in reports that a Kuh-e Kolang strike tops the agenda, is that the pressure argument prepares the ground for force.",
-    "ar": "على قناة Fox News، وفي فقرة عنوانها أن ترامب يتعهد «بإنهاء المهمة» في إيران، قالت المذيعة كايلي ماكناني: «كل هذا فيما يُتوقع أن يلتقي الرئيس ترامب»، وهو توقّعها للقاء المقبل لا نتيجة مؤكدة. وقال غوردون سوندلاند، السفير الأميركي السابق لدى الاتحاد الأوروبي: «أعتقد أن الخنق الاقتصادي كان استثنائياً». تقديرنا: لا يشغل سوندلاند أي منصب، لكن القول إن الضغط يؤتي ثماره يمنح ترامب مسوّغاً لإبقاء الحصار في صلب محادثات مارالاغو، والتعامل مع الضربة كورقة ضغط لا كقرار. القراءة البديلة، الواردة في تقارير تضع ضربة على موقع كوه كلنك في رأس جدول الأعمال، هي أن حجة الضغط تمهّد للجوء إلى القوة."
-   },
-   "watch": {
-    "en": "The readouts of the 22 December Mar-a-Lago meeting: whether they speak of a strike, tighter enforcement of the blockade, or talks with Tehran.",
-    "ar": "بيانات لقاء مارالاغو في 22 كانون الأول: هل تتحدث عن ضربة، أم عن تشديد تطبيق الحصار، أم عن مفاوضات مع طهران."
-   },
-   "basis": [
-    {
-     "channel": "Fox News",
-     "title": {
-      "en": "Trump vows to 'FINISH THE JOB' in Iran",
-      "ar": "ترامب يتعهد «بإنهاء المهمة» في إيران"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=q-5b41ycHLE",
-     "speaker": {
-      "en": "Gordon Sondland, former US ambassador to the EU",
-      "ar": "غوردون سوندلاند، السفير الأميركي السابق لدى الاتحاد الأوروبي"
-     },
-     "quote": {
-      "en": "I think the economic strangulation has been extraordinary.",
-      "ar": "أعتقد أن الخنق الاقتصادي كان استثنائياً."
-     },
-     "at": "01:23",
-     "length": "3:51"
-    }
-   ]
-  },
-  {
-   "id": "20261220-R1-ukraine-christmas-pause-leaves-grid-war",
-   "time": "2026-12-20T00:22:47Z",
-   "round": "R1",
-   "theater": "ukraine",
-   "confidence": "moderate",
-   "head": {
-    "en": "The Christmas pause both sides are due to observe is taking shape as a limited halt that does not settle the strikes on Ukraine's power supply, so civilians enter the holiday without electricity whatever happens at the front.",
-    "ar": "تتشكّل هدنة عيد الميلاد التي يُفترض أن يلتزمها الطرفان كتوقف محدود لا يحسم الضربات على إمدادات الكهرباء في أوكرانيا، فيدخل المدنيون العيد بلا كهرباء أياً يكن ما يجري على الجبهة."
-   },
-   "text": {
-    "en": "In its 19 December evening bulletin, Euronews reported, \"Just ahead of the expected Christmas\" pause, that \"Critical infrastructure was also damaged\" and that \"Both sides are due to pause fighting\", attributing limits on its scope to the Kremlin spokesperson. WION reported fresh strikes on both sides \"as diplomatic efforts continue\", and a resident of Kramatorsk said: \"There is no electricity.\" Our assessment: both outlets describe the pause as expected or proposed, not observed, and its scope is set by Moscow's spokesperson; that rewards whoever hits energy targets in the days before it, and the test is whether those targets are covered. The alternative reading: a narrow pause that holds could still open the way to a wider truce.",
-    "ar": "في نشرتها المسائية في 19 كانون الأول، أفادت قناة Euronews، «قبيل هدنة عيد الميلاد المتوقعة»، بأن «البنية التحتية الحيوية تضررت أيضاً» وبأن «من المقرر أن يوقف الطرفان القتال»، ونسبت تحديد نطاق الهدنة إلى المتحدث باسم الكرملين. وأفادت قناة WION بضربات جديدة لدى الطرفين «فيما تستمر الجهود الدبلوماسية»، وقال أحد سكان كراماتورسك: «لا توجد كهرباء». تقديرنا: تصف القناتان الهدنة بأنها متوقعة أو مقترحة لا قائمة فعلاً، ونطاقها يحدده متحدث موسكو؛ وهذا يكافئ من يضرب أهداف الطاقة في الأيام التي تسبقها، والاختبار هو ما إذا كانت هذه الأهداف مشمولة بها. القراءة البديلة: هدنة ضيقة تصمد قد تفتح الطريق مع ذلك أمام هدنة أوسع."
-   },
-   "watch": {
-    "en": "Whether the pause, when it starts, covers strikes on energy infrastructure, and whether either side reports grid attacks during it.",
-    "ar": "ما إذا كانت الهدنة، عند بدئها، تشمل الضربات على منشآت الطاقة، وما إذا كان أي من الطرفين سيبلّغ عن هجمات على الشبكة خلالها."
-   },
-   "basis": [
-    {
-     "channel": "euronews",
-     "title": {
-      "en": "Latest news bulletin | December 19th, 2026 – Evening",
-      "ar": "آخر نشرة إخبارية | 19 كانون الأول 2026 – المساء"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=tCppw1zkHVc",
-     "speaker": {
-      "en": "Euronews narrator",
-      "ar": "معلّق Euronews"
-     },
-     "quote": {
-      "en": "Both sides are due to pause fighting",
-      "ar": "من المقرر أن يوقف الطرفان القتال"
-     },
-     "at": "00:49",
-     "length": "4:44"
-    },
-    {
-     "channel": "WION",
-     "title": {
-      "en": "Fresh Strikes Hit Russia & Ukraine as Peace Efforts Continue | WION Pulse",
-      "ar": "ضربات جديدة تطال روسيا وأوكرانيا مع استمرار جهود السلام"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=VkknkCgLHgg",
-     "speaker": {
-      "en": "Resident of Kramatorsk",
-      "ar": "أحد سكان كراماتورسك"
-     },
-     "quote": {
-      "en": "There is no electricity.",
-      "ar": "لا توجد كهرباء."
-     },
-     "at": "01:55",
-     "length": "2:51"
-    }
-   ]
-  },
-  {
-   "id": "20261219-R3-lebanon-geagea-state-not-shia",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "lebanon",
-   "confidence": "moderate",
-   "head": {
-    "en": "Geagea is recasting the street crisis as the state against an armed organisation, not against the Shia, which aims to strip Hezbollah of communal cover before its Sunday rally if the army moves to reopen roads.",
-    "ar": "يعيد جعجع صياغة أزمة الشارع على أنها مواجهة بين الدولة وتنظيم مسلّح لا بين الدولة والشيعة، بما يهدف إلى نزع الغطاء الطائفي عن حزب الله قبل تجمّع الأحد إذا تحرّك الجيش لفتح الطرق."
-   },
-   "text": {
-    "en": "In a speech carried by HMG Boost, Lebanese Forces leader Samir Geagea called the airport road \"the main artery of the country\", said the state is pursuing \"an outlaw armed organization, not the Shia\", whom he called an essential component of the country, and rejected Hezbollah's \"defending our existence\" slogan as false. He pointed to Iran's allies in Iraq and Yemen as defending Iran's interests rather than any community, and said the state cannot cater to 10% of Lebanese while 4 million suffer. Our assessment: separating the community from the organisation lowers the sectarian cost of using the army; it works only if Amal stays out of Sunday's mobilisation. The alternative reading: the army command will still avoid force before the holiday return.",
-    "ar": "في كلمة بثّتها قناة HMG Boost، وصف رئيس حزب القوات اللبنانية سمير جعجع طريق المطار بأنه «الشريان الرئيسي للبلد»، وقال إن الدولة تلاحق «تنظيماً مسلحاً خارجاً على القانون لا الشيعة» الذين وصفهم بأنهم مكوّن أساسي في البلد، ورفض شعار «الدفاع عن الوجود» معتبراً إياه مغلوطاً. واستشهد بحلفاء إيران في العراق واليمن بوصفهم يدافعون عن مصالح إيران لا عن أي طائفة، وقال إن الدولة لا يمكنها مراعاة 10% من اللبنانيين وترك 4 ملايين يعانون. تقديرنا: الفصل بين الطائفة والتنظيم يخفّض الكلفة الطائفية لاستخدام الجيش، لكنه لا ينجح إلا إذا بقيت حركة أمل خارج تعبئة الأحد. القراءة البديلة: ستتجنب قيادة الجيش القوة قبل عودة المغتربين في الأعياد."
-   },
-   "basis": [
-    {
-     "channel": "HMG Boost",
-     "title": {
-      "en": "Samir Geagea: the army is not powerless and is stronger than the party, and we will not allow the state's decisions to be brought down",
-      "ar": "سمير جعجع: الجيش ليس عاجزاً وأقوى من الحزب .. ولن نسمح بإسقاط قرارات الدولة"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=h5sYFPkW4-E",
-     "speaker": {
-      "en": "Samir Geagea, Lebanese Forces leader",
-      "ar": "سمير جعجع، رئيس حزب القوات اللبنانية"
-     },
-     "quote": {
-      "en": "This slogan of 'defending our existence' is false, not right, does not match reality",
-      "ar": "هذه الشعار دفعا عن وجودة، هذه الشعار مغلوط، هذه الشعار مش مسبوط، ما بتلاقم مع الوقع"
-     },
-     "at": "15:24",
-     "length": "16:54"
-    }
-   ],
-   "watch": {
-    "en": "Whether the army reopens the airport road before or after Hezbollah's Riad al-Solh rally on Sunday 20 December, and whether Amal officials appear there.",
-    "ar": "ما إذا كان الجيش سيفتح طريق المطار قبل تجمّع حزب الله في رياض الصلح الأحد 20 كانون الأول أو بعده، وما إذا كان مسؤولو أمل سيحضرون."
-   }
-  },
-  {
-   "id": "20261219-R3-lebanon-intimidation-deters-force",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "lebanon",
-   "confidence": "moderate",
-   "head": {
-    "en": "Hezbollah's warnings against any force outside Resolution 1701 may keep European states from joining a post-UNIFIL presence, Annahar's Nabil Bou Monsef argues, leaving the south with liaison tasks instead of troops.",
-    "ar": "قد تُبعد تحذيرات حزب الله من أي قوة خارج القرار 1701 الدول الأوروبية عن المشاركة في حضور ما بعد اليونيفيل، بحسب نبيل بو منصف من «النهار»، فيبقى الجنوب أمام مهام ارتباط بدل قوات."
-   },
-   "text": {
-    "en": "On LBCI's Nharkom Said, Nabil Bou Monsef, deputy editor-in-chief of Annahar, said a multinational force \"may not be formed because of intimidation against it by Hezbollah\". He cited Annahar's report that Christian and Sunni circles refused to be drawn into a street-against-street confrontation before Sunday's rally, and said the security forces are strained by continuous mobilisation. Our assessment: Sunday's rally is also a message to capitals weighing troop contributions; a rally without clashes eases European hesitation, an attempt on state institutions shrinks the post-UNIFIL track to US-led coordination. The alternative reading: European reluctance turns more on mandate and money than on Hezbollah's threats.",
-    "ar": "قال نبيل بو منصف، نائب رئيس تحرير «النهار»، في برنامج «نهاركم سعيد» على LBCI، إن القوة المتعددة الجنسيات «ربما لا تتشكّل لأن هناك تهويلاً عليها من حزب الله». واستند إلى تقرير لـ«النهار» عن رفض أوساط مسيحية وسنية الانجرار إلى مواجهة شارع مقابل شارع قبل تجمّع الأحد، وقال إن القوى الأمنية مُنهكة بالاستنفار المتواصل. تقديرنا: تجمّع الأحد رسالة أيضاً إلى العواصم التي تدرس المساهمة بقوات؛ فمرور التجمّع بلا صدامات يخفّف التردد الأوروبي، أما المسّ بمؤسسات الدولة فيقلّص مسار ما بعد اليونيفيل إلى تنسيق تقوده واشنطن. القراءة البديلة: يرتبط التردد الأوروبي بالتفويض والتمويل أكثر من تهديدات الحزب."
-   },
-   "basis": [
-    {
-     "channel": "LBCI Lebanon",
-     "title": {
-      "en": "Nharkom Said, 19 December 2026: the Security Council resolution and the latest field and political developments",
-      "ar": "Nharkom Said December 19,2026 - قرار مجلس الأمن وأخر التطورات الميدانية والسياسية"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=D4jLcDnl-Ms",
-     "speaker": {
-      "en": "Nabil Bou Monsef, deputy editor-in-chief of Annahar",
-      "ar": "نبيل بو منصف، نائب رئيس تحرير «النهار»"
-     },
-     "quote": {
-      "en": "this multinational force may not be formed because of intimidation against it by Hezbollah",
-      "ar": "ربما ما ما تتشكل لأنه في تهويل عليها من حزب الله"
-     },
-     "at": "23:55",
-     "length": "82:46"
-    }
-   ],
-   "watch": {
-    "en": "Macron's talks in Beirut from 21 December, and whether any European state publicly offers troops for a presence after UNIFIL.",
-    "ar": "محادثات ماكرون في بيروت ابتداءً من 21 كانون الأول، وما إذا كانت أي دولة أوروبية ستعرض علناً قوات لحضور ما بعد اليونيفيل."
-   }
-  },
-  {
-   "id": "20261219-R3-lebanon-tripartite-channel",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "lebanon",
-   "confidence": "moderate",
-   "head": {
-    "en": "Israel's army is preparing a three-way channel with the UN and the Lebanese army for a phased UN drawdown, LBCI reports, while Israel fears Trump will press Eisenkot on Syria withdrawal and Lebanon on 22 December.",
-    "ar": "يستعد الجيش الإسرائيلي للتعامل مع انسحاب أممي مرحلي عبر قناة ثلاثية مع الأمم المتحدة والجيش اللبناني، بحسب مراسلة LBCI في حيفا، فيما تخشى إسرائيل أن يطلب ترامب من آيزنكوت في 22 كانون الأول انسحاباً من سوريا وترتيبات بشأن لبنان."
-   },
-   "text": {
-    "en": "Reporting for LBCI from Haifa, correspondent Amal Shehadeh said Israeli military officials are preparing for UN forces to stay and withdraw in phases, through \"a tripartite coordination mechanism between the Israeli military, the UN, and the Lebanese army\". She said the Lebanon front featured in CENTCOM commander Brad Cooper's meetings with Prime Minister Gadi Eisenkot, Defence Minister Avigdor Lieberman and Chief of Staff Eyal Zamir, and that Israel fears Trump may propose an early withdrawal from Syria and arrangements on Lebanon. Our assessment: a three-way channel gives Israel a direct operational line to the Lebanese army without a monitoring force; Beirut's test is whether that channel is tied to withdrawal dates or only to security incidents.",
-    "ar": "أفادت مراسلة LBCI في حيفا أمال شحادة بأن مسؤولين عسكريين إسرائيليين يستعدون لبقاء القوات الدولية وانسحابها على مراحل، عبر «آلية تنسيق ثلاثية بين الجيش الإسرائيلي والأمم المتحدة والجيش اللبناني». وقالت إن ملف الجبهة اللبنانية حضر في اجتماعات قائد القيادة المركزية الأميركية براد كوبر مع رئيس الحكومة غادي آيزنكوت ووزير الدفاع أفيغدور ليبرمان ورئيس الأركان إيال زامير، وإن إسرائيل تتخوّف من أن يطرح ترامب انسحاباً قريباً من سوريا وتسويات تجاه لبنان. تقديرنا: تمنح القناة الثلاثية إسرائيل خطاً عملياتياً مباشراً مع الجيش اللبناني من دون قوة مراقبة؛ واختبار بيروت هو ربط هذه القناة بمواعيد انسحاب لا بالحوادث الأمنية وحدها."
-   },
-   "basis": [
-    {
-     "channel": "LBCI Lebanon",
-     "title": {
-      "en": "Nharkom Said, 19 December 2026: the Security Council resolution and the latest field and political developments",
-      "ar": "Nharkom Said December 19,2026 - قرار مجلس الأمن وأخر التطورات الميدانية والسياسية"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=D4jLcDnl-Ms",
-     "speaker": {
-      "en": "Amal Shehadeh, LBCI correspondent in Haifa",
-      "ar": "أمال شحادة، مراسلة LBCI في حيفا"
-     },
-     "quote": {
-      "en": "establishing a tripartite coordination mechanism between the Israeli military, the UN, and the Lebanese army",
-      "ar": "انشاء عالية تنسيق ثلاثية بين الجيش الإسرائيلي والأمم المتحدة والجيش اللبناني"
-     },
-     "at": "06:21",
-     "length": "82:46"
-    }
-   ],
-   "watch": {
-    "en": "Any mention of Lebanon or Syria in Trump's and Eisenkot's remarks at Mar-a-Lago on 22 December.",
-    "ar": "أي ذكر للبنان أو سوريا في تصريحات ترامب وآيزنكوت في مارالاغو في 22 كانون الأول."
-   }
-  },
-  {
-   "id": "20261219-R3-lebanon-2844-holding-text",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "lebanon",
-   "confidence": "moderate",
-   "head": {
-    "en": "Resolution 2844 is a holding text rather than a Lebanese win: it leaves the framework agreement without binding force and defers the real decision on a UN presence in the south to March, analyst Ali Murad argues.",
-    "ar": "القرار 2844 نصّ انتقالي لا انتصار لبناني: يترك اتفاق الإطار بلا قوة ملزمة ويرجئ القرار الفعلي بشأن الحضور الأممي في الجنوب إلى آذار، بحسب المحلل علي مراد."
-   },
-   "text": {
-    "en": "On Al Jadeed, analyst Ali Murad called 2844 \"a transitional resolution\" because what the UN presence in south Lebanon will be must be settled in March. He said the framework agreement is mentioned only in the preamble and \"did not take legal force like Resolution 1701\", and that official Lebanon had sought UNIFIL's extension but did not concede on refusing to entrench occupation. On France 24, a UNIFIL official said many villages near the Blue Line \"are completely destroyed\". Our assessment: because the framework lacks 1701's legal weight, Beirut keeps withdrawal as its legal anchor while Washington keeps disarmament as its sequence; the March decision is where that gap will be priced.",
-    "ar": "قال المحلل علي مراد على قناة «الجديد» إن 2844 «قرار انتقالي» لأن مسألة شكل الحضور الأممي في جنوب لبنان يجب أن تُحسم في آذار. وأضاف أن اتفاق الإطار ورد في الديباجة فقط و«لم يأخذ قيمة قانونية مثل القرار 1701»، وأن لبنان الرسمي كان يطالب بتمديد اليونيفيل لكنه لم يتنازل عن رفض تكريس الاحتلال. وقال مسؤول في اليونيفيل لقناة «فرانس 24» إن كثيراً من القرى القريبة من الخط الأزرق «مدمّرة بالكامل». تقديرنا: لأن اتفاق الإطار يفتقر إلى الوزن القانوني للقرار 1701، تحتفظ بيروت بالانسحاب مرجعاً قانونياً، وتحتفظ واشنطن بنزع السلاح تسلسلاً؛ وقرار آذار هو حيث ستُسعَّر هذه الفجوة."
-   },
-   "basis": [
-    {
-     "channel": "AL Jadeed News",
-     "title": {
-      "en": "Ali Murad: the Security Council resolution is not a diplomatic victory for Lebanon",
-      "ar": "علي مراد:  قرار مجلس الأمن لا يعد انتصارًا دبلوماسيا للبنان"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=-q8qlxOJdKs",
-     "speaker": {
-      "en": "Ali Murad, analyst",
-      "ar": "علي مراد، محلل سياسي"
-     },
-     "quote": {
-      "en": "meaning it did not take legal force like Resolution 1701",
-      "ar": "يعني لم ياخذ قيمه قانونيه مثل القرار 1701"
-     },
-     "at": "01:24",
-     "length": "3:42"
-    },
-    {
-     "channel": "France 24 English",
-     "title": {
-      "en": "United Nations Security Council backs phased UNIFIL exit from Lebanon",
-      "ar": "مجلس الأمن الدولي يؤيد خروجاً مرحلياً لليونيفيل من لبنان"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=HXn2y4G4ue0",
-     "speaker": {
-      "en": "UNIFIL official (unnamed)",
-      "ar": "مسؤول في اليونيفيل (لم يُذكر اسمه)"
-     },
-     "quote": {
-      "en": "Many of the villages particularly those close to the blue line are completely destroyed.",
-      "ar": "كثير من القرى، ولا سيما القريبة من الخط الأزرق، مدمّرة بالكامل."
-     },
-     "at": "00:30",
-     "length": "1:33"
-    }
-   ],
-   "watch": {
-    "en": "Whether Beirut submits a written request for a successor UN role before the Council's March decision.",
-    "ar": "ما إذا كانت بيروت ستقدّم طلباً مكتوباً لدور أممي بديل قبل قرار المجلس في آذار."
-   }
-  },
-  {
-   "id": "20261219-R3-lebanon-deterrence-ended-land-for-weapons",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "lebanon",
-   "confidence": "moderate",
-   "head": {
-    "en": "Ali Murad argues the 2026 war ended Hezbollah's deterrence from Lebanon, so even an internal power grab would worsen the south; he urges handing the weapons file to the state negotiator for land.",
-    "ar": "يرى علي مراد أن حرب 2026 أنهت قدرة حزب الله على ردع إسرائيل من لبنان، وأن أي انقلاب داخلي سيزيد وضع الجنوب سوءاً، ويدعو الحزب إلى وضع ملف سلاحه في يد المفاوض اللبناني مقابل الأرض."
-   },
-   "text": {
-    "en": "On Al Jadeed, Murad said the UN resolutions and the ground reality are \"the result of a military defeat suffered by Hezbollah from 2023 until now\", that \"any military battle will lose us more than it gains us\", and that after the 2026 war \"it is no longer possible to launch rockets from Lebanon into Israel\". He said even a move beyond May 7 would leave the south worse, and claimed, without a source, that Israel has no more than 50 soldiers there. Our assessment: the argument moves the debate from whether Hezbollah disarms to what Lebanon gets for it; it gains weight if Amal keeps away from Sunday's rally. The alternative reading: Hezbollah will treat the rally as proof that the street can still set terms.",
-    "ar": "قال مراد على قناة «الجديد» إن القرارات الأممية والواقع على الأرض «نتيجة هزيمة عسكرية من الـ23 لهلق مُني بها حزب الله»، وإن «أي معركة عسكرية رح تخسّرنا أكثر مما تربّحنا»، وإنه بعد حرب 2026 «لم يعد بالإمكان إطلاق صواريخ من لبنان إلى إسرائيل». وقال إن خطوة «أكثر من سبعة أيار» لن تغيّر شيئاً في الجنوب «لا بل أسوأ»، وأكّد من دون ذكر مصدر أن إسرائيل لا تنشر هناك أكثر من 50 جندياً. تقديرنا: ينقل هذا الطرح النقاش من مسألة نزع سلاح الحزب إلى ما يحصل عليه لبنان في المقابل؛ ويكتسب وزناً إذا بقيت أمل بعيدة عن تجمّع الأحد. القراءة البديلة: سيتعامل الحزب مع التجمّع على أنه دليل على أن الشارع ما زال يفرض الشروط."
-   },
-   "basis": [
-    {
-     "channel": "AL Jadeed News",
-     "title": {
-      "en": "Ali Murad: we need a three-way equation of weapons in return for Israeli withdrawal, or the south stays in Israel's grip",
-      "ar": "علي مراد: نحن بحاجة إلى معادلة ثلاثية مقابل السلاح والانسحاب الإسرائيلي وإلا فالجنوب بقبضة اسرائيل"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=j4sCV2VraO4",
-     "speaker": {
-      "en": "Ali Murad, analyst",
-      "ar": "علي مراد، محلل سياسي"
-     },
-     "quote": {
-      "en": "any military battle will lose us more than it gains us",
-      "ar": "اي معركه عسكريه رح تخسرنا اكثر من تربحنا"
-     },
-     "at": "02:37",
-     "length": "4:45"
-    },
-    {
-     "channel": "AL Jadeed News",
-     "title": {
-      "en": "Ali Murad: even if the party went further than 7 May, the south's reality would not change but grow worse",
-      "ar": "علي مراد: حتى لو أقدم الحزب على ما هو أخطر من 7 أيار فإن واقع الجنوب لن يتغير بل سيزداد سوءًا"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=VptZkCGyTSE",
-     "speaker": {
-      "en": "Ali Murad, analyst",
-      "ar": "علي مراد، محلل سياسي"
-     },
-     "quote": {
-      "en": "it is no longer possible to launch rockets from Lebanon into Israel, meaning the deterrence equation has ended",
-      "ar": "لم يعد بالامكان اطلاق صواريخ من لبنان الى اسرائيل يعني انتهت معادلة الردع"
-     },
-     "at": "04:03",
-     "length": "4:19"
-    }
-   ],
-   "watch": {
-    "en": "Whether Naim Qassem's speech at the 20 December rally mentions the Lebanese negotiator or the weapons file.",
-    "ar": "ما إذا كان خطاب نعيم قاسم في تجمّع 20 كانون الأول سيتطرّق إلى المفاوض اللبناني أو ملف السلاح."
-   }
-  },
-  {
-   "id": "20261219-R3-saudi-houthi-solidarity-fire",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "saudi",
-   "confidence": "low",
-   "head": {
-    "en": "The Houthis are tying missile fire toward Saudi Arabia to Hezbollah's fight in Lebanon, but Ambassador Ezzedine al-Asbahi argues Iran's network is retreating and that a Houthi push on Taiz would be its 'final graveyard'.",
-    "ar": "يربط الحوثيون إطلاق الصواريخ باتجاه السعودية بمعركة حزب الله في لبنان، لكن السفير عز الدين الأصبحي يرى أن شبكة إيران في تراجع وأن تقدّم الحوثيين نحو تعز سيكون «مقبرتها الأخيرة»."
-   },
-   "text": {
-    "en": "Annahar's programme opened on the Houthis launching missiles toward Saudi Arabia and declaring them in solidarity with Hezbollah. Speaking from Rabat, Ambassador Ezzedine al-Asbahi said Iran's project has \"ended in Syria\", is retreating in Lebanon and Iraq, and in Yemen is \"catching its last breaths\", adding that \"going to Taiz is a final graveyard for the Iranian project\". Our assessment: the solidarity label turns Saudi territory into a pressure point on the Lebanese file at no cost to Hezbollah; whether that retreat is real will show in Taiz, where a Houthi offensive would test Riyadh's restraint. The alternative reading: the Houthis are signalling to Tehran, not changing their own calculus.",
-    "ar": "افتتح برنامج «النهار» حلقته بإطلاق الحوثيين صواريخ باتجاه السعودية وإعلانهم أنها تضامن مع حزب الله. وقال السفير عز الدين الأصبحي من الرباط إن المشروع الإيراني «انتهى في سوريا» ويتراجع في لبنان والعراق، وإنه في اليمن «يلتقط أنفاسه الأخيرة»، مضيفاً أن «الذهاب إلى تعز مقبرة أخيرة للمشروع الإيراني». تقديرنا: تحوّل صفة التضامن الأراضي السعودية إلى نقطة ضغط على الملف اللبناني من دون كلفة على الحزب؛ وحقيقة التراجع ستظهر في تعز، حيث يختبر أي هجوم حوثي ضبط النفس السعودي. القراءة البديلة: يوجّه الحوثيون رسالة إلى طهران من دون تغيير حساباتهم."
-   },
-   "basis": [
-    {
-     "channel": "Annahar",
-     "title": {
-      "en": "Iran and its arms: the last dance?",
-      "ar": "إيران والأذرع… الرقصة الأخيرة؟"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=rlPlUmOMUgw",
-     "speaker": {
-      "en": "Ambassador Ezzedine al-Asbahi",
-      "ar": "السفير عز الدين الأصبحي"
-     },
-     "quote": {
-      "en": "Because going to Taiz is a final graveyard for the Iranian project, by the way, and not only for the Houthi project.",
-      "ar": "لان الذهاب الى تعز هي مقبرة اخيرة للمشروع الايراني بالمناسبة، وليس فقط للمشروع الحوثي."
-     },
-     "at": "09:40",
-     "length": "25:56"
-    }
-   ],
-   "watch": {
-    "en": "Any Houthi ground move on Taiz and any Saudi response to the missiles.",
-    "ar": "أي تحرّك بري حوثي نحو تعز وأي ردّ سعودي على الصواريخ."
-   }
-  },
-  {
-   "id": "20261219-R3-israel-kolang-on-mar-a-lago-agenda",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "israel",
-   "confidence": "moderate",
-   "head": {
-    "en": "A new US strike on Iran's Kuh-e Kolang underground site is reported to top the 22 December Trump–Eisenkot agenda; Eisenkot has told Trump Israel would join a broad US strike aimed at the nuclear threat, not the regime.",
-    "ar": "تفيد تقارير بأن ضربة أميركية جديدة لموقع «كوه كلنك» الإيراني تحت الأرض تتصدّر جدول لقاء ترامب وآيزنكوت في 22 كانون الأول؛ وكان آيزنكوت قد أبلغ ترامب أن إسرائيل ستشارك في ضربة أميركية واسعة هدفها الخطر النووي لا النظام."
-   },
-   "text": {
-    "en": "Reporting from Haifa for Iran International, correspondent Ashkan Safaei cited Axios and Israel's Channel 12, quoting informed Israeli and US officials, that Trump's national security team is weighing \"a new military strike on the Islamic Republic, specifically and most importantly Kuh-e Kolang\" and the nuclear stockpile hidden there, although Eisenkot's office calls the meeting introductory. He said Eisenkot had told Trump that Israel would join a broad US strike, and that his aim is to remove the nuclear threat rather than topple the regime. Our assessment: these are second-hand reports; if accurate, Mar-a-Lago becomes a targeting consultation in which Israel partners a US decision rather than initiating one. The alternative reading: the leaks are pressure on Tehran while talks are frozen.",
-    "ar": "نقل مراسل «إيران إنترناشونال» في حيفا أشكان صفائي عن «أكسيوس» والقناة 12 الإسرائيلية، استناداً إلى مسؤولين إسرائيليين وأميركيين مطّلعين، أن فريق الأمن القومي لترامب يدرس «ضربة عسكرية جديدة للجمهورية الإسلامية، تحديداً وقبل كل شيء كوه كلنك» ومخزون اليورانيوم المخبّأ فيه، رغم أن مكتب آيزنكوت يصف اللقاء بالتعارفي. وقال إن آيزنكوت أبلغ ترامب أن إسرائيل ستشارك في أي ضربة أميركية واسعة، وإن هدفه إزالة الخطر النووي لا إسقاط النظام. تقديرنا: هذه تقارير منقولة؛ وإن صحّت يصبح لقاء مارالاغو تشاوراً على الأهداف تكون فيه إسرائيل شريكة في قرار أميركي لا صاحبة المبادرة. القراءة البديلة: التسريبات ضغط على طهران في ظل تجمّد المحادثات."
-   },
-   "basis": [
-    {
-     "channel": "Iran International",
-     "title": {
-      "en": "Axios: war with Iran will be the first priority of the Trump–Eisenkot meeting",
-      "ar": "أكسيوس: الحرب مع إيران ستكون الأولوية الأولى للقاء ترامب وآيزنكوت"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=KAZnO7XKEnc",
-     "speaker": {
-      "en": "Ashkan Safaei, Iran International correspondent in Haifa",
-      "ar": "أشكان صفائي، مراسل «إيران إنترناشونال» في حيفا"
-     },
-     "quote": {
-      "en": "namely a new military strike on the Islamic Republic, specifically and most importantly Kuh-e Kolang",
-      "ar": "أي ضربة عسكرية جديدة للجمهورية الإسلامية، تحديداً والأهم من كل شيء كوه كلنك"
-     },
-     "at": "01:56",
-     "length": "3:54"
-    }
-   ],
-   "watch": {
-    "en": "Trump's and Eisenkot's public remarks on Iran at Mar-a-Lago on 22 December.",
-    "ar": "تصريحات ترامب وآيزنكوت العلنية بشأن إيران في مارالاغو في 22 كانون الأول."
-   }
-  },
-  {
-   "id": "20261219-R3-israel-us-rift-generational",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "israel",
-   "confidence": "low",
-   "head": {
-    "en": "An Israeli commentator warns that the rift with the United States over Gaza is generational and more dangerous than most Israelis grasp, so Eisenkot's Washington task is managing American opinion, not only Trump.",
-    "ar": "يحذّر معلّق إسرائيلي من أن الشرخ مع الولايات المتحدة بسبب غزة شرخ جيلي وأخطر مما يدركه معظم الإسرائيليين، ما يجعل مهمة آيزنكوت في واشنطن إدارة الرأي العام الأميركي لا ترامب وحده."
-   },
-   "text": {
-    "en": "On the Unholy podcast, a commentator said the conflict with America \"is much bigger and potentially much more dangerous to Israel than most Israeli citizens understand\", that Eisenkot \"is perfectly aware of that\", and that the visit is \"going to be extremely explosive because of the change in Washington regarding Israel\", beyond Democrats to younger voters. He said \"Gaza has become a generational event\". Our assessment: Eisenkot can secure Trump's backing at Mar-a-Lago and still face a Congress and electorate moving away from Israel; arms packages will be the measurable test. The alternative reading: the administration's current arms commitments show the rift has not yet reached policy.",
-    "ar": "قال معلّق في بودكاست «Unholy» إن الصراع مع أميركا «أكبر بكثير وربما أخطر بكثير على إسرائيل مما يدركه معظم المواطنين الإسرائيليين»، وإن آيزنكوت «يدرك ذلك تماماً»، وإن الزيارة «ستكون شديدة الانفجار بسبب التغيّر في واشنطن تجاه إسرائيل»، بما يتجاوز الديمقراطيين إلى الناخبين الشباب. وقال إن «غزة أصبحت حدثاً جيلياً». تقديرنا: قد ينال آيزنكوت دعم ترامب في مارالاغو ويبقى أمام كونغرس وناخبين يبتعدون عن إسرائيل؛ وصفقات السلاح هي الاختبار القابل للقياس. القراءة البديلة: التزامات الإدارة الحالية بالسلاح تُظهر أن الشرخ لم يبلغ السياسة بعد."
-   },
-   "basis": [
-    {
-     "channel": "Unholy Podcast",
-     "title": {
-      "en": "Eisenkot meets Trump: can he fix the America rift?",
-      "ar": "آيزنكوت يلتقي ترامب: هل يستطيع إصلاح الشرخ مع أميركا؟"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=SJ2nZ9BWaS8",
-     "speaker": {
-      "en": "Unholy Podcast commentator",
-      "ar": "معلّق في بودكاست «Unholy»"
-     },
-     "quote": {
-      "en": "Gaza has become a generational event.",
-      "ar": "غزة أصبحت حدثاً جيلياً."
-     },
-     "at": "01:13",
-     "length": "1:23"
-    }
-   ]
-  },
-  {
-   "id": "20261219-R3-israel-syria-undof-leverage",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "israel",
-   "confidence": "moderate",
-   "head": {
-    "en": "Damascus is using Israel's fire on UN peacekeepers on the Golan as diplomatic leverage to press for a return to the 1974 lines, while seeking de-escalation and Israeli goodwill gestures before any new round of talks, a Syrian researcher says.",
-    "ar": "تستخدم دمشق إطلاق إسرائيل النار على قوات حفظ السلام الأممية في الجولان ورقة دبلوماسية للضغط من أجل العودة إلى خطوط 1974، وتسعى إلى خفض التصعيد وبوادر حسن نية إسرائيلية قبل أي جولة تفاوض جديدة، بحسب باحث سوري."
-   },
-   "text": {
-    "en": "Speaking to Al Hadath from Damascus, security and political researcher Diaa Qaddour said Syria sees the incident \"as a diplomatic opportunity to strengthen and intensify the pressures\" on Israel and to push for withdrawal \"to the 1974 lines\". He said the new Israeli government's language is less escalatory but \"on the ground there is still no reflection of these statements\", and that Syria seeks, in the short term, de-escalation and Israeli goodwill to enter a new negotiating round. Our assessment: Damascus is choosing the UN and diplomatic route over retaliation, which fits Washington's preference for Syria–Israel talks; the test is whether incursions slow after Mar-a-Lago.",
-    "ar": "قال الباحث في الشؤون الأمنية والسياسية ضياء قدور لقناة «الحدث» من دمشق إن سوريا تنظر إلى الحادث «فرصةً دبلوماسية لتعزيز وتكثيف الضغوط» على إسرائيل وللدفع نحو الانسحاب «إلى خطوط عام 1974». وأضاف أن لغة الحكومة الإسرائيلية الجديدة أقل تصعيداً لكن «على الأرض لا يوجد انعكاس لهذه التصريحات»، وأن سوريا تسعى على المدى القصير إلى خفض التصعيد وبوادر حسن نية إسرائيلية للدخول في جولة مفاوضات جديدة. تقديرنا: تختار دمشق المسار الأممي والدبلوماسي بدل الرد، وهو ما يتوافق مع تفضيل واشنطن لمحادثات سورية إسرائيلية؛ والاختبار هو ما إذا كانت التوغلات ستتراجع بعد لقاء مارالاغو."
-   },
-   "basis": [
-    {
-     "channel": "Al Hadath",
-     "title": {
-      "en": "Researcher: Syria is using the targeting of UNDOF to increase international pressure on Israel to withdraw",
-      "ar": "باحث: سوريا تستغل استهداف \"الأندوف\" لزيادة الضغط الدولي على إسرائيل للانسحاب"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=BsQfFQ4sNyk",
-     "speaker": {
-      "en": "Diaa Qaddour, security and political researcher",
-      "ar": "ضياء قدور، باحث في الشؤون الأمنية والسياسية"
-     },
-     "quote": {
-      "en": "Syria also views this incident as a diplomatic opportunity to strengthen and intensify the pressures that the international community and the region can exert on Israel",
-      "ar": "سوريا ايضا تنظر الى هذا الحادث عن انه فرصه فرصه دبلوماسيه لتعزيز وتكثيف الضغوط التي يمكن ان يمارسها المجتمع الدولي والاقليم على اسرائيل"
-     },
-     "at": "00:32",
-     "length": "7:03"
-    }
-   ],
-   "watch": {
-    "en": "Israeli incursions in southern Syria in the week after 22 December.",
-    "ar": "التوغلات الإسرائيلية في جنوب سوريا في الأسبوع التالي لـ22 كانون الأول."
-   }
-  },
-  {
-   "id": "20261219-R3-iran-blockade-threat-lacks-means",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "iran",
-   "confidence": "moderate",
-   "head": {
-    "en": "Tehran's threat of offensive action against the US naval blockade, now about 250 days old, lacks the means behind it, an Iran International correspondent argues, while Washington's zero-enrichment demand leaves talks nothing to work on.",
-    "ar": "يفتقر تهديد طهران بعمليات هجومية ضد الحصار البحري الأميركي، المستمر منذ نحو 250 يوماً، إلى القدرة، بحسب مراسل في «إيران إنترناشونال»، فيما لا يترك مطلب التخصيب الصفري للمحادثات ما تعمل عليه."
-   },
-   "text": {
-    "en": "Responding on Iran International to General Ahmad Reza Pourdastan's threat of offensive operations if the blockade continues, correspondent Ali Shirazi said about 250 days have passed since it began and \"If it had the capability to do this, it would have done so by now.\" He said the blockade has been very effective, and that Trump demands enrichment be taken to zero while Tehran says it will not negotiate on nuclear matters, so \"no negotiation will take place at all\". Our assessment: with each side's minimum excluding the other's, pressure rather than talks will set the pace; the risk is that a regime unable to break the blockade raises costs elsewhere, as the tanker attacks show.",
-    "ar": "ردّاً على تهديد العميد أحمد رضا پوردستان بعمليات هجومية إذا استمر الحصار، قال مراسل «إيران إنترناشونال» علي شيرازي إن نحو 250 يوماً مضت على بدء الحصار، و«لو كانت لديه القدرة على ذلك لفعلها حتى الآن». وأضاف أن الحصار كان فعّالاً جداً، وأن ترامب يطالب بخفض التخصيب إلى الصفر فيما تقول طهران إنها لن تفاوض على الملف النووي، وبالتالي «لن تجري أي مفاوضات أصلاً». تقديرنا: مع استبعاد الحدّ الأدنى لكل طرف للحد الأدنى للطرف الآخر، سيحدّد الضغط لا التفاوض الإيقاع؛ والخطر أن يرفع نظام عاجز عن كسر الحصار الكلفة في أماكن أخرى، كما تُظهر الهجمات على الناقلات."
-   },
-   "basis": [
-    {
-     "channel": "Iran International",
-     "title": {
-      "en": "Ali Shirazi: the Islamic Republic does not have the capacity to break the US naval blockade",
-      "ar": "علي شيرازي: الجمهورية الإسلامية لا تملك القدرة على كسر الحصار البحري الأميركي"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=fNTwpMALyHU",
-     "speaker": {
-      "en": "Ali Shirazi, Iran International correspondent",
-      "ar": "علي شيرازي، مراسل «إيران إنترناشونال»"
-     },
-     "quote": {
-      "en": "If it had the capability to do this, it would have done so by now.",
-      "ar": "لو كانت لديه القدرة على فعل ذلك لكان فعله حتى الآن."
-     },
-     "at": "00:46",
-     "length": "4:39"
-    }
-   ],
-   "watch": {
-    "en": "Any Iranian move against US naval units enforcing the blockade, as opposed to commercial shipping.",
-    "ar": "أي تحرّك إيراني ضد الوحدات البحرية الأميركية التي تنفّذ الحصار، لا ضد السفن التجارية."
-   }
-  },
-  {
-   "id": "20261219-R3-iran-existential-impasse-war-risk",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "iran",
-   "confidence": "moderate",
-   "head": {
-    "en": "With no deal in sight and the blockade's pressure spreading to land and air, a Paris-based analyst ranks military confrontation among the most serious scenarios, because Tehran may judge its survival threatened enough to accept a wider war.",
-    "ar": "مع غياب أي اتفاق وامتداد ضغط الحصار إلى البر والجو، يضع محلل مقيم في باريس المواجهة العسكرية بين أخطر السيناريوهات، لأن طهران قد ترى بقاءها مهدَّداً إلى حدّ تقبّل حرب أوسع."
-   },
-   "text": {
-    "en": "Speaking to Iran International from Paris, analyst Iman Aghayari said the new IRGC and army threats in the Strait of Hormuz are partly bluster \"without backing\", but that with the blockade spreading to land and air sectors the regime \"feels a kind of existential impasse\". He said its assessment may be that \"its existence is so endangered that it might even move toward welcoming a broader war\", and that \"the likelihood of military confrontation is one of the most serious possibilities\". Our assessment: this cuts against the reading that Tehran's threats are empty; a weak actor that sees no exit may escalate precisely because it cannot win, and the reported Kolang strike planning raises the cost of misreading it.",
-    "ar": "قال المحلل إيمان آقاياري لـ«إيران إنترناشونال» من باريس إن تهديدات الحرس الثوري والجيش الجديدة في مضيق هرمز جزء منها تهويل «بلا رصيد»، لكن مع امتداد الحصار إلى القطاعين البري والجوي «يشعر النظام بنوع من المأزق الوجودي». وأضاف أن تقديره قد يكون أن «وجوده في خطر إلى حدّ أنه قد يتجه حتى إلى الترحيب بحرب أوسع»، وأن «احتمال المواجهة العسكرية من أخطر الاحتمالات». تقديرنا: يناقض هذا القراءة القائلة إن تهديدات طهران فارغة؛ فالطرف الضعيف الذي لا يرى مخرجاً قد يصعّد تحديداً لأنه لا يستطيع الفوز، والتخطيط المنسوب لضرب «كوه كلنك» يرفع كلفة سوء التقدير."
-   },
-   "basis": [
-    {
-     "channel": "Iran International",
-     "title": {
-      "en": "Aghayari: the US naval blockade has put the Islamic Republic on the brink of economic collapse",
-      "ar": "آقاياري: الحصار البحري الأميركي وضع الجمهورية الإسلامية على حافة الانهيار الاقتصادي"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=_mmp9ZbWXYw",
-     "speaker": {
-      "en": "Iman Aghayari, political analyst",
-      "ar": "إيمان آقاياري، محلل سياسي"
-     },
-     "quote": {
-      "en": "Given the absence of any prospect for a deal, the likelihood of military confrontation is one of the most serious possibilities.",
-      "ar": "مع غياب أي أفق لاتفاق، فإن احتمال المواجهة العسكرية من أخطر الاحتمالات."
-     },
-     "at": "02:36",
-     "length": "4:45"
-    }
-   ],
-   "watch": {
-    "en": "IRGC naval activity in Hormuz in the days around the 22 December Mar-a-Lago meeting.",
-    "ar": "نشاط بحرية الحرس الثوري في هرمز في الأيام المحيطة بلقاء مارالاغو في 22 كانون الأول."
-   }
-  },
-  {
-   "id": "20261219-R3-africa-iran-sahel-defence-deals",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "africa",
-   "confidence": "moderate",
-   "head": {
-    "en": "Iran is seeking a military foothold in the Sahel alongside Russia: Araghchi announced new defence agreements with Niger, Mali and Burkina Faso, and is presenting the tour as proof the blockade has not isolated Tehran.",
-    "ar": "تسعى إيران إلى موطئ قدم عسكري في الساحل الأفريقي إلى جانب روسيا: أعلن عراقجي اتفاقات دفاعية جديدة مع النيجر ومالي وبوركينا فاسو، ويقدّم الجولة دليلاً على أن الحصار لم يعزل طهران."
-   },
-   "text": {
-    "en": "In a clip from Iranian television carried by Iran International, Foreign Minister Abbas Araghchi said: \"While they think we are under blockade, we are isolated... we went to the heart of Africa and everyone received us.\" Iran International reported that he met the foreign ministers of Niger, Mali and Burkina Faso in Niamey and announced new defence agreements, and said that as French and US forces left parts of the Sahel, Russia expanded there and Tehran now seeks a share, with military deals weighing more than trade. Our assessment: the Sahel juntas offer Iran a market for drones and a diplomatic stage at low cost; the alternative reading is that the deals stay on paper while the blockade limits what Iran can deliver.",
-    "ar": "في مقطع من التلفزيون الإيراني بثّته «إيران إنترناشونال»، قال وزير الخارجية عباس عراقجي: «فيما يظنّون أننا تحت الحصار، وأننا معزولون... نهضنا وذهبنا إلى قلب أفريقيا والجميع استقبلنا». وأفادت القناة بأنه التقى وزراء خارجية النيجر ومالي وبوركينا فاسو في نيامي وأعلن اتفاقات دفاعية جديدة، وبأن روسيا توسّعت في الساحل بعد خروج القوات الفرنسية والأميركية من أجزاء منه وأن طهران تسعى الآن إلى حصة، مع رجحان كفة الاتفاقات العسكرية على التجارية. تقديرنا: تمنح المجالس العسكرية في الساحل إيران سوقاً للمسيّرات ومنصة دبلوماسية بكلفة منخفضة؛ والقراءة البديلة أن الاتفاقات ستبقى حبراً على ورق ما دام الحصار يحدّ مما تستطيع إيران تسليمه."
-   },
-   "basis": [
-    {
-     "channel": "Iran International",
-     "title": {
-      "en": "What does the Islamic Republic want in Africa?",
-      "ar": "ماذا تريد الجمهورية الإسلامية في أفريقيا؟"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=r2w92RJNXEo",
-     "speaker": {
-      "en": "Abbas Araghchi, Iranian Foreign Minister",
-      "ar": "عباس عراقجي، وزير الخارجية الإيراني"
-     },
-     "quote": {
-      "en": "While they think we are under blockade, we are isolated, nobody receives us — we got up and went to the heart of Africa and everyone received us",
-      "ar": "فيما يظنّون أننا تحت الحصار، وأننا معزولون ولا أحد يستقبلنا، نهضنا وذهبنا إلى قلب أفريقيا والجميع استقبلنا"
-     },
-     "at": "00:24",
-     "length": "7:06"
-    }
-   ],
-   "watch": {
-    "en": "Any delivery of Iranian drones or advisers to Niger, Mali or Burkina Faso, and any US or French response.",
-    "ar": "أي تسليم لمسيّرات أو مستشارين إيرانيين إلى النيجر أو مالي أو بوركينا فاسو، وأي ردّ أميركي أو فرنسي."
-   }
-  },
-  {
-   "id": "20261219-R3-iraq-zaidi-irreversible-iraqi-decision",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "iraq",
-   "confidence": "moderate",
-   "head": {
-    "en": "Al-Zaidi is framing his drive against the armed factions as anti-corruption and sovereignty, calling the decision irreversible and Iraqi, and adding a Ministry of Digital Economy to argue that investment needs a state that enforces the law.",
-    "ar": "يقدّم الزيدي حملته على الفصائل المسلحة بلغة مكافحة الفساد والسيادة، واصفاً القرار بأنه لا رجعة فيه وعراقي، ويضيف وزارة للاقتصاد الرقمي ليؤكد أن الاستثمار يحتاج إلى دولة تطبّق القانون."
-   },
-   "text": {
-    "en": "Opening the 16th TEDx Baghdad conference, Prime Minister Ali al-Zaidi said: \"we have taken an irreversible decision: there is no place for the corrupt among us\", that the government is strengthening security and the rule of law because there is \"no investment without internal stability\", and that \"our decision was and remains Iraqi\". He announced a move to create a Ministry of Digital Economy to break reliance on oil. Our assessment: the 'Iraqi decision' line answers the charge from faction-aligned voices that the Jurf al-Sakhr operation serves Washington, and the corruption framing lets Baghdad pursue faction revenues through courts rather than force. The alternative reading: speeches outpace capacity, and the 2027 budget will show whether the state can fund the shift.",
-    "ar": "قال رئيس الوزراء علي الزيدي في افتتاح الدورة السادسة عشرة لمؤتمر تيدكس بغداد: «اتخذنا قراراً لا رجعة فيه: لا مكان للفاسدين بيننا»، وإن الحكومة تعزّز الأمن وسيادة القانون لأنه «لا استثمار من دون استقرار داخلي»، وإن «قرارنا كان وما يزال عراقياً». وأعلن التوجه إلى استحداث وزارة للاقتصاد الرقمي للخروج من الاعتماد على النفط. تقديرنا: تردّ عبارة «القرار العراقي» على اتهام أصوات قريبة من الفصائل بأن عملية جرف الصخر تخدم واشنطن، وتتيح صيغة الفساد لبغداد ملاحقة موارد الفصائل عبر القضاء لا بالقوة. القراءة البديلة: الخطب تسبق القدرات، وموازنة 2027 ستُظهر ما إذا كانت الدولة قادرة على تمويل هذا التحوّل."
-   },
-   "basis": [
-    {
-     "channel": "Dijlah TV",
-     "title": {
-      "en": "Prime Minister Ali al-Zaidi's speech at the opening of the 16th TEDx Baghdad conference 2026",
-      "ar": "كلمة رئيس الوزراء علي الزيدي خلال افتتاح الدورة السادسة عشرة لمؤتمر تيدكس بغداد 2026"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=bzl__l0N--E",
-     "speaker": {
-      "en": "Ali al-Zaidi, Prime Minister of Iraq",
-      "ar": "علي الزيدي، رئيس وزراء العراق"
-     },
-     "quote": {
-      "en": "We reaffirm that our decision was and remains Iraqi, stemming from the interests of our people and preserving Iraq's independence",
-      "ar": "نؤكد مجدداً إن قرارنا كان وما يزال عراقياً ينطلق من مصالح شعبنا ويحفظ استقلال العراق"
-     },
-     "at": "02:26",
-     "length": "4:59"
-    }
-   ],
-   "watch": {
-    "en": "The cabinet's 2027 budget text and whether it funds the new ministry.",
-    "ar": "نص موازنة 2027 في مجلس الوزراء وما إذا كانت تموّل الوزارة الجديدة."
-   }
-  },
-  {
-   "id": "20261219-R3-iraq-jurf-refinery-revenue",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "iraq",
-   "confidence": "moderate",
-   "head": {
-    "en": "The seizure of an integrated oil refinery inside Jurf al-Sakhr a day after Kataib Hezbollah left turns the file toward the faction's revenues, and a Baghdad analyst credits al-Zaidi's clash-free entry as the method to follow.",
-    "ar": "يحوّل ضبط مصفاة نفطية متكاملة داخل جرف الصخر بعد يوم من خروج كتائب حزب الله الملف نحو موارد الفصيل، ويعتبر محلل في بغداد أن دخول الزيدي من دون صدام هو النهج الواجب اتباعه."
-   },
-   "text": {
-    "en": "Speaking to Al Hadath, Dr Manaf al-Mousawi, head of the Baghdad Center for Strategic Studies, noted that \"roughly one day after Kataib Hezbollah's exit\" an integrated oil refinery was seized in the area the faction held for about 12 years. He said Coordination Framework parties objected strongly to al-Zaidi's earlier steps, that al-Zaidi \"succeeded on this issue when no clash occurred during the entry operation\", and that he is \"still using soft power\". Our assessment: an illegal refinery is evidence of a war economy, which lets Baghdad treat the faction as a revenue and court case rather than only a security one; the Framework's response will show whether that framing holds.",
-    "ar": "قال الدكتور مناف الموسوي، رئيس مركز بغداد للدراسات الاستراتيجية، لقناة «الحدث» إنه «بعد مرور يوم تقريباً على خروج كتائب حزب الله» ضُبطت مصفاة نفطية متكاملة في المنطقة التي سيطر عليها الفصيل نحو 12 عاماً. وأضاف أن قوى الإطار التنسيقي اعترضت بشدة على خطوات الزيدي السابقة، وأن الزيدي «نجح في هذه المسألة حين لم يحدث تصادم في عملية الدخول»، وأنه «ما زال يستخدم القوة الناعمة». تقديرنا: المصفاة غير الشرعية دليل على اقتصاد حرب، ما يتيح لبغداد التعامل مع الفصيل كملف موارد وقضاء لا كملف أمني فقط؛ ورد الإطار التنسيقي سيُظهر ما إذا كانت هذه المقاربة ستصمد."
-   },
-   "basis": [
-    {
-     "channel": "Al Hadath",
-     "title": {
-      "en": "Analyst: we faced threats merely for mentioning Jurf al-Sakhr",
-      "ar": "محلل: كنا نتعرض للتهديدات بمجرد ذكر جرف الصخر"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=zjVdymoc8Uk",
-     "speaker": {
-      "en": "Dr Manaf al-Mousawi, head of the Baghdad Center for Strategic Studies",
-      "ar": "الدكتور مناف الموسوي، رئيس مركز بغداد للدراسات الاستراتيجية"
-     },
-     "quote": {
-      "en": "I think Mr. al-Zaidi succeeded on this issue when no clash occurred during the entry operation",
-      "ar": "اعتقد ان السيد الزيدي نجح في هذه المساله حينما لم يحدث تصادم في عمليه الدخول"
-     },
-     "at": "10:58",
-     "length": "11:30"
-    }
-   ],
-   "watch": {
-    "en": "Whether judicial proceedings are opened over the refinery and who in the Coordination Framework objects.",
-    "ar": "ما إذا فُتحت إجراءات قضائية بشأن المصفاة ومن يعترض عليها داخل الإطار التنسيقي."
-   }
-  },
-  {
-   "id": "20261219-R3-ukraine-drone-asymmetry-nato-burden",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "ukraine",
-   "confidence": "moderate",
-   "head": {
-    "en": "Ukraine's drone commander claims 200,000 Russian troops killed or hit by the new year against 294 of his own dead in 18 months, and uses that asymmetry to press NATO armies to prepare.",
-    "ar": "يؤكد قائد المسيّرات الأوكراني أن قواته ستتجاوز 200 ألف جندي روسي بين قتيل ومصاب بحلول رأس السنة مقابل 294 قتيلاً من عناصرها خلال 18 شهراً، ويستخدم هذا التفاوت للضغط على جيوش الناتو كي تستعد بدل الاعتماد على أوكرانيا."
-   },
-   "text": {
-    "en": "In a Kyiv Independent interview, Robert Brovdi (\"Magyar\"), commander of Ukraine's Unmanned Systems Forces, said: \"By the new year, we'll surpass the 200,000 mark for confirmed enemy troops destroyed or hit. Over those 18 months, we suffered 294 fatalities.\" He said he would hate to see Ukraine \"take on the full burden of defending NATO's eastern flank\" because partners' armies are not ready, and described a six-month operation to \"demilitarize Crimea\" that includes strikes on Russia's shadow fleet. Our assessment: the figures are his and unverified, but Kyiv is converting battlefield drone data into a case for European readiness and funding; any Christmas pause would test whether the Crimea campaign stops.",
-    "ar": "قال روبرت بروفدي («ماديار»)، قائد قوات الأنظمة غير المأهولة الأوكرانية، في مقابلة مع «كييف إندبندنت»: «بحلول رأس السنة سنتجاوز عتبة 200 ألف من جنود العدو المؤكَّد تدميرهم أو إصابتهم. وخلال هذه الأشهر الثمانية عشر خسرنا 294 قتيلاً». وقال إنه لا يريد أن يرى أوكرانيا «تتحمّل العبء الكامل للدفاع عن الجناح الشرقي للناتو» لأن جيوش الشركاء غير جاهزة، ووصف عملية مستمرة منذ ستة أشهر هدفها «نزع سلاح القرم» تشمل ضرب «أسطول الظل» الروسي. تقديرنا: الأرقام أرقامه ولم يتم التحقق منها، لكن كييف تحوّل بيانات المسيّرات إلى حجة لجاهزية أوروبا وتمويلها؛ وأي هدنة في عيد الميلاد ستختبر ما إذا كانت حملة القرم ستتوقف."
-   },
-   "basis": [
-    {
-     "channel": "Kyiv Independent",
-     "title": {
-      "en": "Ukraine's drone chief on inflicting record losses on Russia",
-      "ar": "قائد المسيّرات الأوكراني عن إلحاق خسائر قياسية بروسيا"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=LP9P_HO2epY",
-     "speaker": {
-      "en": "Robert Brovdi (Magyar), commander of Ukraine's Unmanned Systems Forces",
-      "ar": "روبرت بروفدي («ماديار»)، قائد قوات الأنظمة غير المأهولة الأوكرانية"
-     },
-     "quote": {
-      "en": "By the new year, we'll surpass the 200,000 mark for confirmed enemy troops destroyed or hit. Over those 18 months, we suffered 294 fatalities",
-      "ar": "بحلول رأس السنة سنتجاوز عتبة 200 ألف من جنود العدو المؤكَّد تدميرهم أو إصابتهم. وخلال هذه الأشهر الثمانية عشر خسرنا 294 قتيلاً"
-     },
-     "at": "00:08",
-     "length": "44:05"
-    }
-   ],
-   "watch": {
-    "en": "Whether strikes on Crimea and on shadow-fleet tankers continue through any Christmas pause.",
-    "ar": "ما إذا استمرت الضربات على القرم وعلى ناقلات «أسطول الظل» خلال أي هدنة في عيد الميلاد."
-   }
-  },
-  {
-   "id": "20261219-R3-russia-street-support-for-war",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "russia",
-   "confidence": "low",
-   "head": {
-    "en": "Street voices in Russia heard by Sky News back continuing the war and doubt the case for talks, a sign the Kremlin faces little visible public pressure to accept terms, though the sample is not representative.",
-    "ar": "تؤيد أصوات في الشارع الروسي استطلعتها «سكاي نيوز» استمرار الحرب وتشكّك في جدوى التفاوض، ما يشير إلى أن الكرملين لا يواجه ضغطاً شعبياً ظاهراً لقبول شروط، وإن كانت العيّنة غير تمثيلية."
-   },
-   "text": {
-    "en": "Sky News correspondent Diana Magnay opened her report from Russia saying \"The Russians have proven themselves resilient and adaptable\". One interviewee said talks will come \"when people genuinely want to sit down at the negotiating table\"; another, asked about concessions, replied \"But why? Russia is a large country.\" Our assessment: street interviews are not a survey, but they match the absence of visible war fatigue that would push Moscow toward compromise; any pressure on the Kremlin is more likely to come from the economy and losses than from public opinion.",
-    "ar": "افتتحت مراسلة «سكاي نيوز» ديانا ماغناي تقريرها من روسيا بالقول إن «الروس أثبتوا أنهم صامدون وقادرون على التكيّف». وقال أحد المستطلَعين إن المفاوضات ستأتي «عندما يريد الناس فعلاً الجلوس إلى طاولة التفاوض»، فيما ردّ آخر لدى سؤاله عن التنازلات: «ولماذا؟ روسيا بلد كبير». تقديرنا: المقابلات في الشارع ليست استطلاعاً، لكنها تتسق مع غياب إرهاق ظاهر من الحرب قد يدفع موسكو إلى التسوية؛ والضغط على الكرملين يُرجَّح أن يأتي من الاقتصاد والخسائر لا من الرأي العام."
-   },
-   "basis": [
-    {
-     "channel": "Sky News",
-     "title": {
-      "en": "Some Russians say the war in Ukraine must continue despite calls for peace",
-      "ar": "بعض الروس يقولون إن الحرب في أوكرانيا يجب أن تستمر رغم الدعوات إلى السلام"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=4t_qy6tlfnM",
-     "speaker": {
-      "en": "Diana Magnay, Sky News international correspondent",
-      "ar": "ديانا ماغناي، مراسلة «سكاي نيوز» الدولية"
-     },
-     "quote": {
-      "en": "The Russians have proven themselves resilient and adaptable",
-      "ar": "أثبت الروس أنهم صامدون وقادرون على التكيّف"
-     },
-     "at": "00:00",
-     "length": "2:18"
-    }
-   ]
-  },
-  {
-   "id": "20261219-R3-china-entity-list-reaches-taiwan",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "china",
-   "confidence": "moderate",
-   "head": {
-    "en": "Washington's latest Entity List additions reach into Taiwan itself, naming 10 Taiwanese companies and two individuals, which extends chip-diversion enforcement to a partner's supply chain, though experts quoted expect the direct impact to be limited.",
-    "ar": "تطال الإضافات الأخيرة إلى «قائمة الكيانات» الأميركية تايوان نفسها، بإدراج 10 شركات تايوانية وفردين، ما يمدّ تطبيق قيود تحويل الرقائق إلى سلسلة إمداد شريك، وإن توقّع خبراء أن يكون الأثر المباشر محدوداً."
-   },
-   "text": {
-    "en": "TaiwanPlus News reported that the updated list \"also names groups in China\" and includes \"10 Taiwanese companies and two individuals\", and quoted experts saying the direct effect on industry is \"expected to be limited\". Our assessment: listing Taiwanese firms signals that Washington will police diversion at the island's edge, not only on the mainland, which raises compliance costs for Taiwan's smaller suppliers and gives Taipei a reason to tighten its own export checks before Washington does it for them. The alternative reading: the listings are narrow and reflect individual cases rather than a policy shift.",
-    "ar": "أفادت «تايوان بلس» بأن القائمة المحدّثة «تسمّي أيضاً مجموعات في الصين» وتشمل «10 شركات تايوانية وفردين»، ونقلت عن خبراء أن الأثر المباشر على القطاع «يُتوقَّع أن يكون محدوداً». تقديرنا: يشير إدراج شركات تايوانية إلى أن واشنطن ستراقب التحويل عند أطراف الجزيرة لا في البر الصيني وحده، ما يرفع كلفة الامتثال على الموردين التايوانيين الأصغر ويعطي تايبيه سبباً لتشديد ضوابط التصدير لديها قبل أن تفعل واشنطن ذلك عنها. القراءة البديلة: الإدراجات ضيّقة وتعكس حالات فردية لا تحولاً في السياسة."
-   },
-   "basis": [
-    {
-     "channel": "TaiwanPlus News",
-     "title": {
-      "en": "US Expands Blacklist to Taiwanese Firms – Dec 19, 2026｜TaiwanPlus News",
-      "ar": "الولايات المتحدة توسّع قائمتها السوداء لتشمل شركات تايوانية – 19 كانون الأول 2026"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=EmDwYUXLLcU",
-     "speaker": {
-      "en": "TaiwanPlus News report",
-      "ar": "تقرير «تايوان بلس»"
-     },
-     "quote": {
-      "en": "10 Taiwanese companies and two individuals",
-      "ar": "10 شركات تايوانية وفردان"
-     },
-     "at": "00:41",
-     "length": "15:01"
-    }
-   ],
-   "watch": {
-    "en": "Whether Taiwan's economics ministry announces tighter export checks on advanced chips.",
-    "ar": "ما إذا كانت وزارة الاقتصاد التايوانية ستعلن تشديد ضوابط تصدير الرقائق المتقدمة."
-   }
-  },
-  {
-   "id": "20261219-R3-china-sachs-g20-tariff-world",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "china",
-   "confidence": "low",
-   "head": {
-    "en": "Beijing's state broadcaster is amplifying American voices that call the Miami G20 inconsequential and US tariffs an attempt to reorganise the world, a line aimed at audiences abroad as the trade truce nears its end.",
-    "ar": "تُضخّم وسيلة الإعلام الصينية الرسمية أصواتاً أميركية تصف قمة العشرين في ميامي بأنها بلا نتائج والرسوم الأميركية بأنها محاولة لإعادة تنظيم العالم، في خطاب موجّه إلى الجمهور الخارجي مع اقتراب نهاية الهدنة التجارية."
-   },
-   "text": {
-    "en": "Speaking to CGTN, economist Jeffrey Sachs said \"the G20 was a pretty inconsequential affair\" and described the US approach as an effort to \"reorganize the world around America's tariffs\". Our assessment: CGTN is giving airtime to American critics to cast Washington, not Beijing, as the disruptor, which supports China's case with third countries; it says little about Beijing's own terms for extending the truce. The alternative reading: the interview reflects routine programming rather than a new line.",
-    "ar": "قال الاقتصادي جيفري ساكس لشبكة CGTN إن «قمة العشرين كانت حدثاً عديم الأهمية إلى حدّ كبير»، ووصف النهج الأميركي بأنه محاولة «لإعادة تنظيم العالم حول الرسوم الأميركية». تقديرنا: تمنح CGTN منتقدين أميركيين مساحة لتصوير واشنطن لا بكين على أنها مصدر الاضطراب، بما يدعم حجة الصين لدى الدول الثالثة؛ لكنه لا يكشف الكثير عن شروط بكين لتمديد الهدنة. القراءة البديلة: المقابلة جزء من البرمجة الاعتيادية لا خط جديد."
-   },
-   "basis": [
-    {
-     "channel": "CGTN",
-     "title": {
-      "en": "Jeffrey Sachs: G20 a lid not a leap for US-China relations",
-      "ar": "جيفري ساكس: قمة العشرين غطاء لا قفزة في العلاقات الأميركية الصينية"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=8JhwGi2BsJE",
-     "speaker": {
-      "en": "Jeffrey Sachs, economist",
-      "ar": "جيفري ساكس، اقتصادي"
-     },
-     "quote": {
-      "en": "reorganize the world around America's tariffs",
-      "ar": "إعادة تنظيم العالم حول الرسوم الأميركية"
-     },
-     "at": "01:48",
-     "length": "6:51"
-    }
-   ]
-  },
-  {
-   "id": "20261219-R3-usa-g20-venue-profit-question",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "usa",
-   "confidence": "low",
-   "head": {
-    "en": "Questions over whether Trump profited from hosting the G20 at his own resort will persist until billing is disclosed: CNN cites a foreign official on rates of up to $900 a night, against the White House's at-cost assurance.",
-    "ar": "ستبقى التساؤلات حول ما إذا كان ترامب قد ربح من استضافة قمة العشرين في منتجعه قائمة حتى يُكشف عن الفواتير: تنقل CNN عن مسؤول أجنبي أسعاراً تصل إلى 900 دولار لليلة، مقابل تأكيد البيت الأبيض أن الكلفة بسعرها."
-   },
-   "text": {
-    "en": "On CNN's OutFront, host Erin Burnett said \"leaders are paying as much as $900 a night\", attributing the figure to a foreign official, and reported the White House assurance that the venue \"would charge attendees at cost\". Our assessment: the claim and the denial cannot both be tested without invoices; congressional Democrats can use it to press emoluments questions, but neither CNN's figure nor the White House line establishes profit.",
-    "ar": "قالت مقدّمة برنامج OutFront على CNN إيرين بورنيت إن «القادة يدفعون ما يصل إلى 900 دولار لليلة»، ناسبةً الرقم إلى مسؤول أجنبي، ونقلت تأكيد البيت الأبيض أن المكان «سيتقاضى من الحضور الكلفة فقط». تقديرنا: لا يمكن اختبار الادعاء والنفي معاً من دون الفواتير؛ ويمكن للديمقراطيين في الكونغرس استخدام ذلك لطرح أسئلة حول تضارب المصالح، لكن لا رقم CNN ولا موقف البيت الأبيض يثبت تحقيق ربح."
-   },
-   "basis": [
-    {
-     "channel": "CNN",
-     "title": {
-      "en": "Trump profits from G20, sides with Putin & more | Erin Burnett OutFront this week",
-      "ar": "ترامب يربح من قمة العشرين ويقف إلى جانب بوتين وغير ذلك | إيرين بورنيت OutFront هذا الأسبوع"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=bOZDYUIcA-8",
-     "speaker": {
-      "en": "Erin Burnett, CNN host",
-      "ar": "إيرين بورنيت، مقدّمة على CNN"
-     },
-     "quote": {
-      "en": "leaders are paying as much as $900 a night",
-      "ar": "القادة يدفعون ما يصل إلى 900 دولار لليلة"
-     },
-     "at": "00:30",
-     "length": "42:29"
-    }
-   ]
-  },
-  {
-   "id": "20261219-R3-europe-king-and-lords-reform",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "europe",
-   "confidence": "low",
-   "head": {
-    "en": "The King's reported reservations about Prime Minister Andy Burnham's House of Lords reform drew a fast public rebuke, turning a constitutional change into a test of how far the monarch may voice concern.",
-    "ar": "أثارت التحفّظات المنسوبة إلى الملك على إصلاح رئيس الوزراء آندي بيرنهام لمجلس اللوردات ردّاً علنياً سريعاً، ما حوّل تعديلاً دستورياً إلى اختبار لحدود إبداء الملك قلقه."
-   },
-   "text": {
-    "en": "On Times Radio, the presenter said King Charles felt it was his duty to question the reform, citing The Times. In a BBC clip, Prime Minister Andy Burnham made his case that \"Westminster looks past many parts\" of the country. PoliticsHome chief reporter Alain Tolhurst said: \"I was surprised at how quickly and how public the rebuke was.\" Our assessment: a public clash over the King's role gives the reform's opponents in the Lords a constitutional argument for delay; the government's interest is to keep the dispute about Westminster's reach, not about the Crown.",
-    "ar": "قال مقدّم «تايمز راديو» إن الملك تشارلز رأى من واجبه التشكيك في الإصلاح، نقلاً عن صحيفة «ذا تايمز». وفي مقطع من «بي بي سي»، دافع رئيس الوزراء آندي بيرنهام عن الإصلاح بأن «وستمنستر تتجاهل أجزاء كثيرة» من البلاد. وقال كبير مراسلي PoliticsHome آلان تولهرست: «فوجئت بمدى سرعة التوبيخ وعلنيّته». تقديرنا: يعطي الخلاف العلني حول دور الملك معارضي الإصلاح في مجلس اللوردات حجة دستورية للتأجيل؛ ومصلحة الحكومة إبقاء النقاش حول نفوذ وستمنستر لا حول التاج."
-   },
-   "basis": [
-    {
-     "channel": "Times Radio",
-     "title": {
-      "en": "King Charles Draws Criticism For Wading In On House of Lords Plans | Alain Tolhurst",
-      "ar": "الملك تشارلز يتعرّض لانتقادات بسبب تدخّله في خطط مجلس اللوردات | آلان تولهرست"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=4I-YqY26JxY",
-     "speaker": {
-      "en": "Alain Tolhurst, PoliticsHome chief reporter",
-      "ar": "آلان تولهرست، كبير مراسلي PoliticsHome"
-     },
-     "quote": {
-      "en": "I was surprised at how quickly and how public the rebuke was.",
-      "ar": "فوجئت بمدى سرعة التوبيخ وعلنيّته."
-     },
-     "at": "01:15",
-     "length": "9:37"
-    }
-   ]
-  },
-  {
-   "id": "20261219-R3-europe-eu-2040-scenario",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "europe",
-   "confidence": "low",
-   "head": {
-    "en": "A European Parliament foresight report lists the end of the EU as we know it by 2040 among four plausible scenarios, a warning about cohesion rather than a forecast.",
-    "ar": "يدرج تقرير استشرافي للبرلمان الأوروبي نهاية الاتحاد الأوروبي بصيغته الحالية بحلول 2040 بين أربعة سيناريوهات معقولة، وهو تحذير بشأن التماسك لا توقّع."
-   },
-   "text": {
-    "en": "Euronews reported that \"The EU as we know it might be gone by 2040\" is \"a plausible future scenario according to a European Parliament report\", one of four. Our assessment: putting fragmentation on an official scenario list gives integrationists an argument for joint defence and budget steps now; it is not an adopted position, and the other three scenarios matter as much as the headline.",
-    "ar": "أفادت «يورونيوز» بأن «الاتحاد الأوروبي بصيغته الحالية قد يزول بحلول 2040» هو «سيناريو مستقبلي معقول بحسب تقرير للبرلمان الأوروبي»، وهو واحد من أربعة. تقديرنا: إدراج التفكك في قائمة سيناريوهات رسمية يمنح أنصار التكامل حجة لخطوات دفاعية ومالية مشتركة الآن؛ لكنه ليس موقفاً معتمداً، والسيناريوهات الثلاثة الأخرى لا تقلّ أهمية عن العنوان."
-   },
-   "basis": [
-    {
-     "channel": "Euronews",
-     "title": {
-      "en": "The EU as we know it gone by 2040? A 'plausible' scenario, says Parliament report",
-      "ar": "الاتحاد الأوروبي كما نعرفه زائل بحلول 2040؟ سيناريو «معقول» بحسب تقرير للبرلمان"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=Pynto6z2Oqs",
-     "speaker": {
-      "en": "Euronews narrator",
-      "ar": "راوي «يورونيوز»"
-     },
-     "quote": {
-      "en": "The EU as we know it might be gone by 2040.",
-      "ar": "قد يزول الاتحاد الأوروبي كما نعرفه بحلول 2040."
-     },
-     "at": "00:00",
-     "length": "1:58"
-    }
-   ]
-  },
-  {
-   "id": "20261219-R3-markets-cuba-solar-under-oil-blockade",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "markets",
-   "confidence": "low",
-   "head": {
-    "en": "The US oil blockade is pushing Cuba toward rooftop solar as the government expects the economy to shrink sharply, a shift households and small firms fund themselves at about $1,000 a basic installation.",
-    "ar": "يدفع الحصار النفطي الأميركي كوبا نحو الطاقة الشمسية على الأسطح فيما تتوقع الحكومة انكماشاً حاداً للاقتصاد، وهو تحول تموّله الأسر والمؤسسات الصغيرة بنفسها بنحو 1000 دولار للتركيب الأساسي."
-   },
-   "text": {
-    "en": "France 24 reported that \"The government expects the economy to shrink\", by around 12% by its figure, and that \"a basic installation costs around $1,000\" as businesses turn to solar under fuel shortages linked to the US oil blockade. Our assessment: private solar eases outages for those who can pay but widens the gap with households that cannot, and does not replace fuel for transport or industry; the blockade's pressure therefore lands on the state's capacity more than on the regime's control.",
-    "ar": "أفادت «فرانس 24» بأن «الحكومة تتوقع انكماش الاقتصاد» بنحو 12% بحسب أرقامها، وبأن «التركيب الأساسي يكلّف نحو 1000 دولار» مع لجوء المؤسسات إلى الطاقة الشمسية في ظل نقص الوقود المرتبط بالحصار النفطي الأميركي. تقديرنا: تخفّف الطاقة الشمسية الخاصة الانقطاعات لمن يستطيع الدفع لكنها توسّع الفجوة مع الأسر العاجزة، ولا تعوّض الوقود في النقل والصناعة؛ لذلك يقع ضغط الحصار على قدرة الدولة أكثر مما يقع على قبضة النظام."
-   },
-   "basis": [
-    {
-     "channel": "FRANCE 24 English",
-     "title": {
-      "en": "In Cuba, solar power drive accelerates in face of US oil blockade • FRANCE 24 English",
-      "ar": "في كوبا، تسارع التوجه إلى الطاقة الشمسية في مواجهة الحصار النفطي الأميركي"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=NijYu9GQ5D4",
-     "speaker": {
-      "en": "France 24 report",
-      "ar": "تقرير «فرانس 24»"
-     },
-     "quote": {
-      "en": "a basic installation costs around $1,000.",
-      "ar": "يكلّف التركيب الأساسي نحو 1000 دولار."
-     },
-     "at": "01:22",
-     "length": "1:34"
-    }
-   ]
-  },
-  {
-   "id": "20261219-R3-markets-china-malls-court-local-luxury",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "markets",
-   "confidence": "moderate",
-   "head": {
-    "en": "China's top malls are now courting domestic luxury labels as the luxury market slows, Reuters reports, putting global houses under competitive pressure from Chinese rivals they have not faced before.",
-    "ar": "باتت المراكز التجارية الكبرى في الصين تستقطب علامات الفخامة المحلية مع تباطؤ سوق السلع الفاخرة، بحسب «رويترز»، ما يضع الدور العالمية تحت ضغط تنافسي من منافسين صينيين لم تواجهه من قبل."
-   },
-   "text": {
-    "en": "Reuters reported from Shanghai's Plaza 66 that \"mall operators say they're increasingly courting Chinese labels\" as tastes shift and the luxury market slows; one expert said global labels feel competitive pressure from Chinese rivals \"in a way they haven't before\", and owner Hang Lung said it now seeks out local brands. A source said Lao Feng Gold was the top-selling luxury brand in at least one high-end Shanghai mall in the first quarter. Our assessment: when landlords reallocate prime space, the shift outlasts a cyclical slowdown; European houses' China revenue will depend on defending floor space, not only on demand recovering.",
-    "ar": "أفادت «رويترز» من مركز Plaza 66 في شنغهاي بأن «مشغّلي المراكز التجارية يقولون إنهم يستقطبون العلامات الصينية بشكل متزايد» مع تبدّل الأذواق وتباطؤ سوق الفخامة؛ وقال خبير إن العلامات العالمية تشعر بضغط تنافسي من منافسين صينيين «بطريقة لم تعهدها من قبل»، وقالت الشركة المالكة «هانغ لونغ» إنها باتت تبحث عن العلامات المحلية. وقال مصدر إن «لاو فينغ للذهب» كانت العلامة الفاخرة الأكثر مبيعاً في مركز راقٍ واحد على الأقل في شنغهاي في الربع الأول. تقديرنا: حين يعيد الملّاك توزيع المساحات المميزة يدوم التحول أبعد من تباطؤ دوري؛ وستعتمد إيرادات الدور الأوروبية في الصين على الدفاع عن مساحاتها لا على تعافي الطلب وحده."
-   },
-   "basis": [
-    {
-     "channel": "Reuters",
-     "title": {
-      "en": "Once shunned, Chinese brands are prized at Shanghai's malls",
-      "ar": "العلامات الصينية، المنبوذة سابقاً، باتت مطلوبة في مراكز شنغهاي"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=e_IJrRtJXFY",
-     "speaker": {
-      "en": "Reuters report",
-      "ar": "تقرير «رويترز»"
-     },
-     "quote": {
-      "en": "Now, mall operators say they're increasingly courting Chinese labels as shoppers rethink what luxury means.",
-      "ar": "يقول مشغّلو المراكز التجارية الآن إنهم يستقطبون العلامات الصينية بشكل متزايد فيما يعيد المتسوّقون التفكير في معنى الفخامة."
-     },
-     "at": "00:17",
-     "length": "1:52"
-    }
-   ]
-  },
-  {
-   "id": "20261219-R3-israel-hamas-charge-pre-summit-positioning",
-   "time": "2026-12-19T17:28:00Z",
-   "round": "R3",
-   "theater": "israel",
-   "confidence": "moderate",
-   "head": {
-    "en": "Hamas's charge that Eisenkot is disregarding the Gaza ceasefire is positioning before Mar-a-Lago, France 24's Jerusalem correspondent reads, as the Board of Peace presses both sides on disarmament and withdrawal.",
-    "ar": "اتهام حماس لآيزنكوت بتجاهل وقف النار في غزة تموضعٌ قبل لقاء مارالاغو، بحسب قراءة مراسلة «فرانس 24» في القدس، فيما يضغط «مجلس السلام» على الطرفين في ملفي نزع السلاح والانسحاب."
-   },
-   "text": {
-    "en": "France 24 reported a senior Hamas official accusing Eisenkot of disregarding the ceasefire after a strike in central Gaza. Correspondent Noga Tarnopolsky said Eisenkot had visited Israeli communities on the Gaza border, their first prime-ministerial visit since 7 October 2023, and \"did cancel budget cuts\" planned for them, alongside his 18-month pledge on Hamas; she read Hamas's statement as positioning before his meeting with Trump, with the Board of Peace pressing on disarmament and withdrawal. Our assessment: each side is fixing its complaint on the record before Washington arbitrates, Hamas on ceasefire breaches, Eisenkot on security for the border towns; the alternative reading is that Hamas is signalling to mediators that disarmament talks are off while strikes continue.",
-    "ar": "نقلت «فرانس 24» عن مسؤول كبير في حماس اتهامه آيزنكوت بتجاهل وقف النار بعد غارة على وسط غزة. وقالت المراسلة نوغا تارنوبولسكي إن آيزنكوت زار البلدات الإسرائيلية المحاذية لغزة، في أول زيارة لرئيس حكومة منذ 7 تشرين الأول 2023، و«ألغى فعلاً تخفيضات» في موازنتها، إلى جانب تعهّده بشأن حماس خلال 18 شهراً؛ وقرأت بيان حماس تموضعاً قبل لقائه ترامب، فيما يضغط «مجلس السلام» في ملفي نزع السلاح والانسحاب. تقديرنا: يثبّت كل طرف شكواه في السجل قبل تحكيم واشنطن، حماس بخروقات وقف النار وآيزنكوت بأمن بلدات الحدود؛ والقراءة البديلة أن حماس تبلغ الوسطاء أن محادثات نزع السلاح معلّقة ما دامت الغارات مستمرة."
-   },
-   "basis": [
-    {
-     "channel": "France 24 English",
-     "title": {
-      "en": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
-      "ar": "آيزنكوت: إسرائيل لن تغادر غزة «في المستقبل المنظور»"
-     },
-     "date": "19 Dec 2026",
-     "url": "https://www.youtube.com/watch?v=u1l8AX8n9Zg",
-     "speaker": {
-      "en": "Noga Tarnopolsky, France 24 correspondent in Jerusalem",
-      "ar": "نوغا تارنوبولسكي، مراسلة «فرانس 24» في القدس"
-     },
-     "quote": {
-      "en": "He did cancel budget cuts that the previous government had planned for these same communities.",
-      "ar": "لقد ألغى فعلاً تخفيضات في الموازنة كانت الحكومة السابقة قد خططت لها لهذه البلدات نفسها."
-     },
-     "at": "01:27",
-     "length": "2:38"
-    }
-   ],
-   "watch": {
-    "en": "Any Board of Peace timetable for Hamas disarmament or Israeli withdrawal announced after 22 December.",
-    "ar": "أي جدول زمني يعلنه «مجلس السلام» لنزع سلاح حماس أو للانسحاب الإسرائيلي بعد 22 كانون الأول."
    }
   }
  ]
