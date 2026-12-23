@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-23T08:07:51Z",
+ "updated": "2026-12-23T09:07:21Z",
  "items": [
+  {
+   "id": "20261223-0901-qlayaat-first-commercial-flight",
+   "time": "2026-12-23T09:01:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "The first commercial flight from Qlayaat airport in Akkar leaves for Cairo, carrying ministers and lawmakers; President Aoun calls it a long-awaited national achievement, per AFP.",
+   "ar": "أول رحلة تجارية من مطار القليعات في عكار تقلع إلى القاهرة وعلى متنها وزراء ونواب، والرئيس عون يصفها بإنجاز وطني طال انتظاره، بحسب فرانس برس.",
+   "source": {
+    "name": "AFP via Arab News",
+    "url": "https://www.arabnews.com/middle-east/lebanon-launches-inaugural-flight-from-countrys-second-airport-3017502"
+   }
+  },
+  {
+   "id": "20261223-0845-salam-roads-strife",
+   "time": "2026-12-23T08:45:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "PM Nawaf Salam says blocking Beirut's roads and burning olive, palm and Christmas trees will not free occupied land but 'sows and fuels the seeds of discord'.",
+   "ar": "رئيس الحكومة نواف سلام يقول إن قطع طرقات بيروت وإحراق أشجار الزيتون والنخيل والميلاد لن يحرّر أرضاً محتلة بل يزرع بذور الفتنة ويغذّيها.",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/en/news/1770915"
+   }
+  },
+  {
+   "id": "20261223-0812-iran-army-two-tankers-mines",
+   "time": "2026-12-23T08:12:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's army says two oil tankers struck naval mines in the eastern Strait of Hormuz on Wednesday morning, one north of Khasab and one east of Musandam; it names no vessels.",
+   "ar": "الجيش الإيراني يقول إن ناقلتي نفط اصطدمتا بألغام بحرية شرق مضيق هرمز صباح الأربعاء، إحداهما شمال خصب والأخرى شرق مسندم، من دون تسمية السفينتين.",
+   "source": {
+    "name": "APA",
+    "url": "https://en.apa.az/asia/iranian-army-announces-explosions-on-two-oil-tankers-in-strait-of-hormuz-543948"
+   }
+  },
   {
    "id": "20261223-0634-beirut-christmas-tree-burned",
    "time": "2026-12-23T06:34:00Z",
@@ -47,6 +83,18 @@
    "source": {
     "name": "Reuters via Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/hezbollah-backers-intensify-fiery-protests-across-beirut-clash-with-army"
+   }
+  },
+  {
+   "id": "20261223-0117-liberman-told-zamir-disregard",
+   "time": "2026-12-23T01:17:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Defence Minister Liberman told IDF chief Zamir to disregard Netanyahu's 9 December order to prepare an Iran strike, deeming it illegal, and did not inform Eisenkot, per Kan.",
+   "ar": "وزير الدفاع ليبرمان طلب من رئيس الأركان زامير تجاهل أمر نتنياهو في 9 كانون الأول بالتحضير لضرب إيران معتبراً إياه غير قانوني، ولم يُبلغ آيزنكوت، بحسب قناة كان.",
+   "source": {
+    "name": "Kan via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/report-liberman-deemed-netanyahus-iran-attack-order-illegal-told-idf-chief-to-disregard-it-didnt-inform-eisenkot/"
    }
   },
   {
@@ -1636,18 +1684,6 @@
    "source": {
     "name": "MTV Lebanon",
     "url": "https://www.mtv.com.lb/en/news/1769821"
-   }
-  },
-  {
-   "id": "20261220-0815-senate-fisa-702",
-   "time": "2026-12-20T08:15:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US Senate passes a short-term extension of the FISA Section 702 surveillance law by 73 to 25, running to 17 June 2027, sending it to Trump after House approval.",
-   "ar": "مجلس الشيوخ الأميركي يقرّ بأغلبية 73 مقابل 25 تمديداً قصير الأمد للمادة 702 من قانون مراقبة الاستخبارات الأجنبية حتى 17 حزيران 2027، ويحيله إلى ترامب بعد إقراره في مجلس النواب.",
-   "source": {
-    "name": "Political.org",
-    "url": "https://political.org/2026/12/20/senate-passes-short-term-fisa-section-702-extension-73-25-sending-bill-to-trump"
    }
   }
  ]
