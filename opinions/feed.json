@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:25:19Z",
+ "updated": "2026-12-23T05:25:00Z",
  "writers": [
   {
    "slug": "aaron-t-walter",
@@ -105,6 +105,14 @@
    "role": {}
   },
   {
+   "slug": "ahmed-al-jumaiah",
+   "name": {
+    "en": "Ahmed Al-Jumaiah",
+    "ar": "أحمد الجميعة"
+   },
+   "role": {}
+  },
+  {
    "slug": "ahmed-nagi",
    "name": {
     "en": "Ahmed Nagi",
@@ -147,6 +155,14 @@
    "name": {
     "en": "Ali Hamadeh",
     "ar": "علي حمادة"
+   },
+   "role": {}
+  },
+  {
+   "slug": "ali-shihabi",
+   "name": {
+    "en": "Ali Shihabi",
+    "ar": "علي الشهابي"
    },
    "role": {}
   },
@@ -364,6 +380,17 @@
    "role": {
     "en": "Senior researcher and head of the Syria program, INSS",
     "ar": "باحثة أولى ورئيسة برنامج سوريا في معهد دراسات الأمن القومي"
+   }
+  },
+  {
+   "slug": "catherine-cleveland",
+   "name": {
+    "en": "Catherine Cleveland",
+    "ar": "كاثرين كليفلاند"
+   },
+   "role": {
+    "en": "Senior fellow, The Washington Institute",
+    "ar": "زميلة أولى في معهد واشنطن"
    }
   },
   {
@@ -863,7 +890,10 @@
     "en": "Lahav Harkov",
     "ar": "لاهاف هاركوف"
    },
-   "role": {}
+   "role": {
+    "en": "Senior political correspondent, Jewish Insider",
+    "ar": "كبيرة المراسلين السياسيين في جويش إنسايدر"
+   }
   },
   {
    "slug": "luke-nicastro",
@@ -1202,6 +1232,14 @@
    }
   },
   {
+   "slug": "sabine-oueiss",
+   "name": {
+    "en": "Sabine Oueiss",
+    "ar": "سابين عويس"
+   },
+   "role": {}
+  },
+  {
    "slug": "salah-al-ghoul",
    "name": {
     "en": "Salah Al-Ghoul",
@@ -1233,6 +1271,14 @@
    "name": {
     "en": "Sarkis Naoum",
     "ar": "سركيس نعوم"
+   },
+   "role": {}
+  },
+  {
+   "slug": "seth-j-frantzman",
+   "name": {
+    "en": "Seth J. Frantzman",
+    "ar": "سيث جي. فرانتزمان"
    },
    "role": {}
   },
@@ -1371,6 +1417,17 @@
    }
   },
   {
+   "slug": "trita-parsi",
+   "name": {
+    "en": "Trita Parsi",
+    "ar": "تريتا بارسي"
+   },
+   "role": {
+    "en": "Executive vice president, Quincy Institute for Responsible Statecraft",
+    "ar": "نائب الرئيس التنفيذي لمعهد كوينسي لفن الحكم المسؤول"
+   }
+  },
+  {
    "slug": "trita-parsi-rawan-abhari",
    "name": {
     "en": "Trita Parsi and Rawan Abhari",
@@ -1462,9 +1519,125 @@
     "ar": "يونس السيد"
    },
    "role": {}
+  },
+  {
+   "slug": "yuval-diskin",
+   "name": {
+    "en": "Yuval Diskin",
+    "ar": "يوفال ديسكين"
+   },
+   "role": {
+    "en": "Former head of the Shin Bet",
+    "ar": "الرئيس السابق لجهاز الشاباك"
+   }
   }
  ],
  "items": [
+  {
+   "id": "20261223-the-national-editorial-beirut-blast-arrests-test-lebanon-cant-afford-fail",
+   "slug": "the-national-editorial-beirut-blast-arrests-test-lebanon-cant-afford-fail",
+   "date": "2026-12-23",
+   "writer": "the-national-editorial",
+   "type": "opinion",
+   "theater": "uae",
+   "lang": "en",
+   "title": {
+    "en": "Beirut blast arrests are a test Lebanon can't afford to fail",
+    "ar": "توقيفات انفجار بيروت امتحان لا يحتمل لبنان الفشل فيه"
+   },
+   "outlet": {
+    "en": "The National",
+    "ar": "ذا ناشونال"
+   },
+   "url": "https://www.thenationalnews.com/opinion/editorial/2026/12/23/beirut-blast-arrests-are-a-test-lebanon-cant-afford-to-fail/",
+   "summary": {
+    "en": "The National's editorial board writes that after six years of waiting, Judge Tarik Bitar's indictment and the detention of senior figures open the way to a trial over the 2020 Beirut port explosion, which killed more than 200 people. It attributes the blast, from about 3,000 tonnes of improperly stored ammonium nitrate, to extreme negligence tied to wider corruption, and says the charges cut through efforts by Hezbollah and its allies to derail the inquiry.\n\nThe board names former army chief Jean Kahwaji, former General Security head Abbas Ibrahim, former prime minister Hassan Diab and former prosecutor Ghassan Oueidat among the accused, with 12 people facing arrest warrants. It argues that accountability matters beyond this case, given other unresolved problems such as frozen depositor savings, and credits Prime Minister Nawaf Salam's Cabinet with revitalising the courts, while noting that scepticism will persist until verdicts are delivered.\n\nIt describes Hezbollah-backed protests over a separate explosives case as part of a dangerous standoff with the government, and argues that Salam must persuade every community that justice means ordinary citizens prevailing over corrupt leaders, not one community defeating another. Holding the powerful to account, it concludes, could be the first step to fixing Lebanon's other problems.",
+    "ar": "تكتب هيئة تحرير «ذا ناشونال» أن القرار الاتهامي للقاضي طارق البيطار وتوقيف شخصيات بارزة، بعد ست سنوات من الانتظار، يفتحان الطريق إلى محاكمة في انفجار مرفأ بيروت عام 2020 الذي أودى بأكثر من مئتي شخص. وتردّ الانفجار، الناجم عن نحو ثلاثة آلاف طن من نيترات الأمونيوم المخزّنة على نحو غير سليم، إلى إهمال فادح مرتبط بفساد أوسع، وتقول إن الاتهامات تتجاوز مساعي حزب الله وحلفائه لتعطيل التحقيق.\n\nوتذكر من بين المدّعى عليهم قائد الجيش السابق جان قهوجي والمدير العام السابق للأمن العام عباس إبراهيم ورئيس الحكومة السابق حسان دياب والمدعي العام السابق غسان عويدات، فيما صدرت مذكرات توقيف بحق 12 شخصاً. وترى أن المحاسبة تتجاوز هذه القضية، في ظل مشكلات عالقة أخرى كأموال المودعين المجمّدة، وتنسب إلى حكومة رئيس الوزراء نواف سلام الفضل في إعادة إحياء القضاء، مع الإشارة إلى أن التشكيك سيبقى حتى صدور الأحكام.\n\nوتصف الاحتجاجات المدعومة من حزب الله في قضية متفجّرات منفصلة بأنها جزء من مواجهة خطرة مع الحكومة، وترى أن على سلام إقناع كل الطوائف بأن العدالة تعني انتصار المواطنين العاديين على القادة الفاسدين لا انتصار طائفة على أخرى. وتخلص إلى أن محاسبة الأقوياء قد تكون الخطوة الأولى لمعالجة مشكلات لبنان الأخرى."
+   },
+   "quote": {
+    "text": "Monday's arrests are the most meaningful sign in years that the state is committed to the pursuit of justice.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261223-sabine-oueiss-negligence-blew-up-beirut-accountability-or-settlement",
+   "slug": "sabine-oueiss-negligence-blew-up-beirut-accountability-or-settlement",
+   "date": "2026-12-23",
+   "writer": "sabine-oueiss",
+   "type": "analysis",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "The negligence that blew up Beirut: the start of accountability or an external settlement?",
+    "ar": "الإهمال الذي فجّر بيروت: بداية المحاسبة أو التسوية الخارجية؟"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/annahar-writers/377467/%D8%A7%D9%84%D8%A7%D9%87%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B0%D9%8A-%D9%81%D8%AC%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9-%D8%A7%D9%88-%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9",
+   "summary": {
+    "en": "Oueiss argues that the importance of Judge Tarek Bitar's indictment in the Beirut port case lies less in the names charged than in its finding that the explosion of 4 August 2020 came from accumulated errors and negligence, not a deliberate plot. Relying on the doctrine of dolus eventualis, the indictment holds that officials need not have wanted the blast, only to have foreseen the risk of some 2,750 tonnes of ammonium nitrate and failed to act; overlapping agencies cannot dilute responsibility.\n\nThe ruling, she writes, weakens theories of an external or Israeli attack and shifts the burden of proof onto those who insist on them, though it does not close every question. The referral of former President Michel Aoun to parliament is its most sensitive part, and she questions how a settlement could help him, as he claims, when the ruling rules out a plot. She places the indictment within wider pressure on Hezbollah, alongside the Dahr al-Baidar explosives referral.\n\nA political settlement cannot be excluded, she concludes, but a judicial one would come at the victims' expense; an indictment is not a conviction, and justice will be measured by the state's ability to enforce the warrants and bring the case to trial.",
+    "ar": "ترى عويس أن أهمية القرار الاتهامي للقاضي طارق البيطار في قضية مرفأ بيروت لا تكمن في الأسماء المدّعى عليها بقدر ما تكمن في خلاصته بأن انفجار 4 آب 2020 نجم عن تراكم الأخطاء والإهمال لا عن مؤامرة متعمّدة. فالقرار، استناداً إلى مفهوم القصد الاحتمالي، يعتبر أن المسؤولين لم يكن عليهم أن يريدوا الانفجار، بل يكفي أنهم توقّعوا خطر نحو 2750 طناً من نيترات الأمونيوم ولم يتحرّكوا، وأن تداخل الأجهزة لا يذوّب المسؤولية.\n\nوتكتب أن القرار يضعف نظريات الاستهداف الخارجي أو الإسرائيلي وينقل عبء الإثبات إلى من يتمسّك بها، وإن لم يُغلق كل الأسئلة. وتعدّ إحالة ملف الرئيس السابق ميشال عون إلى المجلس النيابي الجزء الأكثر حساسية، وتتساءل كيف يمكن لتسوية أن تفيده، كما يقول، فيما القرار ينفي المؤامرة. وتضع القرار في سياق ضغط أوسع على حزب الله، إلى جانب إحالة ملف متفجّرات ضهر البيدر.\n\nوتخلص إلى أن التسوية السياسية غير مستبعدة، لكن التسوية القضائية تكون على حساب الضحايا؛ فالقرار الاتهامي ليس حكماً نهائياً، والعدالة تُقاس بقدرة الدولة على تنفيذ المذكرات وإيصال القضية إلى المحاكمة."
+   },
+   "quote": {
+    "text": "فالبيطار يتحدث عن انفجار نجم من تراكم الأخطاء والإهمال، وليس عن مؤامرة متعمدة أو عملية تفجير مدبّرة.",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261222-yuval-diskin-political-racist-bloodshed-could-ignite-civil-war",
+   "slug": "yuval-diskin-political-racist-bloodshed-could-ignite-civil-war",
+   "date": "2026-12-22",
+   "writer": "yuval-diskin",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "Politically or racially motivated bloodshed could ignite a bloody civil war",
+    "ar": "إراقة الدماء على خلفية سياسية أو عنصرية قد تُشعل حرباً أهلية دامية"
+   },
+   "outlet": {
+    "en": "N12",
+    "ar": "القناة 12 الإسرائيلية"
+   },
+   "url": "https://www.mako.co.il/news-columns/2026_q4/Article-41cce32deba92a1034.htm",
+   "summary": {
+    "en": "Diskin argues that this time Benjamin Netanyahu should be believed when he reportedly threatens to set the country on fire. He recalls Netanyahu's role in the campaign against Yitzhak Rabin and the Oslo accords in the 1990s, which he says created the climate for Rabin's assassination, and says Netanyahu has seen Shin Bet assessments that many Jews would use weapons against Arabs, other Jews and soldiers.\n\nHe describes the violent radical right as three circles: hundreds of violent extremists at the core, thousands of supporters who might join, and tens of thousands of sympathizers who shun violence themselves. He separates religious Zionism and the wider right from this fringe, but argues that Jewish political bloodshed since the state's founding has come from the radical right, and that Kahanist elements, encouraged by Itamar Ben Gvir, dominate today's violent protests. The murder of a political figure or of civilians, he warns, could quickly escalate into civil war.\n\nHe attributes Netanyahu's conduct to survival mode and calls on Prime Minister Gadi Eisenkot to act: an emergency cabinet with the security chiefs and the attorney general, an urgent arrest and investigation plan against radical-right activists including administrative detention if needed, legislation against racism including on social media, and prosecution of those inciting violence.",
+    "ar": "يرى ديسكين أن على الإسرائيليين هذه المرة أن يصدّقوا بنيامين نتنياهو حين يُنقل عنه التهديد بإحراق البلاد. ويستعيد دور نتنياهو في الحملة على إسحق رابين واتفاقات أوسلو في التسعينيات، التي يقول إنها هيّأت المناخ لاغتيال رابين، ويؤكد أن نتنياهو اطّلع على تقديرات الشاباك بأن كثيرين من اليهود مستعدون لاستخدام السلاح ضد العرب وضد يهود آخرين وضد الجنود.\n\nويصف اليمين المتطرّف العنيف بثلاث دوائر: مئات المتطرّفين العنيفين في النواة، وآلاف المؤيدين الذين قد ينضمّون، وعشرات الآلاف من المتعاطفين الذين يتجنّبون العنف بأنفسهم. ويميّز الصهيونية الدينية واليمين الأوسع عن هذا الهامش، لكنه يرى أن سفك الدماء السياسي اليهودي منذ قيام الدولة جاء من اليمين المتطرّف، وأن عناصر كاهانية يشجّعها إيتمار بن غفير تهيمن على الاحتجاجات العنيفة اليوم. ويحذّر من أن اغتيال شخصية سياسية أو قتل مدنيين قد يتصاعد سريعاً إلى حرب أهلية.\n\nويردّ سلوك نتنياهو إلى «وضع البقاء»، ويدعو رئيس الوزراء غادي آيزنكوت إلى التحرّك: حكومة مصغّرة طارئة تضم قادة الأجهزة الأمنية والمستشارة القضائية، وخطة عاجلة لاعتقال ناشطي اليمين المتطرّف والتحقيق معهم بما في ذلك الاعتقال الإداري عند الحاجة، وتشريع ضد العنصرية يشمل وسائل التواصل، وملاحقة المحرّضين على العنف."
+   },
+   "orig_title": "שפיכות דמים על רקע פוליטי או גזעני עלולה להצית מלחמת אזרחים מדממת",
+   "quote": {
+    "text": "לשם שינוי, הפעם חייבים להאמין לנתניהו",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261222-trita-parsi-eisenkot-trump-meet-iran-policy-shift-covert-warfare",
+   "slug": "trita-parsi-eisenkot-trump-meet-iran-policy-shift-covert-warfare",
+   "date": "2026-12-22",
+   "writer": "trita-parsi",
+   "type": "opinion",
+   "theater": "iran",
+   "lang": "en",
+   "title": {
+    "en": "As Eisenkot and Trump meet, US and Israeli policy on Iran appears to shift to covert warfare",
+    "ar": "مع لقاء آيزنكوت وترامب، تبدو السياسة الأميركية والإسرائيلية تجاه إيران متّجهة إلى الحرب السرّية"
+   },
+   "outlet": {
+    "en": "Trita Parsi's newsletter",
+    "ar": "نشرة تريتا بارسي"
+   },
+   "url": "https://tritaparsi.substack.com/p/as-eisenkot-and-trump-meet-us-and",
+   "summary": {
+    "en": "Parsi argues that as President Donald Trump and Prime Minister Gadi Eisenkot meet, US and Israeli policy on Iran appears to be converging on a return to pre-war tactics: economic warfare, assassinations, sabotage and destabilization rather than open war. He points to the killing of an Iranian scientist near Tehran on 20 December and a drone strike on the Baghdad-Basra highway the next day that reportedly killed a Kataib Hezbollah commander and Revolutionary Guards members.\n\nThe shift, he writes, is not merely reactive: covert arenas favour the United States and Israel, while Iran has few tit-for-tat options. For Eisenkot it offers a way to avoid a costly war while looking tough, align with Washington and separate Israel from Netanyahu's push to restart the war. He finds it ironic that the superpower is now pushing the conflict toward asymmetric warfare, and reads this as a sign of the military campaign's failure.\n\nHis assessment is that the shift will bring neither resolution nor stability while the blockade continues, because the blockade itself drives escalation on both sides. These options shape how the enmity is expressed, he concludes, not how it ends.",
+    "ar": "يرى بارسي أنه مع لقاء الرئيس دونالد ترامب ورئيس الوزراء غادي آيزنكوت، تبدو السياستان الأميركية والإسرائيلية تجاه إيران متّجهتين إلى العودة لأساليب ما قبل الحرب: الحرب الاقتصادية والاغتيالات والتخريب وزعزعة الاستقرار بدلاً من الحرب المفتوحة. ويستشهد باغتيال عالم إيراني قرب طهران في 20 كانون الأول، وبضربة مسيّرة على طريق بغداد-البصرة في اليوم التالي أفادت التقارير بأنها قتلت قيادياً في كتائب حزب الله وعناصر من الحرس الثوري.\n\nويكتب أن هذا التحوّل ليس ردّ فعل فحسب، فالساحات السرّية تخدم الولايات المتحدة وإسرائيل فيما خيارات إيران للردّ بالمثل محدودة. ويتيح لآيزنكوت تجنّب حرب مكلفة مع الظهور بمظهر الحزم، والتناغم مع واشنطن، وفصل إسرائيل عن دفع نتنياهو لاستئناف الحرب. ويرى من المفارقة أن القوة العظمى هي التي تدفع الصراع نحو الحرب غير المتكافئة، ويقرأ في ذلك علامة على فشل الحملة العسكرية.\n\nوتقديره أن هذا التحوّل لن يحقق حلاً ولا استقراراً ما دام الحصار مستمراً، لأن الحصار نفسه يغذّي التصعيد لدى الطرفين. ويخلص إلى أن هذه الخيارات تحدّد كيف يُعبَّر عن العداء لا كيف ينتهي."
+   },
+   "quote": {
+    "text": "Ironically, the superpower is the one seeking to shift the nature of the conflict toward asymmetric warfare",
+    "lang": "en"
+   }
+  },
   {
    "id": "20261222-mohammed-faisal-al-dosari-shenzhen-miami-balances-power",
    "slug": "mohammed-faisal-al-dosari-shenzhen-miami-balances-power",
@@ -1492,6 +1665,32 @@
    }
   },
   {
+   "id": "20261222-lahav-harkov-netanyahu-looms-over-eisenkot-first-meeting-trump",
+   "slug": "lahav-harkov-netanyahu-looms-over-eisenkot-first-meeting-trump",
+   "date": "2026-12-22",
+   "writer": "lahav-harkov",
+   "type": "analysis",
+   "theater": "usa",
+   "lang": "en",
+   "title": {
+    "en": "Netanyahu looms over Eisenkot's first meeting with Trump",
+    "ar": "نتنياهو يخيّم على اللقاء الأول بين آيزنكوت وترامب"
+   },
+   "outlet": {
+    "en": "Jewish Insider",
+    "ar": "جويش إنسايدر"
+   },
+   "url": "https://jewishinsider.com/2026/12/netanyahu-looms-over-eisenkots-first-meeting-with-trump/",
+   "summary": {
+    "en": "Harkov expects President Donald Trump to compare new Israeli Prime Minister Gadi Eisenkot with Benjamin Netanyahu at their first meeting at Mar-a-Lago, and argues that Netanyahu made sure of it: hours before Eisenkot's departure, he said publicly that he had ordered the army to prepare a strike on Iran within days and that regime change was the only answer to the threat.\n\nShe reports that Israeli and US officials disputed the claim, that the chief of staff reportedly said there was not enough time to prepare a strike without the United States, and that Eisenkot said he had not been told of any imminent plan, asked the Knesset committee chair for an urgent session and urged an end to public debate. Eisenkot, she writes, does not believe airstrikes can topple the regime and puts Iran's 440 kilograms of enriched uranium first.\n\nShe then sets out where the new government differs from the old on the meeting's other files: Trump's 20-point Gaza plan and the timing of Hamas disarmament, Saudi normalization and what Israel would concede, the future of US military aid, Lebanon, Syria and Israel's qualitative military edge as F-35 sales to Turkey and Saudi Arabia are discussed.",
+    "ar": "تتوقّع هاركوف أن يقارن الرئيس دونالد ترامب رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت ببنيامين نتنياهو في لقائهما الأول في مارالاغو، وترى أن نتنياهو حرص على ذلك: فقبل ساعات من مغادرة آيزنكوت، أعلن أنه أمر الجيش بالاستعداد لضربة على إيران خلال أيام، وأن تغيير النظام هو الردّ الوحيد على الخطر.\n\nوتنقل أن مسؤولين إسرائيليين وأميركيين شكّكوا في هذا الادعاء، وأن رئيس الأركان قال بحسب التقارير إن الوقت لا يكفي للتحضير لضربة من دون الولايات المتحدة، وأن آيزنكوت قال إنه لم يُبلَّغ بأي خطة وشيكة، وطلب من رئيس لجنة الكنيست جلسة عاجلة ودعا إلى وقف النقاش العلني. وتكتب أن آيزنكوت لا يعتقد أن الغارات الجوية قادرة على إسقاط النظام، ويضع في المقام الأول الـ440 كيلوغراماً من اليورانيوم المخصّب لدى إيران.\n\nثم تعرض أوجه الاختلاف بين الحكومة الجديدة وسابقتها في ملفات اللقاء الأخرى: خطة ترامب ذات النقاط العشرين لغزة وتوقيت نزع سلاح حماس، والتطبيع مع السعودية وما قد تتنازل عنه إسرائيل، ومستقبل المساعدات العسكرية الأميركية، ولبنان وسوريا، والتفوّق العسكري النوعي لإسرائيل في ظل البحث في بيع طائرات إف-35 لتركيا والسعودية."
+   },
+   "quote": {
+    "text": "Netanyahu made sure of that.",
+    "lang": "en"
+   }
+  },
+  {
    "id": "20261222-hamoud-abu-talib-lebanon-between-qassem-hell-bliss-state",
    "slug": "hamoud-abu-talib-lebanon-between-qassem-hell-bliss-state",
    "date": "2026-12-22",
@@ -1514,6 +1713,111 @@
    },
    "quote": {
     "text": "وكلما أوشك لبنان على التعافي يكون الحزب قد جهّز عرضاً جديداً لإعادة البلد إلى الفوضى",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261222-catherine-cleveland-why-gulf-states-not-given-up-us",
+   "slug": "catherine-cleveland-why-gulf-states-not-given-up-us",
+   "date": "2026-12-22",
+   "writer": "catherine-cleveland",
+   "type": "analysis",
+   "theater": "gulf",
+   "lang": "en",
+   "title": {
+    "en": "Why the Gulf states have not given up on the US",
+    "ar": "لماذا لم تتخلَّ دول الخليج عن الولايات المتحدة"
+   },
+   "outlet": {
+    "en": "The National Interest",
+    "ar": "ذا ناشونال إنترست"
+   },
+   "url": "https://nationalinterest.org/blog/middle-east-watch/why-gulf-states-have-not-given-up-on-the-us",
+   "summary": {
+    "en": "Cleveland challenges the assumption in Washington that the Iran war has led the Gulf states to give up on America as a friend and security partner. In face-to-face surveys of 5,000 respondents in Bahrain, Kuwait, Qatar, Saudi Arabia and the UAE commissioned by the Washington Institute in October, eight in ten Gulf nationals called the war a negative development, and similar numbers said the same of the killing of Supreme Leader Ali Khamenei, consistent with long-standing disapproval of US regional policy.\n\nYet between 54 and 65 percent in the five countries described the United States as a friend or security partner, while those seeing it as a competitor or enemy fell to single digits, down 11 to 18 points since 2023. She reads this as a paradox in which the popularity of US policy is separate from whether Gulf publics want the United States engaged, a pattern she also finds in 2024-25 Arab Opinion Index data from Kuwait and Qatar.\n\nViews of Iran as an enemy, she reports, jumped after its strikes on the Gulf, to at least two-thirds outside Bahrain, though respondents favour a mix of pressure and diplomacy. US policymakers seeking a negotiated way out of the war while remaining the underwriter of Gulf security, she concludes, will find a welcome audience.",
+    "ar": "تتحدّى كليفلاند الافتراض السائد في واشنطن بأن الحرب على إيران دفعت دول الخليج إلى التخلّي عن أميركا صديقاً وشريكاً أمنياً. ففي استطلاعات مباشرة شملت 5000 مستجيب في البحرين والكويت وقطر والسعودية والإمارات، أجراها معهد واشنطن في تشرين الأول، وصف ثمانية من كل عشرة مواطنين خليجيين الحرب بأنها تطوّر سلبي، وقال عدد مماثل الشيء نفسه عن اغتيال المرشد علي خامنئي، بما يتّسق مع رفض قديم للسياسة الأميركية في المنطقة.\n\nلكن ما بين 54 و65 في المئة في الدول الخمس وصفوا الولايات المتحدة بأنها صديق أو شريك أمني، فيما تراجعت نسبة من يرونها منافساً أو عدواً إلى خانة الآحاد، بانخفاض يتراوح بين 11 و18 نقطة منذ 2023. وتقرأ في ذلك مفارقة: فشعبية السياسة الأميركية مسألة منفصلة عن رغبة الشعوب الخليجية في بقاء الولايات المتحدة منخرطة، وهو نمط تجده أيضاً في بيانات المؤشر العربي 2024-2025 في الكويت وقطر.\n\nوتفيد بأن النظرة إلى إيران عدواً قفزت بعد ضرباتها على الخليج إلى الثلثين على الأقل خارج البحرين، وإن كان المستجيبون يفضّلون مزيجاً من الضغط والدبلوماسية. وتخلص إلى أن صانعي السياسة الأميركيين الساعين إلى مخرج تفاوضي من الحرب مع البقاء ضامناً لأمن الخليج سيجدون آذاناً صاغية."
+   },
+   "quote": {
+    "text": "Public opinion in the Gulf turns out to hold strikingly different views on US policies in the region and the importance of US-Gulf friendships.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261222-amos-yadlin-eisenkot-no-second-chance-trust-trump",
+   "slug": "amos-yadlin-eisenkot-no-second-chance-trust-trump",
+   "date": "2026-12-22",
+   "writer": "amos-yadlin",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "Eisenkot will not get a second chance to build trust with Trump",
+    "ar": "لن تُتاح لآيزنكوت فرصة ثانية لبناء الثقة مع ترامب"
+   },
+   "outlet": {
+    "en": "N12",
+    "ar": "القناة 12 الإسرائيلية"
+   },
+   "url": "https://www.mako.co.il/news-columns/2026_q4/Article-b4b8f61438d92a1034.htm",
+   "summary": {
+    "en": "Yadlin argues that Prime Minister Gadi Eisenkot's first meeting with President Donald Trump at Mar-a-Lago is far more than a formality: Trump decides on the basis of personal contact and trust, so the first impression will shape the relationship for about two years. Unlike Benjamin Netanyahu, who was fighting a multi-front war he did not want to end, Eisenkot wants to close fronts and build a peace-oriented relationship with Washington.\n\nHe advises Eisenkot to present Israel's security as his government's compass and to sort his positions into four categories: steps that set his government apart, such as stopping settler violence, dismantling illegal outposts and disavowing territorial claims in Lebanon, Syria and Gaza; more flexibility on those fronts, but only gradual withdrawals tied to the disarmament of Hamas and Hezbollah and backed by a US guarantee of Israeli freedom of action; unchanged red lines on a nuclear Iran; and preserving Israel's qualitative military edge as F-35 sales to Saudi Arabia and Turkey are discussed.\n\nOn Saudi normalization he would say yes, but no enrichment on Saudi soil and no F-35s before normalization is complete. On Iran, Israel should back Trump's decision, aiming to neutralize the nuclear threat rather than change the regime. The test, he concludes, is whether the two leaders leave with personal trust and a shared strategy.",
+    "ar": "يرى يادلين أن اللقاء الأول بين رئيس الوزراء غادي آيزنكوت والرئيس دونالد ترامب في مارالاغو أبعد ما يكون عن الشكليات: فترامب يقرّر على أساس العلاقة الشخصية والثقة، والانطباع الأول سيرسم العلاقة طوال عامين تقريباً. وبخلاف بنيامين نتنياهو الذي خاض حرباً متعددة الجبهات لم يرد إنهاءها، يريد آيزنكوت إغلاق الجبهات وبناء علاقة مع واشنطن قوامها السلام.\n\nوينصح آيزنكوت بأن يقدّم أمن إسرائيل بوصفه بوصلة حكومته، وأن يوزّع مواقفه على أربع فئات: خطوات تميّز حكومته، كوقف عنف المستوطنين وتفكيك البؤر غير القانونية والتخلي عن أي مطالب إقليمية في لبنان وسوريا وغزة؛ ومرونة أكبر على هذه الجبهات، لكن بانسحابات تدريجية مشروطة بنزع سلاح حماس وحزب الله ومضمونة بتعهّد أميركي بحرية العمل العسكري الإسرائيلي؛ وخطوط حمر ثابتة إزاء إيران نووية؛ والحفاظ على التفوّق العسكري النوعي لإسرائيل في ظل البحث في بيع طائرات إف-35 للسعودية وتركيا.\n\nوفي التطبيع مع السعودية يقول نعم، لكن من دون تخصيب على الأرض السعودية ومن دون إف-35 قبل اكتمال التطبيع. وفي الملف الإيراني، على إسرائيل أن تدعم قرار ترامب بهدف تحييد الخطر النووي لا إسقاط النظام. ويخلص إلى أن الامتحان هو أن يخرج الزعيمان بثقة شخصية واستراتيجية مشتركة."
+   },
+   "orig_title": "לאיזנקוט לא תהיה הזדמנות שנייה לבנות אמון עם טראמפ",
+   "quote": {
+    "text": "בסופו של דבר טראמפ מחליט על סמך מגע ואמון אישיים",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261222-ali-shihabi-headlines-miss-saudi-economy",
+   "slug": "ali-shihabi-headlines-miss-saudi-economy",
+   "date": "2026-12-22",
+   "writer": "ali-shihabi",
+   "type": "opinion",
+   "theater": "saudi",
+   "lang": "en",
+   "title": {
+    "en": "What the headlines miss about the Saudi economy",
+    "ar": "ما تغفله العناوين عن الاقتصاد السعودي"
+   },
+   "outlet": {
+    "en": "Arab News",
+    "ar": "عرب نيوز"
+   },
+   "url": "https://www.arabnews.com/opinion/what-the-headlines-miss-about-the-saudi-economy-3017407",
+   "summary": {
+    "en": "Shihabi argues that commentators overstate the long-term economic damage of the attacks on Saudi Arabia, assuming that the immediate costs of war will last indefinitely. He opens with Dubai, written off during the 1991 Gulf War, whose hotel guests rose again well before the conflict's effects had faded. He grants that questions about diversification, investment and tourism are fair, but faults the Saudi government for often not answering press requests for comment.\n\nTo show how fast Gulf economies rebound, he cites Dubai's hotel occupancy recovering within months, Qatar's visitors back above four-fifths of the previous year's level, Abu Dhabi airport traffic roughly matching last year, and record December conferences, while acknowledging that Qatar's gas-export losses remain severe. He adds historical parallels: Beirut after 2006, Israel's industries after war, Sri Lanka after its civil war and Kuwait's oil output a year after the 1991 fires, noting an IMF finding that recovery depends on whether peace holds and that banks commit more slowly than tourists.\n\nFor Saudi Arabia he cites third-quarter figures: GDP down 3.2 percent and oil activity down 21 percent, but non-oil private activity up 2.8 percent and private consumption up 4.3 percent, a test of diversification. Recovery, he concludes, could come faster than expected once attacks stop, even before a formal peace.",
+    "ar": "يرى الشهابي أن المعلّقين يبالغون في تقدير الضرر الاقتصادي البعيد المدى للهجمات على السعودية، إذ يفترضون أن الكلفة الفورية للحرب ستدوم إلى ما لا نهاية. ويبدأ بدبي التي شُطبت من الحسابات خلال حرب الخليج عام 1991، ثم عاد نزلاء فنادقها إلى الارتفاع قبل أن تتلاشى آثار النزاع بوقت طويل. ويقرّ بأن الأسئلة عن التنويع والاستثمار والسياحة مشروعة، لكنه يأخذ على الحكومة السعودية أنها كثيراً ما لا تردّ على طلبات الصحافة للتعليق.\n\nولإظهار سرعة تعافي اقتصادات الخليج، يستشهد بعودة إشغال فنادق دبي خلال أشهر، وبعودة زوّار قطر إلى أكثر من أربعة أخماس مستوى العام السابق، وبحركة مطار أبوظبي المقاربة للعام الماضي، وبمؤتمرات كانون الأول القياسية، مع إقراره بأن خسائر قطر من صادرات الغاز لا تزال كبيرة. ويضيف أمثلة تاريخية: بيروت بعد 2006، والصناعات الإسرائيلية بعد الحرب، وسريلانكا بعد حربها الأهلية، وإنتاج الكويت النفطي بعد عام من حرائق 1991، مشيراً إلى خلاصة لصندوق النقد الدولي بأن التعافي رهن بصمود السلام وبأن المصارف تلتزم أبطأ من السيّاح.\n\nوفي السعودية يستشهد بأرقام الربع الثالث: تراجع الناتج 3.2 في المئة والنشاط النفطي 21 في المئة، مقابل نمو النشاط الخاص غير النفطي 2.8 في المئة والاستهلاك الخاص 4.3 في المئة، وهو امتحان للتنويع. ويخلص إلى أن التعافي قد يأتي أسرع من المتوقّع حين تتوقف الهجمات، حتى قبل سلام رسمي."
+   },
+   "quote": {
+    "text": "Saudi Arabia enters any eventual recovery with considerable advantages.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261222-ahmed-al-jumaiah-arab-elites-loyal-iran-slogans-have-fallen",
+   "slug": "ahmed-al-jumaiah-arab-elites-loyal-iran-slogans-have-fallen",
+   "date": "2026-12-22",
+   "writer": "ahmed-al-jumaiah",
+   "type": "opinion",
+   "theater": "iraq",
+   "lang": "ar",
+   "title": {
+    "en": "Arab elites loyal to Iran: the slogans have fallen!",
+    "ar": "النخب العربية الموالية لإيران.. الشعارات سقطت!"
+   },
+   "outlet": {
+    "en": "Okaz",
+    "ar": "عكاظ"
+   },
+   "url": "https://www.okaz.com.sa/articles/authors/2282125",
+   "summary": {
+    "en": "Al-Jumaiah argues that the relationship between Iran and its allied militias and parties has become more dangerous, as these groups are now in direct conflict with their own states: the Houthis against Yemen's legitimate government, Hezbollah against Lebanon's army and security forces, and, in Iraq, media campaigns and political pressure obstructing the government's drive to bring weapons under state control and fight corruption.\n\nThe larger challenge, he writes, is no longer only military. A segment of religious, political, media and academic elites in these countries promotes Tehran's narrative, in what he likens to intellectual subjugation. They attack their own national institutions while granting armed factions a parallel legitimacy in the name of protecting sovereignty, and present the unity of arenas as inevitable. In Iraq they portray limits on unregulated weapons as stripping the country of its strength; in Lebanon they treat the balance of deterrence as sacred at the expense of the state's economy; in Yemen they ignore the humanitarian catastrophe caused by the Houthis.\n\nAfter more than four decades of slogans about exporting the revolution, he concludes, the real agendas have been exposed and the slogans have eroded amid the destruction wherever Iranian influence spread, leaving Arab national elites a doubled responsibility to dismantle this discourse and restore support for the nation-state.",
+    "ar": "يرى الجميعة أن العلاقة بين إيران والميليشيات والأحزاب الموالية لها باتت أكثر خطورة، إذ دخلت هذه الجماعات في صراع مباشر مع دولها: الحوثيون ضد الحكومة الشرعية في اليمن، وحزب الله ضد الجيش والقوى الأمنية في لبنان، وفي العراق حملات إعلامية وضغوط سياسية تعرقل مساعي الحكومة لحصر السلاح بيد الدولة ومكافحة الفساد.\n\nويكتب أن التحدي الأكبر لم يعد عسكرياً فحسب، فشريحة من النخب الدينية والسياسية والإعلامية والأكاديمية في هذه الدول تروّج لرواية طهران، فيما يشبّهه بالاستلاب الفكري. فهي تهاجم مؤسساتها الوطنية وتمنح الفصائل المسلّحة شرعية موازية باسم حماية السيادة، وتقدّم «وحدة الساحات» قدراً محتوماً. ففي العراق تصوّر ضبط السلاح المنفلت تجريداً للبلاد من قوتها، وفي لبنان تقدّس «توازن الردع» على حساب اقتصاد الدولة، وفي اليمن تتجاهل الكارثة الإنسانية التي تسبّب بها الحوثيون.\n\nويخلص إلى أنه بعد أكثر من أربعة عقود من شعارات «تصدير الثورة»، انكشفت الأجندات الحقيقية وتآكلت الشعارات وسط الدمار حيثما امتد النفوذ الإيراني، ما يضاعف مسؤولية النخب الوطنية العربية في تفكيك هذا الخطاب واستعادة الالتفاف حول الدولة الوطنية."
+   },
+   "quote": {
+    "text": "إن هذه السرديات التي تسوّقها بعض النخب لا تمثل سوى محاولة لتزييف الوعي والهروب من الحقائق التاريخية والواقعية",
     "lang": "ar"
    }
   },
@@ -1562,6 +1866,32 @@
    },
    "quote": {
     "text": "As a response to the blockade, Rezaei's proposal risks confusing a market access problem with a production problem.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261221-seth-j-frantzman-israel-new-government-mean-lebanon",
+   "slug": "seth-j-frantzman-israel-new-government-mean-lebanon",
+   "date": "2026-12-21",
+   "writer": "seth-j-frantzman",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "en",
+   "title": {
+    "en": "What might Israel's new government mean for Lebanon?",
+    "ar": "ماذا قد تعني حكومة إسرائيل الجديدة للبنان؟"
+   },
+   "outlet": {
+    "en": "This Is Beirut",
+    "ar": "ذيس إز بيروت"
+   },
+   "url": "https://thisisbeirut.com.lb/opinion/op-ed/what-might-israels-new-government-mean-for-lebanon",
+   "summary": {
+    "en": "Frantzman argues that the new Israeli government's rapid regional outreach, starting with Foreign Minister Yair Lapid's visit to the UAE on 17 December, could open a diplomatic window for Lebanon. Hezbollah has been rioting since 1 December against government measures targeting it, and he sees a chance for Lebanon to weaken the group, citing Iraq's order dissolving three brigades linked to Kataib Hezbollah.\n\nHe writes that Prime Minister Gadi Eisenkot, in office since 10 December, brings long experience fighting Hezbollah, including the Dahiyeh Doctrine and the Campaign Between the Wars, and seeks a strategic doctrine rather than tactical gains; for Lebanon, this means an Israeli prime minister who takes the Hezbollah problem seriously.\n\nHe credits the previous government with the Trilateral Framework with Lebanon signed in June, which brought Israeli and Lebanese officials together, and argues that Lapid's revival of the Negev Forum and I2U2 should help advance it, with continued US attention. A mix of carrots and sticks could work, he concludes, because symbolism and dialogue matter, citing an Israeli envoy's post praising a nativity scene in Jounieh as an example of the new approach.",
+    "ar": "يرى فرانتزمان أن الانفتاح الإقليمي السريع للحكومة الإسرائيلية الجديدة، بدءاً بزيارة وزير الخارجية يائير لبيد للإمارات في 17 كانون الأول، قد يفتح نافذة دبلوماسية أمام لبنان. فحزب الله ينظّم أعمال شغب منذ الأول من كانون الأول ضد إجراءات الحكومة بحقه، ويرى الكاتب فرصة للبنان لإضعاف الحزب، مستشهداً بقرار العراق حلّ ثلاثة ألوية مرتبطة بكتائب حزب الله.\n\nويكتب أن رئيس الوزراء غادي آيزنكوت، الذي تولّى منصبه في 10 كانون الأول، يحمل خبرة طويلة في قتال حزب الله، منها «عقيدة الضاحية» و«المعركة بين الحروب»، ويسعى إلى عقيدة استراتيجية لا إلى مكاسب تكتيكية؛ وهذا يعني للبنان رئيس وزراء إسرائيلياً يأخذ مشكلة حزب الله بجدية.\n\nوينسب إلى الحكومة السابقة «الإطار الثلاثي» مع لبنان الموقّع في حزيران، الذي جمع مسؤولين إسرائيليين ولبنانيين، ويرى أن إحياء لبيد لمنتدى النقب ومجموعة I2U2 يمكن أن يدفعه قدماً مع اهتمام أميركي متواصل. ويخلص إلى أن مزيجاً من الحوافز والضغوط قد ينجح لأن الرمزية والحوار مهمّان، مستشهداً بمنشور لمبعوث إسرائيلي يشيد بمغارة ميلادية في جونية مثالاً على النهج الجديد."
+   },
+   "quote": {
+    "text": "What this means for Lebanon is that Israel has a prime minister who takes the Hezbollah problem seriously.",
     "lang": "en"
    }
   },
