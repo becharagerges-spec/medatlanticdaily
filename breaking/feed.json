@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-23T16:07:24Z",
+ "updated": "2026-12-23T17:07:48Z",
  "items": [
+  {
+   "id": "20261223-1550-hajjar-firm-riots",
+   "time": "2026-12-23T15:50:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Interior Minister Ahmad Hajjar orders tighter security measures and a firm response to any riots or breaches of public order after meeting the Internal Security Forces chief amid Hezbollah road blockades.",
+   "ar": "وزير الداخلية أحمد الحجار يطلب التشدد في الإجراءات الأمنية والتعامل بحزم مع أي أعمال شغب أو إخلال بالنظام العام، بعد لقائه المدير العام لقوى الأمن الداخلي وسط قطع مناصري حزب الله للطرق.",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/news/1771087"
+   }
+  },
   {
    "id": "20261223-1539-us-habibi-death-taliban",
    "time": "2026-12-23T15:39:00Z",
@@ -38,6 +50,18 @@
    }
   },
   {
+   "id": "20261223-1400-hezbollah-27-names-cola",
+   "time": "2026-12-23T14:00:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah MP Hussein Hajj Hassan says the party has handed the judiciary 27 names linked to Sunday's Cola shooting that killed one of its supporters, calling it a premeditated ambush.",
+   "ar": "النائب في حزب الله حسين الحاج حسن يقول إن الحزب سلّم القضاء 27 اسماً مرتبطاً بإطلاق النار في الكولا الأحد الذي قتل أحد مناصريه، واصفاً ما جرى بكمين مدبّر.",
+   "source": {
+    "name": "Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324651-hezbollah-hands-judiciary-27-names-linked-to-cola-incident"
+   }
+  },
+  {
    "id": "20261223-1339-us-core-pce-0-2",
    "time": "2026-12-23T13:39:00Z",
    "theater": "markets",
@@ -62,6 +86,18 @@
    }
   },
   {
+   "id": "20261223-1238-aoun-decree-military-grant",
+   "time": "2026-12-23T12:38:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "President Joseph Aoun signs decree 4589 releasing budget reserve funds for a one-time grant of 25 million Lebanese pounds to every serving member of the army and security forces.",
+   "ar": "الرئيس جوزاف عون يوقّع المرسوم 4589 بنقل اعتماد من احتياطي الموازنة لصرف منحة لمرة واحدة قدرها 25 مليون ليرة لكل عسكري في الخدمة في الجيش والأجهزة الأمنية.",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/news/1771050"
+   }
+  },
+  {
    "id": "20261223-1216-lavrov-iran-gulf-dialogue",
    "time": "2026-12-23T12:16:00Z",
    "theater": "mideast",
@@ -78,11 +114,11 @@
    "time": "2026-12-23T12:08:00Z",
    "theater": "iran",
    "status": "reported",
-   "en": "Iran's Revolutionary Guards say three oil tankers exploded after hitting mines in Hormuz early Wednesday and claim they downed a US MQM-170 drone, their 13th; CENTCOM has not commented.",
-   "ar": "الحرس الثوري الإيراني يقول إن ثلاث ناقلات نفط انفجرت بعد اصطدامها بألغام في هرمز فجر الأربعاء، ويؤكد إسقاط مسيّرة أميركية من طراز MQM-170 هي الثالثة عشرة؛ ولم تعلّق القيادة المركزية الأميركية.",
+   "en": "Iran's Revolutionary Guards say four oil tankers hit mines and caught fire in Hormuz since Wednesday morning, two of them escorted by US combat aircraft, and claim they seized a US MQM-170 drone.",
+   "ar": "الحرس الثوري الإيراني يقول إن أربع ناقلات نفط اصطدمت بألغام واشتعلت في هرمز منذ صباح الأربعاء، اثنتان منها بمواكبة طائرات قتالية أميركية، ويؤكد الاستيلاء على مسيّرة أميركية من طراز MQM-170.",
    "source": {
-    "name": "Euronews",
-    "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
    }
   },
   {
@@ -1706,30 +1742,6 @@
    "source": {
     "name": "Xinhua",
     "url": "https://english.news.cn/20261221/c9da779af0e144c1bb84a4b88a31d7d4/c.html"
-   }
-  },
-  {
-   "id": "20261220-1702-us-senate-chip-export-controls",
-   "time": "2026-12-20T17:02:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US Senate unanimously passes a package of AI chip export-control bills limiting China's access to advanced chips and chipmaking tools, sending it to the House.",
-   "ar": "مجلس الشيوخ الأميركي يقرّ بالإجماع حزمة قوانين لضبط تصدير رقائق الذكاء الاصطناعي تحدّ من وصول الصين إلى الرقائق المتقدمة ومعدات تصنيعها، وتُحال إلى مجلس النواب.",
-   "source": {
-    "name": "The Hill",
-    "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/"
-   }
-  },
-  {
-   "id": "20261220-1617-gaza-deir-balah-tanks",
-   "time": "2026-12-20T16:17:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Israeli tanks advance into southeast Deir el-Balah in central Gaza, where displaced people live in tents, and Israeli attacks kill 4 people across Gaza on Sunday, per Al Jazeera.",
-   "ar": "دبابات إسرائيلية تتقدّم إلى جنوب شرق دير البلح وسط غزة حيث يقيم نازحون في خيام، والهجمات الإسرائيلية تقتل 4 أشخاص في القطاع يوم الأحد، بحسب «الجزيرة».",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
    }
   }
  ]
