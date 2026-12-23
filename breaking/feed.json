@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-23T03:07:57Z",
+ "updated": "2026-12-23T04:08:49Z",
  "items": [
+  {
+   "id": "20261223-0111-trump-israel-aid-not-needed",
+   "time": "2026-12-23T01:11:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump says Israel no longer expects or needs US military aid money: 'they don't expect to get that money anymore, and they don't need it anymore'.",
+   "ar": "ترامب يقول إن إسرائيل لم تعد تتوقع أموال المساعدات العسكرية الأميركية ولا تحتاج إليها: «لم يعودوا يتوقعون الحصول على تلك الأموال، ولم يعودوا بحاجة إليها».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/trump-answers-questions-on-iran-syria-us-aid-and-netanyahus-street-protests-eisenkot-silent-after-brief-statement/"
+   }
+  },
+  {
+   "id": "20261223-0111-trump-israel-syria-territory",
+   "time": "2026-12-23T01:11:00Z",
+   "theater": "mideast",
+   "status": "reported",
+   "en": "Trump says Israel will likely hand back territory it holds in Syria, calling Syria's leader 'one of the big success stories in the Middle East', per Times of Israel.",
+   "ar": "ترامب يقول إن إسرائيل ستعيد على الأرجح الأراضي التي تسيطر عليها في سوريا، واصفاً الرئيس السوري بأنه «إحدى قصص النجاح الكبرى في الشرق الأوسط»، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/trump-answers-questions-on-iran-syria-us-aid-and-netanyahus-street-protests-eisenkot-silent-after-brief-statement/"
+   }
+  },
   {
    "id": "20261223-0002-trump-saudis-close-normalization",
    "time": "2026-12-23T00:02:00Z",
@@ -62,6 +86,18 @@
    }
   },
   {
+   "id": "20261222-2303-coalition-cruise-missile-west",
+   "time": "2026-12-22T23:03:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The Saudi-led coalition says its air defences destroyed a Houthi cruise missile and a drone launched toward western Saudi Arabia early Wednesday; no damage or casualties were disclosed.",
+   "ar": "التحالف بقيادة السعودية يقول إن دفاعاته الجوية دمّرت صاروخ كروز ومسيّرة أطلقهما الحوثيون باتجاه غرب السعودية فجر الأربعاء، من دون الإعلان عن أضرار أو إصابات.",
+   "source": {
+    "name": "Saudi Press Agency",
+    "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-cruise-missile-drone-targeting-western-saudi-arabia/4167927"
+   }
+  },
+  {
    "id": "20261222-2056-zaporizhzhia-barrage-six-killed",
    "time": "2026-12-22T20:56:00Z",
    "theater": "ukraine",
@@ -95,6 +131,18 @@
    "source": {
     "name": "Qatar Tribune",
     "url": "https://www.qatar-tribune.com/article/270974/latest-news/nakilat-says-its-al-shamal-vessel-hit-by-unidentified-object-in-arabian-gulf"
+   }
+  },
+  {
+   "id": "20261222-1912-issa-posters-burned-beirut",
+   "time": "2026-12-22T19:12:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah supporters burn posters of US Ambassador Michel Issa in Beirut's Riad al-Solh Square as a motorcycle convoy near the American University of Beirut demands his expulsion, per L'Orient Today.",
+   "ar": "مناصرون لحزب الله يحرقون صوراً للسفير الأميركي ميشال عيسى في ساحة رياض الصلح في بيروت، فيما يطالب موكب دراجات نارية قرب الجامعة الأميركية بطرده، بحسب «لوريان توداي».",
+   "source": {
+    "name": "L'Orient Today",
+    "url": "https://today.lorientlejour.com/article/1558673/hezbollah-supporters-burn-portraits-of-michel-issa-in-beirut.html"
    }
   },
   {
@@ -142,6 +190,18 @@
    "ar": "إدارة ترامب توافق على بيع المقرّ التاريخي للصليب الأحمر الأميركي في واشنطن، وترامب يقول إنه سيؤول إلى مؤسسة مكتبته ليصبح امتداداً لمجمّع البيت الأبيض.",
    "source": {
     "name": "AP"
+   }
+  },
+  {
+   "id": "20261222-1622-us-army-verifiable-disarmament",
+   "time": "2026-12-22T16:22:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "US State Department spokesman Thomas Pigott tells MTV the Lebanese army must take verifiable steps to disarm Hezbollah, with Israel taking corresponding steps, and backs ending UNIFIL on 31 December.",
+   "ar": "المتحدث باسم الخارجية الأميركية توماس بيغوت يقول لـ«إم تي في» إن على الجيش اللبناني اتخاذ خطوات قابلة للتحقق لنزع سلاح حزب الله مقابل خطوات إسرائيلية موازية، ويؤيد إنهاء مهمة اليونيفيل في 31 كانون الأول.",
+   "source": {
+    "name": "MTV Lebanon via L'Orient Today",
+    "url": "https://today.lorientlejour.com/article/1558639/hezbollah-disarmament-washington-calls-on-lebanese-army-to-ensure-verifiable-progress.html"
    }
   },
   {
@@ -1648,18 +1708,6 @@
    "source": {
     "name": "US State Department",
     "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-on-fox-news-channels-my-view-with-lara-trump-2/"
-   }
-  },
-  {
-   "id": "20261220-0403-gaza-saturday-toll-11",
-   "time": "2026-12-20T04:03:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Israeli strikes and fire killed 11 people across Gaza on Saturday, including 3 in Maghazi camp and 4 at a Khan Younis police post, Gaza's civil defence and hospitals say.",
-   "ar": "الغارات والنيران الإسرائيلية قتلت 11 شخصاً في أنحاء غزة يوم السبت، بينهم 3 في مخيم المغازي و4 في مركز للشرطة في خان يونس، بحسب الدفاع المدني والمستشفيات في غزة.",
-   "source": {
-    "name": "AFP via 24 News HD",
-    "url": "https://www.24newshd.tv/20-Dec-2026/israeli-forces-kill-11-hamas-accuses-eisenkot-blatant-disregard-gaza-ceasefire"
    }
   }
  ]
