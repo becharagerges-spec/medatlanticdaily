@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-23T17:07:48Z",
+ "updated": "2026-12-23T18:07:39Z",
  "items": [
+  {
+   "id": "20261223-1620-ukraine-truce-schedule-arakhamia",
+   "time": "2026-12-23T16:20:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "Ukrainian ruling-party faction head David Arakhamia says the 48-hour Christmas ceasefire starts at 23:01 Kyiv time, with further US-brokered truces set for 30 December–1 January and 5–7 January, per the Kyiv Independent.",
+   "ar": "رئيس كتلة الحزب الحاكم في أوكرانيا ديفيد أراخاميا يعلن أن هدنة الميلاد لمدة 48 ساعة تبدأ عند 23:01 بتوقيت كييف، تليها هدنتان برعاية أميركية بين 30 كانون الأول و1 كانون الثاني وبين 5 و7 كانون الثاني، بحسب كييف إندبندنت.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
+   }
+  },
   {
    "id": "20261223-1550-hajjar-firm-riots",
    "time": "2026-12-23T15:50:00Z",
@@ -86,6 +98,18 @@
    }
   },
   {
+   "id": "20261223-1239-salam-firmness-rioters",
+   "time": "2026-12-23T12:39:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "PM Nawaf Salam holds urgent meetings with the defence, interior and justice ministers and senior prosecutors, and orders 'more firmness in dealing with rioters' after Hezbollah supporters' road blockades, his office says.",
+   "ar": "رئيس الحكومة نواف سلام يعقد اجتماعات طارئة مع وزراء الدفاع والداخلية والعدل وكبار المدّعين العامين، ويوجّه بـ«مزيد من الحزم في التعامل مع مثيري الشغب» بعد قطع مناصري حزب الله الطرق، وفق مكتبه.",
+   "source": {
+    "name": "Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324646-salam-meets-ministers-and-judges-urges-more-firmness-in-dealing-with-rioters"
+   }
+  },
+  {
    "id": "20261223-1238-aoun-decree-military-grant",
    "time": "2026-12-23T12:38:00Z",
    "theater": "lebanon",
@@ -95,6 +119,18 @@
    "source": {
     "name": "MTV Lebanon",
     "url": "https://www.mtv.com.lb/news/1771050"
+   }
+  },
+  {
+   "id": "20261223-1218-eu-israel-roadmap",
+   "time": "2026-12-23T12:18:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "The European Commission says it has agreed a roadmap with Israel to restore ties, reviving Association Agreement subcommittees and EU projects, while Israel pledges to ease humanitarian and reconstruction aid to Gaza.",
+   "ar": "المفوضية الأوروبية تعلن الاتفاق مع إسرائيل على خريطة طريق لاستعادة العلاقات، تشمل إحياء اللجان الفرعية لاتفاقية الشراكة والمشاريع الأوروبية، مقابل تعهّد إسرائيل بتسهيل المساعدات الإنسانية وإعادة الإعمار في غزة.",
+   "source": {
+    "name": "European Commission via Brussels Times",
+    "url": "https://www.brusselstimes.com/eu-affairs/2462210/eu-eyes-reset-with-israel-amid-polarising-decisions-on-detention-measures"
    }
   },
   {
@@ -1730,18 +1766,6 @@
    "source": {
     "name": "This is Beirut",
     "url": "https://thisisbeirut.com.lb/news/politics/salam-defends-state-authority-challenges-qassem-to-put-hezbollahs-popular-support-to-a-referendum"
-   }
-  },
-  {
-   "id": "20261220-1756-irgc-two-tankers-mines",
-   "time": "2026-12-20T17:56:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards navy says two 'violating' oil tankers exploded and caught fire on Sunday evening after hitting naval mines, one north of Oman's Al Ghanam Island; it names no vessels.",
-   "ar": "بحرية الحرس الثوري الإيراني تقول إن ناقلتَي نفط «مخالفتين» انفجرتا واشتعلت فيهما النيران مساء الأحد بعد اصطدامهما بألغام بحرية، إحداهما شمال جزيرة الغنم العُمانية، من دون تسمية السفينتين.",
-   "source": {
-    "name": "Xinhua",
-    "url": "https://english.news.cn/20261221/c9da779af0e144c1bb84a4b88a31d7d4/c.html"
    }
   }
  ]
