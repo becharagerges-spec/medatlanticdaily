@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-22T20:07:29Z",
+ "updated": "2026-12-23T00:07:51Z",
  "items": [
+  {
+   "id": "20261222-2358-trump-eisenkot-no-immediate-iran-plan",
+   "time": "2026-12-22T23:58:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "After their first meeting at Mar-a-Lago, Trump says he and Israeli Prime Minister Eisenkot have 'no immediate plan' for new military action against Iran.",
+   "ar": "بعد لقائهما الأول في مارالاغو، ترامب يقول إنه ورئيس الوزراء الإسرائيلي آيزنكوت «ليست لديهما خطة فورية» لعمل عسكري جديد ضد إيران.",
+   "source": {
+    "name": "AP",
+    "url": "https://www.local10.com/news/2026/12/22/trump-says-he-and-new-israeli-leader-eisenkot-have-no-immediate-plan-to-take-new-military-action-against-iran/"
+   }
+  },
+  {
+   "id": "20261222-2340-trump-chip-bill-noncommittal",
+   "time": "2026-12-22T23:40:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "Trump declines to commit to signing the chip export-control bill Congress passed unanimously, saying 'We'll see, I'm looking at it now', per ABC News.",
+   "ar": "ترامب يرفض الالتزام بتوقيع مشروع قانون ضوابط تصدير الرقائق الذي أقرّه الكونغرس بالإجماع، قائلاً «سنرى، أنا أدرسه الآن»، بحسب «إيه بي سي نيوز».",
+   "source": {
+    "name": "ABC News",
+    "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+   }
+  },
+  {
+   "id": "20261222-2306-kyiv-ballistic-missile-attack",
+   "time": "2026-12-22T23:06:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Russian ballistic missiles hit Kyiv on Tuesday evening, striking infrastructure, homes and a school, killing at least 1 person and injuring 6, Mayor Vitali Klitschko says.",
+   "ar": "صواريخ باليستية روسية تضرب كييف مساء الثلاثاء وتصيب بنى تحتية ومنازل ومدرسة، ما أدى إلى مقتل شخص على الأقل وإصابة 6، بحسب رئيس البلدية فيتالي كليتشكو.",
+   "source": {
+    "name": "Reuters",
+    "url": "https://www.arabnews.com/world/russian-forces-attack-kyiv-with-ballistic-missiles-hit-infrastructure-and-homes-3017470"
+   }
+  },
+  {
+   "id": "20261222-2056-zaporizhzhia-barrage-six-killed",
+   "time": "2026-12-22T20:56:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "A nearly three-hour Russian barrage on Zaporizhzhia kills at least 6 people and injures 9, including a child, hitting homes and a Red Cross building, Ukraine's emergency service says.",
+   "ar": "قصف روسي استمر نحو ثلاث ساعات على زاباروجيا يقتل 6 أشخاص على الأقل ويصيب 9 بينهم طفل، ويطال مباني سكنية ومبنى للصليب الأحمر، بحسب خدمة الطوارئ الأوكرانية.",
+   "source": {
+    "name": "AFP",
+    "url": "https://www.arabnews.com/world/russian-strikes-on-ukraines-zaporizhzhia-kill-six-emergency-services-3017453"
+   }
+  },
+  {
+   "id": "20261222-1935-gharibabadi-iraq-vehicle-response",
+   "time": "2026-12-22T19:35:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Deputy Foreign Minister Kazem Gharibabadi says Iran 'will respond forcefully' to what he calls an American drone attack on a vehicle on Iraq's Baghdad-Basra highway, per Iran International.",
+   "ar": "نائب وزير الخارجية الإيراني كاظم غريب آبادي يقول إن إيران «سترد بقوة» على ما وصفه بهجوم أميركي بمسيّرة على سيارة على طريق بغداد-البصرة في العراق، بحسب «إيران إنترناشيونال».",
+   "source": {
+    "name": "Iran International",
+    "url": "https://www.iranintl.com/en/liveblog/202612223424"
+   }
+  },
   {
    "id": "20261222-1837-netanyahu-fox-iran-tragic",
    "time": "2026-12-22T18:37:00Z",
@@ -1600,30 +1660,6 @@
    "source": {
     "name": "AFP via Free Malaysia Today",
     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/ukraine-stages-new-attack-on-crimea-bridge-says-russia"
-   }
-  },
-  {
-   "id": "20261219-2136-turkey-van-earthquake",
-   "time": "2026-12-19T21:36:00Z",
-   "theater": "world",
-   "status": "confirmed",
-   "en": "A magnitude 5.7 earthquake at a depth of about 10 km strikes Muradiye in Turkey's eastern Van province, near the Iranian border, Turkey's disaster agency AFAD says.",
-   "ar": "زلزال بقوة 5.7 درجات على عمق نحو 10 كلم يضرب منطقة مرادية في ولاية وان شرق تركيا قرب الحدود الإيرانية، بحسب هيئة الكوارث التركية «آفاد».",
-   "source": {
-    "name": "AFAD via Anadolu Agency",
-    "url": "https://www.haberler.com/guncel/van-muradiye-de-5-7-buyuklugundeki-deprem-afad-20542942-haberi/"
-   }
-  },
-  {
-   "id": "20261219-2111-coalition-riyadh-intercept",
-   "time": "2026-12-19T21:11:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi-led coalition spokesman Turki al-Maliki says air defences intercepted a Houthi drone and a cruise missile targeting Riyadh.",
-   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يقول إن الدفاعات الجوية اعترضت مسيّرة وصاروخ كروز أطلقهما الحوثيون باتجاه الرياض.",
-   "source": {
-    "name": "ANI",
-    "url": "https://news.webindia123.com/news/Articles/World/20261220/4535158.html"
    }
   }
  ]
