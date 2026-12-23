@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-23T11:08:01Z",
+ "updated": "2026-12-23T12:08:00Z",
  "items": [
+  {
+   "id": "20261223-1139-kremlin-observe-holiday-truce",
+   "time": "2026-12-23T11:39:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "Kremlin spokesman Dmitry Peskov says Russia will observe the 48-hour holiday ceasefire with Ukraine starting at 21:00 GMT Wednesday, but it will hold only if Kyiv abides by it.",
+   "ar": "المتحدث باسم الكرملين دميتري بيسكوف يقول إنّ روسيا ستلتزم بهدنة الأعياد مع أوكرانيا لمدة 48 ساعة اعتباراً من الساعة 21:00 بتوقيت غرينتش الأربعاء، لكنها لن تصمد إلا إذا التزمت بها كييف.",
+   "source": {
+    "name": "Reuters",
+    "url": "https://uk.news.yahoo.com/kremlin-says-russia-stick-holiday-113956633.html"
+   }
+  },
+  {
+   "id": "20261223-1118-israel-strikes-bekaa-weapons-site",
+   "time": "2026-12-23T11:18:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Israel's air force says it struck a Hezbollah weapons storage site in Lebanon's eastern Bekaa near Syria; Lebanon's National News Agency reports two strikes and no casualties.",
+   "ar": "سلاح الجو الإسرائيلي يقول إنّه استهدف موقعاً لتخزين أسلحة حزب الله في البقاع الشرقي قرب الحدود السورية، والوكالة الوطنية للإعلام تفيد بغارتين من دون ذكر إصابات.",
+   "source": {
+    "name": "AFP via Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324627-israel-says-launched-new-strikes-on-hezbollah-s-weapons-site-in-east-bekaa"
+   }
+  },
   {
    "id": "20261223-1017-gemayel-hezbollah-responsible",
    "time": "2026-12-23T10:17:00Z",
@@ -50,6 +74,17 @@
    }
   },
   {
+   "id": "20261223-0928-coalition-drone-riyadh-region",
+   "time": "2026-12-23T09:28:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi-led coalition spokesman Turki al-Malki says air defences intercepted and destroyed a Houthi drone launched toward the Riyadh region, per the Saudi Press Agency.",
+   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يقول إنّ الدفاعات الجوية اعترضت ودمّرت مسيّرة أطلقها الحوثيون باتجاه منطقة الرياض، بحسب وكالة الأنباء السعودية.",
+   "source": {
+    "name": "Saudi Press Agency"
+   }
+  },
+  {
    "id": "20261223-0901-qlayaat-first-commercial-flight",
    "time": "2026-12-23T09:01:00Z",
    "theater": "lebanon",
@@ -95,6 +130,18 @@
    "source": {
     "name": "APA",
     "url": "https://en.apa.az/asia/iranian-army-announces-explosions-on-two-oil-tankers-in-strait-of-hormuz-543948"
+   }
+  },
+  {
+   "id": "20261223-0800-iea-birol-new-energy-world",
+   "time": "2026-12-23T08:00:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "IEA chief Fatih Birol tells the Financial Times the Iran war and Hormuz restrictions have 'fired the starting pistol on a new energy world' that will shape the next 25 years.",
+   "ar": "رئيس وكالة الطاقة الدولية فاتح بيرول يقول لصحيفة فايننشال تايمز إنّ حرب إيران والقيود في هرمز «أطلقت صافرة البداية لعالم طاقة جديد» سيرسم ملامح السنوات الـ25 المقبلة.",
+   "source": {
+    "name": "Reuters via Aaj English",
+    "url": "https://english.aaj.tv/news/330486092/us-iran-war-triggers-profound-shift-in-energy-markets-iea-chief-tells-ft"
    }
   },
   {
@@ -167,6 +214,18 @@
    "source": {
     "name": "Reuters via Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/hezbollah-backers-intensify-fiery-protests-across-beirut-clash-with-army"
+   }
+  },
+  {
+   "id": "20261223-0337-irgc-vows-harsh-response-iraq",
+   "time": "2026-12-23T03:37:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iran's Revolutionary Guards blame the United States for the Dhi Qar drone strike that killed four Iranians in Iraq, vow a 'decisive and harsh response' and demand US forces leave the region.",
+   "ar": "الحرس الثوري الإيراني يحمّل الولايات المتحدة مسؤولية ضربة المسيّرة في ذي قار التي قتلت أربعة إيرانيين في العراق، ويتوعّد بـ«ردّ حاسم وقاسٍ» ويطالب بخروج القوات الأميركية من المنطقة.",
+   "source": {
+    "name": "Israel National News",
+    "url": "https://www.israelnationalnews.com/news/439328"
    }
   },
   {
@@ -1693,30 +1752,6 @@
    "status": "reported",
    "en": "Qassem accuses President Aoun of acting under US pressure, asks 'do you kill your own people?', and names the US ambassador and Saudi envoy Yazid bin Farhan as pressing him, per L'Orient Today.",
    "ar": "قاسم يتّهم الرئيس عون بالرضوخ لضغوط أميركية ويسأله «هل تقتل شعبك؟»، ويسمّي السفير الأميركي والموفد السعودي يزيد بن فرحان بين الضاغطين عليه، بحسب «لوريان توداي».",
-   "source": {
-    "name": "L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1558332/hezbollah-supporters-begin-flocking-to-downtown-beirut-who-is-threatening-the-existence-of-the-shiites-aoun-asks-qassem-live.html"
-   }
-  },
-  {
-   "id": "20261220-1151-qassem-speech-riad-solh",
-   "time": "2026-12-20T11:51:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Hezbollah leader Naim Qassem begins a televised speech to supporters at Beirut's Riad al-Solh Square, thanking Iran for its support; a security source puts the crowd at 75,000, per L'Orient Today.",
-   "ar": "الأمين العام لحزب الله نعيم قاسم يبدأ كلمة متلفزة أمام مناصريه في ساحة رياض الصلح في بيروت شاكراً إيران على دعمها، ومصدر أمني يقدّر الحشد بـ75 ألفاً، وفق «لوريان توداي».",
-   "source": {
-    "name": "L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1558332/hezbollah-supporters-begin-flocking-to-downtown-beirut-who-is-threatening-the-existence-of-the-shiites-aoun-asks-qassem-live.html"
-   }
-  },
-  {
-   "id": "20261220-1134-kaskas-stones-gunfire",
-   "time": "2026-12-20T11:34:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Stones are thrown at pro-Hezbollah demonstrators and gunfire is heard in Beirut's Kaskas district, where video shows soldiers firing into the air; the army has not commented, per L'Orient Today.",
-   "ar": "رشق مناصرين لحزب الله بالحجارة وسماع إطلاق نار في منطقة قصقص في بيروت، ومقاطع مصوّرة تُظهر جنوداً يطلقون النار في الهواء، والجيش لم يعلّق بعد، وفق «لوريان توداي».",
    "source": {
     "name": "L'Orient Today",
     "url": "https://today.lorientlejour.com/article/1558332/hezbollah-supporters-begin-flocking-to-downtown-beirut-who-is-threatening-the-existence-of-the-shiites-aoun-asks-qassem-live.html"
