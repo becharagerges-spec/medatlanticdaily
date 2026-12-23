@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-23T14:07:31Z",
+ "updated": "2026-12-23T15:07:57Z",
  "items": [
+  {
+   "id": "20261223-1400-liberman-seek-netanyahu-prosecution",
+   "time": "2026-12-23T14:00:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Defence Minister Avigdor Liberman tells The Jerusalem Post he will ask the attorney general and state comptroller to investigate and prosecute Netanyahu over his 9 December Iran strike directive.",
+   "ar": "قال وزير الدفاع الإسرائيلي أفيغدور ليبرمان لصحيفة جيروزاليم بوست إنه سيطلب من المستشارة القضائية ومراقب الدولة التحقيق مع نتنياهو وملاحقته بسبب توجيهه في 9 كانون الأول بالاستعداد لضرب إيران.",
+   "source": {
+    "name": "The Jerusalem Post",
+    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919147"
+   }
+  },
   {
    "id": "20261223-1339-us-core-pce-0-2",
    "time": "2026-12-23T13:39:00Z",
@@ -231,12 +243,12 @@
    "id": "20261223-0638-zelensky-30-ballistic-missiles",
    "time": "2026-12-23T06:38:00Z",
    "theater": "ukraine",
-   "status": "reported",
-   "en": "Zelensky says Russia fired nearly 30 ballistic missiles at Kyiv before the 24-26 December truce, calling it 'asinine evil'; officials say at least 10 people were killed across Ukraine, per Euronews.",
-   "ar": "زيلينسكي يقول إنّ روسيا أطلقت نحو 30 صاروخاً باليستياً على كييف قبل هدنة 24-26 كانون الأول، واصفاً ذلك بـ«الشر الأحمق»؛ ومسؤولون يقولون إنّ 10 أشخاص على الأقل قُتلوا في أنحاء أوكرانيا، بحسب يورونيوز.",
+   "status": "confirmed",
+   "en": "Russian strikes before the holiday truce kill at least 19 people across Ukraine, including 9 in Zaporizhzhia; Zelensky says Russia fired 76 missiles, 36 of them ballistic, and 240 drones.",
+   "ar": "أسفرت الضربات الروسية قبيل هدنة الأعياد عن مقتل 19 شخصاً على الأقل في أنحاء أوكرانيا، بينهم 9 في زابوريجيا، وقال زيلينسكي إن روسيا أطلقت 76 صاروخاً، منها 36 باليستياً، و240 مسيّرة.",
    "source": {
-    "name": "Euronews",
-    "url": "https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say"
+    "name": "Reuters via TimesLIVE",
+    "url": "https://www.timeslive.co.za/news/world/2026-12-23-russian-missile-attacks-on-ukraine-kill-at-least-19-hours-before-christmas-ceasefire/"
    }
   },
   {
@@ -1730,42 +1742,6 @@
    "source": {
     "name": "Kyiv Independent",
     "url": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/"
-   }
-  },
-  {
-   "id": "20261220-1448-presidency-rejects-qassem",
-   "time": "2026-12-20T14:48:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Lebanon's presidency calls Naim Qassem's claim that President Aoun acts under foreign pressure baseless, says the state is not confronting its people and must alone decide on war and peace.",
-   "ar": "رئاسة الجمهورية اللبنانية تصف اتهام نعيم قاسم للرئيس عون بالخضوع لضغوط خارجية بأنه عارٍ من الصحة، وتؤكد أن الدولة ليست في مواجهة شعبها وأن قرار الحرب والسلم لها وحدها.",
-   "source": {
-    "name": "Annahar",
-    "url": "https://www.annahar.com/lebanon/376903/%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D9%86%D8%B9%D9%8A%D9%85-%D9%82%D8%A7%D8%B3%D9%85-%D8%B9%D9%88%D9%86-%D9%84%D8%A7-%D9%8A%D8%AA%D9%84%D9%82%D9%89-%D8%A3%D9%88%D8%A7%D9%85%D8%B1-%D9%85%D9%86-%D8%A3%D8%AD%D8%AF"
-   }
-  },
-  {
-   "id": "20261220-1409-beirut-cola-shooting",
-   "time": "2026-12-20T14:09:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Gunfire in Beirut's Cola area as Hezbollah supporters leave the rally kills 2 people and wounds 11, per LBCI; the army says it arrested a gunman, and PM Salam demands the harshest punishment.",
-   "ar": "إطلاق نار في منطقة الكولا في بيروت أثناء مغادرة مناصري حزب الله التظاهرة يقتل شخصين ويجرح 11 بحسب «LBCI»؛ الجيش يعلن توقيف مطلق نار، ورئيس الحكومة سلام يطالب بأشد العقوبات.",
-   "source": {
-    "name": "The National",
-    "url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/"
-   }
-  },
-  {
-   "id": "20261220-1409-iran-government-shutdown",
-   "time": "2026-12-20T14:09:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iran's cabinet orders a nationwide one-day shutdown of government offices on Tuesday to save energy amid gas shortages under sanctions and the US blockade, state media say.",
-   "ar": "الحكومة الإيرانية تقرّر تعطيل الدوائر الرسمية في أنحاء البلاد يوم الثلاثاء لتوفير الطاقة وسط نقص الغاز في ظل العقوبات والحصار الأميركي، بحسب الإعلام الرسمي.",
-   "source": {
-    "name": "AFP via CBS News",
-    "url": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/"
    }
   }
  ]
