@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-24T09:08:20Z",
+ "updated": "2026-12-24T10:07:26Z",
  "items": [
+  {
+   "id": "20261224-0955-gaza-south-strike-couple",
+   "time": "2026-12-24T09:55:00Z",
+   "theater": "mideast",
+   "status": "reported",
+   "en": "An overnight Israeli strike on a house in southern Gaza kills a husband and wife, Nasser Hospital officials say; Gaza's Health Ministry says at least 60 people have been killed since Eisenkot took office.",
+   "ar": "غارة إسرائيلية ليلية على منزل في جنوب غزة تقتل زوجاً وزوجته وفق مسؤولين في مستشفى ناصر، ووزارة الصحة في غزة تقول إن 60 شخصاً على الأقل قُتلوا منذ تولّي آيزنكوت الحكم.",
+   "source": {
+    "name": "AP",
+    "url": "https://www.wsls.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/"
+   }
+  },
   {
    "id": "20261224-0859-iraq-life-isis-foreigners",
    "time": "2026-12-24T08:59:00Z",
@@ -71,6 +83,18 @@
    "source": {
     "name": "Kyiv Post",
     "url": "https://www.kyivpost.com/post/93815"
+   }
+  },
+  {
+   "id": "20261224-0718-irgc-garc-usv-destroyed",
+   "time": "2026-12-24T07:18:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards navy says it destroyed a US GARC unmanned surface vessel in the Strait of Hormuz, the fourth US drone boat it claims to have destroyed or seized.",
+   "ar": "بحرية الحرس الثوري الإيراني تقول إنها دمّرت زورقاً أميركياً مسيّراً من طراز GARC في مضيق هرمز، وهو رابع زورق أميركي مسيّر تقول إنها دمّرته أو استولت عليه.",
+   "source": {
+    "name": "Arab News",
+    "url": "https://www.arabnews.com/middle-east/iran-says-it-destroyed-us-unmanned-vessel-in-strait-of-hormuz-3017604"
    }
   },
   {
@@ -1764,30 +1788,6 @@
    "source": {
     "name": "AFP via L'Orient Today",
     "url": "https://today.lorientlejour.com/article/1558478/israeli-strikes-kill-8-palestinians.html"
-   }
-  },
-  {
-   "id": "20261221-1055-baghaei-hormuz-warning",
-   "time": "2026-12-21T10:55:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iran's Foreign Ministry spokesman Esmail Baghaei warns of possible escalation in the Strait of Hormuz and promises a 'firm response' to any further US attack.",
-   "ar": "المتحدث باسم الخارجية الإيرانية إسماعيل بقائي يحذّر من تصعيد محتمل في مضيق هرمز ويتوعّد بـ«ردّ حازم» على أي هجوم أميركي جديد.",
-   "source": {
-    "name": "AP",
-    "url": "https://www.yahoo.com/news/world/articles/frances-foreign-minister-visits-gaza-105531764.html"
-   }
-  },
-  {
-   "id": "20261221-1013-israel-limits-demolitions-south-lebanon",
-   "time": "2026-12-21T10:13:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Israel orders troops in occupied south Lebanon to get a major general's approval for each demolition, per Israel's Channel 14, as Israeli jets strike Nabatieh al-Fawqa on Monday.",
-   "ar": "إسرائيل تأمر قواتها في جنوب لبنان المحتل بالحصول على موافقة لواء قبل كل عملية هدم، بحسب القناة 14 الإسرائيلية، فيما يغير الطيران الإسرائيلي على النبطية الفوقا يوم الاثنين.",
-   "source": {
-    "name": "L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1558445/israel-reportedly-orders-troops-to-limit-demolitions-in-occupied-southern-lebanon-as-strikes-continue.html"
    }
   }
  ]
