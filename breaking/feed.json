@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-24T04:07:37Z",
+ "updated": "2026-12-24T05:07:53Z",
  "items": [
+  {
+   "id": "20261224-0436-houthi-yanbu-claim",
+   "time": "2026-12-24T04:36:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Houthi spokesman Yahya Saree claims strikes on a distillation tower at Saudi Arabia's Yanbu refinery, causing a fire, and on a power station and refinery in Riyadh; Saudi Arabia has not confirmed damage.",
+   "ar": "المتحدث باسم الحوثيين يحيى سريع يزعم استهداف برج تقطير في مصفاة ينبع السعودية ما أدّى إلى حريق، إضافةً إلى محطة كهرباء ومصفاة في الرياض؛ ولم تؤكد السعودية وقوع أضرار.",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+   }
+  },
   {
    "id": "20261224-0202-coalition-ballistic-east",
    "time": "2026-12-24T02:02:00Z",
@@ -23,6 +35,18 @@
    "source": {
     "name": "Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-23/nissan-resumes-talks-to-combine-with-honda-financial-times-says"
+   }
+  },
+  {
+   "id": "20261223-2353-iran-radan-protests",
+   "time": "2026-12-23T23:53:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's police chief Ahmadreza Radan warns of a forceful response to any renewed protests, in an interview aired by state broadcaster IRIB, per Gulf News.",
+   "ar": "قائد الشرطة الإيرانية أحمد رضا رادان يحذّر من ردّ حازم على أي تجدّد للاحتجاجات، في مقابلة بثّها التلفزيون الرسمي الإيراني، بحسب «غلف نيوز».",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
    }
   },
   {
@@ -69,6 +93,18 @@
    "ar": "القاضي الفدرالي الأميركي ميونغ جون يوقف خطة إدارة ترامب لترحيل آلاف اللاجئين الصوماليين، ويمنح وقفاً إدارياً حتى 8 كانون الثاني.",
    "source": {
     "name": "AP"
+   }
+  },
+  {
+   "id": "20261223-1902-eisenkot-raam-delay",
+   "time": "2026-12-23T19:02:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Prime Minister Gadi Eisenkot privately says he will not bring Mansour Abbas's Ra'am party into his government anytime soon amid right-wing anti-government riots, per Channel 13.",
+   "ar": "رئيس الحكومة الإسرائيلية غادي آيزنكوت يقول في مجالس خاصة إنه لن يُدخل حزب «راعم» بزعامة منصور عباس إلى حكومته قريبًا وسط أعمال شغب يمينية مناهضة للحكومة، بحسب القناة 13.",
+   "source": {
+    "name": "Channel 13 via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-holding-off-on-adding-raam-to-coalition-amid-anti-government-riots-report"
    }
   },
   {
@@ -1752,30 +1788,6 @@
    "source": {
     "name": "Kyiv Independent",
     "url": "https://kyivindependent.com/drone-attacks-reported-across-southern-russia-krasnodar-advises-children-to-stay-home-from-school/"
-   }
-  },
-  {
-   "id": "20261221-0543-ukraine-126-drones",
-   "time": "2026-12-21T05:43:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukraine's Air Force says Russia launched 126 attack drones overnight; 101 were downed or suppressed by morning, with hits at 10 locations and debris at 5 others.",
-   "ar": "سلاح الجو الأوكراني يقول إن روسيا أطلقت 126 مسيّرة هجومية خلال الليل، أُسقطت أو عُطّلت 101 منها حتى الصباح، مع إصابات في 10 مواقع وسقوط حطام في 5 أخرى.",
-   "source": {
-    "name": "LB.ua",
-    "url": "https://en.lb.ua/news/2026/12/21/55524_ukraines_air_defences_neutralise.html"
-   }
-  },
-  {
-   "id": "20261221-0452-jumblatt-qassem-negotiations",
-   "time": "2026-12-21T04:52:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Walid Jumblatt asks Hezbollah leader Naim Qassem 'and then what?' after the protests, urging a chance for negotiations conditioned on full Israeli withdrawal and a truce, per MTV.",
-   "ar": "وليد جنبلاط يسأل أمين عام حزب الله نعيم قاسم «وبعدين؟» بعد التحركات، داعياً إلى إعطاء فرصة للتفاوض بشرط الانسحاب الإسرائيلي الكامل والهدنة، بحسب «إم تي في».",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1770038"
    }
   }
  ]
