@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:07:53Z",
+ "updated": "2026-12-24T06:07:41Z",
  "items": [
   {
    "id": "20261224-0436-houthi-yanbu-claim",
@@ -14,6 +14,30 @@
    }
   },
   {
+   "id": "20261224-0436-taiz-houthi-shelling-14-wounded",
+   "time": "2026-12-24T04:36:00Z",
+   "theater": "mideast",
+   "status": "reported",
+   "en": "Houthi attacks in Yemen's Taiz wound 14 civilians, including 6 children and 2 women, provincial spokesman Osama al-Sharabi says, per Al Jazeera.",
+   "ar": "هجمات للحوثيين في تعز اليمنية تُصيب 14 مدنياً بينهم 6 أطفال وامرأتان، بحسب المتحدث باسم المحافظة أسامة الشرعبي، وفق الجزيرة.",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+   }
+  },
+  {
+   "id": "20261224-0212-khalid-bin-salman-beijing",
+   "time": "2026-12-24T02:12:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi Defence Minister Prince Khalid bin Salman arrives in Beijing for an official visit to discuss bilateral and defence cooperation as Houthi attacks on the kingdom intensify, Reuters reports.",
+   "ar": "وزير الدفاع السعودي الأمير خالد بن سلمان يصل إلى بكين في زيارة رسمية لبحث العلاقات والتعاون الثنائي، فيما تتصاعد هجمات الحوثيين على المملكة، بحسب رويترز.",
+   "source": {
+    "name": "Reuters via Devdiscourse",
+    "url": "https://www.devdiscourse.com/article/international/4025397-saudi-defence-minister-arrives-in-beijing-for-official-visit"
+   }
+  },
+  {
    "id": "20261224-0202-coalition-ballistic-east",
    "time": "2026-12-24T02:02:00Z",
    "theater": "saudi",
@@ -23,6 +47,18 @@
    "source": {
     "name": "Saudi Press Agency via Saudi Gazette",
     "url": "https://saudigazette.com.sa/article/667187/saudi-arabia/coalition-intercepts-houthi-ballistic-missile-four-drones-launched-toward-saudi-arabia"
+   }
+  },
+  {
+   "id": "20261224-0100-bahrain-security-alert",
+   "time": "2026-12-24T01:00:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "Bahrain's Interior Ministry issues a security alert urging residents to move to the nearest safe location, its first since November, then says early Thursday the threat has passed.",
+   "ar": "وزارة الداخلية البحرينية تُطلق إنذاراً أمنياً تدعو فيه السكان إلى التوجّه لأقرب مكان آمن، وهو الأول منذ تشرين الثاني، ثم تعلن فجر الخميس زوال الخطر.",
+   "source": {
+    "name": "Reuters",
+    "url": "https://www.yahoo.com/news/world/articles/bahrain-says-threat-passed-issuing-010002751.html"
    }
   },
   {
@@ -1752,42 +1788,6 @@
    "source": {
     "name": "AP",
     "url": "https://abcnews.com/US/wireStory/asian-shares-advance-after-us-stocks-rally-best-139084488"
-   }
-  },
-  {
-   "id": "20261221-0634-zaporizhzhia-six-killed",
-   "time": "2026-12-21T06:34:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zaporizhzhia's regional administration says Russian attacks killed 6 people and injured 17, including a child, with 782 strikes on 46 settlements in 24 hours.",
-   "ar": "الإدارة العسكرية لمنطقة زابوريجيا تقول إن الهجمات الروسية قتلت 6 أشخاص وجرحت 17 بينهم طفل، مع 782 ضربة على 46 بلدة خلال 24 ساعة.",
-   "source": {
-    "name": "APA",
-    "url": "https://en.apa.az/europe/russian-attacks-on-ukraines-zaporizhzhia-region-kill-six-injure-17-543393"
-   }
-  },
-  {
-   "id": "20261221-0633-gharibabadi-hormuz-warships",
-   "time": "2026-12-21T06:33:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iran's Deputy Foreign Minister Kazem Gharibabadi says Tehran will not let warships or military equipment transit the Strait of Hormuz, and says it has eased passage for some Indian vessels.",
-   "ar": "نائب وزير الخارجية الإيراني كاظم غريب آبادي يقول إن طهران لن تسمح بعبور السفن الحربية والمعدات العسكرية مضيق هرمز، ويؤكد أنها سهّلت مرور بعض السفن الهندية.",
-   "source": {
-    "name": "Tasnim",
-    "url": "https://www.tasnimnews.ir/en/news/2026/12/21/3777921/no-warships-military-equipment-allowed-to-pass-through-hormuz-strait-iranian-deputy-fm"
-   }
-  },
-  {
-   "id": "20261221-0545-russia-164-drones",
-   "time": "2026-12-21T05:45:00Z",
-   "theater": "russia",
-   "status": "reported",
-   "en": "Russia's Defence Ministry says it downed 164 Ukrainian drones overnight; Stavropol's governor says drones targeted Nevinnomyssk's industrial zone, and Krasnodar told parents to keep children home.",
-   "ar": "وزارة الدفاع الروسية تقول إنها أسقطت 164 مسيّرة أوكرانية خلال الليل، وحاكم ستافروبول يقول إن مسيّرات استهدفت المنطقة الصناعية في نيفينوميسك، فيما دعت كراسنودار الأهالي إلى إبقاء الأطفال في المنازل.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/drone-attacks-reported-across-southern-russia-krasnodar-advises-children-to-stay-home-from-school/"
    }
   }
  ]
