@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:07:26Z",
+ "updated": "2026-12-24T11:07:48Z",
  "items": [
   {
    "id": "20261224-0955-gaza-south-strike-couple",
@@ -14,6 +14,30 @@
    }
   },
   {
+   "id": "20261224-0940-idf-heller-settler-violence",
+   "time": "2026-12-24T09:40:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Brig. Gen. Kobi Heller, the IDF's West Bank division commander, tells the High Court he is ashamed of settler violence and says the army is failing to stop it, per Times of Israel.",
+   "ar": "قائد فرقة الضفة الغربية في الجيش الإسرائيلي العميد كوبي هيلر يقول أمام المحكمة العليا إنه يخجل من عنف المستوطنين وإن الجيش يفشل في وقفه، بحسب تايمز أوف إسرائيل.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://timesofisrael.com/liveblog_entry/idf-west-bank-commander-says-hes-ashamed-over-failure-to-stop-settler-violence"
+   }
+  },
+  {
+   "id": "20261224-0928-iran-four-more-tankers-mines",
+   "time": "2026-12-24T09:28:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's army says four more oil tankers hit sea mines and caught fire in the eastern Strait of Hormuz overnight, bringing to 11 the vessels it says were hit in two days.",
+   "ar": "الجيش الإيراني يقول إن أربع ناقلات نفط إضافية اصطدمت بألغام بحرية واشتعلت فيها النيران شرق مضيق هرمز خلال الليل، ليرتفع إلى 11 عدد السفن التي يقول إنها أُصيبت خلال يومين.",
+   "source": {
+    "name": "Euronews",
+    "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
+   }
+  },
+  {
    "id": "20261224-0859-iraq-life-isis-foreigners",
    "time": "2026-12-24T08:59:00Z",
    "theater": "iraq",
@@ -23,6 +47,18 @@
    "source": {
     "name": "The National",
     "url": "https://www.thenationalnews.com/news/mena/2026/12/24/iraq-sentences-10-foreign-isis-members-transferred-from-syria-to-life-in-jail/"
+   }
+  },
+  {
+   "id": "20261224-0851-tanker-hit-off-oman-shinas",
+   "time": "2026-12-24T08:51:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "A tanker anchored off Shinas, Oman, near the UAE border is struck by an unknown projectile, with all crew safe, the UK Maritime Trade Operations agency says.",
+   "ar": "ناقلة راسية قبالة شناص في سلطنة عُمان قرب الحدود مع الإمارات تُصاب بمقذوف مجهول، وجميع أفراد طاقمها بخير، بحسب هيئة عمليات التجارة البحرية البريطانية.",
+   "source": {
+    "name": "Reuters via Times of Israel",
+    "url": "https://timesofisrael.com/liveblog_entry/ship-anchored-off-oman-reported-hit-by-projectile"
    }
   },
   {
@@ -83,6 +119,18 @@
    "source": {
     "name": "Kyiv Post",
     "url": "https://www.kyivpost.com/post/93815"
+   }
+  },
+  {
+   "id": "20261224-0719-russia-charges-ben-wallace",
+   "time": "2026-12-24T07:19:00Z",
+   "theater": "russia",
+   "status": "reported",
+   "en": "Former UK defence secretary Ben Wallace says a Moscow military court has charged him in absentia with assisting terrorism, which he links to his support for Ukraine, per Sky News.",
+   "ar": "وزير الدفاع البريطاني السابق بن والاس يقول إن محكمة عسكرية في موسكو وجّهت إليه غيابياً تهمة المساعدة على الإرهاب، ويربطها بدعمه لأوكرانيا، بحسب سكاي نيوز.",
+   "source": {
+    "name": "Sky News",
+    "url": "https://uk.news.yahoo.com/sir-ben-wallace-told-set-071900056.html"
    }
   },
   {
@@ -1740,54 +1788,6 @@
    "source": {
     "name": "AFP via TheJournal.ie",
     "url": "https://www.thejournal.ie/serbia-explosives-factory-blast-2-7265692-Dec2026/"
-   }
-  },
-  {
-   "id": "20261221-1238-macron-arrives-beirut",
-   "time": "2026-12-21T12:38:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "French President Emmanuel Macron lands at Beirut's Rafic Hariri International Airport, starting with French UNIFIL troops in the south before talks with Aoun, Berri and Salam on Tuesday.",
-   "ar": "الرئيس الفرنسي إيمانويل ماكرون يصل إلى مطار رفيق الحريري الدولي في بيروت، ويبدأ بزيارة الجنود الفرنسيين في «اليونيفيل» جنوباً قبل محادثات مع عون وبري وسلام الثلاثاء.",
-   "source": {
-    "name": "National News Agency via Anadolu",
-    "url": "https://www.aa.com.tr/en/europe/french-president-arrives-in-lebanon-for-talks-with-top-officials/4166057"
-   }
-  },
-  {
-   "id": "20261221-1152-kerch-rail-resumes",
-   "time": "2026-12-21T11:52:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Sevastopol's Russian-installed head Mikhail Razvozhayev says rail traffic on the Kerch Bridge has resumed after Sunday's Ukrainian strike; Aksyonov says long-distance trains are being replaced by ferries.",
-   "ar": "رئيس سيفاستوبول المعيّن من روسيا ميخائيل رازفوجاييف يقول إن حركة القطارات على جسر كيرتش استؤنفت بعد الضربة الأوكرانية يوم الأحد، وأكسيونوف يقول إن العبّارات تحلّ محل قطارات المسافات الطويلة.",
-   "source": {
-    "name": "AP via ClickOrlando",
-    "url": "https://www.clickorlando.com/news/world/2026/12/21/rail-traffic-resumes-on-crimeas-kerch-bridge-a-day-after-ukrainian-attack-russian-official-says/"
-   }
-  },
-  {
-   "id": "20261221-1152-biletskyi-vivaldi-400km",
-   "time": "2026-12-21T11:52:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Ukrainian commander Andrii Biletskyi says operation 'Vivaldi' has retaken 400 square kilometres in Donetsk and Luhansk, 100 of them in its final stage; AP could not verify the claim.",
-   "ar": "القائد الأوكراني أندريه بيليتسكي يقول إن عملية «فيفالدي» استعادت 400 كيلومتر مربع في دونيتسك ولوغانسك، منها 100 في مرحلتها الأخيرة؛ ولم تتمكن أسوشيتد برس من التحقق من ذلك.",
-   "source": {
-    "name": "AP via ClickOrlando",
-    "url": "https://www.clickorlando.com/news/world/2026/12/21/rail-traffic-resumes-on-crimeas-kerch-bridge-a-day-after-ukrainian-attack-russian-official-says/"
-   }
-  },
-  {
-   "id": "20261221-1055-gaza-strikes-kill-7",
-   "time": "2026-12-21T10:55:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israeli strikes kill 8 people in Gaza on Monday, Gaza civil defence says, including 4 near an UNRWA warehouse by Al-Shifa hospital, where UNRWA says 2 shells hit its closed aid centre.",
-   "ar": "غارات إسرائيلية تقتل 8 أشخاص في غزة الاثنين بحسب الدفاع المدني، بينهم 4 قرب مستودع للأونروا بجوار مستشفى الشفاء، حيث تقول الأونروا إن قذيفتين أصابتا مركزها المغلق.",
-   "source": {
-    "name": "AFP via L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1558478/israeli-strikes-kill-8-palestinians.html"
    }
   }
  ]
