@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-24T19:07:46Z",
+ "updated": "2026-12-24T20:07:54Z",
  "items": [
+  {
+   "id": "20261224-1932-jerusalem-protest-unlawful",
+   "time": "2026-12-24T19:32:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israeli police declare a right-wing protest against Prime Minister Gadi Eisenkot's government unlawful after demonstrators block Jerusalem's main entrance and Begin Highway, set fires and throw stones at officers.",
+   "ar": "الشرطة الإسرائيلية تعلن عدم قانونية تظاهرة يمينية ضد حكومة رئيس الوزراء غادي آيزنكوت بعدما أغلق المحتجون المدخل الرئيسي للقدس وطريق بيغن السريع وأضرموا النيران ورشقوا عناصرها بالحجارة.",
+   "source": {
+    "name": "Israel Police via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/right-wing-protesters-block-multiple-roads-to-jerusalem-set-fires-and-throw-stones-at-cops"
+   }
+  },
   {
    "id": "20261224-1754-kuwait-drones-intercepted",
    "time": "2026-12-24T17:54:00Z",
@@ -18,11 +30,11 @@
    "time": "2026-12-24T17:50:00Z",
    "theater": "gulf",
    "status": "confirmed",
-   "en": "UKMTO says it received a report of a security incident involving a tanker 19 nautical miles northeast of Oman's Khasab on an outbound Hormuz transit; the master says the crew is safe.",
-   "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إنها تلقّت بلاغاً عن حادث أمني طال ناقلة على بُعد 19 ميلاً بحرياً شمال شرق خصب في سلطنة عُمان أثناء خروجها من مضيق هرمز، والربّان يؤكد سلامة الطاقم.",
+   "en": "UKMTO classifies as an attack the incident involving a tanker 19 nautical miles northeast of Oman's Khasab on an outbound Hormuz transit; all crew are safe and no environmental damage is reported.",
+   "ar": "هيئة عمليات التجارة البحرية البريطانية تصنّف الحادث الذي طال ناقلة على بُعد 19 ميلاً بحرياً شمال شرق خصب في سلطنة عُمان أثناء خروجها من مضيق هرمز بأنه هجوم، والطاقم كله بخير ولا أضرار بيئية.",
    "source": {
-    "name": "Reuters via Devdiscourse",
-    "url": "https://www.devdiscourse.com/article/international/4025777-ukmto-reports-maritime-security-incident-off-oman"
+    "name": "UKMTO via APA",
+    "url": "https://en.apa.az/asia/ukmto-reports-another-tanker-attack-in-strait-of-hormuz-544341"
    }
   },
   {
@@ -1775,18 +1787,6 @@
    "source": {
     "name": "Saudi-led coalition via Gulf News",
     "url": "https://gulfnews.com/uae/middle-east-war-iran-claims-strike-on-us-base-in-kuwait-saudi-port-attack-kills-one-1.500792090"
-   }
-  },
-  {
-   "id": "20261221-2311-irgc-kuwait-patriot-strike",
-   "time": "2026-12-21T23:11:00Z",
-   "theater": "gulf",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards say they fired surface-to-surface missiles at a US Patriot site at Kuwait's Ali Al Salem air base over an alleged failed US incursion near Jask; Kuwait's army reports no casualties.",
-   "ar": "الحرس الثوري الإيراني يقول إنه أطلق صواريخ أرض-أرض على موقع «باتريوت» أميركي في قاعدة علي السالم الكويتية ردّاً على توغّل أميركي فاشل مزعوم قرب جاسك؛ والجيش الكويتي لا يُبلغ عن إصابات.",
-   "source": {
-    "name": "Reuters via The Korea Times",
-    "url": "https://www.koreatimes.co.kr/world/20261222/irans-revolutionary-guards-say-they-struck-us-patriot-system-at-kuwait-airbase"
    }
   }
  ]
