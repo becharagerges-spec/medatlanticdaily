@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-24T12:07:25Z",
+ "updated": "2026-12-24T13:08:25Z",
  "items": [
+  {
+   "id": "20261224-1256-megaspeed-singapore-charges",
+   "time": "2026-12-24T12:56:00Z",
+   "theater": "china",
+   "status": "reported",
+   "en": "Megaspeed International, the cloud computing company at the centre of Nvidia chip-smuggling allegations, is set to face criminal charges in Singapore, CNN reports.",
+   "ar": "شركة ميغاسبيد إنترناشونال للحوسبة السحابية، المتهمة بتهريب رقائق إنفيديا، تستعد لمواجهة تهم جنائية في سنغافورة، بحسب سي إن إن.",
+   "source": {
+    "name": "CNN"
+   }
+  },
+  {
+   "id": "20261224-1227-araghchi-no-surrender",
+   "time": "2026-12-24T12:27:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iranian Foreign Minister Abbas Araghchi tells Euronews in Tashkent that 'no sanction, no pressure can make us surrender', calling US sanctions a failed policy and vowing Iran will defeat the blockade.",
+   "ar": "وزير الخارجية الإيراني عباس عراقجي يقول ليورونيوز من طشقند إن «لا عقوبات ولا ضغوط يمكن أن تجبرنا على الاستسلام»، واصفاً العقوبات الأميركية بالسياسة الفاشلة ومتعهداً بكسر الحصار.",
+   "source": {
+    "name": "Euronews",
+    "url": "https://www.euronews.com/2026/12/24/us-pressure-will-not-force-iran-to-surrender-foreign-minister-araghchi-tells-euronews"
+   }
+  },
+  {
+   "id": "20261224-1158-russia-alleges-truce-violations",
+   "time": "2026-12-24T11:58:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "Russia's Defence Ministry accuses Ukraine of 337 drone launches, 80 munitions drops and 9 artillery attacks during the truce, as Zelensky proposes extending the ceasefires to 7 January, per Al Jazeera.",
+   "ar": "وزارة الدفاع الروسية تتهم أوكرانيا بإطلاق 337 مسيّرة وإلقاء 80 ذخيرة وتنفيذ 9 هجمات مدفعية خلال الهدنة، فيما يقترح زيلينسكي تمديد وقف النار حتى 7 كانون الثاني، بحسب الجزيرة.",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+   }
+  },
   {
    "id": "20261224-0955-gaza-south-strike-couple",
    "time": "2026-12-24T09:55:00Z",
@@ -14,6 +49,18 @@
    }
   },
   {
+   "id": "20261224-0949-uae-condemns-al-shamal-attack",
+   "time": "2026-12-24T09:49:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "The UAE Foreign Ministry condemns 'in the strongest terms' what it calls a hostile Iranian attack on Qatar's Nakilat-owned LNG carrier Al Shamal in the Gulf, and expresses solidarity with Qatar.",
+   "ar": "وزارة الخارجية الإماراتية تدين «بأشد العبارات» ما تصفه بهجوم إيراني عدائي على ناقلة الغاز القطرية «الشمال» المملوكة لناقلات في الخليج، وتعرب عن تضامنها مع قطر.",
+   "source": {
+    "name": "UAE Foreign Ministry via Gulf News",
+    "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
+   }
+  },
+  {
    "id": "20261224-0945-berri-christmas-civil-peace",
    "time": "2026-12-24T09:45:00Z",
    "theater": "lebanon",
@@ -23,6 +70,18 @@
    "source": {
     "name": "MTV Lebanon",
     "url": "https://www.mtv.com.lb/news/1771236"
+   }
+  },
+  {
+   "id": "20261224-0944-tanker-sohar-casualties",
+   "time": "2026-12-24T09:44:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "A tanker anchored 22 nautical miles north of Oman's Sohar is struck by an unknown projectile, causing multiple casualties, the UK Maritime Trade Operations agency says, per Reuters.",
+   "ar": "ناقلة راسية على بعد 22 ميلاً بحرياً شمال صحار في عُمان تُصاب بمقذوف مجهول ما يوقع إصابات متعددة، بحسب هيئة عمليات التجارة البحرية البريطانية، وفق رويترز.",
+   "source": {
+    "name": "Reuters via Cyprus Mail",
+    "url": "https://cyprus-mail.com/2026/12/24/two-tankers-attacked-off-oman"
    }
   },
   {
@@ -78,11 +137,11 @@
    "time": "2026-12-24T08:51:00Z",
    "theater": "gulf",
    "status": "confirmed",
-   "en": "A tanker anchored off Shinas, Oman, near the UAE border is struck by an unknown projectile, with all crew safe, the UK Maritime Trade Operations agency says.",
-   "ar": "ناقلة راسية قبالة شناص في سلطنة عُمان قرب الحدود مع الإمارات تُصاب بمقذوف مجهول، وجميع أفراد طاقمها بخير، بحسب هيئة عمليات التجارة البحرية البريطانية.",
+   "en": "An unknown projectile strikes a tug attached to a tanker anchored off Shinas, Oman, not the tanker itself, with all crew safe, the UK Maritime Trade Operations agency says in a correction.",
+   "ar": "مقذوف مجهول يصيب قاطرة مرتبطة بناقلة راسية قبالة شناص في عُمان، لا الناقلة نفسها، وجميع أفراد الطاقم بخير، بحسب تصحيح لهيئة عمليات التجارة البحرية البريطانية.",
    "source": {
-    "name": "Reuters via Times of Israel",
-    "url": "https://timesofisrael.com/liveblog_entry/ship-anchored-off-oman-reported-hit-by-projectile"
+    "name": "Reuters via Cyprus Mail",
+    "url": "https://cyprus-mail.com/2026/12/24/two-tankers-attacked-off-oman"
    }
   },
   {
@@ -1728,66 +1787,6 @@
    "source": {
     "name": "Tayyar.org",
     "url": "https://www.tayyar.org/News/Lebanon/753692/_guid=753692"
-   }
-  },
-  {
-   "id": "20261221-1523-bitar-diab-warrant",
-   "time": "2026-12-21T15:23:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Judge Tarek Bitar issues an in-absentia arrest warrant for former PM Hassan Diab and warrants for ex-ministers Ali Hassan Khalil, Ghazi Zoaiter and Youssef Fenianos, a judicial source tells AFP.",
-   "ar": "القاضي طارق البيطار يصدر مذكرة توقيف غيابية بحق رئيس الحكومة السابق حسان دياب ومذكرات بحق الوزراء السابقين علي حسن خليل وغازي زعيتر ويوسف فنيانوس، بحسب مصدر قضائي لوكالة الصحافة الفرنسية.",
-   "source": {
-    "name": "AFP via Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324590-bitar-refers-michel-aoun-to-parliament-issues-arrest-warrant-for-diab"
-   }
-  },
-  {
-   "id": "20261221-1517-us-visas-palestine-action",
-   "time": "2026-12-21T15:17:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US State Department imposes visa restrictions on four UK-based members of Palestine Action, citing major damage they caused to an Elbit Systems factory in Britain in 2024.",
-   "ar": "وزارة الخارجية الأميركية تفرض قيوداً على تأشيرات أربعة أعضاء في «بالستاين أكشن» مقيمين في بريطانيا، بسبب أضرار جسيمة ألحقوها بمصنع لشركة «إلبيت سيستمز» في بريطانيا عام 2024.",
-   "source": {
-    "name": "US State Department",
-    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/announcement-of-3c-visa-restrictions-on-four-uk-members-of-palestine-action"
-   }
-  },
-  {
-   "id": "20261221-1456-trump-ndaa-iran-hope-certificate",
-   "time": "2026-12-21T14:56:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump says Democrats gave Iran a 'hope certificate' by blocking the $1.15 trillion defence bill, which fell 56–42 in the Senate, short of 60 votes, and vows Iran will never get a nuclear weapon.",
-   "ar": "ترامب يقول إن الديمقراطيين منحوا إيران «شهادة أمل» بعرقلتهم مشروع قانون الدفاع البالغ 1.15 تريليون دولار، الذي سقط في مجلس الشيوخ بـ56 مقابل 42 دون الـ60 المطلوبة، ويتعهّد بألّا تملك إيران سلاحاً نووياً.",
-   "source": {
-    "name": "The Hill",
-    "url": "https://thehill.com/homenews/administration/6294746-trump-criticizes-senate-ndaa-failure"
-   }
-  },
-  {
-   "id": "20261221-1444-netanyahu-iran-strike-claim",
-   "time": "2026-12-21T14:44:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Opposition leader Benjamin Netanyahu says he ordered a large-scale strike on Iran 12 days ago and claims Prime Minister Eisenkot scrapped it; Eisenkot's Yashar party says no strike was cancelled.",
-   "ar": "زعيم المعارضة بنيامين نتنياهو يقول إنه أمر قبل 12 يوماً بضربة واسعة على إيران ويزعم أن رئيس الحكومة آيزنكوت ألغاها، وحزب «يشار» ينفي إلغاء أي ضربة.",
-   "source": {
-    "name": "AFP via Arab News",
-    "url": "https://www.arabnews.com/middle-east/netanyahu-says-attack-on-iran-scrapped-successors-party-calls-him-liar-3017299"
-   }
-  },
-  {
-   "id": "20261221-1411-bitar-port-indictment",
-   "time": "2026-12-21T14:11:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Judge Tarek Bitar's Beirut port blast indictment attributes the 2020 explosion to negligence, not a deliberate act, per LBCI, and asks parliament to decide how ex-president Michel Aoun is tried.",
-   "ar": "القرار الاتهامي للقاضي طارق البيطار في انفجار مرفأ بيروت يعزو انفجار 2020 إلى الإهمال لا إلى عمل متعمَّد بحسب «LBCI»، ويطلب من مجلس النواب البتّ في محاكمة الرئيس السابق ميشال عون.",
-   "source": {
-    "name": "LBCI",
-    "url": "https://lbcgroup.tv/news/lebanon-news/973722/beirut-port-explosion-indictment-attributes-disaster-to-negligence-rul/en"
    }
   }
  ]
