@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-24T15:07:41Z",
+ "updated": "2026-12-24T16:07:48Z",
  "items": [
+  {
+   "id": "20261224-1550-netanyahu-racist-chants",
+   "time": "2026-12-24T15:50:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Opposition leader Benjamin Netanyahu urges right-wing protesters for the first time to refrain from racist chants, but stops short of condemning them, per The Times of Israel.",
+   "ar": "زعيم المعارضة بنيامين نتنياهو يدعو للمرة الأولى المحتجين اليمينيين إلى الامتناع عن الهتافات العنصرية من دون أن يدينها، بحسب تايمز أوف إسرائيل.",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog-december-24-2026/"
+   }
+  },
+  {
+   "id": "20261224-1545-eisenkot-netanyahu-aid-mou",
+   "time": "2026-12-24T15:45:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Prime Minister Gadi Eisenkot invites Netanyahu to a briefing on Friday and says Netanyahu agreed with Trump to end the US military aid memorandum; the IDF's 2027 budget assumed $3.8 billion, per The Times of Israel.",
+   "ar": "رئيس الوزراء غادي آيزنكوت يدعو نتنياهو إلى إحاطة الجمعة ويقول إن نتنياهو اتفق مع ترامب على إنهاء مذكرة المساعدات العسكرية الأميركية، فيما لحظت موازنة الجيش لعام 2027 مبلغ 3.8 مليارات دولار، بحسب تايمز أوف إسرائيل.",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-update-netanyahu-tomorrow-on-trump-meeting-told-reporters-he-wants-to-find-out-what-ex-pm-agreed-to-on-ending-military-aid"
+   }
+  },
+  {
+   "id": "20261224-1502-shin-bet-iran-incitement",
+   "time": "2026-12-24T15:02:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israel's Shin Bet says Iranian elements are covertly inciting violence during Israel's anti-government protests, spreading inflammatory content online and approaching Israelis directly to push them toward violent acts.",
+   "ar": "جهاز الشاباك الإسرائيلي يقول إن عناصر إيرانية تحرّض سرّاً على العنف خلال الاحتجاجات المناهضة للحكومة في إسرائيل، عبر نشر محتوى تحريضي على الإنترنت والتواصل مباشرة مع إسرائيليين لدفعهم إلى أعمال عنف.",
+   "source": {
+    "name": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/shin-bet-iran-has-been-acting-covertly-to-instigate-violent-acts-in-israel-amid-protests/"
+   }
+  },
   {
    "id": "20261224-1256-megaspeed-singapore-charges",
    "time": "2026-12-24T12:56:00Z",
@@ -1751,42 +1787,6 @@
    "source": {
     "name": "Channel 12 via Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/report-eisenkot-to-ask-trump-to-extend-us-military-aid-for-up-to-a-decade"
-   }
-  },
-  {
-   "id": "20261221-1943-zelensky-new-long-range-strikes",
-   "time": "2026-12-21T19:43:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Zelensky says he has approved new long-range strike operations against strategic targets deep inside Russia after a meeting with senior defence officials on the deep-strike program.",
-   "ar": "زيلينسكي يعلن موافقته على عمليات ضربات بعيدة المدى جديدة ضد أهداف استراتيجية في عمق روسيا، بعد اجتماع مع كبار مسؤولي الدفاع حول برنامج الضربات العميقة.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/zelensky-approves-new-long-range-strikes-against-russia/"
-   }
-  },
-  {
-   "id": "20261221-1942-liberman-illegal-order",
-   "time": "2026-12-21T19:42:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israeli Defence Minister Avigdor Liberman says Netanyahu's Iran strike order was 'manifestly illegal' and would have meant the killing of thousands of civilians and soldiers.",
-   "ar": "وزير الدفاع الإسرائيلي أفيغدور ليبرمان يقول إن أمر نتنياهو بضرب إيران كان «غير قانوني بشكل واضح» وكان سيعني مقتل آلاف المدنيين والجنود.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/liberman-says-netanyahu-gave-manifestly-illegal-order-to-idf-would-have-meant-the-killing-of-thousands-of-civilians-and-idf-soldiers-after-ex-pm-claims-his-plan-to-attack-iran-was-canceled/"
-   }
-  },
-  {
-   "id": "20261221-1924-macron-multinational-mission",
-   "time": "2026-12-21T19:24:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Macron, visiting French troops in Lebanon, calls for a 'new multinational mission' to back the Lebanese army after UNIFIL leaves, and calls Israeli withdrawal and Hezbollah disarmament prerequisites.",
-   "ar": "ماكرون، خلال زيارته الجنود الفرنسيين في لبنان، يدعو إلى «مهمة متعددة الجنسيات جديدة» لدعم الجيش اللبناني بعد رحيل «اليونيفيل»، ويعدّ الانسحاب الإسرائيلي ونزع سلاح حزب الله شرطين مسبقين.",
-   "source": {
-    "name": "AFP via Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324595-macron-in-lebanon-calls-for-new-multinational-mission-after-un-peacekeeping-force"
    }
   }
  ]
