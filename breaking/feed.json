@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:08:25Z",
+ "updated": "2026-12-24T14:08:01Z",
  "items": [
   {
    "id": "20261224-1256-megaspeed-singapore-charges",
@@ -10,6 +10,18 @@
    "ar": "شركة ميغاسبيد إنترناشونال للحوسبة السحابية، المتهمة بتهريب رقائق إنفيديا، تستعد لمواجهة تهم جنائية في سنغافورة، بحسب سي إن إن.",
    "source": {
     "name": "CNN"
+   }
+  },
+  {
+   "id": "20261224-1245-iran-fpv-drone-workshops",
+   "time": "2026-12-24T12:45:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iranian state TV airs footage of workshops producing FPV drones, as army ground forces commander Ali Jahanshahi says the army is making several types of micro-drones and FPVs, per Gulf News.",
+   "ar": "التلفزيون الرسمي الإيراني يبث مشاهد لورش تنتج مسيّرات FPV، فيما يقول قائد القوات البرية في الجيش علي جهانشاهي إن الجيش يصنّع أنواعًا عدة من المسيّرات الصغيرة، بحسب «غلف نيوز».",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
    }
   },
   {
@@ -25,6 +37,18 @@
    }
   },
   {
+   "id": "20261224-1223-geagea-bitar-protection",
+   "time": "2026-12-24T12:23:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Lebanese Forces leader Samir Geagea says withdrawing military protection from Judge Tarek Bitar after his port blast indictment is blatant interference in the judiciary's work, per An-Nahar.",
+   "ar": "رئيس حزب القوات اللبنانية سمير جعجع يقول إن سحب الحماية العسكرية من القاضي طارق البيطار بعد قراره الاتهامي في انفجار المرفأ تدخّل سافر في عمل القضاء، بحسب «النهار».",
+   "source": {
+    "name": "An-Nahar",
+    "url": "https://www.annahar.com/lebanon/378039/%D8%AC%D8%B9%D8%AC%D8%B9-%D9%8A%D9%87%D9%86%D8%A6-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D9%8A%D9%86-%D8%A8%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%88%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%81%D9%8A-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A7%D9%84%D9%82%D9%84%D9%8A%D8%B9%D8%A7%D8%AA-%D8%B3%D8%AD%D8%A8-%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D9%8A%D8%B7%D8%A7%D8%B1-%D8%AA%D8%AF%D8%AE%D9%84-%D8%B3%D8%A7%D9%81%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%B6%D8%A7"
+   }
+  },
+  {
    "id": "20261224-1158-russia-alleges-truce-violations",
    "time": "2026-12-24T11:58:00Z",
    "theater": "ukraine",
@@ -34,6 +58,18 @@
    "source": {
     "name": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+   }
+  },
+  {
+   "id": "20261224-1128-embassies-back-bitar",
+   "time": "2026-12-24T11:28:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "The embassies of Britain, Australia, Canada and the Netherlands in Beirut issue a joint statement welcoming Judge Tarek Bitar's 'significant steps' toward truth and accountability in the port explosion case.",
+   "ar": "سفارات بريطانيا وأستراليا وكندا وهولندا في بيروت تصدر بيانًا مشتركًا ترحّب فيه بـ«الخطوات المهمة» التي اتخذها القاضي طارق البيطار نحو الحقيقة والمحاسبة في قضية انفجار المرفأ.",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/en/news/1771267"
    }
   },
   {
@@ -137,11 +173,11 @@
    "time": "2026-12-24T08:51:00Z",
    "theater": "gulf",
    "status": "confirmed",
-   "en": "An unknown projectile strikes a tug attached to a tanker anchored off Shinas, Oman, not the tanker itself, with all crew safe, the UK Maritime Trade Operations agency says in a correction.",
-   "ar": "مقذوف مجهول يصيب قاطرة مرتبطة بناقلة راسية قبالة شناص في عُمان، لا الناقلة نفسها، وجميع أفراد الطاقم بخير، بحسب تصحيح لهيئة عمليات التجارة البحرية البريطانية.",
+   "en": "India's Shipping Minister Sarbananda Sonowal says a projectile hit the Nicaragua-flagged tanker MT Al Tarf at anchor off Oman's Shinas, leaving 2 Indian seafarers missing and 3 injured.",
+   "ar": "وزير الشحن الهندي سارباناندا سونوال يقول إن مقذوفًا أصاب ناقلة النفط «إم تي الطرف» التي ترفع علم نيكاراغوا والراسية قبالة شناص في عُمان، ما أدى إلى فقدان بحّارين هنديين وإصابة 3.",
    "source": {
-    "name": "Reuters via Cyprus Mail",
-    "url": "https://cyprus-mail.com/2026/12/24/two-tankers-attacked-off-oman"
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
    }
   },
   {
@@ -1751,42 +1787,6 @@
    "source": {
     "name": "US State Department",
     "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere"
-   }
-  },
-  {
-   "id": "20261221-1806-us-strike-iraq-highway",
-   "time": "2026-12-21T18:06:00Z",
-   "theater": "iraq",
-   "status": "confirmed",
-   "en": "A drone strike in southern Iraq kills a Kataeb Hezbollah commander and 3 Iranians; a US official tells Axios US forces carried it out, and PM Ali al-Zaidi orders an immediate investigation.",
-   "ar": "غارة بمسيّرة في جنوب العراق تقتل قيادياً في كتائب حزب الله و3 إيرانيين؛ مسؤول أميركي يقول لـ«أكسيوس» إن القوات الأميركية نفّذتها، ورئيس الوزراء علي الزيدي يأمر بتحقيق فوري.",
-   "source": {
-    "name": "AFP via Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/iraqi-pm-orders-immediate-investigation-into-drone-strike-that-killed-militia-commander-3-iranians"
-   }
-  },
-  {
-   "id": "20261221-1703-berri-rejects-bitar-charges",
-   "time": "2026-12-21T17:03:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Speaker Nabih Berri calls Judge Bitar's port blast charges arbitrary and says trying a prime minister or ministers outside constitutional procedures breaches the separation of powers, per L'Orient Today.",
-   "ar": "رئيس مجلس النواب نبيه بري يصف اتهامات القاضي البيطار في ملف المرفأ بالاستنسابية، ويعتبر أن ملاحقة رئيس حكومة أو وزراء خارج الأصول الدستورية تخرق مبدأ فصل السلطات، بحسب «لوريان توداي».",
-   "source": {
-    "name": "L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1558431/aug-4-blast-arrest-warrants-issued-for-former-army-chief-jean-kahwaji-ex-military-intelligence-chief-hassan-diab-fails-to-appear-live.html"
-   }
-  },
-  {
-   "id": "20261221-1702-haykal-post-unifil-challenges",
-   "time": "2026-12-21T17:02:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Lebanese army commander General Rodolphe Haykal tells unit commanders in Yarze the army is preparing for the post-UNIFIL period, which will bring new challenges.",
-   "ar": "قائد الجيش اللبناني العماد رودولف هيكل يبلغ قادة الوحدات في اليرزة أن الجيش يستعد لمرحلة ما بعد اليونيفيل، التي ستحمل تحديات جديدة لا بد من التحسّب لها.",
-   "source": {
-    "name": "Tayyar.org",
-    "url": "https://www.tayyar.org/News/Lebanon/753692/_guid=753692"
    }
   }
  ]
