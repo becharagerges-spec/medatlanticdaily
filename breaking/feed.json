@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-25T06:09:00Z",
+ "updated": "2026-12-25T07:07:15Z",
  "items": [
+  {
+   "id": "20261225-0651-putin-truce-holding",
+   "time": "2026-12-25T06:51:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "Putin says the Christmas ceasefire is being observed by both sides with no strikes deep inside Russia or Ukraine, calling minor violations 'of no significant consequence', per AP.",
+   "ar": "بوتين يقول إنّ هدنة الميلاد يلتزم بها الطرفان من دون ضربات في عمق روسيا أو أوكرانيا، معتبراً أنّ الخروقات الصغيرة «بلا أهمية تُذكر»، بحسب أسوشيتد برس.",
+   "source": {
+    "name": "AP via Euronews",
+    "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+   }
+  },
   {
    "id": "20261225-0537-zaporizhzhia-516-strikes",
    "time": "2026-12-25T05:37:00Z",
@@ -1718,52 +1730,6 @@
    "source": {
     "name": "Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty"
-   }
-  },
-  {
-   "id": "20261222-0654-ukraine-daily-toll",
-   "time": "2026-12-22T06:54:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukrainian officials say Russian attacks killed 7 people and injured 71 across Ukraine in the past day, including 36 injured in Zaporizhzhia Oblast.",
-   "ar": "مسؤولون أوكرانيون يقولون إن الهجمات الروسية قتلت 7 أشخاص وجرحت 71 في أنحاء أوكرانيا خلال اليوم الماضي، بينهم 36 جريحاً في مقاطعة زابوريجيا.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-71-across-ukraine-over-past-day-as-russian-forces-launch-6-missile-strikes-on-zaporizhzhia-oblast/"
-   }
-  },
-  {
-   "id": "20261222-0645-commerce-china-cloud-rule",
-   "time": "2026-12-22T06:45:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US Commerce Department is finalising a rule to bar Chinese firms from remotely using AI computing power in US data centres, Bloomberg reports.",
-   "ar": "وزارة التجارة الأميركية تضع اللمسات الأخيرة على قاعدة تمنع الشركات الصينية من استخدام قدرات الحوسبة للذكاء الاصطناعي في مراكز البيانات الأميركية عن بُعد، بحسب «بلومبرغ».",
-   "source": {
-    "name": "Bloomberg"
-   }
-  },
-  {
-   "id": "20261222-0645-eu-regrets-us-chip-curbs",
-   "time": "2026-12-22T06:45:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "European Commission President Ursula von der Leyen says the EU regrets Congress's adoption of US chip-equipment export curbs on China and will press Washington for exemptions.",
-   "ar": "رئيسة المفوضية الأوروبية أورسولا فون دير لاين تقول إن الاتحاد الأوروبي يأسف لإقرار الكونغرس قيود تصدير معدات الرقائق إلى الصين، وسيضغط على واشنطن للحصول على استثناءات.",
-   "source": {
-    "name": "Bloomberg"
-   }
-  },
-  {
-   "id": "20261222-0634-tanker-hit-off-faw",
-   "time": "2026-12-22T06:34:00Z",
-   "theater": "iraq",
-   "status": "confirmed",
-   "en": "UKMTO says a tanker was hit on its starboard side by 2 unknown projectiles 32 nautical miles off Iraq's Faw on Monday, with no casualties and minimal damage.",
-   "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إن ناقلة أُصيبت في جانبها الأيمن بمقذوفين مجهولين على بُعد 32 ميلاً بحرياً من الفاو العراقية الاثنين، من دون إصابات وبأضرار طفيفة.",
-   "source": {
-    "name": "AFP via Arab News",
-    "url": "https://www.arabnews.com/middle-east/tanker-hit-off-iraq-on-monday-maritime-agency-3017360"
    }
   }
  ]
