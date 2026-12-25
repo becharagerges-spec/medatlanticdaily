@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-25T14:07:55Z",
+ "updated": "2026-12-25T15:08:50Z",
  "items": [
+  {
+   "id": "20261225-1429-vahidi-unrestricted-response",
+   "time": "2026-12-25T14:29:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "IRGC commander Maj. Gen. Ahmad Vahidi warns that any aggression against Iran will meet a 'crushing and swift response' at a time and place of Iran's choosing, without geographical limits, Tasnim reports.",
+   "ar": "قائد الحرس الثوري اللواء أحمد وحيدي يحذّر من أن أي اعتداء على إيران سيُقابَل بـ«ردّ ساحق وسريع» في الزمان والمكان اللذين تختارهما طهران ومن دون حدود جغرافية، بحسب وكالة تسنيم.",
+   "source": {
+    "name": "Tasnim",
+    "url": "https://www.tasnimnews.ir/en/news/2026/12/25/3780726/irgc-chief-warns-enemies-of-iran-s-unrestricted-response-to-aggression"
+   }
+  },
   {
    "id": "20261225-1232-finland-downs-russian-missile",
    "time": "2026-12-25T12:32:00Z",
@@ -11,6 +23,18 @@
    "source": {
     "name": "Reuters via Arab News",
     "url": "https://arabnews.com/world/finland-says-object-it-shot-down-was-likely-to-have-been-a-russian-cruise-missile-3017756"
+   }
+  },
+  {
+   "id": "20261225-1152-iran-lists-australian-navy",
+   "time": "2026-12-25T11:52:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iran's Foreign Ministry designates the Australian navy a 'terrorist organization', in response to Australia's listing of the Revolutionary Guards as a state sponsor of terrorism, Reuters reports.",
+   "ar": "وزارة الخارجية الإيرانية تصنّف البحرية الأسترالية «منظمة إرهابية»، ردّاً على إدراج أستراليا الحرس الثوري دولةً راعية للإرهاب، بحسب رويترز.",
+   "source": {
+    "name": "Reuters via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/iran-designates-australian-navy-as-terrorist-organization-in-reciprocal-move"
    }
   },
   {
@@ -1637,41 +1661,6 @@
    "source": {
     "name": "APA",
     "url": "https://en.apa.az/cis-countries/kremlin-no-phone-call-between-putin-and-trump-planned-before-end-of-year-543818"
-   }
-  },
-  {
-   "id": "20261222-1508-wall-street-chips-slide",
-   "time": "2026-12-22T15:08:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "US chip stocks slide after Congress passes China export curbs: a broad chips index falls 6.2%, AMD 8%, Intel 6% and Nvidia 4%, while the Nasdaq drops 1.4% in early trading.",
-   "ar": "أسهم الرقائق الأميركية تتراجع بعد إقرار الكونغرس قيود التصدير إلى الصين: مؤشر الرقائق يهبط 6.2% و«إيه إم دي» 8% و«إنتل» 6% و«إنفيديا» 4%، وناسداك يتراجع 1.4% في مستهل التداول.",
-   "source": {
-    "name": "Reuters"
-   }
-  },
-  {
-   "id": "20261222-1429-brent-jumps-houthi-hormuz",
-   "time": "2026-12-22T14:29:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Brent crude rises $2.61, or 2.9%, to $93.22 a barrel and WTI gains 3.2% to $84.27 after Houthi attacks on Saudi energy sites and Hormuz tanker fires.",
-   "ar": "خام برنت يرتفع 2.61 دولار أو 2.9% إلى 93.22 دولاراً للبرميل، وغرب تكساس 3.2% إلى 84.27 دولاراً، بعد هجمات الحوثيين على منشآت طاقة سعودية وحرائق ناقلات في هرمز.",
-   "source": {
-    "name": "Reuters via Investing.com",
-    "url": "https://investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-5099288"
-   }
-  },
-  {
-   "id": "20261222-1425-irgc-four-tankers-fire",
-   "time": "2026-12-22T14:25:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards navy says four oil tankers are on fire: two east of Hormuz during an unauthorised ship-to-ship transfer and two after hitting mines in the strait's west.",
-   "ar": "بحرية الحرس الثوري الإيراني تقول إن 4 ناقلات نفط تحترق: اثنتان شرق هرمز خلال نقل نفط غير مرخّص بين سفينتين، واثنتان بعد اصطدامهما بألغام غرب المضيق.",
-   "source": {
-    "name": "Press TV",
-    "url": "https://www.presstv.co.uk/Detail/2026/12/22/783814/four-oil-tankers-catch-fire-in-strait-of-hormuz-over-illegal-crude-oil-transfers-irgc"
    }
   }
  ]
