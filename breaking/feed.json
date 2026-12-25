@@ -1,16 +1,40 @@
 {
- "updated": "2026-12-24T20:07:54Z",
+ "updated": "2026-12-25T00:07:54Z",
  "items": [
+  {
+   "id": "20261224-2236-trump-iran-better-behave",
+   "time": "2026-12-24T22:36:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump tells reporters at Mar-a-Lago that Iran 'better behave' or will not 'be around too long', and says Nvidia chips found in Iranian drones 'aren't very good'.",
+   "ar": "ترامب يقول للصحافيين في مار-أ-لاغو إن على إيران أن «تحسن التصرف» وإلا «فلن تبقى طويلاً»، ويعتبر أن رقائق إنفيديا المكتشفة في مسيّرات إيرانية «ليست جيدة جداً».",
+   "source": {
+    "name": "Fox News",
+    "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
+   }
+  },
   {
    "id": "20261224-1932-jerusalem-protest-unlawful",
    "time": "2026-12-24T19:32:00Z",
    "theater": "israel",
    "status": "confirmed",
-   "en": "Israeli police declare a right-wing protest against Prime Minister Gadi Eisenkot's government unlawful after demonstrators block Jerusalem's main entrance and Begin Highway, set fires and throw stones at officers.",
-   "ar": "الشرطة الإسرائيلية تعلن عدم قانونية تظاهرة يمينية ضد حكومة رئيس الوزراء غادي آيزنكوت بعدما أغلق المحتجون المدخل الرئيسي للقدس وطريق بيغن السريع وأضرموا النيران ورشقوا عناصرها بالحجارة.",
+   "en": "Israeli police arrest at least 13 people at an unlawful right-wing protest against Prime Minister Gadi Eisenkot's government that blocked Jerusalem's entrance, with stones thrown at officers and a Kan crew attacked.",
+   "ar": "الشرطة الإسرائيلية تعتقل 13 شخصاً على الأقل في تظاهرة يمينية غير قانونية ضد حكومة رئيس الوزراء غادي آيزنكوت أغلقت مدخل القدس، رُشق خلالها عناصرها بالحجارة وتعرّض طاقم قناة كان للاعتداء.",
    "source": {
     "name": "Israel Police via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/right-wing-protesters-block-multiple-roads-to-jerusalem-set-fires-and-throw-stones-at-cops"
+    "url": "https://www.timesofisrael.com/liveblog_entry/13-arrested-at-right-wing-riot-in-jerusalem-as-protesters-attack-police-journalists"
+   }
+  },
+  {
+   "id": "20261224-1825-jurf-sakhar-vehicles-blast",
+   "time": "2026-12-24T18:25:00Z",
+   "theater": "iraq",
+   "status": "confirmed",
+   "en": "Explosions hit two pickup trucks in Iraq's Jurf al-Sakhar, killing at least 5 people; security sources tell Reuters the vehicles belonged to Kataib Hezbollah, while Iraq's military says the cause is unknown.",
+   "ar": "انفجارات تصيب شاحنتين صغيرتين في جرف الصخر بالعراق وتقتل 5 أشخاص على الأقل؛ مصادر أمنية تقول لرويترز إن الآليتين تعودان لكتائب حزب الله، فيما يقول الجيش العراقي إن السبب مجهول.",
+   "source": {
+    "name": "Reuters via Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"
    }
   },
   {
@@ -1763,30 +1787,6 @@
    "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إن قبطان ناقلة أبلغ عن إصابتها بمقذوف مجهول قرب جازان السعودية، على بُعد نحو 35 ميلاً بحرياً شمال غرب المرفأ، بحسب LBCI.",
    "source": {
     "name": "LBCI"
-   }
-  },
-  {
-   "id": "20261222-0013-rezaei-painful-revenge",
-   "time": "2026-12-22T00:13:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iran's security chief Mohsen Rezaei says a 'painful revenge' awaits Iran's enemies over 'hasty assassinations', after 3 Iranians were killed in a strike in southern Iraq.",
-   "ar": "مسؤول الأمن الإيراني محسن رضائي يقول إن «انتقاماً مؤلماً» ينتظر أعداء إيران بسبب «اغتيالات متسرّعة»، بعد مقتل 3 إيرانيين في ضربة جنوب العراق.",
-   "source": {
-    "name": "AFP via Arab News",
-    "url": "https://www.arabnews.com/middle-east/iran-security-chief-vows-revenge-for-assassinations-3017361"
-   }
-  },
-  {
-   "id": "20261221-2334-coalition-taiz-strikes",
-   "time": "2026-12-21T23:34:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi-led coalition spokesman Turki al-Maliki says coalition airstrikes hit Houthi supply depots and mobilisation sites in Yemen's Taiz province.",
-   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يقول إن غارات التحالف أصابت مستودعات إمداد ومواقع تعبئة للحوثيين في محافظة تعز اليمنية.",
-   "source": {
-    "name": "Saudi-led coalition via Gulf News",
-    "url": "https://gulfnews.com/uae/middle-east-war-iran-claims-strike-on-us-base-in-kuwait-saudi-port-attack-kills-one-1.500792090"
    }
   }
  ]
