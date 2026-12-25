@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:24:51Z",
+ "updated": "2026-12-25T05:26:11Z",
  "writers": [
   {
    "slug": "aaron-t-walter",
@@ -463,6 +463,28 @@
    }
   },
   {
+   "slug": "dan-illouz",
+   "name": {
+    "en": "Dan Illouz",
+    "ar": "دان إيلوز"
+   },
+   "role": {
+    "en": "Former member of the 25th Knesset",
+    "ar": "عضو سابق في الكنيست الخامس والعشرين"
+   }
+  },
+  {
+   "slug": "dania-koleilat-khatib",
+   "name": {
+    "en": "Dania Koleilat Khatib",
+    "ar": "دانيا قليلات الخطيب"
+   },
+   "role": {
+    "en": "Specialist in US-Arab relations; co-founder of a Lebanese Track II peacebuilding NGO",
+    "ar": "متخصصة في العلاقات الأميركية العربية، وشريكة في تأسيس منظمة لبنانية لبناء السلام عبر المسار الثاني"
+   }
+  },
+  {
    "slug": "daniel-b-shapiro",
    "name": {
     "en": "Daniel B. Shapiro",
@@ -557,6 +579,14 @@
     "en": "Former UK ambassador to Yemen and former UN coordinator; senior fellow, Foundation for Defense of Democracies",
     "ar": "سفير بريطانيا الأسبق لدى اليمن ومنسّق أممي سابق، وزميل أول في مؤسسة الدفاع عن الديمقراطيات"
    }
+  },
+  {
+   "slug": "efrat-sopher",
+   "name": {
+    "en": "Efrat Sopher",
+    "ar": "إفرات سوفر"
+   },
+   "role": {}
   },
   {
    "slug": "ehud-barak",
@@ -913,6 +943,17 @@
    }
   },
   {
+   "slug": "khurram-husain",
+   "name": {
+    "en": "Khurram Husain",
+    "ar": "خرّم حسين"
+   },
+   "role": {
+    "en": "Business and economy journalist",
+    "ar": "صحافي متخصص في الأعمال والاقتصاد"
+   }
+  },
+  {
    "slug": "kobi-barda",
    "name": {
     "en": "Kobi Barda",
@@ -940,6 +981,17 @@
    "role": {
     "en": "Senior political correspondent, Jewish Insider",
     "ar": "كبيرة المراسلين السياسيين في جويش إنسايدر"
+   }
+  },
+  {
+   "slug": "lazar-berman",
+   "name": {
+    "en": "Lazar Berman",
+    "ar": "لازار برمان"
+   },
+   "role": {
+    "en": "Diplomatic reporter, The Times of Israel",
+    "ar": "المراسل الدبلوماسي في «تايمز أوف إسرائيل»"
    }
   },
   {
@@ -1052,6 +1104,14 @@
    "role": {}
   },
   {
+   "slug": "mohammed-al-said-idris",
+   "name": {
+    "en": "Mohammed Al-Said Idris",
+    "ar": "محمد السعيد إدريس"
+   },
+   "role": {}
+  },
+  {
    "slug": "mohammed-faisal-al-dosari",
    "name": {
     "en": "Mohammed Faisal Al-Dosari",
@@ -1119,6 +1179,14 @@
    "name": {
     "en": "Nasser Zeidan",
     "ar": "ناصر زيدان"
+   },
+   "role": {}
+  },
+  {
+   "slug": "natalie-johnson",
+   "name": {
+    "en": "Natalie Johnson",
+    "ar": "ناتالي جونسون"
    },
    "role": {}
   },
@@ -1594,6 +1662,239 @@
   }
  ],
  "items": [
+  {
+   "id": "20261225-ragheb-jaber-high-cost-war-attrition",
+   "slug": "ragheb-jaber-high-cost-war-attrition",
+   "date": "2026-12-25",
+   "writer": "ragheb-jaber",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "A high-cost war of attrition",
+    "ar": "حرب استنزاف عالية الكلفة"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/annahar-writers/377986/%D8%AD%D8%B1%D8%A8-%D8%A7%D8%B3%D8%AA%D9%86%D8%B2%D8%A7%D9%81-%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%84%D9%81%D8%A9",
+   "summary": {
+    "en": "Jaber argues that the Lebanese state has decided, for now, not to confront Hezbollah on the ground: neither the army nor the president and the government want a clash. He points to the army's conduct towards Hezbollah supporters in the streets, which he calls brotherly, and suggests an unwritten understanding that neither side approaches the other.\n\nHe writes that the indictment in the Beirut port blast case was expected to ease tension and, in his reading, cleared Hezbollah of the accusations its rivals had levelled for years; yet the party ignored it and escalated its protests against the referral of the Dahr al-Baidar explosives case to the Judicial Council, which it presents as targeting the Shiite community. Citing Naim Qassem's speech at the central Beirut rally, Jaber argues that the rally did not shift the firm position of President Joseph Aoun and Prime Minister Nawaf Salam on the referral, and that Hezbollah lost this round, or at least failed to win it, its escalation a sign of narrowing options.\n\nHe warns that the unrest could spread beyond Beirut's southern suburbs and concludes that the state will not collapse, because it has international backing, while Hezbollah will not give up its arms, because the state will not disarm it by force. Each side drains the other, and the Lebanese again look abroad for help.",
+    "ar": "يرى جابر أن الدولة اللبنانية اتخذت قرارها، حتى الآن، بعدم مواجهة «حزب الله» على الأرض، فلا الجيش ولا رئيس الجمهورية والحكومة يريدون الصدام. ويستدل على ذلك بتعامل الجيش مع مناصري الحزب في الشارع، الذي يصفه بالأخوي، مرجّحاً وجود تفاهم غير مكتوب على ألّا يقترب أي طرف من الآخر.\n\nويكتب أن القرار الاتهامي في قضية انفجار مرفأ بيروت كان يُنتظر أن يخفف التوتر، وأنه، في قراءته، برّأ الحزب من اتهامات وجّهها إليه خصومه طوال سنوات؛ غير أن الحزب تجاهله وصعّد احتجاجاته على إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي، التي يقدّمها على أنها استهداف للطائفة الشيعية. ويستشهد جابر بخطاب نعيم قاسم في تجمع وسط بيروت، معتبراً أن التجمع لم يبدّل الموقف الثابت لرئيس الجمهورية جوزف عون ورئيس الحكومة نواف سلام من الإحالة، وأن الحزب خسر هذه الجولة أو لم يربحها على الأقل، وأن تصعيده دليل على ضيق خياراته.\n\nويحذّر من امتداد الاضطرابات إلى خارج الضاحية الجنوبية، ويخلص إلى أن الدولة لن تنهار لأنها تحظى بغطاء دولي، وأن الحزب لن يسلّم سلاحه لأن الدولة لن تنزعه بالقوة. فكل طرف يستنزف الآخر، واللبنانيون يتطلعون مجدداً إلى الخارج طلباً للعون."
+   }
+  },
+  {
+   "id": "20261225-mohammed-al-said-idris-sovereignty-struggle-risk-sliding-into-conflict-lebanon",
+   "slug": "mohammed-al-said-idris-sovereignty-struggle-risk-sliding-into-conflict-lebanon",
+   "date": "2026-12-25",
+   "writer": "mohammed-al-said-idris",
+   "type": "analysis",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "The 'sovereignty' struggle and the risk of sliding into conflict in Lebanon",
+    "ar": "صراع «السيادة».. وخطر الانزلاق في لبنان"
+   },
+   "outlet": {
+    "en": "Al-Khaleej",
+    "ar": "الخليج"
+   },
+   "url": "https://www.alkhaleej.ae/2026-12-25/%D8%B1%D8%A3%D9%8A/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D8%B5%D8%B1%D8%A7%D8%B9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D9%88%D8%AE%D8%B7%D8%B1-%D8%A7%D9%84%D8%A7%D9%86%D8%B2%D9%84%D8%A7%D9%82-%D9%81%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+   "summary": {
+    "en": "Idris argues that Lebanon is sliding towards the brink in a confrontation between the state, meaning the presidency and the government, and Hezbollah, in which both sides claim to defend sovereignty and regional and international actors are fanning the fire.\n\nHe identifies three drivers. The first is the Dahr al-Baidar explosives case: the president signed the government's referral decree and an investigating judge was appointed, which Hezbollah sees as a prelude to moves against its leaders and an attack on its community; the party says disarmament while Israel occupies parts of the south threatens sovereignty, while the government says the party's arms are the violation, having signed a framework agreement with the United States and Israel that, he notes, does not mention Israeli withdrawal. The second is a US draft, a \"Lebanon Sovereignty Initiative\" circulated by pro-government media, proposing a US-led coalition to back the state and the army, conditioned on participants designating Hezbollah's military wing a terrorist organisation, with gradual mutual disarmament and Israeli withdrawal; Hezbollah rejected it as international tutelage. The third is Security Council Resolution 2844, adopted with China and Russia abstaining, which Idris reads as implicit acceptance; it ends UNIFIL's mandate at year's end and makes weapons outside state control an international matter.\n\nThe most dangerous development, he concludes, is the appeal to the street.",
+    "ar": "يرى إدريس أن لبنان ينزلق نحو حافة الهاوية في مواجهة بين الدولة، أي الرئاسة والحكومة، و«حزب الله»، يدّعي فيها كل طرف الدفاع عن السيادة، فيما تعمل أطراف إقليمية ودولية على تأجيجها.\n\nويحدد ثلاثة دوافع. أولها قضية متفجرات ضهر البيدر: وقّع رئيس الجمهورية مرسوم الإحالة الحكومي وعُيّن محقق عدلي، وهو ما يراه الحزب تمهيداً لاستهداف قادته واعتداءً على بيئته؛ فالحزب يقول إن نزع السلاح فيما تحتل إسرائيل أجزاء من الجنوب تهديد للسيادة، والحكومة تقول إن سلاحه هو الانتهاك، وقد وقّعت اتفاقاً إطارياً مع الولايات المتحدة وإسرائيل يلاحظ الكاتب أنه لا يذكر الانسحاب الإسرائيلي. وثانيها مسودة أميركية باسم «مبادرة سيادة لبنان» تداولتها وسائل إعلام موالية للحكومة، تقترح تحالفاً تقوده واشنطن لدعم الدولة والجيش، مشروطاً بتصنيف الدول المشاركة الجناح العسكري للحزب منظمة إرهابية، مع نزع متبادل وتدريجي للسلاح وانسحاب إسرائيلي؛ وقد رفضها الحزب بوصفها وصاية دولية. وثالثها قرار مجلس الأمن 2844 الذي اعتُمد مع امتناع الصين وروسيا عن التصويت، وهو امتناع يقرؤه إدريس قبولاً ضمنياً؛ إذ ينهي القرار ولاية «اليونيفيل» مع نهاية العام ويجعل السلاح خارج سلطة الدولة شأناً دولياً.\n\nويخلص إلى أن أخطر ما في المشهد هو الاحتكام إلى الشارع."
+   }
+  },
+  {
+   "id": "20261224-natalie-johnson-three-big-tests-new-us-congress",
+   "slug": "natalie-johnson-three-big-tests-new-us-congress",
+   "date": "2026-12-24",
+   "writer": "natalie-johnson",
+   "type": "analysis",
+   "theater": "usa",
+   "lang": "en",
+   "title": {
+    "en": "Three big tests for the new US Congress",
+    "ar": "ثلاثة اختبارات كبرى أمام الكونغرس الأميركي الجديد"
+   },
+   "outlet": {
+    "en": "GZERO Media",
+    "ar": "جي زيرو ميديا"
+   },
+   "url": "https://www.gzeromedia.com/news/analysis/three-big-tests-for-the-new-us-congress",
+   "summary": {
+    "en": "Johnson argues that the incoming Democratic majorities in the House and Senate will face early clashes with President Donald Trump and the Republicans because, despite their midterm victory, they lack veto-proof numbers. She names three flashpoints.\n\nThe first is Iran war powers. Presidents of both parties have stretched their authority, and earlier efforts to limit Trump's failed; Democrats now plan to use the annual defence authorisation bill, which Congress recently failed to pass for the first time in six decades after Democrats blocked it over Iran-related limits, to cut Iran-related spending, counting on the war's unpopularity to win Republican votes. The second is AI chip exports to China: both chambers unanimously passed new restrictions, but Trump has not said whether he will sign, citing the risk of a trade war and Beijing's threatened retaliation, so that signing could disrupt his diplomacy while a veto could invite an embarrassing override. The third is AI safety, where incoming Speaker Hakeem Jeffries has proposed an AI Bill of Rights; Trump resists regulation, and she doubts a veto-proof majority exists.\n\nEven unsuccessful votes, she argues, have political value, letting Democrats show voters where they stand ahead of 2028. The fights will test how much leverage Democrats can use and how willing Republicans are to help.",
+    "ar": "ترى جونسون أن الأغلبيتين الديمقراطيتين الجديدتين في مجلسي النواب والشيوخ ستواجهان صدامات مبكرة مع الرئيس دونالد ترامب والجمهوريين، لأنهما، رغم الفوز في الانتخابات النصفية، لا تملكان العدد الكافي لتجاوز الفيتو. وتحدد ثلاث نقاط اشتعال.\n\nالأولى صلاحيات الحرب على إيران. فقد وسّع رؤساء من الحزبين سلطاتهم، وفشلت محاولات سابقة لتقييد ترامب؛ ويعتزم الديمقراطيون الآن استخدام مشروع قانون تفويض الدفاع السنوي، الذي أخفق الكونغرس أخيراً في إقراره للمرة الأولى منذ ستة عقود بعدما عطّله الديمقراطيون بسبب القيود المتعلقة بإيران، لخفض الإنفاق المرتبط بإيران، معوّلين على عدم شعبية الحرب لكسب أصوات جمهورية. والثانية تصدير رقائق الذكاء الاصطناعي إلى الصين: أقرّ المجلسان بالإجماع قيوداً جديدة، لكن ترامب لم يحسم توقيعها متذرعاً بخطر حرب تجارية وبتهديد بكين بالرد، فالتوقيع قد يربك دبلوماسيته والفيتو قد يجرّ إلى تجاوز محرج. والثالثة سلامة الذكاء الاصطناعي، إذ اقترح رئيس المجلس المقبل حكيم جيفريز «شرعة حقوق» للذكاء الاصطناعي؛ ويقاوم ترامب التنظيم، وتشك الكاتبة في وجود أغلبية تتجاوز الفيتو.\n\nوترى أن للتصويت قيمة سياسية حتى لو أخفق، إذ يتيح للديمقراطيين إظهار موقفهم للناخبين قبل 2028. وستختبر هذه المعارك مقدار النفوذ الذي يملكه الديمقراطيون ومدى استعداد الجمهوريين للمساعدة."
+   }
+  },
+  {
+   "id": "20261224-mohammed-faisal-al-dosari-uae-architecture-gulf-security",
+   "slug": "mohammed-faisal-al-dosari-uae-architecture-gulf-security",
+   "date": "2026-12-24",
+   "writer": "mohammed-faisal-al-dosari",
+   "type": "opinion",
+   "theater": "uae",
+   "lang": "ar",
+   "title": {
+    "en": "The UAE and the architecture of Gulf security",
+    "ar": "الإمارات وهندسة أمن الخليج"
+   },
+   "outlet": {
+    "en": "Al-Ittihad",
+    "ar": "الاتحاد"
+   },
+   "url": "https://www.aletihad.ae/opinion/4713906/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC",
+   "summary": {
+    "en": "Al-Dosari argues that Iranian attacks on the Gulf states call for security doctrines as broad as the region's economic and technological ambitions, since threats to energy supplies, shipping, subsea cables and data centres could raise the cost of protection and slow artificial intelligence projects.\n\nHe cites the UAE's record of keeping its development priorities during the conflict: Khazna, part of G42, said in December it had completed the buildings for the first 200 megawatts of the UAE-US AI campus; the Habshan-Fujairah pipeline has operated since 2012, and a planned new line is expected to double ADNOC's export capacity through Fujairah by 2027. He proposes expanding Gulf overland links to reduce reliance on subsea cables, regional and international cooperation to protect exports and sea lanes, and deeper economic integration, noting that goods moved through the Dubai-Oman \"green corridor\" rose more than eightfold in March and April.\n\nThe UAE approach, he writes, rests on national capabilities, rebuilt trust within the GCC and respect for each state's defence choices, with deterrence requiring shared threat assessments and integrated early warning and air and missile defence; he points to the GCC defence ministers' November decision to set up a forward command in Kuwait. The United States will remain the main partner, but diversified partnerships would build local industry. Any settlement with Iran, he concludes, must include the GCC and come from a position of strength with binding guarantees.",
+    "ar": "يرى الدوسري أن الهجمات الإيرانية على دول الخليج تستدعي عقائد أمنية تتسع لطموحات المنطقة الاقتصادية والتكنولوجية، لأن التهديدات التي تطال إمدادات الطاقة والملاحة والكابلات البحرية ومراكز البيانات قد ترفع كلفة الحماية وتبطئ مشاريع الذكاء الاصطناعي.\n\nويستشهد بتجربة الإمارات في الحفاظ على أولوياتها التنموية خلال النزاع: فقد أعلنت «خزنة»، التابعة لمجموعة G42، في كانون الأول إنجاز مباني المرحلة الأولى بقدرة 200 ميغاواط من مجمّع الذكاء الاصطناعي الإماراتي الأميركي، ويعمل خط حبشان-الفجيرة منذ 2012، ويُتوقع أن يضاعف خط جديد مخطط له قدرة «أدنوك» التصديرية عبر الفجيرة بحلول 2027. ويقترح توسيع الروابط البرية الخليجية للحدّ من الاعتماد على الكابلات البحرية، وتعاوناً إقليمياً ودولياً لحماية الصادرات والممرات البحرية، وتكاملاً اقتصادياً أعمق، مشيراً إلى أن قيمة البضائع المنقولة عبر «الممر الأخضر» بين دبي وعُمان ارتفعت أكثر من ثمانية أضعاف في آذار ونيسان.\n\nويكتب أن المقاربة الإماراتية تقوم على تطوير القدرات الوطنية وإعادة بناء الثقة الخليجية واحترام الخيارات الدفاعية لكل دولة، وأن الردع يتطلب تقييماً مشتركاً للتهديدات وتكاملاً في الإنذار المبكر والدفاع الجوي والصاروخي، مستشهداً بقرار وزراء الدفاع الخليجيين في تشرين الثاني إنشاء قيادة متقدمة في الكويت. وستبقى الولايات المتحدة الشريك الرئيسي، لكن تنويع الشراكات يبني صناعة محلية. ويخلص إلى أن أي تسوية مع إيران يجب أن تشمل دول المجلس وأن تنطلق من موقع قوة وبضمانات ملزمة."
+   }
+  },
+  {
+   "id": "20261224-lazar-berman-trump-gives-eisenkot-reins-hamas-checks-him",
+   "slug": "lazar-berman-trump-gives-eisenkot-reins-hamas-checks-him",
+   "date": "2026-12-24",
+   "writer": "lazar-berman",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "en",
+   "title": {
+    "en": "Trump gives Eisenkot the reins on Hamas, checks him on Syria and leaves Iran in a holding pattern",
+    "ar": "ترامب يطلق يد آيزنكوت في ملف حماس، ويكبحه في سوريا، ويُبقي إيران في وضع الانتظار"
+   },
+   "outlet": {
+    "en": "The Times of Israel",
+    "ar": "تايمز أوف إسرائيل"
+   },
+   "url": "https://www.timesofisrael.com/trump-gives-eisenkot-the-reins-on-hamas-checks-him-on-syria-and-leaves-iran-in-a-holding-pattern/",
+   "summary": {
+    "en": "Berman argues that Prime Minister Gadi Eisenkot's first meeting with President Donald Trump at Mar-a-Lago went badly in public, with an awkward handshake, a statement read from a crumpled note and a request to skip press questions, but that a rocky debut does not mean the visit failed in substance. Two weeks into his term, he writes, a strategic arrangement with Trump is taking shape.\n\nTrump, in Berman's reading, values Israeli military power after the joint campaigns against Iran and treats Israel as a partner, which brings expectations. He stayed out of Israel's protests and praised both Eisenkot and Benjamin Netanyahu. On Syria, Trump wants a security deal with President Ahmed al-Sharaa that may include an Israeli withdrawal from the buffer zone, which Berman judges probably wise given Israel's lack of a clear Syria strategy. On Hamas, Trump left disarmament to Eisenkot, who has an opening Netanyahu did not use but remains bound by Trump's 20-point plan. On Iran, Berman sees a gap in strategic level between Washington and Jerusalem, eased only by agreement on a new strategic team. Success, he concludes, depends on a clear grasp of how to use Israeli power and on continued dialogue with Trump, not on polished performance.",
+    "ar": "يرى برمان أن اللقاء الأول بين رئيس الحكومة الإسرائيلية غادي آيزنكوت والرئيس دونالد ترامب في مارالاغو جاء سيئاً في شكله العلني، من مصافحة محرجة إلى بيان قُرئ عن ورقة مجعّدة وطلب الإعفاء من أسئلة الصحافيين، لكن البداية المتعثرة لا تعني أن الزيارة أخفقت في مضمونها. فبعد أسبوعين على توليه المنصب، يكتب أن ترتيباً استراتيجياً مع ترامب بدأ يتبلور.\n\nوبحسب قراءته، يقدّر ترامب القوة العسكرية الإسرائيلية بعد الحملات المشتركة ضد إيران ويعامل إسرائيل شريكاً، وهو ما يرتّب توقعات. وقد نأى بنفسه عن الاحتجاجات الإسرائيلية وأثنى على آيزنكوت وبنيامين نتنياهو معاً. وفي سوريا، يريد ترامب اتفاقاً أمنياً مع الرئيس أحمد الشرع قد يشمل انسحاباً إسرائيلياً من المنطقة العازلة، وهو ما يراه برمان حكيماً على الأرجح في غياب استراتيجية إسرائيلية واضحة تجاه سوريا. وفي ملف حماس، ترك ترامب مسألة نزع السلاح لآيزنكوت، الذي يملك فرصة لم يستثمرها نتنياهو لكنه يبقى مقيّداً بخطة ترامب ذات النقاط العشرين. أما في إيران، فيرصد برمان فجوة في المستوى الاستراتيجي بين واشنطن والقدس لا يخففها سوى الاتفاق على فريق استراتيجي جديد. ويخلص إلى أن النجاح رهن بفهم واضح لكيفية استخدام القوة الإسرائيلية وبحوار متواصل مع ترامب، لا بأداء مصقول."
+   }
+  },
+  {
+   "id": "20261224-khurram-husain-whom-strait-tolls",
+   "slug": "khurram-husain-whom-strait-tolls",
+   "date": "2026-12-24",
+   "writer": "khurram-husain",
+   "type": "analysis",
+   "theater": "gulf",
+   "lang": "en",
+   "title": {
+    "en": "For whom the strait tolls",
+    "ar": "لمن يُدفع رسم المضيق"
+   },
+   "outlet": {
+    "en": "Dawn",
+    "ar": "دون"
+   },
+   "url": "https://www.dawn.com/news/2053384",
+   "summary": {
+    "en": "Drawing on a study of daily vessel transits through the Strait of Hormuz across 2026, Husain argues that Iran now controls the strait through informal arrangements, and that this control will come to be accepted over time.\n\nHe traces how transits stopped when the war began and Iran closed the strait, resumed in June after the Islamabad Memorandum, and fell sharply after the truce collapsed on July 8 and the United States reinstated its naval blockade on July 14, while a Houthi ban on vessels linked to Saudi ports took effect on July 22. From August, flows rebounded: he counts 66 laden Saudi crude runs between August 18 and November 25, mostly to Sohar or Fujairah, and LNG exits rising from 20 in September to 35 in November after Qatar's foreign minister visited Tehran. Much of the surge, he writes, was crude bound for China through transshipment points that obscure its origin.\n\nHe notes that more than 1,400 vessels left Hormuz while US warships stayed largely passive, that Washington launched an operation on August 24 to target those paying and facilitating passage, and cites an analyst who suspects a toll is being paid. More players, he concludes, are willing to play by Iran's rules to keep shipping moving; so far those rules allow only crude, LNG and LPG.",
+    "ar": "يستند حسين إلى دراسة لعبور السفن اليومي في مضيق هرمز طوال عام 2026 ليرى أن إيران باتت تسيطر على المضيق عبر ترتيبات غير رسمية، وأن هذه السيطرة ستصبح مع الوقت أمراً مقبولاً.\n\nويتتبع كيف توقف العبور مع اندلاع الحرب وإغلاق إيران المضيق، ثم استؤنف في حزيران بعد «مذكرة إسلام آباد»، قبل أن يتراجع بحدة إثر انهيار الهدنة في 8 تموز وإعادة الولايات المتحدة فرض حصارها البحري في 14 تموز، فيما دخل حظر حوثي على السفن المرتبطة بالموانئ السعودية حيّز التنفيذ في 22 تموز. ومنذ آب انتعشت الحركة: يحصي 66 رحلة محمّلة بالخام السعودي بين 18 آب و25 تشرين الثاني، معظمها إلى صحار أو الفجيرة، وارتفاع خروج ناقلات الغاز المسال من 20 في أيلول إلى 35 في تشرين الثاني بعد زيارة وزير الخارجية القطري طهران. ويكتب أن معظم هذا الارتفاع كان خاماً متجهاً إلى الصين عبر نقاط إعادة شحن تحجب مصدره.\n\nويلاحظ أن أكثر من 1400 سفينة غادرت هرمز فيما بقيت السفن الحربية الأميركية سلبية إلى حد بعيد، وأن واشنطن أطلقت في 24 آب عملية تستهدف من يدفعون ويسهّلون العبور، ويستشهد بمحلل يشتبه في دفع رسم مرور. ويخلص إلى أن مزيداً من اللاعبين باتوا مستعدين للعمل وفق قواعد إيران لإبقاء الملاحة قائمة، وأن هذه القواعد لا تسمح حتى الآن إلا بالخام والغاز المسال وغاز البترول المسال."
+   },
+   "quote": {
+    "text": "In time this will develop into the new normal and Iranian control over Hormuz will become more widely acknowledged.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261224-hassan-al-mustafa-iraqi-militias-challenge-submitting-state-authority",
+   "slug": "hassan-al-mustafa-iraqi-militias-challenge-submitting-state-authority",
+   "date": "2026-12-24",
+   "writer": "hassan-al-mustafa",
+   "type": "opinion",
+   "theater": "iraq",
+   "lang": "en",
+   "title": {
+    "en": "Iraqi militias and the challenge of submitting to state authority",
+    "ar": "الميليشيات العراقية وتحدي الخضوع لسلطة الدولة"
+   },
+   "outlet": {
+    "en": "Arab News",
+    "ar": "عرب نيوز"
+   },
+   "url": "https://www.arabnews.com/opinion/iraqi-militias-and-the-challenge-of-submitting-to-state-authority-3017229",
+   "summary": {
+    "en": "Al-Mustafa examines Prime Minister Ali Al-Zaidi's December 18 visit to Jurf Al-Sakhar after he ordered several Popular Mobilization Forces units dissolved and cut off from Kata'ib Hezbollah. The government says the withdrawal is complete, but he notes that this has not been verified and that media aligned with Kata'ib Hezbollah show its members still present. The area has been a closed military zone since 2014, with most residents still displaced.\n\nHe argues that pursuing oil smuggling allowed the government to act through law enforcement rather than direct confrontation, but that closing smuggling routes does not shift the entrenched balance of power, and that displaced residents need security and legal guarantees. Law No. 40 of 2016 places the PMF under the commander-in-chief and bars party affiliation, giving the prime minister some authority, yet implementation depends on PMF leaders with factional ties, hence a committee on weapons with a deadline of June 30, 2027.\n\nAttacks by Iraqi factions on Gulf states, including drone strikes on Saudi oil facilities, add regional pressure on Baghdad to move faster. He notes that the factions are divided: some benefit from political participation and funding and avoid confrontation, while others tie their arms to opposition to the United States and Israel. He presents the episode as a genuine test of the Al-Zaidi government's ability to honour its domestic and regional commitments.",
+    "ar": "يتناول المصطفى زيارة رئيس الحكومة العراقية علي الزيدي إلى جرف الصخر في 18 كانون الأول بعد أن أمر بحلّ عدد من ألوية الحشد الشعبي وفك ارتباطها بـ«كتائب حزب الله». وتقول الحكومة إن الانسحاب اكتمل، لكنه يلاحظ أن ذلك لم يُتحقق منه، وأن وسائل إعلام قريبة من «الكتائب» تُظهر عناصرها ما زالوا في المنطقة، المغلقة عسكرياً منذ 2014 والتي لا يزال معظم سكانها نازحين.\n\nويرى أن ملاحقة تهريب النفط أتاحت للحكومة التحرك عبر إنفاذ القانون بدل المواجهة المباشرة، لكن إغلاق طرق التهريب لا يغيّر ميزان القوى الراسخ، والنازحون يحتاجون إلى ضمانات أمنية وقانونية. فالقانون رقم 40 لعام 2016 يضع الحشد تحت إمرة القائد العام ويحظر الانتماء الحزبي، ما يمنح رئيس الحكومة بعض السلطة، غير أن التطبيق مرهون بقادة في الحشد تربطهم صلات فصائلية، ومن هنا تشكيل لجنة لمعالجة السلاح بمهلة تنتهي في 30 حزيران 2027.\n\nويضيف أن هجمات الفصائل العراقية على دول الخليج، ومنها ضربات بالمسيّرات على منشآت نفطية سعودية، تزيد الضغط الإقليمي على بغداد للإسراع. ويلاحظ انقسام الفصائل: بعضها يستفيد من المشاركة السياسية والتمويل ويتجنب المواجهة، وبعضها يربط سلاحه بمعاداة الولايات المتحدة وإسرائيل. ويقدّم ما يجري اختباراً حقيقياً لقدرة حكومة الزيدي على الوفاء بالتزاماتها الداخلية والإقليمية."
+   }
+  },
+  {
+   "id": "20261224-efrat-sopher-what-riyadh-was-listening-at-mar-lago",
+   "slug": "efrat-sopher-what-riyadh-was-listening-at-mar-lago",
+   "date": "2026-12-24",
+   "writer": "efrat-sopher",
+   "type": "analysis",
+   "theater": "saudi",
+   "lang": "en",
+   "title": {
+    "en": "What Riyadh was listening for at Mar-a-Lago",
+    "ar": "ما الذي كانت الرياض تُصغي إليه في مارالاغو"
+   },
+   "outlet": {
+    "en": "Beyond Right and Wrong",
+    "ar": "بيوند رايت آند رونغ"
+   },
+   "url": "https://beyondrightandwrong.substack.com/p/what-riyadh-was-listening-for-at",
+   "summary": {
+    "en": "Sopher reads Prime Minister Gadi Eisenkot's first meeting with President Donald Trump through the eyes of Saudi Arabia and the Gulf. She opens with Eisenkot's gift, an olive-tree sculpture made from Hamas rocket metal and set in a stone from Jabalia, where his son was killed, as a gesture of grief and of his Golani past, and notes that Washington wanted to gauge his regional stance and how long his government would last.\n\nOn Iran, Trump said there was no immediate plan for new military action, but she argues that covert strikes, citing reports of a car bombing near Tehran and a drone strike in Iraq, show Washington still acting against Iranian targets. Eisenkot considers regime change unachievable for Israel; she agrees change must come from Iranians themselves, but says neither government has explained how it will support them, and expects reliance on the blockade and covert action this winter.\n\nRiyadh, she writes, fears Iranian retaliation against its oil facilities and a return to pre-war conditions, and wants Tehran contained without the kingdom becoming the battlefield, which may make Eisenkot, who opposed a strike on Iran, a better fit for the Saudis. On normalisation, Saudi conditions on a Palestinian state are unchanged; Netanyahu's exit removes one obstacle, but the gap remains. She closes with what to watch: Gulf consultation, Trump's response to Saudi calls for restraint in January, and whether support for Iranians enters the agenda.",
+    "ar": "تقرأ سوفر اللقاء الأول بين رئيس الحكومة الإسرائيلية غادي آيزنكوت والرئيس دونالد ترامب بعين السعودية والخليج. وتبدأ بهدية آيزنكوت، منحوتة شجرة زيتون مصنوعة من معدن صواريخ «حماس» ومثبّتة في حجر من جباليا حيث قُتل ابنه، بوصفها لفتة حزن وإشارة إلى ماضيه في لواء «غولاني»، وتلاحظ أن واشنطن أرادت استطلاع موقفه الإقليمي ومدى صمود حكومته.\n\nوفي الشأن الإيراني، قال ترامب إنه لا خطة فورية لعمل عسكري جديد، لكنها ترى أن الضربات السرية، مستشهدة بتقارير عن تفجير سيارة قرب طهران وضربة بمسيّرة في العراق، تُظهر أن واشنطن ما زالت تتحرك ضد أهداف إيرانية. ويعدّ آيزنكوت تغيير النظام هدفاً غير قابل للتحقيق بالنسبة إلى إسرائيل؛ وهي توافقه على أن التغيير يجب أن يأتي من الإيرانيين أنفسهم، لكنها تقول إن أياً من الحكومتين لم توضح كيف ستدعمهم، وتتوقع الاعتماد على الحصار والعمل السري هذا الشتاء.\n\nوتكتب أن الرياض تخشى انتقاماً إيرانياً من منشآتها النفطية وعودة أوضاع ما قبل الحرب، وتريد احتواء طهران من دون أن تتحول المملكة إلى ساحة المعركة، ما قد يجعل آيزنكوت، الذي عارض ضرب إيران، أنسب للسعوديين. وفي التطبيع، لم تتغير الشروط السعودية بشأن الدولة الفلسطينية؛ فخروج نتنياهو يزيل عقبة لكن الفجوة باقية. وتختم بما ينبغي رصده: التشاور مع دول الخليج، واستجابة ترامب لدعوات سعودية إلى ضبط النفس في كانون الثاني، وما إذا كان دعم الإيرانيين سيدخل جدول الأعمال."
+   },
+   "quote": {
+    "text": "The kingdom therefore wants Tehran contained without becoming the battlefield on which that is done.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261224-dania-koleilat-khatib-how-lebanon-can-saved-from-abyss",
+   "slug": "dania-koleilat-khatib-how-lebanon-can-saved-from-abyss",
+   "date": "2026-12-24",
+   "writer": "dania-koleilat-khatib",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "en",
+   "title": {
+    "en": "How Lebanon can be saved from the abyss",
+    "ar": "كيف يمكن إنقاذ لبنان من الهاوية"
+   },
+   "outlet": {
+    "en": "Arab News",
+    "ar": "عرب نيوز"
+   },
+   "url": "https://www.arabnews.com/opinion/how-lebanon-can-be-saved-from-the-abyss-3014869",
+   "summary": {
+    "en": "Khatib argues that Lebanon is heading towards a disaster it will struggle to recover from, and that only key regional states can prevent it. In her view, the Aoun-Salam government misread events: it bet that Iran had lost and American power had prevailed, sided with Washington and set out to confront Hezbollah. Its framework agreement with Israel rests on \"pilot zones\" without independent verification, leaving Israel alone to decide when an area is cleared, and since Israel has not withdrawn she calls the deal a failure.\n\nShe warns that UNIFIL's mandate ends this year with no replacement, which could leave the Lebanese army facing Israeli forces alone. Pointing to the US midterm results, an Israeli prime minister who reportedly does not see the Iranian threat as imminent, and American retrenchment, she argues the region is moving towards reconciliation with Iran, that Hezbollah is lying low rather than finished, and that any US-Iran deal will likely include a lifeline for it; the plan to eradicate the party will probably fail and could end in an internal clash.\n\nHer remedy is a regional effort by Saudi Arabia, Turkiye and Egypt to broker a deal with Iran that keeps Hezbollah as a party, a technocratic cabinet excluding Hezbollah and parties such as the Lebanese Forces and the Kataeb, work on electricity with Qatar and Turkiye, dialogue on the arsenal, a larger train-and-equip programme, and a US-backed deconfliction mechanism in place of the trilateral deal.",
+    "ar": "ترى الخطيب أن لبنان يتجه نحو كارثة يصعب النهوض منها، وأن دولاً إقليمية أساسية وحدها قادرة على منعها. فحكومة عون وسلام، في رأيها، أساءت قراءة الأحداث: راهنت على أن إيران خسرت وأن القوة الأميركية انتصرت، فانحازت إلى واشنطن وشرعت في مواجهة «حزب الله». ويقوم الاتفاق الإطاري مع إسرائيل على «مناطق تجريبية» من دون تحقق مستقل، ما يترك لإسرائيل وحدها تقرير متى تُعدّ منطقة ما خالية، وبما أن إسرائيل لم تنسحب فهي تعدّ الاتفاق فاشلاً.\n\nوتحذّر من أن ولاية «اليونيفيل» تنتهي هذا العام بلا بديل، ما قد يترك الجيش اللبناني وحيداً في مواجهة القوات الإسرائيلية. وتستند إلى نتائج الانتخابات النصفية الأميركية، وإلى رئيس حكومة إسرائيلي يُنقل عنه أنه لا يرى التهديد الإيراني وشيكاً، وإلى الانكفاء الأميركي، لتقول إن المنطقة تسير نحو مصالحة مع إيران، وإن الحزب كامن لا منتهٍ، وإن أي اتفاق أميركي إيراني سيتضمن على الأرجح طوق نجاة له؛ لذا ستفشل على الأرجح خطة استئصاله وقد تنتهي بصدام داخلي.\n\nوعلاجها جهد إقليمي تقوده السعودية وتركيا ومصر للتوسط في اتفاق مع إيران يُبقي الحزب حزباً سياسياً، وحكومة تكنوقراط تستثني الحزب وأحزاباً مثل «القوات اللبنانية» و«الكتائب»، والعمل على الكهرباء مع قطر وتركيا، وحوار حول الترسانة، وتوسيع برنامج التدريب والتجهيز، وآلية أميركية لمنع الاحتكاك بدل الاتفاق الثلاثي."
+   }
+  },
+  {
+   "id": "20261224-dan-illouz-leave-it-america-this-time-it-s",
+   "slug": "dan-illouz-leave-it-america-this-time-it-s",
+   "date": "2026-12-24",
+   "writer": "dan-illouz",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "Leave it, America, this time it's on us",
+    "ar": "دعكِ يا أميركا، هذه المرة الحساب علينا"
+   },
+   "outlet": {
+    "en": "Ynet",
+    "ar": "واي نت"
+   },
+   "url": "https://www.ynet.co.il/news/article/sj871sywxl",
+   "summary": {
+    "en": "Writing after Donald Trump said at Mar-a-Lago, with Prime Minister Gadi Eisenkot beside him, that Israel no longer needs American money, Illouz argues that his only regret is that Israel did not say it first.\n\nHe acknowledges the 1973 airlift as a debt of gratitude but notes that Germany now buys Israeli missile defence and that US aid equals about half a percent of Israel's annual output: the army would feel the cut, but the economy can absorb it. He argues that the yearly grant hands Israel's opponents their best talking point, citing a Michigan Senate race in which a candidate who attacked the aid won, and polls showing more Republicans favour ending aid than oppose it and about three in four Democrats opposing military aid, as Democrats take Congress within days. He warns that sanctions over West Bank construction are being discussed and that Israeli banks operate on both sides of the Green Line.\n\nHis proposal is to phase out the grant on a set schedule, pay for items already ordered, and replace the cheque with joint investment, development and shared profit, an offer he says a new government is well placed to make. A partner who pays his own way, he concludes, sits differently at the table.",
+    "ar": "بعد أن قال دونالد ترامب في مارالاغو، وإلى جانبه رئيس الحكومة غادي آيزنكوت، إن إسرائيل لم تعد بحاجة إلى المال الأميركي، يرى إيلوز أن ما يأسف له هو أن إسرائيل لم تبادر إلى قول ذلك أولاً.\n\nويقرّ بأن الجسر الجوي عام 1973 دَين امتنان، لكنه يشير إلى أن ألمانيا تشتري اليوم منظومات الدفاع الصاروخي الإسرائيلية، وأن المساعدة الأميركية تعادل نحو نصف في المئة من الناتج السنوي لإسرائيل: سيشعر الجيش بخسارتها، لكن الاقتصاد قادر على استيعابها. ويحاجّ بأن المنحة السنوية تقدّم لخصوم إسرائيل أقوى حججهم، مستشهداً بسباق على مقعد في مجلس الشيوخ عن ميشيغن فاز فيه مرشح هاجم المساعدة، وباستطلاعات تُظهر أن عدد الجمهوريين المؤيدين لوقفها يفوق المعارضين، وأن نحو ثلاثة من كل أربعة ديمقراطيين يعارضون المساعدة العسكرية، فيما يتسلّم الديمقراطيون الكونغرس خلال أيام. ويحذّر من أن عقوبات بسبب البناء في الضفة الغربية قيد النقاش، وأن المصارف الإسرائيلية تعمل على جانبي الخط الأخضر.\n\nويقترح إلغاء المنحة تدريجياً وفق جدول محدد، وتسديد ثمن ما طُلب سلفاً، واستبدال الشيك باستثمار وتطوير مشتركين وتقاسم للأرباح، وهو عرض يرى أن حكومة جديدة مؤهلة لتقديمه. ويخلص إلى أن الشريك الذي يدفع عن نفسه يجلس إلى الطاولة على نحو مختلف."
+   },
+   "orig_title": "עזבי אמריקה, הפעם זה עלינו",
+   "quote": {
+    "text": "פעם בשנה אנחנו מקבלים צ'ק, ופעם בשנה אנחנו כותבים לשונאים שלנו את הנאום הכי טוב שלהם.",
+    "lang": "he"
+   }
+  },
   {
    "id": "20261224-ali-hamadeh-party-end-security-military-function",
    "slug": "ali-hamadeh-party-end-security-military-function",
