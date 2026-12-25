@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:08:12Z",
+ "updated": "2026-12-25T13:07:55Z",
  "items": [
   {
    "id": "20261225-1120-former-mks-letter-pogroms",
@@ -26,6 +26,18 @@
    }
   },
   {
+   "id": "20261225-1100-pope-urbi-et-orbi-children",
+   "time": "2026-12-25T11:00:00Z",
+   "theater": "world",
+   "status": "confirmed",
+   "en": "Pope Leo XIV uses his first Christmas Urbi et Orbi message to name the suffering of children in Ukraine, Gaza and Sudan, citing grave violations of international humanitarian law.",
+   "ar": "البابا لاوون الرابع عشر يخصّص رسالته الميلادية الأولى «إلى المدينة والعالم» لمعاناة الأطفال في أوكرانيا وغزة والسودان، منبّهاً إلى انتهاكات جسيمة للقانون الإنساني الدولي.",
+   "source": {
+    "name": "Vatican",
+    "url": "https://www.vatican.va/content/leo-xiv/en/messages/urbi/documents/20261225-urbi-et-orbi-natale.html"
+   }
+  },
+  {
    "id": "20261225-1010-donetsk-truce-deaths",
    "time": "2026-12-25T10:10:00Z",
    "theater": "ukraine",
@@ -47,6 +59,18 @@
    "source": {
     "name": "National News Agency via MTV Lebanon",
     "url": "https://www.mtv.com.lb/en/news/1771438"
+   }
+  },
+  {
+   "id": "20261225-0910-ukraine-general-staff-101-attacks",
+   "time": "2026-12-25T09:10:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "Ukraine's General Staff says Russian forces attacked Ukrainian positions 101 times on 25 December despite the Christmas ceasefire, with the heaviest fighting near Kostiantynivka and Pokrovsk.",
+   "ar": "هيئة الأركان الأوكرانية تقول إن القوات الروسية هاجمت المواقع الأوكرانية 101 مرة في 25 كانون الأول رغم هدنة الميلاد، وإن أعنف المعارك دارت قرب كوستيانتينيفكا وبوكروفسك.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/"
    }
   },
   {
@@ -1648,42 +1672,6 @@
    "source": {
     "name": "DPA via Yahoo News",
     "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-17-killed-30-131828542.html"
-   }
-  },
-  {
-   "id": "20261222-1306-ukraine-central-bank-pyshnyi",
-   "time": "2026-12-22T13:06:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Ukraine's parliament approves the resignation of central bank governor Andriy Pyshnyi by 294 votes, after he cited a lack of trust with President Zelensky, per the Kyiv Independent.",
-   "ar": "البرلمان الأوكراني يوافق بـ294 صوتاً على استقالة حاكم المصرف المركزي أندريه بيشني، بعدما تحدّث عن غياب الثقة مع الرئيس زيلينسكي، بحسب «كييف إندبندنت».",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/ukraines-parliament-clears-central-bank-chiefs-resignation/"
-   }
-  },
-  {
-   "id": "20261222-1300-houthis-claim-uthmaniyah-aramco",
-   "time": "2026-12-22T13:00:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Houthi spokesman Yahya Saree claims strikes on Saudi Arabia's Uthmaniyah gas plant, Aramco facilities in Riyadh and Jazan port; Saudi Arabia has not confirmed any damage.",
-   "ar": "المتحدث باسم الحوثيين يحيى سريع يعلن استهداف معمل غاز العثمانية ومنشآت أرامكو في الرياض وميناء جازان؛ والسعودية لم تؤكد وقوع أي أضرار.",
-   "source": {
-    "name": "Türkiye Today",
-    "url": "https://www.turkiyetoday.com/region/houthis-claim-strike-sparks-fire-at-saudi-arabias-uthmaniyah-gas-plant-3235056"
-   }
-  },
-  {
-   "id": "20261222-1234-eu-ukraine-982bn-tranche",
-   "time": "2026-12-22T12:34:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "The European Commission disburses €9.82 billion to Ukraine, €8.37 billion of it for drones, ammunition and air defence including Patriot interceptors, a Commission spokesperson says.",
-   "ar": "المفوضية الأوروبية تصرف 9.82 مليار يورو لأوكرانيا، منها 8.37 مليار للمسيّرات والذخائر والدفاع الجوي بما فيها صواريخ باتريوت الاعتراضية، بحسب متحدث باسم المفوضية.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/ukraine-gets-99-5-of-2026-eu-loans-but-remaining-0-5-points-to-reform-challenges-ahead/"
    }
   }
  ]
