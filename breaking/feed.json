@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-25T07:07:15Z",
+ "updated": "2026-12-25T08:07:49Z",
  "items": [
+  {
+   "id": "20261225-0735-majdal-bani-fadil-cars-torched",
+   "time": "2026-12-25T07:35:00Z",
+   "theater": "mideast",
+   "status": "reported",
+   "en": "Settlers set fire to 5 cars and sprayed racist slogans overnight in the West Bank village of Majdal Bani Fadil, south of Nablus, per Palestinian media cited by the Times of Israel.",
+   "ar": "مستوطنون يحرقون 5 سيارات ويخطّون شعارات عنصرية ليلاً في قرية مجدل بني فاضل جنوب نابلس في الضفة الغربية، بحسب وسائل إعلام فلسطينية نقلت عنها تايمز أوف إسرائيل.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://timesofisrael.com/liveblog_entry/settlers-set-fire-to-cars-paint-racist-slogans-in-palestinian-west-bank-village-overnight-reports"
+   }
+  },
   {
    "id": "20261225-0651-putin-truce-holding",
    "time": "2026-12-25T06:51:00Z",
@@ -11,6 +23,18 @@
    "source": {
     "name": "AP via Euronews",
     "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+   }
+  },
+  {
+   "id": "20261225-0615-idf-probe-nimrodi-killed-strike",
+   "time": "2026-12-25T06:15:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "An IDF inquiry finds soldier Tamir Nimrodi, abducted alive by Hamas on 7 October 2023, was most likely killed two days later in an Israeli airstrike on the Gaza building holding him.",
+   "ar": "تحقيق للجيش الإسرائيلي يخلص إلى أن الجندي تامير نمرودي، الذي خطفته حماس حياً في 7 تشرين الأول 2023، قُتل على الأرجح بعد يومين بغارة إسرائيلية على المبنى الذي احتُجز فيه في غزة.",
+   "source": {
+    "name": "Israel National News",
+    "url": "https://www.israelnationalnews.com/news/439529"
    }
   },
   {
@@ -1694,42 +1718,6 @@
    "source": {
     "name": "Anadolu via A News",
     "url": "https://www.anews.com.tr/world/2026/12/22/1-palestinian-killed-13-injured-in-fresh-israeli-attacks-in-gaza"
-   }
-  },
-  {
-   "id": "20261222-0751-iran-army-tanker-mine",
-   "time": "2026-12-22T07:51:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's army says another oil tanker struck a naval mine in the eastern Strait of Hormuz on Tuesday, caught fire and was immobilised; it says the ship had its trackers off.",
-   "ar": "الجيش الإيراني يقول إن ناقلة نفط أخرى اصطدمت بلغم بحري شرق مضيق هرمز الثلاثاء فاشتعلت وتوقّفت عن الحركة، ويقول إن أجهزة تتبّعها كانت مطفأة.",
-   "source": {
-    "name": "IRNA via Trend",
-    "url": "https://www.trend.az/iran/4260398.html"
-   }
-  },
-  {
-   "id": "20261222-0726-iraq-pm-drone-violation",
-   "time": "2026-12-22T07:26:00Z",
-   "theater": "iraq",
-   "status": "confirmed",
-   "en": "Iraqi Prime Minister Ali al-Zaidi calls Monday's drone attack on a vehicle in southern Iraq a 'flagrant violation' of international law and orders an investigation into who was responsible.",
-   "ar": "رئيس الوزراء العراقي علي الزيدي يصف هجوم المسيّرة على سيارة في جنوب العراق الاثنين بأنه «انتهاك صارخ» للقانون الدولي ويأمر بالتحقيق في الجهة المسؤولة.",
-   "source": {
-    "name": "Reuters via Cyprus Mail",
-    "url": "https://cyprus-mail.com/2026/12/22/iraq-pm-says-drone-hit-vehicle-after-report-of-us-strike-targeting-iranians"
-   }
-  },
-  {
-   "id": "20261222-0723-china-mofcom-countermeasures",
-   "time": "2026-12-22T07:23:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "China's Commerce Ministry calls the US chip curbs passed by Congress 'long-arm jurisdiction' and a 'frenzy of restrictions', and vows countermeasures if Washington persists.",
-   "ar": "وزارة التجارة الصينية تصف قيود الرقائق التي أقرّها الكونغرس الأميركي بأنها «ولاية قضائية طويلة الذراع» و«هوس بالقيود»، وتتوعّد بإجراءات مضادة إذا مضت واشنطن فيها.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty"
    }
   }
  ]
