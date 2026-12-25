@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-25T17:07:24Z",
+ "updated": "2026-12-25T18:07:07Z",
  "items": [
+  {
+   "id": "20261225-1538-tanker-hit-off-jubail",
+   "time": "2026-12-25T15:38:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "UKMTO says an unknown projectile struck a tanker 66 nautical miles northeast of Saudi Arabia's Jubail, causing a fire that was put out; all crew are safe.",
+   "ar": "هيئة عمليات التجارة البحرية البريطانية: مقذوف مجهول أصاب ناقلة على بُعد 66 ميلاً بحرياً شمال شرق الجبيل السعودية وأشعل حريقاً جرى إخماده، وجميع أفراد الطاقم بخير.",
+   "source": {
+    "name": "UKMTO via Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says"
+   }
+  },
   {
    "id": "20261225-1526-nato-rutte-finland-eastern-flank",
    "time": "2026-12-25T15:26:00Z",
@@ -35,6 +47,18 @@
    "source": {
     "name": "Tasnim",
     "url": "https://www.tasnimnews.ir/en/news/2026/12/25/3780726/irgc-chief-warns-enemies-of-iran-s-unrestricted-response-to-aggression"
+   }
+  },
+  {
+   "id": "20261225-1314-ras-isa-fuel-vessel-strike",
+   "time": "2026-12-25T13:14:00Z",
+   "theater": "mideast",
+   "status": "reported",
+   "en": "An air attack hits a vessel unloading fuel at Yemen's Ras Isa port; Houthi-run Al Masirah says 2 were killed and 10 wounded and blames Saudi Arabia.",
+   "ar": "غارة جوية تصيب سفينة كانت تفرغ شحنة وقود في ميناء رأس عيسى اليمني، وقناة المسيرة التابعة للحوثيين تقول إن قتيلين و10 جرحى سقطوا وتتهم السعودية.",
+   "source": {
+    "name": "Reuters",
+    "url": "https://www.yahoo.com/news/articles/vessel-struck-yemens-ras-isa-122936294.html"
    }
   },
   {
@@ -1614,18 +1638,6 @@
    "source": {
     "name": "Kyiv Independent",
     "url": "https://kyivindependent.com/russian-evening-drone-attack-on-kyiv-injures-3-residents-rescued-from-building/"
-   }
-  },
-  {
-   "id": "20261222-1755-trump-netanyahu-sabotage",
-   "time": "2026-12-22T17:55:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump tells Axios ahead of meeting Israeli Prime Minister Eisenkot that Netanyahu is 'certainly trying to sabotage the new government'.",
-   "ar": "ترامب يقول لموقع «أكسيوس» قبيل لقائه رئيس الوزراء الإسرائيلي آيزنكوت إن نتنياهو «يحاول بالتأكيد تخريب الحكومة الجديدة».",
-   "source": {
-    "name": "Axios",
-    "url": "https://www.axios.com/2026/12/22/trump-eisenkot-meeting-netanyahu"
    }
   }
  ]
