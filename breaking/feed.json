@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-25T03:08:19Z",
+ "updated": "2026-12-25T06:09:00Z",
  "items": [
+  {
+   "id": "20261225-0537-zaporizhzhia-516-strikes",
+   "time": "2026-12-25T05:37:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "Zaporizhzhia regional official Ivan Fedorov says Russian forces carried out 516 strikes on 47 settlements in the past day, 465 of them by drones, injuring 4 people despite the Christmas truce.",
+   "ar": "قال المسؤول في مقاطعة زابوريجيا إيفان فيدوروف إن القوات الروسية نفّذت 516 ضربة على 47 بلدة خلال اليوم الماضي، منها 465 بمسيّرات، ما أدى إلى إصابة 4 أشخاص رغم هدنة الميلاد.",
+   "source": {
+    "name": "Ukrinform",
+    "url": "https://ukrinform.ua/rubric-regions/4198747-vijska-rf-za-dobu-zavdali-516-udariv-po-zaporizkij-oblasti-cetvero-poranenih.html"
+   }
+  },
+  {
+   "id": "20261225-0515-japan-record-budget-2027",
+   "time": "2026-12-25T05:15:00Z",
+   "theater": "world",
+   "status": "confirmed",
+   "en": "Japan's cabinet approves a record ¥151.7 trillion budget for fiscal 2027, with defence spending at a record ¥13.4 trillion, AFP and Bloomberg report.",
+   "ar": "أقرّت الحكومة اليابانية موازنة قياسية بقيمة 151.7 تريليون ين للسنة المالية 2027، مع إنفاق دفاعي قياسي بقيمة 13.4 تريليون ين، بحسب وكالة فرانس برس وبلومبرغ.",
+   "source": {
+    "name": "AFP via Malay Mail",
+    "url": "https://www.malaymail.com/news/world/2026/12/25/japans-cabinet-approves-record-budget-for-2027-as-takaichi-boosts-defence-amid-regional-frictions/248441"
+   }
+  },
+  {
+   "id": "20261225-0430-trump-patriots-ukraine-nato",
+   "time": "2026-12-25T04:30:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Trump tells Bloomberg News that Ukraine will soon receive a fresh shipment of US Patriot interceptors via NATO allies, saying Kyiv needs them 'desperately' and 'NATO pays for them'.",
+   "ar": "قال ترامب لوكالة بلومبرغ إن أوكرانيا ستتسلّم قريباً دفعة جديدة من صواريخ باتريوت الاعتراضية الأميركية عبر حلفاء الناتو، مؤكداً أن كييف تحتاجها «بشدّة» وأن «الناتو يدفع ثمنها».",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-25/trump-says-ukraine-will-get-us-air-defense-interceptors-soon"
+   }
+  },
   {
    "id": "20261225-0032-bessent-irgc-mines-lying",
    "time": "2026-12-25T00:32:00Z",
@@ -1728,66 +1764,6 @@
    "source": {
     "name": "AFP via Arab News",
     "url": "https://www.arabnews.com/middle-east/tanker-hit-off-iraq-on-monday-maritime-agency-3017360"
-   }
-  },
-  {
-   "id": "20261222-0600-ukraine-154-drones",
-   "time": "2026-12-22T06:00:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukraine's Air Force says Russia launched 154 drones overnight, 112 of them jet-powered; 114 were downed or suppressed by morning, with strikes at 19 locations.",
-   "ar": "سلاح الجو الأوكراني يقول إن روسيا أطلقت 154 مسيّرة خلال الليل، بينها 112 نفاثة؛ وأُسقطت أو حُيّدت 114 منها حتى الصباح، مع إصابات في 19 موقعاً.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-71-across-ukraine-over-past-day-as-russian-forces-launch-6-missile-strikes-on-zaporizhzhia-oblast/"
-   }
-  },
-  {
-   "id": "20261222-0528-china-summons-chipmakers",
-   "time": "2026-12-22T05:28:00Z",
-   "theater": "china",
-   "status": "reported",
-   "en": "China's state planner summoned memory chipmakers CXMT and YMTC to report their stocks of lithography equipment and spare parts targeted by new US export curbs, the Financial Times reports.",
-   "ar": "هيئة التخطيط الصينية استدعت شركتَي الرقائق CXMT وYMTC لتقديم جردة بمخزونهما من معدات الطباعة الضوئية وقطع الغيار المستهدفة بالقيود الأميركية الجديدة على التصدير، بحسب «فايننشال تايمز».",
-   "source": {
-    "name": "Reuters via Yahoo News",
-    "url": "https://ca.news.yahoo.com/china-summons-chipmakers-over-threat-052857031.html"
-   }
-  },
-  {
-   "id": "20261222-0510-zelensky-christmas-missiles",
-   "time": "2026-12-22T05:10:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Zelensky says, citing intelligence, that Russia is preparing new missile strikes on Ukraine ahead of Christmas and urges people to heed air-raid alerts.",
-   "ar": "زيلينسكي يقول، استناداً إلى معلومات استخبارية، إن روسيا تحضّر لضربات صاروخية جديدة على أوكرانيا قبيل عيد الميلاد، ويدعو المواطنين إلى التزام إنذارات الغارات.",
-   "source": {
-    "name": "Yahoo News UK",
-    "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-zelensky-052502018.html"
-   }
-  },
-  {
-   "id": "20261222-0404-eisenkot-handover-iran",
-   "time": "2026-12-22T04:04:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Prime Minister Eisenkot asks the Knesset intelligence subcommittee to urgently examine Netanyahu's claim that he ordered an Iran strike; Netanyahu says he will testify and calls Eisenkot's account lies.",
-   "ar": "رئيس الوزراء آيزنكوت يطلب من اللجنة الفرعية للاستخبارات في الكنيست بحثاً عاجلاً في ادعاء نتنياهو أنه أمر بضربة على إيران، ونتنياهو يقول إنه سيُدلي بإفادته ويصف رواية آيزنكوت بالأكاذيب.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/eisenkot-tells-knesset-panel-to-probe-netanyahus-claim-of-ordering-iran-attack"
-   }
-  },
-  {
-   "id": "20261222-0321-iran-scientist-chemical",
-   "time": "2026-12-22T03:21:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Axios, citing 3 sources, reports that chemist Shahrabi Farahani, killed with his driver in a car blast west of Tehran on Sunday, led Iran's chemical weapons programme.",
-   "ar": "«أكسيوس» تنقل عن 3 مصادر أنّ الكيميائي شهرابي فراهاني، الذي قُتل مع سائقه بانفجار سيارة غرب طهران الأحد، كان يقود برنامج الأسلحة الكيميائية الإيراني.",
-   "source": {
-    "name": "Axios via BNO News",
-    "url": "https://bnonews.com/index.php/2026/12/scientist-killed-near-tehran-was-leading-irans-chemical-weapons-program-axios/"
    }
   }
  ]
