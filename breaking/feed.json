@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-25T10:07:43Z",
+ "updated": "2026-12-25T11:07:48Z",
  "items": [
+  {
+   "id": "20261225-1010-donetsk-truce-deaths",
+   "time": "2026-12-25T10:10:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukrainian police say Russian attacks killed 2 people and wounded 6 in Donetsk region on Christmas Eve, while Russia's Defence Ministry claims 3,210 Ukrainian truce violations in 24 hours.",
+   "ar": "الشرطة الأوكرانية تقول إن هجمات روسية قتلت شخصين وجرحت 6 في منطقة دونيتسك عشية الميلاد، فيما تزعم وزارة الدفاع الروسية تسجيل 3210 خرقاً أوكرانياً للهدنة خلال 24 ساعة.",
+   "source": {
+    "name": "AP",
+    "url": "https://www.wsls.com/news/world/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/"
+   }
+  },
+  {
+   "id": "20261225-0842-rai-homily-protests-condemned",
+   "time": "2026-12-25T08:42:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Maronite Patriarch Bechara al-Rai tells Hezbollah in his Christmas Day homily at Bkerke, with President Aoun present, that daily protests disrupting public life are 'rejected and condemned' and attacks on the state forbidden.",
+   "ar": "البطريرك الماروني بشارة الراعي يقول لحزب الله في عظة قداس الميلاد في بكركي، بحضور الرئيس عون، إن التظاهر اليومي الذي يعطّل الحياة العامة «مرفوض ومُدان» والتطاول على الدولة ممنوع.",
+   "source": {
+    "name": "Annahar",
+    "url": "https://www.annahar.com/lebanon/378199/%D8%A7%D9%84%D8%B1%D8%A7%D8%B9%D9%8A-%D9%85%D9%86-%D8%A8%D9%83%D8%B1%D9%83%D9%8A-%D9%84%D9%80%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%AA%D8%B7%D8%A7%D9%88%D9%84-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%85%D9%85%D9%86%D9%88%D8%B9-%D9%88%D8%A7%D9%84%D8%AA%D8%B8%D8%A7%D9%87%D8%B1-%D8%A7%D9%84%D8%B0%D9%8A-%D9%8A%D8%B9%D8%B7%D9%84-%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%85%D8%B1%D9%81%D9%88%D8%B6-%D9%88%D9%85%D8%AF%D8%A7%D9%86"
+   }
+  },
   {
    "id": "20261225-0823-riyadh-houthi-drone-intercepted",
    "time": "2026-12-25T08:23:00Z",
@@ -1648,30 +1672,6 @@
    "source": {
     "name": "MTV Lebanon",
     "url": "https://www.mtv.com.lb/en/news/1770527"
-   }
-  },
-  {
-   "id": "20261222-1056-aoun-no-contact-hezbollah",
-   "time": "2026-12-22T10:56:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "President Joseph Aoun tells Al-Hadath there is currently no communication between him and Hezbollah, says the state will not back down under any circumstances and rules out amending the constitution.",
-   "ar": "الرئيس جوزاف عون يقول لقناة «الحدث» إنه لا تواصل حالياً بينه وبين «حزب الله»، وإن الدولة لن تتراجع تحت أي ظرف، وتعديل الدستور غير وارد.",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/en/news/1770495"
-   }
-  },
-  {
-   "id": "20261222-1018-iran-uae-unsc-referral",
-   "time": "2026-12-22T10:18:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iran's Deputy Foreign Minister Kazem Gharibabadi says Tehran will refer the UAE to the UN Security Council and hold it liable for damages after a UAE presidential adviser said the UAE struck targets inside Iran.",
-   "ar": "نائب وزير الخارجية الإيراني كاظم غريب آبادي يقول إن طهران ستحيل الإمارات إلى مجلس الأمن وتحمّلها مسؤولية التعويض، بعدما قال مستشار للرئيس الإماراتي إن الإمارات ضربت أهدافاً داخل إيران.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes"
    }
   }
  ]
