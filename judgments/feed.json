@@ -1,6 +1,929 @@
 {
- "updated": "2026-12-25T00:23:57Z",
+ "updated": "2026-12-25T09:25:05Z",
  "items": [
+  {
+   "id": "20261225-R2-usa-trump-elite-vs-standard-chips",
+   "time": "2026-12-25T09:25:05Z",
+   "round": "R2",
+   "theater": "usa",
+   "confidence": "moderate",
+   "head": {
+    "en": "Trump says he will sign the chip-export bill but stresses that 'a lot of the details are up to the president', signalling he will use that discretion to keep selling 'standard' chips while restricting only the most advanced ones.",
+    "ar": "يقول ترامب إنه سيوقّع قانون تصدير الرقائق لكنه يشدّد على أن «كثيراً من التفاصيل متروك للرئيس»، ما يشير إلى أنه سيستخدم هذه الصلاحية لمواصلة بيع الرقائق «العادية» وحصر القيود بالأكثر تقدّماً."
+   },
+   "text": {
+    "en": "Speaking to reporters on Christmas Eve, as filmed by Reuters and CBS News, President Trump said he would read the bill 'shortly before Christmas' and sign it, adding: 'The elite chip you can't have, but the other chips they want to sell.' He said 'China and I have a good relationship' and that 'we were doing that anyway'. ABC's Steven Portoy noted Democrats take control of both houses within days. Our assessment: the signature is no longer in doubt; the contest moves to the licensing line between 'elite' and 'standard' chips, which the White House will draw itself. Beijing's response will depend on where that line falls, not on the signature. The alternative reading is that a Democratic Congress tightens the rules by oversight in 2027.",
+    "ar": "قال الرئيس ترامب للصحافيين عشية الميلاد، في مشاهد بثّتها رويترز و«سي بي إس نيوز»، إنه سيقرأ القانون «قبيل الميلاد بقليل» وسيوقّعه، مضيفاً: «الرقاقة النخبوية لا يمكنكم الحصول عليها، لكن الرقائق الأخرى يريدون بيعها». وقال: «الصين وأنا تربطنا علاقة جيدة» و«كنا نفعل ذلك على أي حال». ولفت ستيفن بورتوي من «إيه بي سي» إلى أن الديمقراطيين يتسلّمون مجلسي الكونغرس خلال أيام. تقديرنا: لم يعد التوقيع موضع شك؛ وينتقل الصراع إلى خط الترخيص الفاصل بين الرقائق «النخبوية» و«العادية»، وهو خط سيرسمه البيت الأبيض بنفسه. وسيتوقف رد بكين على موقع هذا الخط لا على التوقيع. والقراءة البديلة أن يشدّد كونغرس ديمقراطي القواعد عبر الرقابة في 2027."
+   },
+   "watch": {
+    "en": "The signing date and the first Commerce Department licensing guidance defining which chips count as 'elite'.",
+    "ar": "موعد التوقيع وأول توجيهات ترخيص من وزارة التجارة تحدّد أي الرقائق تُعدّ «نخبوية»."
+   },
+   "basis": [
+    {
+     "channel": "Reuters",
+     "title": {
+      "en": "Trump says he will sign chip-export bill into law",
+      "ar": "ترامب يقول إنه سيوقّع قانون تصدير الرقائق"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=LjW0WJYkAOw",
+     "speaker": {
+      "en": "Donald Trump, US President",
+      "ar": "دونالد ترامب، الرئيس الأميركي"
+     },
+     "quote": {
+      "en": "The elite chip you can't have, but the other chips they want to sell.",
+      "ar": "«الرقاقة النخبوية لا يمكنكم الحصول عليها، لكن الرقائق الأخرى يريدون بيعها»."
+     },
+     "length": "1:00"
+    },
+    {
+     "channel": "CBS News",
+     "title": {
+      "en": "Watch: Trump talks to kids about Santa, takes questions from reporters on Cuba, Nvidia and more",
+      "ar": "شاهد: ترامب يتحدث إلى الأطفال عن بابا نويل ويجيب عن أسئلة الصحافيين بشأن كوبا وإنفيديا وغيرهما"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=r99CMzKadck",
+     "speaker": {
+      "en": "Donald Trump, US President",
+      "ar": "دونالد ترامب، الرئيس الأميركي"
+     },
+     "quote": {
+      "en": "I think we're going to be in good shape",
+      "ar": "«أعتقد أننا سنكون في وضع جيد»"
+     },
+     "at": "11:08",
+     "length": "17:06"
+    },
+    {
+     "channel": "ABC News",
+     "title": {
+      "en": "Pres. Trump to sign sweeping AI chip bill",
+      "ar": "الرئيس ترامب سيوقّع قانوناً شاملاً للرقائق الخاصة بالذكاء الاصطناعي"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=5XfcIA-jjU0",
+     "speaker": {
+      "en": "Steven Portoy, ABC reporter",
+      "ar": "ستيفن بورتوي، مراسل «إيه بي سي»"
+     },
+     "quote": {
+      "en": "Democrats will take control of both houses",
+      "ar": "«سيتسلّم الديمقراطيون السيطرة على المجلسين»"
+     },
+     "at": "01:47",
+     "length": "1:55"
+    }
+   ]
+  },
+  {
+   "id": "20261225-R2-usa-cuba-no-maduro-model",
+   "time": "2026-12-25T09:25:05Z",
+   "round": "R2",
+   "theater": "usa",
+   "confidence": "moderate",
+   "head": {
+    "en": "A Venezuela-style seizure of Cuba's leadership would not change Cuba's policy, according to US-Cuba trade expert John Kavulich, which makes a negotiated policy shift through Rubio's contacts the more likely US track.",
+    "ar": "لن يغيّر اعتقال قيادة كوبا على الطريقة الفنزويلية سياسة كوبا، بحسب خبير التجارة الأميركية الكوبية جون كافوليتش، ما يجعل تحويل السياسة بالتفاوض عبر اتصالات روبيو المسار الأميركي الأرجح."
+   },
+   "text": {
+    "en": "Speaking to Al Arabiya English, John Kavulich, president of the US-Cuba Trade and Economic Council, said that in Venezuela 'you grab him and then the deal was with Delcy Rodriguez', but 'if you grab Raul Castro… it's not going to have Cuba changing because he's not head of state.' He asked what 'regime change' means when Fidel is dead and Raul, 95, is retired. Filmed by Reuters, President Trump called Cuba 'a failed nation' and said Rubio speaks with Havana. Our assessment: with no single leader whose removal delivers a deal, Washington's leverage is pressure plus talks, which points to demands on policy rather than on persons. A strike remains possible if talks stall, but it would lack a defined political objective.",
+    "ar": "قال جون كافوليتش، رئيس مجلس التجارة والاقتصاد الأميركي الكوبي، لقناة «العربية» الإنكليزية إنه في فنزويلا «تعتقله ثم كانت الصفقة مع ديلسي رودريغيز»، لكن «إذا اعتقلت راوول كاسترو… فلن يغيّر ذلك كوبا لأنه ليس رئيس الدولة». وتساءل عن معنى «تغيير النظام» وفيديل متوفى وراوول، البالغ 95 عاماً، متقاعد. وفي مشاهد بثّتها رويترز، وصف الرئيس ترامب كوبا بأنها «دولة فاشلة» وقال إن روبيو يتحدث مع هافانا. تقديرنا: في غياب زعيم واحد تفضي إزاحته إلى صفقة، تبقى ورقة واشنطن الضغط مع التفاوض، ما يرجّح مطالب تتعلق بالسياسات لا بالأشخاص. وتبقى الضربة ممكنة إذا تعثّر الحوار، لكنها ستفتقر إلى هدف سياسي محدد."
+   },
+   "watch": {
+    "en": "Whether Washington publishes specific policy demands to Havana, or names Cuban officials as targets, in January.",
+    "ar": "ما إذا نشرت واشنطن مطالب سياسية محددة لهافانا، أو سمّت مسؤولين كوبيين أهدافاً، في كانون الثاني."
+   },
+   "basis": [
+    {
+     "channel": "Al Arabiya English",
+     "title": {
+      "en": "Is US Military Intervention in Cuba Worth the Risk?",
+      "ar": "هل يستحق التدخل العسكري الأميركي في كوبا المخاطرة؟"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=C9bF747t60g",
+     "speaker": {
+      "en": "John Kavulich, president, US-Cuba Trade and Economic Council",
+      "ar": "جون كافوليتش، رئيس مجلس التجارة والاقتصاد الأميركي الكوبي"
+     },
+     "quote": {
+      "en": "With Cuba, if you grab Raul Castro, other than being upsetting to people in Cuba, it's not going to have Cuba changing because he's not head of state.",
+      "ar": "«مع كوبا، إذا اعتقلت راوول كاسترو، فعدا عن إزعاج الناس في كوبا، لن يغيّر ذلك كوبا لأنه ليس رئيس الدولة»."
+     },
+     "length": "2:10"
+    },
+    {
+     "channel": "Al Arabiya English",
+     "title": {
+      "en": "Does Trump Want Regime Change in Cuba?",
+      "ar": "هل يريد ترامب تغيير النظام في كوبا؟"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=7YHQkrym1pQ",
+     "speaker": {
+      "en": "John Kavulich, president, US-Cuba Trade and Economic Council",
+      "ar": "جون كافوليتش، رئيس مجلس التجارة والاقتصاد الأميركي الكوبي"
+     },
+     "quote": {
+      "en": "Fidel is dead. His brother Raul Castro is 95 years old and he's retired.",
+      "ar": "«فيديل مات. وشقيقه راوول كاسترو في الخامسة والتسعين ومتقاعد»."
+     },
+     "length": "2:50"
+    },
+    {
+     "channel": "Reuters",
+     "title": {
+      "en": "Trump says Marco Rubio has been speaking with Cuba 'a lot'",
+      "ar": "ترامب يقول إن ماركو روبيو يتحدث مع كوبا «كثيراً»"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=EmjOQFSdy9Y",
+     "speaker": {
+      "en": "Donald Trump, US President",
+      "ar": "دونالد ترامب، الرئيس الأميركي"
+     },
+     "quote": {
+      "en": "So, uh, Cuba is a failed nation",
+      "ar": "«إذاً، كوبا دولة فاشلة»"
+     },
+     "at": "00:04",
+     "length": "0:51"
+    }
+   ]
+  },
+  {
+   "id": "20261225-R2-usa-gop-blames-iran-war-midterms",
+   "time": "2026-12-25T09:25:05Z",
+   "round": "R2",
+   "theater": "usa",
+   "confidence": "moderate",
+   "head": {
+    "en": "Republican strategists are starting to blame the Iran war for the midterm defeat, which raises pressure inside Trump's party to declare victory and lower the war's cost before the 2028 cycle opens.",
+    "ar": "بدأ استراتيجيون جمهوريون يحمّلون حرب إيران مسؤولية هزيمة الانتخابات النصفية، ما يزيد الضغط داخل حزب ترامب لإعلان النصر وخفض كلفة الحرب قبل انطلاق دورة 2028."
+   },
+   "text": {
+    "en": "Republican strategist Amanda Makki told Al Arabiya English that 'Iran is largely to blame' for the economy's role in the loss, adding that 'if we had not engaged with Iran… prices would have probably continued to decline', and called it 'a landslide election'. Democratic consultant Hank Sheinkopf, on the same channel, called the vote one 'against President Trump' and 'a great revolt'. On Fox News, Trump said 'we're going to work together with the Democrats'. Our assessment: when the party's own strategists tie the defeat to the war's price effect, the White House gains an incentive to present the blockade as a win and avoid new escalation before primaries. The counter-reading is that Trump doubles down to show strength.",
+    "ar": "قالت الاستراتيجية الجمهورية أماندا مكّي لقناة «العربية» الإنكليزية إن «إيران تتحمّل الجزء الأكبر من اللوم» في دور الاقتصاد بالخسارة، مضيفة أنه «لو لم ننخرط مع إيران… لكانت الأسعار على الأرجح واصلت الانخفاض»، ووصفتها بأنها «انتخابات اكتساح». ووصف المستشار الديمقراطي هانك شاينكوبف، على القناة نفسها، التصويت بأنه «ضد الرئيس ترامب» و«ثورة كبرى». وعلى «فوكس نيوز» قال ترامب: «سنعمل معاً مع الديمقراطيين». تقديرنا: حين يربط استراتيجيو الحزب أنفسهم الهزيمة بأثر الحرب على الأسعار، يكتسب البيت الأبيض حافزاً لتقديم الحصار على أنه انتصار وتجنّب تصعيد جديد قبل الانتخابات التمهيدية. والقراءة المعاكسة أن يضاعف ترامب رهانه لإظهار القوة."
+   },
+   "watch": {
+    "en": "Whether Republican leaders in the new Congress back or resist a war-powers vote on Iran in January.",
+    "ar": "ما إذا دعم القادة الجمهوريون في الكونغرس الجديد أو قاوموا تصويتاً على صلاحيات الحرب ضد إيران في كانون الثاني."
+   },
+   "basis": [
+    {
+     "channel": "Al Arabiya English",
+     "title": {
+      "en": "Why Did Republicans Lose the Midterms?",
+      "ar": "لماذا خسر الجمهوريون الانتخابات النصفية؟"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=iImuZKOWOJ0",
+     "speaker": {
+      "en": "Amanda Makki, Republican strategist",
+      "ar": "أماندا مكّي، استراتيجية جمهورية"
+     },
+     "quote": {
+      "en": "Well, I think it's obvious that the economy was a significant part of what happened and uh Iran is largely to blame for that.",
+      "ar": "«أعتقد أنه من الواضح أن الاقتصاد كان جزءاً كبيراً مما حدث، وإيران تتحمّل الجزء الأكبر من اللوم في ذلك»."
+     },
+     "length": "2:16"
+    },
+    {
+     "channel": "Al Arabiya English",
+     "title": {
+      "en": "Were the Midterms a Rejection of Trump?",
+      "ar": "هل كانت الانتخابات النصفية رفضاً لترامب؟"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=3yaesOaxjFM",
+     "speaker": {
+      "en": "Hank Sheinkopf, Democratic political consultant",
+      "ar": "هانك شاينكوبف، مستشار سياسي ديمقراطي"
+     },
+     "quote": {
+      "en": "It's about a great revolt.",
+      "ar": "«الأمر يتعلق بثورة كبرى»."
+     },
+     "length": "1:18"
+    },
+    {
+     "channel": "Fox News",
+     "title": {
+      "en": "Dems prepare radical agenda ahead of Capitol Hill power shift",
+      "ar": "الديمقراطيون يعدّون أجندة راديكالية قبل انتقال السلطة في الكابيتول"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=RaVgrw3LCGE",
+     "speaker": {
+      "en": "Donald Trump, US President",
+      "ar": "دونالد ترامب، الرئيس الأميركي"
+     },
+     "quote": {
+      "en": "WE'RE GOING TO WORK TOGETHER WITH THE DEMOCRATS",
+      "ar": "«سنعمل معاً مع الديمقراطيين»"
+     },
+     "at": "00:26",
+     "length": "8:44"
+    }
+   ]
+  },
+  {
+   "id": "20261225-R2-iran-trump-wont-be-around-long",
+   "time": "2026-12-25T09:25:05Z",
+   "round": "R2",
+   "theater": "iran",
+   "confidence": "moderate",
+   "head": {
+    "en": "Trump's Christmas Eve warning that Iran's rulers 'won't be around very long' if they do not 'behave', paired with his claim that the US controls Iran's oil and Hormuz, puts regime survival openly on the table.",
+    "ar": "يضع تحذير ترامب عشية الميلاد من أن حكّام إيران «لن يبقوا طويلاً» إن لم «يحسنوا التصرف»، مع زعمه أن الولايات المتحدة تسيطر على نفط إيران ومضيق هرمز، بقاء النظام علناً على الطاولة."
+   },
+   "text": {
+    "en": "In calls to US service members aired by Iran International English, President Trump said: 'we control the oil in Iran… we control the Hormuz Strait… and they better behave', and 'if they don't behave, they won't be around very long.' Al Hadath carried the same remarks, including his claim that 'we paid for the war many times over' and that money could be made from Iran as from Venezuela. Our assessment: these are claims, not verified control, but stating survival as the price shrinks Tehran's room for a face-saving deal and raises the value to it of indirect pressure, such as on Iraqi oil routes. The alternative reading is rhetorical pressure ahead of talks through Pakistan or Oman.",
+    "ar": "في اتصالات مع عسكريين أميركيين بثّتها «إيران إنترناشونال» الإنكليزية، قال الرئيس ترامب: «نحن نسيطر على النفط في إيران… نسيطر على مضيق هرمز… ومن الأفضل لهم أن يحسنوا التصرف»، و«إذا لم يحسنوا التصرف فلن يبقوا طويلاً». ونقلت «الحدث» التصريحات نفسها، ومنها قوله «دفعنا ثمن الحرب مرات عدة» وإن بالإمكان جني الأموال من إيران كما من فنزويلا. تقديرنا: هذه مزاعم لا سيطرة مثبتة، لكن جعل البقاء ثمناً يضيّق هامش طهران لصفقة تحفظ ماء الوجه ويرفع لديها قيمة الضغط غير المباشر، كالضغط على طرق النفط العراقي. والقراءة البديلة أنه ضغط كلامي يسبق محادثات عبر باكستان أو عُمان."
+   },
+   "watch": {
+    "en": "Any official Iranian response to Trump's survival warning, and whether tanker incidents near Hormuz rise in the following days.",
+    "ar": "أي رد إيراني رسمي على تحذير ترامب بشأن البقاء، وما إذا ازدادت حوادث الناقلات قرب هرمز في الأيام التالية."
+   },
+   "basis": [
+    {
+     "channel": "Iran International English",
+     "title": {
+      "en": "Trump says US controls Iran's oil and Strait of Hormuz",
+      "ar": "ترامب يقول إن الولايات المتحدة تسيطر على نفط إيران ومضيق هرمز"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=8OQnL8gzV84",
+     "speaker": {
+      "en": "Donald Trump, US President",
+      "ar": "دونالد ترامب، الرئيس الأميركي"
+     },
+     "quote": {
+      "en": "Terrible thing to say at Christmas time, but if they don't behave, they won't be around very long. I can tell you that.",
+      "ar": "«أمر فظيع أن يُقال في وقت الميلاد، لكن إن لم يحسنوا التصرف فلن يبقوا طويلاً. أستطيع أن أؤكد لكم ذلك»."
+     },
+     "length": "0:50"
+    },
+    {
+     "channel": "Al Hadath",
+     "title": {
+      "en": "Trump threatens Iran and warns that its existence 'will not last long'",
+      "ar": "ترمب يتوعد إيران ويحذرها من أن وجودها «لن يدوم طويلاً»"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=0RR7xXXfzE4",
+     "speaker": {
+      "en": "Donald Trump, US President",
+      "ar": "دونالد ترامب، الرئيس الأميركي"
+     },
+     "quote": {
+      "en": "We paid for the war many times over.",
+      "ar": "«دفعنا ثمن الحرب مرات عدة»."
+     },
+     "length": "1:02"
+    }
+   ]
+  },
+  {
+   "id": "20261225-R2-iran-iraq-smuggling-route-closing",
+   "time": "2026-12-25T09:25:05Z",
+   "round": "R2",
+   "theater": "iran",
+   "confidence": "low",
+   "head": {
+    "en": "US pressure on Baghdad to stop Iranian oil smuggling through Iraq would close one of Tehran's last overland outlets, leaving exports of only tens of thousands of barrels by land or the Caspian, by one analyst's estimate.",
+    "ar": "من شأن الضغط الأميركي على بغداد لوقف تهريب النفط الإيراني عبر العراق أن يغلق أحد آخر منافذ طهران البرية، تاركاً صادرات لا تتعدى عشرات آلاف البراميل براً أو عبر قزوين، وفق تقدير أحد المحللين."
+   },
+   "text": {
+    "en": "Speaking to Iran International, researcher Shahram Kholdi said reports in the past 48 hours showed the Iraqi government under US pressure to ensure no Iranian oil is smuggled through Iraq. He estimated overland exports at 'one-tenth or even one-twentieth' of what one ordinary tanker moves, perhaps '10,000 or 20,000 barrels', and called exports practically near zero. Our assessment: this is one analyst's estimate, but if Baghdad enforces it, Tehran loses a channel just as it presses Iraq over tanker attacks, which links Iran's revenue squeeze directly to its coercion of Baghdad. The alternative reading is that Iraqi enforcement stays partial because Iran-aligned factions control border crossings.",
+    "ar": "قال الباحث شهرام خلدي لقناة «إيران إنترناشونال» إن تقارير الساعات الثماني والأربعين الماضية أظهرت أن الحكومة العراقية تتعرض لضغط أميركي لضمان عدم تهريب أي نفط إيراني عبر العراق. وقدّر الصادرات البرية بـ«عُشر أو حتى جزء من عشرين» مما تنقله ناقلة عادية واحدة، ربما «10 آلاف أو 20 ألف برميل»، ووصف الصادرات بأنها شبه معدومة عملياً. تقديرنا: هذا تقدير محلل واحد، لكن إن طبّقته بغداد تخسر طهران قناة في اللحظة التي تضغط فيها على العراق عبر الهجمات على الناقلات، ما يربط مباشرة بين اختناق إيرادات إيران وإكراهها لبغداد. والقراءة البديلة أن يبقى التطبيق العراقي جزئياً لأن فصائل موالية لإيران تسيطر على معابر حدودية."
+   },
+   "watch": {
+    "en": "Any Iraqi government announcement on border controls against fuel smuggling, and Iranian reaction to it.",
+    "ar": "أي إعلان من الحكومة العراقية عن ضوابط حدودية ضد تهريب الوقود، والرد الإيراني عليه."
+   },
+   "basis": [
+    {
+     "channel": "Iran International",
+     "title": {
+      "en": "Shahram Kholdi: Islamic Republic's oil exports have practically reached near zero",
+      "ar": "شهرام خلدي: صادرات نفط الجمهورية الإسلامية بلغت عملياً ما يقارب الصفر"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=fNdWdIshc5s",
+     "speaker": {
+      "en": "Shahram Kholdi, researcher in Middle East history and international relations",
+      "ar": "شهرام خلدي، باحث في تاريخ الشرق الأوسط والعلاقات الدولية"
+     },
+     "quote": {
+      "en": "Even those few barrels they can export, say 10,000 or 20,000 barrels, via land borders or the Caspian Sea",
+      "ar": "«حتى تلك البراميل القليلة التي يمكنهم تصديرها، لنقل 10 آلاف أو 20 ألف برميل، عبر الحدود البرية أو بحر قزوين»"
+     },
+     "length": "5:25"
+    }
+   ]
+  },
+  {
+   "id": "20261225-R2-iran-irgc-christmas-threat-disruption",
+   "time": "2026-12-25T09:25:05Z",
+   "round": "R2",
+   "theater": "iran",
+   "confidence": "low",
+   "head": {
+    "en": "The Guards' Christmas message, read on Iran International as threatening two to three years of disruption to oil, gas, food, AI and the internet if Iran is attacked, shows Tehran now deters by threatening global economic costs.",
+    "ar": "تُظهر رسالة الحرس الثوري بمناسبة الميلاد، التي قُرئت على «إيران إنترناشونال» تحذيراً من اضطراب يمتد سنتين إلى ثلاث في النفط والغاز والغذاء والذكاء الاصطناعي والإنترنت إذا هوجمت إيران، أن ردع طهران بات يقوم على التهديد بكلفة اقتصادية عالمية."
+   },
+   "text": {
+    "en": "Iran International commentator Kamyar Behrang said whoever wrote the Guards' statement 'wanted to wear a Santa Claus suit' but put on 'a terrifying Halloween costume', summarising it as threatening the region that, if attacks occur, oil, gas, agriculture, AI and the internet would be disrupted for 2 to 3 years. This is a hostile commentator's reading of the text. Our assessment: by naming global supply chains rather than US bases, the Guards are aiming at the same price pressure that US strategists already blame for the midterm loss; the message is meant for Western publics as much as governments. The alternative reading is routine IRGC rhetoric with no change in posture.",
+    "ar": "قال المعلّق في «إيران إنترناشونال» كاميار بهرنگ إن كاتب بيان الحرس «أراد أن يرتدي زيّ بابا نويل» لكنه ارتدى «زيّ هالوين مرعباً»، ولخّصه بأنه يهدّد المنطقة بأنه في حال وقوع هجمات سيضطرب النفط والغاز والزراعة والذكاء الاصطناعي والإنترنت سنتين إلى ثلاث. هذه قراءة معلّق معادٍ للنص. تقديرنا: بتسمية سلاسل الإمداد العالمية بدل القواعد الأميركية، يستهدف الحرس ضغط الأسعار نفسه الذي يحمّله استراتيجيون أميركيون مسؤولية خسارة الانتخابات النصفية؛ والرسالة موجّهة إلى الرأي العام الغربي بقدر ما هي موجّهة إلى الحكومات. والقراءة البديلة أنها خطاب اعتيادي للحرس لا يغيّر الموقف."
+   },
+   "watch": {
+    "en": "Whether IRGC commanders repeat the 2-to-3-year disruption threat on camera, or attach it to a specific trigger.",
+    "ar": "ما إذا كرّر قادة الحرس على الشاشة التهديد باضطراب يمتد سنتين إلى ثلاث، أو ربطوه بشرط محدد."
+   },
+   "basis": [
+    {
+     "channel": "Iran International",
+     "title": {
+      "en": "Kamyar Behrang: the Guards' Christmas message was a threat to the people of Iran and the world",
+      "ar": "کامیار بهرنگ: پیام کریسمس سپاه، تهدید مردم ایران و جهان بود"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=0bJ3RvBwJnw",
+     "speaker": {
+      "en": "Kamyar Behrang, Iran International editorial staff",
+      "ar": "كاميار بهرنگ، من هيئة تحرير «إيران إنترناشونال»"
+     },
+     "quote": {
+      "en": "Whoever wrote the IRGC statement wanted to wear a Santa Claus suit, but didn't notice what they put on was a terrifying Halloween costume.",
+      "ar": "«من كتب بيان الحرس أراد أن يرتدي زيّ بابا نويل، لكنه لم ينتبه إلى أن ما ارتداه زيّ هالوين مرعب»."
+     },
+     "length": "4:45"
+    }
+   ]
+  },
+  {
+   "id": "20261225-R2-iraq-tanker-attacks-tied-to-kataib-pressure",
+   "time": "2026-12-25T09:25:05Z",
+   "round": "R2",
+   "theater": "iraq",
+   "confidence": "moderate",
+   "head": {
+    "en": "The tanker attacks on Iraqi oil are a lever to stop Prime Minister al-Zaidi's pressure on Kata'ib Hezbollah, by a report relayed on Iran International, and his reported rejection means the attacks are likely to continue.",
+    "ar": "الهجمات على ناقلات النفط العراقية ورقة ضغط لوقف ضغط رئيس الوزراء الزيدي على كتائب حزب الله، وفق تقرير نقلته «إيران إنترناشونال»، ورفضه المعلَن يعني أن الهجمات مرجّحة للاستمرار."
+   },
+   "text": {
+    "en": "Iran International correspondent Truske Sadeghi, citing Erem News and political sources in Iraq, said Tehran conditioned an end to the attacks and safe Hormuz passage on reopening borders and airports, resuming trade and 'ending Ali al-Zaidi's pressure on Kata'ib Hezbollah', and that al-Zaidi rejected this as a breach of sovereignty. She cited an Iraqi inquiry finding 11 attacks in 6 days outside Iraqi waters. Analyst Ghassan Ashour said Iran had blocked even its ally's exports, though Iraq draws over 90% of revenue from oil. Our assessment: the claimed conditions are single-sourced, but they fit the timing: attacks rose as Baghdad moved on Jurf al-Sakhar. The alternative reading is that the strikes aim chiefly at US-linked shipping.",
+    "ar": "قالت مراسلة «إيران إنترناشونال» تروسكه صادقي، نقلاً عن «إرم نيوز» ومصادر سياسية في العراق، إن طهران اشترطت لوقف الهجمات وضمان المرور الآمن في هرمز إعادة فتح المعابر والمطارات واستئناف التبادل التجاري و«إنهاء ضغط علي الزيدي على كتائب حزب الله»، وإن الزيدي رفض ذلك بوصفه مساساً بالسيادة. وأشارت إلى أن لجنة تحقيق عراقية وجدت 11 هجوماً في 6 أيام خارج المياه العراقية. وقال المحلل غسان عاشور إن إيران منعت حتى حليفها من التصدير، مع أن أكثر من 90% من إيرادات العراق من النفط. تقديرنا: الشروط المزعومة من مصدر واحد، لكنها تتسق مع التوقيت: تصاعدت الهجمات مع تحرك بغداد في جرف الصخر. والقراءة البديلة أن الضربات تستهدف أساساً الملاحة المرتبطة بأميركا."
+   },
+   "watch": {
+    "en": "Whether tanker attacks continue after Saturday's cabinet session, and whether Baghdad presses on with Kata'ib Hezbollah's disarmament.",
+    "ar": "ما إذا استمرت الهجمات على الناقلات بعد جلسة الحكومة السبت، وما إذا مضت بغداد في نزع سلاح كتائب حزب الله."
+   },
+   "basis": [
+    {
+     "channel": "Iran International",
+     "title": {
+      "en": "Iraq: attacks on tankers caused $700 million in damage",
+      "ar": "العراق: الهجمات على الناقلات ألحقت أضراراً بقيمة 700 مليون دولار"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=Pxj1vO-MGSs",
+     "speaker": {
+      "en": "Truske Sadeghi, Iran International correspondent",
+      "ar": "تروسكه صادقي، مراسلة «إيران إنترناشونال»"
+     },
+     "quote": {
+      "en": "The same report says Iraqi PM Ali al-Zaidi viewed these conditions as violating his country's sovereignty and rejected them.",
+      "ar": "«التقرير نفسه يقول إن رئيس الوزراء العراقي علي الزيدي اعتبر هذه الشروط انتهاكاً لسيادة بلاده ورفضها»."
+     },
+     "length": "1:54"
+    },
+    {
+     "channel": "Iran International",
+     "title": {
+      "en": "Ghassan Ashour: the Islamic Republic has directly targeted Iraq's oil exports",
+      "ar": "غسان عاشور: الجمهورية الإسلامية استهدفت مباشرة صادرات النفط العراقي"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=jedVtJdPrvk",
+     "speaker": {
+      "en": "Ghassan Ashour, Middle East analyst",
+      "ar": "غسان عاشور، محلل في شؤون الشرق الأوسط"
+     },
+     "quote": {
+      "en": "Iran or the Islamic Republic did not allow this — meaning even their own ally was not allowed to export its oil.",
+      "ar": "«إيران أو الجمهورية الإسلامية لم تسمح بذلك، أي إنها لم تسمح حتى لحليفها بتصدير نفطه»."
+     },
+     "length": "5:10"
+    }
+   ]
+  },
+  {
+   "id": "20261225-R2-iraq-zaidi-threat-chaos-profiteers",
+   "time": "2026-12-25T09:25:05Z",
+   "round": "R2",
+   "theater": "iraq",
+   "confidence": "low",
+   "head": {
+    "en": "Al-Zaidi's public warning that some have begun to think of assassinating him is read in Baghdad as a sign that factions profiting from lawlessness will resist his disarmament push by force.",
+    "ar": "يُقرأ في بغداد تحذير الزيدي العلني من أن هناك من بدأ يفكّر في اغتياله إشارةً إلى أن الفصائل المستفيدة من الفوضى ستقاوم بالقوة مساعيه لنزع السلاح."
+   },
+   "text": {
+    "en": "Discussing the prime minister's warning on Al Hadath, Baghdad political and security researcher Najm al-Qassab said 'there are those trying to return Iraq to the chaos' of past years, that 'chaos always serves the minority while law serves the majority', and that those who made chaos a profession obtained 'millions and billions of dollars'. Our assessment: a prime minister who names a threat to his life before a budget vote and amid tanker attacks is raising the political cost of any move against him and casting the factions as the spoilers; it also signals he expects the confrontation over Kata'ib Hezbollah to escalate. The alternative reading is that the warning is aimed at rallying public support rather than reflecting a specific plot.",
+    "ar": "قال الباحث السياسي والأمني نجم القصاب من بغداد، في حديث على «الحدث» عن تحذير رئيس الوزراء، إن «هناك من يحاول إعادة العراق إلى الفوضى» التي سادت في السنوات السابقة، وإن «الفوضى دائماً تخدم القلة أما القانون فيخدم الأكثرية»، وإن من جعلوا الفوضى مهنة حصلوا على «ملايين ومليارات الدولارات». تقديرنا: رئيس وزراء يعلن تهديداً لحياته قبل التصويت على الموازنة ووسط الهجمات على الناقلات يرفع الكلفة السياسية لأي تحرك ضده ويقدّم الفصائل على أنها المعرقلة؛ كما يشير إلى أنه يتوقع تصعيد المواجهة حول كتائب حزب الله. والقراءة البديلة أن التحذير يهدف إلى حشد التأييد الشعبي لا إلى كشف مؤامرة محددة."
+   },
+   "watch": {
+    "en": "Whether al-Zaidi or the security services name who is behind the threat, and any new security measures around government sites.",
+    "ar": "ما إذا سمّى الزيدي أو الأجهزة الأمنية الجهة التي تقف وراء التهديد، وأي إجراءات أمنية جديدة حول المقار الحكومية."
+   },
+   "basis": [
+    {
+     "channel": "Al Hadath",
+     "title": {
+      "en": "Researcher: attempts to return Iraq to the chaos that spread before, to serve a minority",
+      "ar": "باحث: محاولات لإعادة العراق إلى الفوضى التي انتشرت في السابق لخدمة أقلية"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=c38NcQV5MOU",
+     "speaker": {
+      "en": "Najm al-Qassab, political and security researcher, Baghdad",
+      "ar": "نجم القصاب، باحث سياسي وأمني، بغداد"
+     },
+     "quote": {
+      "en": "Certainly there are those trying to return Iraq to the chaos spread in previous years; chaos always serves the minority while law serves the majority.",
+      "ar": "«بالتأكيد هناك من يحاول إعادة العراق إلى الفوضى التي انتشرت في السنوات السابقة، ودائماً الفوضى تخدم القلة أما القانون فيخدم الأكثرية»."
+     },
+     "length": "8:23"
+    }
+   ]
+  },
+  {
+   "id": "20261225-R2-israel-eisenkot-distances-from-isf",
+   "time": "2026-12-25T09:25:05Z",
+   "round": "R2",
+   "theater": "israel",
+   "confidence": "moderate",
+   "head": {
+    "en": "Eisenkot says he never supported internationalising Gaza with foreign troops under the Board of Peace and 'inherited' that model from Netanyahu, casting doubt on the stabilisation force while he keeps an 18-month deadline on Hamas.",
+    "ar": "قال آيزنكوت للصحافيين إنه لم يؤيد قط تدويل غزة عبر قوات أجنبية في إطار «مجلس السلام» وإنه «ورث» هذا النموذج عن نتنياهو، ما يلقي ظلالاً من الشك على قوة الاستقرار فيما يتمسك بمهلة 18 شهراً لتفكيك حماس."
+   },
+   "text": {
+    "en": "On Dan Senor's Call Me Back, Israeli journalist Nadav Eyal, reporting from Palm Beach after Eisenkot met Trump, quoted the prime minister: dismantling Hamas 'will happen either through agreement, through the board of peace method, or by force… within the deadline of 18 months', and he has ordered the IDF to prepare a plan. Eyal said Eisenkot 'never supported internationalizing the Gaza Strip the way that is done today through the Board of Peace', meaning forces such as Ugandan or Moroccan troops. Our assessment: a prime minister who disowns the foreign-force model gives contributing states a reason to hesitate, so the military option gains weight as the deadline nears. The alternative reading is positioning toward Israeli voters while cooperating in practice.",
+    "ar": "في بودكاست «كول مي باك» لدان سينور، نقل الصحافي الإسرائيلي ناداف إيال من بالم بيتش، بعد لقاء آيزنكوت وترامب، قول رئيس الحكومة إن تفكيك حماس «سيحصل إما باتفاق، أو عبر آلية مجلس السلام، أو بالقوة… ضمن مهلة 18 شهراً»، وإنه أمر الجيش بإعداد خطة. وقال إيال إن آيزنكوت «لم يؤيد قط تدويل قطاع غزة بالطريقة المعتمدة اليوم عبر مجلس السلام»، أي إدخال قوات كالأوغندية أو المغربية. تقديرنا: رئيس حكومة يتبرّأ من نموذج القوة الأجنبية يعطي الدول المساهمة سبباً للتردد، فيكتسب الخيار العسكري وزناً مع اقتراب المهلة. والقراءة البديلة أنه تموضع أمام الناخب الإسرائيلي مع تعاون على أرض الواقع."
+   },
+   "watch": {
+    "en": "Whether any country confirms troops for the Gaza stabilisation force before the February deployment date cited by Board of Peace advisers.",
+    "ar": "ما إذا أكدت أي دولة إرسال قوات إلى قوة الاستقرار في غزة قبل موعد الانتشار في شباط الذي ذكره مستشارو مجلس السلام."
+   },
+   "basis": [
+    {
+     "channel": "Call Me Back with Dan Senor",
+     "title": {
+      "en": "Trump and Eisenkot Chart a New Course - with Nadav Eyal",
+      "ar": "ترامب وآيزنكوت يرسمان مساراً جديداً - مع ناداف إيال"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=NuiarNflnQU",
+     "speaker": {
+      "en": "Nadav Eyal, Israeli journalist",
+      "ar": "ناداف إيال، صحافي إسرائيلي"
+     },
+     "quote": {
+      "en": "I never supported internationalizing the Gaza Strip the way that is done today through the Board of Peace.",
+      "ar": "«لم أؤيد قط تدويل قطاع غزة بالطريقة المعتمدة اليوم عبر مجلس السلام»."
+     },
+     "at": "08:03",
+     "length": "31:43"
+    }
+   ]
+  },
+  {
+   "id": "20261225-R2-israel-netanyahu-iran-strike-accusation",
+   "time": "2026-12-25T09:25:05Z",
+   "round": "R2",
+   "theater": "israel",
+   "confidence": "moderate",
+   "head": {
+    "en": "Netanyahu and his former defence minister are accusing the Eisenkot government of calling off an Iran strike on the eve of its swearing-in, an opposition line that will frame any restraint on Iran as weakness.",
+    "ar": "يتّهم نتنياهو ووزير دفاعه السابق حكومة آيزنكوت بإلغاء ضربة على إيران عشية أداء اليمين، وهو خط معارض سيصوّر أي ضبط للنفس حيال إيران على أنه ضعف."
+   },
+   "text": {
+    "en": "On Call Me Back, Nadav Eyal said 'Netanyahu and his defense minister are accusing the government in a strange accusation', that a day before it was sworn in a strike on Iran was called off. Eyal also said Eisenkot admitted 'he simply doesn't know' the terms Netanyahu agreed with Trump on US military aid. Our assessment: the accusation targets Eisenkot where his coalition is most exposed, the three red lines reportedly set with Trump, and it gives the opposition a security case to add to its street protests. It also makes any future Israeli strike decision harder to separate from domestic politics. The alternative reading is that the claim gains little traction because Netanyahu cannot disclose the operational details behind it.",
+    "ar": "في «كول مي باك» قال ناداف إيال إن «نتنياهو ووزير دفاعه يوجّهان إلى الحكومة اتهاماً غريباً»، مفاده أن ضربة على إيران أُلغيت قبل يوم من أدائها اليمين. وقال إيال أيضاً إن آيزنكوت أقرّ بأنه «لا يعرف ببساطة» شروط ما اتفق عليه نتنياهو مع ترامب بشأن المساعدات العسكرية الأميركية. تقديرنا: يستهدف الاتهام آيزنكوت حيث ائتلافه أكثر انكشافاً، أي الخطوط الحمر الثلاثة التي قيل إنها حُدّدت مع ترامب، ويمنح المعارضة حجة أمنية تضيفها إلى احتجاجات الشارع. كما يجعل أي قرار إسرائيلي مستقبلي بالضرب أصعب فصلاً عن السياسة الداخلية. والقراءة البديلة أن الاتهام لن يلقى صدى كبيراً لأن نتنياهو لا يستطيع كشف التفاصيل العملياتية التي يستند إليها."
+   },
+   "watch": {
+    "en": "Whether the Knesset foreign affairs and defence committee opens a hearing on the cancelled strike, or the IDF comments.",
+    "ar": "ما إذا فتحت لجنة الخارجية والأمن في الكنيست جلسة بشأن الضربة الملغاة، أو علّق الجيش."
+   },
+   "basis": [
+    {
+     "channel": "Call Me Back with Dan Senor",
+     "title": {
+      "en": "Trump and Eisenkot Chart a New Course - with Nadav Eyal",
+      "ar": "ترامب وآيزنكوت يرسمان مساراً جديداً - مع ناداف إيال"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=NuiarNflnQU",
+     "speaker": {
+      "en": "Nadav Eyal, Israeli journalist",
+      "ar": "ناداف إيال، صحافي إسرائيلي"
+     },
+     "quote": {
+      "en": "Basically, Netanyahu and his defense minister are accusing the government in a strange accusation.",
+      "ar": "«عملياً، نتنياهو ووزير دفاعه يوجّهان إلى الحكومة اتهاماً غريباً»."
+     },
+     "at": "19:01",
+     "length": "31:43"
+    }
+   ]
+  },
+  {
+   "id": "20261225-R2-israel-protests-confined-to-base",
+   "time": "2026-12-25T09:25:05Z",
+   "round": "R2",
+   "theater": "israel",
+   "confidence": "moderate",
+   "head": {
+    "en": "The right-wing street campaign against Eisenkot is not spreading beyond Netanyahu's base, two reporters on the ground suggest, which limits it to raising costs rather than threatening the coalition.",
+    "ar": "لا تتمدّد حملة الشارع اليمينية ضد آيزنكوت خارج قاعدة نتنياهو، بحسب ما يوحي به مراسلان ميدانيان، ما يحصرها في رفع الكلفة لا في تهديد الائتلاف."
+   },
+   "text": {
+    "en": "Reporting for The Times of Israel from the entrance to Jerusalem, Gabriella Jacobs said protesters lit bonfires, threw stones at police and chanted against Eisenkot, and that 'at least 50% if not more are minors or very close to minors.' Al Hadath's Jerusalem correspondent Ziad Halabi said Netanyahu's accusations that the government limits freedoms do not 'resonate' outside his base: 'The opposite is true.' Our assessment: a protest movement drawing heavily on teenagers and confined to one camp can disrupt roads but cannot move coalition partners; the government's risk lies in policing clashes that hand the opposition images of repression. The alternative reading is that the protests grow once outpost evacuations widen.",
+    "ar": "قالت غابرييلا جاكوبس، مراسلة «تايمز أوف إسرائيل» عند مدخل القدس، إن المحتجين أشعلوا النيران ورشقوا الشرطة بالحجارة وهتفوا ضد آيزنكوت، وإن «50% على الأقل إن لم يكن أكثر قاصرون أو قريبون جداً من سن القصر». وقال مراسل «الحدث» في القدس زياد حلبي إن اتهامات نتنياهو للحكومة بتقييد الحريات لا تلقى «صدى» خارج قاعدته: «العكس هو الصحيح». تقديرنا: حركة احتجاج تعتمد بكثافة على مراهقين ومحصورة في معسكر واحد قادرة على تعطيل الطرق لكنها لا تحرّك شركاء الائتلاف؛ ويكمن خطر الحكومة في صدامات أمنية تمنح المعارضة صور قمع. والقراءة البديلة أن تتسع الاحتجاجات مع توسّع إخلاء البؤر الاستيطانية."
+   },
+   "watch": {
+    "en": "Whether settler councils or coalition-adjacent parties join the protests, and the police minister's mask ban in practice.",
+    "ar": "ما إذا انضمت مجالس المستوطنات أو أحزاب قريبة من الائتلاف إلى الاحتجاجات، وتطبيق حظر الأقنعة الذي أعلنه وزير الشرطة."
+   },
+   "basis": [
+    {
+     "channel": "The Times of Israel",
+     "title": {
+      "en": "Young right-wing Israelis riot against government",
+      "ar": "شبان إسرائيليون يمينيون يشاغبون ضد الحكومة"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=pyvtjlRa4P0",
+     "speaker": {
+      "en": "Gabriella Jacobs, The Times of Israel",
+      "ar": "غابرييلا جاكوبس، «تايمز أوف إسرائيل»"
+     },
+     "quote": {
+      "en": "What's really noticeable about the people who are left here is that I would say at least 50% if not more are minors or very close to minors.",
+      "ar": "«اللافت فعلاً في من بقوا هنا أنني أقول إن 50% على الأقل إن لم يكن أكثر قاصرون أو قريبون جداً من سن القصر»."
+     },
+     "length": "0:31"
+    },
+    {
+     "channel": "Al Hadath",
+     "title": {
+      "en": "Al Hadath correspondent: daily assaults on Jewish press crews in Israel",
+      "ar": "مراسل «الحدث»: اعتداءات يومية على الطواقم الصحافية اليهودية في إسرائيل"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=oSBzYHjRLL8",
+     "speaker": {
+      "en": "Ziad Halabi, Al Hadath senior correspondent, Jerusalem",
+      "ar": "زياد حلبي، كبير مراسلي «الحدث» في القدس"
+     },
+     "quote": {
+      "en": "Do these accusations find any resonance outside Netanyahu's base? No, they don't resonate. The opposite is true.",
+      "ar": "«هل تجد هذه الاتهامات صدى خارج قاعدة نتنياهو؟ لا، لا تلقى صدى. العكس هو الصحيح»."
+     },
+     "length": "4:13"
+    }
+   ]
+  },
+  {
+   "id": "20261225-R2-israel-outposts-dismantled-rebuilt",
+   "time": "2026-12-25T09:25:05Z",
+   "round": "R2",
+   "theater": "israel",
+   "confidence": "moderate",
+   "head": {
+    "en": "The new government has made dismantling illegal West Bank outposts a priority, with four removed since Eisenkot took office, but at least one has already been rebuilt, which tests whether enforcement can outpace settler resistance.",
+    "ar": "جعلت الحكومة الجديدة تفكيك البؤر الاستيطانية غير القانونية في الضفة الغربية أولوية، مع إزالة أربع منذ تسلّم آيزنكوت، لكن واحدة على الأقل أُعيد بناؤها، ما يختبر قدرة التطبيق على سبق مقاومة المستوطنين."
+   },
+   "text": {
+    "en": "On The Times of Israel's daily briefing, host Amanda Borschel-Dan said the new defence minister 'sees this as a top priority', and relayed settlements reporter Jeremy Sharon's account that 'at least one of these four that were dismantled since Eisenkot has taken office was already rebuilt.' She also said some 230 Palestinians with ties to Hamas and Islamic Jihad were detained in the past week. Our assessment: pairing outpost removals with mass arrests lets the government present itself as even-handed on security; the rebuild shows removal alone does not hold without sustained presence. The alternative reading is that the pace stays symbolic to avoid a coalition rupture.",
+    "ar": "في الإيجاز اليومي لـ«تايمز أوف إسرائيل»، قالت المقدّمة أماندا بورشيل-دان إن وزير الدفاع الجديد «يرى في ذلك أولوية قصوى»، ونقلت عن مراسل شؤون الاستيطان جيريمي شارون أن «واحدة على الأقل من البؤر الأربع التي فُككت منذ تسلّم آيزنكوت أُعيد بناؤها». وقالت أيضاً إن نحو 230 فلسطينياً على صلة بحماس والجهاد الإسلامي اعتُقلوا خلال الأسبوع الماضي. تقديرنا: يتيح الجمع بين إزالة البؤر والاعتقالات الواسعة للحكومة الظهور بمظهر المتوازن أمنياً؛ وتُظهر إعادة البناء أن الإزالة وحدها لا تصمد من دون وجود دائم. والقراءة البديلة أن تبقى الوتيرة رمزية تجنّباً لتصدّع الائتلاف."
+   },
+   "watch": {
+    "en": "The number of outposts removed and rebuilt by mid-January, and any settler council challenge in the High Court.",
+    "ar": "عدد البؤر المزالة والمعاد بناؤها بحلول منتصف كانون الثاني، وأي طعن من مجالس المستوطنات أمام المحكمة العليا."
+   },
+   "basis": [
+    {
+     "channel": "The Times of Israel",
+     "title": {
+      "en": "Eisenkot era brings uptick in dismantling of illegal settlements",
+      "ar": "عهد آيزنكوت يشهد ارتفاعاً في تفكيك المستوطنات غير القانونية"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=ULRocFDdIW0",
+     "speaker": {
+      "en": "Amanda Borschel-Dan, host, The Times of Israel",
+      "ar": "أماندا بورشيل-دان، مقدّمة في «تايمز أوف إسرائيل»"
+     },
+     "quote": {
+      "en": "at least one of these four that were uh dismantled since Eisenkot has taken office was already rebuilt.",
+      "ar": "«واحدة على الأقل من هذه الأربع التي فُككت منذ تسلّم آيزنكوت أُعيد بناؤها»."
+     },
+     "length": "24:26"
+    }
+   ]
+  },
+  {
+   "id": "20261225-R2-israel-navy-blockade-intelligence-role",
+   "time": "2026-12-25T09:25:05Z",
+   "round": "R2",
+   "theater": "israel",
+   "confidence": "low",
+   "head": {
+    "en": "Israel's role in the naval pressure on Iran is likely to be intelligence and submarine tracking of Guards shipping in the Red Sea and Horn of Africa, not enforcement, a Tel Aviv researcher argues.",
+    "ar": "يُرجّح أن يقتصر دور إسرائيل في الضغط البحري على إيران على الاستخبارات وتعقّب الغواصات لسفن الحرس في البحر الأحمر والقرن الأفريقي، لا على التطبيق، بحسب باحث في تل أبيب."
+   },
+   "text": {
+    "en": "Speaking to Iran International, Tel Aviv researcher Beni Sabti said 'Israel's navy is a small navy', but that its advanced submarines could build intelligence and listening systems and track the Guards' commercial routes through Africa and the Red Sea. He said Israel discovered months ago that Tehran uses Horn of Africa states for propaganda and recruitment. Our assessment: a division of labour in which the US enforces and Israel supplies targeting data would widen the blockade's reach toward the Red Sea without new Israeli surface deployments; it also gives Eisenkot a contribution to show Washington. The alternative reading is that Israel stays out to avoid Houthi retaliation on its shipping.",
+    "ar": "قال الباحث بيني سبتي من تل أبيب لقناة «إيران إنترناشونال» إن «سلاح البحرية الإسرائيلي سلاح صغير»، لكن غواصاته المتطورة قادرة على بناء أنظمة استخبارات وتنصّت وتعقّب الخطوط التجارية للحرس عبر أفريقيا والبحر الأحمر. وقال إن إسرائيل اكتشفت قبل أشهر أن طهران تستخدم دول القرن الأفريقي للدعاية والتجنيد. تقديرنا: تقسيم عمل تتولى فيه الولايات المتحدة التطبيق وتقدّم إسرائيل بيانات الاستهداف يوسّع مدى الحصار نحو البحر الأحمر من دون انتشار بحري إسرائيلي جديد؛ ويمنح آيزنكوت مساهمة يقدّمها لواشنطن. والقراءة البديلة أن تبقى إسرائيل بعيدة تجنّباً لرد حوثي على سفنها."
+   },
+   "watch": {
+    "en": "Any US or Israeli statement on Israeli participation in tracking Iranian shipping, or interdictions in the Red Sea.",
+    "ar": "أي بيان أميركي أو إسرائيلي عن مشاركة إسرائيلية في تعقّب السفن الإيرانية، أو عمليات اعتراض في البحر الأحمر."
+   },
+   "basis": [
+    {
+     "channel": "Iran International",
+     "title": {
+      "en": "Beni Sabti: Israel can help the naval blockade of the Islamic Republic",
+      "ar": "بنی سبطی: اسرائیل می‌تواند به محاصره دریایی جمهوری اسلامی کمک کند"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=y-AK06KUUD4",
+     "speaker": {
+      "en": "Beni Sabti, Iran and Israel researcher, Tel Aviv",
+      "ar": "بيني سبتي، باحث في الشأنين الإيراني والإسرائيلي، تل أبيب"
+     },
+     "quote": {
+      "en": "Look, Israel's navy is a small navy.",
+      "ar": "«انظروا، سلاح البحرية الإسرائيلي سلاح صغير»."
+     },
+     "length": "4:03"
+    }
+   ]
+  },
+  {
+   "id": "20261225-R2-saudi-coalition-targets-houthi-reinforcements",
+   "time": "2026-12-25T09:25:05Z",
+   "round": "R2",
+   "theater": "saudi",
+   "confidence": "moderate",
+   "head": {
+    "en": "The Saudi-led coalition is answering the Houthi push on Taiz with precision strikes on reinforcements and drone strikes in Sanaa, a sign Riyadh intends to deny the Houthis the city before any talks rather than accept a new front line.",
+    "ar": "يرد التحالف بقيادة السعودية على هجوم الحوثيين على تعز بضربات دقيقة على التعزيزات وضربات بالمسيّرات في صنعاء، في مؤشر إلى أن الرياض تعتزم منع الحوثيين من أخذ المدينة قبل أي محادثات بدل القبول بخط جبهة جديد."
+   },
+   "text": {
+    "en": "Yemeni military analyst Brig. Gen. Mohammed al-Kamim told Al Hadath that 'the battle in Taiz is at its fiercest' and that the Houthis 'do not care about their dead' in pursuit of 'the strategic goal of reaching Taiz', while coalition airstrikes hit supply lines. Al Hadath's sources said the coalition is striking Houthi reinforcements with precision weapons and that two drones hit a Houthi site near the Central Post Office in Sanaa's al-Jiraf district; Al Hadath also reported the Houthis cut internet and telecoms in Taiz. Our assessment: strikes on reinforcements and in Sanaa raise the cost of the offensive, but the communications cut points to a siege strategy that air power alone will not break. The alternative reading is that strikes stay limited to preserve channels with the Houthis.",
+    "ar": "قال المحلل العسكري اليمني العميد محمد الكميم لقناة «الحدث» إن «المعركة في تعز على أشدها» وإن الحوثيين «لا يبالون بقتلاهم» سعياً إلى «الهدف الاستراتيجي للوصول إلى تعز»، فيما تضرب غارات التحالف خطوط الإمداد. وقالت مصادر «الحدث» إن التحالف يستهدف تعزيزات الحوثيين بأسلحة دقيقة وإن مسيّرتين أصابتا موقعاً حوثياً قرب مبنى بريد صنعاء المركزي في حي الجراف بصنعاء؛ وأفادت «الحدث» أيضاً بأن الحوثيين قطعوا الإنترنت والاتصالات في تعز. تقديرنا: تزيد الضربات على التعزيزات وفي صنعاء كلفة الهجوم، لكن قطع الاتصالات يشير إلى استراتيجية حصار لن يكسرها سلاح الجو وحده. والقراءة البديلة أن تبقى الضربات محدودة حفاظاً على قنوات التواصل مع الحوثيين."
+   },
+   "watch": {
+    "en": "Whether Houthi forces advance from Jabal Arous toward the city, and whether coalition strikes in Sanaa widen.",
+    "ar": "ما إذا تقدّمت القوات الحوثية من جبل العروس نحو المدينة، وما إذا اتسعت ضربات التحالف في صنعاء."
+   },
+   "basis": [
+    {
+     "channel": "Al Hadath",
+     "title": {
+      "en": "Analyst: the battles in Taiz are at their fiercest, and the Houthi militias do not care about their dead",
+      "ar": "محلل: المعارك في تعز على أشدها.. ومليشيات الحوثي لا تبالي بقتلاها"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=MxI4Zy5b1-0",
+     "speaker": {
+      "en": "Brig. Gen. Mohammed al-Kamim, Yemeni military analyst",
+      "ar": "العميد محمد الكميم، محلل عسكري يمني"
+     },
+     "quote": {
+      "en": "طبعا اليوم المعركه في تعز على اشدها. والميليشيات لا تبالي بقتلاها.",
+      "ar": "«طبعاً اليوم المعركة في تعز على أشدها. والميليشيات لا تبالي بقتلاها»."
+     },
+     "length": "7:51"
+    },
+    {
+     "channel": "Al Hadath",
+     "title": {
+      "en": "Explosions in Sanaa and drone strikes on Houthi positions in Taiz",
+      "ar": "انفجارات في صنعاء واستهداف مواقع حوثية بالمسيرات في تعز"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=KA64RkqjWIw",
+     "speaker": {
+      "en": "Al Hadath, citing its sources in Yemen",
+      "ar": "«الحدث» نقلاً عن مصادرها في اليمن"
+     },
+     "quote": {
+      "en": "Al-Hadath sources reported that the coalition is carrying out targeted airstrikes against Houthi reinforcements in Taiz.",
+      "ar": "«أفادت مصادر الحدث بأن التحالف ينفّذ غارات جوية مركّزة على تعزيزات الحوثيين في تعز»."
+     },
+     "length": "4:35"
+    },
+    {
+     "channel": "Al Hadath",
+     "title": {
+      "en": "Siege upon siege: Taiz in suffocating digital isolation after the Houthis cut internet and telecoms",
+      "ar": "حصار فوق الحصار.. تعز في عزلة رقمية خانقة بعد قطع الحوثيين للإنترنت والاتصالات"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=1YopapVubNA",
+     "speaker": {
+      "en": "Al Hadath report",
+      "ar": "تقرير «الحدث»"
+     },
+     "quote": {
+      "en": "In Taiz, reaching the outside world has become an arduous task as the militias cut off internet service for the population",
+      "ar": "«في تعز بات التواصل مع العالم الخارجي مهمة شاقة بعدما قطعت الميليشيات خدمة الإنترنت عن السكان»"
+     },
+     "length": "2:26"
+    }
+   ]
+  },
+  {
+   "id": "20261225-R2-ukraine-trump-no-penalty-for-breach",
+   "time": "2026-12-25T09:25:05Z",
+   "round": "R2",
+   "theater": "ukraine",
+   "confidence": "moderate",
+   "head": {
+    "en": "Trump names no consequence if the holiday truce is broken, saying only 'we'll see what happens', so the pauses rest on Moscow's discretion and Kyiv's call to extend them into January has no US lever behind it.",
+    "ar": "لا يحدّد ترامب أي عاقبة إذا خُرقت هدنة الأعياد، مكتفياً بقول «سنرى ما سيحدث»، فتبقى الهدن رهن تقدير موسكو، ولا تستند دعوة كييف إلى تمديدها حتى كانون الثاني إلى أي ورقة أميركية."
+   },
+   "text": {
+    "en": "Asked on camera, as aired by Al Arabiya English, what the consequences would be if the ceasefire were broken, President Trump said: 'Well, we'll see what happens. Hopefully, it won't be broken. It might.' He claimed 'everybody's happy' and that 25,000 to 30,000 people die every month. Euronews reported Ukraine and its allies want the 48-hour truce extended for two weeks. Speaking to Bloomberg, human rights lawyer Oleksandra Matviichuk said the truce offers no sign of lasting peace, recalling that 'Russian president refuses' Kyiv's proposals. Our assessment: without a stated penalty, Moscow can observe the agreed windows and fight between them at no cost. The alternative reading is that Trump keeps ambiguity to preserve his mediation role.",
+    "ar": "رداً على سؤال على الشاشة، بثّته «العربية» الإنكليزية، عن العواقب إذا خُرق وقف النار، قال الرئيس ترامب: «حسناً، سنرى ما سيحدث. نأمل ألا يُخرق. قد يُخرق». وزعم أن «الجميع سعداء» وأن 25 إلى 30 ألف شخص يموتون شهرياً. وأفادت «يورونيوز» بأن أوكرانيا وحلفاءها يريدون تمديد هدنة الـ48 ساعة أسبوعين. وقالت المحامية الحقوقية أولكسندرا ماتفيتشوك لـ«بلومبرغ» إن الهدنة لا تحمل أي مؤشر إلى سلام دائم، مذكّرة بأن «الرئيس الروسي يرفض» مقترحات كييف. تقديرنا: في غياب عقوبة معلنة، تستطيع موسكو احترام النوافذ المتفق عليها والقتال بينها بلا كلفة. والقراءة البديلة أن ترامب يحافظ على الغموض حفاظاً على دوره وسيطاً."
+   },
+   "watch": {
+    "en": "Russian strike levels on 27 to 30 December, between the Christmas and New Year pauses.",
+    "ar": "مستوى الضربات الروسية بين 27 و30 كانون الأول، بين هدنتي الميلاد ورأس السنة."
+   },
+   "basis": [
+    {
+     "channel": "Al Arabiya English",
+     "title": {
+      "en": "'Everybody's Happy' with Russia-Ukraine Holiday Truce: Trump",
+      "ar": "ترامب: «الجميع سعداء» بهدنة الأعياد بين روسيا وأوكرانيا"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=LWL_H84gBks",
+     "speaker": {
+      "en": "Donald Trump, US President",
+      "ar": "دونالد ترامب، الرئيس الأميركي"
+     },
+     "quote": {
+      "en": "What will the consequences be if the ceasefire is broken? Well, we'll see what happens. Hopefully, it won't be broken. It might, but hopefully it won't be broken.",
+      "ar": "«ما العواقب إذا خُرق وقف النار؟ حسناً، سنرى ما سيحدث. نأمل ألا يُخرق. قد يُخرق، لكن نأمل ألا يُخرق»."
+     },
+     "length": "0:35"
+    },
+    {
+     "channel": "Euronews",
+     "title": {
+      "en": "Latest news bulletin | December 25th, 2026 – Morning",
+      "ar": "أحدث نشرة أخبار | 25 كانون الأول 2026 – صباحاً"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=n-XC0Co4WzE",
+     "speaker": {
+      "en": "Euronews anchor",
+      "ar": "مذيع «يورونيوز»"
+     },
+     "quote": {
+      "en": "Ukraine and its western allies are calling for the 48-hour Christmas truce with Russia to be extended for two weeks into January.",
+      "ar": "«تدعو أوكرانيا وحلفاؤها الغربيون إلى تمديد هدنة الميلاد مع روسيا لمدة 48 ساعة أسبوعين حتى كانون الثاني»."
+     },
+     "length": "9:54"
+    },
+    {
+     "channel": "Bloomberg News",
+     "title": {
+      "en": "Ukraine ceasefire offers 'no sign' of lasting peace: Matviichuk",
+      "ar": "وقف النار في أوكرانيا «لا يحمل أي مؤشر» إلى سلام دائم: ماتفيتشوك"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=wii2Pbrj858",
+     "speaker": {
+      "en": "Oleksandra Matviichuk, head, Center for Civil Liberties",
+      "ar": "أولكسندرا ماتفيتشوك، رئيسة مركز الحريات المدنية"
+     },
+     "quote": {
+      "en": "time Russian president refuses",
+      "ar": "«في كل مرة يرفض الرئيس الروسي»"
+     },
+     "at": "00:17",
+     "length": "0:55"
+    }
+   ]
+  },
+  {
+   "id": "20261225-R2-china-nvidia-chips-iran-drones-denial",
+   "time": "2026-12-25T09:25:05Z",
+   "round": "R2",
+   "theater": "china",
+   "confidence": "moderate",
+   "head": {
+    "en": "Beijing's denial of any knowledge of US Nvidia chips found in Iranian drones leaves the transit routes through China, Southeast Asia and Malaysia as the next enforcement target, just as Trump prepares to sign the chip-export law.",
+    "ar": "يترك نفي بكين أي علم بوجود رقائق «إنفيديا» الأميركية في المسيّرات الإيرانية طرق العبور عبر الصين وجنوب شرق آسيا وماليزيا هدفاً تالياً للتطبيق، في وقت يستعد ترامب لتوقيع قانون تصدير الرقائق."
+   },
+   "text": {
+    "en": "Iran International correspondent Alireza Mohebbi reported that China's foreign ministry spokesman said Beijing had no knowledge of the matter and rejected any 'biased and baseless attempt' to link China to it, after The New York Times, citing US officials, reported Nvidia chips found in drones Iran used against US forces and allies in the past six months. He said US officials traced the chips to intermediaries in China and Southeast Asia and that 'most of the chips were procured through countries like Malaysia.' Our assessment: the case gives Congress and Commerce a security argument to tighten rules on transit hubs, as Singapore's Megaspeed charges showed. CGTN's counter-reading is that curbs accelerate China's domestic substitution.",
+    "ar": "أفاد مراسل «إيران إنترناشونال» علي رضا محبي بأن المتحدث باسم الخارجية الصينية قال إن بكين لا علم لها بالأمر ورفض أي «محاولة مغرضة ولا أساس لها» لربط الصين به، بعدما نقلت «نيويورك تايمز» عن مسؤولين أميركيين العثور على رقائق «إنفيديا» في مسيّرات استخدمتها إيران ضد القوات الأميركية وحلفائها خلال الأشهر الستة الماضية. وقال إن مسؤولين أميركيين تتبّعوا الرقائق إلى وسطاء في الصين وجنوب شرق آسيا وإن «معظم الرقائق جرى تأمينها عبر دول مثل ماليزيا». تقديرنا: تمنح القضية الكونغرس ووزارة التجارة حجة أمنية لتشديد القواعد على مراكز العبور، كما أظهرت تهم سنغافورة ضد «ميغاسبيد». والقراءة المعاكسة لدى «سي جي تي إن» أن القيود تسرّع إحلال الصين محل الواردات."
+   },
+   "watch": {
+    "en": "Any US designation of Malaysian or Chinese intermediaries, or Malaysian enforcement action, in January.",
+    "ar": "أي إدراج أميركي لوسطاء ماليزيين أو صينيين، أو إجراء تنفيذي ماليزي، في كانون الثاني."
+   },
+   "basis": [
+    {
+     "channel": "Iran International",
+     "title": {
+      "en": "China's reaction to the transfer of Nvidia chips to Iran",
+      "ar": "واکنش چین درباره انتقال تراشه‌های انویدیا به ایران"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=NvJ5Sx6WQAg",
+     "speaker": {
+      "en": "Alireza Mohebbi, Iran International correspondent",
+      "ar": "علي رضا محبي، مراسل «إيران إنترناشونال»"
+     },
+     "quote": {
+      "en": "Most of the chips were procured through countries like Malaysia.",
+      "ar": "«معظم الرقائق جرى تأمينها عبر دول مثل ماليزيا»."
+     },
+     "length": "4:04"
+    },
+    {
+     "channel": "CGTN",
+     "title": {
+      "en": "Can US restriction on chips decide the AI race?",
+      "ar": "هل يمكن للقيود الأميركية على الرقائق أن تحسم سباق الذكاء الاصطناعي؟"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=ZTrxENaG_Ww",
+     "speaker": {
+      "en": "Liu Jiaxin, CGTN reporter",
+      "ar": "ليو جياشين، مراسلة «سي جي تي إن»"
+     },
+     "quote": {
+      "en": "Washington is trying to turn",
+      "ar": "«واشنطن تحاول أن تحوّل»"
+     },
+     "at": "00:00",
+     "length": "2:56"
+    }
+   ]
+  },
+  {
+   "id": "20261225-R2-markets-refinery-damage-keeps-pump-prices-high",
+   "time": "2026-12-25T09:25:05Z",
+   "round": "R2",
+   "theater": "markets",
+   "confidence": "moderate",
+   "head": {
+    "en": "Damage to Middle East refineries, not crude supply, is keeping diesel and pump prices high even as Gulf crude exports recover, economist Vicky Pryce argues, so consumers will feel the oil glut last.",
+    "ar": "الأضرار التي لحقت بمصافي الشرق الأوسط، لا إمدادات الخام، هي ما يبقي أسعار الديزل والوقود مرتفعة رغم تعافي صادرات الخام الخليجية، بحسب الاقتصادية فيكي برايس، فيشعر المستهلكون بتخمة النفط في آخر المطاف."
+   },
+   "text": {
+    "en": "Speaking to Al Arabiya English, international economist Vicky Pryce noted 'signs of a recovery in Gulf oil exports to pre-war levels' but said 'loads and loads of refineries… have been hit… in the Middle East in particular', leaving less diesel supply. Our assessment: the gap between cheaper crude and expensive fuel is a refining bottleneck that will close only as damaged plants return, which keeps the war's price effect visible to voters in the US and Europe into 2027, the same effect Republican strategists blame for the midterm loss. The alternative reading is that margins compress quickly once crude oversupply builds.",
+    "ar": "قالت الاقتصادية الدولية فيكي برايس لقناة «العربية» الإنكليزية إن هناك «مؤشرات على تعافي صادرات النفط الخليجية إلى مستويات ما قبل الحرب»، لكن «عدداً كبيراً جداً من المصافي… تعرّض للضرب… في الشرق الأوسط خصوصاً»، ما قلّص إمدادات الديزل. تقديرنا: الفجوة بين الخام الأرخص والوقود المكلف عنق زجاجة في التكرير لن يُغلق إلا مع عودة المصافي المتضررة، ما يبقي أثر الحرب على الأسعار ظاهراً للناخبين في الولايات المتحدة وأوروبا حتى 2027، وهو الأثر نفسه الذي يحمّله استراتيجيون جمهوريون مسؤولية خسارة الانتخابات النصفية. والقراءة البديلة أن تتقلص هوامش التكرير سريعاً مع تراكم فائض الخام."
+   },
+   "watch": {
+    "en": "Diesel crack spreads and repair timelines for damaged Gulf refineries in January.",
+    "ar": "هوامش تكرير الديزل وجداول إصلاح المصافي الخليجية المتضررة في كانون الثاني."
+   },
+   "basis": [
+    {
+     "channel": "Al Arabiya English",
+     "title": {
+      "en": "Why Aren't Cheaper Oil Prices Reaching Drivers?",
+      "ar": "لماذا لا تصل أسعار النفط الأرخص إلى السائقين؟"
+     },
+     "date": "25 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=QySbEzwINfk",
+     "speaker": {
+      "en": "Vicky Pryce, international economist",
+      "ar": "فيكي برايس، اقتصادية دولية"
+     },
+     "quote": {
+      "en": "we've had loads and loads of refineries which have been hit um in the Middle East in particular.",
+      "ar": "«شهدنا عدداً كبيراً جداً من المصافي التي تعرّضت للضرب، في الشرق الأوسط خصوصاً»."
+     },
+     "length": "1:33"
+    }
+   ]
+  },
   {
    "id": "20261225-R1-lebanon-berri-jumblatt-dialogue-cover",
    "time": "2026-12-25T00:23:57Z",
