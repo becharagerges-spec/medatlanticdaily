@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-25T00:07:54Z",
+ "updated": "2026-12-25T03:08:19Z",
  "items": [
+  {
+   "id": "20261225-0032-bessent-irgc-mines-lying",
+   "time": "2026-12-25T00:32:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "US Treasury Secretary Scott Bessent says the IRGC is 'lying' about tankers hitting mines in Hormuz, after Iran's army claimed two more tankers caught fire, raising its count to 14 in two days.",
+   "ar": "وزير الخزانة الأميركي سكوت بيسنت يقول إن الحرس الثوري «يكذب» بشأن ارتطام ناقلات بألغام في هرمز، بعدما زعم الجيش الإيراني اشتعال ناقلتين إضافيتين، ليرتفع العدد بحسبه إلى 14 خلال يومين.",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+   }
+  },
   {
    "id": "20261224-2236-trump-iran-better-behave",
    "time": "2026-12-24T22:36:00Z",
@@ -11,6 +23,30 @@
    "source": {
     "name": "Fox News",
     "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
+   }
+  },
+  {
+   "id": "20261224-2135-eisenkot-schumer-jeffries-calls",
+   "time": "2026-12-24T21:35:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Prime Minister Gadi Eisenkot holds first calls with incoming US Senate majority leader Chuck Schumer and incoming House Speaker Hakeem Jeffries, in a bid to restore ties with Democrats, his office says.",
+   "ar": "رئيس الوزراء غادي آيزنكوت يجري أول اتصالين مع زعيم الأغلبية المقبل في مجلس الشيوخ الأميركي تشاك شومر ورئيس مجلس النواب المقبل حكيم جيفريز، سعياً لترميم العلاقات مع الديمقراطيين، بحسب مكتبه.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/eisenkot-lapid-speak-to-jeffries-and-schumer-in-effort-to-restore-ties-with-democrats/"
+   }
+  },
+  {
+   "id": "20261224-2006-iraq-tanker-attacks-700m",
+   "time": "2026-12-24T20:06:00Z",
+   "theater": "iraq",
+   "status": "confirmed",
+   "en": "Iraqi government spokesman Haydar al-Aboudi says attacks on oil tankers in Iraqi waters have cost $700 million and were carried out with 13 drones launched from outside Iraq.",
+   "ar": "المتحدث باسم الحكومة العراقية حيدر العبودي يقول إن الهجمات على ناقلات النفط في المياه العراقية كلّفت 700 مليون دولار ونُفّذت بـ13 مسيّرة أُطلقت من خارج العراق.",
+   "source": {
+    "name": "Iraqi Press Agency",
+    "url": "https://ipa.com.iq/?p=102124"
    }
   },
   {
@@ -29,11 +65,11 @@
    "id": "20261224-1825-jurf-sakhar-vehicles-blast",
    "time": "2026-12-24T18:25:00Z",
    "theater": "iraq",
-   "status": "confirmed",
-   "en": "Explosions hit two pickup trucks in Iraq's Jurf al-Sakhar, killing at least 5 people; security sources tell Reuters the vehicles belonged to Kataib Hezbollah, while Iraq's military says the cause is unknown.",
-   "ar": "انفجارات تصيب شاحنتين صغيرتين في جرف الصخر بالعراق وتقتل 5 أشخاص على الأقل؛ مصادر أمنية تقول لرويترز إن الآليتين تعودان لكتائب حزب الله، فيما يقول الجيش العراقي إن السبب مجهول.",
+   "status": "reported",
+   "en": "Explosions hit two pickup trucks in Iraq's Jurf al-Sakhar; security sources told Reuters 5 were killed, but Iraq's Security Media Cell says no airstrike or targeting of the vehicles occurred.",
+   "ar": "انفجارات تصيب شاحنتين صغيرتين في جرف الصخر بالعراق؛ مصادر أمنية قالت لرويترز إن 5 قُتلوا، لكن خلية الإعلام الأمني العراقية تقول إن المنطقة لم تتعرض لقصف جوي ولا لاستهداف الآليتين.",
    "source": {
-    "name": "Reuters via Al Jazeera",
+    "name": "Reuters via Al Jazeera; Iraqi Security Media Cell",
     "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"
    }
   },
@@ -1752,41 +1788,6 @@
    "source": {
     "name": "Axios via BNO News",
     "url": "https://bnonews.com/index.php/2026/12/scientist-killed-near-tehran-was-leading-irans-chemical-weapons-program-axios/"
-   }
-  },
-  {
-   "id": "20261222-0308-us-saudi-missile-warning-sale",
-   "time": "2026-12-22T03:08:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The US State Department approves a possible $12 billion sale to Saudi Arabia of ballistic missile warning satellites, ground control stations and satellite communications equipment.",
-   "ar": "وزارة الخارجية الأميركية توافق على صفقة محتملة بقيمة 12 مليار دولار للسعودية تشمل أقماراً اصطناعية للإنذار من الصواريخ البالستية ومحطات تحكّم أرضية ومعدات اتصالات فضائية.",
-   "source": {
-    "name": "Reuters via The Jerusalem Post",
-    "url": "https://www.jpost.com/middle-east/article-918945"
-   }
-  },
-  {
-   "id": "20261222-0256-asia-shares-chip-curb-kospi",
-   "time": "2026-12-22T02:56:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Asian shares fall after the US House passes chip export curbs: South Korea's Kospi drops 2%, SK Hynix more than 3%, and Japan's Nikkei 0.4%.",
-   "ar": "الأسهم الآسيوية تتراجع بعد إقرار مجلس النواب الأميركي قيود تصدير الرقائق: مؤشر كوسبي الكوري ينخفض 2% وسهم إس كيه هاينكس أكثر من 3% ونيكاي الياباني 0.4%.",
-   "source": {
-    "name": "Reuters via Business Recorder",
-    "url": "https://www.brecorder.com/news/40454756/asian-shares-drift-as-us-chip-curb-sours-ai-mood"
-   }
-  },
-  {
-   "id": "20261222-0058-tanker-hit-near-jazan",
-   "time": "2026-12-22T00:58:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "UKMTO says a tanker's master reported being hit by an unknown projectile near Saudi Arabia's Jazan, about 35 nautical miles northwest of the port, per LBCI.",
-   "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إن قبطان ناقلة أبلغ عن إصابتها بمقذوف مجهول قرب جازان السعودية، على بُعد نحو 35 ميلاً بحرياً شمال غرب المرفأ، بحسب LBCI.",
-   "source": {
-    "name": "LBCI"
    }
   }
  ]
