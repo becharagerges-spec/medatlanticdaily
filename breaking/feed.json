@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-26T16:07:57Z",
+ "updated": "2026-12-26T17:07:17Z",
  "items": [
+  {
+   "id": "20261226-1638-mea-cancels-doha-flight",
+   "time": "2026-12-26T16:38:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Middle East Airlines cancels its Saturday night Beirut–Doha flight, citing prevailing circumstances, as Hezbollah protesters keep the airport road blocked and the army escorts travellers on foot, per The National.",
+   "ar": "طيران الشرق الأوسط تلغي رحلتها مساء السبت من بيروت إلى الدوحة بسبب الظروف الراهنة، فيما يواصل محتجّو حزب الله قطع طريق المطار والجيش يواكب المسافرين سيراً على الأقدام، بحسب ذا ناشيونال.",
+   "source": {
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/26/beirut-airport-road-blocked-by-hezbollah-protesters-as-airline-cancels-flight/"
+   }
+  },
   {
    "id": "20261226-1451-airport-sit-in-travel-warning",
    "time": "2026-12-26T14:51:00Z",
@@ -14,6 +26,18 @@
    }
   },
   {
+   "id": "20261226-1447-taiz-school-drone-7-killed",
+   "time": "2026-12-26T14:47:00Z",
+   "theater": "mideast",
+   "status": "confirmed",
+   "en": "A drone strike on a school sheltering displaced people in Yemen's Taiz kills 7 civilians and wounds 60; Yemen's government blames the Houthis, who have not commented, Reuters reports.",
+   "ar": "غارة بمسيّرة على مدرسة تؤوي نازحين في تعز اليمنية تقتل 7 مدنيين وتجرح 60، والحكومة اليمنية تتّهم الحوثيين الذين لم يعلّقوا، بحسب رويترز.",
+   "source": {
+    "name": "Reuters via Business Recorder",
+    "url": "https://www.brecorder.com/news/40455401/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says"
+   }
+  },
+  {
    "id": "20261226-1445-araghchi-calls-iraq-calm",
    "time": "2026-12-26T14:45:00Z",
    "theater": "iran",
@@ -23,6 +47,18 @@
    "source": {
     "name": "Iranian state media via Khaleej Times",
     "url": "https://www.khaleejtimes.com/world/mena/iran-araghchi-calls-for-calm-iraq-kataib-hezbollah-threats"
+   }
+  },
+  {
+   "id": "20261226-1444-coalition-4-ships-ras-isa",
+   "time": "2026-12-26T14:44:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Saudi-led coalition spokesman Turki al-Malki says the coalition 'dealt with' 4 ships it accuses of bypassing UN inspections to smuggle supplies to the Houthis at Yemen's Ras Isa port.",
+   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يقول إن التحالف تعامل مع 4 سفن يتّهمها بتجاوز آلية التفتيش الأممية لتهريب إمدادات إلى الحوثيين في ميناء رأس عيسى اليمني.",
+   "source": {
+    "name": "Sabq",
+    "url": "https://sabq.org/article/sw79dcm"
    }
   },
   {
@@ -47,6 +83,18 @@
    "source": {
     "name": "Interfax-Ukraine",
     "url": "https://en.interfax.com.ua/news/general/1258229.html"
+   }
+  },
+  {
+   "id": "20261226-1405-iraq-highest-alert-nationwide",
+   "time": "2026-12-26T14:05:00Z",
+   "theater": "iraq",
+   "status": "confirmed",
+   "en": "Iraq's Security Media Cell says the government ordered all security and military forces to raise alert and combat readiness to the highest level nationwide after Kataib Hezbollah threats, Reuters reports.",
+   "ar": "خلية الإعلام الأمني العراقية تعلن أن الحكومة أمرت كل القوات الأمنية والعسكرية برفع الجهوزية القتالية إلى أعلى مستوى في كل البلاد بعد تهديدات كتائب حزب الله، بحسب رويترز.",
+   "source": {
+    "name": "Reuters via Yahoo News",
+    "url": "https://www.yahoo.com/news/world/articles/iraq-puts-security-forces-highest-140514858.html"
    }
   },
   {
@@ -1375,18 +1423,6 @@
    "source": {
     "name": "Channel 13 via The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-holding-off-on-adding-raam-to-coalition-amid-anti-government-riots-report"
-   }
-  },
-  {
-   "id": "20261223-1620-ukraine-truce-schedule-arakhamia",
-   "time": "2026-12-23T16:20:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Ukrainian ruling-party faction head David Arakhamia says the 48-hour Christmas ceasefire starts at 23:01 Kyiv time, with further US-brokered truces set for 30 December–1 January and 5–7 January, per the Kyiv Independent.",
-   "ar": "رئيس كتلة الحزب الحاكم في أوكرانيا ديفيد أراخاميا يعلن أن هدنة الميلاد لمدة 48 ساعة تبدأ عند 23:01 بتوقيت كييف، تليها هدنتان برعاية أميركية بين 30 كانون الأول و1 كانون الثاني وبين 5 و7 كانون الثاني، بحسب كييف إندبندنت.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
    }
   }
  ]
