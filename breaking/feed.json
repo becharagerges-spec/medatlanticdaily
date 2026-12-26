@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-26T13:07:42Z",
+ "updated": "2026-12-26T14:08:00Z",
  "items": [
+  {
+   "id": "20261226-1313-gaza-four-killed-beit-lahiya-shati",
+   "time": "2026-12-26T13:13:00Z",
+   "theater": "mideast",
+   "status": "confirmed",
+   "en": "Israeli fire kills at least 4 Palestinians in Gaza on Saturday, 2 west of Beit Lahiya and 2 in a drone strike on Shati camp, health officials say; Israel's army says it killed two militants.",
+   "ar": "نيران إسرائيلية تقتل 4 فلسطينيين على الأقل في غزة يوم السبت، اثنان غرب بيت لاهيا واثنان بغارة مسيّرة على مخيم الشاطئ، وفق مصادر صحية؛ والجيش الإسرائيلي يقول إنه قتل مسلحَين.",
+   "source": {
+    "name": "AP",
+    "url": "https://www.ksat.com/news/world/2026/12/26/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news/"
+   }
+  },
   {
    "id": "20261226-1238-iraq-interior-baghdad-deployment",
    "time": "2026-12-26T12:38:00Z",
@@ -35,6 +47,18 @@
    "source": {
     "name": "Saudi-led coalition via Anadolu",
     "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-cruise-missile-targeting-riyadh-region/4171736"
+   }
+  },
+  {
+   "id": "20261226-1053-iraq-delegation-tehran-ameri",
+   "time": "2026-12-26T10:53:00Z",
+   "theater": "iraq",
+   "status": "confirmed",
+   "en": "A high-level Iraqi delegation led by Badr Organisation chief Hadi al-Ameri arrives in Tehran for talks on tanker attacks and bringing pro-Iran factions' weapons under state control, an Iraqi security source says.",
+   "ar": "وفد عراقي رفيع برئاسة رئيس منظمة بدر هادي العامري يصل إلى طهران لبحث الهجمات على الناقلات وحصر سلاح الفصائل الموالية لإيران بيد الدولة، وفق مصدر أمني عراقي.",
+   "source": {
+    "name": "AFP via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/iraqi-delegation-in-tehran-to-discuss-tanker-attacks-disarming-iran-backed-militias-source-says/"
    }
   },
   {
@@ -83,6 +107,17 @@
    "source": {
     "name": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+   }
+  },
+  {
+   "id": "20261226-0751-israel-hermon-compromise-syria",
+   "time": "2026-12-26T07:51:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "A senior Israeli defence official says Israel could consider compromises on Mount Hermon and some of its 10 outposts in Syria, conditioned on a demilitarised zone south of Damascus and US guarantees, per The Jerusalem Post.",
+   "ar": "مسؤول دفاعي إسرائيلي رفيع يقول إن إسرائيل قد تدرس تنازلات في جبل الشيخ وبعض مواقعها العشرة في سوريا، بشرط منطقة منزوعة السلاح جنوب دمشق وضمانات أميركية، وفق جيروزاليم بوست.",
+   "source": {
+    "name": "The Jerusalem Post"
    }
   },
   {
@@ -1340,66 +1375,6 @@
    "source": {
     "name": "Middle East Eye",
     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-another-vessel-hits-mine-catches-fire-near-hormuz"
-   }
-  },
-  {
-   "id": "20261223-1400-liberman-seek-netanyahu-prosecution",
-   "time": "2026-12-23T14:00:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Defence Minister Avigdor Liberman has asked the attorney general to consider a criminal investigation of former prime minister Netanyahu over his 9 December order to prepare a strike on Iran, per Iran International.",
-   "ar": "طلب وزير الدفاع الإسرائيلي أفيغدور ليبرمان من المستشارة القضائية النظر في فتح تحقيق جنائي مع رئيس الوزراء السابق نتنياهو بسبب أمره في 9 كانون الأول بالاستعداد لضرب إيران، بحسب إيران إنترناشيونال.",
-   "source": {
-    "name": "Iran International",
-    "url": "https://www.iranintl.com/en/liveblog/202612223424"
-   }
-  },
-  {
-   "id": "20261223-1400-hezbollah-27-names-cola",
-   "time": "2026-12-23T14:00:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Hezbollah MP Hussein Hajj Hassan says the party has handed the judiciary 27 names linked to Sunday's Cola shooting that killed one of its supporters, calling it a premeditated ambush.",
-   "ar": "النائب في حزب الله حسين الحاج حسن يقول إن الحزب سلّم القضاء 27 اسماً مرتبطاً بإطلاق النار في الكولا الأحد الذي قتل أحد مناصريه، واصفاً ما جرى بكمين مدبّر.",
-   "source": {
-    "name": "Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324651-hezbollah-hands-judiciary-27-names-linked-to-cola-incident"
-   }
-  },
-  {
-   "id": "20261223-1347-iran-army-six-tankers",
-   "time": "2026-12-23T13:47:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's army navy says three more 'violating' oil tankers hit naval mines and caught fire east of the Strait of Hormuz, bringing to six the tankers hit since Tuesday night.",
-   "ar": "بحرية الجيش الإيراني تقول إن ثلاث ناقلات نفط «مخالفة» إضافية اصطدمت بألغام بحرية واشتعلت فيها النيران شرق مضيق هرمز، ليرتفع إلى ست عدد الناقلات المستهدفة منذ ليل الثلاثاء.",
-   "source": {
-    "name": "Xinhua",
-    "url": "https://english.news.cn/20261223/b49a68a038394e859fc08c27cf5d811f/c.html"
-   }
-  },
-  {
-   "id": "20261223-1339-us-core-pce-0-2",
-   "time": "2026-12-23T13:39:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "US core PCE prices, the Fed's preferred gauge of underlying inflation, rise 0.2% as consumer spending picks up, Bloomberg reports.",
-   "ar": "ارتفع مؤشر أسعار نفقات الاستهلاك الشخصي الأساسي في الولايات المتحدة، المقياس المفضّل لدى الاحتياطي الفيدرالي للتضخم الأساسي، بنسبة 0.2% مع تحسّن إنفاق المستهلكين، بحسب بلومبرغ.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-consumer-spending-picks-up-core-pce-inflation-rises-0-2"
-   }
-  },
-  {
-   "id": "20261223-1334-basra-tankers-drones",
-   "time": "2026-12-23T13:34:00Z",
-   "theater": "iraq",
-   "status": "confirmed",
-   "en": "Drones attack two oil tankers in waters south of Iraq's Basra port, damaging one with no casualties, Iraq's state security information service says.",
-   "ar": "مسيّرات تستهدف ناقلتَي نفط في المياه جنوب ميناء البصرة العراقي، ما أدى إلى تضرّر إحداهما من دون إصابات، بحسب خلية الإعلام الأمني العراقية.",
-   "source": {
-    "name": "Reuters via Al Arabiya",
-    "url": "https://english.alarabiya.net/News/middle-east/2026/12/23/two-oil-tankers-attacked-off-iraq-s-basra-port"
    }
   }
  ]
