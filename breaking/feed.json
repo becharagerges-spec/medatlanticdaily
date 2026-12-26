@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-26T19:08:41Z",
+ "updated": "2026-12-26T20:07:44Z",
  "items": [
+  {
+   "id": "20261226-1938-israel-strike-doha-al-hoss",
+   "time": "2026-12-26T19:38:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Israel's army says it struck a senior Hezbollah military commander in a Doha al-Hoss apartment near Beirut, its closest strike to the capital in months; his identity and fate are undisclosed.",
+   "ar": "الجيش الإسرائيلي يعلن استهداف قيادي عسكري بارز في حزب الله داخل شقة في دوحة الحص قرب بيروت، في أقرب ضربة للعاصمة منذ أشهر، من دون كشف هويته أو مصيره.",
+   "source": {
+    "name": "AP",
+    "url": "https://www.yahoo.com/news/world/articles/israel-says-targets-hezbollah-military-195354996.html"
+   }
+  },
+  {
+   "id": "20261226-1936-tel-aviv-rally-highway-eisenkot",
+   "time": "2026-12-26T19:36:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Thousands rally in Tel Aviv against Prime Minister Eisenkot's government and spill onto the main highway with bonfires; Eisenkot calls the incitement a direct threat, and police arrest 2 over threats.",
+   "ar": "آلاف يتظاهرون في تل أبيب ضد حكومة رئيس الوزراء آيزنكوت ويقطعون الطريق السريع الرئيسي بإشعال النيران، وآيزنكوت يصف التحريض بأنه تهديد مباشر، والشرطة توقف شخصين بتهمة توجيه تهديدات.",
+   "source": {
+    "name": "AP",
+    "url": "https://www.news4jax.com/news/world/2026/12/26/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins/"
+   }
+  },
   {
    "id": "20261226-1638-mea-cancels-doha-flight",
    "time": "2026-12-26T16:38:00Z",
@@ -1436,17 +1460,6 @@
    "ar": "شركة سبيس إكس تقرّ بأنها قيّدت في تشرين الأول استخدام أوكرانيا لشبكة ستارلينك بسبب توظيفها في هجمات بالمسيّرات على العمق الروسي، بحسب سي إن إن.",
    "source": {
     "name": "CNN"
-   }
-  },
-  {
-   "id": "20261223-1938-judge-halts-somali-deportations",
-   "time": "2026-12-23T19:38:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "US District Judge Myong Joun halts the Trump administration's plan to deport thousands of Somali refugees, granting an administrative stay through 8 January.",
-   "ar": "القاضي الفدرالي الأميركي ميونغ جون يوقف خطة إدارة ترامب لترحيل آلاف اللاجئين الصوماليين، ويمنح وقفاً إدارياً حتى 8 كانون الثاني.",
-   "source": {
-    "name": "AP"
    }
   }
  ]
