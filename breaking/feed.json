@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-26T09:07:23Z",
+ "updated": "2026-12-26T10:07:41Z",
  "items": [
+  {
+   "id": "20261226-0908-chad-boko-haram-56-soldiers",
+   "time": "2026-12-26T09:08:00Z",
+   "theater": "africa",
+   "status": "confirmed",
+   "en": "Chad's army says a Boko Haram attack on a military patrol in the Lake Chad region killed 56 soldiers and wounded 145, and claims more than 200 militants were killed.",
+   "ar": "الجيش التشادي يعلن أن هجوماً لبوكو حرام على دورية عسكرية في منطقة بحيرة تشاد أدى إلى مقتل 56 جندياً وإصابة 145، ويقول إنه قتل أكثر من 200 مسلح.",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+   }
+  },
   {
    "id": "20261226-0655-ukraine-airforce-73-drones-overnight",
    "time": "2026-12-26T06:55:00Z",
@@ -35,6 +47,18 @@
    "source": {
     "name": "Anadolu Agency",
     "url": "https://www.aa.com.tr/en/americas/citing-unspecified-special-operations-us-aviation-regulator-reroutes-south-florida-bound-flights-in-area-near-cuba/4171466"
+   }
+  },
+  {
+   "id": "20261226-0418-araghchi-no-serious-ceasefire-talks",
+   "time": "2026-12-26T04:18:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iranian Foreign Minister Abbas Araghchi tells Russia's TASS there are 'currently no serious negotiations on a ceasefire' with the United States, accusing Washington of returning to sanctions pressure.",
+   "ar": "وزير الخارجية الإيراني عباس عراقجي يقول لوكالة تاس الروسية إنه «لا توجد حالياً مفاوضات جدية بشأن وقف إطلاق النار» مع الولايات المتحدة، متهماً واشنطن بالعودة إلى ضغط العقوبات.",
+   "source": {
+    "name": "TASS via Iran International",
+    "url": "https://www.iranintl.com/en/202612264914"
    }
   },
   {
@@ -102,11 +126,11 @@
    "time": "2026-12-25T22:05:00Z",
    "theater": "ukraine",
    "status": "confirmed",
-   "en": "Russian missiles that struck Kyiv about an hour after the Christmas ceasefire expired killed 1 person and wounded 13, AP reports, raising the earlier toll of 11 injured.",
-   "ar": "الصواريخ الروسية التي ضربت كييف بعد نحو ساعة من انتهاء هدنة الميلاد قتلت شخصاً واحداً وأصابت 13، بحسب أسوشييتد برس، بعد حصيلة سابقة بلغت 11 جريحاً.",
+   "en": "Russian missiles that struck Kyiv about an hour after the Christmas ceasefire expired killed 1 person and wounded 13, AP reports; Mayor Vitali Klitschko says water is cut on the left bank.",
+   "ar": "الصواريخ الروسية التي ضربت كييف بعد نحو ساعة من انتهاء هدنة الميلاد قتلت شخصاً وأصابت 13، بحسب أسوشييتد برس، ورئيس البلدية فيتالي كليتشكو يعلن انقطاع المياه عن الضفة اليسرى.",
    "source": {
-    "name": "AP via Seymour Tribune",
-    "url": "https://tribtown.com/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1-and-wounding-13/"
+    "name": "AP via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/russian-strikes-on-kyiv-at-end-of-christmas-truce-kill-one-cut-off-water-supply-authorities-say"
    }
   },
   {
@@ -1447,65 +1471,6 @@
    "source": {
     "name": "This is Beirut",
     "url": "https://thisisbeirut.com.lb/news/politics/lebanese-forces-leader-samir-geagea-calls-for-arrests-and-preventive-measures-against-roadblocks"
-   }
-  },
-  {
-   "id": "20261223-0944-hezbollah-protesters-leave-roads",
-   "time": "2026-12-23T09:44:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Hezbollah supporters begin leaving the Beirut roads they had blocked as the Lebanese army works to reopen them; the party's street moves are due to end at noon, per Beirut 24.",
-   "ar": "مناصرو حزب الله يبدأون مغادرة الطرقات التي قطعوها في بيروت فيما يعمل الجيش اللبناني على فتحها، على أن تنتهي تحركات الحزب عند الظهر، بحسب موقع بيروت 24.",
-   "source": {
-    "name": "Beirut 24",
-    "url": "https://www.beirut24.org/2026/12/23/%D8%A8%D8%AF%D8%A1-%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D8%A9-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%8A-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%85%D9%86-%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D8%B1%D8%B9/"
-   }
-  },
-  {
-   "id": "20261223-0935-geagea-arrests-roadblocks",
-   "time": "2026-12-23T09:35:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Lebanese Forces leader Samir Geagea calls the road blockades in North Metn and Ashrafieh unacceptable and asks the army and security forces to arrest those blocking roads and attacking passersby.",
-   "ar": "رئيس حزب القوات اللبنانية سمير جعجع يصف قطع الطرق في ساحل المتن الشمالي وأطراف الأشرفية بالمرفوض، ويطلب من الجيش والقوى الأمنية توقيف قاطعي الطرق والمعتدين على المارّة.",
-   "source": {
-    "name": "Beirut 24",
-    "url": "https://www.beirut24.org/2026/12/23/%D8%AC%D8%B9%D8%AC%D8%B9-%D9%85%D8%A7-%D9%8A%D8%AD%D8%B5%D9%84-%D9%85%D8%B1%D9%81%D9%88%D8%B6%D8%8C-%D9%88%D9%87%D8%B0%D8%A7-%D9%87%D9%88-%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8/"
-   }
-  },
-  {
-   "id": "20261223-0928-russia-852-drones-moscow",
-   "time": "2026-12-23T09:28:00Z",
-   "theater": "russia",
-   "status": "confirmed",
-   "en": "Russia's Defence Ministry says it downed 852 Ukrainian drones overnight; Moscow's mayor says 94 were downed near the capital as Sheremetyevo, Vnukovo and Domodedovo airports restricted flights, per AP.",
-   "ar": "وزارة الدفاع الروسية تقول إنها أسقطت 852 مسيّرة أوكرانية خلال الليل، وعمدة موسكو يقول إن 94 منها أُسقطت قرب العاصمة فيما قُيّدت الرحلات في مطارات شيريميتيفو وفنوكوفو ودوموديدوفو، بحسب أسوشيتد برس.",
-   "source": {
-    "name": "AP",
-    "url": "https://www.wsls.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/"
-   }
-  },
-  {
-   "id": "20261223-0928-coalition-drone-riyadh-region",
-   "time": "2026-12-23T09:28:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi-led coalition spokesman Turki al-Malki says air defences intercepted and destroyed a Houthi drone launched toward the Riyadh region, per the Saudi Press Agency.",
-   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يقول إنّ الدفاعات الجوية اعترضت ودمّرت مسيّرة أطلقها الحوثيون باتجاه منطقة الرياض، بحسب وكالة الأنباء السعودية.",
-   "source": {
-    "name": "Saudi Press Agency"
-   }
-  },
-  {
-   "id": "20261223-0914-serbia-soskic-pm-designate",
-   "time": "2026-12-23T09:14:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "Serbia's Student List, which ousted Aleksandar Vučić's party in October's election, names former central bank governor Dejan Šoškić prime minister-designate; he has until 15 February to form a government.",
-   "ar": "لائحة الطلاب في صربيا، التي أطاحت حزب ألكسندر فوتشيتش في انتخابات تشرين الأول، تسمّي حاكم المصرف المركزي السابق ديان شوشكيتش رئيساً مكلّفاً للحكومة، وأمامه حتى 15 شباط لتشكيلها.",
-   "source": {
-    "name": "Reuters",
-    "url": "https://www.usnews.com/news/world/articles/2026-12-23/serbias-student-list-names-former-central-banker-as-pm-designate-n1-news-says"
    }
   }
  ]
