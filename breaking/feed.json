@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-26T07:07:42Z",
+ "updated": "2026-12-26T08:08:07Z",
  "items": [
+  {
+   "id": "20261226-0655-ukraine-airforce-73-drones-overnight",
+   "time": "2026-12-26T06:55:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukraine's Air Force says Russia launched several ballistic missiles and 73 drones overnight after the Christmas truce, downing 56 drones, with hits at 8 locations including Kyiv, Vinnytsia and Ternopil.",
+   "ar": "سلاح الجو الأوكراني يقول إن روسيا أطلقت ليلاً عدة صواريخ باليستية و73 مسيّرة بعد انتهاء هدنة الميلاد، أُسقطت منها 56، وأصابت 8 مواقع بينها كييف وفينيتسا وترنوبل.",
+   "source": {
+    "name": "Ukrainian Air Force via LB.ua",
+    "url": "https://en.lb.ua/news/2026/12/26/56252_russia_attacks_ukraine_overnight.html"
+   }
+  },
+  {
+   "id": "20261226-0603-russia-mod-darnytsia-plant-ship-claim",
+   "time": "2026-12-26T06:03:00Z",
+   "theater": "russia",
+   "status": "reported",
+   "en": "Russia's Defence Ministry claims its post-truce strikes hit Kyiv's Darnytsia thermal power plant, which it says serves Ukraine's defence industry, and a cargo ship carrying military goods to Odesa.",
+   "ar": "وزارة الدفاع الروسية تزعم أن ضرباتها بعد انتهاء الهدنة أصابت محطة دارنيتسيا الحرارية في كييف، التي تقول إنها تخدم الصناعات الدفاعية الأوكرانية، وسفينة شحن تنقل عتاداً عسكرياً إلى أوديسا.",
+   "source": {
+    "name": "Russian Defence Ministry via Reflect.ee",
+    "url": "https://en.reflect.ee/article/russia-says-it-hit-kyiv-power-plant-and-ship-bound-for-odesa-17bc0e"
+   }
+  },
   {
    "id": "20261226-0539-faa-florida-reroute-cuba",
    "time": "2026-12-26T05:39:00Z",
@@ -11,6 +35,30 @@
    "source": {
     "name": "Anadolu Agency",
     "url": "https://www.aa.com.tr/en/americas/citing-unspecified-special-operations-us-aviation-regulator-reroutes-south-florida-bound-flights-in-area-near-cuba/4171466"
+   }
+  },
+  {
+   "id": "20261226-0347-iraq-zaidi-weapons-outside-state",
+   "time": "2026-12-26T03:47:00Z",
+   "theater": "iraq",
+   "status": "reported",
+   "en": "Iraqi Prime Minister Ali al-Zaidi says the government has 'signed the death certificate' of weapons outside state control, after Kuwait said drones that attacked it were launched from Iraq, per Khaleej Times.",
+   "ar": "رئيس الوزراء العراقي علي الزيدي يقول إن الحكومة «وقّعت شهادة وفاة» السلاح خارج سيطرة الدولة، بعدما قالت الكويت إن المسيّرات التي استهدفتها أُطلقت من العراق، بحسب خليج تايمز.",
+   "source": {
+    "name": "Khaleej Times",
+    "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-26-2026"
+   }
+  },
+  {
+   "id": "20261226-0238-us-warship-off-cuba",
+   "time": "2026-12-26T02:38:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The US Navy expeditionary sea base USS Hershel 'Woody' Williams is filmed about 12 km off Cuba's coast, footage Reuters verified, as Trump says he will decide within weeks on military action.",
+   "ar": "تصوير القاعدة البحرية الاستكشافية الأميركية «يو إس إس هيرشل وودي ويليامز» على بعد نحو 12 كلم من سواحل كوبا، في لقطات تحققت منها رويترز، فيما يقول ترامب إنه سيقرر خلال أسابيع بشأن عمل عسكري.",
+   "source": {
+    "name": "Reuters via Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
    }
   },
   {
@@ -1506,30 +1554,6 @@
    "source": {
     "name": "APA",
     "url": "https://en.apa.az/asia/iranian-army-announces-explosions-on-two-oil-tankers-in-strait-of-hormuz-543948"
-   }
-  },
-  {
-   "id": "20261223-0800-iea-birol-new-energy-world",
-   "time": "2026-12-23T08:00:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "IEA chief Fatih Birol tells the Financial Times the Iran war and Hormuz restrictions have 'fired the starting pistol on a new energy world' that will shape the next 25 years.",
-   "ar": "رئيس وكالة الطاقة الدولية فاتح بيرول يقول لصحيفة فايننشال تايمز إنّ حرب إيران والقيود في هرمز «أطلقت صافرة البداية لعالم طاقة جديد» سيرسم ملامح السنوات الـ25 المقبلة.",
-   "source": {
-    "name": "Reuters via Aaj English",
-    "url": "https://english.aaj.tv/news/330486092/us-iran-war-triggers-profound-shift-in-energy-markets-iea-chief-tells-ft"
-   }
-  },
-  {
-   "id": "20261223-0742-lacroix-south-lebanon-monitoring",
-   "time": "2026-12-23T07:42:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "UN peacekeeping chief Jean-Pierre Lacroix says concern over a security vacuum in south Lebanon is 'real' as the UN urges an international monitoring force; UNIFIL's mandate ends 31 December.",
-   "ar": "مسؤول عمليات حفظ السلام في الأمم المتحدة جان بيار لاكروا يقول إنّ القلق من فراغ أمني في جنوب لبنان «حقيقي»، فيما تدعو الأمم المتحدة إلى قوة مراقبة دولية؛ وتنتهي ولاية اليونيفيل في 31 كانون الأول.",
-   "source": {
-    "name": "AP via Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324625-un-calls-for-international-monitoring-in-southern-lebanon"
    }
   }
  ]
