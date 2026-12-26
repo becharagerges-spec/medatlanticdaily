@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-26T11:08:01Z",
+ "updated": "2026-12-26T12:07:46Z",
  "items": [
   {
    "id": "20261226-1037-hezbollah-blocks-airport-road",
    "time": "2026-12-26T10:37:00Z",
    "theater": "lebanon",
    "status": "confirmed",
-   "en": "Hezbollah supporters block Beirut's airport road with rubble near an army checkpoint, leaving travellers walking with their luggage, as organisers call a sit-in there from 12:30 local time.",
-   "ar": "مناصرو حزب الله يقطعون طريق مطار بيروت بالردميات قرب حاجز للجيش، فيضطر المسافرون إلى السير مع حقائبهم، فيما يدعو المنظمون إلى اعتصام هناك ابتداءً من الساعة 12:30 ظهرًا.",
+   "en": "Hezbollah supporters block Beirut's airport road with rubble near an army checkpoint, leaving travellers walking with luggage, and hundreds gather there at midday for a sit-in behind burning tyres, per MTV.",
+   "ar": "مناصرو حزب الله يقطعون طريق مطار بيروت بالردميات قرب حاجز للجيش، فيضطر المسافرون إلى السير مع حقائبهم، ويتجمّع المئات هناك ظهرًا في اعتصام خلف الإطارات المشتعلة، بحسب MTV.",
    "source": {
-    "name": "Daily Beirut",
-    "url": "https://dailybeirut.com/en/lebanon-news/hezbollah-militia-cuts-off-airport-road-calls-for-sit-in-protest/"
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/en/news/1771666"
+   }
+  },
+  {
+   "id": "20261226-1023-iran-navy-third-tanker-east-hormuz",
+   "time": "2026-12-26T10:23:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's navy claims a third tanker hit a naval mine and caught fire overnight after entering a banned area east of the Strait of Hormuz, warning of 'irreparable consequences', per Press TV.",
+   "ar": "البحرية الإيرانية تزعم أن ناقلة ثالثة اصطدمت بلغم بحري واشتعلت فيها النيران خلال الليل بعد دخولها منطقة محظورة شرق مضيق هرمز، محذّرةً من «عواقب لا يمكن إصلاحها»، بحسب برس تي في.",
+   "source": {
+    "name": "Press TV",
+    "url": "https://www.presstv.co.uk/Detail/2026/12/26/784109/iran-commands-strait-of-hormuz-navy-asserts-after-3rd-rogue-tanker-suffers-blast-inside-short-timesp"
    }
   },
   {
@@ -1424,53 +1436,6 @@
    "source": {
     "name": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
-   }
-  },
-  {
-   "id": "20261223-1139-kremlin-observe-holiday-truce",
-   "time": "2026-12-23T11:39:00Z",
-   "theater": "russia",
-   "status": "confirmed",
-   "en": "Kremlin spokesman Dmitry Peskov says Russia will observe the 48-hour holiday ceasefire with Ukraine starting at 21:00 GMT Wednesday, but it will hold only if Kyiv abides by it.",
-   "ar": "المتحدث باسم الكرملين دميتري بيسكوف يقول إنّ روسيا ستلتزم بهدنة الأعياد مع أوكرانيا لمدة 48 ساعة اعتباراً من الساعة 21:00 بتوقيت غرينتش الأربعاء، لكنها لن تصمد إلا إذا التزمت بها كييف.",
-   "source": {
-    "name": "Reuters",
-    "url": "https://uk.news.yahoo.com/kremlin-says-russia-stick-holiday-113956633.html"
-   }
-  },
-  {
-   "id": "20261223-1124-eisenkot-threat-suspect-charges",
-   "time": "2026-12-23T11:24:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israeli prosecutors say they will charge a 32-year-old Kiryat Ata man suspected of threatening to kill Prime Minister Gadi Eisenkot, a case run by police and the Shin Bet.",
-   "ar": "النيابة العامة الإسرائيلية تعلن أنها ستوجّه اتهاماً لرجل من كريات آتا عمره 32 عاماً يُشتبه بتهديده بقتل رئيس الوزراء غادي آيزنكوت، في قضية تولّتها الشرطة والشاباك.",
-   "source": {
-    "name": "The Jerusalem Post",
-    "url": "https://www.jpost.com/israel-news/article-919128"
-   }
-  },
-  {
-   "id": "20261223-1118-israel-strikes-bekaa-weapons-site",
-   "time": "2026-12-23T11:18:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Israel's air force says it struck a Hezbollah weapons storage site in Lebanon's eastern Bekaa near Syria; Lebanon's National News Agency reports two strikes and no casualties.",
-   "ar": "سلاح الجو الإسرائيلي يقول إنّه استهدف موقعاً لتخزين أسلحة حزب الله في البقاع الشرقي قرب الحدود السورية، والوكالة الوطنية للإعلام تفيد بغارتين من دون ذكر إصابات.",
-   "source": {
-    "name": "AFP via Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324627-israel-says-launched-new-strikes-on-hezbollah-s-weapons-site-in-east-bekaa"
-   }
-  },
-  {
-   "id": "20261223-1109-gaza-strikes-kill-five",
-   "time": "2026-12-23T11:09:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "Israeli strikes kill 5 people in Gaza on Wednesday, Gaza's Health Ministry says, bringing to at least 49 the Palestinians killed since Eisenkot took office on 10 December.",
-   "ar": "غارات إسرائيلية تقتل 5 أشخاص في غزة يوم الأربعاء بحسب وزارة الصحة في القطاع، ليرتفع إلى 49 على الأقل عدد الفلسطينيين الذين قُتلوا منذ تولّي آيزنكوت منصبه في 10 كانون الأول.",
-   "source": {
-    "name": "Reuters"
    }
   }
  ]
