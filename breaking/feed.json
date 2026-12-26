@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-26T14:08:00Z",
+ "updated": "2026-12-26T15:07:48Z",
  "items": [
+  {
+   "id": "20261226-1435-riyadh-missile-debris-two-killed",
+   "time": "2026-12-26T14:35:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi Civil Defence says debris from an intercepted Houthi cruise missile fell on Riyadh, killing 2 women, one Egyptian and one Syrian, and injuring 24 people, 8 of them Saudis.",
+   "ar": "الدفاع المدني السعودي: شظايا صاروخ كروز حوثي جرى اعتراضه سقطت على الرياض، ما أدى إلى مقتل امرأتين، مصرية وسورية، وإصابة 24 شخصًا بينهم 8 سعوديين.",
+   "source": {
+    "name": "Saudi Civil Defence via Arab News",
+    "url": "https://www.arabnews.com/saudi-arabia/two-women-killed-by-falling-debris-from-intercepted-houthi-missile-in-riyadh-civil-defense-3017856"
+   }
+  },
+  {
+   "id": "20261226-1413-zelensky-new-massive-strike",
+   "time": "2026-12-26T14:13:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "President Zelensky says Ukraine's military intelligence chief reported Russian preparations for a new massive attack in the coming days, adding Kyiv will inform partners and expects a more active US role.",
+   "ar": "الرئيس زيلينسكي: رئيس الاستخبارات العسكرية الأوكرانية أبلغ عن استعدادات روسية لهجوم واسع جديد في الأيام المقبلة، وكييف ستُبلغ شركاءها وتنتظر دورًا أميركيًا أكثر فاعلية.",
+   "source": {
+    "name": "Interfax-Ukraine",
+    "url": "https://en.interfax.com.ua/news/general/1258229.html"
+   }
+  },
   {
    "id": "20261226-1313-gaza-four-killed-beit-lahiya-shati",
    "time": "2026-12-26T13:13:00Z",
@@ -11,6 +35,18 @@
    "source": {
     "name": "AP",
     "url": "https://www.ksat.com/news/world/2026/12/26/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news/"
+   }
+  },
+  {
+   "id": "20261226-1312-iraq-arrests-kataib-commanders",
+   "time": "2026-12-26T13:12:00Z",
+   "theater": "iraq",
+   "status": "reported",
+   "en": "Iraqi security forces arrested several Kataib Hezbollah commanders and fighters overnight, an Iraqi security official tells The National, saying the operation is continuing; the group's media also report the arrests.",
+   "ar": "القوات الأمنية العراقية اعتقلت عددًا من قادة ومقاتلي كتائب حزب الله ليلًا، بحسب مسؤول أمني عراقي لصحيفة ذا ناشونال، مؤكدًا أن العملية مستمرة؛ وإعلام الكتائب يؤكد الاعتقالات.",
+   "source": {
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/"
    }
   },
   {
@@ -66,11 +102,11 @@
    "time": "2026-12-26T10:37:00Z",
    "theater": "lebanon",
    "status": "confirmed",
-   "en": "Hezbollah supporters block Beirut's airport road with rubble near an army checkpoint, leaving travellers walking with luggage, and hundreds gather there at midday for a sit-in behind burning tyres, per MTV.",
-   "ar": "مناصرو حزب الله يقطعون طريق مطار بيروت بالردميات قرب حاجز للجيش، فيضطر المسافرون إلى السير مع حقائبهم، ويتجمّع المئات هناك ظهرًا في اعتصام خلف الإطارات المشتعلة، بحسب MTV.",
+   "en": "Hezbollah supporters block all roads to Beirut's airport at midday with rubble trucks and burning tyres near the main entrance, after overnight clashes near the Grand Serail, AFP reports.",
+   "ar": "مناصرو حزب الله يقطعون ظهرًا كل الطرق المؤدية إلى مطار بيروت بشاحنات الردميات والإطارات المشتعلة قرب المدخل الرئيسي، بعد اشتباكات ليلية قرب السراي الحكومي، بحسب فرانس برس.",
    "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/en/news/1771666"
+    "name": "AFP via Arab News",
+    "url": "https://www.arabnews.com/middle-east/hezbollah-supporters-block-beirut-airport-as-anti-govt-protests-resume-3017849"
    }
   },
   {
@@ -1363,18 +1399,6 @@
    "source": {
     "name": "LCP",
     "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee"
-   }
-  },
-  {
-   "id": "20261223-1456-iran-gas-tanker-mine",
-   "time": "2026-12-23T14:56:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards navy says a tanker carrying natural gas hit a mine and caught fire at the eastern end of the Strait of Hormuz after defying Iran's crossing orders.",
-   "ar": "بحرية الحرس الثوري الإيراني تقول إن ناقلة غاز طبيعي اصطدمت بلغم واشتعلت فيها النيران عند الطرف الشرقي لمضيق هرمز بعد مخالفتها أوامر العبور الإيرانية.",
-   "source": {
-    "name": "Middle East Eye",
-    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-another-vessel-hits-mine-catches-fire-near-hormuz"
    }
   }
  ]
