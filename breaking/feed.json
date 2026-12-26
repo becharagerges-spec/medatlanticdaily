@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-26T15:07:48Z",
+ "updated": "2026-12-26T16:07:57Z",
  "items": [
+  {
+   "id": "20261226-1451-airport-sit-in-travel-warning",
+   "time": "2026-12-26T14:51:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "The committee organising Hezbollah supporters' protests urges travellers to postpone non-essential trips and airlines to review Beirut airport schedules, saying its airport-road sit-in will continue, per MTV Lebanon.",
+   "ar": "الهيئة المنظمة لتحركات مناصري حزب الله تدعو المواطنين غير المضطرين إلى تأجيل سفرهم وشركات الطيران إلى مراجعة مواعيد رحلاتها من مطار بيروت وإليه، مؤكدةً استمرار اعتصامها على طريق المطار، بحسب MTV.",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/news/1771741"
+   }
+  },
+  {
+   "id": "20261226-1445-araghchi-calls-iraq-calm",
+   "time": "2026-12-26T14:45:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iranian Foreign Minister Abbas Araghchi, in a call with Iraqi counterpart Fuad Hussein, urges calm and restraint in Iraq and says Iran is ready to help whenever Baghdad asks, both sides say.",
+   "ar": "وزير الخارجية الإيراني عباس عراقجي يدعو، في اتصال مع نظيره العراقي فؤاد حسين، إلى التهدئة وضبط النفس في العراق، ويؤكد استعداد إيران للمساعدة متى طلبت بغداد، وفق بياني الطرفين.",
+   "source": {
+    "name": "Iranian state media via Khaleej Times",
+    "url": "https://www.khaleejtimes.com/world/mena/iran-araghchi-calls-for-calm-iraq-kataib-hezbollah-threats"
+   }
+  },
   {
    "id": "20261226-1435-riyadh-missile-debris-two-killed",
    "time": "2026-12-26T14:35:00Z",
@@ -26,15 +50,27 @@
    }
   },
   {
+   "id": "20261226-1330-houthis-claim-riyadh-power-stations",
+   "time": "2026-12-26T13:30:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Yemen's Houthis claim three operations against two power stations in Riyadh and a radar in Khamis Mushait and vow to escalate attacks on Saudi Arabia, per The Jerusalem Post.",
+   "ar": "الحوثيون في اليمن يزعمون تنفيذ ثلاث عمليات ضد محطتين للكهرباء في الرياض ورادار في خميس مشيط، ويتوعدون بتصعيد هجماتهم على السعودية، بحسب جيروزاليم بوست.",
+   "source": {
+    "name": "The Jerusalem Post",
+    "url": "https://www.jpost.com/middle-east/article-919401"
+   }
+  },
+  {
    "id": "20261226-1313-gaza-four-killed-beit-lahiya-shati",
    "time": "2026-12-26T13:13:00Z",
    "theater": "mideast",
    "status": "confirmed",
-   "en": "Israeli fire kills at least 4 Palestinians in Gaza on Saturday, 2 west of Beit Lahiya and 2 in a drone strike on Shati camp, health officials say; Israel's army says it killed two militants.",
-   "ar": "نيران إسرائيلية تقتل 4 فلسطينيين على الأقل في غزة يوم السبت، اثنان غرب بيت لاهيا واثنان بغارة مسيّرة على مخيم الشاطئ، وفق مصادر صحية؛ والجيش الإسرائيلي يقول إنه قتل مسلحَين.",
+   "en": "Israeli strikes kill 8 Palestinians, including a child, in Gaza on Saturday, Palestinian Civil Defence says; Israel's army says it struck militants, Reuters reports.",
+   "ar": "غارات إسرائيلية تقتل 8 فلسطينيين بينهم طفل في غزة يوم السبت، بحسب الدفاع المدني الفلسطيني؛ والجيش الإسرائيلي يقول إنه استهدف مسلحين، وفق رويترز.",
    "source": {
-    "name": "AP",
-    "url": "https://www.ksat.com/news/world/2026/12/26/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news/"
+    "name": "Reuters",
+    "url": "https://kelo.com/2026/12/26/israeli-strikes-in-gaza-kill-eight-people-palestinian-officials-say/"
    }
   },
   {
@@ -1351,54 +1387,6 @@
    "source": {
     "name": "Kyiv Independent",
     "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
-   }
-  },
-  {
-   "id": "20261223-1550-hajjar-firm-riots",
-   "time": "2026-12-23T15:50:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Interior Minister Ahmad Hajjar orders tighter security measures and a firm response to any riots or breaches of public order after meeting the Internal Security Forces chief amid Hezbollah road blockades.",
-   "ar": "وزير الداخلية أحمد الحجار يطلب التشدد في الإجراءات الأمنية والتعامل بحزم مع أي أعمال شغب أو إخلال بالنظام العام، بعد لقائه المدير العام لقوى الأمن الداخلي وسط قطع مناصري حزب الله للطرق.",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1771087"
-   }
-  },
-  {
-   "id": "20261223-1539-us-habibi-death-taliban",
-   "time": "2026-12-23T15:39:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US State Department confirms the death of American Mahmood Habibi, detained by the Taliban in Afghanistan more than four years ago, and says it is working to bring his remains home.",
-   "ar": "الخارجية الأميركية تؤكّد وفاة الأميركي محمود حبيبي الذي احتجزته طالبان في أفغانستان قبل أكثر من أربع سنوات، وتقول إنها تعمل على إعادة رفاته.",
-   "source": {
-    "name": "US State Department",
-    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/on-the-death-of-mahmood-habibi/"
-   }
-  },
-  {
-   "id": "20261223-1530-kyiv-daytime-strikes-toll",
-   "time": "2026-12-23T15:30:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Russian drone and missile strikes on Kyiv throughout Wednesday kill 7 people and injure 14 hours before the holiday truce, Mayor Vitali Klitschko and city prosecutors say, per Meduza.",
-   "ar": "ضربات روسية بالمسيّرات والصواريخ على كييف طوال الأربعاء تقتل 7 أشخاص وتصيب 14 قبل ساعات من هدنة الأعياد، بحسب رئيس البلدية فيتالي كليتشكو والنيابة العامة في المدينة، وفق ميدوزا.",
-   "source": {
-    "name": "Meduza",
-    "url": "https://meduza.io/en/feature/2026/12/23/russia-pounds-ukraine-with-missiles-and-drones-all-day-long-right-before-christmas-ceasefire-begins-seven-killed-in-kyiv-alone"
-   }
-  },
-  {
-   "id": "20261223-1518-france-election-dates-advanced",
-   "time": "2026-12-23T15:18:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "The Élysée moves France's 2027 presidential election forward to 11 April for the first round and 25 April for the runoff, from 18 April and 2 May.",
-   "ar": "الإليزيه يقدّم موعد الانتخابات الرئاسية الفرنسية لعام 2027 إلى 11 نيسان للدورة الأولى و25 نيسان للدورة الثانية، بدلاً من 18 نيسان و2 أيار.",
-   "source": {
-    "name": "LCP",
-    "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee"
    }
   }
  ]
