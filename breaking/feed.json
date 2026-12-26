@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-26T12:07:46Z",
+ "updated": "2026-12-26T13:07:42Z",
  "items": [
+  {
+   "id": "20261226-1238-iraq-interior-baghdad-deployment",
+   "time": "2026-12-26T12:38:00Z",
+   "theater": "iraq",
+   "status": "confirmed",
+   "en": "Iraq's Interior Minister Yasser al-Maliki orders all security units deployed across Baghdad to confront any attempt to disrupt order 'regardless of the group', after Kataib Hezbollah's threats.",
+   "ar": "وزير الداخلية العراقي ياسر المالكي يأمر بنشر كل الوحدات الأمنية في أنحاء بغداد للتصدي لأي محاولة للإخلال بالأمن «أياً كانت الجهة»، بعد تهديدات كتائب حزب الله.",
+   "source": {
+    "name": "Iraqi News Agency via Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy"
+   }
+  },
+  {
+   "id": "20261226-1139-kataib-hezbollah-us-embassy-250m",
+   "time": "2026-12-26T11:39:00Z",
+   "theater": "iraq",
+   "status": "confirmed",
+   "en": "Iraq's Kataib Hezbollah tells residents near the US Embassy in Baghdad to stay at least 250 metres away from 18:00 local time and threatens Prime Minister Ali al-Zaidi's business partners.",
+   "ar": "كتائب حزب الله العراقية تطلب من السكان قرب السفارة الأميركية في بغداد الابتعاد 250 متراً على الأقل اعتباراً من الساعة 18:00 بالتوقيت المحلي، وتهدد شركاء رئيس الوزراء علي الزيدي في الأعمال.",
+   "source": {
+    "name": "Reuters via Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy"
+   }
+  },
+  {
+   "id": "20261226-1129-coalition-cruise-missile-riyadh",
+   "time": "2026-12-26T11:29:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi-led coalition spokesman Turki al-Malki says air defences intercepted and destroyed a Houthi cruise missile launched toward the Riyadh region on Saturday; no damage was reported.",
+   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يقول إن الدفاعات الجوية اعترضت ودمّرت صاروخ كروز حوثياً أُطلق باتجاه منطقة الرياض السبت، من دون الإبلاغ عن أضرار.",
+   "source": {
+    "name": "Saudi-led coalition via Anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-cruise-missile-targeting-riyadh-region/4171736"
+   }
+  },
   {
    "id": "20261226-1037-hezbollah-blocks-airport-road",
    "time": "2026-12-26T10:37:00Z",
@@ -131,6 +167,18 @@
    "source": {
     "name": "ANI via Business Standard",
     "url": "https://www.business-standard.com/world-news/iran-backed-iraqi-militia-claims-attack-on-us-military-base-in-kuwait-126122600027_1.html"
+   }
+  },
+  {
+   "id": "20261226-0113-iraq-arrests-fadi-boudia",
+   "time": "2026-12-26T01:13:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Iraqi security forces arrest Lebanese commentator Fadi Boudia in a dawn sweep on charges of inciting against Iraq and Arab states, per MTV Lebanon; Baghdad has not confirmed it.",
+   "ar": "القوات الأمنية العراقية تعتقل المعلّق اللبناني فادي بودية في حملة فجراً بتهمة التحريض على العراق ودول عربية، بحسب MTV اللبنانية، من دون تأكيد رسمي من بغداد.",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/news/1771622"
    }
   },
   {
@@ -1352,90 +1400,6 @@
    "source": {
     "name": "Reuters via Al Arabiya",
     "url": "https://english.alarabiya.net/News/middle-east/2026/12/23/two-oil-tankers-attacked-off-iraq-s-basra-port"
-   }
-  },
-  {
-   "id": "20261223-1303-zamir-pilots-iran-soon",
-   "time": "2026-12-23T13:03:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "IDF chief Eyal Zamir tells graduating air force pilots they may be needed for action soon, hinting at renewed war with Iran, per Times of Israel.",
-   "ar": "رئيس أركان الجيش الإسرائيلي إيال زامير يبلغ الطيارين المتخرجين أنه قد تكون هناك حاجة إليهم قريباً في عمليات، ملمّحاً إلى تجدد الحرب مع إيران، بحسب تايمز أوف إسرائيل.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog-december-23-2026/"
-   }
-  },
-  {
-   "id": "20261223-1246-spain-feijoo-investiture",
-   "time": "2026-12-23T12:46:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "PP leader Alberto Núñez Feijóo tells his 132 MPs that his investiture vote as Spain's prime minister will be held between 11 and 17 January, after Vox pledged its 52 votes.",
-   "ar": "زعيم الحزب الشعبي ألبرتو نونيز فيخو يبلغ نوابه الـ132 أن التصويت على تنصيبه رئيساً لحكومة إسبانيا سيجري بين 11 و17 كانون الثاني، بعد تعهّد فوكس بأصواته الـ52.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/feijoo-set-to-become-spanish-prime-minister-in-mid-january"
-   }
-  },
-  {
-   "id": "20261223-1239-salam-firmness-rioters",
-   "time": "2026-12-23T12:39:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "PM Nawaf Salam holds urgent meetings with the defence, interior and justice ministers and senior prosecutors, and orders 'more firmness in dealing with rioters' after Hezbollah supporters' road blockades, his office says.",
-   "ar": "رئيس الحكومة نواف سلام يعقد اجتماعات طارئة مع وزراء الدفاع والداخلية والعدل وكبار المدّعين العامين، ويوجّه بـ«مزيد من الحزم في التعامل مع مثيري الشغب» بعد قطع مناصري حزب الله الطرق، وفق مكتبه.",
-   "source": {
-    "name": "Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324646-salam-meets-ministers-and-judges-urges-more-firmness-in-dealing-with-rioters"
-   }
-  },
-  {
-   "id": "20261223-1238-aoun-decree-military-grant",
-   "time": "2026-12-23T12:38:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "President Joseph Aoun signs decree 4589 releasing budget reserve funds for a one-time grant of 25 million Lebanese pounds to every serving member of the army and security forces.",
-   "ar": "الرئيس جوزاف عون يوقّع المرسوم 4589 بنقل اعتماد من احتياطي الموازنة لصرف منحة لمرة واحدة قدرها 25 مليون ليرة لكل عسكري في الخدمة في الجيش والأجهزة الأمنية.",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1771050"
-   }
-  },
-  {
-   "id": "20261223-1218-eu-israel-roadmap",
-   "time": "2026-12-23T12:18:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "The European Commission says it has agreed a roadmap with Israel to restore ties, reviving Association Agreement subcommittees and EU projects, while Israel pledges to ease humanitarian and reconstruction aid to Gaza.",
-   "ar": "المفوضية الأوروبية تعلن الاتفاق مع إسرائيل على خريطة طريق لاستعادة العلاقات، تشمل إحياء اللجان الفرعية لاتفاقية الشراكة والمشاريع الأوروبية، مقابل تعهّد إسرائيل بتسهيل المساعدات الإنسانية وإعادة الإعمار في غزة.",
-   "source": {
-    "name": "European Commission via Brussels Times",
-    "url": "https://www.brusselstimes.com/eu-affairs/2462210/eu-eyes-reset-with-israel-amid-polarising-decisions-on-detention-measures"
-   }
-  },
-  {
-   "id": "20261223-1216-lavrov-iran-gulf-dialogue",
-   "time": "2026-12-23T12:16:00Z",
-   "theater": "mideast",
-   "status": "reported",
-   "en": "Russian Foreign Minister Sergei Lavrov says Moscow is ready to facilitate dialogue between Iran and the Gulf states, after a Russia-Arab forum meeting in Moscow, per Anadolu.",
-   "ar": "وزير الخارجية الروسي سيرغي لافروف يقول إن موسكو مستعدة لتسهيل الحوار بين إيران ودول الخليج، بعد اجتماع منتدى التعاون الروسي العربي في موسكو، بحسب الأناضول.",
-   "source": {
-    "name": "Anadolu",
-    "url": "https://www.anews.com.tr/world/2026/12/23/russia-offers-to-facilitate-dialogue-between-iran-gulf-states"
-   }
-  },
-  {
-   "id": "20261223-1208-irgc-three-tankers-us-drone",
-   "time": "2026-12-23T12:08:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards say four oil tankers hit mines and caught fire in Hormuz since Wednesday morning, two of them escorted by US combat aircraft, and claim they seized a US MQM-170 drone.",
-   "ar": "الحرس الثوري الإيراني يقول إن أربع ناقلات نفط اصطدمت بألغام واشتعلت في هرمز منذ صباح الأربعاء، اثنتان منها بمواكبة طائرات قتالية أميركية، ويؤكد الاستيلاء على مسيّرة أميركية من طراز MQM-170.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
    }
   }
  ]
