@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-26T20:07:44Z",
+ "updated": "2026-12-26T22:07:38Z",
  "items": [
+  {
+   "id": "20261226-2130-hamas-west-bank-chief-killed-gaza",
+   "time": "2026-12-26T21:30:00Z",
+   "theater": "mideast",
+   "status": "confirmed",
+   "en": "Hamas confirms its West Bank headquarters chief Shakib al-Awiwi was killed in an Israeli strike in Gaza City's Rimal; Israel's army says it targeted him over attacks it calls ceasefire violations.",
+   "ar": "حماس تؤكد مقتل مسؤول قيادتها في الضفة الغربية شكيب العويوي بغارة إسرائيلية على حي الرمال في مدينة غزة، والجيش الإسرائيلي يقول إنه استهدفه بسبب هجمات يعتبرها خرقاً لوقف إطلاق النار.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/idf-confirms-killing-hamas-official-in-charge-of-west-bank-terror-efforts-in-gaza-strike"
+   }
+  },
+  {
+   "id": "20261226-2100-beirut-airport-suspends-sunday-flights",
+   "time": "2026-12-26T21:00:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Beirut airport suspends all flights on Sunday from 06:00 to 12:00 local time because crews and staff cannot reach work past Hezbollah supporters' road blockades, Reuters reports.",
+   "ar": "مطار بيروت يعلّق كل الرحلات يوم الأحد من السادسة صباحاً حتى الثانية عشرة ظهراً بتوقيت بيروت لتعذّر وصول الطواقم والموظفين بسبب قطع مناصري حزب الله للطرق، بحسب رويترز.",
+   "source": {
+    "name": "Reuters via Arab News",
+    "url": "https://www.arabnews.com/middle-east/beirut-airport-suspends-sunday-morning-flights-due-to-hezbollah-protests-3017878"
+   }
+  },
   {
    "id": "20261226-1938-israel-strike-doha-al-hoss",
    "time": "2026-12-26T19:38:00Z",
@@ -18,11 +42,11 @@
    "time": "2026-12-26T19:36:00Z",
    "theater": "israel",
    "status": "confirmed",
-   "en": "Thousands rally in Tel Aviv against Prime Minister Eisenkot's government and spill onto the main highway with bonfires; Eisenkot calls the incitement a direct threat, and police arrest 2 over threats.",
-   "ar": "آلاف يتظاهرون في تل أبيب ضد حكومة رئيس الوزراء آيزنكوت ويقطعون الطريق السريع الرئيسي بإشعال النيران، وآيزنكوت يصف التحريض بأنه تهديد مباشر، والشرطة توقف شخصين بتهمة توجيه تهديدات.",
+   "en": "Netanyahu tells a Tel Aviv rally against Prime Minister Eisenkot that his government is a dictatorship; police say 13 officers are hurt as rioters clash with mounted police on Ayalon Highway.",
+   "ar": "نتنياهو يصف حكومة رئيس الوزراء آيزنكوت بالديكتاتورية أمام تظاهرة في تل أبيب، والشرطة تعلن إصابة 13 عنصراً في مواجهات بين مثيري شغب والشرطة الخيّالة على طريق أيالون السريع.",
    "source": {
-    "name": "AP",
-    "url": "https://www.news4jax.com/news/world/2026/12/26/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins/"
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/police-number-of-injured-cops-in-right-wing-riot-rises-to-13-as-chief-says-we-wont-allow-violence"
    }
   },
   {
@@ -258,11 +282,11 @@
    "time": "2026-12-26T10:23:00Z",
    "theater": "iran",
    "status": "reported",
-   "en": "Iran's navy claims a third tanker hit a naval mine and caught fire overnight after entering a banned area east of the Strait of Hormuz, warning of 'irreparable consequences', per Press TV.",
-   "ar": "البحرية الإيرانية تزعم أن ناقلة ثالثة اصطدمت بلغم بحري واشتعلت فيها النيران خلال الليل بعد دخولها منطقة محظورة شرق مضيق هرمز، محذّرةً من «عواقب لا يمكن إصلاحها»، بحسب برس تي في.",
+   "en": "Iran's military claims four tankers hit mines and caught fire near the Strait of Hormuz on Saturday after trying to pass without authorisation; the claim is unverified, per Iranian state TV.",
+   "ar": "الجيش الإيراني يزعم أن أربع ناقلات اصطدمت بألغام واشتعلت فيها النيران قرب مضيق هرمز يوم السبت بعد محاولتها العبور من دون إذن، والادعاء غير مؤكد، بحسب التلفزيون الإيراني الرسمي.",
    "source": {
-    "name": "Press TV",
-    "url": "https://www.presstv.co.uk/Detail/2026/12/26/784109/iran-commands-strait-of-hormuz-navy-asserts-after-3rd-rogue-tanker-suffers-blast-inside-short-timesp"
+    "name": "Iranian state TV via NewsNation",
+    "url": "https://www.yahoo.com/news/world/articles/four-tankers-catch-fire-near-142419583.html"
    }
   },
   {
@@ -1425,41 +1449,6 @@
    "source": {
     "name": "Gulf News",
     "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
-   }
-  },
-  {
-   "id": "20261223-2105-us-china-truce-extended",
-   "time": "2026-12-23T21:05:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "US Treasury Secretary Scott Bessent says the United States and China have agreed to extend their trade truce by six months, until 10 July, Bloomberg reports.",
-   "ar": "وزير الخزانة الأميركي سكوت بيسنت يعلن اتفاق الولايات المتحدة والصين على تمديد الهدنة التجارية بينهما ستة أشهر حتى 10 تموز، بحسب بلومبرغ.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says"
-   }
-  },
-  {
-   "id": "20261223-2101-christmas-ceasefire-takes-effect",
-   "time": "2026-12-23T21:01:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "The first of three holiday ceasefires between Russia and Ukraine takes effect after a day of Russian strikes; Zelensky says Ukraine will respond in kind to any Russian violation.",
-   "ar": "دخلت أولى هدنات الأعياد الثلاث بين روسيا وأوكرانيا حيّز التنفيذ بعد يوم من الضربات الروسية، وزيلينسكي يؤكد أن أوكرانيا سترد بالمثل على أي خرق روسي.",
-   "source": {
-    "name": "LBC",
-    "url": "https://www.lbc.co.uk/article/russia-ukraine-christmas-ceasefire-5HjdprP_2/"
-   }
-  },
-  {
-   "id": "20261223-2033-spacex-starlink-ukraine-drones",
-   "time": "2026-12-23T20:33:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "SpaceX acknowledges it restricted Ukraine's use of Starlink in October over its use of the network for long-range attack drones against Russia, per CNN.",
-   "ar": "شركة سبيس إكس تقرّ بأنها قيّدت في تشرين الأول استخدام أوكرانيا لشبكة ستارلينك بسبب توظيفها في هجمات بالمسيّرات على العمق الروسي، بحسب سي إن إن.",
-   "source": {
-    "name": "CNN"
    }
   }
  ]
