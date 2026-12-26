@@ -1,16 +1,40 @@
 {
- "updated": "2026-12-26T00:07:06Z",
+ "updated": "2026-12-26T03:07:45Z",
  "items": [
+  {
+   "id": "20261225-2214-serail-fireworks-gunfire",
+   "time": "2026-12-25T22:14:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah supporters fire fireworks at security forces near the Grand Serail in Beirut and gunfire is heard nearby as the party's Christmas pause in protests ends, Al Jadeed reports.",
+   "ar": "مناصرو حزب الله يطلقون مفرقعات نارية باتجاه القوى الأمنية في محيط السراي الحكومي في بيروت ويُسمع إطلاق نار قربه مع انتهاء تعليق الحزب لتحركاته الاحتجاجية خلال الميلاد، بحسب قناة الجديد.",
+   "source": {
+    "name": "Al Jadeed via Elnashra",
+    "url": "https://www.elnashra.com/news/show/1815406/%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%88-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B7%D9%84%D9%82%D9%88%D9%86-%D9%85%D9%81%D8%B1%D9%82%D8%B9%D8%A7%D8%AA-%D9%86%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87"
+   }
+  },
   {
    "id": "20261225-2205-kyiv-missiles-after-truce",
    "time": "2026-12-25T22:05:00Z",
    "theater": "ukraine",
    "status": "confirmed",
-   "en": "Russia fires missiles at Kyiv about an hour after the 48-hour Christmas ceasefire expired, and Mayor Vitali Klitschko urges residents to stay in shelters, Reuters and the Kyiv Independent report.",
-   "ar": "روسيا تطلق صواريخ على كييف بعد نحو ساعة من انتهاء هدنة عيد الميلاد التي استمرت 48 ساعة، ورئيس البلدية فيتالي كليتشكو يدعو السكان إلى البقاء في الملاجئ، بحسب رويترز وكييف إندبندنت.",
+   "en": "Russia fires ballistic missiles at Kyiv about an hour after the 48-hour Christmas ceasefire expired; Mayor Vitali Klitschko says an infrastructure facility was hit, with power and water outages reported.",
+   "ar": "روسيا تطلق صواريخ باليستية على كييف بعد نحو ساعة من انتهاء هدنة الميلاد الممتدة 48 ساعة، ورئيس البلدية فيتالي كليتشكو يقول إن منشأة بنى تحتية أُصيبت مع انقطاع في الكهرباء والمياه.",
    "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+   }
+  },
+  {
+   "id": "20261225-2136-board-of-peace-denies-kushner-hayya",
+   "time": "2026-12-25T21:36:00Z",
+   "theater": "mideast",
+   "status": "confirmed",
+   "en": "Board of Peace adviser Josh Gruenbaum calls 'categorically false' a Sky News Arabia report that Jared Kushner met Hamas leader Khalil al-Hayya in Istanbul; Hamas also denies any meeting.",
+   "ar": "مستشار مجلس السلام جوش غرونباوم ينفي قطعياً تقرير سكاي نيوز عربية عن لقاء جاريد كوشنر برئيس حركة حماس خليل الحية في إسطنبول، وحماس تنفي بدورها حصول أي لقاء.",
+   "source": {
+    "name": "The Jerusalem Post",
+    "url": "https://www.yahoo.com/news/politics/articles/board-peace-official-denies-kushner-213613736.html"
    }
   },
   {
@@ -1518,42 +1542,6 @@
    "source": {
     "name": "Israel National News",
     "url": "https://www.israelnationalnews.com/news/439328"
-   }
-  },
-  {
-   "id": "20261223-0117-liberman-told-zamir-disregard",
-   "time": "2026-12-23T01:17:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Defence Minister Liberman told IDF chief Zamir to disregard Netanyahu's 9 December order to prepare an Iran strike, deeming it illegal, and did not inform Eisenkot, per Kan.",
-   "ar": "وزير الدفاع ليبرمان طلب من رئيس الأركان زامير تجاهل أمر نتنياهو في 9 كانون الأول بالتحضير لضرب إيران معتبراً إياه غير قانوني، ولم يُبلغ آيزنكوت، بحسب قناة كان.",
-   "source": {
-    "name": "Kan via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/report-liberman-deemed-netanyahus-iran-attack-order-illegal-told-idf-chief-to-disregard-it-didnt-inform-eisenkot/"
-   }
-  },
-  {
-   "id": "20261223-0111-trump-israel-aid-not-needed",
-   "time": "2026-12-23T01:11:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump says Israel no longer expects or needs US military aid money: 'they don't expect to get that money anymore, and they don't need it anymore'.",
-   "ar": "ترامب يقول إن إسرائيل لم تعد تتوقع أموال المساعدات العسكرية الأميركية ولا تحتاج إليها: «لم يعودوا يتوقعون الحصول على تلك الأموال، ولم يعودوا بحاجة إليها».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/trump-answers-questions-on-iran-syria-us-aid-and-netanyahus-street-protests-eisenkot-silent-after-brief-statement/"
-   }
-  },
-  {
-   "id": "20261223-0111-trump-israel-syria-territory",
-   "time": "2026-12-23T01:11:00Z",
-   "theater": "mideast",
-   "status": "reported",
-   "en": "Trump says Israel will likely hand back territory it holds in Syria, calling Syria's leader 'one of the big success stories in the Middle East', per Times of Israel.",
-   "ar": "ترامب يقول إن إسرائيل ستعيد على الأرجح الأراضي التي تسيطر عليها في سوريا، واصفاً الرئيس السوري بأنه «إحدى قصص النجاح الكبرى في الشرق الأوسط»، بحسب «تايمز أوف إسرائيل».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/trump-answers-questions-on-iran-syria-us-aid-and-netanyahus-street-protests-eisenkot-silent-after-brief-statement/"
    }
   }
  ]
