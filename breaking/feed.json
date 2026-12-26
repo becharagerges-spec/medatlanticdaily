@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-25T22:07:17Z",
+ "updated": "2026-12-26T00:07:06Z",
  "items": [
+  {
+   "id": "20261225-2205-kyiv-missiles-after-truce",
+   "time": "2026-12-25T22:05:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Russia fires missiles at Kyiv about an hour after the 48-hour Christmas ceasefire expired, and Mayor Vitali Klitschko urges residents to stay in shelters, Reuters and the Kyiv Independent report.",
+   "ar": "روسيا تطلق صواريخ على كييف بعد نحو ساعة من انتهاء هدنة عيد الميلاد التي استمرت 48 ساعة، ورئيس البلدية فيتالي كليتشكو يدعو السكان إلى البقاء في الملاجئ، بحسب رويترز وكييف إندبندنت.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+   }
+  },
   {
    "id": "20261225-1952-iran-mp-us-accepts-seven-conditions",
    "time": "2026-12-25T19:52:00Z",
@@ -1542,78 +1554,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/trump-answers-questions-on-iran-syria-us-aid-and-netanyahus-street-protests-eisenkot-silent-after-brief-statement/"
-   }
-  },
-  {
-   "id": "20261223-0002-trump-saudis-close-normalization",
-   "time": "2026-12-23T00:02:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "After meeting Israeli Prime Minister Eisenkot, Trump says Saudi Arabia is 'very close' to normalising ties with Israel and that 'many other countries are close too'.",
-   "ar": "بعد لقائه رئيس الوزراء الإسرائيلي آيزنكوت، ترامب يقول إن السعودية «قريبة جداً» من تطبيع العلاقات مع إسرائيل وإن «دولاً كثيرة أخرى قريبة أيضاً».",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/trump-claims-saudis-very-close-to-normalization-with-israel-eisenkot-opts-not-to-take-questions"
-   }
-  },
-  {
-   "id": "20261222-2358-trump-eisenkot-no-immediate-iran-plan",
-   "time": "2026-12-22T23:58:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "After their first meeting at Mar-a-Lago, Trump says he and Israeli Prime Minister Eisenkot have 'no immediate plan' for new military action against Iran.",
-   "ar": "بعد لقائهما الأول في مارالاغو، ترامب يقول إنه ورئيس الوزراء الإسرائيلي آيزنكوت «ليست لديهما خطة فورية» لعمل عسكري جديد ضد إيران.",
-   "source": {
-    "name": "AP",
-    "url": "https://www.local10.com/news/2026/12/22/trump-says-he-and-new-israeli-leader-eisenkot-have-no-immediate-plan-to-take-new-military-action-against-iran/"
-   }
-  },
-  {
-   "id": "20261222-2340-trump-chip-bill-noncommittal",
-   "time": "2026-12-22T23:40:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "Trump declines to commit to signing the chip export-control bill Congress passed unanimously, saying 'We'll see, I'm looking at it now', per ABC News.",
-   "ar": "ترامب يرفض الالتزام بتوقيع مشروع قانون ضوابط تصدير الرقائق الذي أقرّه الكونغرس بالإجماع، قائلاً «سنرى، أنا أدرسه الآن»، بحسب «إيه بي سي نيوز».",
-   "source": {
-    "name": "ABC News",
-    "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
-   }
-  },
-  {
-   "id": "20261222-2321-centcom-disables-ken-g",
-   "time": "2026-12-22T23:21:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "US Central Command says a US aircraft struck the Panama-flagged cargo ship Ken G in the Gulf of Oman, disabling its propulsion after it repeatedly tried to breach the blockade on Iran.",
-   "ar": "القيادة المركزية الأميركية تقول إن طائرة أميركية ضربت سفينة الشحن «كين جي» التي ترفع علم بنما في خليج عُمان وعطّلت محركها بعد محاولاتها المتكررة خرق الحصار على إيران.",
-   "source": {
-    "name": "US Central Command",
-    "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-"
-   }
-  },
-  {
-   "id": "20261222-2306-kyiv-ballistic-missile-attack",
-   "time": "2026-12-22T23:06:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Russian ballistic missiles hit Kyiv on Tuesday evening, striking homes and a school, killing 2 people and wounding 18, and cutting power, heating and water in several districts, city officials say.",
-   "ar": "صواريخ باليستية روسية تضرب كييف مساء الثلاثاء وتصيب منازل ومدرسة، ما أدى إلى مقتل شخصين وإصابة 18، وقطع الكهرباء والتدفئة والمياه في عدة أحياء، بحسب مسؤولي المدينة.",
-   "source": {
-    "name": "AFP",
-    "url": "https://tribune.com.pk/story/2647028/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce"
-   }
-  },
-  {
-   "id": "20261222-2303-coalition-cruise-missile-west",
-   "time": "2026-12-22T23:03:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The Saudi-led coalition says its air defences destroyed a Houthi cruise missile and a drone launched toward western Saudi Arabia early Wednesday; no damage or casualties were disclosed.",
-   "ar": "التحالف بقيادة السعودية يقول إن دفاعاته الجوية دمّرت صاروخ كروز ومسيّرة أطلقهما الحوثيون باتجاه غرب السعودية فجر الأربعاء، من دون الإعلان عن أضرار أو إصابات.",
-   "source": {
-    "name": "Saudi Press Agency",
-    "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-cruise-missile-drone-targeting-western-saudi-arabia/4167927"
    }
   }
  ]
