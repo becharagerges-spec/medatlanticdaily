@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:07:42Z",
+ "updated": "2026-12-27T18:07:56Z",
  "items": [
   {
    "id": "20261227-1631-iraq-new-navy-air-defence-commanders",
@@ -23,6 +23,18 @@
    "source": {
     "name": "Reuters via Cyprus Mail",
     "url": "https://cyprus-mail.com/2026/12/27/eleven-killed-in-saudi-strike-in-yemen"
+   }
+  },
+  {
+   "id": "20261227-1428-houthi-jeddah-transformer",
+   "time": "2026-12-27T14:28:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi-led coalition spokesman Turki al-Malki says a Houthi attack hit a power transformer at an electricity transmission station in Jeddah, vowing a firm response to attacks on civilian targets.",
+   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يعلن أن هجوماً حوثياً أصاب محوّلاً كهربائياً في محطة لنقل الكهرباء في جدة، متوعداً بردّ حازم على استهداف المنشآت المدنية.",
+   "source": {
+    "name": "Saudi Gazette",
+    "url": "https://saudigazette.com.sa/article/667250/saudi-arabia/al-maliki-houthis-attack-jeddah-electricity-transmission-station"
    }
   },
   {
@@ -230,6 +242,18 @@
    }
   },
   {
+   "id": "20261227-0649-iran-budget-defence-13pct",
+   "time": "2026-12-27T06:49:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "President Pezeshkian tells parliament Iran's draft 2027 budget raises defence to 12.9% of public spending, about $38 billion in total, and calls for round-the-clock missile and drone production, Reuters reports.",
+   "ar": "الرئيس بزشكيان يبلغ البرلمان أن مشروع موازنة إيران لعام 2027 يرفع الإنفاق الدفاعي إلى 12.9% من الموازنة العامة البالغة نحو 38 مليار دولار، ويدعو إلى إنتاج الصواريخ والمسيّرات على مدار الساعة، بحسب رويترز.",
+   "source": {
+    "name": "Reuters",
+    "url": "https://www.investing.com/news/economy-news/iran-prioritises-military-spending-as-war-squeezes-finances-5104192"
+   }
+  },
+  {
    "id": "20261227-0646-idf-warns-nabi-sheet",
    "time": "2026-12-27T06:46:00Z",
    "theater": "lebanon",
@@ -317,12 +341,12 @@
    "id": "20261227-0047-bryansk-elektrodetal-strike",
    "time": "2026-12-27T00:47:00Z",
    "theater": "russia",
-   "status": "reported",
-   "en": "The Elektrodetal military connector plant in Karachev, Russia's Bryansk region, was reportedly struck overnight, apparently by a Ukrainian FP-7 ballistic missile; Kyiv has not commented, per the Kyiv Independent.",
-   "ar": "أفيد باستهداف مصنع إلكتروديتال للموصلات العسكرية في كاراتشيف بمنطقة بريانسك الروسية ليلاً، على ما يبدو بصاروخ باليستي أوكراني من طراز FP-7، ولم تعلّق كييف، بحسب كييف إندبندنت.",
+   "status": "confirmed",
+   "en": "President Zelensky confirms Ukraine struck the Elektrodetal military plant in Karachev, Russia's Bryansk region, saying it was the first strike using only Ukrainian missiles, including FP-5, Neptune, Sapsan and FP-7.",
+   "ar": "الرئيس زيلينسكي يؤكد أن أوكرانيا قصفت مصنع إلكتروديتال العسكري في كاراتشيف بمنطقة بريانسك الروسية، قائلاً إنها أول ضربة بصواريخ أوكرانية حصراً، منها FP-5 ونبتون وسابسان وFP-7.",
    "source": {
-    "name": "The Kyiv Independent",
-    "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/"
+    "name": "Kyiv Post",
+    "url": "https://www.kyivpost.com/post/94061"
    }
   },
   {
@@ -1282,42 +1306,6 @@
    "source": {
     "name": "Reuters via Al Jazeera; Iraqi Security Media Cell",
     "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"
-   }
-  },
-  {
-   "id": "20261224-1754-kuwait-drones-intercepted",
-   "time": "2026-12-24T17:54:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "Kuwait's armed forces general staff says its air defences are intercepting hostile drone attacks and that explosions heard come from interceptions; it names no attacker and reports no casualties.",
-   "ar": "رئاسة الأركان العامة للجيش الكويتي تعلن أن الدفاعات الجوية تتصدى لهجمات طائرات مسيّرة معادية وأن الانفجارات المسموعة ناجمة عن عمليات الاعتراض، من دون تحديد الجهة المهاجمة أو الإبلاغ عن إصابات.",
-   "source": {
-    "name": "Kuwait Army General Staff via Anadolu",
-    "url": "https://www.aa.com.tr/en/middle-east/kuwait-s-air-defenses-engage-hostile-drones-army/4170277"
-   }
-  },
-  {
-   "id": "20261224-1750-ukmto-tanker-khasab",
-   "time": "2026-12-24T17:50:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "UKMTO classifies as an attack the incident involving a tanker 19 nautical miles northeast of Oman's Khasab on an outbound Hormuz transit; all crew are safe and no environmental damage is reported.",
-   "ar": "هيئة عمليات التجارة البحرية البريطانية تصنّف الحادث الذي طال ناقلة على بُعد 19 ميلاً بحرياً شمال شرق خصب في سلطنة عُمان أثناء خروجها من مضيق هرمز بأنه هجوم، والطاقم كله بخير ولا أضرار بيئية.",
-   "source": {
-    "name": "UKMTO via APA",
-    "url": "https://en.apa.az/asia/ukmto-reports-another-tanker-attack-in-strait-of-hormuz-544341"
-   }
-  },
-  {
-   "id": "20261224-1749-trump-sign-chip-export-bill",
-   "time": "2026-12-24T17:49:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "Trump tells NBC News he will soon sign the chip export-control bill Congress passed unanimously, saying it 'can cause lots of problems' but 'I'm not going to do a veto'.",
-   "ar": "ترامب يقول لشبكة إن بي سي إنه سيوقّع قريباً قانون ضبط صادرات الرقائق الذي أقرّه الكونغرس بالإجماع، معتبراً أنه «قد يسبب مشاكل كثيرة» لكنه «لن يستخدم الفيتو».",
-   "source": {
-    "name": "NBC News",
-    "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
    }
   }
  ]
