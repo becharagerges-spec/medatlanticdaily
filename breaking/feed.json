@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:06:56Z",
+ "updated": "2026-12-27T05:07:07Z",
  "items": [
   {
    "id": "20261227-0321-houthis-claim-197-saudi-raids",
@@ -53,12 +53,12 @@
    "id": "20261226-1938-israel-strike-doha-al-hoss",
    "time": "2026-12-26T19:38:00Z",
    "theater": "lebanon",
-   "status": "reported",
-   "en": "Israel's army says its strike on a Doha al-Hoss hideout near Beirut killed Hezbollah chief of staff Bilal Abu Issa; Hezbollah has not confirmed his death.",
-   "ar": "الجيش الإسرائيلي يقول إن غارته على مخبأ في دوحة الحص قرب بيروت قتلت رئيس أركان حزب الله بلال أبو عيسى، فيما لم يؤكد حزب الله مقتله.",
+   "status": "confirmed",
+   "en": "Hezbollah confirms its military chief Mohammad Ali Sharaf, known as Hajj Abu Issa, was killed in Israel's strike on Doha al-Hoss near Beirut, Israel's first strike there since June.",
+   "ar": "حزب الله يؤكد مقتل قائده العسكري محمد علي شرف، المعروف بـ«الحاج أبو عيسى»، في الغارة الإسرائيلية على دوحة الحص قرب بيروت، وهي أول غارة إسرائيلية هناك منذ حزيران.",
    "source": {
-    "name": "dpa via Yahoo News",
-    "url": "https://www.yahoo.com/news/world/articles/israel-says-killed-hezbollah-chief-221825265.html"
+    "name": "AFP via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/hezbollah-confirms-death-of-military-chief-in-israeli-strike/"
    }
   },
   {
@@ -1401,30 +1401,6 @@
    "source": {
     "name": "Tasnim",
     "url": "https://www.tasnimnews.ir/en/news/2026/12/24/3779904/irgc-downs-60th-us-mq-9-drone-in-southern-iran"
-   }
-  },
-  {
-   "id": "20261224-0436-houthi-yanbu-claim",
-   "time": "2026-12-24T04:36:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Houthi spokesman Yahya Saree claims strikes on a distillation tower at Saudi Arabia's Yanbu refinery, causing a fire, and on a power station and refinery in Riyadh; Saudi Arabia has not confirmed damage.",
-   "ar": "المتحدث باسم الحوثيين يحيى سريع يزعم استهداف برج تقطير في مصفاة ينبع السعودية ما أدّى إلى حريق، إضافةً إلى محطة كهرباء ومصفاة في الرياض؛ ولم تؤكد السعودية وقوع أضرار.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
-   }
-  },
-  {
-   "id": "20261224-0436-taiz-houthi-shelling-14-wounded",
-   "time": "2026-12-24T04:36:00Z",
-   "theater": "mideast",
-   "status": "reported",
-   "en": "Houthi attacks in Yemen's Taiz wound 14 civilians, including 6 children and 2 women, provincial spokesman Osama al-Sharabi says, per Al Jazeera.",
-   "ar": "هجمات للحوثيين في تعز اليمنية تُصيب 14 مدنياً بينهم 6 أطفال وامرأتان، بحسب المتحدث باسم المحافظة أسامة الشرعبي، وفق الجزيرة.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
    }
   }
  ]
