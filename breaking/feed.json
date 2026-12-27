@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:07:38Z",
+ "updated": "2026-12-27T00:07:27Z",
  "items": [
   {
    "id": "20261226-2130-hamas-west-bank-chief-killed-gaza",
@@ -30,11 +30,11 @@
    "time": "2026-12-26T19:38:00Z",
    "theater": "lebanon",
    "status": "confirmed",
-   "en": "Israel's army says it struck a senior Hezbollah military commander in a Doha al-Hoss apartment near Beirut, its closest strike to the capital in months; his identity and fate are undisclosed.",
-   "ar": "الجيش الإسرائيلي يعلن استهداف قيادي عسكري بارز في حزب الله داخل شقة في دوحة الحص قرب بيروت، في أقرب ضربة للعاصمة منذ أشهر، من دون كشف هويته أو مصيره.",
+   "en": "Israel's army says its strike on a Doha al-Hoss apartment near Beirut targeted Hezbollah chief of staff Bilal Abu Issa and that he was likely killed; Hezbollah has not commented.",
+   "ar": "الجيش الإسرائيلي يقول إن غارته على شقة في دوحة الحص قرب بيروت استهدفت رئيس أركان حزب الله بلال أبو عيسى وإنه قُتل على الأرجح، فيما لم يصدر أي تعليق عن حزب الله.",
    "source": {
-    "name": "AP",
-    "url": "https://www.yahoo.com/news/world/articles/israel-says-targets-hezbollah-military-195354996.html"
+    "name": "Reuters via GMA News",
+    "url": "https://www.gmanetwork.com/news/topstories/world/1013804/israeli-military-says-it-struck-hezbollah-s-chief-of-staff/story/"
    }
   },
   {
@@ -47,6 +47,18 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/police-number-of-injured-cops-in-right-wing-riot-rises-to-13-as-chief-says-we-wont-allow-violence"
+   }
+  },
+  {
+   "id": "20261226-1840-araghchi-npt-policy-unchanged",
+   "time": "2026-12-26T18:40:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iranian Foreign Minister Abbas Araghchi says in Tashkent that Iran's ban on developing nuclear weapons still stands and Tehran remains committed to the NPT despite US and Israeli strikes, per Press TV.",
+   "ar": "وزير الخارجية الإيراني عباس عراقجي يقول من طشقند إن حظر تطوير الأسلحة النووية لا يزال قائماً وإن طهران ملتزمة بمعاهدة عدم الانتشار رغم الضربات الأميركية والإسرائيلية، بحسب برس تي في.",
+   "source": {
+    "name": "Press TV",
+    "url": "https://www.presstv.co.uk/Detail/2026/12/26/784145/irans-nuclear-policy-remains-unchanged-fm-araghchi"
    }
   },
   {
@@ -1437,18 +1449,6 @@
    "source": {
     "name": "Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-23/nissan-resumes-talks-to-combine-with-honda-financial-times-says"
-   }
-  },
-  {
-   "id": "20261223-2353-iran-radan-protests",
-   "time": "2026-12-23T23:53:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's police chief Ahmadreza Radan warns of a forceful response to any renewed protests, in an interview aired by state broadcaster IRIB, per Gulf News.",
-   "ar": "قائد الشرطة الإيرانية أحمد رضا رادان يحذّر من ردّ حازم على أي تجدّد للاحتجاجات، في مقابلة بثّها التلفزيون الرسمي الإيراني، بحسب «غلف نيوز».",
-   "source": {
-    "name": "Gulf News",
-    "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
    }
   }
  ]
