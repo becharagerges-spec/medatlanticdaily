@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-27T07:07:42Z",
+ "updated": "2026-12-27T08:08:27Z",
  "items": [
+  {
+   "id": "20261227-0727-strikes-arnoun-qantara",
+   "time": "2026-12-27T07:27:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Two Israeli airstrikes hit the outskirts of Arnoun and al-Qantara in south Lebanon on Sunday morning, with shelling near Wadi Zibqin, per the Palestinian Information Center.",
+   "ar": "غارتان إسرائيليتان استهدفتا أطراف بلدتي أرنون والقنطرة في جنوب لبنان صباح الأحد، مع قصف طال محيط وادي زبقين، بحسب المركز الفلسطيني للإعلام.",
+   "source": {
+    "name": "Palestinian Information Center",
+    "url": "https://palinfo.com/news/2026/12/27/1127380"
+   }
+  },
+  {
+   "id": "20261227-0724-coalition-two-drones-west",
+   "time": "2026-12-27T07:24:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi-led coalition spokesman Turki al-Malki says air defences intercepted and destroyed two Houthi drones heading toward western Saudi Arabia; no casualties or damage were reported.",
+   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يعلن أن الدفاعات الجوية اعترضت ودمّرت مسيّرتين حوثيتين كانتا متجهتين نحو غرب المملكة، من دون الإبلاغ عن إصابات أو أضرار.",
+   "source": {
+    "name": "Saudi-led coalition statement, via Tafs",
+    "url": "https://tafs.uz/en/2026/12/27/saudi-led-coalition-intercepts-two-yemeni-drones-in-the-west-of-the-country"
+   }
+  },
   {
    "id": "20261227-0646-idf-warns-nabi-sheet",
    "time": "2026-12-27T06:46:00Z",
@@ -11,6 +35,18 @@
    "source": {
     "name": "Arab News",
     "url": "https://www.arabnews.com/middle-east/israeli-army-issues-evacuation-warning-to-residents-of-a-town-in-eastern-lebanon-3017897"
+   }
+  },
+  {
+   "id": "20261227-0629-kharkiv-drones-three-killed",
+   "time": "2026-12-27T06:29:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Russian drone strikes kill 3 people and injure 2, including a child, in Novopavlivka and Mykolaivka Druha in Ukraine's Kharkiv region, Ukraine's State Emergency Service says.",
+   "ar": "غارات بمسيّرات روسية تقتل 3 أشخاص وتصيب 2 بينهم طفل في نوفوبافليفكا وميكولايفكا دروها في منطقة خاركيف الأوكرانية، بحسب جهاز الطوارئ الحكومي الأوكراني.",
+   "source": {
+    "name": "Ukraine's State Emergency Service, via LB.ua",
+    "url": "https://en.lb.ua/news/2026/12/27/56410_russian_strikes_kill_three.html"
    }
   },
   {
@@ -83,6 +119,18 @@
    "source": {
     "name": "The Kyiv Independent",
     "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/"
+   }
+  },
+  {
+   "id": "20261227-0000-dominican-seizes-cuba-diesel",
+   "time": "2026-12-27T00:00:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The Dominican Republic, with US support, seized 265,740 litres of Cuba-bound diesel in 10 containers from the Comoros-flagged MV Grace at Haina port, its trade ministry says.",
+   "ar": "جمهورية الدومينيكان، بدعم أميركي، تصادر 265,740 ليتراً من الديزل المتجه إلى كوبا في 10 حاويات من السفينة MV Grace التي ترفع علم جزر القمر في ميناء هاينا، بحسب وزارة التجارة.",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment"
    }
   },
   {
@@ -1377,78 +1425,6 @@
    "source": {
     "name": "The Kyiv Independent",
     "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/"
-   }
-  },
-  {
-   "id": "20261224-0805-hezbollah-pauses-protests",
-   "time": "2026-12-24T08:05:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Hezbollah says it will suspend its anti-government protests on 24 and 25 December for Christmas and vows to resume them afterwards against the government's decisions.",
-   "ar": "حزب الله يعلن تعليق احتجاجاته ضد الحكومة يومي 24 و25 كانون الأول بمناسبة الميلاد، ويتعهد باستئنافها بعد العيد رفضاً لقرارات الحكومة.",
-   "source": {
-    "name": "Reuters via The Jerusalem Post",
-    "url": "https://www.jpost.com/middle-east/article-919220"
-   }
-  },
-  {
-   "id": "20261224-0755-eu-leaders-full-ceasefire",
-   "time": "2026-12-24T07:55:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "The leaders of the European Council, European Commission, France, Germany, Italy, Poland and Britain call for a full, continuous Russia-Ukraine ceasefire on land, air and sea through 8 January.",
-   "ar": "قادة المجلس الأوروبي والمفوضية الأوروبية وفرنسا وألمانيا وإيطاليا وبولندا وبريطانيا يدعون إلى وقف كامل ومتواصل لإطلاق النار بين روسيا وأوكرانيا براً وجواً وبحراً حتى 8 كانون الثاني.",
-   "source": {
-    "name": "Council of the EU",
-    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/"
-   }
-  },
-  {
-   "id": "20261224-0741-liberman-seizes-53-crypto-wallets",
-   "time": "2026-12-24T07:41:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israeli Defence Minister Avigdor Liberman orders the seizure of 53 digital wallets holding more than $6 million linked to Iran's Revolutionary Guards, Hezbollah and Hamas, the Defence Ministry says.",
-   "ar": "وزير الدفاع الإسرائيلي أفيغدور ليبرمان يأمر بمصادرة 53 محفظة رقمية تضم أكثر من 6 ملايين دولار مرتبطة بالحرس الثوري الإيراني وحزب الله وحماس، بحسب وزارة الدفاع الإسرائيلية.",
-   "source": {
-    "name": "Israeli Defence Ministry via The Media Line",
-    "url": "https://themedialine.org/headlines/israel-orders-seizure-of-over-6-million-in-digital-assets-linked-to-irgc-hezbollah-and-hamas/"
-   }
-  },
-  {
-   "id": "20261224-0722-trump-hails-truce",
-   "time": "2026-12-24T07:22:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "Trump calls the Russia-Ukraine Christmas ceasefire an important step toward peace and says he expects both sides to fully honour it, per the Kyiv Post.",
-   "ar": "ترامب يصف هدنة الميلاد بين روسيا وأوكرانيا بأنها خطوة مهمة نحو السلام، ويقول إنه يتوقع أن يلتزم الطرفان بها كلياً، بحسب كييف بوست.",
-   "source": {
-    "name": "Kyiv Post",
-    "url": "https://www.kyivpost.com/post/93815"
-   }
-  },
-  {
-   "id": "20261224-0719-russia-charges-ben-wallace",
-   "time": "2026-12-24T07:19:00Z",
-   "theater": "russia",
-   "status": "reported",
-   "en": "Former UK defence secretary Ben Wallace says a Moscow military court has charged him in absentia with assisting terrorism, which he links to his support for Ukraine, per Sky News.",
-   "ar": "وزير الدفاع البريطاني السابق بن والاس يقول إن محكمة عسكرية في موسكو وجّهت إليه غيابياً تهمة المساعدة على الإرهاب، ويربطها بدعمه لأوكرانيا، بحسب سكاي نيوز.",
-   "source": {
-    "name": "Sky News",
-    "url": "https://uk.news.yahoo.com/sir-ben-wallace-told-set-071900056.html"
-   }
-  },
-  {
-   "id": "20261224-0718-irgc-garc-usv-destroyed",
-   "time": "2026-12-24T07:18:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards navy says it destroyed a US GARC unmanned surface vessel in the Strait of Hormuz, the fourth US drone boat it claims to have destroyed or seized.",
-   "ar": "بحرية الحرس الثوري الإيراني تقول إنها دمّرت زورقاً أميركياً مسيّراً من طراز GARC في مضيق هرمز، وهو رابع زورق أميركي مسيّر تقول إنها دمّرته أو استولت عليه.",
-   "source": {
-    "name": "Arab News",
-    "url": "https://www.arabnews.com/middle-east/iran-says-it-destroyed-us-unmanned-vessel-in-strait-of-hormuz-3017604"
    }
   }
  ]
