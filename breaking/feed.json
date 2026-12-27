@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-27T06:07:17Z",
+ "updated": "2026-12-27T07:07:42Z",
  "items": [
+  {
+   "id": "20261227-0646-idf-warns-nabi-sheet",
+   "time": "2026-12-27T06:46:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Israel's army warns residents of specific buildings in Nabi Sheet, eastern Lebanon, to evacuate, saying it will strike Hezbollah military infrastructure in the area.",
+   "ar": "الجيش الإسرائيلي يوجّه إنذاراً بإخلاء مبانٍ محددة في بلدة النبي شيت في البقاع شرق لبنان، ويقول إنه سيستهدف بنى تحتية عسكرية لحزب الله في المنطقة.",
+   "source": {
+    "name": "Arab News",
+    "url": "https://www.arabnews.com/middle-east/israeli-army-issues-evacuation-warning-to-residents-of-a-town-in-eastern-lebanon-3017897"
+   }
+  },
   {
    "id": "20261227-0438-airport-sit-in-suspended-funeral",
    "time": "2026-12-27T04:38:00Z",
@@ -11,6 +23,18 @@
    "source": {
     "name": "MTV Lebanon",
     "url": "https://www.mtv.com.lb/news/1771880"
+   }
+  },
+  {
+   "id": "20261227-0416-russia-229-drones-ukraine",
+   "time": "2026-12-27T04:16:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukraine's Air Force says Russia launched 229 attack drones overnight, including 144 Shahed-type, downing or suppressing 192, with hits recorded at 24 locations.",
+   "ar": "سلاح الجو الأوكراني يعلن أن روسيا أطلقت 229 مسيّرة هجومية خلال الليل، بينها 144 من طراز شاهد، أُسقطت أو حُيّدت 192 منها، وسُجّلت إصابات في 24 موقعاً.",
+   "source": {
+    "name": "Ukrainian Air Force via UNN",
+    "url": "https://unn.ua/en/news/russia-attacked-ukraine-with-229-attack-uavs-air-defense-shot-down-or-suppressed-192"
    }
   },
   {
@@ -102,11 +126,11 @@
    "time": "2026-12-26T19:36:00Z",
    "theater": "israel",
    "status": "confirmed",
-   "en": "Netanyahu tells a Tel Aviv rally against Prime Minister Eisenkot that his government is a dictatorship; police say 31 officers were injured and 29 rioters arrested in clashes that followed.",
-   "ar": "نتنياهو يصف حكومة رئيس الوزراء آيزنكوت بالديكتاتورية أمام تظاهرة في تل أبيب، والشرطة تعلن إصابة 31 عنصراً وتوقيف 29 من مثيري الشغب في المواجهات التي تلتها.",
+   "en": "Netanyahu calls Prime Minister Eisenkot's government a dictatorship at a Tel Aviv rally; overnight riots wound 74, including 31 police, per Magen David Adom, and police arrest about 100.",
+   "ar": "نتنياهو يصف حكومة رئيس الوزراء آيزنكوت بالديكتاتورية في تظاهرة بتل أبيب، وأعمال شغب ليلية توقع 74 جريحاً بينهم 31 شرطياً بحسب نجمة داود الحمراء، والشرطة توقف نحو 100 شخص.",
    "source": {
     "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/police-say-31-cops-injured-at-right-wing-riots-in-tel-aviv-29-arrested"
+    "url": "https://www.timesofisrael.com/liveblog-december-27-2026"
    }
   },
   {
@@ -1425,18 +1449,6 @@
    "source": {
     "name": "Arab News",
     "url": "https://www.arabnews.com/middle-east/iran-says-it-destroyed-us-unmanned-vessel-in-strait-of-hormuz-3017604"
-   }
-  },
-  {
-   "id": "20261224-0653-irgc-claims-mq9-jask",
-   "time": "2026-12-24T06:53:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards say their aerospace force shot down a US MQ-9 drone over Jask in southern Iran, which they call the 60th downed; there is no US comment.",
-   "ar": "الحرس الثوري الإيراني يقول إن قوته الجوفضائية أسقطت مسيّرة أميركية من طراز MQ-9 فوق جاسك جنوب إيران، ويصفها بالمسيّرة الستين التي يسقطها، من دون تعليق أميركي.",
-   "source": {
-    "name": "Tasnim",
-    "url": "https://www.tasnimnews.ir/en/news/2026/12/24/3779904/irgc-downs-60th-us-mq-9-drone-in-southern-iran"
    }
   }
  ]
