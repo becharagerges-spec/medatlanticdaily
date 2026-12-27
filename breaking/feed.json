@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-27T05:07:07Z",
+ "updated": "2026-12-27T06:07:17Z",
  "items": [
+  {
+   "id": "20261227-0438-airport-sit-in-suspended-funeral",
+   "time": "2026-12-27T04:38:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "The body organising Hezbollah supporters' protests suspends the Beirut airport road sit-in from Sunday morning for the funeral of military chief Mohammad Ali Sharaf, promising further action later, per MTV Lebanon.",
+   "ar": "الهيئة المنظمة لتحركات مناصري حزب الله تعلّق الاعتصام على طريق مطار بيروت اعتباراً من صباح الأحد لتشييع القائد العسكري محمد علي شرف، وتعد بإعلان تحركات لاحقة، بحسب MTV.",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/news/1771880"
+   }
+  },
   {
    "id": "20261227-0321-houthis-claim-197-saudi-raids",
    "time": "2026-12-27T03:21:00Z",
@@ -23,6 +35,30 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-its-aircraft-killed-gunman-who-opened-fire-on-troops-in-south-syria"
+   }
+  },
+  {
+   "id": "20261227-0104-us-tankers-florida-cuba",
+   "time": "2026-12-27T01:04:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "At least 22 US tanker aircraft moved to Florida bases and 3 HC-130J rescue planes flew to the Florida Keys, flight data reviewed by AFP shows, as Trump weighs action against Cuba.",
+   "ar": "نُقلت 22 طائرة تزويد بالوقود أميركية على الأقل إلى قواعد في فلوريدا وثلاث طائرات إنقاذ HC-130J إلى جزر فلوريدا كيز، بحسب بيانات ملاحة راجعتها فرانس برس، فيما يدرس ترامب تحركاً ضد كوبا.",
+   "source": {
+    "name": "AFP via Malay Mail",
+    "url": "https://www.malaymail.com/news/world/2026/12/27/us-moves-dozens-of-military-aircraft-near-cuba-amid-speculation-over-possible-operation/248591"
+   }
+  },
+  {
+   "id": "20261227-0047-bryansk-elektrodetal-strike",
+   "time": "2026-12-27T00:47:00Z",
+   "theater": "russia",
+   "status": "reported",
+   "en": "The Elektrodetal military connector plant in Karachev, Russia's Bryansk region, was reportedly struck overnight, apparently by a Ukrainian FP-7 ballistic missile; Kyiv has not commented, per the Kyiv Independent.",
+   "ar": "أفيد باستهداف مصنع إلكتروديتال للموصلات العسكرية في كاراتشيف بمنطقة بريانسك الروسية ليلاً، على ما يبدو بصاروخ باليستي أوكراني من طراز FP-7، ولم تعلّق كييف، بحسب كييف إندبندنت.",
+   "source": {
+    "name": "The Kyiv Independent",
+    "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/"
    }
   },
   {
