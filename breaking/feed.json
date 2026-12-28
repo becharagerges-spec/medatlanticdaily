@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-28T12:08:21Z",
+ "updated": "2026-12-28T13:07:41Z",
  "items": [
+  {
+   "id": "20261228-1223-zelensky-70-missiles-warning",
+   "time": "2026-12-28T12:23:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "President Zelensky says Ukraine's military intelligence reports Russia is preparing a new large-scale strike with up to 70 missiles, mainly at energy, water and transport infrastructure.",
+   "ar": "الرئيس زيلينسكي يقول إنّ الاستخبارات العسكرية الأوكرانية تفيد بأنّ روسيا تحضّر لضربة واسعة جديدة بما يصل إلى 70 صاروخاً، تستهدف أساساً منشآت الطاقة والمياه والنقل.",
+   "source": {
+    "name": "Censor.net",
+    "url": "https://censor.net/en/news/4040953/russia-is-preparing-new-large-scale-strike-it-may-launch-up-to-70-missiles-zelenskyy-has-called-on"
+   }
+  },
+  {
+   "id": "20261228-1200-aoun-state-project-prevail",
+   "time": "2026-12-28T12:00:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "President Aoun says 'the state project will prevail, or Lebanon falls', adding that the right to protest is protected but freedom of expression does not mean chaos or paralysing institutions.",
+   "ar": "الرئيس عون يؤكد أنّ «مشروع الدولة هو الذي سينتصر وإلّا سقط لبنان»، مضيفاً أنّ حق التظاهر مصان لكن حرية التعبير لا تعني الفوضى ولا تعطيل المؤسسات.",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/news/1772229"
+   }
+  },
   {
    "id": "20261228-1142-china-condemns-cuba-strike",
    "time": "2026-12-28T11:42:00Z",
@@ -221,12 +245,12 @@
    "id": "20261227-2359-dahiyeh-strikes-reported-idf-denies",
    "time": "2026-12-27T23:59:00Z",
    "theater": "lebanon",
-   "status": "reported",
-   "en": "Hezbollah MP Ibrahim al-Moussawi says the three overnight blasts in Beirut's southern suburbs were a chemical fire in a shoe factory with no injuries, after Lebanese security sources reported Israeli strikes; Israel denies striking.",
-   "ar": "النائب في حزب الله إبراهيم الموسوي يقول إن الانفجارات الثلاثة ليلاً في الضاحية الجنوبية لبيروت ناجمة عن حريق بتفاعل كيميائي في مصنع أحذية من دون إصابات، بعدما تحدثت مصادر أمنية لبنانية عن غارات إسرائيلية نفتها إسرائيل.",
+   "status": "confirmed",
+   "en": "Lebanon's army says preliminary information shows a fire in a building in Hay Madi, in Beirut's southern suburbs, set off several explosions, after security sources reported Israeli strikes; Israel denies striking.",
+   "ar": "الجيش اللبناني يعلن أنّ المعلومات الأولية تفيد بنشوب حريق في مبنى في حي ماضي بالضاحية الجنوبية أدّى إلى عدة انفجارات، بعد حديث مصادر أمنية عن غارات إسرائيلية نفتها إسرائيل.",
    "source": {
-    "name": "Asharq Al-Awsat",
-    "url": "https://english.aawsat.com/arab-world/5357570-explosions-shoe-factory%C2%A0spark-panic-beirut%E2%80%99s-southern-suburbs"
+    "name": "Lebanese Army via MTV Lebanon",
+    "url": "https://www.mtv.com.lb/news/1772234"
    }
   },
   {
@@ -1330,18 +1354,6 @@
    "source": {
     "name": "The Jerusalem Post",
     "url": "https://www.jpost.com/israel-news/defense-news/article-919356"
-   }
-  },
-  {
-   "id": "20261225-1232-finland-downs-russian-missile",
-   "time": "2026-12-25T12:32:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "Finnish President Alexander Stubb says an object a Finnish air force jet shot down on 23 December near the Haapajärvi ammunition depot was most likely an armed Russian Kh-101 cruise missile.",
-   "ar": "الرئيس الفنلندي ألكسندر ستوب يقول إن الجسم الذي أسقطته مقاتلة فنلندية في 23 كانون الأول قرب مستودع ذخيرة هابايارفي كان على الأرجح صاروخ كروز روسياً مسلّحاً من طراز Kh-101.",
-   "source": {
-    "name": "Reuters via Arab News",
-    "url": "https://arabnews.com/world/finland-says-object-it-shot-down-was-likely-to-have-been-a-russian-cruise-missile-3017756"
    }
   }
  ]
