@@ -1,16 +1,64 @@
 {
- "updated": "2026-12-28T15:07:57Z",
+ "updated": "2026-12-28T16:08:24Z",
  "items": [
+  {
+   "id": "20261228-1525-cuba-severs-us-ties",
+   "time": "2026-12-28T15:25:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Cuban Foreign Minister Bruno Rodríguez announces Cuba is cutting diplomatic relations with the United States, expelling all US diplomats and halting acceptance of US deportation flights after the Havana strikes.",
+   "ar": "وزير الخارجية الكوبي برونو رودريغيز يعلن قطع العلاقات الدبلوماسية مع الولايات المتحدة وطرد جميع الدبلوماسيين الأميركيين ووقف استقبال رحلات الترحيل الأميركية بعد الضربات على هافانا.",
+   "source": {
+    "name": "The Hill",
+    "url": "https://thehill.com/policy/international/6304188-cuba-expels-us-diplomats-strike/"
+   }
+  },
   {
    "id": "20261228-1504-trump-cuba-weapons-foothold",
    "time": "2026-12-28T15:04:00Z",
    "theater": "usa",
    "status": "confirmed",
-   "en": "President Trump says the US strike on Cuba was justified by a new weapons programme, saying the island 'continually provided a foothold' to America's enemies, per Bloomberg.",
-   "ar": "الرئيس ترامب يقول إن الضربة الأميركية على كوبا مبرّرة ببرنامج أسلحة جديد، معتبراً أن الجزيرة «وفّرت باستمرار موطئ قدم» لأعداء أميركا، بحسب بلومبرغ.",
+   "en": "President Trump says the US 'military objective has been accomplished' in Cuba, with all targeted buildings destroyed, and warns Havana that any retaliation will be met with a force 'like they've never seen'.",
+   "ar": "الرئيس ترامب يقول إن «الهدف العسكري تحقق» في كوبا بعد تدمير كل المباني المستهدفة، ويحذّر هافانا من أن أي ردّ سيُقابَل بقوة «لم يروا مثلها من قبل».",
    "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/live-blog/2026-12-28/us-strikes-cuba-live-updates"
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+   }
+  },
+  {
+   "id": "20261228-1441-cuba-un-emergency-meetings",
+   "time": "2026-12-28T14:41:00Z",
+   "theater": "world",
+   "status": "reported",
+   "en": "Cuba's Foreign Ministry says it has called for emergency meetings of the UN Security Council and General Assembly over the US strikes on Havana, per APA.",
+   "ar": "وزارة الخارجية الكوبية تقول إنها طلبت عقد اجتماعين طارئين لمجلس الأمن الدولي والجمعية العامة للأمم المتحدة بشأن الضربات الأميركية على هافانا، بحسب وكالة APA.",
+   "source": {
+    "name": "APA",
+    "url": "https://en.apa.az/america/cuba-calls-for-emergency-un-security-council-meeting-545031"
+   }
+  },
+  {
+   "id": "20261228-1411-baghaei-rejects-us-talks",
+   "time": "2026-12-28T14:11:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iran's Foreign Ministry spokesman Esmaeil Baghaei rejects the US offer of direct talks, calling the leaked letter 'cognitive warfare' and refusing Washington's condition that sanctions relief wait until later stages.",
+   "ar": "المتحدث باسم الخارجية الإيرانية إسماعيل بقائي يرفض العرض الأميركي لمحادثات مباشرة، واصفاً الرسالة المسرّبة بـ«الحرب الإدراكية»، ورافضاً شرط واشنطن تأجيل البحث في رفع العقوبات إلى مراحل لاحقة.",
+   "source": {
+    "name": "The Guardian via Irish Examiner",
+    "url": "https://www.irishexaminer.com/world/arid-41954962.html"
+   }
+  },
+  {
+   "id": "20261228-1408-coalition-denies-sanaa-palace",
+   "time": "2026-12-28T14:08:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi-led coalition spokesman Turki al-Malki calls 'misleading' Houthi claims that coalition forces struck the Republican Palace in Sanaa, saying operations will keep targeting only legitimate military objectives.",
+   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يصف بـ«المضللة» ادعاءات الحوثيين أن قوات التحالف استهدفت القصر الجمهوري في صنعاء، مؤكداً أن العمليات ستستمر باستهداف الأهداف العسكرية المشروعة فقط.",
+   "source": {
+    "name": "Arab News",
+    "url": "https://arabnews.com/saudi-arabia/coalition-denies-houthi-claims-of-strike-on-presidential-palace-in-sanaa-3018057"
    }
   },
   {
@@ -1330,30 +1378,6 @@
    "source": {
     "name": "Reuters",
     "url": "https://www.yahoo.com/news/articles/drone-attacks-kuwait-were-launched-171525001.html"
-   }
-  },
-  {
-   "id": "20261225-1538-tanker-hit-off-jubail",
-   "time": "2026-12-25T15:38:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "UKMTO says an unknown projectile struck a tanker 66 nautical miles northeast of Saudi Arabia's Jubail, causing a fire that was put out; all crew are safe.",
-   "ar": "هيئة عمليات التجارة البحرية البريطانية: مقذوف مجهول أصاب ناقلة على بُعد 66 ميلاً بحرياً شمال شرق الجبيل السعودية وأشعل حريقاً جرى إخماده، وجميع أفراد الطاقم بخير.",
-   "source": {
-    "name": "UKMTO via Middle East Eye",
-    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says"
-   }
-  },
-  {
-   "id": "20261225-1526-nato-rutte-finland-eastern-flank",
-   "time": "2026-12-25T15:26:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "NATO Secretary General Mark Rutte says NATO stands in full solidarity with Finland and will keep strengthening its eastern flank, calling the likely Russian missile incursion a dangerous result of Russia's war.",
-   "ar": "الأمين العام لحلف الناتو مارك روته يعلن تضامن الحلف الكامل مع فنلندا ومواصلة تعزيز جناحه الشرقي، واصفاً اختراق صاروخ روسي مرجّح أجواءها بأنه حادث خطير ناتج عن الحرب الروسية.",
-   "source": {
-    "name": "Reuters via Arab News",
-    "url": "https://www.arabnews.pk/world/nato-says-it-will-strengthen-defenses-after-finland-airspace-violation-3011057"
    }
   }
  ]
