@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-28T05:08:05Z",
+ "updated": "2026-12-28T07:08:32Z",
  "items": [
+  {
+   "id": "20261228-0647-iran-army-three-tankers-mines",
+   "time": "2026-12-28T06:47:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's army claims three more tankers caught fire after hitting naval mines east of the Strait of Hormuz overnight, saying they entered a restricted zone with tracking switched off, per state TV IRIB.",
+   "ar": "الجيش الإيراني يزعم أن ثلاث ناقلات إضافية اشتعلت فيها النيران بعد اصطدامها بألغام بحرية شرق مضيق هرمز ليلاً، قائلاً إنها دخلت منطقة محظورة وأنظمة تتبعها مطفأة، بحسب التلفزيون الرسمي.",
+   "source": {
+    "name": "IRIB via ANI",
+    "url": "https://www.tribuneindia.com/news/world/iran-claims-three-more-tankers-catch-fire-near-strait-of-hormuz-after-ignoring-maritime-warnings"
+   }
+  },
+  {
+   "id": "20261228-0632-russia-197-drones-ukraine",
+   "time": "2026-12-28T06:32:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukraine's Air Force says Russia launched 197 Shahed-type drones overnight, 155 of them jet-powered, downing or suppressing 165 by 08:00, with hits recorded at 15 locations.",
+   "ar": "سلاح الجو الأوكراني يقول إن روسيا أطلقت ليلاً 197 مسيّرة من طراز شاهد، بينها 155 نفاثة، وإنه أسقط أو عطّل 165 منها حتى الساعة 08:00، مع تسجيل إصابات في 15 موقعاً.",
+   "source": {
+    "name": "Ukrainian Air Force via Censor.NET",
+    "url": "https://censor.net/en/news/4040869/russian-nighttime-attack-ukrainian-air-defense-shot-down-and-neutralized-165-drones"
+   }
+  },
+  {
+   "id": "20261228-0611-zaporizhzhia-three-killed",
+   "time": "2026-12-28T06:11:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "A Russian overnight strike destroyed a house in Zaporizhzhia's Dniprovskyi district, killing 3 people, and injured a 70-year-old woman in another district, regional military chief Mykhailo Semikin says.",
+   "ar": "ضربة روسية ليلية تدمّر منزلاً في حي دنيبروفسكي في زابوريجيا وتقتل 3 أشخاص، وتصيب امرأة في السبعين في حي آخر، بحسب رئيس الإدارة العسكرية الإقليمية ميخايلو سيميكين.",
+   "source": {
+    "name": "Zaporizhzhia Regional Military Administration via Glavnoe",
+    "url": "https://glavnoe.in.ua/en/news-en/russian-strike-destroys-house-in-zaporizhzhia-killing-three-people"
+   }
+  },
   {
    "id": "20261228-0259-sochi-military-post-strike-reported",
    "time": "2026-12-28T02:59:00Z",
@@ -1294,66 +1330,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://timesofisrael.com/liveblog_entry/settlers-set-fire-to-cars-paint-racist-slogans-in-palestinian-west-bank-village-overnight-reports"
-   }
-  },
-  {
-   "id": "20261225-0651-putin-truce-holding",
-   "time": "2026-12-25T06:51:00Z",
-   "theater": "russia",
-   "status": "confirmed",
-   "en": "Putin says the Christmas ceasefire is being observed by both sides with no strikes deep inside Russia or Ukraine, calling minor violations 'of no significant consequence', per AP.",
-   "ar": "بوتين يقول إنّ هدنة الميلاد يلتزم بها الطرفان من دون ضربات في عمق روسيا أو أوكرانيا، معتبراً أنّ الخروقات الصغيرة «بلا أهمية تُذكر»، بحسب أسوشيتد برس.",
-   "source": {
-    "name": "AP via Euronews",
-    "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
-   }
-  },
-  {
-   "id": "20261225-0615-idf-probe-nimrodi-killed-strike",
-   "time": "2026-12-25T06:15:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "An IDF inquiry finds soldier Tamir Nimrodi, abducted alive by Hamas on 7 October 2023, was most likely killed two days later in an Israeli airstrike on the Gaza building holding him.",
-   "ar": "تحقيق للجيش الإسرائيلي يخلص إلى أن الجندي تامير نمرودي، الذي خطفته حماس حياً في 7 تشرين الأول 2023، قُتل على الأرجح بعد يومين بغارة إسرائيلية على المبنى الذي احتُجز فيه في غزة.",
-   "source": {
-    "name": "Israel National News",
-    "url": "https://www.israelnationalnews.com/news/439529"
-   }
-  },
-  {
-   "id": "20261225-0558-araghchi-hormuz-reopening-conditions",
-   "time": "2026-12-25T05:58:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iranian Foreign Minister Abbas Araghchi says in Uzbekistan that reopening the Strait of Hormuz depends on the United States halting its attacks and ending the war.",
-   "ar": "وزير الخارجية الإيراني عباس عراقجي يقول من أوزبكستان إن إعادة فتح مضيق هرمز مرهونة بوقف الولايات المتحدة هجماتها وإنهاء الحرب.",
-   "source": {
-    "name": "Iran International",
-    "url": "https://www.iranintl.com/en/202612259263"
-   }
-  },
-  {
-   "id": "20261225-0537-zaporizhzhia-516-strikes",
-   "time": "2026-12-25T05:37:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Zaporizhzhia regional official Ivan Fedorov says Russian forces carried out 516 strikes on 47 settlements in the past day, 465 of them by drones, injuring 4 people despite the Christmas truce.",
-   "ar": "قال المسؤول في مقاطعة زابوريجيا إيفان فيدوروف إن القوات الروسية نفّذت 516 ضربة على 47 بلدة خلال اليوم الماضي، منها 465 بمسيّرات، ما أدى إلى إصابة 4 أشخاص رغم هدنة الميلاد.",
-   "source": {
-    "name": "Ukrinform",
-    "url": "https://ukrinform.ua/rubric-regions/4198747-vijska-rf-za-dobu-zavdali-516-udariv-po-zaporizkij-oblasti-cetvero-poranenih.html"
-   }
-  },
-  {
-   "id": "20261225-0515-japan-record-budget-2027",
-   "time": "2026-12-25T05:15:00Z",
-   "theater": "world",
-   "status": "confirmed",
-   "en": "Japan's cabinet approves a record ¥151.7 trillion budget for fiscal 2027, with defence spending at a record ¥13.4 trillion, AFP and Bloomberg report.",
-   "ar": "أقرّت الحكومة اليابانية موازنة قياسية بقيمة 151.7 تريليون ين للسنة المالية 2027، مع إنفاق دفاعي قياسي بقيمة 13.4 تريليون ين، بحسب وكالة فرانس برس وبلومبرغ.",
-   "source": {
-    "name": "AFP via Malay Mail",
-    "url": "https://www.malaymail.com/news/world/2026/12/25/japans-cabinet-approves-record-budget-for-2027-as-takaichi-boosts-defence-amid-regional-frictions/248441"
    }
   }
  ]
