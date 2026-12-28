@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-28T08:08:02Z",
+ "updated": "2026-12-28T09:07:54Z",
  "items": [
+  {
+   "id": "20261228-0903-hamra-grenade-8-isf-hurt",
+   "time": "2026-12-28T09:03:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Lebanon's Internal Security Forces say Hezbollah protesters threw a military grenade at riot police on Beirut's Bliss Street in Hamra on Sunday evening, injuring 8 officers.",
+   "ar": "قوى الأمن الداخلي اللبنانية تقول إن محتجين من حزب الله ألقوا قنبلة يدوية عسكرية على عناصر مكافحة الشغب في شارع بليس بالحمرا مساء الأحد، ما أدى إلى إصابة 8 عناصر.",
+   "source": {
+    "name": "L'Orient Today",
+    "url": "https://today.lorientlejour.com/article/1559006/protestors-grenade-attack-injures-8-isf-officers-in-hamra.html"
+   }
+  },
+  {
+   "id": "20261228-0751-cbs-cuba-op-limited",
+   "time": "2026-12-28T07:51:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "CBS News, citing two US officials, says the strike on Cuba was a limited operation hitting 4 warehouse units, with no further strikes planned, and Cuban officials were told it was localised.",
+   "ar": "شبكة CBS نقلاً عن مسؤولَين أميركيَين: الضربة على كوبا عملية محدودة استهدفت 4 وحدات مستودعات ولا ضربات إضافية مقررة، وأُبلغ المسؤولون الكوبيون بأنها موضعية.",
+   "source": {
+    "name": "CBS News via ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+   }
+  },
   {
    "id": "20261228-0744-iran-condemns-us-strike-cuba",
    "time": "2026-12-28T07:44:00Z",
@@ -11,6 +35,18 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://timesofisrael.com/liveblog_entry/iran-condemns-us-attack-on-cuba"
+   }
+  },
+  {
+   "id": "20261228-0742-hegseth-cuba-drones-f35",
+   "time": "2026-12-28T07:42:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "Defense Secretary Pete Hegseth says F-35-led US strikes in Havana destroyed Cuban air and sea attack drones and warns any retaliation will be met with 'overwhelming force'.",
+   "ar": "وزير الدفاع الأميركي بيت هيغسيث يقول إن ضربات أميركية بقيادة مقاتلات F-35 في هافانا دمّرت مسيّرات كوبية هجومية جوية وبحرية، محذّراً من أن أي رد سيُقابَل بـ«قوة ساحقة».",
+   "source": {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
    }
   },
   {
@@ -1318,30 +1354,6 @@
    "source": {
     "name": "Kyiv Independent",
     "url": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/"
-   }
-  },
-  {
-   "id": "20261225-0842-rai-homily-protests-condemned",
-   "time": "2026-12-25T08:42:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Maronite Patriarch Bechara al-Rai tells Hezbollah in his Christmas Day homily at Bkerke, with President Aoun present, that daily protests disrupting public life are 'rejected and condemned' and attacks on the state forbidden.",
-   "ar": "البطريرك الماروني بشارة الراعي يقول لحزب الله في عظة قداس الميلاد في بكركي، بحضور الرئيس عون، إن التظاهر اليومي الذي يعطّل الحياة العامة «مرفوض ومُدان» والتطاول على الدولة ممنوع.",
-   "source": {
-    "name": "Annahar",
-    "url": "https://www.annahar.com/lebanon/378199/%D8%A7%D9%84%D8%B1%D8%A7%D8%B9%D9%8A-%D9%85%D9%86-%D8%A8%D9%83%D8%B1%D9%83%D9%8A-%D9%84%D9%80%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%AA%D8%B7%D8%A7%D9%88%D9%84-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%85%D9%85%D9%86%D9%88%D8%B9-%D9%88%D8%A7%D9%84%D8%AA%D8%B8%D8%A7%D9%87%D8%B1-%D8%A7%D9%84%D8%B0%D9%8A-%D9%8A%D8%B9%D8%B7%D9%84-%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%85%D8%B1%D9%81%D9%88%D8%B6-%D9%88%D9%85%D8%AF%D8%A7%D9%86"
-   }
-  },
-  {
-   "id": "20261225-0823-riyadh-houthi-drone-intercepted",
-   "time": "2026-12-25T08:23:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi-led coalition spokesman Turki al-Malki says Saudi air defences intercepted and destroyed a Houthi drone launched toward the Riyadh region on Friday.",
-   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يعلن أن الدفاعات الجوية السعودية اعترضت ودمّرت يوم الجمعة مسيّرة حوثية أُطلقت باتجاه منطقة الرياض.",
-   "source": {
-    "name": "Saudi-led coalition via Al Arabiya",
-    "url": "https://english.alarabiya.net/News/middle-east/2026/12/25/saudi-air-defenses-intercept-houthi-drone-as-coalition-releases-taiz-strike-footage"
    }
   }
  ]
