@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-28T07:08:32Z",
+ "updated": "2026-12-28T08:08:02Z",
  "items": [
+  {
+   "id": "20261228-0744-iran-condemns-us-strike-cuba",
+   "time": "2026-12-28T07:44:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iran's Foreign Ministry condemns the US strike on Cuba as proof of Washington's 'aggressive and law-breaking approach', state media report.",
+   "ar": "وزارة الخارجية الإيرانية تدين الضربة الأميركية على كوبا وتعتبرها دليلاً على «النهج العدواني والخارج على القانون» لواشنطن، بحسب الإعلام الرسمي.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://timesofisrael.com/liveblog_entry/iran-condemns-us-attack-on-cuba"
+   }
+  },
+  {
+   "id": "20261228-0708-us-precision-strike-havana",
+   "time": "2026-12-28T07:08:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "President Trump says the US military launched a 'precision strike' destroying a military facility and naval shipyard in Havana he says built and tested attack drones, warning of a 'much more powerful' attack.",
+   "ar": "الرئيس ترامب يعلن أن الجيش الأميركي نفّذ «ضربة دقيقة» دمّرت منشأة عسكرية وحوض بناء سفن في هافانا يقول إنها تصنّع مسيّرات هجومية وتختبرها، محذّراً من هجوم «أقوى بكثير».",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/trump-says-us-launched-precision-strike-against-sites-in-cuba"
+   }
+  },
   {
    "id": "20261228-0647-iran-army-three-tankers-mines",
    "time": "2026-12-28T06:47:00Z",
@@ -83,6 +107,30 @@
    "source": {
     "name": "Republic Electoral Commission of Serbia",
     "url": "https://www.rik.parlament.gov.rs/542645/rezultati/"
+   }
+  },
+  {
+   "id": "20261227-2312-coalition-intercepts-three-houthi-drones",
+   "time": "2026-12-27T23:12:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi-led coalition spokesman Turki al-Malki says air defences intercepted and destroyed 3 Houthi drones launched at Saudi Arabia, two aimed at the western regions and one at Riyadh.",
+   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يقول إن الدفاعات الجوية اعترضت ودمّرت 3 مسيّرات حوثية أُطلقت نحو السعودية، اثنتان باتجاه المناطق الغربية وواحدة باتجاه الرياض.",
+   "source": {
+    "name": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-three-houthi-drones-launched"
+   }
+  },
+  {
+   "id": "20261227-2152-tanker-hit-off-khasab",
+   "time": "2026-12-27T21:52:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "UKMTO says an unknown projectile struck a tanker 18 nautical miles northeast of Oman's Khasab in the Strait of Hormuz; all crew are reported safe.",
+   "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إن مقذوفاً مجهولاً أصاب ناقلة على بعد 18 ميلاً بحرياً شمال شرق خصب العُمانية في مضيق هرمز، وأفراد الطاقم جميعهم بخير.",
+   "source": {
+    "name": "Reuters via GMA News",
+    "url": "https://www.gmanetwork.com/news/topstories/world/1013877/tanker-struck-by-unknown-projectile-off-oman-s-khasab-ukmto-says/story/"
    }
   },
   {
@@ -1294,42 +1342,6 @@
    "source": {
     "name": "Saudi-led coalition via Al Arabiya",
     "url": "https://english.alarabiya.net/News/middle-east/2026/12/25/saudi-air-defenses-intercept-houthi-drone-as-coalition-releases-taiz-strike-footage"
-   }
-  },
-  {
-   "id": "20261225-0805-aoun-taif-red-line",
-   "time": "2026-12-25T08:05:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "President Joseph Aoun says at Bkerke on Christmas Day that the Taif Agreement is a 'red line' and that Lebanon is open to unconditional dialogue within constitutional institutions.",
-   "ar": "الرئيس جوزاف عون يقول من بكركي يوم الميلاد إن اتفاق الطائف «خط أحمر» وإن لبنان منفتح على الحوار بلا شروط تحت سقف المؤسسات الدستورية.",
-   "source": {
-    "name": "LBCI",
-    "url": "https://www.lbcgroup.tv/news/lebanon/974285/عون-قبيل-قداس-الميلاد-في-بكركي-الطائف-خط-أحمر-ونحن-منفتحون-على-كل-حوار/ar"
-   }
-  },
-  {
-   "id": "20261225-0737-irgc-oil-gas-halt-warning",
-   "time": "2026-12-25T07:37:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iran's Revolutionary Guards say in a Christmas message to Americans that renewed strikes on Iran would halt the region's 25 million barrels a day of oil output for up to three years.",
-   "ar": "الحرس الثوري الإيراني يقول في رسالة ميلادية إلى الأميركيين إن تجدّد الضربات على إيران سيوقف إنتاج المنطقة البالغ 25 مليون برميل نفط يومياً لمدة قد تصل إلى ثلاث سنوات.",
-   "source": {
-    "name": "Rudaw",
-    "url": "https://www.rudaw.net/english/categories/iran/1080768/iran-s-irgc-threatens-to-cripple-middle-east-oil-gas-production-in-christmas-message"
-   }
-  },
-  {
-   "id": "20261225-0735-majdal-bani-fadil-cars-torched",
-   "time": "2026-12-25T07:35:00Z",
-   "theater": "mideast",
-   "status": "reported",
-   "en": "Settlers set fire to 5 cars and sprayed racist slogans overnight in the West Bank village of Majdal Bani Fadil, south of Nablus, per Palestinian media cited by the Times of Israel.",
-   "ar": "مستوطنون يحرقون 5 سيارات ويخطّون شعارات عنصرية ليلاً في قرية مجدل بني فاضل جنوب نابلس في الضفة الغربية، بحسب وسائل إعلام فلسطينية نقلت عنها تايمز أوف إسرائيل.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://timesofisrael.com/liveblog_entry/settlers-set-fire-to-cars-paint-racist-slogans-in-palestinian-west-bank-village-overnight-reports"
    }
   }
  ]
