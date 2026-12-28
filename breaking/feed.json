@@ -1,16 +1,40 @@
 {
- "updated": "2026-12-28T00:07:07Z",
+ "updated": "2026-12-28T03:07:51Z",
  "items": [
+  {
+   "id": "20261228-0000-smolensk-aviation-plant-strike",
+   "time": "2026-12-28T00:00:00Z",
+   "theater": "russia",
+   "status": "reported",
+   "en": "A missile strike attributed to Ukraine set off a large fire at the Smolensk Aviation Plant in western Russia overnight, Russian monitoring channels report, per the Kyiv Independent; Russian officials have not confirmed it.",
+   "ar": "ضربة صاروخية منسوبة إلى أوكرانيا أشعلت حريقاً كبيراً في مصنع سمولينسك للطيران غرب روسيا ليلاً، بحسب قنوات رصد روسية نقلت عنها كييف إندبندنت، من دون تأكيد من المسؤولين الروس.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/"
+   }
+  },
   {
    "id": "20261227-2359-dahiyeh-strikes-reported-idf-denies",
    "time": "2026-12-27T23:59:00Z",
    "theater": "lebanon",
    "status": "reported",
-   "en": "Two Lebanese security sources tell Reuters three Israeli strikes hit Beirut's southern suburbs early Monday; Israel's army denies striking the Beirut area, per Israel's N12.",
-   "ar": "مصدران أمنيان لبنانيان يقولان لرويترز إن ثلاث غارات إسرائيلية استهدفت الضاحية الجنوبية لبيروت فجر الاثنين، فيما ينفي الجيش الإسرائيلي تنفيذ أي ضربة في منطقة بيروت، بحسب القناة 12 الإسرائيلية.",
+   "en": "Hezbollah MP Ibrahim al-Moussawi says the three overnight blasts in Beirut's southern suburbs were a chemical fire in a shoe factory with no injuries, after Lebanese security sources reported Israeli strikes; Israel denies striking.",
+   "ar": "النائب في حزب الله إبراهيم الموسوي يقول إن الانفجارات الثلاثة ليلاً في الضاحية الجنوبية لبيروت ناجمة عن حريق بتفاعل كيميائي في مصنع أحذية من دون إصابات، بعدما تحدثت مصادر أمنية لبنانية عن غارات إسرائيلية نفتها إسرائيل.",
    "source": {
-    "name": "Reuters via The Jerusalem Post",
-    "url": "https://www.jpost.com/israel-news/defense-news/article-919538"
+    "name": "Asharq Al-Awsat",
+    "url": "https://english.aawsat.com/arab-world/5357570-explosions-shoe-factory%C2%A0spark-panic-beirut%E2%80%99s-southern-suburbs"
+   }
+  },
+  {
+   "id": "20261227-2344-serbia-saicic-partial-count",
+   "time": "2026-12-27T23:44:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "Serbia's electoral commission partial count gives student-backed candidate Radomir Saičić 84.12% in the presidential election with 88.18% of polling stations processed, against 8.89% for Ivica Dačić.",
+   "ar": "الفرز الجزئي للجنة الانتخابية في صربيا يمنح المرشح المدعوم من الحركة الطلابية رادومير سايتشيتش 84.12% في الانتخابات الرئاسية بعد احتساب 88.18% من مراكز الاقتراع، مقابل 8.89% لإيفيتسا داتشيتش.",
+   "source": {
+    "name": "Republic Electoral Commission of Serbia",
+    "url": "https://www.rik.parlament.gov.rs/542645/rezultati/"
    }
   },
   {
@@ -1306,30 +1330,6 @@
    "source": {
     "name": "Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-25/trump-says-ukraine-will-get-us-air-defense-interceptors-soon"
-   }
-  },
-  {
-   "id": "20261225-0237-hague-tribunal-us-pay-iran",
-   "time": "2026-12-25T02:37:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's presidential legal affairs office says the Iran-US Claims Tribunal in The Hague ordered the United States to pay Iran $228.5 million over pre-1979 defence contracts.",
-   "ar": "مكتب الشؤون القانونية في الرئاسة الإيرانية يقول إن محكمة المطالبات الإيرانية الأميركية في لاهاي ألزمت الولايات المتحدة بدفع 228.5 مليون دولار لإيران عن عقود دفاعية سابقة لعام 1979.",
-   "source": {
-    "name": "Press TV",
-    "url": "https://www.presstv.co.uk/Detail/2026/12/25/784006/hague-based-tribunal-orders-us-to-pay-iran-228-million-plus-in-compensation"
-   }
-  },
-  {
-   "id": "20261225-0032-bessent-irgc-mines-lying",
-   "time": "2026-12-25T00:32:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "US Treasury Secretary Scott Bessent says the IRGC is 'lying' about tankers hitting mines in Hormuz, after Iran's army claimed two more tankers caught fire, raising its count to 14 in two days.",
-   "ar": "وزير الخزانة الأميركي سكوت بيسنت يقول إن الحرس الثوري «يكذب» بشأن ارتطام ناقلات بألغام في هرمز، بعدما زعم الجيش الإيراني اشتعال ناقلتين إضافيتين، ليرتفع العدد بحسبه إلى 14 خلال يومين.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
    }
   }
  ]
