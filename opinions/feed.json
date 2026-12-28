@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:25:45Z",
+ "updated": "2026-12-28T05:25:32Z",
  "writers": [
   {
    "slug": "aaron-t-walter",
@@ -334,6 +334,14 @@
    }
   },
   {
+   "slug": "asaad-abboud",
+   "name": {
+    "en": "Asaad Abboud",
+    "ar": "أسعد عبود"
+   },
+   "role": {}
+  },
+  {
    "slug": "assaf-orion",
    "name": {
     "en": "Assaf Orion",
@@ -556,6 +564,17 @@
    "role": {
     "en": "Senior researcher, Iran and the Shia Axis programme, Institute for National Security Studies (INSS)",
     "ar": "باحث أول في برنامج إيران والمحور الشيعي، معهد دراسات الأمن القومي"
+   }
+  },
+  {
+   "slug": "daoud-kuttab",
+   "name": {
+    "en": "Daoud Kuttab",
+    "ar": "داود كتّاب"
+   },
+   "role": {
+    "en": "Palestinian journalist; former Ferris Professor of Journalism, Princeton University",
+    "ar": "صحافي فلسطيني، وأستاذ الصحافة السابق في جامعة برينستون (كرسي فيريس)"
    }
   },
   {
@@ -1372,6 +1391,25 @@
    }
   },
   {
+   "slug": "radwan-akil",
+   "name": {
+    "en": "Radwan Akil",
+    "ar": "رضوان عقيل"
+   },
+   "role": {}
+  },
+  {
+   "slug": "radwan-al-sayed",
+   "name": {
+    "en": "Radwan Al-Sayed",
+    "ar": "رضوان السيد"
+   },
+   "role": {
+    "en": "Professor of Islamic Studies, Mohamed bin Zayed University for Humanities",
+    "ar": "أستاذ الدراسات الإسلامية في جامعة محمد بن زايد للعلوم الإنسانية"
+   }
+  },
+  {
    "slug": "radwan-al-sayyid",
    "name": {
     "en": "Radwan al-Sayyid",
@@ -1628,6 +1666,17 @@
    }
   },
   {
+   "slug": "tim-black",
+   "name": {
+    "en": "Tim Black",
+    "ar": "تيم بلاك"
+   },
+   "role": {
+    "en": "Associate editor, spiked",
+    "ar": "مساعد رئيس تحرير مجلة سبايكد"
+   }
+  },
+  {
    "slug": "timur-zaripov",
    "name": {
     "en": "Timur Zaripov",
@@ -1680,6 +1729,25 @@
    }
   },
   {
+   "slug": "uriel-lynn",
+   "name": {
+    "en": "Uriel Lynn",
+    "ar": "أوريئيل لين"
+   },
+   "role": {
+    "en": "Attorney",
+    "ar": "محامٍ"
+   }
+  },
+  {
+   "slug": "venus-baban",
+   "name": {
+    "en": "Venus Baban",
+    "ar": "فينوس بابان"
+   },
+   "role": {}
+  },
+  {
    "slug": "yaakov-katz",
    "name": {
     "en": "Yaakov Katz",
@@ -1719,6 +1787,14 @@
     "en": "Professor, Harry Radzyner Law School, Reichman University; Laurance S. Rockefeller Visiting Professor, Princeton University",
     "ar": "أستاذ في كلية هاري رادزينر للحقوق بجامعة رايخمان، وأستاذ زائر في جامعة برينستون"
    }
+  },
+  {
+   "slug": "yaron-dekel",
+   "name": {
+    "en": "Yaron Dekel",
+    "ar": "يارون ديكل"
+   },
+   "role": {}
   },
   {
    "slug": "yitzhak-brick",
@@ -1785,6 +1861,256 @@
   }
  ],
  "items": [
+  {
+   "id": "20261228-the-national-editorial-lebanon-must-not-held-hostage-hezbollah-israel",
+   "slug": "the-national-editorial-lebanon-must-not-held-hostage-hezbollah-israel",
+   "date": "2026-12-28",
+   "writer": "the-national-editorial",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "en",
+   "title": {
+    "en": "Lebanon must not be held hostage by Hezbollah or Israel",
+    "ar": "يجب ألّا يبقى لبنان رهينة لحزب الله أو لإسرائيل"
+   },
+   "outlet": {
+    "en": "The National",
+    "ar": "ذا ناشونال"
+   },
+   "url": "https://www.thenationalnews.com/opinion/editorial/2026/12/28/lebanon-hezbollah-israel-beirut/",
+   "summary": {
+    "en": "The National's editorial argues that while nearly every regional and international actor calls for stability and sovereignty in Lebanon, two actors, Hezbollah and Israel, work against both and undermine confidence in the country's institutions.\n\nFor most of December, it says, Hezbollah mobilised supporters to block roads and the entrances of government buildings, including the central bank, paralysing Beirut in order to shield 13 of its members from the Judicial Council in an explosives case that the paper calls an important precedent for holding the group to account. Officials described the campaign as blackmail, and after an Israeli strike killed the group's military chief, Hezbollah used it as a pretext to escalate, cutting roads and briefly shutting Beirut's airport, spreading fear and disruption for Lebanese of every affiliation.\n\nIsraeli military action authorised by Prime Minister Gadi Eisenkot, the editorial argues, hands Hezbollah excuses to keep up its disruption, delay political progress, resist disarmament and push back against the proceedings over the explosives lorry seized on 5 October. It concludes that the Lebanese government must hold firm, that the international community should support state institutions, press Israel to respect Lebanon's sovereignty and insist that Hezbollah comply with state decisions on its weapons, and that decisions on war and peace must rest solely with the Lebanese state.",
+    "ar": "ترى افتتاحية «ذا ناشونال» أنّه فيما يدعو كلّ الفاعلين الإقليميين والدوليين تقريباً إلى الاستقرار والسيادة في لبنان، يعمل طرفان، حزب الله وإسرائيل، ضدّ الأمرين معاً ويقوّضان الثقة بمؤسسات البلاد.\n\nوتقول إنّ حزب الله حشد أنصاره طوال معظم كانون الأول لقطع الطرق وإغلاق مداخل المباني الحكومية، ومنها المصرف المركزي، فشلّ بيروت لحماية 13 من عناصره من المثول أمام المجلس العدلي في قضية متفجرات تعدّها الصحيفة سابقة مهمّة في محاسبة الحزب. ووصف مسؤولون هذه الحملة بالابتزاز، وبعد أن قتلت غارة إسرائيلية قائد الحزب العسكري اتّخذها الحزب ذريعة للتصعيد، فقطع الطرق وأغلق مطار بيروت مؤقتاً، ناشراً الخوف والاضطراب بين اللبنانيين على اختلاف انتماءاتهم.\n\nوترى الافتتاحية أنّ العمليات العسكرية الإسرائيلية التي أجازها رئيس الحكومة غادي آيزنكوت تمنح الحزب ذرائع لمواصلة التعطيل وتأخير التقدّم السياسي ومقاومة نزع السلاح والتصدّي للإجراءات القضائية في قضية شاحنة المتفجرات التي ضُبطت في 5 تشرين الأول. وتخلص إلى أنّ على الحكومة اللبنانية الثبات، وعلى المجتمع الدولي دعم مؤسسات الدولة والضغط على إسرائيل لاحترام سيادة لبنان والإصرار على التزام الحزب قرارات الدولة بشأن سلاحه، وأنّ قرار الحرب والسلم يجب أن يعود إلى الدولة اللبنانية وحدها."
+   }
+  },
+  {
+   "id": "20261227-yaron-dekel-time-step-out-netanyahu-shadow",
+   "slug": "yaron-dekel-time-step-out-netanyahu-shadow",
+   "date": "2026-12-27",
+   "writer": "yaron-dekel",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "It is time to step out of Netanyahu's shadow",
+    "ar": "حان الوقت للخروج من ظلّ نتنياهو"
+   },
+   "outlet": {
+    "en": "Ynet",
+    "ar": "واي نت"
+   },
+   "url": "https://www.ynet.co.il/news/article/s10os9aw7e",
+   "summary": {
+    "en": "Yaron Dekel argues that Netanyahu's focus on Iran has shaped the whole country's thinking, so that when Prime Minister Gadi Eisenkot flew to Florida to meet President Trump, Iran was the only word reporters repeated. Eisenkot's visible discomfort in a suit and tie, he says, is beside the point; the real question is whether he brings a new Iran plan.\n\nEisenkot, he writes, knows that regimes are not toppled from the air, and that without a credible internal opposition or ground forces a third round would likely leave the same problems of enriched uranium and production capacity unresolved. Not bound by Netanyahu's agenda, he can take another path: Saudi Arabia, which has cooled on normalisation, could warm again if Trump and Crown Prince Mohammed bin Salman want it, and a White House peace ceremony would give Trump the legacy he seeks while sending a message to Iran and undercutting Hamas.\n\nThat would require Trump to ask the Saudis to accept a commitment Netanyahu made under the 20-point Gaza plan, including a possible path to Palestinian statehood, which Likud may resist. Eisenkot, he concludes, will be judged on making Israel safer, and a full peace with Saudi Arabia could be his strongest card.",
+    "ar": "يرى يارون ديكل أنّ تركيز نتنياهو على إيران طبع تفكير البلاد كلّها، حتى إنّ إيران كانت الكلمة الوحيدة التي ردّدها الصحافيون حين طار رئيس الحكومة غادي آيزنكوت إلى فلوريدا للقاء الرئيس ترامب. ويقول إنّ ارتباك آيزنكوت الظاهر بالبزّة وربطة العنق ليس المسألة؛ فالسؤال الحقيقي هو هل يحمل خطة جديدة تجاه إيران.\n\nويكتب أنّ آيزنكوت يعرف أنّ الأنظمة لا تسقط من الجو، وأنّ جولة ثالثة، في غياب معارضة داخلية ذات صدقية أو قوات برية، ستترك على الأرجح مشكلتي اليورانيوم المخصّب والقدرة الإنتاجية بلا حلّ. وبما أنّه غير مقيّد بأجندة نتنياهو، يمكنه سلوك طريق آخر: فالسعودية التي فترت حماستها للتطبيع قد تعود إليه إذا أراد ترامب ووليّ العهد الأمير محمد بن سلمان ذلك، واحتفال سلام في البيت الأبيض يمنح ترامب الإرث الذي يطلبه ويوجّه رسالة إلى إيران ويضعف حماس.\n\nويتطلّب ذلك أن يطلب ترامب من السعوديين قبول التزام قطعه نتنياهو في خطة غزة ذات النقاط العشرين، ومنه مسار محتمل نحو دولة فلسطينية، قد يعارضه الليكود. ويخلص إلى أنّ آيزنكوت سيُحاسب على جعل إسرائيل أكثر أمناً، وأنّ سلاماً كاملاً مع السعودية قد يكون أقوى أوراقه."
+   },
+   "orig_title": "הגיעה העת לצאת מהצל של נתניהו",
+   "quote": {
+    "text": "הסכם שלום מלא ושלם עם סעודיה יכול להיות הקלף החזק והמנצח של גדי איזנקוט.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261227-venus-baban-when-nationalism-becomes-accusation-court-patriotism",
+   "slug": "venus-baban-when-nationalism-becomes-accusation-court-patriotism",
+   "date": "2026-12-27",
+   "writer": "venus-baban",
+   "type": "opinion",
+   "theater": "iraq",
+   "lang": "ar",
+   "title": {
+    "en": "When nationalism becomes an accusation, in the court of patriotism",
+    "ar": "حين تصبح القومية تُهمةً.. في محكمة الوطنية"
+   },
+   "outlet": {
+    "en": "Shafaq News",
+    "ar": "شفق نيوز"
+   },
+   "url": "https://shafaq.com/ar/%D9%85%D9%82%D9%80%D8%A7%D9%84%D8%A7%D8%AA/%D8%AD%D9%8A%D9%86-%D8%AA%D8%B5%D8%A8%D8%AD-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A%D8%A9-%D8%AA-%D9%87%D9%85%D8%A9-%D9%81%D9%8A-%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9",
+   "summary": {
+    "en": "Venus Baban argues that Kurdish fear of the present comes from memory: telling Kurds to be Iraqi first, as if being Kurdish were a charge to apologise for, recalls the old slogan of the one Arab nation, which she calls a guide to repression linked to Anfal, Halabja and the southern marshes.\n\nThe label has changed but not the logic, she writes: Iraqi nationalism is now used as a whip rather than a shelter, whereas in a federal democracy identity is not left at the door and federalism is a contract under which no one must deny their roots to belong. Managing budgets and powers outside federal consensus, or bypassing the guarantees of the 2005 constitution, especially Articles 117 and 140, would open a dangerous gap between text and practice and empty federalism of meaning for every community.\n\nThe lowering of the Kurdistan flag in Kirkuk, she argues, is a test of whether partners still honour the constitutional contract; internal rifts open the door to foreign agendas, and sovereignty in a plural state collapses from within when belonging becomes coercion. She concludes that no one should have to shed an identity to prove patriotism, and that Iraq must live as a partnership that respects every nationality or risk losing its cohesion.",
+    "ar": "ترى فينوس بابان أنّ خوف الكورد من الحاضر نابع من الذاكرة: فمطالبتهم بأن يكونوا عراقيين أولاً، كأنّ الكوردية تهمة تستوجب الاعتذار، تستعيد شعار الأمة العربية الواحدة الذي تصفه بدليل للقمع ارتبط بالأنفال وحلبجة وأهوار الجنوب.\n\nوتكتب أنّ التسمية تغيّرت والمنطق لم يتغيّر، فالقومية العراقية تُستعمل اليوم سوطاً لا ملاذاً، بينما الهوية في الديمقراطية الاتحادية لا تُترك عند الباب، والفدرالية عقد لا يُطلب فيه من أحد إنكار جذوره كي ينتمي. وإدارة الموازنات والصلاحيات خارج التوافق الاتحادي، أو تجاوز ضمانات دستور 2005، ولا سيما المادتين 117 و140، تفتح فجوة خطرة بين النص والممارسة وتفرغ الفدرالية من معناها لجميع المكوّنات.\n\nوترى أنّ إنزال علم كوردستان في كركوك اختبار لمدى التزام الشركاء العقد الدستوري، وأنّ الشروخ الداخلية تفتح الباب للأجندات الخارجية، وأنّ السيادة في الدولة التعدّدية تنهار من الداخل حين يصبح الانتماء إكراهاً. وتخلص إلى أنّ أحداً لا ينبغي أن يتخلّى عن هويته ليثبت وطنيته، وأنّ على العراق أن يعيش شراكةً تحترم كلّ القوميات أو يخاطر بفقدان تماسكه."
+   },
+   "quote": {
+    "text": "لا يمكنك أن تكون عراقياً صادقاً إن لم تكن أولاً كوردياً أصيلاً أو عربياً حراً أو تركمانياً محفوظ الكرامة",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261227-uriel-lynn-next-conception-born-lessons-7-october",
+   "slug": "uriel-lynn-next-conception-born-lessons-7-october",
+   "date": "2026-12-27",
+   "writer": "uriel-lynn",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "The next conception may be born precisely out of the lessons of 7 October",
+    "ar": "قد يولد «المفهوم» التالي تحديداً من دروس السابع من أكتوبر"
+   },
+   "outlet": {
+    "en": "Maariv",
+    "ar": "معاريف"
+   },
+   "url": "https://www.maariv.co.il/news/opinions/article-1402658",
+   "summary": {
+    "en": "Uriel Lynn argues that the state commission of inquiry into the 7 October massacre must be established immediately, because the bereaved families demanded it and deserve answers from the state.\n\nIts core question, he writes, is how the army repeated the errors of 1973, distorted conceptions and faulty intelligence assessments. He rejects the charge that nothing was learned: organisations build shared assumptions from known facts and people act on them, a dynamic that reproduces the same errors even after past mistakes are studied. The commission should therefore explain how to protect security when no threat appears, since intelligence assessments can no longer be relied on.\n\nHe warns that assigning personal responsibility will delay the report, because those named must be given time to defend themselves, and findings could seriously harm their futures even though the commission is not a criminal body. In a second stage, he argues, it should establish who decided to remove weapons from the standby squads of the Gaza-border communities, which he calls a deliberate command decision that no army review has addressed, and examine the army's principles on self-defence for non-combat soldiers, citing the observers at Nahal Oz who were left without weapons.",
+    "ar": "يرى أوريئيل لين أنّ لجنة التحقيق الرسمية في مجزرة السابع من أكتوبر يجب أن تُشكَّل فوراً، لأنّ العائلات الثكلى طالبت بها وتستحق أجوبة من الدولة.\n\nويكتب أنّ سؤالها الجوهري هو كيف كرّر الجيش أخطاء 1973: المفاهيم المشوّهة والتقديرات الاستخبارية الخاطئة. ويرفض القول إنّ شيئاً لم يُتعلَّم؛ فالمؤسسات تبني افتراضات مشتركة من وقائع معروفة ويتصرّف الناس بناءً عليها، وهذه الدينامية تعيد إنتاج الأخطاء نفسها حتى بعد دراسة أخطاء الماضي. لذلك على اللجنة أن تشرح كيف يُحمى الأمن حين لا يبدو أيّ تهديد، إذ لم يعد ممكناً الاعتماد على التقديرات الاستخبارية.\n\nويحذّر من أنّ تحديد المسؤولية الشخصية سيؤخّر التقرير، لأنّ من تشملهم يجب أن يُمنحوا وقتاً للدفاع عن أنفسهم، وقد تضرّ الخلاصات بمستقبلهم ضرراً بالغاً رغم أنّ اللجنة ليست هيئة جنائية. ويرى أنّ عليها، في مرحلة ثانية، أن تحدّد من قرّر سحب السلاح من فرق الاستنفار في مستوطنات غلاف غزة، وهو ما يعدّه قراراً قيادياً متعمّداً لم يتناوله أيّ تحقيق عسكري، وأن تدرس مبادئ الجيش في الدفاع الذاتي للجنود غير المقاتلين، مستشهداً بالمراقبات في ناحل عوز اللواتي تُركن بلا سلاح."
+   },
+   "orig_title": "הקונספציה הבאה עלולה להיוולד דווקא מתוך לקחי 7 באוקטובר"
+  },
+  {
+   "id": "20261227-tim-black-woke-betrayal-iranian-protesters",
+   "slug": "tim-black-woke-betrayal-iranian-protesters",
+   "date": "2026-12-27",
+   "writer": "tim-black",
+   "type": "opinion",
+   "theater": "iran",
+   "lang": "en",
+   "title": {
+    "en": "The woke betrayal of the Iranian protesters",
+    "ar": "خيانة «اليقظين» للمحتجّين الإيرانيين"
+   },
+   "outlet": {
+    "en": "spiked",
+    "ar": "سبايكد"
+   },
+   "url": "https://www.spiked-online.com/2026/12/27/the-woke-betrayal-of-the-iranian-protesters/",
+   "summary": {
+    "en": "Tim Black argues that when hundreds of thousands of Iranians took to the streets in early 2026, much of the Western progressive left stayed silent, with no solidarity marches or statements.\n\nHe traces the protests from a small demonstration by Tehran bazaar merchants over the currency collapse in late December 2025 to unrest in all 31 provinces, with crowds calling for the end of the Islamic Republic and attacking state buildings in a movement that crossed social classes. Mainstream Western coverage, he writes, was weak or regime-friendly until Donald Trump intervened on 2 January, and radical left outlets ignored the protests as they had in 2019 and 2022-23.\n\nWhen the regime cut communications on 8 January and used lethal force over consecutive nights, with death tolls disputed between the government's figure and far higher estimates, progressives still did not respond, and some blamed Israel. After Khamenei was killed in a US-Israeli strike on 28 February, he says, some leftists backed the regime and mourned him; he accepts that opposing the war is legitimate but argues this went further, citing campus vigils, marches under the Islamic Republic's flag and attacks on academics who criticised the regime. He concludes that progressive anti-Westernism led it to side with the protesters' killers, a lasting shame.",
+    "ar": "يرى تيم بلاك أنّه حين نزل مئات آلاف الإيرانيين إلى الشوارع مطلع 2026، التزم جزء كبير من اليسار التقدّمي الغربي الصمت، فلا مسيرات تضامن ولا بيانات.\n\nويتتبّع الاحتجاجات من تظاهرة صغيرة لتجّار بازار طهران بسبب انهيار العملة أواخر كانون الأول 2025 إلى اضطرابات عمّت المحافظات الـ31، رفعت فيها الحشود شعار إنهاء الجمهورية الإسلامية وهاجمت مبانيَ حكومية في حركة عابرة للطبقات. ويكتب أنّ التغطية الغربية السائدة كانت ضعيفة أو متساهلة مع النظام إلى أن تدخّل دونالد ترامب في 2 كانون الثاني، وأنّ منابر اليسار الراديكالي تجاهلت الاحتجاجات كما فعلت في 2019 و2022-2023.\n\nوحين قطع النظام الاتصالات في 8 كانون الثاني واستخدم القوة المميتة ليالي متتالية، مع خلاف على أعداد القتلى بين رقم الحكومة وتقديرات أعلى بكثير، ظلّ التقدّميون صامتين، بل حمّل بعضهم إسرائيل المسؤولية. ويقول إنّه بعد مقتل خامنئي في ضربة أميركية ـ إسرائيلية في 28 شباط، أيّد بعض اليساريين النظام ورثوه؛ ويقرّ بأنّ معارضة الحرب مشروعة لكنّه يرى أنّ الأمر تجاوز ذلك، مستشهداً بوقفات في الجامعات ومسيرات تحت علم الجمهورية الإسلامية وهجمات على أكاديميين انتقدوا النظام. ويخلص إلى أنّ عداء التقدّميين للغرب قادهم إلى الوقوف مع قتلة المحتجّين، وهو عار دائم."
+   }
+  },
+  {
+   "id": "20261227-radwan-al-sayed-new-year-tense-ambiguity",
+   "slug": "radwan-al-sayed-new-year-tense-ambiguity",
+   "date": "2026-12-27",
+   "writer": "radwan-al-sayed",
+   "type": "opinion",
+   "theater": "gulf",
+   "lang": "ar",
+   "title": {
+    "en": "The new year and tense ambiguity",
+    "ar": "العام الجديد.. والغموضُ المتوتر"
+   },
+   "outlet": {
+    "en": "Al-Ittihad",
+    "ar": "الاتحاد"
+   },
+   "url": "https://www.aletihad.ae/opinion/4714348/%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF---%D9%88%D8%A7%D9%84%D8%BA%D9%85%D9%88%D8%B6-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%AA%D8%B1",
+   "summary": {
+    "en": "Radwan Al-Sayed argues that the crisis between the Trump administration and Iran's leadership is unpredictable. Trump's statements swing between war and peace, especially since the Republicans lost the midterms, but his consistent line is a tighter blockade of Hormuz and Iranian oil exports, economic pressure on Iran, pushing back its influence in Iraq and Lebanon, and support for regional states' defences.\n\nIran, he writes, complains of the blockade but answers mainly with threats against the United States, Europe and the region, claims of dangerous new weapons and harassment of the Gulf states, while clinging to its seven-point initiative for indirect talks as Pakistani and Qatari mediation fades. He cites Houthi attacks on Saudi Arabia and government-held Yemen, attacks on Kuwait by Iran and Kataib Hezbollah, assassinations inside Iran and Iraq, US strikes in Jurf al-Sakhar that embarrass Prime Minister al-Zaidi, and Iranian attacks on Iraqi tankers at Basra, and asks whether this is pressure on al-Zaidi or part of a wider confrontation.\n\nAssassinations, he argues, raise the stakes as a substitute for bombing, and the content of Trump's talks with Eisenkot remains unclear. Washington is betting on an Iranian collapse under the blockade and Tehran on Trump's fatigue and a Democratic revival; the question is who tires first, while suffering grows.",
+    "ar": "يرى رضوان السيد أنّ الأزمة بين إدارة ترامب والقيادة الإيرانية عصيّة على التوقّع. فتصريحات ترامب تتأرجح بين الحرب والسلام، لا سيما بعد خسارة الجمهوريين الانتخابات النصفية، لكنّ خطّه الثابت هو تشديد الحصار على هرمز وصادرات النفط الإيرانية، والضغط الاقتصادي على إيران، وصدّ نفوذها في العراق ولبنان، ودعم دفاعات دول المنطقة.\n\nويكتب أنّ إيران تشكو الحصار لكنّها تردّ أساساً بالتهديد ضدّ الولايات المتحدة وأوروبا ودول المنطقة، وبادّعاء امتلاك أسلحة جديدة خطرة، وبالتحرّش بدول الخليج، متمسّكة بمبادرتها ذات النقاط السبع للتفاوض غير المباشر فيما تخبو الوساطتان الباكستانية والقطرية. ويستشهد بهجمات الحوثيين على السعودية ومناطق الحكومة اليمنية، وبهجمات إيران و«كتائب حزب الله» على الكويت، وبالاغتيالات داخل إيران والعراق، وبالضربات الأميركية في جرف الصخر التي تحرج رئيس الحكومة الزيدي، وباستهداف إيران ناقلات عراقية في البصرة، متسائلاً هل هذا ضغط على الزيدي أم جزء من مواجهة أوسع.\n\nويرى أنّ الاغتيالات ترفع الرهانات بديلاً من القصف، وأنّ مضمون محادثات ترامب مع آيزنكوت لا يزال غامضاً. فالولايات المتحدة تراهن على انهيار إيراني بفعل الحصار، وطهران على تعب ترامب وعودة الديمقراطيين؛ والسؤال من يتعب أولاً، فيما تتزايد المعاناة."
+   },
+   "quote": {
+    "text": "الولايات المتحدة تراهن على انهيارٍ إيراني نتيجة الحصار. والإيرانيون يراهنون على تعب إدارة ترامب",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261227-radwan-akil-will-sunnis-demonstrate-against-hezbollah-beirut",
+   "slug": "radwan-akil-will-sunnis-demonstrate-against-hezbollah-beirut",
+   "date": "2026-12-27",
+   "writer": "radwan-akil",
+   "type": "analysis",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "Will Sunnis demonstrate against Hezbollah and obstruct its supporters' movement in Beirut?",
+    "ar": "هل يتظاهر سنّة ضدّ «حزب الله» ويعرقلون حراك أنصاره في بيروت؟"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/378499/%D9%87%D9%84-%D9%8A%D8%AA%D8%B8%D8%A7%D9%87%D8%B1-%D8%B3%D9%86%D8%A9-%D8%B6%D8%AF-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%88%D9%8A%D8%B9%D8%B1%D9%82%D9%84%D9%88%D9%86-%D8%AD%D8%B1%D8%A7%D9%83-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%87-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
+   "summary": {
+    "en": "Radwan Akil writes that attention has turned again to the Sunnis, who lack a single political framework of the kind the Shiites have or the several parties of the Christians.\n\nMost Sunnis in Beirut and the regions, he argues, reject Hezbollah's street protests, partly for fear of a repeat of the Kola incident in which Hassan al-Miqdad was killed; most Sunni MPs share this position with the Christian parties and Bkerke. Yet they insist that the Grand Serail must not be targeted, out of loyalty to Prime Minister Nawaf Salam and the building's symbolism, even though the Future Movement is not fully warm towards Salam and Saad Hariri chose not to mobilise his base.\n\nRising rhetoric, he reports, has led Sunni groups to signal that they will not stand idle: young men ready to protest in Tripoli and mixed areas, and groups threatening to block roads at Naameh, Saadiyat and Khaldeh or in the Bekaa, possibilities that security agencies are weighing. He adds that many Sunni MPs are uneasy about the port-blast indictment, which they see as treating former prime ministers unequally, a concern shared with Speaker Berri, and that the Jamaa Islamiya rejects road-blocking while sharing Hezbollah's opposition to Security Council Resolution 2844.",
+    "ar": "يكتب رضوان عقيل أنّ الأنظار عادت إلى السنّة، الذين يفتقرون إلى إطار سياسي واحد على غرار الشيعة أو إلى أحزاب متعدّدة كالمسيحيين.\n\nويرى أنّ معظم السنّة في بيروت والمناطق يرفضون تحرّكات «حزب الله» في الشارع، خشية تكرار حادثة الكولا التي قُتل فيها حسن المقداد، ويلتقي معظم النواب السنّة في ذلك مع الأحزاب المسيحية وبكركي. لكنّهم يصرّون على عدم استهداف السرايا الحكومية وفاءً لرئيس الحكومة نواف سلام ولرمزيتها، مع أنّ «تيار المستقبل» ليس على وئام كامل مع سلام وقد اختار سعد الحريري عدم تحريك قاعدته.\n\nويفيد بأنّ تصاعد الخطاب دفع مجموعات سنّية إلى التلويح بأنّها لن تقف متفرّجة: شبّان مستعدّون للتظاهر في طرابلس والمناطق المختلطة، ومجموعات تهدّد بقطع الطرق عند الناعمة والسعديات وخلدة أو في البقاع، وهي احتمالات تدرسها الأجهزة الأمنية. ويضيف أنّ نواباً سنّة كثيرين مستاؤون من القرار الاتهامي في انفجار المرفأ لأنّهم يرونه يعامل رؤساء الحكومات السابقين بغير مساواة، وهو قلق يتقاطع مع موقف الرئيس نبيه بري، وأنّ «الجماعة الإسلامية» ترفض قطع الطرق لكنّها تشارك الحزب رفض القرار 2844."
+   },
+   "quote": {
+    "text": "ومن خيارات التضييق السنّية على الحزب، التلويح بإقدام مجموعات على قطع الطريق عند الناعمة والسعديات وخلدة",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261227-daoud-kuttab-netanyahu-roller-coaster-year",
+   "slug": "daoud-kuttab-netanyahu-roller-coaster-year",
+   "date": "2026-12-27",
+   "writer": "daoud-kuttab",
+   "type": "opinion",
+   "theater": "mideast",
+   "lang": "en",
+   "title": {
+    "en": "Netanyahu's roller-coaster year",
+    "ar": "عام نتنياهو المتقلّب"
+   },
+   "outlet": {
+    "en": "Arab News",
+    "ar": "عرب نيوز"
+   },
+   "url": "https://www.arabnews.com/opinion/netanyahus-roller-coaster-year-3015655",
+   "summary": {
+    "en": "Daoud Kuttab argues that Benjamin Netanyahu spent more than 40 years pushing for regime change in Iraq and Iran, and that his greatest success was persuading President Trump to join a war on Iran, launched on 28 February and promised to be short, which in Kuttab's view has gone badly for both men.\n\nHe writes that Netanyahu refused concessions on Gaza, kept targeting Hamas leaders and gave far-right ministers free rein in the West Bank, while seeking to stay in office because Israeli law does not bar a sitting prime minister under indictment. His bloc fell to 46 backers after the October election, and Gadi Eisenkot, with 67 recommendations, formed a coalition on 6 December. Kuttab cites a poll in which 45 percent of Israelis saw the Iran campaign as politically driven, anger over the refusal to hold a state inquiry into 7 October, and a turnout of nearly 80 percent among Palestinian citizens, who won 19 seats.\n\nHe predicts that the Iran war will likely end because the incoming US Congress is unlikely to fund it, that conditions in Gaza and the West Bank may ease though a Palestinian state is not near, and that Netanyahu, facing his trials without immunity, will try to topple the new government while Eisenkot is welcomed in Western capitals.",
+    "ar": "يرى داود كتّاب أنّ بنيامين نتنياهو سعى طوال أكثر من أربعين عاماً إلى تغيير النظامين في العراق وإيران، وأنّ أكبر نجاحاته كان إقناع الرئيس ترامب بالانضمام إلى حرب على إيران بدأت في 28 شباط ووُعد بأن تكون قصيرة، لكنّها في رأي الكاتب سارت على نحو سيّئ للرجلين.\n\nويكتب أنّ نتنياهو رفض التنازل في غزة وواصل استهداف قادة حماس وأطلق يد وزراء اليمين المتطرّف في الضفة الغربية، ساعياً إلى البقاء في منصبه لأنّ القانون الإسرائيلي لا يمنع رئيس حكومة متّهماً من الاستمرار. وتراجعت كتلته إلى 46 مؤيّداً بعد انتخابات تشرين الأول، فشكّل غادي آيزنكوت، بـ67 توصية، ائتلافاً في 6 كانون الأول. ويستشهد باستطلاع رأى فيه 45 في المئة من الإسرائيليين أنّ الحملة على إيران ذات دوافع سياسية، وبالغضب من رفض تشكيل لجنة تحقيق رسمية في السابع من أكتوبر، وبمشاركة نحو 80 في المئة من المواطنين الفلسطينيين الذين فازوا بـ19 مقعداً.\n\nويتوقّع أن تنتهي الحرب على إيران على الأرجح لأنّ الكونغرس الأميركي الجديد لن يموّلها، وأن تتحسّن الأوضاع في غزة والضفة وإن ظلّت الدولة الفلسطينية بعيدة، وأن يسعى نتنياهو، الذي يواجه محاكماته بلا حصانة، إلى إسقاط الحكومة الجديدة فيما تستقبل العواصم الغربية آيزنكوت بالترحاب."
+   },
+   "quote": {
+    "text": "Netanyahu's greatest victory was to get America to join Israel in what he promised Trump would be a short war",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261227-asaad-abboud-will-iran-stop-al-zaidi-state-monopoly-weapons",
+   "slug": "asaad-abboud-will-iran-stop-al-zaidi-state-monopoly-weapons",
+   "date": "2026-12-27",
+   "writer": "asaad-abboud",
+   "type": "analysis",
+   "theater": "iraq",
+   "lang": "ar",
+   "title": {
+    "en": "Will Iran succeed in stopping al-Zaidi from confining weapons to the state?",
+    "ar": "هل تنجح إيران في منع الزيدي من حصر السلاح؟"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/annahar-writers/378542/%D9%87%D9%84-%D8%AA%D9%86%D8%AC%D8%AD-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%81%D9%8A-%D9%85%D9%86%D8%B9-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%85%D9%86-%D8%AD%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD",
+   "summary": {
+    "en": "Asaad Abboud writes that federal Iraqi forces' entry into Jurf al-Sakhar in Babil on 17 December, the first since 2014, after Kataib Hezbollah withdrew on the orders of Prime Minister Ali al-Zaidi, raised hopes that Iraq had begun an irreversible move to make the state supreme over the militias.\n\nHe argues that al-Zaidi's decisions are shaped by the US-Iran conflict, now nearing its tenth month, and by his judgement that Iran has been weakened by the wars of 2025 and 2026 and by the US naval blockade. Encouraged by Washington, al-Zaidi used carrot and stick: some militias agreed to lay down their arms within the Popular Mobilisation framework, while Kataib Hezbollah insisted on its independence, so he dissolved its 45th, 46th and 47th brigades and ordered them out of the area.\n\nIran, he writes, has answered with economic pressure, including attacks on Iraqi tankers, while Kataib Hezbollah is reported to be planning to paralyse Baghdad; a drone strike in Dhi Qar, likely American, killed a Kataib commander and three Revolutionary Guard members. Tehran's aim, he concludes, is to keep Iraq under its influence, which raises the burden on al-Zaidi, since a step back would mean a sweeping Iranian return to every lever of power.",
+    "ar": "يكتب أسعد عبود أنّ دخول القوات الاتحادية العراقية إلى جرف الصخر في بابل في 17 كانون الأول، للمرة الأولى منذ 2014، بعد انسحاب «كتائب حزب الله» بأمر من رئيس الحكومة علي الزيدي، أشاع تفاؤلاً بأنّ العراق بدأ مساراً لا رجعة فيه لجعل الدولة فوق الفصائل.\n\nويرى أنّ قرارات الزيدي محكومة بالنزاع الأميركي ـ الإيراني الذي يقترب من شهره العاشر، وبتقديره أنّ إيران ضعفت بفعل حربي 2025 و2026 والحصار البحري الأميركي. وبتشجيع من واشنطن اعتمد الزيدي سياسة العصا والجزرة: فصائل قبلت إلقاء السلاح ضمن إطار الحشد الشعبي، فيما تمسّكت «الكتائب» باستقلاليتها، فحلّ ألويتها 45 و46 و47 وأمرها بمغادرة المنطقة.\n\nويكتب أنّ إيران ردّت بضغط اقتصادي شمل استهداف ناقلات نفط عراقية، فيما تشير معلومات إلى أنّ «الكتائب» تخطّط لشلّ بغداد، وقد قتلت ضربة بمسيّرة، أميركية على الأرجح، في ذي قار قيادياً في «الكتائب» وثلاثة من الحرس الثوري. ويخلص إلى أنّ هدف طهران إبقاء العراق تحت نفوذها، ما يزيد العبء على الزيدي، لأنّ التراجع خطوة إلى الوراء يعني عودة إيرانية كاسحة إلى كلّ مفاصل الحكم."
+   },
+   "quote": {
+    "text": "والتراجع خطوة إلى الوراء تعني عودة إيرانية كاسحة للإمساك بكل مفاصل الحكم في العراق.",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261227-alon-ben-david-netanyahu-dangerous-iran-gamble",
+   "slug": "alon-ben-david-netanyahu-dangerous-iran-gamble",
+   "date": "2026-12-27",
+   "writer": "alon-ben-david",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "en",
+   "title": {
+    "en": "Netanyahu's dangerous Iran gamble risks sacrificing Israel's security for political gain",
+    "ar": "مقامرة نتنياهو الخطرة بإيران تهدّد بالتضحية بأمن إسرائيل من أجل مكسب سياسي"
+   },
+   "outlet": {
+    "en": "The Jerusalem Post",
+    "ar": "جيروزاليم بوست"
+   },
+   "url": "https://www.jpost.com/opinion/article-919463",
+   "summary": {
+    "en": "Alon Ben David reports that opposition leader Benjamin Netanyahu, right after disclosing that a planned strike on Iran had been cancelled, was warned by the Defense Ministry's security chief that his words could expose Israeli plans and push Tehran to strike first.\n\nHe recounts that at his first working meeting with Defense Minister Avigdor Liberman, Chief of Staff Eyal Zamir relayed Netanyahu's \"directive\", said the strike was not operationally feasible or possible without the Americans, and confirmed that no cabinet had approved it; Liberman ruled that it was not a lawful order. Ben David says it is unclear when Prime Minister Gadi Eisenkot was told, and argues that Netanyahu held the disclosure in reserve to undermine Eisenkot's meeting with Trump, then repeated it at a Likud faction meeting despite a second warning.\n\nHe faults the media for its fixation on Netanyahu, notes the air force commander's veiled rebuke and reservists' complaints that the air force was used for political ends, and judges that after Mar-a-Lago a confrontation with Iran is no longer imminent. The more urgent threat for Eisenkot, he concludes, is what he calls the \"SARAH doctrine\", which he says is funded to fuel protests and violence.",
+    "ar": "يروي ألون بن دافيد أنّ زعيم المعارضة بنيامين نتنياهو، فور كشفه أنّ ضربة مخطّطاً لها ضدّ إيران أُلغيت، تلقّى تحذيراً من مسؤول الأمن في وزارة الدفاع بأنّ كلامه قد يكشف الخطط الإسرائيلية ويدفع طهران إلى المبادرة بالضربة.\n\nويروي أنّ رئيس الأركان إيال زامير نقل، في أول اجتماع عمل مع وزير الدفاع أفيغدور ليبرمان، «توجيه» نتنياهو، وقال إنّ الضربة غير قابلة للتنفيذ عملياتياً ولا ممكنة من دون الأميركيين، وأكّد أنّ أيّ مجلس وزاري لم يقرّها؛ فخلص ليبرمان إلى أنّه أمر غير قانوني. ويقول بن دافيد إنّه ليس واضحاً متى أُبلغ رئيس الحكومة غادي آيزنكوت، ويرى أنّ نتنياهو احتفظ بهذا الكشف لتقويض لقاء آيزنكوت مع ترامب، ثم كرّره في اجتماع كتلة الليكود رغم تحذير ثانٍ.\n\nوينتقد انشغال الإعلام بنتنياهو، ويشير إلى توبيخ مبطّن من قائد سلاح الجو وإلى شكاوى جنود احتياط من استخدام السلاح لأغراض سياسية، ويقدّر أنّ المواجهة مع إيران لم تعد وشيكة بعد لقاء مارالاغو. ويخلص إلى أنّ التهديد الأكثر إلحاحاً لآيزنكوت هو ما يسمّيه «عقيدة سارة»، التي يقول إنّها مموّلة لتأجيج الاحتجاجات والعنف."
+   },
+   "quote": {
+    "text": "\"In that case,\" Liberman concluded, \"it is not a lawful order, and you can disregard it.\"",
+    "lang": "en"
+   }
+  },
   {
    "id": "20261227-ali-abdullah-al-ahmad-year-of-resolve-learned-military",
    "slug": "ali-abdullah-al-ahmad-year-of-resolve-learned-military",
