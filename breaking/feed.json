@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-28T09:07:54Z",
+ "updated": "2026-12-28T10:07:40Z",
  "items": [
+  {
+   "id": "20261228-0956-kyiv-blackouts-zhytomyr-death",
+   "time": "2026-12-28T09:56:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Russian attacks cut power in Kyiv and its surroundings, energy firm DTEK says, and killed 1 person in a strike on transport infrastructure in the Zhytomyr region, per regional officials.",
+   "ar": "الهجمات الروسية قطعت الكهرباء عن كييف ومحيطها بحسب شركة الطاقة DTEK، وقتلت شخصاً واحداً في ضربة على منشآت للنقل في منطقة جيتومير، وفق السلطات المحلية.",
+   "source": {
+    "name": "AP",
+    "url": "https://www.wsls.com/news/world/2026/12/28/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv/"
+   }
+  },
+  {
+   "id": "20261228-0941-kremlin-cuba-unprovoked-aggression",
+   "time": "2026-12-28T09:41:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "Kremlin aide Yuri Ushakov calls the US strike on Cuba 'an act of unprovoked aggression' that Moscow condemns 'in the most definitive manner', warning it could affect US-Russia ties.",
+   "ar": "مستشار الكرملين يوري أوشاكوف يصف الضربة الأميركية على كوبا بأنها «عمل عدواني غير مبرَّر» تدينه موسكو «بأشدّ العبارات»، محذّراً من أنها قد تؤثّر على العلاقات الروسية الأميركية.",
+   "source": {
+    "name": "Reuters",
+    "url": "https://www.yahoo.com/news/politics/articles/kremlin-calls-us-strike-cuba-093608365.html"
+   }
+  },
   {
    "id": "20261228-0903-hamra-grenade-8-isf-hurt",
    "time": "2026-12-28T09:03:00Z",
@@ -1330,30 +1354,6 @@
    "source": {
     "name": "AP",
     "url": "https://www.wsls.com/news/world/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/"
-   }
-  },
-  {
-   "id": "20261225-0959-mayfadoun-drone-blast",
-   "time": "2026-12-25T09:59:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "A drone explodes above the roof of a house in Mayfadoun in south Lebanon's Nabatieh district on Christmas Day, Lebanon's National News Agency reports.",
-   "ar": "مسيّرة تنفجر فوق سطح منزل في بلدة ميفدون في قضاء النبطية جنوب لبنان يوم عيد الميلاد، بحسب الوكالة الوطنية للإعلام.",
-   "source": {
-    "name": "National News Agency via MTV Lebanon",
-    "url": "https://www.mtv.com.lb/en/news/1771438"
-   }
-  },
-  {
-   "id": "20261225-0910-ukraine-general-staff-101-attacks",
-   "time": "2026-12-25T09:10:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Ukraine's General Staff says Russian forces attacked Ukrainian positions 101 times on 25 December despite the Christmas ceasefire, with the heaviest fighting near Kostiantynivka and Pokrovsk.",
-   "ar": "هيئة الأركان الأوكرانية تقول إن القوات الروسية هاجمت المواقع الأوكرانية 101 مرة في 25 كانون الأول رغم هدنة الميلاد، وإن أعنف المعارك دارت قرب كوستيانتينيفكا وبوكروفسك.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/"
    }
   }
  ]
