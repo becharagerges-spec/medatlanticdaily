@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-28T20:08:32Z",
+ "updated": "2026-12-28T22:08:28Z",
  "items": [
+  {
+   "id": "20261228-2032-caine-cuba-commanders-contact",
+   "time": "2026-12-28T20:30:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "Joint Chiefs Chairman Gen. Dan Caine says the head of US Southern Command is in close contact with his Cuban counterpart to avoid escalation; Havana has not confirmed, per Antigua.news.",
+   "ar": "رئيس هيئة الأركان المشتركة الجنرال دان كين يقول إن قائد القيادة الجنوبية الأميركية على تواصل وثيق مع نظيره الكوبي لتفادي التصعيد، من دون تأكيد من هافانا، بحسب Antigua.news.",
+   "source": {
+    "name": "Antigua.news",
+    "url": "https://antigua.news/2026/12/28/us-southern-command-cuba-military-contact-dan-caine"
+   }
+  },
+  {
+   "id": "20261228-2007-canada-avoid-all-travel-cuba",
+   "time": "2026-12-28T20:07:00Z",
+   "theater": "world",
+   "status": "confirmed",
+   "en": "Canada raises its Cuba advisory to avoid all travel, warning further strikes are possible, and tells Canadians there to shelter and consider leaving without counting on a government evacuation.",
+   "ar": "كندا ترفع تحذيرها بشأن كوبا إلى تجنّب السفر كليًا محذّرة من ضربات إضافية محتملة، وتدعو رعاياها هناك إلى الاحتماء والتفكير في المغادرة من دون التعويل على إجلاء حكومي.",
+   "source": {
+    "name": "Antigua.news",
+    "url": "https://antigua.news/2026/12/28/canada-avoid-all-travel-cuba-us-strike-havana"
+   }
+  },
+  {
+   "id": "20261228-2006-jeffries-cuba-war-powers",
+   "time": "2026-12-28T20:06:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "House Democratic leader Hakeem Jeffries says Democrats will bring a war powers resolution next week to bar further US hostilities against Cuba, per CBS News.",
+   "ar": "زعيم الديمقراطيين في مجلس النواب حكيم جيفريز يقول إن الديمقراطيين سيطرحون الأسبوع المقبل قرارًا بموجب صلاحيات الحرب لمنع أي أعمال عدائية أميركية إضافية ضد كوبا، بحسب CBS News.",
+   "source": {
+    "name": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+   }
+  },
   {
    "id": "20261228-1720-guterres-condemns-cuba-strikes",
    "time": "2026-12-28T17:20:00Z",
@@ -18,8 +54,8 @@
    "time": "2026-12-28T17:20:00Z",
    "theater": "russia",
    "status": "confirmed",
-   "en": "Russia and China request an emergency UN Security Council meeting on the US strikes on Cuba, calling them an illegal use of force, Russia's UN mission says; diplomats tell Reuters it will likely meet Tuesday.",
-   "ar": "روسيا والصين تطلبان عقد جلسة طارئة لمجلس الأمن الدولي بشأن الضربات الأميركية على كوبا وتصفانها باستخدام غير مشروع للقوة، بحسب البعثة الروسية لدى الأمم المتحدة؛ ودبلوماسيون يرجّحون لرويترز انعقادها الثلاثاء.",
+   "en": "Russia and China request an emergency UN Security Council meeting on the US strikes on Cuba, calling them an illegal use of force; Russia's UN mission says the Council meets Tuesday at 15:00 GMT.",
+   "ar": "روسيا والصين تطلبان عقد جلسة طارئة لمجلس الأمن الدولي بشأن الضربات الأميركية على كوبا وتصفانها باستخدام غير مشروع للقوة؛ والبعثة الروسية تعلن انعقاد المجلس الثلاثاء الساعة 15:00 بتوقيت غرينتش.",
    "source": {
     "name": "TASS",
     "url": "https://tass.com/politics/2242439"
@@ -35,6 +71,18 @@
    "source": {
     "name": "Reuters via The Jerusalem Post",
     "url": "https://www.jpost.com/international/article-919611"
+   }
+  },
+  {
+   "id": "20261228-1645-putin-missile-finland-malfunction",
+   "time": "2026-12-28T16:45:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "President Putin tells Finland's President Stubb that a Russian cruise missile entered Finnish airspace last week because of a technical malfunction, calling it unintentional; Finnish jets had shot it down.",
+   "ar": "الرئيس بوتين يبلغ الرئيس الفنلندي ستوب أن صاروخًا مجنّحًا روسيًا دخل الأجواء الفنلندية الأسبوع الماضي بسبب عطل تقني واصفًا الحادث بغير المتعمّد، بعدما أسقطته مقاتلات فنلندية.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/"
    }
   },
   {
@@ -1402,54 +1450,6 @@
    "source": {
     "name": "Al Jadeed via Elnashra",
     "url": "https://www.elnashra.com/news/show/1815406/%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%88-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B7%D9%84%D9%82%D9%88%D9%86-%D9%85%D9%81%D8%B1%D9%82%D8%B9%D8%A7%D8%AA-%D9%86%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87"
-   }
-  },
-  {
-   "id": "20261225-2205-kyiv-missiles-after-truce",
-   "time": "2026-12-25T22:05:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Russian missiles that struck Kyiv about an hour after the Christmas ceasefire expired killed 1 person and wounded 13, AP reports; Mayor Vitali Klitschko says water is cut on the left bank.",
-   "ar": "الصواريخ الروسية التي ضربت كييف بعد نحو ساعة من انتهاء هدنة الميلاد قتلت شخصاً وأصابت 13، بحسب أسوشييتد برس، ورئيس البلدية فيتالي كليتشكو يعلن انقطاع المياه عن الضفة اليسرى.",
-   "source": {
-    "name": "AP via Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/russian-strikes-on-kyiv-at-end-of-christmas-truce-kill-one-cut-off-water-supply-authorities-say"
-   }
-  },
-  {
-   "id": "20261225-2136-board-of-peace-denies-kushner-hayya",
-   "time": "2026-12-25T21:36:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "Board of Peace adviser Josh Gruenbaum calls 'categorically false' a Sky News Arabia report that Jared Kushner met Hamas leader Khalil al-Hayya in Istanbul; Hamas also denies any meeting.",
-   "ar": "مستشار مجلس السلام جوش غرونباوم ينفي قطعياً تقرير سكاي نيوز عربية عن لقاء جاريد كوشنر برئيس حركة حماس خليل الحية في إسطنبول، وحماس تنفي بدورها حصول أي لقاء.",
-   "source": {
-    "name": "The Jerusalem Post",
-    "url": "https://www.yahoo.com/news/politics/articles/board-peace-official-denies-kushner-213613736.html"
-   }
-  },
-  {
-   "id": "20261225-2057-irgc-four-tankers-mines-friday",
-   "time": "2026-12-25T20:57:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards navy claims two more oil tankers hit mines and caught fire west of the Strait of Hormuz on Friday, raising to 4 the tankers it says were hit that day, per IRNA.",
-   "ar": "بحرية الحرس الثوري الإيراني تزعم أن ناقلتي نفط إضافيتين اصطدمتا بألغام واشتعلت فيهما النيران غرب مضيق هرمز يوم الجمعة، ما يرفع إلى 4 عدد الناقلات التي تقول إنها أُصيبت في ذلك اليوم، بحسب وكالة إرنا.",
-   "source": {
-    "name": "IRNA via Tafs",
-    "url": "https://tafs.uz/en/2026/12/26/iran-says-two-tankers-hit-mines-west-of-the-strait-of-hormuz"
-   }
-  },
-  {
-   "id": "20261225-2055-qatar-un-letters-al-shamal",
-   "time": "2026-12-25T20:55:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "Qatar sends letters to the UN Secretary-General and Security Council condemning Iran's attack on its LNG carrier Al Shamal, urging Iran to halt hostile acts and reserving the right to protect its security.",
-   "ar": "قطر توجّه رسالتين متطابقتين إلى الأمين العام للأمم المتحدة ورئيس مجلس الأمن تدين فيهما استهداف إيران ناقلة الغاز المسال «الشمال»، وتطالب طهران بوقف أعمالها العدائية، وتحتفظ بحقها في حماية أمنها.",
-   "source": {
-    "name": "Qatar News Agency via The Peninsula",
-    "url": "https://thepeninsulaqatar.com/article/25/12/2026/qatar-sends-two-identical-letters-to-un,-unsc-over-irans-targeting-of-qatari-lng-carrier-al-shamal"
    }
   }
  ]
