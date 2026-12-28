@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-28T10:07:40Z",
+ "updated": "2026-12-28T11:08:54Z",
  "items": [
+  {
+   "id": "20261228-1028-cuba-un-envoy-aggression",
+   "time": "2026-12-28T10:28:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "Cuba's UN ambassador Ernesto Soberón calls the US strikes on Havana an 'unjustified act of aggression and a flagrant violation of international law', per ABC News.",
+   "ar": "مندوب كوبا لدى الأمم المتحدة إرنستو سوبيرون يصف الضربات الأميركية على هافانا بأنها «عمل عدواني غير مبرر وانتهاك صارخ للقانون الدولي»، بحسب «إيه بي سي نيوز».",
+   "source": {
+    "name": "ABC News (Australia)",
+    "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+   }
+  },
   {
    "id": "20261228-0956-kyiv-blackouts-zhytomyr-death",
    "time": "2026-12-28T09:56:00Z",
@@ -23,6 +35,30 @@
    "source": {
     "name": "Reuters",
     "url": "https://www.yahoo.com/news/politics/articles/kremlin-calls-us-strike-cuba-093608365.html"
+   }
+  },
+  {
+   "id": "20261228-0937-israel-vat-19-percent",
+   "time": "2026-12-28T09:37:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Israel is considering raising VAT from 18% to at least 19% to fund higher defence spending, with Prime Minister Eisenkot and the finance minister to decide within weeks, Ynet reports.",
+   "ar": "إسرائيل تدرس رفع ضريبة القيمة المضافة من 18% إلى 19% على الأقل لتمويل زيادة الإنفاق الدفاعي، على أن يحسم رئيس الحكومة آيزنكوت ووزير المال القرار خلال أسابيع، بحسب «يديعوت - واي نت».",
+   "source": {
+    "name": "Ynet via The Times of Israel",
+    "url": "https://timesofisrael.com/liveblog_entry/israel-reportedly-considering-hiking-sales-tax-rate-to-19"
+   }
+  },
+  {
+   "id": "20261228-0912-faa-bans-havana-airspace",
+   "time": "2026-12-28T09:12:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "The US Federal Aviation Administration bars US airlines from Havana's airspace after the US strike on Cuba, per ABC News.",
+   "ar": "إدارة الطيران الفدرالية الأميركية تمنع شركات الطيران الأميركية من التحليق في أجواء هافانا بعد الضربة الأميركية على كوبا، بحسب «إيه بي سي نيوز».",
+   "source": {
+    "name": "ABC News (Australia)",
+    "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
    }
   },
   {
@@ -119,6 +155,18 @@
    "source": {
     "name": "Zaporizhzhia Regional Military Administration via Glavnoe",
     "url": "https://glavnoe.in.ua/en/news-en/russian-strike-destroys-house-in-zaporizhzhia-killing-three-people"
+   }
+  },
+  {
+   "id": "20261228-0347-iran-claims-us-drone-qeshm",
+   "time": "2026-12-28T03:47:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's army claims its air defences used electronic warfare to seize control of and down a US MQM-170 drone south of Qeshm Island, west of the Strait of Hormuz, Mehr reports.",
+   "ar": "الجيش الإيراني يزعم أن دفاعاته الجوية سيطرت بالحرب الإلكترونية على مسيّرة أميركية من طراز MQM-170 وأسقطتها جنوب جزيرة قشم غرب مضيق هرمز، بحسب وكالة «مهر».",
+   "source": {
+    "name": "Mehr via Anadolu",
+    "url": "https://www.anews.com.tr/middle-east/2026/12/28/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz"
    }
   },
   {
@@ -1306,54 +1354,6 @@
    "source": {
     "name": "AFP via Al Arabiya",
     "url": "https://english.alarabiya.net/News/world/2026/12/25/trump-says-he-will-decide-on-military-action-against-cuba-in-next-couple-of-weeks-"
-   }
-  },
-  {
-   "id": "20261225-1108-eisenkot-netanyahu-iran-briefing",
-   "time": "2026-12-25T11:08:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Prime Minister Gadi Eisenkot and opposition leader Benjamin Netanyahu meet for about 90 minutes on security matters, mainly Iran and Eisenkot's summit with Trump, with no readout issued, per Israel Hayom.",
-   "ar": "رئيس الوزراء غادي آيزنكوت وزعيم المعارضة بنيامين نتنياهو يجتمعان نحو 90 دقيقة لبحث ملفات أمنية أبرزها إيران وقمة آيزنكوت مع ترامب، من دون صدور أي بيان، بحسب إسرائيل هيوم.",
-   "source": {
-    "name": "Israel Hayom",
-    "url": "https://www.israelhayom.com/2026/12/25/eisenkot-netanyahu-security-briefing-iran"
-   }
-  },
-  {
-   "id": "20261225-1105-ghalibaf-chinese-ships-hormuz",
-   "time": "2026-12-25T11:05:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iranian parliament speaker and chief negotiator Mohammad Bagher Ghalibaf says Iran took 'special measures' to ensure Chinese ships' safe transit through the Strait of Hormuz despite the US blockade.",
-   "ar": "رئيس البرلمان الإيراني وكبير المفاوضين محمد باقر قاليباف يقول إن إيران اتخذت «إجراءات خاصة» لضمان عبور آمن للسفن الصينية في مضيق هرمز رغم الحصار الأميركي.",
-   "source": {
-    "name": "AFP via Arab News",
-    "url": "https://www.arabnews.com/middle-east/iran-says-facilitated-chinese-ships-passage-through-hormuz-3017752"
-   }
-  },
-  {
-   "id": "20261225-1100-pope-urbi-et-orbi-children",
-   "time": "2026-12-25T11:00:00Z",
-   "theater": "world",
-   "status": "confirmed",
-   "en": "Pope Leo XIV uses his first Christmas Urbi et Orbi message to name the suffering of children in Ukraine, Gaza and Sudan, citing grave violations of international humanitarian law.",
-   "ar": "البابا لاوون الرابع عشر يخصّص رسالته الميلادية الأولى «إلى المدينة والعالم» لمعاناة الأطفال في أوكرانيا وغزة والسودان، منبّهاً إلى انتهاكات جسيمة للقانون الإنساني الدولي.",
-   "source": {
-    "name": "Vatican",
-    "url": "https://www.vatican.va/content/leo-xiv/en/messages/urbi/documents/20261225-urbi-et-orbi-natale.html"
-   }
-  },
-  {
-   "id": "20261225-1010-donetsk-truce-deaths",
-   "time": "2026-12-25T10:10:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukrainian police say Russian attacks killed 2 people and wounded 6 in Donetsk region on Christmas Eve, while Russia's Defence Ministry claims 3,210 Ukrainian truce violations in 24 hours.",
-   "ar": "الشرطة الأوكرانية تقول إن هجمات روسية قتلت شخصين وجرحت 6 في منطقة دونيتسك عشية الميلاد، فيما تزعم وزارة الدفاع الروسية تسجيل 3210 خرقاً أوكرانياً للهدنة خلال 24 ساعة.",
-   "source": {
-    "name": "AP",
-    "url": "https://www.wsls.com/news/world/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/"
    }
   }
  ]
