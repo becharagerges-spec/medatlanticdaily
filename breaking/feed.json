@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-29T13:07:40Z",
+ "updated": "2026-12-29T14:09:00Z",
  "items": [
+  {
+   "id": "20261229-1327-idf-strikes-mays-al-jabal",
+   "time": "2026-12-29T13:27:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Lebanese media report Israeli airstrikes on the southern towns of Mays al-Jabal and Mhaibib, inside the Israeli army's buffer zone about 10 km deep, per Times of Israel.",
+   "ar": "وسائل إعلام لبنانية تفيد بغارات إسرائيلية على بلدتي ميس الجبل ومحيبيب الجنوبيتين، داخل المنطقة العازلة للجيش الإسرائيلي بعمق نحو 10 كلم، وفق تايمز أوف إسرائيل.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/idf-strikes-reported-in-southern-lebanon-towns-of-mays-al-jabal-mhaibib/"
+   }
+  },
+  {
+   "id": "20261229-1319-golan-montefiore-terrorism",
+   "time": "2026-12-29T13:19:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Public Security Minister Yair Golan's ministry calls Saturday's right-wing rioting against Tel Aviv residents 'terrorism' after he met the mayors of Tel Aviv, Givatayim and Ramat Gan.",
+   "ar": "وزارة الأمن العام برئاسة يائير غولان تصف أعمال الشغب اليمينية ضد سكان تل أبيب يوم السبت بـ\"الإرهاب\"، بعد لقائه رؤساء بلديات تل أبيب وجفعاتايم ورمات غان.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/golan-when-residents-lock-themselves-in-safe-rooms-to-escape-a-violent-mob-thats-terrorism/"
+   }
+  },
   {
    "id": "20261229-1157-projectile-tanker-al-faw",
    "time": "2026-12-29T11:57:00Z",
@@ -1499,66 +1523,6 @@
    "source": {
     "name": "Interfax-Ukraine",
     "url": "https://en.interfax.com.ua/news/general/1258229.html"
-   }
-  },
-  {
-   "id": "20261226-1409-zelensky-11-ballistic-3000-heat",
-   "time": "2026-12-26T14:09:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "President Zelensky says Russia fired 11 ballistic missiles at energy and water sites since 25 December, leaving at least 3,000 Kyiv apartment buildings without heating; Ukraine's General Staff counts 7,383 truce violations.",
-   "ar": "الرئيس زيلينسكي يقول إن روسيا أطلقت 11 صاروخاً بالستياً على منشآت الطاقة والمياه منذ 25 كانون الأول، ما ترك 3,000 مبنى سكني على الأقل في كييف بلا تدفئة؛ والأركان الأوكرانية تحصي 7,383 خرقاً للهدنة.",
-   "source": {
-    "name": "Interfax-Ukraine",
-    "url": "https://en.interfax.com.ua/news/general/1258228.html"
-   }
-  },
-  {
-   "id": "20261226-1405-iraq-highest-alert-nationwide",
-   "time": "2026-12-26T14:05:00Z",
-   "theater": "iraq",
-   "status": "confirmed",
-   "en": "Iraq's Security Media Cell says the government ordered all security and military forces to raise alert and combat readiness to the highest level nationwide after Kataib Hezbollah threats, Reuters reports.",
-   "ar": "خلية الإعلام الأمني العراقية تعلن أن الحكومة أمرت كل القوات الأمنية والعسكرية برفع الجهوزية القتالية إلى أعلى مستوى في كل البلاد بعد تهديدات كتائب حزب الله، بحسب رويترز.",
-   "source": {
-    "name": "Reuters via Yahoo News",
-    "url": "https://www.yahoo.com/news/world/articles/iraq-puts-security-forces-highest-140514858.html"
-   }
-  },
-  {
-   "id": "20261226-1330-houthis-claim-riyadh-power-stations",
-   "time": "2026-12-26T13:30:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Yemen's Houthis claim three operations against two power stations in Riyadh and a radar in Khamis Mushait and vow to escalate attacks on Saudi Arabia, per The Jerusalem Post.",
-   "ar": "الحوثيون في اليمن يزعمون تنفيذ ثلاث عمليات ضد محطتين للكهرباء في الرياض ورادار في خميس مشيط، ويتوعدون بتصعيد هجماتهم على السعودية، بحسب جيروزاليم بوست.",
-   "source": {
-    "name": "The Jerusalem Post",
-    "url": "https://www.jpost.com/middle-east/article-919401"
-   }
-  },
-  {
-   "id": "20261226-1313-gaza-four-killed-beit-lahiya-shati",
-   "time": "2026-12-26T13:13:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "Israeli strikes kill 8 Palestinians, including a child, in Gaza on Saturday, Palestinian Civil Defence says; Israel's army says it struck militants, Reuters reports.",
-   "ar": "غارات إسرائيلية تقتل 8 فلسطينيين بينهم طفل في غزة يوم السبت، بحسب الدفاع المدني الفلسطيني؛ والجيش الإسرائيلي يقول إنه استهدف مسلحين، وفق رويترز.",
-   "source": {
-    "name": "Reuters",
-    "url": "https://kelo.com/2026/12/26/israeli-strikes-in-gaza-kill-eight-people-palestinian-officials-say/"
-   }
-  },
-  {
-   "id": "20261226-1312-iraq-arrests-kataib-commanders",
-   "time": "2026-12-26T13:12:00Z",
-   "theater": "iraq",
-   "status": "reported",
-   "en": "Iraqi security forces arrested several Kataib Hezbollah commanders and fighters overnight, an Iraqi security official tells The National, saying the operation is continuing; the group's media also report the arrests.",
-   "ar": "القوات الأمنية العراقية اعتقلت عددًا من قادة ومقاتلي كتائب حزب الله ليلًا، بحسب مسؤول أمني عراقي لصحيفة ذا ناشونال، مؤكدًا أن العملية مستمرة؛ وإعلام الكتائب يؤكد الاعتقالات.",
-   "source": {
-    "name": "The National",
-    "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/"
    }
   }
  ]
