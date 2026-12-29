@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:07:56Z",
+ "updated": "2026-12-29T17:08:15Z",
  "items": [
   {
    "id": "20261229-1526-guterres-unsc-cuba-step-back",
@@ -26,6 +26,18 @@
    }
   },
   {
+   "id": "20261229-1517-feijoo-nominated-spain-pm",
+   "time": "2026-12-29T15:17:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "Spain's King Felipe VI nominates Popular Party leader Alberto Núñez Feijóo as prime minister candidate; the PP holds 132 of 350 seats and Vox 52, with no investiture date set.",
+   "ar": "الملك الإسباني فيليبي السادس يرشّح زعيم الحزب الشعبي ألبرتو نونييث فيخو لرئاسة الحكومة؛ يملك الحزب 132 مقعداً من 350 وفوكس 52، ولم يُحدَّد موعد جلسة الثقة بعد.",
+   "source": {
+    "name": "AP",
+    "url": "https://www.clickondetroit.com/news/2026/12/29/spains-king-nominates-feijoo-for-prime-minister-after-wrapping-up-political-consultations/"
+   }
+  },
+  {
    "id": "20261229-1503-settlers-riot-givat-shirat-zion",
    "time": "2026-12-29T15:03:00Z",
    "theater": "israel",
@@ -35,6 +47,18 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/five-settlers-detained-following-overnight-riot-against-demolition-of-illegal-west-bank-outposts/"
+   }
+  },
+  {
+   "id": "20261229-1456-tusk-drone-unequivocally-russian",
+   "time": "2026-12-29T14:56:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "Polish Prime Minister Donald Tusk shows wreckage photos and says the drone that exploded in Poland on 27 December was 'unequivocally' Russian, rejecting Putin's denial and promising to send the evidence to the Kremlin.",
+   "ar": "رئيس الوزراء البولندي دونالد توسك يعرض صور الحطام ويؤكد أن المسيّرة التي انفجرت في بولندا في 27 كانون الأول روسية «بلا لبس»، رافضاً نفي بوتين ومتعهّداً إرسال الأدلة إلى الكرملين.",
+   "source": {
+    "name": "Notes from Poland",
+    "url": "https://notesfrompoland.com/2026/12/29/downed-drone-unequivocally-russian-and-ill-send-evidence-to-kremlin-says-polish-pm-after-putin-denial/"
    }
   },
   {
@@ -98,6 +122,18 @@
    }
   },
   {
+   "id": "20261229-1121-treasuries-10y-5pct-cuba",
+   "time": "2026-12-29T11:21:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "US 10-year Treasury yields rise 7 basis points to about 5.09% after the US strikes on Cuba fuel inflation and spending fears, while WTI crude gains 0.6% to $80.34 a barrel.",
+   "ar": "عائد سندات الخزانة الأميركية لعشر سنوات يرتفع 7 نقاط أساس إلى نحو 5.09% بعد الضربات الأميركية على كوبا وسط مخاوف التضخم والإنفاق، فيما يرتفع خام غرب تكساس 0.6% إلى 80.34 دولاراً للبرميل.",
+   "source": {
+    "name": "Bloomberg via swissinfo.ch",
+    "url": "https://www.swissinfo.ch/eng/treasuries-fall,-stocks-waver-as-crude-oil-rises:-markets-wrap/92608019"
+   }
+  },
+  {
    "id": "20261229-1104-aoun-mps-airport-freedom-movement",
    "time": "2026-12-29T11:04:00Z",
    "theater": "lebanon",
@@ -119,6 +155,18 @@
    "source": {
     "name": "TASS",
     "url": "https://tass.com/politics/2242791"
+   }
+  },
+  {
+   "id": "20261229-1027-miliband-uk-cannot-support-cuba",
+   "time": "2026-12-29T10:27:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "UK Foreign Secretary Ed Miliband says Britain cannot support the US strikes on Cuba, having seen no evidence justifying them in international law, and calls for de-escalation and diplomacy.",
+   "ar": "وزير الخارجية البريطاني إد ميليباند يقول إن بريطانيا لا تستطيع دعم الضربات الأميركية على كوبا لعدم رؤيتها أدلة تبرّرها في القانون الدولي، ويدعو إلى خفض التصعيد والدبلوماسية.",
+   "source": {
+    "name": "ITV News via Yahoo News UK",
+    "url": "https://uk.news.yahoo.com/miliband-says-uk-cannot-support-092601054.html"
    }
   },
   {
@@ -1475,30 +1523,6 @@
    "source": {
     "name": "Press TV",
     "url": "https://www.presstv.co.uk/Detail/2026/12/26/784145/irans-nuclear-policy-remains-unchanged-fm-araghchi"
-   }
-  },
-  {
-   "id": "20261226-1638-mea-cancels-doha-flight",
-   "time": "2026-12-26T16:38:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Middle East Airlines cancels its Saturday night Beirut–Doha flight, citing prevailing circumstances, as Hezbollah protesters keep the airport road blocked and the army escorts travellers on foot, per The National.",
-   "ar": "طيران الشرق الأوسط تلغي رحلتها مساء السبت من بيروت إلى الدوحة بسبب الظروف الراهنة، فيما يواصل محتجّو حزب الله قطع طريق المطار والجيش يواكب المسافرين سيراً على الأقدام، بحسب ذا ناشيونال.",
-   "source": {
-    "name": "The National",
-    "url": "https://www.thenationalnews.com/news/mena/2026/12/26/beirut-airport-road-blocked-by-hezbollah-protesters-as-airline-cancels-flight/"
-   }
-  },
-  {
-   "id": "20261226-1630-geagea-airport-road-confidence",
-   "time": "2026-12-26T16:30:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Lebanese Forces leader Samir Geagea asks who is responsible for humiliating travellers on Beirut's airport road and warns the blockade undermines confidence in the state.",
-   "ar": "رئيس حزب القوات اللبنانية سمير جعجع يسأل عن المسؤول عن إذلال المسافرين على طريق مطار بيروت، ويحذّر من أنّ قطع الطريق يقوّض الثقة بالدولة.",
-   "source": {
-    "name": "LBCI",
-    "url": "https://www.lbcgroup.tv/news/lebanon-news/974443/geagea-warns-airport-road-disruptions-undermine-confidence-in-the-stat/en"
    }
   }
  ]
