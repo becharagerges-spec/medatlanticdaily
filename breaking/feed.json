@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-29T17:08:15Z",
+ "updated": "2026-12-29T18:08:35Z",
  "items": [
+  {
+   "id": "20261229-1639-iraq-factions-weapons-understandings",
+   "time": "2026-12-29T16:39:00Z",
+   "theater": "iraq",
+   "status": "reported",
+   "en": "A senior source tells the state-run Iraqi News Agency that Iraq reached new understandings to merge all armed factions into the Popular Mobilization Forces and settle the weapons issue before a 30 June deadline.",
+   "ar": "مصدر رفيع يقول لوكالة الأنباء العراقية الرسمية إن العراق توصّل إلى تفاهمات جديدة لدمج كل الفصائل المسلحة في الحشد الشعبي وحسم ملف السلاح قبل مهلة 30 حزيران.",
+   "source": {
+    "name": "Iraqi News Agency via 964media",
+    "url": "https://en.964media.com/57936/"
+   }
+  },
+  {
+   "id": "20261229-1609-iran-arms-cash-kataib-hezbollah",
+   "time": "2026-12-29T16:09:00Z",
+   "theater": "iraq",
+   "status": "reported",
+   "en": "Iran has increased arms and cash to Kataib Hezbollah, including missile and attack-drone components, to counter Prime Minister Ali al-Zaidi's disarmament drive, Reuters reports, citing three regional sources and a Western diplomat.",
+   "ar": "إيران زادت شحنات السلاح والأموال إلى كتائب حزب الله، بينها مكوّنات صواريخ ومسيّرات هجومية، لمواجهة مسعى رئيس الحكومة علي الزيدي لنزع سلاحها، بحسب رويترز نقلاً عن ثلاثة مصادر إقليمية ودبلوماسي غربي.",
+   "source": {
+    "name": "Reuters via Arab News",
+    "url": "https://www.arabnews.com/middle-east/iran-boosts-arms-and-cash-to-iraqi-militia-ally-facing-government-pressure-3018182"
+   }
+  },
+  {
+   "id": "20261229-1553-putin-diaz-canel-solidarity",
+   "time": "2026-12-29T15:53:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "President Putin tells Cuban President Miguel Díaz-Canel by phone of Russia's 'firm solidarity' with Cuba and calls the US attack a violation of international law, the Kremlin says.",
+   "ar": "الرئيس بوتين يبلغ الرئيس الكوبي ميغيل دياز كانيل هاتفياً «تضامن روسيا الثابت» مع كوبا، ويعتبر الهجوم الأميركي انتهاكاً للقانون الدولي، بحسب الكرملين.",
+   "source": {
+    "name": "Kremlin via The Moscow Times",
+    "url": "https://www.themoscowtimes.com/2026/12/29/putin-voices-solidarity-with-cuba-in-call-with-president-diaz-canel-a812637"
+   }
+  },
   {
    "id": "20261229-1526-guterres-unsc-cuba-step-back",
    "time": "2026-12-29T15:26:00Z",
@@ -62,6 +98,18 @@
    }
   },
   {
+   "id": "20261229-1454-italy-ukraine-aid-decree-2027",
+   "time": "2026-12-29T14:54:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "Italy's government approves a decree extending civilian and military aid to Ukraine through end-2027, but the coalition agrees to send no new weapons before the next general election, Reuters reports.",
+   "ar": "الحكومة الإيطالية تقرّ مرسوماً يمدّد المساعدات المدنية والعسكرية لأوكرانيا حتى نهاية 2027، لكن الائتلاف يتفق على عدم إرسال أسلحة جديدة قبل الانتخابات العامة المقبلة، بحسب رويترز.",
+   "source": {
+    "name": "Reuters via Censor.NET",
+    "url": "https://censor.net/en/news/4041186/italy-has-extended-its-aid-to-ukraine-into-2027-but-will-not-supply-any-new-weapons-before"
+   }
+  },
+  {
    "id": "20261229-1411-idf-cuts-war-grants-combat-routine",
    "time": "2026-12-29T14:11:00Z",
    "theater": "israel",
@@ -78,11 +126,11 @@
    "time": "2026-12-29T13:27:00Z",
    "theater": "lebanon",
    "status": "reported",
-   "en": "Lebanese media report Israeli airstrikes on the southern towns of Mays al-Jabal and Mhaibib, inside the Israeli army's buffer zone about 10 km deep, per Times of Israel.",
-   "ar": "وسائل إعلام لبنانية تفيد بغارات إسرائيلية على بلدتي ميس الجبل ومحيبيب الجنوبيتين، داخل المنطقة العازلة للجيش الإسرائيلي بعمق نحو 10 كلم، وفق تايمز أوف إسرائيل.",
+   "en": "Lebanon's National News Agency reports more than 11 Israeli airstrikes on Mays al-Jabal and Mhaibib, another on Baraashit, and an Israeli drone exploding over a house in Shoukin; no toll was released.",
+   "ar": "الوكالة الوطنية للإعلام تفيد بأكثر من 11 غارة إسرائيلية على ميس الجبل ومحيبيب، وغارة على برعشيت، وانفجار مسيّرة إسرائيلية فوق منزل في شوكين، من دون حصيلة رسمية.",
    "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/idf-strikes-reported-in-southern-lebanon-towns-of-mays-al-jabal-mhaibib/"
+    "name": "National News Agency via Arab News",
+    "url": "https://www.arabnews.com/middle-east/wave-of-israeli-airstrikes-hits-several-towns-in-southern-lebanon-3018175"
    }
   },
   {
@@ -119,6 +167,18 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://timesofisrael.com/liveblog-december-29-2026"
+   }
+  },
+  {
+   "id": "20261229-1129-araghchi-iraq-misunderstandings",
+   "time": "2026-12-29T11:29:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iranian Foreign Minister Abbas Araghchi says 'certain misunderstandings have arisen' with Baghdad as Iraq presses pro-Iran groups to disarm, and urges Iraqi parties to settle issues through dialogue, Reuters reports.",
+   "ar": "وزير الخارجية الإيراني عباس عراقجي يقول إن «بعض سوء الفهم نشأ» مع بغداد فيما يضغط العراق لنزع سلاح الفصائل الموالية لإيران، ويدعو الأطراف العراقية إلى الحوار، بحسب رويترز.",
+   "source": {
+    "name": "Reuters via Al Arabiya",
+    "url": "https://english.alarabiya.net/News/middle-east/2026/12/29/tehran-sees-misunderstandings-with-baghdad-as-iraq-moves-to-disarm-proiran-groups"
    }
   },
   {
