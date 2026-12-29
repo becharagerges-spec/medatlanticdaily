@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-29T10:08:09Z",
+ "updated": "2026-12-29T11:07:37Z",
  "items": [
+  {
+   "id": "20261229-0928-russia-ukraine-700-pow-swap",
+   "time": "2026-12-29T09:28:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Russia and Ukraine will exchange 700 prisoners of war on Wednesday, says Davyd Arakhamia, parliamentary head of Ukraine's ruling party, as Kyiv warns of a major Russian missile strike.",
+   "ar": "روسيا وأوكرانيا ستتبادلان 700 أسير حرب يوم الأربعاء، بحسب دافيد أراخاميا رئيس الكتلة البرلمانية للحزب الحاكم في أوكرانيا، فيما تحذّر كييف من ضربة صاروخية روسية كبيرة.",
+   "source": {
+    "name": "AP",
+    "url": "https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104"
+   }
+  },
   {
    "id": "20261229-0906-zaporizhzhia-three-killed-seven-hurt",
    "time": "2026-12-29T09:06:00Z",
@@ -11,6 +23,18 @@
    "source": {
     "name": "Censor.net",
     "url": "https://censor.net/en/news/4041115/russia-attacked-zaporizhzhia-three-dead-seven-wounded"
+   }
+  },
+  {
+   "id": "20261229-0848-taiwan-rejects-trump-chips-remark",
+   "time": "2026-12-29T08:48:00Z",
+   "theater": "china",
+   "status": "confirmed",
+   "en": "Taiwan's Foreign Ministry spokesperson Hsiao Kuang-wei calls 'wrongful' President Trump's post that 'almost all Chips are made in China (Taiwan!)', pushing back on suggestions the island is part of China.",
+   "ar": "المتحدث باسم وزارة الخارجية التايوانية هسياو كوانغ وي يصف بـ«الخاطئ» منشور الرئيس ترامب بأن «كل الرقائق تقريباً تُصنع في الصين (تايوان!)»، رافضاً الإيحاء بأن الجزيرة جزء من الصين.",
+   "source": {
+    "name": "AP",
+    "url": "https://www.clickorlando.com/business/2026/12/29/taiwan-pushes-back-against-trumps-repeated-suggestions-the-island-is-part-of-china/"
    }
   },
   {
@@ -150,11 +174,11 @@
    "time": "2026-12-29T04:36:00Z",
    "theater": "saudi",
    "status": "reported",
-   "en": "Houthi-run Saba says a Saudi strike on Yemen's Red Sea port of Mocha killed at least 15 people, including children; Reuters could not verify the claim and Riyadh did not comment.",
-   "ar": "وكالة سبأ التابعة للحوثيين تقول إن غارة سعودية على ميناء المخا اليمني على البحر الأحمر قتلت 15 شخصاً على الأقل بينهم أطفال؛ ولم تتمكن رويترز من التحقق ولم تعلّق الرياض.",
+   "en": "The Houthi-run health ministry now says a strike it blames on Saudi Arabia near Mocha's General Hospital killed at least 28 people; AP could not verify the claim and Riyadh did not comment.",
+   "ar": "وزارة الصحة التابعة للحوثيين تقول الآن إن غارة تنسبها إلى السعودية قرب مستشفى المخا العام قتلت 28 شخصاً على الأقل؛ ولم تتمكن أسوشيتد برس من التحقق ولم تعلّق الرياض.",
    "source": {
-    "name": "Reuters",
-    "url": "https://brecorder.com/news/40455792/houthi-run-saba-says-at-least-15-killed-in-saudi-strike-on-yemens-mocha"
+    "name": "AP",
+    "url": "https://www.audacy.com/wbbm780/news/world/mideast-israel-gaza-yemen-29-december-2026-14fe687d9650df92c03f78dee0b45b84"
    }
   },
   {
@@ -1499,54 +1523,6 @@
    "source": {
     "name": "Saudi-led coalition via Anadolu",
     "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-cruise-missile-targeting-riyadh-region/4171736"
-   }
-  },
-  {
-   "id": "20261226-1053-iraq-delegation-tehran-ameri",
-   "time": "2026-12-26T10:53:00Z",
-   "theater": "iraq",
-   "status": "confirmed",
-   "en": "A high-level Iraqi delegation led by Badr Organisation chief Hadi al-Ameri arrives in Tehran for talks on tanker attacks and bringing pro-Iran factions' weapons under state control, an Iraqi security source says.",
-   "ar": "وفد عراقي رفيع برئاسة رئيس منظمة بدر هادي العامري يصل إلى طهران لبحث الهجمات على الناقلات وحصر سلاح الفصائل الموالية لإيران بيد الدولة، وفق مصدر أمني عراقي.",
-   "source": {
-    "name": "AFP via Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/iraqi-delegation-in-tehran-to-discuss-tanker-attacks-disarming-iran-backed-militias-source-says/"
-   }
-  },
-  {
-   "id": "20261226-1037-hezbollah-blocks-airport-road",
-   "time": "2026-12-26T10:37:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Hezbollah supporters block all roads to Beirut's airport at midday with rubble trucks and burning tyres near the main entrance, after overnight clashes near the Grand Serail, AFP reports.",
-   "ar": "مناصرو حزب الله يقطعون ظهرًا كل الطرق المؤدية إلى مطار بيروت بشاحنات الردميات والإطارات المشتعلة قرب المدخل الرئيسي، بعد اشتباكات ليلية قرب السراي الحكومي، بحسب فرانس برس.",
-   "source": {
-    "name": "AFP via Arab News",
-    "url": "https://www.arabnews.com/middle-east/hezbollah-supporters-block-beirut-airport-as-anti-govt-protests-resume-3017849"
-   }
-  },
-  {
-   "id": "20261226-1034-netanyahu-calls-tel-aviv-rally",
-   "time": "2026-12-26T10:34:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Former Prime Minister Netanyahu calls supporters to rally en masse against Prime Minister Eisenkot's government in Tel Aviv on Saturday evening, a week after a protest that ended with 45 arrests and 43 injured.",
-   "ar": "رئيس الوزراء السابق نتنياهو يدعو أنصاره إلى التظاهر بكثافة ضد حكومة رئيس الوزراء آيزنكوت في تل أبيب مساء السبت، بعد أسبوع على تظاهرة انتهت بـ45 توقيفاً و43 جريحاً.",
-   "source": {
-    "name": "Al Arabiya",
-    "url": "https://english.alarabiya.net/News/middle-east/2026/12/26/netanyahu-calls-fresh-antigovernment-protest-one-week-after-violent-clashes"
-   }
-  },
-  {
-   "id": "20261226-1023-iran-navy-third-tanker-east-hormuz",
-   "time": "2026-12-26T10:23:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's military claims four tankers hit mines and caught fire near the Strait of Hormuz on Saturday after trying to pass without authorisation; the claim is unverified, per Iranian state TV.",
-   "ar": "الجيش الإيراني يزعم أن أربع ناقلات اصطدمت بألغام واشتعلت فيها النيران قرب مضيق هرمز يوم السبت بعد محاولتها العبور من دون إذن، والادعاء غير مؤكد، بحسب التلفزيون الإيراني الرسمي.",
-   "source": {
-    "name": "Iranian state TV via NewsNation",
-    "url": "https://www.yahoo.com/news/world/articles/four-tankers-catch-fire-near-142419583.html"
    }
   }
  ]
