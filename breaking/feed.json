@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-29T00:07:59Z",
+ "updated": "2026-12-29T03:09:44Z",
  "items": [
+  {
+   "id": "20261229-0013-coons-rubio-war-powers-cuba",
+   "time": "2026-12-29T00:13:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "US Senator Chris Coons says he will call Secretary of State Marco Rubio to testify in January and will push a war powers resolution on Cuba when Congress returns, per ABC News.",
+   "ar": "السيناتور الأميركي كريس كونز يقول إنه سيستدعي وزير الخارجية ماركو روبيو للإدلاء بشهادته في كانون الثاني وسيدفع بقرار صلاحيات الحرب بشأن كوبا عند عودة الكونغرس، بحسب ABC News.",
+   "source": {
+    "name": "ABC News (Australia)",
+    "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
+   }
+  },
+  {
+   "id": "20261228-2351-centcom-destroys-irgc-sea-drone",
+   "time": "2026-12-28T23:51:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "US Central Command says a US aircraft destroyed an IRGC sea drone launched from Iran's central coast as it tried to lay mines in the Strait of Hormuz.",
+   "ar": "القيادة المركزية الأميركية تعلن أن طائرة أميركية دمّرت زورقاً مسيّراً للحرس الثوري أُطلق من الساحل الإيراني الأوسط أثناء محاولته زرع ألغام في مضيق هرمز.",
+   "source": {
+    "name": "US Central Command",
+    "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/"
+   }
+  },
   {
    "id": "20261228-2045-syria-security-accord-israel",
    "time": "2026-12-28T20:45:00Z",
@@ -47,6 +71,18 @@
    "source": {
     "name": "CBS News",
     "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+   }
+  },
+  {
+   "id": "20261228-1818-tanker-hit-north-khasab",
+   "time": "2026-12-28T18:18:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "UKMTO says an unknown projectile struck an outbound tanker about 7 nautical miles north of Oman's Khasab in the Strait of Hormuz; all crew are safe.",
+   "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إن مقذوفاً مجهولاً أصاب ناقلة مغادرة على بعد نحو 7 أميال بحرية شمال خصب العُمانية في مضيق هرمز، والطاقم بخير.",
+   "source": {
+    "name": "UKMTO via TASS",
+    "url": "https://tass.com/world/2242527"
    }
   },
   {
@@ -1402,42 +1438,6 @@
    "source": {
     "name": "Khaleej Times",
     "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-26-2026"
-   }
-  },
-  {
-   "id": "20261226-0238-us-warship-off-cuba",
-   "time": "2026-12-26T02:38:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US Navy expeditionary sea base USS Hershel 'Woody' Williams is filmed about 12 km off Cuba's coast, footage Reuters verified, as Trump says he will decide within weeks on military action.",
-   "ar": "تصوير القاعدة البحرية الاستكشافية الأميركية «يو إس إس هيرشل وودي ويليامز» على بعد نحو 12 كلم من سواحل كوبا، في لقطات تحققت منها رويترز، فيما يقول ترامب إنه سيقرر خلال أسابيع بشأن عمل عسكري.",
-   "source": {
-    "name": "Reuters via Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
-   }
-  },
-  {
-   "id": "20261226-0226-kataib-hezbollah-kuwait-base-claim",
-   "time": "2026-12-26T02:26:00Z",
-   "theater": "gulf",
-   "status": "reported",
-   "en": "Iraq's Iran-backed Kataib Hezbollah claims it targeted a US military base in Kuwait on Thursday in retaliation for US strikes on Iraq launched from there; the claim is unverified, per ANI.",
-   "ar": "كتائب حزب الله العراقية المدعومة من إيران تعلن أنها استهدفت قاعدة عسكرية أميركية في الكويت يوم الخميس ردًا على ضربات أميركية على العراق انطلقت منها؛ ولم يتسنَّ التحقق من الإعلان، بحسب وكالة ANI.",
-   "source": {
-    "name": "ANI via Business Standard",
-    "url": "https://www.business-standard.com/world-news/iran-backed-iraqi-militia-claims-attack-on-us-military-base-in-kuwait-126122600027_1.html"
-   }
-  },
-  {
-   "id": "20261226-0113-iraq-arrests-fadi-boudia",
-   "time": "2026-12-26T01:13:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Iraqi security forces arrest Lebanese commentator Fadi Boudia in a dawn sweep on charges of inciting against Iraq and Arab states, per MTV Lebanon; Baghdad has not confirmed it.",
-   "ar": "القوات الأمنية العراقية تعتقل المعلّق اللبناني فادي بودية في حملة فجراً بتهمة التحريض على العراق ودول عربية، بحسب MTV اللبنانية، من دون تأكيد رسمي من بغداد.",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1771622"
    }
   }
  ]
