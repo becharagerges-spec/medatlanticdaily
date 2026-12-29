@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-29T04:08:28Z",
+ "updated": "2026-12-29T06:08:39Z",
  "items": [
+  {
+   "id": "20261229-0603-ukraine-130-of-169-drones",
+   "time": "2026-12-29T06:03:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukraine's Air Force says Russia launched 169 drones overnight and 130 were shot down or suppressed, with hits recorded at 23 locations and up to 10 drones still airborne.",
+   "ar": "سلاح الجو الأوكراني يقول إن روسيا أطلقت 169 مسيّرة خلال الليل وأُسقطت أو حُيّدت 130 منها، مع تسجيل إصابات في 23 موقعاً وبقاء ما يصل إلى 10 مسيّرات في الجو.",
+   "source": {
+    "name": "Ukrainian Air Force",
+    "url": "https://censor.net/en/news/4041086/nighttime-attack-on-december-29-air-defense-forces-shot-down-and-neutralized-130-out-of-169-enemy"
+   }
+  },
+  {
+   "id": "20261229-0436-saba-mocha-strike-15-killed",
+   "time": "2026-12-29T04:36:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Houthi-run Saba says a Saudi strike on Yemen's Red Sea port of Mocha killed at least 15 people, including children; Reuters could not verify the claim and Riyadh did not comment.",
+   "ar": "وكالة سبأ التابعة للحوثيين تقول إن غارة سعودية على ميناء المخا اليمني على البحر الأحمر قتلت 15 شخصاً على الأقل بينهم أطفال؛ ولم تتمكن رويترز من التحقق ولم تعلّق الرياض.",
+   "source": {
+    "name": "Reuters",
+    "url": "https://brecorder.com/news/40455792/houthi-run-saba-says-at-least-15-killed-in-saudi-strike-on-yemens-mocha"
+   }
+  },
   {
    "id": "20261229-0013-coons-rubio-war-powers-cuba",
    "time": "2026-12-29T00:13:00Z",
@@ -1426,42 +1450,6 @@
    "source": {
     "name": "Ukrainian Air Force via LB.ua",
     "url": "https://en.lb.ua/news/2026/12/26/56252_russia_attacks_ukraine_overnight.html"
-   }
-  },
-  {
-   "id": "20261226-0603-russia-mod-darnytsia-plant-ship-claim",
-   "time": "2026-12-26T06:03:00Z",
-   "theater": "russia",
-   "status": "reported",
-   "en": "Russia's Defence Ministry claims its post-truce strikes hit Kyiv's Darnytsia thermal power plant, which it says serves Ukraine's defence industry, and a cargo ship carrying military goods to Odesa.",
-   "ar": "وزارة الدفاع الروسية تزعم أن ضرباتها بعد انتهاء الهدنة أصابت محطة دارنيتسيا الحرارية في كييف، التي تقول إنها تخدم الصناعات الدفاعية الأوكرانية، وسفينة شحن تنقل عتاداً عسكرياً إلى أوديسا.",
-   "source": {
-    "name": "Russian Defence Ministry via Reflect.ee",
-    "url": "https://en.reflect.ee/article/russia-says-it-hit-kyiv-power-plant-and-ship-bound-for-odesa-17bc0e"
-   }
-  },
-  {
-   "id": "20261226-0539-faa-florida-reroute-cuba",
-   "time": "2026-12-26T05:39:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The FAA extends until Saturday night the rerouting of some South Florida-bound flights, including Miami arrivals, citing unspecified 'special operations' amid rising US-Cuba tensions, Anadolu reports.",
-   "ar": "إدارة الطيران الفدرالية الأميركية تمدّد حتى ليل السبت تحويل مسار بعض الرحلات المتجهة إلى جنوب فلوريدا، ومنها رحلات ميامي، متذرّعةً بـ«عمليات خاصة» غير محددة وسط تصاعد التوتر الأميركي الكوبي، بحسب الأناضول.",
-   "source": {
-    "name": "Anadolu Agency",
-    "url": "https://www.aa.com.tr/en/americas/citing-unspecified-special-operations-us-aviation-regulator-reroutes-south-florida-bound-flights-in-area-near-cuba/4171466"
-   }
-  },
-  {
-   "id": "20261226-0418-araghchi-no-serious-ceasefire-talks",
-   "time": "2026-12-26T04:18:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iranian Foreign Minister Abbas Araghchi tells Russia's TASS there are 'currently no serious negotiations on a ceasefire' with the United States, accusing Washington of returning to sanctions pressure.",
-   "ar": "وزير الخارجية الإيراني عباس عراقجي يقول لوكالة تاس الروسية إنه «لا توجد حالياً مفاوضات جدية بشأن وقف إطلاق النار» مع الولايات المتحدة، متهماً واشنطن بالعودة إلى ضغط العقوبات.",
-   "source": {
-    "name": "TASS via Iran International",
-    "url": "https://www.iranintl.com/en/202612264914"
    }
   }
  ]
