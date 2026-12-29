@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-29T14:09:00Z",
+ "updated": "2026-12-29T15:07:34Z",
  "items": [
+  {
+   "id": "20261229-1503-settlers-riot-givat-shirat-zion",
+   "time": "2026-12-29T15:03:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israel's police, Shin Bet and army say dozens of settlers rioted overnight against the demolition of the illegal Givat Shirat Zion outpost near Bayt Lid in the West Bank; 5 were detained.",
+   "ar": "أعلنت الشرطة الإسرائيلية والشاباك والجيش أنّ عشرات المستوطنين شغّبوا ليلاً ضد هدم بؤرة غفعات شيرات تسيون غير القانونية قرب بيت ليد في الضفة الغربية، وأُوقف 5 منهم.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/five-settlers-detained-following-overnight-riot-against-demolition-of-illegal-west-bank-outposts/"
+   }
+  },
+  {
+   "id": "20261229-1411-idf-cuts-war-grants-combat-routine",
+   "time": "2026-12-29T14:11:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "The Israeli army cuts monthly war grants for career combat soldiers from NIS 3,000 to NIS 1,000 as it expects a state of 'combat routine' through 2027, per Times of Israel.",
+   "ar": "خفّض الجيش الإسرائيلي منحة الحرب الشهرية للعسكريين المحترفين في الوحدات القتالية من 3,000 إلى 1,000 شيكل، إذ يتوقّع حالة «روتين قتالي» حتى 2027، بحسب تايمز أوف إسرائيل.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/idf-slashes-wartime-bonuses-for-career-soldiers-as-it-shifts-to-state-of-combat-routine/"
+   }
+  },
   {
    "id": "20261229-1327-idf-strikes-mays-al-jabal",
    "time": "2026-12-29T13:27:00Z",
@@ -1451,78 +1475,6 @@
    "source": {
     "name": "LBCI",
     "url": "https://www.lbcgroup.tv/news/lebanon-news/974443/geagea-warns-airport-road-disruptions-undermine-confidence-in-the-stat/en"
-   }
-  },
-  {
-   "id": "20261226-1451-airport-sit-in-travel-warning",
-   "time": "2026-12-26T14:51:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "The committee organising Hezbollah supporters' protests urges travellers to postpone non-essential trips and airlines to review Beirut airport schedules, saying its airport-road sit-in will continue, per MTV Lebanon.",
-   "ar": "الهيئة المنظمة لتحركات مناصري حزب الله تدعو المواطنين غير المضطرين إلى تأجيل سفرهم وشركات الطيران إلى مراجعة مواعيد رحلاتها من مطار بيروت وإليه، مؤكدةً استمرار اعتصامها على طريق المطار، بحسب MTV.",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1771741"
-   }
-  },
-  {
-   "id": "20261226-1447-taiz-school-drone-7-killed",
-   "time": "2026-12-26T14:47:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "A drone strike on a school sheltering displaced people in Yemen's Taiz kills 7 civilians and wounds 60; Yemen's government blames the Houthis, who have not commented, Reuters reports.",
-   "ar": "غارة بمسيّرة على مدرسة تؤوي نازحين في تعز اليمنية تقتل 7 مدنيين وتجرح 60، والحكومة اليمنية تتّهم الحوثيين الذين لم يعلّقوا، بحسب رويترز.",
-   "source": {
-    "name": "Reuters via Business Recorder",
-    "url": "https://www.brecorder.com/news/40455401/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says"
-   }
-  },
-  {
-   "id": "20261226-1445-araghchi-calls-iraq-calm",
-   "time": "2026-12-26T14:45:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iranian Foreign Minister Abbas Araghchi, in a call with Iraqi counterpart Fuad Hussein, urges calm and restraint in Iraq and says Iran is ready to help whenever Baghdad asks, both sides say.",
-   "ar": "وزير الخارجية الإيراني عباس عراقجي يدعو، في اتصال مع نظيره العراقي فؤاد حسين، إلى التهدئة وضبط النفس في العراق، ويؤكد استعداد إيران للمساعدة متى طلبت بغداد، وفق بياني الطرفين.",
-   "source": {
-    "name": "Iranian state media via Khaleej Times",
-    "url": "https://www.khaleejtimes.com/world/mena/iran-araghchi-calls-for-calm-iraq-kataib-hezbollah-threats"
-   }
-  },
-  {
-   "id": "20261226-1444-coalition-4-ships-ras-isa",
-   "time": "2026-12-26T14:44:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Saudi-led coalition spokesman Turki al-Malki says the coalition 'dealt with' 4 ships it accuses of bypassing UN inspections to smuggle supplies to the Houthis at Yemen's Ras Isa port.",
-   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يقول إن التحالف تعامل مع 4 سفن يتّهمها بتجاوز آلية التفتيش الأممية لتهريب إمدادات إلى الحوثيين في ميناء رأس عيسى اليمني.",
-   "source": {
-    "name": "Sabq",
-    "url": "https://sabq.org/article/sw79dcm"
-   }
-  },
-  {
-   "id": "20261226-1435-riyadh-missile-debris-two-killed",
-   "time": "2026-12-26T14:35:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi Civil Defence says debris from an intercepted Houthi cruise missile fell on Riyadh, killing 2 women, one Egyptian and one Syrian, and injuring 24 people, 8 of them Saudis.",
-   "ar": "الدفاع المدني السعودي: شظايا صاروخ كروز حوثي جرى اعتراضه سقطت على الرياض، ما أدى إلى مقتل امرأتين، مصرية وسورية، وإصابة 24 شخصًا بينهم 8 سعوديين.",
-   "source": {
-    "name": "Saudi Civil Defence via Arab News",
-    "url": "https://www.arabnews.com/saudi-arabia/two-women-killed-by-falling-debris-from-intercepted-houthi-missile-in-riyadh-civil-defense-3017856"
-   }
-  },
-  {
-   "id": "20261226-1413-zelensky-new-massive-strike",
-   "time": "2026-12-26T14:13:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "President Zelensky says Ukraine's military intelligence chief reported Russian preparations for a new massive attack in the coming days, adding Kyiv will inform partners and expects a more active US role.",
-   "ar": "الرئيس زيلينسكي: رئيس الاستخبارات العسكرية الأوكرانية أبلغ عن استعدادات روسية لهجوم واسع جديد في الأيام المقبلة، وكييف ستُبلغ شركاءها وتنتظر دورًا أميركيًا أكثر فاعلية.",
-   "source": {
-    "name": "Interfax-Ukraine",
-    "url": "https://en.interfax.com.ua/news/general/1258229.html"
    }
   }
  ]
