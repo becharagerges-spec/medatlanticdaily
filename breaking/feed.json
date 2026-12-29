@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-29T09:07:34Z",
+ "updated": "2026-12-29T10:08:09Z",
  "items": [
+  {
+   "id": "20261229-0906-zaporizhzhia-three-killed-seven-hurt",
+   "time": "2026-12-29T09:06:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "A Russian attack on Zaporizhzhia on Tuesday morning killed 3 people, a woman in Shevchenkivskyi district and two men in Dniprovskyi district, and wounded 7, regional military chief Mykhailo Semikin says.",
+   "ar": "هجوم روسي على زابوريجيا صباح الثلاثاء قتل 3 أشخاص، امرأة في حي شيفتشينكيفسكي ورجلين في حي دنيبروفسكي، وأصاب 7، بحسب رئيس الإدارة العسكرية الإقليمية ميخايلو سيميكين.",
+   "source": {
+    "name": "Censor.net",
+    "url": "https://censor.net/en/news/4041115/russia-attacked-zaporizhzhia-three-dead-seven-wounded"
+   }
+  },
   {
    "id": "20261229-0757-iraq-second-crude-cargo-syria",
    "time": "2026-12-29T07:57:00Z",
@@ -95,6 +107,18 @@
    "source": {
     "name": "Ukrainian Air Force",
     "url": "https://censor.net/en/news/4041086/nighttime-attack-on-december-29-air-defense-forces-shot-down-and-neutralized-130-out-of-169-enemy"
+   }
+  },
+  {
+   "id": "20261229-0545-araghchi-us-urgent-threat-cuba",
+   "time": "2026-12-29T05:45:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iranian Foreign Minister Abbas Araghchi calls the United States 'a significant and urgent threat to international peace and security' and the strike on Cuba 'illegal and unjustified'.",
+   "ar": "وزير الخارجية الإيراني عباس عراقجي يصف الولايات المتحدة بأنها \"تهديد كبير وعاجل للسلم والأمن الدوليين\"، والضربة على كوبا بأنها \"غير قانونية وغير مبرّرة\".",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz"
    }
   },
   {
@@ -1523,30 +1547,6 @@
    "source": {
     "name": "Iranian state TV via NewsNation",
     "url": "https://www.yahoo.com/news/world/articles/four-tankers-catch-fire-near-142419583.html"
-   }
-  },
-  {
-   "id": "20261226-0955-hezbollah-port-indictment",
-   "time": "2026-12-26T09:55:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Hezbollah says Judge Tarek Bitar's port blast indictment shows selective accusations and bypasses the constitution's procedure for trying presidents and ministers, accusing authorities of using the judiciary to settle scores.",
-   "ar": "حزب الله يقول إن القرار الاتهامي للقاضي طارق البيطار في انفجار المرفأ يكشف استنسابية في الاتهام وتجاوزًا للآلية الدستورية لمحاكمة الرؤساء والوزراء، متّهمًا السلطة باستخدام القضاء لتصفية الحسابات.",
-   "source": {
-    "name": "Annahar",
-    "url": "https://www.annahar.com/lebanon/378389/%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D9%8A-%D9%83%D8%B4%D9%81-%D8%A7%D8%B3%D8%AA%D9%86%D8%B3%D8%A7%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D9%87%D8%A7%D9%85-%D9%88%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%D8%A7-%D9%84%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%D9%81%D9%8A-%D9%85%D9%84%D9%81-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%B1%D9%81%D8%A3"
-   }
-  },
-  {
-   "id": "20261226-0908-chad-boko-haram-56-soldiers",
-   "time": "2026-12-26T09:08:00Z",
-   "theater": "africa",
-   "status": "confirmed",
-   "en": "Chad's army says a Boko Haram attack on a military patrol in the Lake Chad region killed 56 soldiers and wounded 145, and claims more than 200 militants were killed.",
-   "ar": "الجيش التشادي يعلن أن هجوماً لبوكو حرام على دورية عسكرية في منطقة بحيرة تشاد أدى إلى مقتل 56 جندياً وإصابة 145، ويقول إنه قتل أكثر من 200 مسلح.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
    }
   }
  ]
