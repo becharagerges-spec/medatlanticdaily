@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-29T20:08:08Z",
+ "updated": "2026-12-29T22:08:17Z",
  "items": [
+  {
+   "id": "20261229-2009-beirut-protests-serail-tear-gas",
+   "time": "2026-12-29T20:09:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah supporters blocked Beirut's Ring Bridge and other main roads on Tuesday evening and clashed near the Grand Serail, where security forces fired tear gas, per Lebanon Debate.",
+   "ar": "قطع مناصرو حزب الله جسر الرينغ وطرقاً رئيسية أخرى في بيروت مساء الثلاثاء واشتبكوا قرب السراي الكبير حيث أطلقت القوى الأمنية الغاز المسيل للدموع، وفق «ليبانون ديبايت».",
+   "source": {
+    "name": "Lebanon Debate",
+    "url": "https://www.lebanondebate.com/article/916924-%D8%A8%D8%B9%D8%AF-%D9%84%D9%8A%D9%84%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1-%D8%AC%D9%85%D9%8A%D8%B9-%D8%A7%D9%84%D8%B7%D8%B1%D9%82%D8%A7%D8%AA-%D8%B3%D8%A7%D9%84%D9%83%D8%A9"
+   }
+  },
+  {
+   "id": "20261229-1958-zelensky-warns-strike-before-truce",
+   "time": "2026-12-29T19:58:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "President Zelensky says intelligence confirms Russia is preparing a new attack and the coming night and day could be very difficult, until the US-brokered New Year ceasefire phase takes effect.",
+   "ar": "قال الرئيس زيلينسكي إن الاستخبارات تؤكد أن روسيا تحضّر لهجوم جديد وإن الليلة واليوم المقبلين قد يكونان صعبين جداً، إلى حين بدء مرحلة هدنة رأس السنة التي رعتها واشنطن.",
+   "source": {
+    "name": "Ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4200101-zelensky-warns-russia-is-preparing-new-attack-says-coming-night-and-day-could-be-very-difficult.html"
+   }
+  },
+  {
+   "id": "20261229-1920-shin-bet-unrest-revolt-concern",
+   "time": "2026-12-29T19:20:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Senior Shin Bet officials want the agency to intervene in Israel's anti-government protests, warning of a slide into 'rebellion', per Channel 12; Kan says the attorney general holds it cannot.",
+   "ar": "يريد مسؤولون كبار في الشاباك تدخّل الجهاز في الاحتجاجات ضد الحكومة الإسرائيلية محذّرين من الانزلاق إلى «تمرّد»، وفق القناة 12، فيما تقول «كان» إن المستشارة القضائية ترى أنه لا يحق له ذلك.",
+   "source": {
+    "name": "Channel 12 via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/shin-bet-officials-concerned-that-unrest-could-turn-into-full-revolt-report/"
+   }
+  },
+  {
+   "id": "20261229-1851-trump-weighs-renewing-iran-war",
+   "time": "2026-12-29T18:51:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "A US official tells Israel's Channel 12 that President Trump is 'seriously considering' renewing the war on Iran but has not decided, as Vice President Vance meets Israeli security adviser Nitzan Alon.",
+   "ar": "قال مسؤول أميركي للقناة 12 الإسرائيلية إن الرئيس ترامب «يدرس جدياً» استئناف الحرب على إيران لكنه لم يقرر بعد، فيما يلتقي نائب الرئيس فانس مستشار الأمن القومي الإسرائيلي نيتسان ألون.",
+   "source": {
+    "name": "Channel 12 via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/trump-seriously-considering-renewing-iran-war-report/"
+   }
+  },
+  {
+   "id": "20261229-1654-trump-iran-desperate-democrats",
+   "time": "2026-12-29T16:54:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "President Trump says on Truth Social that Iran is 'desperate to make a Deal' and that the war would end immediately if Democrats and Republicans showed 'even a minor sign of unity'.",
+   "ar": "قال الرئيس ترامب على «تروث سوشيال» إن إيران «متلهفة لإبرام صفقة» وإن الحرب ستنتهي فوراً لو أظهر الديمقراطيون والجمهوريون «ولو أدنى إشارة إلى الوحدة».",
+   "source": {
+    "name": "Middle East Eye",
+    "url": "https://middleeasteye.net/live-blog/live-blog-update/trump-says-iran-desperate-war-end-blames-democrats-obstructing-deal"
+   }
+  },
   {
    "id": "20261229-1639-iraq-factions-weapons-understandings",
    "time": "2026-12-29T16:39:00Z",
@@ -1535,30 +1595,6 @@
    "source": {
     "name": "Al Jazeera",
     "url": "https://aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment"
-   }
-  },
-  {
-   "id": "20261226-2130-hamas-west-bank-chief-killed-gaza",
-   "time": "2026-12-26T21:30:00Z",
-   "theater": "mideast",
-   "status": "confirmed",
-   "en": "Hamas confirms its West Bank headquarters chief Shakib al-Awiwi was killed in an Israeli strike in Gaza City's Rimal; Israel's army says it targeted him over attacks it calls ceasefire violations.",
-   "ar": "حماس تؤكد مقتل مسؤول قيادتها في الضفة الغربية شكيب العويوي بغارة إسرائيلية على حي الرمال في مدينة غزة، والجيش الإسرائيلي يقول إنه استهدفه بسبب هجمات يعتبرها خرقاً لوقف إطلاق النار.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/idf-confirms-killing-hamas-official-in-charge-of-west-bank-terror-efforts-in-gaza-strike"
-   }
-  },
-  {
-   "id": "20261226-2100-beirut-airport-suspends-sunday-flights",
-   "time": "2026-12-26T21:00:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Beirut airport suspends all flights on Sunday from 06:00 to 12:00 local time because crews and staff cannot reach work past Hezbollah supporters' road blockades, Reuters reports.",
-   "ar": "مطار بيروت يعلّق كل الرحلات يوم الأحد من السادسة صباحاً حتى الثانية عشرة ظهراً بتوقيت بيروت لتعذّر وصول الطواقم والموظفين بسبب قطع مناصري حزب الله للطرق، بحسب رويترز.",
-   "source": {
-    "name": "Reuters via Arab News",
-    "url": "https://www.arabnews.com/middle-east/beirut-airport-suspends-sunday-morning-flights-due-to-hezbollah-protests-3017878"
    }
   }
  ]
