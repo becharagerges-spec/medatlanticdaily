@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-30T11:07:52Z",
+ "updated": "2026-12-30T12:09:01Z",
  "items": [
+  {
+   "id": "20261230-1120-eisenkot-denies-syria-withdrawal",
+   "time": "2026-12-30T11:20:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Prime Minister Eisenkot's office denies an Al Arabiya report that he would withdraw troops from parts of Syria for security guarantees, but says he will open initial talks with Damascus at Trump's request.",
+   "ar": "مكتب رئيس الوزراء الإسرائيلي آيزنكوت ينفي تقريراً للعربية عن استعداده لسحب القوات من أجزاء من سوريا مقابل ضمانات أمنية، لكنه يقول إنه مستعد لحوار أولي مع دمشق بطلب من ترامب.",
+   "source": {
+    "name": "Israeli Prime Minister's Office via The Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-denies-report-hes-agreed-to-withdraw-from-syrian-territory-says-hes-open-to-talks-with-damascus/"
+   }
+  },
+  {
+   "id": "20261230-0935-turkey-s400-left-country",
+   "time": "2026-12-30T09:35:00Z",
+   "theater": "mideast",
+   "status": "confirmed",
+   "en": "Turkey's Defence Ministry says its Russian-made S-400 air defence systems have left the country, a step Washington requires before Ankara can buy F-35 fighter jets.",
+   "ar": "وزارة الدفاع التركية تعلن أن منظومات الدفاع الجوي الروسية إس-400 غادرت البلاد، وهي خطوة تشترطها واشنطن قبل أن تتمكن أنقرة من شراء مقاتلات إف-35.",
+   "source": {
+    "name": "Turkish Defence Ministry via The Times of Israel",
+    "url": "https://timesofisrael.com/liveblog_entry/turkey-says-its-s-400s-are-out-of-the-country-paving-way-for-purchase-of-f-35s-from-us"
+   }
+  },
   {
    "id": "20261230-0925-uae-flydubai-copilot-trial",
    "time": "2026-12-30T09:25:00Z",
@@ -11,6 +35,18 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog-december-30-2026/"
+   }
+  },
+  {
+   "id": "20261230-0903-car-carrier-fire-fujairah",
+   "time": "2026-12-30T09:03:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "UKMTO says an unidentified projectile hit a vehicle carrier about 5 nautical miles east of the UAE's Fujairah in the Gulf of Oman, setting it on fire, Reuters reports.",
+   "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إن مقذوفاً مجهولاً أصاب سفينة نقل سيارات على بُعد نحو 5 أميال بحرية شرق الفجيرة الإماراتية في خليج عُمان وأشعل فيها حريقاً، بحسب رويترز.",
+   "source": {
+    "name": "Reuters via KWSN",
+    "url": "https://kwsn.com/2026/12/30/projectile-hits-vehicle-carrier-in-gulf-of-oman-ukmto-says/"
    }
   },
   {
@@ -47,6 +83,18 @@
    "source": {
     "name": "AP",
     "url": "https://www.ksat.com/news/world/2026/12/30/russia-hits-ukrainian-military-and-energy-sites-ahead-of-pow-swap-and-brief-ceasefire/"
+   }
+  },
+  {
+   "id": "20261230-0740-beirut-roads-blocked-wednesday",
+   "time": "2026-12-30T07:40:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah supporters blocked Beirut's Ring Bridge, Bechara al-Khoury and Salim Salam roads with burning tyres on Wednesday morning in protest at government decisions, Lebanon's National News Agency reports.",
+   "ar": "مناصرو حزب الله قطعوا صباح الأربعاء جسر الرينغ وطريقَي بشارة الخوري وسليم سلام في بيروت بالإطارات المشتعلة احتجاجاً على قرارات الحكومة، بحسب الوكالة الوطنية للإعلام.",
+   "source": {
+    "name": "National News Agency via L'Orient Today",
+    "url": "https://today.lorientlejour.com/article/1559200/several-roads-blocked-by-hezbollah-supporters-in-beirut-this-morning-then-reopened.html"
    }
   },
   {
@@ -1547,18 +1595,6 @@
    "source": {
     "name": "Reuters via Arab News",
     "url": "https://www.arabnews.com/middle-east/israels-bank-governor-amir-yaron-resigns-statement-3017935"
-   }
-  },
-  {
-   "id": "20261227-1136-moldova-drones-airspace",
-   "time": "2026-12-27T11:36:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "Moldova's defence ministry says three drones violated its airspace on Sunday, and police say one, resembling a Russian-used Geran-type drone, crashed in the northern village of Mihaileni.",
-   "ar": "وزارة الدفاع المولدوفية تعلن أن ثلاث مسيّرات خرقت أجواءها الأحد، والشرطة تقول إن إحداها، وتشبه مسيّرات «جيران» التي تستخدمها روسيا، سقطت في قرية ميهايليني شمالي البلاد.",
-   "source": {
-    "name": "AP",
-    "url": "https://www.ksat.com/news/world/2026/12/27/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/"
    }
   }
  ]
