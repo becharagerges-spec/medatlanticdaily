@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-30T20:07:47Z",
+ "updated": "2026-12-30T22:08:32Z",
  "items": [
+  {
+   "id": "20261230-2134-trump-vetoes-permitting-fixes",
+   "time": "2026-12-30T21:34:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "President Trump vetoes bipartisan fixes to the landmark permitting law that passed both houses of Congress unanimously, saying they would impair the law, per Politico.",
+   "ar": "الرئيس ترامب يستخدم الفيتو ضد تعديلات حزبية مشتركة على قانون التراخيص الكبير أقرّها مجلسا الكونغرس بالإجماع، قائلاً إنها تُضعف القانون، بحسب بوليتيكو.",
+   "source": {
+    "name": "Politico"
+   }
+  },
+  {
+   "id": "20261230-2101-new-year-truce-begins",
+   "time": "2026-12-30T21:01:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "The 48-hour US-brokered New Year truce between Russia and Ukraine begins at 23:01 Kyiv time, after Russian strikes left 7 of Kyiv's 10 districts without power, per Kyiv Post.",
+   "ar": "الهدنة الأميركية لرأس السنة بين روسيا وأوكرانيا ومدتها 48 ساعة تبدأ عند الساعة 23:01 بتوقيت كييف، بعد ضربات روسية أغرقت 7 من أصل 10 أحياء في كييف بالظلام، بحسب كييف بوست.",
+   "source": {
+    "name": "Kyiv Post",
+    "url": "https://www.kyivpost.com/post/94256"
+   }
+  },
+  {
+   "id": "20261230-1913-cuba-war-powers-letter",
+   "time": "2026-12-30T19:13:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "The White House formally notifies Congress of the US strikes on Cuba under the War Powers Resolution, saying they hit drone facilities including Havana's naval shipyard and involved no ground forces.",
+   "ar": "البيت الأبيض يُبلغ الكونغرس رسمياً بالضربات الأميركية على كوبا بموجب قانون صلاحيات الحرب، ويقول إنها استهدفت منشآت للمسيّرات بينها حوض هافانا البحري من دون مشاركة قوات برية.",
+   "source": {
+    "name": "ABC News",
+    "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
+   }
+  },
   {
    "id": "20261230-1745-houthi-projectile-mawsim-jazan",
    "time": "2026-12-30T17:45:00Z",
@@ -59,6 +94,18 @@
    "source": {
     "name": "MTV Lebanon",
     "url": "https://www.mtv.com.lb/en/news/1773045"
+   }
+  },
+  {
+   "id": "20261230-1437-trump-putin-call-abu-dhabi",
+   "time": "2026-12-30T14:37:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "President Trump says after a 40-minute call with President Putin that Putin wants to end the war; Kremlin aide Yuri Ushakov says new US-mediated talks could be held in Abu Dhabi in January.",
+   "ar": "الرئيس ترامب يقول بعد اتصال استمر 40 دقيقة مع الرئيس بوتين إن بوتين يريد إنهاء الحرب، ومستشار الكرملين يوري أوشاكوف يقول إن جولة محادثات جديدة بوساطة أميركية قد تُعقد في أبوظبي في كانون الثاني.",
+   "source": {
+    "name": "The Moscow Times",
+    "url": "https://www.themoscowtimes.com/2026/12/30/trump-and-putin-discuss-ukraine-war-attack-on-cuba-in-latest-phone-call-a812644"
    }
   },
   {
@@ -1595,78 +1642,6 @@
    "source": {
     "name": "Middle East Eye",
     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-three-houthi-drones-launched"
-   }
-  },
-  {
-   "id": "20261227-2152-tanker-hit-off-khasab",
-   "time": "2026-12-27T21:52:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "UKMTO says an unknown projectile struck a tanker 18 nautical miles northeast of Oman's Khasab in the Strait of Hormuz; all crew are reported safe.",
-   "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إن مقذوفاً مجهولاً أصاب ناقلة على بعد 18 ميلاً بحرياً شمال شرق خصب العُمانية في مضيق هرمز، وأفراد الطاقم جميعهم بخير.",
-   "source": {
-    "name": "Reuters via GMA News",
-    "url": "https://www.gmanetwork.com/news/topstories/world/1013877/tanker-struck-by-unknown-projectile-off-oman-s-khasab-ukmto-says/story/"
-   }
-  },
-  {
-   "id": "20261227-2149-trump-chip-export-bill",
-   "time": "2026-12-27T21:49:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "President Trump says on Truth Social he will not sign the Export Controls Modernization Act limiting advanced chip sales to China, but will not veto it, letting it become law.",
-   "ar": "الرئيس ترامب يعلن على منصة تروث سوشال أنه لن يوقّع قانون تحديث ضوابط التصدير الذي يقيّد بيع الرقائق المتقدمة للصين، لكنه لن يستخدم الفيتو، ما يسمح بتحوّله إلى قانون.",
-   "source": {
-    "name": "Axios",
-    "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
-   }
-  },
-  {
-   "id": "20261227-2137-trump-cuba-iran-fox",
-   "time": "2026-12-27T21:37:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "President Trump tells Fox News the US has 'a chance to free Cuba', declining to say what any military operation would look like, and warns Iran it is 'overplaying its hand'.",
-   "ar": "الرئيس ترامب يقول لقناة فوكس نيوز إن أمام الولايات المتحدة «فرصة لتحرير كوبا»، رافضاً كشف شكل أي عملية عسكرية، ويحذّر إيران من أنها «تبالغ في أوراقها».",
-   "source": {
-    "name": "Fox News",
-    "url": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory"
-   }
-  },
-  {
-   "id": "20261227-2133-trump-hails-hezbollah-strike",
-   "time": "2026-12-27T21:33:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "President Trump says he was informed in advance of Israel's strike that killed Hezbollah's military chief near Beirut and 'liked it', and says he asked Prime Minister Eisenkot to normalise ties with Syria.",
-   "ar": "الرئيس ترامب يقول إنه أُبلغ مسبقاً بالغارة الإسرائيلية التي قتلت القائد العسكري لحزب الله قرب بيروت وإنها «أعجبته»، ويؤكد أنه طلب من رئيس الوزراء آيزنكوت تطبيع العلاقات مع سوريا.",
-   "source": {
-    "name": "Fox News via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/trump-hails-israels-assassination-of-hezbollah-no-2-says-he-asked-eisenkot-to-normalize-syria-ties"
-   }
-  },
-  {
-   "id": "20261227-2122-finland-kh101-confirmed",
-   "time": "2026-12-27T21:22:00Z",
-   "theater": "europe",
-   "status": "reported",
-   "en": "Finnish police say the object Finnish fighter jets shot down after it crossed from Russia on 23 December was a Russian Kh-101 cruise missile, per the Kyiv Independent.",
-   "ar": "الشرطة الفنلندية تقول إن الجسم الذي أسقطته مقاتلات فنلندية بعد عبوره من روسيا في 23 كانون الأول كان صاروخ كروز روسياً من طراز Kh-101، بحسب كييف إندبندنت.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/"
-   }
-  },
-  {
-   "id": "20261227-2020-vance-direct-talks-offer-iran",
-   "time": "2026-12-27T20:20:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "A senior Iranian official tells Reuters Vice President Vance proposed direct talks earlier this month and Tehran has not responded; Axios says Treasury Secretary Bessent co-signed the message.",
-   "ar": "مسؤول إيراني رفيع يقول لرويترز إن نائب الرئيس الأميركي فانس اقترح محادثات مباشرة مع إيران مطلع الشهر الحالي وطهران لم ترد بعد، فيما يفيد أكسيوس بأن وزير الخزانة بيسنت وقّع الرسالة أيضًا.",
-   "source": {
-    "name": "Reuters via BOE Report",
-    "url": "https://boereport.com/2026/12/27/us-asked-iran-for-direct-talks-says-senior-iranian-official/"
    }
   }
  ]
