@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-30T07:08:55Z",
+ "updated": "2026-12-30T08:09:01Z",
  "items": [
+  {
+   "id": "20261230-0559-russia-bombers-kh101-launch-ukraine",
+   "time": "2026-12-30T05:59:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukraine's Air Force says six Russian Tu-95MS and Tu-160 strategic bombers launched Kh-101 cruise missiles at Ukraine on Wednesday morning, hours before the New Year truce.",
+   "ar": "سلاح الجو الأوكراني يقول إن ست قاذفات استراتيجية روسية من طرازي Tu-95MS وTu-160 أطلقت صواريخ كروز Kh-101 على أوكرانيا صباح الأربعاء، قبل ساعات من هدنة رأس السنة.",
+   "source": {
+    "name": "Ukrainian Air Force via Censor.net",
+    "url": "https://censor.net/en/news/4041271/russia-has-deployed-tu-95ms-and-tu-160-strategic-bombers-they-reached-their-launch-lines-at-07-00"
+   }
+  },
   {
    "id": "20261230-0557-irgc-two-tankers-mines-overnight",
    "time": "2026-12-30T05:57:00Z",
@@ -86,6 +98,18 @@
    }
   },
   {
+   "id": "20261229-2323-vance-alon-three-hour-iran-talks",
+   "time": "2026-12-29T23:23:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Vice President Vance and Israeli National Security Council chief Nitzan Alon held three hours of 'in-depth and serious' talks on Iran in Ohio, joined by Joint Chiefs vice chair Gen. Christopher Mahoney, per Axios.",
+   "ar": "نائب الرئيس فانس ورئيس مجلس الأمن القومي الإسرائيلي نيتسان ألون عقدا محادثات «معمّقة وجدية» حول إيران استمرت ثلاث ساعات في أوهايو، بمشاركة نائب رئيس هيئة الأركان المشتركة الجنرال كريستوفر ماهوني، بحسب أكسيوس.",
+   "source": {
+    "name": "Axios via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/talks-between-vance-and-nsc-chair-last-3-hours-are-in-depth-and-serious-report"
+   }
+  },
+  {
    "id": "20261229-2258-baghaei-warns-seoul-cheonghae",
    "time": "2026-12-29T22:58:00Z",
    "theater": "iran",
@@ -102,11 +126,11 @@
    "time": "2026-12-29T22:15:00Z",
    "theater": "ukraine",
    "status": "confirmed",
-   "en": "Russian ballistic missiles hit Kyiv overnight before the New Year truce, injuring 3 people, the city administration says; 1 person was killed in nearby Brovary, Kyiv region governor Tymur Tkachenko says.",
-   "ar": "أصابت صواريخ باليستية روسية كييف ليلاً قبل هدنة رأس السنة، ما أدى إلى إصابة 3 أشخاص وفق إدارة المدينة، فيما قُتل شخص في بروفاري المجاورة، بحسب حاكم منطقة كييف تيمور تكاتشينكو.",
+   "en": "Russian missiles and drones hit Kyiv overnight before the New Year truce, injuring 6 people including a minor and damaging a kindergarten, Ukraine's emergency service says; 1 person was killed in nearby Brovary.",
+   "ar": "أصابت صواريخ ومسيّرات روسية كييف ليلاً قبل هدنة رأس السنة، ما أدى إلى إصابة 6 أشخاص بينهم قاصر وتضرر روضة أطفال، بحسب خدمة الطوارئ الأوكرانية، فيما قُتل شخص في بروفاري المجاورة.",
    "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+    "name": "The New Voice of Ukraine",
+    "url": "https://english.nv.ua/nation/russia-s-dec-30-attack-on-kyiv-damages-kindergarten-and-homes-injures-six-50671927.html"
    }
   },
   {
@@ -1571,66 +1595,6 @@
    "source": {
     "name": "LBCI",
     "url": "https://www.lbcgroup.tv/news/lebanon/974526/الرئيس-عون-بعد-الغارات-الإسرائيلية-لبنان-لن-يتهاون-في-الدفاع-عن-سيادته/ar"
-   }
-  },
-  {
-   "id": "20261227-0805-beirut-airport-flights-resume",
-   "time": "2026-12-27T08:05:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Lebanon's civil aviation authority and Beirut airport announce air traffic will resume after Hezbollah supporters lift their 18-hour blockade of the airport roads, AFP reports.",
-   "ar": "المديرية العامة للطيران المدني وإدارة مطار بيروت تعلنان استئناف الحركة الجوية بعد رفع مناصري حزب الله حصارهم لطرق المطار الذي استمر 18 ساعة، بحسب وكالة الصحافة الفرنسية.",
-   "source": {
-    "name": "AFP via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/beirut-flights-to-resume-as-hezbollah-airport-protest-ends-say-authorities/"
-   }
-  },
-  {
-   "id": "20261227-0800-tanker-hit-off-jubail-again",
-   "time": "2026-12-27T08:00:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "UKMTO says an unknown projectile hit a tanker's engine room 69 nautical miles northeast of Saudi Arabia's Jubail, starting a fire on the upper deck; all crew are safe.",
-   "ar": "هيئة عمليات التجارة البحرية البريطانية تعلن أن مقذوفاً مجهولاً أصاب غرفة محركات ناقلة على بعد 69 ميلاً بحرياً شمال شرق الجبيل السعودية، ما أشعل حريقاً على سطحها، وجميع أفراد الطاقم بخير.",
-   "source": {
-    "name": "UKMTO via The New Arab",
-    "url": "https://www.newarab.com/news/tanker-struck-unknown-projectile-saudi-arabia"
-   }
-  },
-  {
-   "id": "20261227-0746-rezaei-iraq-revenge",
-   "time": "2026-12-27T07:46:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's security council secretary Mohsen Rezaei vows to avenge Guards members killed in Iraq and urges Baghdad to settle disputes with armed factions, meeting Hadi al-Ameri, per Iranian media.",
-   "ar": "أمين مجلس الأمن القومي الإيراني محسن رضائي يتوعّد بالثأر لعناصر الحرس الذين قُتلوا في العراق ويدعو بغداد إلى حلّ خلافاتها مع الفصائل المسلحة، خلال لقائه هادي العامري، بحسب الإعلام الإيراني.",
-   "source": {
-    "name": "Iran International",
-    "url": "https://www.iranintl.com/en/202612275664"
-   }
-  },
-  {
-   "id": "20261227-0727-strikes-arnoun-qantara",
-   "time": "2026-12-27T07:27:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Two Israeli airstrikes hit the outskirts of Arnoun and al-Qantara in south Lebanon on Sunday morning, with shelling near Wadi Zibqin, per the Palestinian Information Center.",
-   "ar": "غارتان إسرائيليتان استهدفتا أطراف بلدتي أرنون والقنطرة في جنوب لبنان صباح الأحد، مع قصف طال محيط وادي زبقين، بحسب المركز الفلسطيني للإعلام.",
-   "source": {
-    "name": "Palestinian Information Center",
-    "url": "https://palinfo.com/news/2026/12/27/1127380"
-   }
-  },
-  {
-   "id": "20261227-0724-coalition-two-drones-west",
-   "time": "2026-12-27T07:24:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi-led coalition spokesman Turki al-Malki says air defences intercepted and destroyed two Houthi drones heading toward western Saudi Arabia; no casualties or damage were reported.",
-   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يعلن أن الدفاعات الجوية اعترضت ودمّرت مسيّرتين حوثيتين كانتا متجهتين نحو غرب المملكة، من دون الإبلاغ عن إصابات أو أضرار.",
-   "source": {
-    "name": "Saudi-led coalition statement, via Tafs",
-    "url": "https://tafs.uz/en/2026/12/27/saudi-led-coalition-intercepts-two-yemeni-drones-in-the-west-of-the-country"
    }
   }
  ]
