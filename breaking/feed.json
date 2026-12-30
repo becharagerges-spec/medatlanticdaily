@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-30T14:07:54Z",
+ "updated": "2026-12-30T15:08:24Z",
  "items": [
+  {
+   "id": "20261230-1453-idf-strikes-bus-tripoli",
+   "time": "2026-12-30T14:53:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Israel's military says it struck a Hezbollah weapons shipment from Syria carried by bus near Tripoli in northern Lebanon, a rare strike in the north; no casualties were reported.",
+   "ar": "الجيش الإسرائيلي يقول إنه استهدف شحنة أسلحة لحزب الله آتية من سوريا كانت تنقلها حافلة قرب طرابلس في شمال لبنان، في ضربة نادرة على الشمال، ولم تُسجَّل إصابات.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/idf-confirms-strike-in-lebanons-tripoli-says-it-targeted-hezbollah-arms-shipment/"
+   }
+  },
   {
    "id": "20261230-1328-saudi-strike-dalea",
    "time": "2026-12-30T13:28:00Z",
@@ -47,6 +59,18 @@
    "source": {
     "name": "Israeli Prime Minister's Office via The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-denies-report-hes-agreed-to-withdraw-from-syrian-territory-says-hes-open-to-talks-with-damascus/"
+   }
+  },
+  {
+   "id": "20261230-0956-brent-falls-2pct-us-stocks",
+   "time": "2026-12-30T09:56:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Brent crude falls 2.3% to $87.36 a barrel and WTI to $77.13 after an unexpected rise in US crude inventories and expectations of a 2027 supply surplus, Reuters reports.",
+   "ar": "خام برنت يتراجع 2.3% إلى 87.36 دولاراً للبرميل وخام غرب تكساس إلى 77.13 دولاراً بعد ارتفاع غير متوقع في المخزونات الأميركية وتوقعات بفائض في الإمدادات عام 2027، بحسب رويترز.",
+   "source": {
+    "name": "Reuters via Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-6-things-uae-residents-need-to-know-this-evening-dec-30-2026-1.500800772"
    }
   },
   {
@@ -677,12 +701,12 @@
    "id": "20261229-0928-russia-ukraine-700-pow-swap",
    "time": "2026-12-29T09:28:00Z",
    "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Russia and Ukraine will exchange 700 prisoners of war on Wednesday, says Davyd Arakhamia, parliamentary head of Ukraine's ruling party, as Kyiv warns of a major Russian missile strike.",
-   "ar": "روسيا وأوكرانيا ستتبادلان 700 أسير حرب يوم الأربعاء، بحسب دافيد أراخاميا رئيس الكتلة البرلمانية للحزب الحاكم في أوكرانيا، فيما تحذّر كييف من ضربة صاروخية روسية كبيرة.",
+   "status": "reported",
+   "en": "Russia and Ukraine handed over about 350 prisoners of war each at the Belarus border on Wednesday, the first half of a 1,400-prisoner swap due to end Thursday, per Russian and Belarusian state media.",
+   "ar": "روسيا وأوكرانيا سلّمتا نحو 350 أسير حرب لكل منهما على الحدود مع بيلاروسيا يوم الأربعاء، في النصف الأول من صفقة تبادل تشمل 1400 أسير تنتهي الخميس، بحسب الإعلام الرسمي الروسي والبيلاروسي.",
    "source": {
-    "name": "AP",
-    "url": "https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104"
+    "name": "CBS News",
+    "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
    }
   },
   {
@@ -1619,30 +1643,6 @@
    "source": {
     "name": "AFP via L'Orient Today",
     "url": "https://today.lorientlejour.com/article/1558978/houthis-report-18-killed-in-taiz-market-strike-parties-trade-blame.html"
-   }
-  },
-  {
-   "id": "20261227-1428-houthi-jeddah-transformer",
-   "time": "2026-12-27T14:28:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi-led coalition spokesman Turki al-Malki says a Houthi attack hit a power transformer at an electricity transmission station in Jeddah, vowing a firm response to attacks on civilian targets.",
-   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يعلن أن هجوماً حوثياً أصاب محوّلاً كهربائياً في محطة لنقل الكهرباء في جدة، متوعداً بردّ حازم على استهداف المنشآت المدنية.",
-   "source": {
-    "name": "Saudi Gazette",
-    "url": "https://saudigazette.com.sa/article/667250/saudi-arabia/al-maliki-houthis-attack-jeddah-electricity-transmission-station"
-   }
-  },
-  {
-   "id": "20261227-1414-hezbollah-damoush-funeral-warning",
-   "time": "2026-12-27T14:14:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "At military chief Mohammad Ali Sharaf's funeral in Beirut's southern suburbs, Hezbollah official Ali Damoush says his killing opens a new phase of confrontation and all options are open.",
-   "ar": "في تشييع القائد العسكري محمد علي شرف في الضاحية الجنوبية لبيروت، يقول رئيس المجلس التنفيذي في حزب الله علي دعموش إن اغتياله يفتح مرحلة جديدة من المواجهة وإن كل الخيارات مفتوحة.",
-   "source": {
-    "name": "Israel National News",
-    "url": "https://www.israelnationalnews.com/news/439675"
    }
   }
  ]
