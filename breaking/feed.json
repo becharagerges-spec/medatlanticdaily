@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-30T04:08:48Z",
+ "updated": "2026-12-30T05:09:24Z",
  "items": [
+  {
+   "id": "20261230-0231-kharkiv-kryvyi-rih-blackout-miners",
+   "time": "2026-12-30T02:31:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Overnight Russian strikes cut power to all of Kharkiv and its region and to Kryvyi Rih, where 223 miners were trapped underground and a rescue began, local officials say.",
+   "ar": "قطعت الضربات الروسية الليلية الكهرباء عن كامل خاركيف ومنطقتها وعن كريفي ريه، حيث علق 223 عامل منجم تحت الأرض وبدأت عملية إنقاذهم، بحسب مسؤولين محليين.",
+   "source": {
+    "name": "Glavnoe",
+    "url": "https://glavnoe.in.ua/en/news-en/massive-blackout-in-ukraine-kharkiv-metro-halted-223-miners-underground-in-kryvyi-rih"
+   }
+  },
   {
    "id": "20261230-0222-mokhber-urges-cuba-retaliate",
    "time": "2026-12-30T02:22:00Z",
@@ -11,6 +23,18 @@
    "source": {
     "name": "Gulf News",
     "url": "https://gulfnews.com/world/mena/iran-backs-cuba-against-trump-urges-havana-to-retaliate-after-us-strikes-1.500800077"
+   }
+  },
+  {
+   "id": "20261230-0146-tanker-hit-jizan-refinery",
+   "time": "2026-12-30T01:46:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "UKMTO says a tanker was struck by an unknown projectile at Saudi Arabia's Jizan refinery on the Red Sea early Wednesday; the crew is safe and no environmental impact was found.",
+   "ar": "أعلنت هيئة عمليات التجارة البحرية البريطانية أن ناقلة أُصيبت بمقذوف مجهول عند مصفاة جازان السعودية على البحر الأحمر فجر الأربعاء، وأن طاقمها بخير ولم يُرصد أي أثر بيئي.",
+   "source": {
+    "name": "Anadolu Agency",
+    "url": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-at-saudi-arabia-s-jizan-refinery-ukmto/4175190"
    }
   },
   {
@@ -42,8 +66,8 @@
    "time": "2026-12-29T22:15:00Z",
    "theater": "ukraine",
    "status": "confirmed",
-   "en": "Russia struck Kyiv with ballistic missiles shortly after midnight, hours before a US-brokered New Year truce, hitting a social services building in Dniprovskyi district, Mayor Vitali Klitschko says; AFP heard at least four blasts.",
-   "ar": "قصفت روسيا كييف بصواريخ باليستية بُعيد منتصف الليل قبل ساعات من هدنة رأس السنة بوساطة أميركية، فأصابت مبنى للخدمات الاجتماعية في حي دنيبروفسكي، وفق رئيس البلدية فيتالي كليتشكو، فيما سمعت فرانس برس أربعة انفجارات على الأقل.",
+   "en": "Russian ballistic missiles hit Kyiv overnight before the New Year truce, injuring 3 people, the city administration says; 1 person was killed in nearby Brovary, Kyiv region governor Tymur Tkachenko says.",
+   "ar": "أصابت صواريخ باليستية روسية كييف ليلاً قبل هدنة رأس السنة، ما أدى إلى إصابة 3 أشخاص وفق إدارة المدينة، فيما قُتل شخص في بروفاري المجاورة، بحسب حاكم منطقة كييف تيمور تكاتشينكو.",
    "source": {
     "name": "Kyiv Independent",
     "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
@@ -1607,30 +1631,6 @@
    "source": {
     "name": "Ukraine's State Emergency Service, via LB.ua",
     "url": "https://en.lb.ua/news/2026/12/27/56410_russian_strikes_kill_three.html"
-   }
-  },
-  {
-   "id": "20261227-0438-airport-sit-in-suspended-funeral",
-   "time": "2026-12-27T04:38:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "The body organising Hezbollah supporters' protests suspends the Beirut airport road sit-in from Sunday morning for the funeral of military chief Mohammad Ali Sharaf, promising further action later, per MTV Lebanon.",
-   "ar": "الهيئة المنظمة لتحركات مناصري حزب الله تعلّق الاعتصام على طريق مطار بيروت اعتباراً من صباح الأحد لتشييع القائد العسكري محمد علي شرف، وتعد بإعلان تحركات لاحقة، بحسب MTV.",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1771880"
-   }
-  },
-  {
-   "id": "20261227-0416-russia-229-drones-ukraine",
-   "time": "2026-12-27T04:16:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukraine's Air Force says Russia launched 229 attack drones overnight, including 144 Shahed-type, downing or suppressing 192, with hits recorded at 24 locations.",
-   "ar": "سلاح الجو الأوكراني يعلن أن روسيا أطلقت 229 مسيّرة هجومية خلال الليل، بينها 144 من طراز شاهد، أُسقطت أو حُيّدت 192 منها، وسُجّلت إصابات في 24 موقعاً.",
-   "source": {
-    "name": "Ukrainian Air Force via UNN",
-    "url": "https://unn.ua/en/news/russia-attacked-ukraine-with-229-attack-uavs-air-defense-shot-down-or-suppressed-192"
    }
   }
  ]
