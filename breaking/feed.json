@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:07:41Z",
+ "updated": "2026-12-30T20:07:47Z",
  "items": [
   {
    "id": "20261230-1745-houthi-projectile-mawsim-jazan",
@@ -119,6 +119,18 @@
    "source": {
     "name": "Israeli Prime Minister's Office via The Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-denies-report-hes-agreed-to-withdraw-from-syrian-territory-says-hes-open-to-talks-with-damascus/"
+   }
+  },
+  {
+   "id": "20261230-1045-ukraine-strike-lgov-kursk-10-killed",
+   "time": "2026-12-30T10:45:00Z",
+   "theater": "russia",
+   "status": "confirmed",
+   "en": "Kursk region governor Alexander Khinshtein says a Ukrainian attack on the town of Lgov killed 10 people, including 2 police officers, and wounded more than 20 at a grocery store and police station.",
+   "ar": "قال حاكم منطقة كورسك ألكسندر خينشتين إن هجوماً أوكرانياً على بلدة لغوف قتل 10 أشخاص بينهم شرطيان وجرح أكثر من 20 في متجر بقالة ومركز للشرطة.",
+   "source": {
+    "name": "The Moscow Times",
+    "url": "https://www.themoscowtimes.com/2026/12/30/at-least-10-killed-in-ukrainian-strike-on-kursk-region-a812641"
    }
   },
   {
@@ -294,11 +306,11 @@
    "time": "2026-12-30T02:31:00Z",
    "theater": "ukraine",
    "status": "confirmed",
-   "en": "Overnight Russian strikes cut power to all of Kharkiv and its region and to Kryvyi Rih, where 223 miners were trapped underground and a rescue began, local officials say.",
-   "ar": "قطعت الضربات الروسية الليلية الكهرباء عن كامل خاركيف ومنطقتها وعن كريفي ريه، حيث علق 223 عامل منجم تحت الأرض وبدأت عملية إنقاذهم، بحسب مسؤولين محليين.",
+   "en": "Overnight Russian strikes cut power to all of Kharkiv and its region and to Kryvyi Rih, where all 223 miners trapped underground for hours were later brought to the surface safely, AP reports.",
+   "ar": "قطعت الضربات الروسية الليلية الكهرباء عن كامل خاركيف ومنطقتها وعن كريفي ريه، حيث أُخرج لاحقاً بأمان جميع عمال المنجم الـ223 الذين علقوا تحت الأرض لساعات، بحسب أسوشيتد برس.",
    "source": {
-    "name": "Glavnoe",
-    "url": "https://glavnoe.in.ua/en/news-en/massive-blackout-in-ukraine-kharkiv-metro-halted-223-miners-underground-in-kryvyi-rih"
+    "name": "AP via CBS News",
+    "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
    }
   },
   {
@@ -1655,18 +1667,6 @@
    "source": {
     "name": "Reuters via BOE Report",
     "url": "https://boereport.com/2026/12/27/us-asked-iran-for-direct-talks-says-senior-iranian-official/"
-   }
-  },
-  {
-   "id": "20261227-1908-trump-somalia-remittance-ban",
-   "time": "2026-12-27T19:08:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "President Trump says he will soon sign an order banning money transfers from the United States to Somalia, citing fraud and national security concerns.",
-   "ar": "الرئيس ترامب يقول إنه سيوقّع قريباً أمراً يحظر تحويل الأموال من الولايات المتحدة إلى الصومال، متذرّعاً بالاحتيال وبمخاوف تتعلق بالأمن القومي.",
-   "source": {
-    "name": "Washington Examiner",
-    "url": "https://www.washingtonexaminer.com/news/white-house/4845073/trump-ban-us-money-transfers-somalia-executive-order/"
    }
   }
  ]
