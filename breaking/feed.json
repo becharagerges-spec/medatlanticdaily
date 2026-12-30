@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-30T00:07:44Z",
+ "updated": "2026-12-30T03:08:23Z",
  "items": [
+  {
+   "id": "20261230-0222-mokhber-urges-cuba-retaliate",
+   "time": "2026-12-30T02:22:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Mohammad Mokhber, adviser to Iran's Supreme Leader, urges Cuba to retaliate against the US strikes, saying delay would embolden an aggressor, per Gulf News.",
+   "ar": "محمد مخبر، مستشار المرشد الإيراني، يدعو كوبا إلى الرد على الضربات الأميركية، قائلاً إن التأخير يشجّع المعتدي، بحسب «غلف نيوز».",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/world/mena/iran-backs-cuba-against-trump-urges-havana-to-retaliate-after-us-strikes-1.500800077"
+   }
+  },
+  {
+   "id": "20261230-0145-trump-rubio-cuba-terms-iran",
+   "time": "2026-12-30T01:45:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "President Trump says Secretary of State Rubio is having 'extremely good talks' with Cuba after delivering US terms, and says new weapons found in Cuba 'could have' come from Iran.",
+   "ar": "الرئيس ترامب يقول إن وزير الخارجية روبيو يجري «محادثات جيدة للغاية» مع كوبا بعد تسليمها الشروط الأميركية، ويقول إن أسلحة جديدة عُثر عليها في كوبا «ربما» مصدرها إيران.",
+   "source": {
+    "name": "AFP via Gulf News",
+    "url": "https://gulfnews.com/world/americas/trump-says-rubio-having-extremely-good-talks-with-cuba-1.500800046"
+   }
+  },
   {
    "id": "20261229-2339-houthis-claim-saudi-energy-attacks",
    "time": "2026-12-29T23:39:00Z",
@@ -23,6 +47,30 @@
    "source": {
     "name": "Kyiv Independent",
     "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+   }
+  },
+  {
+   "id": "20261229-2136-kim-condemns-us-cuba-attack",
+   "time": "2026-12-29T21:36:00Z",
+   "theater": "world",
+   "status": "confirmed",
+   "en": "North Korea's Kim Jong Un tells the Supreme People's Assembly the US attack on Cuba is the 'gravest form of violation of sovereignty' but says his relationship with Trump remains good, state media report.",
+   "ar": "الزعيم الكوري الشمالي كيم جونغ أون يقول أمام مجلس الشعب الأعلى إن الهجوم الأميركي على كوبا «أخطر أشكال انتهاك السيادة»، لكنه يؤكد أن علاقته بترامب لا تزال جيدة، بحسب الإعلام الرسمي.",
+   "source": {
+    "name": "NK News",
+    "url": "https://www.nknews.org/2026/12/kim-jong-un-condemns-us-attack-on-cuba-but-says-relations-with-trump-remain-good/"
+   }
+  },
+  {
+   "id": "20261229-2030-tanker-hit-hormuz-inbound",
+   "time": "2026-12-29T20:30:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "UKMTO says a tanker was struck by an unknown projectile during an inbound transit of the Strait of Hormuz; all crew are safe and no environmental impact was recorded.",
+   "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إن ناقلة أصيبت بمقذوف مجهول أثناء عبورها مضيق هرمز باتجاه الدخول؛ الطاقم بأكمله بخير ولم يُسجَّل أي أثر بيئي.",
+   "source": {
+    "name": "UKMTO via Arab News",
+    "url": "https://www.arabnews.com/middle-east/tanker-hit-by-projectile-during-strait-of-hormuz-transit-ukmto-says-3018235"
    }
   },
   {
@@ -1571,42 +1619,6 @@
    "source": {
     "name": "Gulf News",
     "url": "https://gulfnews.com/world/mena/middle-east-conflict-iraq-on-alert-over-iran-backed-militia-threats-as-israel-targets-hezbollah-chief-in-lebanon-1.500797100"
-   }
-  },
-  {
-   "id": "20261227-0200-idf-kills-gunman-south-syria",
-   "time": "2026-12-27T02:00:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Israel's army says its aircraft struck and killed a gunman who opened fire toward one of its posts in southern Syria overnight, per The Times of Israel.",
-   "ar": "الجيش الإسرائيلي يقول إن طائراته قصفت وقتلت مسلحاً أطلق النار باتجاه أحد مواقعه في جنوب سوريا خلال الليل، بحسب تايمز أوف إسرائيل.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-its-aircraft-killed-gunman-who-opened-fire-on-troops-in-south-syria"
-   }
-  },
-  {
-   "id": "20261227-0104-us-tankers-florida-cuba",
-   "time": "2026-12-27T01:04:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "At least 22 US tanker aircraft moved to Florida bases and 3 HC-130J rescue planes flew to the Florida Keys, flight data reviewed by AFP shows, as Trump weighs action against Cuba.",
-   "ar": "نُقلت 22 طائرة تزويد بالوقود أميركية على الأقل إلى قواعد في فلوريدا وثلاث طائرات إنقاذ HC-130J إلى جزر فلوريدا كيز، بحسب بيانات ملاحة راجعتها فرانس برس، فيما يدرس ترامب تحركاً ضد كوبا.",
-   "source": {
-    "name": "AFP via Malay Mail",
-    "url": "https://www.malaymail.com/news/world/2026/12/27/us-moves-dozens-of-military-aircraft-near-cuba-amid-speculation-over-possible-operation/248591"
-   }
-  },
-  {
-   "id": "20261227-0047-bryansk-elektrodetal-strike",
-   "time": "2026-12-27T00:47:00Z",
-   "theater": "russia",
-   "status": "confirmed",
-   "en": "President Zelensky confirms Ukraine struck the Elektrodetal military plant in Karachev, Russia's Bryansk region, saying it was the first strike using only Ukrainian missiles, including FP-5, Neptune, Sapsan and FP-7.",
-   "ar": "الرئيس زيلينسكي يؤكد أن أوكرانيا قصفت مصنع إلكتروديتال العسكري في كاراتشيف بمنطقة بريانسك الروسية، قائلاً إنها أول ضربة بصواريخ أوكرانية حصراً، منها FP-5 ونبتون وسابسان وFP-7.",
-   "source": {
-    "name": "Kyiv Post",
-    "url": "https://www.kyivpost.com/post/94061"
    }
   }
  ]
