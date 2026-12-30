@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-30T15:08:24Z",
+ "updated": "2026-12-30T16:08:20Z",
  "items": [
   {
    "id": "20261230-1453-idf-strikes-bus-tripoli",
    "time": "2026-12-30T14:53:00Z",
    "theater": "lebanon",
    "status": "confirmed",
-   "en": "Israel's military says it struck a Hezbollah weapons shipment from Syria carried by bus near Tripoli in northern Lebanon, a rare strike in the north; no casualties were reported.",
-   "ar": "الجيش الإسرائيلي يقول إنه استهدف شحنة أسلحة لحزب الله آتية من سوريا كانت تنقلها حافلة قرب طرابلس في شمال لبنان، في ضربة نادرة على الشمال، ولم تُسجَّل إصابات.",
+   "en": "Israel's military says it struck a Hezbollah weapons shipment carried by a Syrian-plated bus near Tripoli; no casualties were reported, and army intelligence detained the driver and his assistant, MTV reports.",
+   "ar": "الجيش الإسرائيلي يقول إنه استهدف شحنة أسلحة لحزب الله تنقلها حافلة بلوحات سورية قرب طرابلس، ولم تُسجَّل إصابات، فيما أوقفت مخابرات الجيش السائق ومساعده، بحسب «إم تي في».",
    "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/idf-confirms-strike-in-lebanons-tripoli-says-it-targeted-hezbollah-arms-shipment/"
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/en/news/1773045"
    }
   },
   {
@@ -23,6 +23,18 @@
    "source": {
     "name": "Reuters",
     "url": "https://www.yahoo.com/news/articles/saudi-airstrike-kills-12-people-132833322.html"
+   }
+  },
+  {
+   "id": "20261230-1152-netanyahu-denies-cuba-briefing",
+   "time": "2026-12-30T11:52:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Former prime minister Netanyahu says he never spoke with President Trump about any threat from Cuba and knew of none, calling a Reuters report on Israeli intelligence about Iranian drones 'fake news'.",
+   "ar": "رئيس الوزراء الإسرائيلي السابق نتنياهو يقول إنه لم يتحدث قط مع الرئيس ترامب عن أي تهديد من كوبا ولم يعلم بأي تهديد، واصفاً تقرير «رويترز» عن معلومات استخبارية إسرائيلية بشأن مسيّرات إيرانية بأنه «أخبار كاذبة».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-denies-knowing-about-any-cuban-threat-to-the-us-or-briefing-trump-on-the-issue/"
    }
   },
   {
@@ -1631,18 +1643,6 @@
    "source": {
     "name": "Reuters via The Jerusalem Post",
     "url": "https://jpost.com/middle-east/article-919512"
-   }
-  },
-  {
-   "id": "20261227-1534-taiz-market-11-killed",
-   "time": "2026-12-27T15:34:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Houthi-run Al Masirah TV raises to 18 killed and 21 wounded its toll from what it calls a Saudi strike on Mafraq market near Taiz; Yemen's government army blames a Houthi missile, AFP reports.",
-   "ar": "قناة المسيرة التابعة للحوثيين ترفع إلى 18 قتيلاً و21 جريحاً حصيلة ما تصفه بغارة سعودية على سوق المفرق قرب تعز، فيما يتّهم الجيش الحكومي اليمني صاروخاً حوثياً، بحسب فرانس برس.",
-   "source": {
-    "name": "AFP via L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1558978/houthis-report-18-killed-in-taiz-market-strike-parties-trade-blame.html"
    }
   }
  ]
