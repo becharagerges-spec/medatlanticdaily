@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-29T22:08:17Z",
+ "updated": "2026-12-30T00:07:44Z",
  "items": [
+  {
+   "id": "20261229-2339-houthis-claim-saudi-energy-attacks",
+   "time": "2026-12-29T23:39:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Yemen's Houthis say they attacked energy facilities in Najran and Jazan and an Aramco pumping station east of Yanbu, and urge evacuation of seven Saudi Red Sea ports; no Saudi confirmation, Reuters reports.",
+   "ar": "يقول الحوثيون في اليمن إنهم هاجموا منشآت طاقة في نجران وجازان ومحطة ضخ لأرامكو شرق ينبع، ويدعون إلى إخلاء سبعة موانئ سعودية على البحر الأحمر، من دون تأكيد سعودي، وفق رويترز.",
+   "source": {
+    "name": "Reuters",
+    "url": "https://kfgo.com/2026/12/29/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia/"
+   }
+  },
+  {
+   "id": "20261229-2215-russia-ballistic-missiles-kyiv-pre-truce",
+   "time": "2026-12-29T22:15:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Russia struck Kyiv with ballistic missiles shortly after midnight, hours before a US-brokered New Year truce, hitting a social services building in Dniprovskyi district, Mayor Vitali Klitschko says; AFP heard at least four blasts.",
+   "ar": "قصفت روسيا كييف بصواريخ باليستية بُعيد منتصف الليل قبل ساعات من هدنة رأس السنة بوساطة أميركية، فأصابت مبنى للخدمات الاجتماعية في حي دنيبروفسكي، وفق رئيس البلدية فيتالي كليتشكو، فيما سمعت فرانس برس أربعة انفجارات على الأقل.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+   }
+  },
   {
    "id": "20261229-2009-beirut-protests-serail-tear-gas",
    "time": "2026-12-29T20:09:00Z",
@@ -1583,18 +1607,6 @@
    "source": {
     "name": "Kyiv Post",
     "url": "https://www.kyivpost.com/post/94061"
-   }
-  },
-  {
-   "id": "20261227-0000-dominican-seizes-cuba-diesel",
-   "time": "2026-12-27T00:00:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The Dominican Republic, with US support, seized 265,740 litres of Cuba-bound diesel in 10 containers from the Comoros-flagged MV Grace at Haina port, its trade ministry says.",
-   "ar": "جمهورية الدومينيكان، بدعم أميركي، تصادر 265,740 ليتراً من الديزل المتجه إلى كوبا في 10 حاويات من السفينة MV Grace التي ترفع علم جزر القمر في ميناء هاينا، بحسب وزارة التجارة.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment"
    }
   }
  ]
