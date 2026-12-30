@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-30T06:07:47Z",
+ "updated": "2026-12-30T07:08:55Z",
  "items": [
+  {
+   "id": "20261230-0557-irgc-two-tankers-mines-overnight",
+   "time": "2026-12-30T05:57:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards say two oil tankers using routes Tehran calls unauthorised hit mines overnight, one near Oman's Musandam Peninsula and one in western Hormuz, causing explosions and fires, per Trend.",
+   "ar": "الحرس الثوري الإيراني يقول إن ناقلتَي نفط سلكتا مسارات تعتبرها طهران غير مرخّصة اصطدمتا بألغام ليلاً، واحدة قرب شبه جزيرة مسندم العُمانية وأخرى غرب هرمز، ما تسبّب بانفجارات وحرائق، بحسب «ترند».",
+   "source": {
+    "name": "Trend",
+    "url": "https://www.trend.az/iran/4262798.html"
+   }
+  },
   {
    "id": "20261230-0231-kharkiv-kryvyi-rih-blackout-miners",
    "time": "2026-12-30T02:31:00Z",
@@ -71,6 +83,18 @@
    "source": {
     "name": "Reuters",
     "url": "https://kfgo.com/2026/12/29/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia/"
+   }
+  },
+  {
+   "id": "20261229-2258-baghaei-warns-seoul-cheonghae",
+   "time": "2026-12-29T22:58:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iranian Foreign Ministry spokesman Esmaeil Baghaei says South Korea 'will be held responsible for the consequences' of widening its Cheonghae naval unit's mission towards the Strait of Hormuz.",
+   "ar": "المتحدث باسم الخارجية الإيرانية إسماعيل بقائي يقول إن كوريا الجنوبية «ستتحمّل مسؤولية عواقب» توسيع مهمة وحدة تشونغهاي البحرية باتجاه مضيق هرمز.",
+   "source": {
+    "name": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-south-korea-over-decision-expand-naval-mission-near-hormuz"
    }
   },
   {
@@ -630,11 +654,11 @@
    "time": "2026-12-29T04:36:00Z",
    "theater": "saudi",
    "status": "reported",
-   "en": "The Houthi-run health ministry now says a strike it blames on Saudi Arabia near Mocha's General Hospital killed at least 28 people; AP could not verify the claim and Riyadh did not comment.",
-   "ar": "وزارة الصحة التابعة للحوثيين تقول الآن إن غارة تنسبها إلى السعودية قرب مستشفى المخا العام قتلت 28 شخصاً على الأقل؛ ولم تتمكن أسوشيتد برس من التحقق ولم تعلّق الرياض.",
+   "en": "The Houthi-run health ministry raises the toll of a strike it blames on Saudi Arabia in Mocha to 37 killed and 12 wounded; a Saudi-backed government official says forces targeted armed Houthis, Reuters reports.",
+   "ar": "وزارة الصحة التابعة للحوثيين ترفع حصيلة غارة تنسبها إلى السعودية في المخا إلى 37 قتيلاً و12 جريحاً؛ ومسؤول في الحكومة المدعومة سعودياً يقول إن القوات استهدفت مسلحين حوثيين، بحسب رويترز.",
    "source": {
-    "name": "AP",
-    "url": "https://www.audacy.com/wbbm780/news/world/mideast-israel-gaza-yemen-29-december-2026-14fe687d9650df92c03f78dee0b45b84"
+    "name": "Reuters via Cyprus Mail",
+    "url": "https://cyprus-mail.com/2026/12/29/saudi-airstrike-kills-37-in-houthi-stronghold"
    }
   },
   {
@@ -1607,42 +1631,6 @@
    "source": {
     "name": "Saudi-led coalition statement, via Tafs",
     "url": "https://tafs.uz/en/2026/12/27/saudi-led-coalition-intercepts-two-yemeni-drones-in-the-west-of-the-country"
-   }
-  },
-  {
-   "id": "20261227-0649-iran-budget-defence-13pct",
-   "time": "2026-12-27T06:49:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "President Pezeshkian tells parliament Iran's draft 2027 budget raises defence to 12.9% of public spending, about $38 billion in total, and calls for round-the-clock missile and drone production, Reuters reports.",
-   "ar": "الرئيس بزشكيان يبلغ البرلمان أن مشروع موازنة إيران لعام 2027 يرفع الإنفاق الدفاعي إلى 12.9% من الموازنة العامة البالغة نحو 38 مليار دولار، ويدعو إلى إنتاج الصواريخ والمسيّرات على مدار الساعة، بحسب رويترز.",
-   "source": {
-    "name": "Reuters",
-    "url": "https://www.investing.com/news/economy-news/iran-prioritises-military-spending-as-war-squeezes-finances-5104192"
-   }
-  },
-  {
-   "id": "20261227-0646-idf-warns-nabi-sheet",
-   "time": "2026-12-27T06:46:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Israeli jets hit a building in Nabi Sheet after an evacuation warning, then struck the nearby Shaara heights more than 17 times, wounding 2 civil defence workers, Reuters reports; Aoun calls it a dangerous escalation.",
-   "ar": "الطيران الإسرائيلي يغير على مبنى في النبي شيت بعد إنذار بالإخلاء، ثم يشنّ أكثر من 17 غارة على مرتفعات الشعرة القريبة، ما أدى إلى إصابة عنصرين من الدفاع المدني، بحسب رويترز، والرئيس عون يصفها بالتصعيد الخطير.",
-   "source": {
-    "name": "Reuters",
-    "url": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191"
-   }
-  },
-  {
-   "id": "20261227-0629-kharkiv-drones-three-killed",
-   "time": "2026-12-27T06:29:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Russian drone strikes kill 3 people and injure 2, including a child, in Novopavlivka and Mykolaivka Druha in Ukraine's Kharkiv region, Ukraine's State Emergency Service says.",
-   "ar": "غارات بمسيّرات روسية تقتل 3 أشخاص وتصيب 2 بينهم طفل في نوفوبافليفكا وميكولايفكا دروها في منطقة خاركيف الأوكرانية، بحسب جهاز الطوارئ الحكومي الأوكراني.",
-   "source": {
-    "name": "Ukraine's State Emergency Service, via LB.ua",
-    "url": "https://en.lb.ua/news/2026/12/27/56410_russian_strikes_kill_three.html"
    }
   }
  ]
