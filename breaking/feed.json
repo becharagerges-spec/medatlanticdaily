@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-30T09:08:07Z",
+ "updated": "2026-12-30T10:08:10Z",
  "items": [
+  {
+   "id": "20261230-0925-uae-flydubai-copilot-trial",
+   "time": "2026-12-30T09:25:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "UAE Attorney General Hamad Saif Al Shamsi refers the co-pilot accused of trying to hijack and crash a flydubai flight to Israel to criminal trial on terrorism charges.",
+   "ar": "النائب العام الإماراتي حمد سيف الشامسي يحيل مساعد الطيار المتهم بمحاولة خطف طائرة لـ«فلاي دبي» متجهة إلى إسرائيل وإسقاطها إلى المحاكمة الجزائية بتهم إرهابية.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog-december-30-2026/"
+   }
+  },
   {
    "id": "20261230-0844-pezeshkian-hormuz-disruption",
    "time": "2026-12-30T08:44:00Z",
@@ -47,6 +59,18 @@
    "source": {
     "name": "Trend",
     "url": "https://www.trend.az/iran/4262798.html"
+   }
+  },
+  {
+   "id": "20261230-0412-abz-araghchi-call",
+   "time": "2026-12-30T04:12:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "UAE Foreign Minister Sheikh Abdullah bin Zayed and Iranian Foreign Minister Abbas Araghchi discuss regional developments by phone, with the UAE reaffirming support for regional security and peace, WAM reports.",
+   "ar": "وزير الخارجية الإماراتي الشيخ عبدالله بن زايد ونظيره الإيراني عباس عراقجي يبحثان هاتفياً تطورات المنطقة، والإمارات تؤكد دعمها لأمن المنطقة وجهود السلام، بحسب وكالة «وام».",
+   "source": {
+    "name": "WAM via The National",
+    "url": "https://www.thenationalnews.com/news/uae/2026/12/30/sheikh-abdullah-bin-zayed-urges-peace-in-call-with-iranian-foreign-minister/"
    }
   },
   {
@@ -119,6 +143,18 @@
    "source": {
     "name": "Reuters",
     "url": "https://kfgo.com/2026/12/29/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia/"
+   }
+  },
+  {
+   "id": "20261229-2332-us-embassy-riyadh-alert",
+   "time": "2026-12-29T23:32:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "The US Embassy in Riyadh urges Americans across the Middle East to stay highly alert, citing a higher risk of Houthi armed attacks and Iranian efforts to target US officials and facilities.",
+   "ar": "السفارة الأميركية في الرياض تدعو الأميركيين في الشرق الأوسط إلى أقصى درجات الحذر، مشيرة إلى ارتفاع خطر هجمات الحوثيين ومساعي إيران لاستهداف مسؤولين ومنشآت أميركية.",
+   "source": {
+    "name": "US Embassy Riyadh, per Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-mission-saudi-issues-security-alert-americans-middle-east"
    }
   },
   {
@@ -1535,30 +1571,6 @@
    "source": {
     "name": "Reuters",
     "url": "https://www.yahoo.com/news/politics/articles/china-completes-us-trade-barrier-101517582.html"
-   }
-  },
-  {
-   "id": "20261227-0942-ukraine-10-killed-six-regions-no-power",
-   "time": "2026-12-27T09:42:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Russian attacks killed at least 12 people across Ukraine, 4 each in the Donetsk and Kharkiv regions, and left Kyiv and five regions partly without power, Ukrainian officials say.",
-   "ar": "الهجمات الروسية قتلت 12 شخصاً على الأقل في أنحاء أوكرانيا، بينهم 4 في كلّ من منطقتي دونيتسك وخاركيف، وتركت كييف وخمس مناطق من دون كهرباء جزئياً، بحسب مسؤولين أوكرانيين.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
-   }
-  },
-  {
-   "id": "20261227-0924-eslami-nuclear-stronger",
-   "time": "2026-12-27T09:24:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iran's atomic energy chief Mohammad Eslami tells state media Iran will continue its nuclear work 'stronger than before', with no reduction in its pace or scale, Reuters reports.",
-   "ar": "رئيس منظمة الطاقة الذرية الإيرانية محمد إسلامي يقول للإعلام الرسمي إن إيران ستواصل نشاطها النووي «أقوى من قبل» من دون أي تراجع في وتيرته أو حجمه، بحسب رويترز.",
-   "source": {
-    "name": "Reuters via Arab News",
-    "url": "https://www.arabnews.pk/middle-east/iran-to-continue-nuclear-activities-stronger-than-before-nuclear-chief-says-3011180"
    }
   }
  ]
