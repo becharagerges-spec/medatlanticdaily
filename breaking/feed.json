@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:08:23Z",
+ "updated": "2026-12-30T04:08:48Z",
  "items": [
   {
    "id": "20261230-0222-mokhber-urges-cuba-retaliate",
@@ -50,6 +50,18 @@
    }
   },
   {
+   "id": "20261229-2149-saudi-jazan-danger-alert-lifted",
+   "time": "2026-12-29T21:49:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi civil defence issues a danger alert for Jazan, home to a 400,000-barrel-a-day Aramco refinery, then says minutes later the threat has passed, without naming it, Reuters reports.",
+   "ar": "الدفاع المدني السعودي يُصدر إنذار خطر في جازان، حيث مصفاة لأرامكو بطاقة 400 ألف برميل يومياً، ثم يعلن بعد دقائق زوال التهديد من دون تحديده، بحسب «رويترز».",
+   "source": {
+    "name": "Reuters via Business Recorder",
+    "url": "https://www.brecorder.com/news/40455982/saudi-civil-defence-lifts-danger-warning-in-jazan-after-houthi-threats"
+   }
+  },
+  {
    "id": "20261229-2136-kim-condemns-us-cuba-attack",
    "time": "2026-12-29T21:36:00Z",
    "theater": "world",
@@ -59,6 +71,18 @@
    "source": {
     "name": "NK News",
     "url": "https://www.nknews.org/2026/12/kim-jong-un-condemns-us-attack-on-cuba-but-says-relations-with-trump-remain-good/"
+   }
+  },
+  {
+   "id": "20261229-2136-trump-briefed-israeli-intel-cuba-drones",
+   "time": "2026-12-29T21:36:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "President Trump was briefed in summer 2025 on Israeli intelligence that Iran delivered drones to Cuba, with Mar-a-Lago a possible target; US intelligence has not corroborated it, Reuters reports.",
+   "ar": "الرئيس ترامب أُطلع صيف 2025 على معلومات استخبارية إسرائيلية تفيد بأن إيران سلّمت كوبا مسيّرات، وأن مار-أ-لاغو هدف محتمل، فيما لم تؤكدها الاستخبارات الأميركية، بحسب «رويترز».",
+   "source": {
+    "name": "Reuters via WHBL",
+    "url": "https://whbl.com/2026/12/29/exclusive-trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threat-sources-say/"
    }
   },
   {
@@ -1607,18 +1631,6 @@
    "source": {
     "name": "Ukrainian Air Force via UNN",
     "url": "https://unn.ua/en/news/russia-attacked-ukraine-with-229-attack-uavs-air-defense-shot-down-or-suppressed-192"
-   }
-  },
-  {
-   "id": "20261227-0321-houthis-claim-197-saudi-raids",
-   "time": "2026-12-27T03:21:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Houthi spokesman Yahya Saree claims Saudi forces carried out 197 air raids on Sanaa and 11 Yemeni governorates in 24 hours, causing dozens of casualties; the claim is unverified, per Gulf News.",
-   "ar": "المتحدث باسم الحوثيين يحيى سريع يزعم أن القوات السعودية شنّت 197 غارة جوية على صنعاء و11 محافظة يمنية خلال 24 ساعة موقعة عشرات الضحايا، والادعاء غير مؤكد، بحسب غلف نيوز.",
-   "source": {
-    "name": "Gulf News",
-    "url": "https://gulfnews.com/world/mena/middle-east-conflict-iraq-on-alert-over-iran-backed-militia-threats-as-israel-targets-hezbollah-chief-in-lebanon-1.500797100"
    }
   }
  ]
