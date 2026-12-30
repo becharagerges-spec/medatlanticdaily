@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-30T08:09:01Z",
+ "updated": "2026-12-30T09:08:07Z",
  "items": [
+  {
+   "id": "20261230-0844-pezeshkian-hormuz-disruption",
+   "time": "2026-12-30T08:44:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iranian President Masoud Pezeshkian says on X that the global economy's pulse runs through the Strait of Hormuz, Iran's security is non-negotiable and 'disruption serves no one', per Trend.",
+   "ar": "قال الرئيس الإيراني مسعود بزشكيان على منصة إكس إن نبض الاقتصاد العالمي يمرّ عبر مضيق هرمز وإن أمن إيران غير قابل للتفاوض و«الاضطراب لا يخدم أحداً»، بحسب وكالة ترند.",
+   "source": {
+    "name": "Trend",
+    "url": "https://www.trend.az/iran/4262892.html"
+   }
+  },
+  {
+   "id": "20261230-0840-russia-strikes-kyiv-odesa-outages",
+   "time": "2026-12-30T08:40:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Overnight Russian strikes cut water and power in parts of Kyiv and much of Odesa and killed 1 person in the Kyiv region, as Moscow claims hits on drone sites and a ship off Odesa, AP reports.",
+   "ar": "قطعت الضربات الروسية الليلية المياه والكهرباء عن أجزاء من كييف ومعظم أوديسا وقتلت شخصاً واحداً في منطقة كييف، فيما تزعم موسكو إصابة مواقع للمسيّرات وسفينة قبالة أوديسا، بحسب أسوشيتد برس.",
+   "source": {
+    "name": "AP",
+    "url": "https://www.ksat.com/news/world/2026/12/30/russia-hits-ukrainian-military-and-energy-sites-ahead-of-pow-swap-and-brief-ceasefire/"
+   }
+  },
   {
    "id": "20261230-0559-russia-bombers-kh101-launch-ukraine",
    "time": "2026-12-30T05:59:00Z",
@@ -1535,66 +1559,6 @@
    "source": {
     "name": "Reuters via Arab News",
     "url": "https://www.arabnews.pk/middle-east/iran-to-continue-nuclear-activities-stronger-than-before-nuclear-chief-says-3011180"
-   }
-  },
-  {
-   "id": "20261227-0859-aoun-salam-airport-road",
-   "time": "2026-12-27T08:59:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "President Aoun and Prime Minister Salam, meeting at Baabda, condemn Saturday's blocking of the Beirut airport roads and hold the group that called the escalation fully responsible, per MTV.",
-   "ar": "الرئيس عون ورئيس الحكومة سلام يدينان خلال لقائهما في بعبدا قطع طرق مطار بيروت يوم السبت، ويحمّلان الجهة التي دعت إلى التصعيد المسؤولية الكاملة، بحسب MTV.",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1771929"
-   }
-  },
-  {
-   "id": "20261227-0850-kataib-hezbollah-stand-down",
-   "time": "2026-12-27T08:50:00Z",
-   "theater": "iraq",
-   "status": "confirmed",
-   "en": "Kataib Hezbollah orders its fighters to hold off any action until new orders, as Hadi al-Ameri's mediation wins Prime Minister Ali al-Zaidi's agreement to release some detained members.",
-   "ar": "كتائب حزب الله تأمر مقاتليها بالتريّث في أي عمل حتى صدور أوامر جديدة، فيما تنتزع وساطة هادي العامري موافقة رئيس الحكومة علي الزيدي على إطلاق بعض عناصرها الموقوفين.",
-   "source": {
-    "name": "Iraqi News",
-    "url": "https://www.iraqinews.com/iraq/hadi-al-amiri-brokers-calm-al-zaidi-kataib-hezbollah-december-27-2026/"
-   }
-  },
-  {
-   "id": "20261227-0833-royal-jordanian-qlayaat",
-   "time": "2026-12-27T08:33:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Royal Jordanian flies a technical inspection flight led by its CEO to Qlayaat airport in north Lebanon to assess it as a new destination alongside Beirut airport, the airline says.",
-   "ar": "الملكية الأردنية تسيّر رحلة تفتيش تقنية برئاسة رئيسها التنفيذي إلى مطار القليعات في شمال لبنان لتقييمه كوجهة جديدة إلى جانب مطار بيروت، بحسب بيان الشركة.",
-   "source": {
-    "name": "Royal Jordanian via Daily Beirut",
-    "url": "https://dailybeirut.com/en/lebanon-news/royal-jordanian-technical-flight-to-qleiat-airport-to-study-new-destinations/"
-   }
-  },
-  {
-   "id": "20261227-0825-eisenkot-tough-stance-rioters",
-   "time": "2026-12-27T08:25:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Prime Minister Gadi Eisenkot tells his cabinet that Saturday's right-wing riots in Tel Aviv demand a tough stance and a comprehensive response, and praises the army's weekend strikes on Hezbollah.",
-   "ar": "رئيس الوزراء الإسرائيلي غادي آيزنكوت يقول أمام حكومته إن أعمال الشغب اليمينية في تل أبيب السبت تستدعي موقفاً حازماً ورداً شاملاً، ويشيد بضربات الجيش على حزب الله في عطلة نهاية الأسبوع.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-vows-tough-stance-and-comprehensive-response-against-violent-rioters"
-   }
-  },
-  {
-   "id": "20261227-0822-aoun-bekaa-escalation",
-   "time": "2026-12-27T08:22:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "President Aoun calls Israel's strike near Beirut and Sunday's Bekaa raids a dangerous escalation breaching the US-sponsored framework agreement, vowing to defend Lebanon's sovereignty through diplomatic channels.",
-   "ar": "الرئيس عون يصف الغارة الإسرائيلية قرب بيروت وغارات البقاع الأحد بالتصعيد الخطير والخرق للاتفاق الإطاري برعاية أميركية، مؤكداً أن لبنان لن يتهاون في الدفاع عن سيادته عبر القنوات الدبلوماسية.",
-   "source": {
-    "name": "LBCI",
-    "url": "https://www.lbcgroup.tv/news/lebanon/974526/الرئيس-عون-بعد-الغارات-الإسرائيلية-لبنان-لن-يتهاون-في-الدفاع-عن-سيادته/ar"
    }
   }
  ]
