@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-31T07:08:12Z",
+ "updated": "2026-12-31T08:07:46Z",
  "items": [
+  {
+   "id": "20261231-0713-iran-army-seven-tankers-mines",
+   "time": "2026-12-31T07:13:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iranian state media, citing the army, say 7 tankers caught fire after hitting naval mines in the Strait of Hormuz from 23:30 Wednesday; Reuters could not verify the claim.",
+   "ar": "وسائل الإعلام الرسمية الإيرانية، نقلاً عن الجيش، تقول إن 7 ناقلات اشتعلت فيها النيران بعد اصطدامها بألغام بحرية في مضيق هرمز منذ الساعة 23:30 مساء الأربعاء، ورويترز لم تتمكن من التحقق من الادعاء.",
+   "source": {
+    "name": "Reuters via Asharq Al-Awsat",
+    "url": "https://english.aawsat.com/world/5358737-iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz"
+   }
+  },
   {
    "id": "20261231-0604-iraq-pm-factions-weapons-pledge",
    "time": "2026-12-31T06:04:00Z",
@@ -1663,42 +1675,6 @@
    "source": {
     "name": "L'Orient Today",
     "url": "https://today.lorientlejour.com/article/1559006/protestors-grenade-attack-injures-8-isf-officers-in-hamra.html"
-   }
-  },
-  {
-   "id": "20261228-0751-cbs-cuba-op-limited",
-   "time": "2026-12-28T07:51:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "CBS News, citing two US officials, says the strike on Cuba was a limited operation hitting 4 warehouse units, with no further strikes planned, and Cuban officials were told it was localised.",
-   "ar": "شبكة CBS نقلاً عن مسؤولَين أميركيَين: الضربة على كوبا عملية محدودة استهدفت 4 وحدات مستودعات ولا ضربات إضافية مقررة، وأُبلغ المسؤولون الكوبيون بأنها موضعية.",
-   "source": {
-    "name": "CBS News via ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
-   }
-  },
-  {
-   "id": "20261228-0744-iran-condemns-us-strike-cuba",
-   "time": "2026-12-28T07:44:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iran's Foreign Ministry condemns the US strike on Cuba as proof of Washington's 'aggressive and law-breaking approach', state media report.",
-   "ar": "وزارة الخارجية الإيرانية تدين الضربة الأميركية على كوبا وتعتبرها دليلاً على «النهج العدواني والخارج على القانون» لواشنطن، بحسب الإعلام الرسمي.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://timesofisrael.com/liveblog_entry/iran-condemns-us-attack-on-cuba"
-   }
-  },
-  {
-   "id": "20261228-0742-hegseth-cuba-drones-f35",
-   "time": "2026-12-28T07:42:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "Defense Secretary Pete Hegseth says F-35-led US strikes in Havana destroyed Cuban air and sea attack drones and warns any retaliation will be met with 'overwhelming force'.",
-   "ar": "وزير الدفاع الأميركي بيت هيغسيث يقول إن ضربات أميركية بقيادة مقاتلات F-35 في هافانا دمّرت مسيّرات كوبية هجومية جوية وبحرية، محذّراً من أن أي رد سيُقابَل بـ«قوة ساحقة».",
-   "source": {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
    }
   }
  ]
