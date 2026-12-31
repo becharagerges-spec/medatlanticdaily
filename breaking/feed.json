@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-31T19:07:55Z",
+ "updated": "2026-12-31T20:07:55Z",
  "items": [
+  {
+   "id": "20261231-1817-saudi-delay-us-iran-strikes",
+   "time": "2026-12-31T18:17:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Saudi Arabia and other Arab states are working to delay a possible renewed US attack on Iran and push a diplomatic solution, Israeli broadcaster Kan reports, citing a Saudi source.",
+   "ar": "السعودية ودول عربية أخرى تعمل على تأجيل هجوم أميركي محتمل جديد على إيران والدفع نحو حل دبلوماسي، بحسب هيئة البث الإسرائيلية «كان» نقلاً عن مصدر سعودي.",
+   "source": {
+    "name": "Kan via Iran International",
+    "url": "https://www.iranintl.com/en/liveblog/202612267802"
+   }
+  },
+  {
+   "id": "20261231-1802-israel-security-cabinet-iran-session",
+   "time": "2026-12-31T18:02:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Israel's security cabinet meets on Iran as the head of the National Security Council returns from talks with the US vice president, per Kan.",
+   "ar": "المجلس الوزاري الأمني الإسرائيلي ينعقد لبحث الملف الإيراني فيما يعود رئيس مجلس الأمن القومي من محادثات مع نائب الرئيس الأميركي، بحسب «كان».",
+   "source": {
+    "name": "Kan",
+    "url": "https://www.israel.com/news/eisenkots-security-cabinet-meets-on-iran-as-israel-weighs-us-strike-signals"
+   }
+  },
   {
    "id": "20261231-1755-trump-axios-no-iran-decision",
    "time": "2026-12-31T17:55:00Z",
@@ -23,6 +47,18 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/keep-fighting-netanyahu-calls-for-another-saturday-night-anti-government-protest/"
+   }
+  },
+  {
+   "id": "20261231-1745-irgc-four-tankers-hormuz",
+   "time": "2026-12-31T17:45:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards Navy says 4 oil tankers it accuses of smuggling exploded and caught fire in and around the Strait of Hormuz, and vows 'firm action' against ships using US-protected routes.",
+   "ar": "بحرية الحرس الثوري الإيراني تقول إن 4 ناقلات نفط تتهمها بالتهريب انفجرت واشتعلت فيها النيران في مضيق هرمز ومحيطه، وتتوعد بـ«إجراءات حازمة» ضد السفن التي تسلك مسارات تحميها واشنطن.",
+   "source": {
+    "name": "WANA",
+    "url": "https://wanaen.com/irgc-reports-explosions-fires-aboard-four-tankers-in-strait-of-hormuz/"
    }
   },
   {
@@ -1507,30 +1543,6 @@
    "source": {
     "name": "ANI via The Tribune",
     "url": "https://www.tribuneindia.com/news/iran-conflict/trump-says-iran-war-in-final-period-claims-us-has-total-control-of-hormuz"
-   }
-  },
-  {
-   "id": "20261228-2007-canada-avoid-all-travel-cuba",
-   "time": "2026-12-28T20:07:00Z",
-   "theater": "world",
-   "status": "confirmed",
-   "en": "Canada raises its Cuba advisory to avoid all travel, warning further strikes are possible, and tells Canadians there to shelter and consider leaving without counting on a government evacuation.",
-   "ar": "كندا ترفع تحذيرها بشأن كوبا إلى تجنّب السفر كليًا محذّرة من ضربات إضافية محتملة، وتدعو رعاياها هناك إلى الاحتماء والتفكير في المغادرة من دون التعويل على إجلاء حكومي.",
-   "source": {
-    "name": "Antigua.news",
-    "url": "https://antigua.news/2026/12/28/canada-avoid-all-travel-cuba-us-strike-havana"
-   }
-  },
-  {
-   "id": "20261228-2006-jeffries-cuba-war-powers",
-   "time": "2026-12-28T20:06:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "House Democratic leader Hakeem Jeffries says Democrats will bring a war powers resolution next week to bar further US hostilities against Cuba, per CBS News.",
-   "ar": "زعيم الديمقراطيين في مجلس النواب حكيم جيفريز يقول إن الديمقراطيين سيطرحون الأسبوع المقبل قرارًا بموجب صلاحيات الحرب لمنع أي أعمال عدائية أميركية إضافية ضد كوبا، بحسب CBS News.",
-   "source": {
-    "name": "CBS News",
-    "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
    }
   }
  ]
