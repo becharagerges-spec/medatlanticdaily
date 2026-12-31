@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-31T17:08:27Z",
+ "updated": "2026-12-31T18:07:50Z",
  "items": [
+  {
+   "id": "20261231-1755-trump-axios-no-iran-decision",
+   "time": "2026-12-31T17:55:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "President Trump tells Axios he has not decided whether to relaunch major strikes on Iran after Wednesday's national security meeting, saying 'No decisions yet.'",
+   "ar": "الرئيس ترامب يقول لموقع أكسيوس إنه لم يقرّر بعد ما إذا كان سيستأنف ضربات واسعة على إيران بعد اجتماع الأمن القومي يوم الأربعاء، قائلاً: «لا قرارات حتى الآن».",
+   "source": {
+    "name": "Axios",
+    "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+   }
+  },
+  {
+   "id": "20261231-1747-netanyahu-calls-saturday-protest",
+   "time": "2026-12-31T17:47:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Former prime minister Netanyahu calls in a video for a fourth straight Saturday-night protest in Tel Aviv against Prime Minister Eisenkot's government, urging supporters not to attack police.",
+   "ar": "رئيس الوزراء السابق نتنياهو يدعو في مقطع مصوّر إلى تظاهرة رابعة على التوالي مساء السبت في تل أبيب ضد حكومة رئيس الوزراء آيزنكوت، ويحثّ أنصاره على عدم الاعتداء على الشرطة.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/keep-fighting-netanyahu-calls-for-another-saturday-night-anti-government-protest/"
+   }
+  },
+  {
+   "id": "20261231-1557-france-ants-data-breach",
+   "time": "2026-12-31T15:57:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "France's interior ministry says the ANTS agency, which handles ID cards, passports and driving licences, suspended its online services after a data breach that appears to have compromised personal data.",
+   "ar": "وزارة الداخلية الفرنسية تعلن أن وكالة ANTS المسؤولة عن بطاقات الهوية وجوازات السفر ورخص القيادة علّقت خدماتها الإلكترونية بعد اختراق يبدو أنه طال بيانات شخصية.",
+   "source": {
+    "name": "Reuters via Yahoo News",
+    "url": "https://uk.news.yahoo.com/frances-id-agency-suspends-services-151423057.html"
+   }
+  },
+  {
+   "id": "20261231-1533-loyalty-bloc-government-retract",
+   "time": "2026-12-31T15:33:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Hezbollah's Loyalty to the Resistance bloc tells the Salam government to admit its 'mistake' and reverse course, blaming its concessions to US pressure for Israel's escalation in Lebanon.",
+   "ar": "كتلة الوفاء للمقاومة تطالب حكومة سلام بالاعتراف بـ«خطئها» والتراجع عنه، محمّلةً سياسة التنازل أمام الضغوط الأميركية مسؤولية التصعيد الإسرائيلي في لبنان.",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/news/1773335"
+   }
+  },
   {
    "id": "20261231-1508-treasury-yield-oil-final-session",
    "time": "2026-12-31T15:08:00Z",
@@ -1507,42 +1555,6 @@
    "source": {
     "name": "UKMTO via Kurdistan24",
     "url": "https://www.kurdistan24.net/en/story/963496/tanker-struck-by-unknown-projectile-off-oman-injuring-one-crew-member"
-   }
-  },
-  {
-   "id": "20261228-1720-guterres-condemns-cuba-strikes",
-   "time": "2026-12-28T17:20:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "UN Secretary-General Antonio Guterres condemns the US strikes on Havana as a violation of international law and the UN Charter, as Cuba's UN envoy denies any plan to attack the United States, Reuters reports.",
-   "ar": "الأمين العام للأمم المتحدة أنطونيو غوتيريش يدين الضربات الأميركية على هافانا بوصفها انتهاكاً للقانون الدولي وميثاق الأمم المتحدة، فيما ينفي مندوب كوبا لدى الأمم المتحدة أي خطة لمهاجمة الولايات المتحدة، بحسب رويترز.",
-   "source": {
-    "name": "Reuters via The Jerusalem Post",
-    "url": "https://www.jpost.com/international/article-919611"
-   }
-  },
-  {
-   "id": "20261228-1720-russia-china-unsc-cuba",
-   "time": "2026-12-28T17:20:00Z",
-   "theater": "russia",
-   "status": "confirmed",
-   "en": "Russia and China request an emergency UN Security Council meeting on the US strikes on Cuba, calling them an illegal use of force; Russia's UN mission says the Council meets Tuesday at 15:00 GMT.",
-   "ar": "روسيا والصين تطلبان عقد جلسة طارئة لمجلس الأمن الدولي بشأن الضربات الأميركية على كوبا وتصفانها باستخدام غير مشروع للقوة؛ والبعثة الروسية تعلن انعقاد المجلس الثلاثاء الساعة 15:00 بتوقيت غرينتش.",
-   "source": {
-    "name": "TASS",
-    "url": "https://tass.com/politics/2242439"
-   }
-  },
-  {
-   "id": "20261228-1720-kallas-us-cuba-diplomacy",
-   "time": "2026-12-28T17:20:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "EU foreign policy chief Kaja Kallas urges the United States and Cuba to return to diplomacy after the US strikes on Havana, Reuters reports.",
-   "ar": "مسؤولة السياسة الخارجية في الاتحاد الأوروبي كايا كالاس تدعو الولايات المتحدة وكوبا إلى العودة إلى الدبلوماسية بعد الضربات الأميركية على هافانا، بحسب رويترز.",
-   "source": {
-    "name": "Reuters via The Jerusalem Post",
-    "url": "https://www.jpost.com/international/article-919611"
    }
   }
  ]
