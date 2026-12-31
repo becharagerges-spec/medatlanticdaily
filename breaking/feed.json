@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-31T08:07:46Z",
+ "updated": "2026-12-31T09:08:06Z",
  "items": [
+  {
+   "id": "20261231-0810-araghchi-region-locked-loaded",
+   "time": "2026-12-31T08:10:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iranian Foreign Minister Abbas Araghchi says any new US attack would endanger the whole region and that Iran's armed forces are 'locked and loaded', speaking in Minab, Reuters reports.",
+   "ar": "وزير الخارجية الإيراني عباس عراقجي يقول إن أي هجوم أميركي جديد سيعرّض المنطقة بأسرها للخطر وإن القوات المسلحة الإيرانية «في أتمّ الجهوزية» لمواجهة أي عدوان، متحدثاً من ميناب، بحسب رويترز.",
+   "source": {
+    "name": "Reuters via Arab News",
+    "url": "https://www.arabnews.com/middle-east/iran-foreign-minister-says-country-is-ready-for-war-3018387"
+   }
+  },
   {
    "id": "20261231-0713-iran-army-seven-tankers-mines",
    "time": "2026-12-31T07:13:00Z",
@@ -53,12 +65,12 @@
    "id": "20261231-0420-brent-jumps-iran-strike-fears",
    "time": "2026-12-31T04:20:00Z",
    "theater": "markets",
-   "status": "confirmed",
-   "en": "Brent crude rises 3.7% to $87.43 a barrel and WTI 3.8% to $79.28 after reports that the US is weighing renewed strikes on Iran, Reuters reports.",
-   "ar": "خام برنت يرتفع 3.7% إلى 87.43 دولاراً للبرميل وخام غرب تكساس 3.8% إلى 79.28 دولاراً، إثر تقارير عن دراسة واشنطن توجيه ضربات جديدة لإيران، بحسب رويترز.",
+   "status": "reported",
+   "en": "Brent crude rises as much as 4.3% to $87.96 a barrel and WTI 4.6% to $79.86 on Thursday after reports that the US is weighing renewed strikes on Iran, per Euronews.",
+   "ar": "خام برنت يرتفع بنسبة تصل إلى 4.3% إلى 87.96 دولاراً للبرميل وخام غرب تكساس 4.6% إلى 79.86 دولاراً الخميس، بعد تقارير عن دراسة واشنطن توجيه ضربات جديدة لإيران، بحسب يورونيوز.",
    "source": {
-    "name": "Reuters",
-    "url": "https://finance.yahoo.com/news/oil-prices-rise-more-2-015302131.html"
+    "name": "Euronews",
+    "url": "https://finance.yahoo.com/energy/articles/oil-prices-jump-more-4-084154987.html"
    }
   },
   {
@@ -1651,30 +1663,6 @@
    "source": {
     "name": "ABC News (Australia)",
     "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
-   }
-  },
-  {
-   "id": "20261228-0904-eisenkot-violence-task-force",
-   "time": "2026-12-28T09:04:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Prime Minister Eisenkot orders an inter-ministerial team led by Deputy Prime Minister Yoram Cohen to tackle violence and incitement after Saturday's Tel Aviv riots left 31 police wounded and 100 arrested, AFP reports.",
-   "ar": "رئيس الوزراء آيزنكوت يأمر بتشكيل فريق وزاري برئاسة نائب رئيس الوزراء يورام كوهين لمواجهة العنف والتحريض بعد أعمال شغب السبت في تل أبيب التي أوقعت 31 جريحاً من الشرطة و100 موقوف، بحسب فرانس برس.",
-   "source": {
-    "name": "AFP via France 24",
-    "url": "https://www.france24.com/en/asia-pacific/20261228-eisenkot-orders-task-force-to-tackle-violence-after-100-arrested-during-anti-govt-riots"
-   }
-  },
-  {
-   "id": "20261228-0903-hamra-grenade-8-isf-hurt",
-   "time": "2026-12-28T09:03:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Lebanon's Internal Security Forces say Hezbollah protesters threw a military grenade at riot police on Beirut's Bliss Street in Hamra on Sunday evening, injuring 8 officers.",
-   "ar": "قوى الأمن الداخلي اللبنانية تقول إن محتجين من حزب الله ألقوا قنبلة يدوية عسكرية على عناصر مكافحة الشغب في شارع بليس بالحمرا مساء الأحد، ما أدى إلى إصابة 8 عناصر.",
-   "source": {
-    "name": "L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1559006/protestors-grenade-attack-injures-8-isf-officers-in-hamra.html"
    }
   }
  ]
