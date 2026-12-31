@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-31T20:07:55Z",
+ "updated": "2026-12-31T22:07:59Z",
  "items": [
+  {
+   "id": "20261231-2151-trump-35pct-tariff-canada-autos",
+   "time": "2026-12-31T21:51:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "President Trump signs a proclamation imposing a 35% tariff on Canadian cars and auto parts, below the 50% he threatened in August, with the start date still to be set.",
+   "ar": "الرئيس ترامب يوقّع إعلاناً يفرض رسوماً جمركية بنسبة 35% على السيارات وقطع الغيار الكندية، دون نسبة 50% التي هدّد بها في آب، على أن يُحدَّد موعد سريانها لاحقاً.",
+   "source": {
+    "name": "Politico"
+   }
+  },
+  {
+   "id": "20261231-2118-zeldin-acting-un-ambassador",
+   "time": "2026-12-31T21:18:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "President Trump names EPA chief Lee Zeldin acting US ambassador to the United Nations, replacing Mike Waltz, who becomes White House press secretary on 1 January.",
+   "ar": "الرئيس ترامب يعيّن رئيس وكالة حماية البيئة لي زيلدين سفيراً بالوكالة للولايات المتحدة لدى الأمم المتحدة خلفاً لمايك والتز الذي يتولى منصب المتحدث باسم البيت الأبيض في 1 كانون الثاني.",
+   "source": {
+    "name": "Axios"
+   }
+  },
+  {
+   "id": "20261231-2115-iran-to-host-tehran-regional-summit",
+   "time": "2026-12-31T21:15:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Foreign Ministry spokesman Esmaeil Baghaei says Tehran will host a regional summit next week, with foreign ministers of Pakistan, Turkey, Qatar, Saudi Arabia and Egypt expected, per Times of Israel.",
+   "ar": "المتحدث باسم الخارجية الإيرانية إسماعيل بقائي يقول إن طهران ستستضيف قمة إقليمية الأسبوع المقبل يُتوقَّع أن يحضرها وزراء خارجية باكستان وتركيا وقطر والسعودية ومصر، بحسب «تايمز أوف إسرائيل».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/iran-to-host-regional-summit-with-egypt-saudi-arabia-among-expected-attendees-as-trump-threatens-to-attack"
+   }
+  },
+  {
+   "id": "20261231-2049-qatar-emir-trump-call-deescalation",
+   "time": "2026-12-31T20:49:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "Qatar's Emir Sheikh Tamim bin Hamad Al Thani and President Trump discuss by phone efforts to de-escalate, prevent a wider regional war and keep shipping free, the Amiri Diwan says.",
+   "ar": "أمير قطر الشيخ تميم بن حمد آل ثاني والرئيس ترامب يبحثان هاتفياً جهود خفض التصعيد ومنع اتساع الحرب الإقليمية وضمان حرية الملاحة، بحسب الديوان الأميري.",
+   "source": {
+    "name": "Qatar Amiri Diwan via Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/qatari-emir-trump-discuss-efforts-de-escalate-tensions-statement-says"
+   }
+  },
+  {
+   "id": "20261231-2043-settlers-riot-tel-talpiot-outpost",
+   "time": "2026-12-31T20:43:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israel's military says hundreds of Israelis rioted as forces dismantled the illegal Tel Talpiot outpost in the West Bank, and several suspects were detained.",
+   "ar": "الجيش الإسرائيلي يقول إن مئات الإسرائيليين أثاروا أعمال شغب خلال تفكيك القوات بؤرة «تل تلبيوت» الاستيطانية غير القانونية في الضفة الغربية، واعتُقل عدد من المشتبه بهم.",
+   "source": {
+    "name": "Israel Defense Forces via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog-december-31-2026/"
+   }
+  },
   {
    "id": "20261231-1817-saudi-delay-us-iran-strikes",
    "time": "2026-12-31T18:17:00Z",
@@ -1507,42 +1565,6 @@
    "source": {
     "name": "US Central Command",
     "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/"
-   }
-  },
-  {
-   "id": "20261228-2045-syria-security-accord-israel",
-   "time": "2026-12-28T20:45:00Z",
-   "theater": "mideast",
-   "status": "reported",
-   "en": "Damascus tells Israel it understands its security needs after October 7 and wants official talks on a security agreement, possibly with an international buffer force, Israel's Channel 13 reports.",
-   "ar": "دمشق تبلغ إسرائيل أنها تتفهّم حاجاتها الأمنية بعد 7 تشرين الأول وتريد محادثات رسمية للتوصل إلى اتفاق أمني، ربما مع قوة دولية في منطقة عازلة، بحسب القناة 13 الإسرائيلية.",
-   "source": {
-    "name": "Channel 13 via The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/syria-says-it-understands-israels-security-needs-after-oct-7-wants-to-discuss-security-accord-report/"
-   }
-  },
-  {
-   "id": "20261228-2032-caine-cuba-commanders-contact",
-   "time": "2026-12-28T20:30:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "Joint Chiefs Chairman Gen. Dan Caine says the head of US Southern Command is in close contact with his Cuban counterpart to avoid escalation; Havana has not confirmed, per Antigua.news.",
-   "ar": "رئيس هيئة الأركان المشتركة الجنرال دان كين يقول إن قائد القيادة الجنوبية الأميركية على تواصل وثيق مع نظيره الكوبي لتفادي التصعيد، من دون تأكيد من هافانا، بحسب Antigua.news.",
-   "source": {
-    "name": "Antigua.news",
-    "url": "https://antigua.news/2026/12/28/us-southern-command-cuba-military-contact-dan-caine"
-   }
-  },
-  {
-   "id": "20261228-2023-trump-hormuz-total-control",
-   "time": "2026-12-28T20:23:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "President Trump, speaking at Mar-a-Lago, claims the US has 'total control' of the Strait of Hormuz, says Iran wants to talk and is 'in its final period'.",
-   "ar": "الرئيس ترامب يقول من مارالاغو إن الولايات المتحدة تملك «السيطرة الكاملة» على مضيق هرمز، وإن إيران تريد التفاوض وهي «في مرحلتها الأخيرة».",
-   "source": {
-    "name": "ANI via The Tribune",
-    "url": "https://www.tribuneindia.com/news/iran-conflict/trump-says-iran-war-in-final-period-claims-us-has-total-control-of-hormuz"
    }
   }
  ]
