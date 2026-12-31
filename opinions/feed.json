@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:25:36Z",
+ "updated": "2026-12-31T05:26:41Z",
  "writers": [
   {
    "slug": "aaron-t-walter",
@@ -151,6 +151,14 @@
    }
   },
   {
+   "slug": "alex-vatanka",
+   "name": {
+    "en": "Alex Vatanka",
+    "ar": "أليكس فاتانكا"
+   },
+   "role": {}
+  },
+  {
    "slug": "ali-abdullah-al-ahmad",
    "name": {
     "en": "Ali Abdullah Al-Ahmad",
@@ -282,6 +290,14 @@
    }
   },
   {
+   "slug": "amos-malka",
+   "name": {
+    "en": "Amos Malka",
+    "ar": "عاموس مالكا"
+   },
+   "role": {}
+  },
+  {
    "slug": "amos-yadlin",
    "name": {
     "en": "Amos Yadlin",
@@ -392,6 +408,14 @@
    "name": {
     "en": "Avi Kalo",
     "ar": "أفي كالو"
+   },
+   "role": {}
+  },
+  {
+   "slug": "avi-shilon",
+   "name": {
+    "en": "Avi Shilon",
+    "ar": "آفي شيلون"
    },
    "role": {}
   },
@@ -1035,6 +1059,17 @@
    "role": {}
   },
   {
+   "slug": "jenna-ben-yehuda",
+   "name": {
+    "en": "Jenna Ben-Yehuda",
+    "ar": "جينا بن يهودا"
+   },
+   "role": {
+    "en": "Executive vice president, Atlantic Council",
+    "ar": "نائبة الرئيس التنفيذية في المجلس الأطلسي"
+   }
+  },
+  {
    "slug": "jeremy-sharon",
    "name": {
     "en": "Jeremy Sharon",
@@ -1450,6 +1485,14 @@
    }
   },
   {
+   "slug": "nouri-bekhali",
+   "name": {
+    "en": "Nouri Bekhali",
+    "ar": "نوري بيخالي"
+   },
+   "role": {}
+  },
+  {
    "slug": "ofer-shelah",
    "name": {
     "en": "Ofer Shelah",
@@ -1458,6 +1501,17 @@
    "role": {
     "en": "Former Knesset member; director of the 'Israel's National Security Policy' research program, INSS",
     "ar": "عضو كنيست سابق؛ مدير برنامج أبحاث «سياسة الأمن القومي الإسرائيلية» في معهد دراسات الأمن القومي"
+   }
+  },
+  {
+   "slug": "or-horvitz",
+   "name": {
+    "en": "Or Horvitz",
+    "ar": "أور هورفيتس"
+   },
+   "role": {
+    "en": "Senior fellow, Jewish People Policy Institute; former senior officer in Israeli Military Intelligence",
+    "ar": "باحث أول في معهد سياسات الشعب اليهودي، وضابط كبير سابق في الاستخبارات العسكرية الإسرائيلية"
    }
   },
   {
@@ -1560,6 +1614,17 @@
     "ar": "راغدة درغام"
    },
    "role": {}
+  },
+  {
+   "slug": "rami-kiwan",
+   "name": {
+    "en": "Rami Kiwan",
+    "ar": "رامي كيوان"
+   },
+   "role": {
+    "en": "Lebanese-Canadian economist based in Dubai",
+    "ar": "اقتصادي لبناني كندي مقيم في دبي"
+   }
   },
   {
    "slug": "raz-zimmt",
@@ -2022,6 +2087,189 @@
  ],
  "items": [
   {
+   "id": "20261231-the-national-editorial-uae-putting-people-first-cutting-bureaucracy",
+   "slug": "the-national-editorial-uae-putting-people-first-cutting-bureaucracy",
+   "date": "2026-12-31",
+   "writer": "the-national-editorial",
+   "type": "opinion",
+   "theater": "uae",
+   "lang": "en",
+   "title": {
+    "en": "The UAE is putting people first by cutting bureaucracy",
+    "ar": "الإمارات تضع الناس أولاً بتقليص البيروقراطية"
+   },
+   "outlet": {
+    "en": "The National",
+    "ar": "ذا ناشونال"
+   },
+   "url": "https://www.thenationalnews.com/opinion/editorial/2026/12/31/uae-zero-government-bureaucracy-government/",
+   "summary": {
+    "en": "The National's editorial argues that even in a year dominated by keeping services running and residents safe during the unprecedented situation created by the Iran war, the UAE kept people's needs and well-being at the centre, and points to a run of recent measures under the Zero Government Bureaucracy programme.\n\nEmirates IDs and passports can now be obtained and verified online through a single platform, a service due to be extended to non-Emirati residents. Work permit applications and renewals have been simplified, with supporting documents no longer required for 13 permit types; the Ministry of Human Resources and Emiratisation says this cuts required data fields by 75 to 97 percent, which the paper welcomes as helping employers attract talent. Sick leave certificates of up to five days will be attested free and immediately, and companion leave rules let clinics certify that a close relative can care for a hospitalised family member. New digital pension services cut completion times by 65 to 85 percent, according to the pensions authority, and the Federal Tax Authority reports more than 130 initiatives that have lowered costs and sped up services.\n\nThe programme's aim, the editorial concludes, is to remove unnecessary administrative obstacles so that people can focus on their work and lives, contribute to the country's prosperity and grow in the UAE.",
+    "ar": "ترى افتتاحية «ذا ناشونال» أنّ الإمارات، حتى في عام طغت عليه مهمة إبقاء الخدمات قائمة والسكان آمنين في ظلّ الوضع غير المسبوق الذي أحدثته الحرب مع إيران، أبقت احتياجات الناس ورفاههم في الصدارة، وتستشهد بسلسلة إجراءات حديثة ضمن برنامج «تصفير البيروقراطية الحكومية».\n\nفبات بالإمكان استخراج بطاقات الهوية الإماراتية وجوازات السفر والتحقق منها إلكترونياً عبر منصة واحدة، على أن تمتدّ الخدمة إلى المقيمين من غير المواطنين. وتبسّطت طلبات تصاريح العمل وتجديدها، فلم تعد المستندات الداعمة مطلوبة لـ13 نوعاً من التصاريح، وتقول وزارة الموارد البشرية والتوطين إنّ ذلك يقلّص حقول البيانات المطلوبة بنسبة 75 إلى 97 في المئة، وهو ما ترحّب به الصحيفة لأنه يساعد أصحاب العمل على استقطاب الكفاءات. وستُصدَّق الإجازات المرضية حتى خمسة أيام مجاناً وفوراً، وتتيح قواعد إجازة المرافق للعيادات التصديق على رعاية قريب لفرد من عائلته في المستشفى. وتقلّص الخدمات الرقمية الجديدة للمعاشات زمن الإنجاز بنسبة 65 إلى 85 في المئة بحسب هيئة المعاشات، وتفيد الهيئة الاتحادية للضرائب بأكثر من 130 مبادرة خفّضت الكلفة وسرّعت الخدمات.\n\nوتخلص الافتتاحية إلى أنّ هدف البرنامج إزالة العوائق الإدارية غير الضرورية كي يتفرّغ الناس لعملهم وحياتهم، ويسهموا في ازدهار البلاد، وينموا في الإمارات."
+   },
+   "quote": {
+    "text": "This is a welcome move that helps the labour market freely attract more expertise",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261231-ibrahim-haidar-hezbollah-dismantling-state-lebanon-existential-danger",
+   "slug": "ibrahim-haidar-hezbollah-dismantling-state-lebanon-existential-danger",
+   "date": "2026-12-31",
+   "writer": "ibrahim-haidar",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "ar",
+   "title": {
+    "en": "Hezbollah is dismantling the state... Is Lebanon facing an existential danger?",
+    "ar": "\"حزب الله\" يفكّك الدولة... لبنان أمام خطر وجودي؟"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/annahar-writers/379689/%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D9%81%D9%83%D9%83-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A3%D9%85%D8%A7%D9%85-%D8%AE%D8%B7%D8%B1-%D9%88%D8%AC%D9%88%D8%AF%D9%8A",
+   "summary": {
+    "en": "Ibrahim Haidar argues that whichever path Hezbollah takes, the loss falls mainly on Lebanon and the state. In his reading, the party has turned the country into an arena of competing foreign influence, and its street protests resemble a coup against state institutions. He expects escalation early in the new year, while noting that the party may reassess after its escalation rebounded on it, with Israeli strikes resuming and the risk of civil clashes rising.\n\nHe judges that Hezbollah, backed by Iran, will not retreat for fear of appearing defeated before its base, while the state cannot reverse its decisions without bringing down the government, as most states press for the monopoly on arms to be completed before the end of the first quarter of 2027 under the framework tied to Resolutions 1701 and 2844. He places the escalation ahead of the formation of the international force and within Iran's escalation through its proxies.\n\nHaidar concludes that neither side can settle the contest: the party cannot change the balance of power, and the state has neither reopened the airport road nor inspected the blast site in the southern suburbs. That, he warns, invites foreign tutelage and gives Israel room to entrench its occupation of the south, pushing the country towards fragmentation, civil strife and collapse whatever happens in Iranian-American talks.",
+    "ar": "يرى ابراهيم حيدر أنّ الخسارة، في كل المسارات التي يسلكها «حزب الله»، تقع أساساً على لبنان والدولة. فالحزب، في قراءته، حوّل البلد إلى ساحة لنفوذ دول عدّة، واحتجاجاته في الشارع أشبه بانقلاب على مؤسسات الدولة. ويتوقّع تصعيداً مطلع السنة الجديدة، مع إشارته إلى أنّ الحزب قد يعيد تقييم خياراته بعدما ارتدّ تصعيده عليه، في ظلّ عودة الاستهدافات الإسرائيلية وارتفاع احتمالات الصدام الأهلي.\n\nويرجّح أنّ الحزب، بدعم إيراني، لن يتراجع خشية الظهور مهزوماً أمام جمهوره، فيما لا تستطيع الدولة التراجع عن قراراتها من دون أن تسقط الحكومة، في وقت تضغط فيه أغلبية الدول لإنجاز حصر السلاح قبل نهاية الربع الأول من 2027 وفق الإطار المرتبط بالقرارين 1701 و2844. ويضع التصعيد في سياق استباق تشكيل القوة الدولية، وضمن التصعيد الإيراني عبر الوكلاء.\n\nويخلص حيدر إلى أنّ أيّاً من الطرفين لا يملك الحسم: فالحزب عاجز عن تغيير موازين القوى، والدولة لم تفتح طريق المطار ولم تتمكّن من الكشف على موقع الانفجار في الضاحية. ويحذّر من أنّ ذلك يفتح الباب أمام وصاية خارجية ويمنح إسرائيل فرصة لتكريس احتلالها للجنوب، ويدفع البلاد نحو التفكّك والصدام الأهلي والانهيار، أيّاً تكن نتيجة المفاوضات الإيرانية الأميركية."
+   },
+   "quote": {
+    "text": "في كل الحالات التي يذهب إليها \"حزب الله\" تبدو الخسارة واقعة على لبنان والدولة بشكل رئيسي",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261231-avi-shilon-11-october-question",
+   "slug": "avi-shilon-11-october-question",
+   "date": "2026-12-31",
+   "writer": "avi-shilon",
+   "type": "analysis",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "The 11 October question",
+    "ar": "مسألة 11 تشرين الأول"
+   },
+   "orig_title": "סוגיית ה-11 באוקטובר",
+   "outlet": {
+    "en": "Ynet",
+    "ar": "واي نت"
+   },
+   "url": "https://www.ynet.co.il/news/article/yokra15007523",
+   "summary": {
+    "en": "Avi Shilon sets aside the politics of former Mossad chief Dedi Barnea's interview with 'Uvda' and focuses on what he calls perhaps the decisive question of the war: 11 October. On that day the army and Defence Minister Gallant sought to kill Nasrallah and Hezbollah's leadership, even at the risk of confrontation with Iran; Netanyahu hesitated and declined, and the focus went to the south. Barnea says that was right because Israel was not ready in the north. Shilon allows he may be right, but suggests that striking the main northern enemy first might have spared a three-year war that wore down soldiers and Israel's standing.\n\nHe notes the unusual line-up, with Eisenkot and Gantz backing Netanyahu against the chief of staff, the Shin Bet head and Gallant, and says Netanyahu yielded to Washington here while defying it on hostage deals. The episode, he argues, also recasts the pager operation: it was one layer of a larger plan to kill the leadership, move forces to the border and detonate devices worn by deployed fighters, and history may judge the celebrated operation a missed opportunity.\n\nShilon also opposes Naftali Bennett's bill to declare Qatar an enemy state, arguing Israel gains nothing from it, should be wary of Qatar quietly, and should use it as a US ally and a discreet channel rather than add to its enemies.",
+    "ar": "يضع آفي شيلون جانباً البعد السياسي لمقابلة رئيس الموساد السابق ديدي برنياع مع برنامج «عوفدا»، ويركّز على ما يراه ربما السؤال الحاسم في الحرب: 11 تشرين الأول. في ذلك اليوم طلب الجيش ووزير الدفاع غالانت اغتيال نصرالله وقيادة حزب الله ولو أدّى ذلك إلى مواجهة مع إيران، فتردّد نتنياهو ورفض، وانصرف التركيز إلى الجنوب. ويقول برنياع إنّ القرار كان صائباً لأنّ إسرائيل لم تكن جاهزة في الشمال. ويقرّ شيلون بأنه قد يكون محقاً، لكنه يرى أنّ ضرب العدو الرئيسي في الشمال أولاً ربما كان سيجنّب حرباً من ثلاث سنوات أنهكت الجنود ومكانة إسرائيل.\n\nويلفت إلى الاصطفاف غير المألوف، إذ أيّد آيزنكوت وغانتس نتنياهو في مواجهة رئيس الأركان ورئيس الشاباك وغالانت، ويقول إنّ نتنياهو رضخ هنا لواشنطن بينما تحدّاها في صفقات الرهائن. ويرى أنّ هذه الواقعة تعيد أيضاً قراءة عملية أجهزة النداء: فهي كانت طبقة واحدة من خطة أكبر لقتل القيادة ونقل القوات إلى الحدود وتفجير أجهزة يحملها المقاتلون في مواقعهم، وقد يحكم التاريخ على العملية المحتفى بها بأنها فرصة ضائعة.\n\nويعارض شيلون كذلك مشروع قانون نفتالي بينيت لإعلان قطر دولة عدوّة، معتبراً أنّ إسرائيل لا تكسب منه شيئاً، وأنّ عليها الحذر من قطر بصمت والإفادة منها حليفاً للولايات المتحدة وقناةً سرّية بدل إضافة أعداء جدد."
+   },
+   "quote": {
+    "text": "מכך עולה שההיסטוריה תוכיח אם מה שנחגג אצלנו כמבצע המזהיר של המלחמה היה דווקא ההחמצה שלה.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261230-rami-kiwan-lebanon-government-exercise-authority-time-support-now",
+   "slug": "rami-kiwan-lebanon-government-exercise-authority-time-support-now",
+   "date": "2026-12-30",
+   "writer": "rami-kiwan",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "en",
+   "title": {
+    "en": "As Lebanon's government looks to exercise its authority, the time to support it is now",
+    "ar": "فيما تسعى الحكومة اللبنانية إلى ممارسة سلطتها، حان وقت دعمها الآن"
+   },
+   "outlet": {
+    "en": "The National",
+    "ar": "ذا ناشونال"
+   },
+   "url": "https://www.thenationalnews.com/opinion/comment/2026/12/30/as-lebanons-government-looks-to-exercise-its-authority-the-time-to-support-it-is-now/",
+   "summary": {
+    "en": "Rami Kiwan argues that after two years of promises, the test for Lebanon's leadership is whether the state enforces its laws. He points to the 1 December referral of the Hezbollah-linked explosives case to the Judicial Council, which the government upheld through protests, clashes and a mass demonstration on 20 December, and reads the street campaign as also a message from Iran to Washington that it will not give up its influence in Lebanon in a wider settlement.\n\nThree developments in under a week, he writes, show momentum: the Security Council's reaffirmation of sovereignty, the president's and prime minister's refusal to yield, and the port-blast indictment with arrest warrants. Keeping it depends on the army holding its deployment without harming civil peace, Speaker Nabih Berri staying apart from Hezbollah's street action, and rising costs for the party.\n\nKiwan calls for a broad domestic front committed to the constitution and the state's monopoly on arms, and for international partners, including the US-led Lebanon Sovereignty Initiative, to fund progress rather than merely reward it: verifiable milestones with aid committed in advance, each step unlocking the next, Israeli reciprocal steps alongside security gains, and humanitarian aid regardless. A weakened state, he concludes, cannot carry the costs alone, and support must come while it is still working towards its goal.",
+    "ar": "يرى رامي كيوان أنّ الامتحان أمام القيادة اللبنانية، بعد عامين من الوعود، هو ما إذا كانت الدولة ستطبّق قوانينها. ويستشهد بإحالة قضية المتفجرات المرتبطة بحزب الله إلى المجلس العدلي في الأول من كانون الأول، وهي إحالة تمسّكت بها الحكومة رغم الاحتجاجات والاشتباكات والتظاهرة الحاشدة في 20 كانون الأول، ويقرأ حملة الشارع أيضاً رسالةً من إيران إلى واشنطن بأنها لن تتخلّى عن نفوذها في لبنان في أيّ تسوية أوسع.\n\nويكتب أنّ ثلاثة تطورات في أقلّ من أسبوع تدلّ على زخم: تأكيد مجلس الأمن على السيادة، ورفض رئيسَي الجمهورية والحكومة الرضوخ، والقرار الاتهامي في انفجار المرفأ مع مذكرات التوقيف. ويتوقّف الحفاظ على هذا الزخم على تمسّك الجيش بانتشاره من دون المساس بالسلم الأهلي، وبقاء رئيس المجلس نبيه بري بعيداً عن تحركات الحزب في الشارع، وارتفاع الكلفة السياسية على الحزب.\n\nويدعو كيوان إلى جبهة داخلية واسعة ملتزمة بالدستور وبحصر السلاح بيد الدولة، وإلى أن يموّل الشركاء الدوليون، ومنهم «مبادرة سيادة لبنان» بقيادة أميركية، التقدّم بدل الاكتفاء بمكافأته: مراحل قابلة للتحقق مع التزام مسبق بالمساعدات، تفتح كل خطوة منها الباب للتالية، وخطوات إسرائيلية مقابلة للتقدّم الأمني، واستمرار المساعدات الإنسانية في كل الأحوال. ويخلص إلى أنّ دولة منهكة لا تستطيع تحمّل الكلفة وحدها، وأنّ الدعم يجب أن يأتي وهي لا تزال تعمل على بلوغ هدفها."
+   },
+   "quote": {
+    "text": "If ever there was a time to support the Lebanese state, it is now.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261230-or-horvitz-post-assad-syria-weakened-hezbollah-israel-historic-opportunity",
+   "slug": "or-horvitz-post-assad-syria-weakened-hezbollah-israel-historic-opportunity",
+   "date": "2026-12-30",
+   "writer": "or-horvitz",
+   "type": "analysis",
+   "theater": "syria",
+   "lang": "en",
+   "title": {
+    "en": "Post-Assad Syria and a weakened Hezbollah offer Israel a historic opportunity",
+    "ar": "سوريا ما بعد الأسد وحزب الله الضعيف يمنحان إسرائيل فرصة تاريخية"
+   },
+   "outlet": {
+    "en": "The Jerusalem Post",
+    "ar": "جيروزاليم بوست"
+   },
+   "url": "https://www.jpost.com/middle-east/article-919795",
+   "summary": {
+    "en": "Or Horvitz argues that Israel's northern front, long a source of threat, now offers opportunity as well as risk. Recalling Hafez al-Assad's claim that Syria and Lebanon were one country, he says the two diverged and were bound mainly by negative ties. After the Assad regime collapsed, Ahmed al-Sharaa, hostile to Iran, dependent on the West and seemingly wanting a calm border, is far preferable despite his past, though Israel should remain suspicious. Shared interests against the Iran-led axis and jihadism, he writes, make a security agreement on Syrian military activity in the south, and a joint mechanism with the US to cut funds and weapons flowing to Lebanon, conceivable.\n\nLebanon, he argues, is a bigger opening: Hezbollah has lost most of its military capabilities and is seen as a liability by many Lebanese, including Shiites; the state has a functioning presidency and government; President Aoun has spoken of a security agreement leading to peace; and a September poll found most Shiites backing the transfer of weapons to the state. Hezbollah is weakened but not defeated, and Syria's direction is uncertain.\n\nHorvitz contends that the Eisenkot government, seen in Washington as credible on agreements, is better placed to seize the moment, and warns it not to miss the opportunity, since the window will not stay open indefinitely.",
+    "ar": "يرى أور هورفيتس أنّ الجبهة الشمالية لإسرائيل، التي طالما كانت مصدر تهديد، باتت تحمل فرصاً إلى جانب المخاطر. ويستعيد قول حافظ الأسد إنّ سوريا ولبنان بلد واحد، ليقول إنّ البلدين افترقا ولم تجمعهما سوى روابط سلبية. وبعد انهيار نظام الأسد، يبدو أحمد الشرع، المعادي لإيران والمعتمد على الغرب والراغب على ما يبدو في حدود هادئة، أفضل بكثير رغم ماضيه، وإن كان على إسرائيل أن تبقى متشكّكة. ويكتب أنّ المصالح المشتركة في مواجهة المحور الذي تقوده إيران والجهادية تجعل ممكناً اتفاقاً أمنياً ينظّم النشاط العسكري السوري في الجنوب، وآلية مشتركة مع الولايات المتحدة لقطع تدفّق الأموال والسلاح إلى لبنان.\n\nويرى أنّ لبنان يمثّل فرصة أكبر: فحزب الله خسر معظم قدراته العسكرية ويعدّه كثير من اللبنانيين، ومنهم شيعة، عبئاً؛ وللدولة رئاسة وحكومة فاعلتان؛ وتحدّث الرئيس عون عن اتفاق أمني يقود إلى سلام؛ ووجد استطلاع في أيلول أنّ أغلبية الشيعة تؤيد نقل السلاح إلى الدولة. لكنّ الحزب ضعيف لا مهزوم، واتجاه سوريا غير محسوم.\n\nويرى هورفيتس أنّ حكومة آيزنكوت، التي تعدّها واشنطن جديرة بالثقة في الالتزام بالاتفاقات، أقدر على اغتنام اللحظة، ويحذّرها من تفويت الفرصة لأنّ النافذة لن تبقى مفتوحة إلى ما لا نهاية."
+   },
+   "quote": {
+    "text": "The door will not remain open forever.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261230-nouri-bekhali-iraq-constitutional-federalism-specter-disguised-militarization",
+   "slug": "nouri-bekhali-iraq-constitutional-federalism-specter-disguised-militarization",
+   "date": "2026-12-30",
+   "writer": "nouri-bekhali",
+   "type": "opinion",
+   "theater": "iraq",
+   "lang": "ar",
+   "title": {
+    "en": "Iraq between constitutional federalism and the spectre of disguised militarisation",
+    "ar": "العراق بين فدرالية الدستور وهاجس العسكرة المقنّعة"
+   },
+   "outlet": {
+    "en": "Shafaq News",
+    "ar": "شفق نيوز"
+   },
+   "url": "https://shafaq.com/ar/%D9%85%D9%82%D9%80%D8%A7%D9%84%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A8%D9%8A%D9%86-%D9%81%D8%AF%D8%B1%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%D9%88%D9%87%D8%A7%D8%AC%D8%B3-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%82%D9%86-%D8%B9%D8%A9",
+   "summary": {
+    "en": "Nouri Bekhali asks whether Iraq, as 2026 closes, is moving gradually from a civilian federal state built on partnership and consensus to a centralised state with a security and military character since Ali Faleh al-Zaidi became prime minister in May 2026. In his view, the role of commander-in-chief has overshadowed that of civilian head of government: he cites the anti-corruption campaign, deadlines to bring weapons under state control and dismantle faction-linked formations, and al-Zaidi's assumption of the leadership of the National Intelligence Service, concluding that decisions are run with the logic of an operations room rather than political consensus.\n\nThe concentration of security, intelligence and military powers in the prime minister's hands, and the reliance on military statements over political discourse, recall for him the mindset of the former regime. Relations with Erbil, he writes, grew tense in 2026: in November Kurdish circles saw Baghdad's unilateral steps on border crossings and oil as overreach, and while Kurdish forces seek guarantees including activating the Federation Council, Baghdad leans towards facts on the ground, such as the 20 December understanding on a joint border operations room.\n\nBekhali stresses that no one disputes the need for rule of law, state control of arms and fighting corruption; the problem is method and direction. Social peace in a diverse Iraq, he concludes, requires adherence to the 2005 constitution and respect for the region's rights.",
+    "ar": "يتساءل نوري بيخالي، مع اقتراب نهاية 2026، عمّا إذا كان العراق ينتقل تدريجياً من دولة فيدرالية مدنية قائمة على الشراكة والتوافق إلى دولة مركزية ذات طابع أمني وعسكري، منذ تولّي علي فالح الزيدي رئاسة الحكومة في أيار 2026. فهو يرى أنّ صفة القائد العام للقوات المسلحة طغت على صفة رئيس الحكومة المدنية، مستشهداً بحملة مكافحة الفساد، وبالمهل الممنوحة لحصر السلاح بيد الدولة وتفكيك التشكيلات المرتبطة بالفصائل، وبتولّي الزيدي رئاسة جهاز المخابرات الوطني، ليخلص إلى أنّ القرار يُدار بمنطق غرفة العمليات لا بمنطق التوافق السياسي.\n\nويرى أنّ تركّز الصلاحيات الأمنية والاستخبارية والعسكرية في يد رئيس الوزراء، واعتماد البيانات العسكرية بدل الخطاب السياسي، يستحضران ذهنية النظام السابق. ويكتب أنّ العلاقة مع أربيل شهدت توتراً متصاعداً في 2026: ففي تشرين الثاني عدّت أوساط كوردستانية إجراءات بغداد الأحادية بشأن المنافذ الحدودية والنفط تجاوزاً لصلاحيات الإقليم، وفيما تطالب القوى الكوردستانية بضمانات منها تفعيل مجلس الاتحاد، تميل بغداد إلى فرض الأمر الواقع، ومنه تفاهم 20 كانون الأول على غرفة عمليات مشتركة لأمن الحدود.\n\nويؤكد بيخالي أنّ أحداً لا يجادل في ضرورة سيادة القانون وحصر السلاح ومكافحة الفساد، وأنّ المشكلة في الأسلوب والاتجاه. ويخلص إلى أنّ السلم الاجتماعي في عراق متعدّد يتطلّب الالتزام بدستور 2005 واحترام حقوق الإقليم."
+   },
+   "quote": {
+    "text": "لا يختلف اثنان على أن العراق بحاجة ماسة إلى فرض سيادة القانون وحصر السلاح بيد الدولة ومكافحة الفساد",
+    "lang": "ar"
+   }
+  },
+  {
+   "id": "20261230-jenna-ben-yehuda-real-national-security-threat-cuba-societal-collapse",
+   "slug": "jenna-ben-yehuda-real-national-security-threat-cuba-societal-collapse",
+   "date": "2026-12-30",
+   "writer": "jenna-ben-yehuda",
+   "type": "analysis",
+   "theater": "usa",
+   "lang": "en",
+   "title": {
+    "en": "The real national security threat from Cuba isn't drones. It's societal collapse.",
+    "ar": "التهديد الحقيقي للأمن القومي من كوبا ليس المسيّرات، بل انهيار المجتمع"
+   },
+   "outlet": {
+    "en": "Atlantic Council",
+    "ar": "المجلس الأطلسي"
+   },
+   "url": "https://www.atlanticcouncil.org/dispatches/the-real-national-security-threat-from-cuba-isnt-drones-its-societal-collapse/",
+   "summary": {
+    "en": "Jenna Ben-Yehuda argues that Cuba could become a serious US security threat, but not for the reasons the White House gave: little public evidence has been offered that Cuba's drone programme justified the 28 December strikes in Havana. Drawing on her State Department work on Haiti and Cuba, she points to Haiti as a warning. The 2004 coup there opened two decades of costly intervention, with billions in aid and more than 25,000 troops, yet gangs now dominate Port-au-Prince; police reform failed amid elite capture, parallel aid weakened local capacity, and donors who have cut aid are unlikely to rescue Cuba.\n\nCuba's economy, she writes, is in its worst crisis in decades, worsened by the US fuel blockade, with power, food, medicine and water scarce. The regime will tolerate great suffering to survive, so society could collapse while the government stays. A Mariel-style exodus is possible, but the bigger danger is a failing state unable to police its coast or secure its weapons, exploited by criminal networks or turning to Russia or China. Cuba's security apparatus and educated population differ from Haiti's, but once criminal groups capture state functions, they are hard to remove.\n\nShe urges preparing for maritime migration, securing humanitarian access, identifying institutions needed for a democratic transition and keeping security assets from criminals, warning that maximum pressure erodes what a future Cuba would need.",
+    "ar": "ترى جينا بن يهودا أنّ كوبا قد تصبح تهديداً جدياً لأمن الولايات المتحدة، لكن ليس للأسباب التي قدّمها البيت الأبيض، إذ لم يُعرض علناً سوى القليل من الأدلة على أنّ برنامج المسيّرات الكوبي يبرّر ضربات 28 كانون الأول في هافانا. ومستندةً إلى عملها في وزارة الخارجية على ملفَّي هايتي وكوبا، تقدّم هايتي نموذجاً تحذيرياً: فانقلاب 2004 هناك افتتح عقدين من التدخل المكلف بمليارات المساعدات وأكثر من 25 ألف جندي، ومع ذلك تهيمن العصابات اليوم على بور أو برنس؛ وفشل إصلاح الشرطة وسط استحواذ النخب، وأضعفت المساعدات الموازية القدرات المحلية، والمانحون الذين قلّصوا مساعداتهم لن ينقذوا كوبا على الأرجح.\n\nوتكتب أنّ اقتصاد كوبا في أسوأ أزماته منذ عقود، وقد فاقمه الحصار الأميركي على الوقود، مع شحّ الكهرباء والغذاء والدواء والمياه. والنظام مستعدّ لتحمّل معاناة هائلة كي يبقى، فقد ينهار المجتمع وتبقى الحكومة. وموجة هجرة على غرار «مارييل» ممكنة، لكنّ الخطر الأكبر دولة متداعية عاجزة عن ضبط سواحلها أو تأمين سلاحها، تستغلّها شبكات إجرامية أو تلجأ إلى روسيا أو الصين. وتختلف كوبا عن هايتي بجهازها الأمني وشعبها المتعلّم، لكنّ الجماعات الإجرامية يصعب اقتلاعها متى استولت على وظائف الدولة.\n\nوتدعو إلى الاستعداد للهجرة البحرية، وتأمين الوصول الإنساني، وتحديد المؤسسات اللازمة لانتقال ديمقراطي، وإبعاد الأصول الأمنية عن المجرمين، محذّرةً من أنّ الضغط الأقصى يقوّض ما ستحتاجه كوبا المستقبل."
+   },
+   "quote": {
+    "text": "Cuba could soon pose a serious national security threat to the United States.",
+    "lang": "en"
+   }
+  },
+  {
    "id": "20261230-ari-shavit-eisenkot-2-0",
    "slug": "ari-shavit-eisenkot-2-0",
    "date": "2026-12-30",
@@ -2046,6 +2294,59 @@
    "quote": {
     "text": "את ממשלת איזנקוט 1.0 צריך יהיה להרחיב בשנה הבאה ולהפוך אותה לממשלת איזנקוט 2.0.",
     "lang": "he"
+   }
+  },
+  {
+   "id": "20261230-amos-malka-gallant-warning-echoes-israel-nearing-point-no-return",
+   "slug": "amos-malka-gallant-warning-echoes-israel-nearing-point-no-return",
+   "date": "2026-12-30",
+   "writer": "amos-malka",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "Gallant's warning echoes again: Israel is nearing the point of no return",
+    "ar": "تحذير غالانت يتردّد مجدداً: إسرائيل تقترب من نقطة اللاعودة"
+   },
+   "orig_title": "האזהרה של גלנט חוזרת להדהד: ישראל מתקרבת לנקודת האל-חזור",
+   "outlet": {
+    "en": "Maariv",
+    "ar": "معاريف"
+   },
+   "url": "https://www.maariv.co.il/news/opinions/article-1403995",
+   "summary": {
+    "en": "Amos Malka recalls Yoav Gallant's warning on 25 March 2023 of a 'clear, immediate and tangible danger' to the state's security, and commentator Amit Segal's remark the next day that, if it came true, Netanyahu could not say he did not know. Pointing to the escalation in the streets since the Eisenkot government was sworn in, Malka borrows Gallant's formula to warn of a clear, immediate and tangible danger of politically and racially motivated murder: not only of an elected official, but of an Arab citizen, a Jewish protester or an innocent bystander caught in the violence.\n\nHe contrasts Netanyahu's language in 2023, when he cast protesters as anarchists and extremists ready to tear the country apart, with his tone now: a November 2026 threat, reported by Makor Rishon, that the fires in Brussels would pale beside those in Israel's cities, which Malka reads as a call to set the country alight, and a remark this week at a Likud faction meeting about 'hitchhikers' and possible 'plants', which he says tells the base the violence is not theirs and emboldens the violent core. A half-hearted condemnation with a wink, he argues, is not enough.\n\nIsraeli history, Malka concludes, shows how charged rhetoric can turn to bloodshed, and if political murder follows, no opinion-shaper or leader will be able to say they did not know.",
+    "ar": "يستعيد عاموس مالكا تحذير يوآف غالانت في 25 آذار 2023 من «خطر واضح وفوري وملموس» على أمن الدولة، وقول المعلّق عميت سيغال في اليوم التالي إنّ نتنياهو، إذا تحقّق التحذير، لن يستطيع القول إنه لم يكن يعلم. ومستنداً إلى التصعيد في الشوارع منذ أداء حكومة آيزنكوت اليمين، يستعير مالكا صيغة غالانت ليحذّر من خطر واضح وفوري وملموس لجريمة قتل بدوافع سياسية وعنصرية، لا تطال بالضرورة مسؤولاً منتخباً، بل قد تطال مواطناً عربياً أو متظاهراً يهودياً أو عابر سبيل بريئاً يقع في دائرة العنف.\n\nويقارن بين لغة نتنياهو عام 2023، حين وصف المحتجّين بالفوضويين والمتطرفين المستعدين لتمزيق البلاد، ولهجته اليوم: تهديد في تشرين الثاني 2026 نقلته صحيفة «مكور ريشون» بأنّ النيران في شوارع بروكسل ستبدو باهتة أمام نيران مدن إسرائيل، ويقرأه مالكا دعوةً إلى إشعال البلاد، وكلامه هذا الأسبوع في اجتماع كتلة الليكود عن «متطفّلين» وربما «مدسوسين»، وهو ما يرى فيه رسالة إلى قاعدته بأنّ العنف ليس منها، وتشجيعاً للنواة العنيفة. ويرى أنّ إدانة فاترة «مع غمزة» لا تكفي.\n\nويخلص مالكا إلى أنّ التاريخ الإسرائيلي أثبت كيف يمكن للخطاب المشحون أن يتحوّل إلى سفك دماء، وأنه إذا وقعت جريمة قتل سياسية فلن يستطيع أيّ من صانعي الرأي أو القادة أن يقول إنه لم يكن يعلم."
+   },
+   "quote": {
+    "text": "המרחק בין הסתה פרועה לבין לחיצה על ההדק מתקצר מרגע לרגע.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261230-alex-vatanka-iran-faces-year-big-questions-big-choices",
+   "slug": "alex-vatanka-iran-faces-year-big-questions-big-choices",
+   "date": "2026-12-30",
+   "writer": "alex-vatanka",
+   "type": "analysis",
+   "theater": "iran",
+   "lang": "en",
+   "title": {
+    "en": "Iran faces a year of big questions and big choices",
+    "ar": "إيران أمام عام من الأسئلة الكبرى والخيارات الكبرى"
+   },
+   "outlet": {
+    "en": "Al Majalla",
+    "ar": "المجلة"
+   },
+   "url": "https://en.majalla.com/node/335080/politics/iran-faces-year-big-questions-and-big-choices",
+   "summary": {
+    "en": "Alex Vatanka argues that the Islamic Republic survived the 2026 US-Israeli war, which killed Ali Khamenei, but emerged weaker, and that its strategy of endurance is costly. The new supreme leader, Mojtaba Khamenei, has not appeared in public since the strike, while security figures invoke his name to justify competing positions, raising questions about his autonomy. Tehran's qualified approval of a June agreement with Washington exposed a split in the establishment, which he describes as a dispute over how to preserve the regime rather than a contest between reformers and hardliners.\n\nThe forward-defence model failed as Iran's regional allies weakened, he writes; planners now favour decentralised, underground capabilities, but withstanding attacks is not the same as deterring them. Some officials are reconsidering nuclear weapons, a debate he sees as unsettled, with enrichment and the stockpile set to dominate any talks. Iran seeks a role in Hormuz and Gulf security, yet Gulf states pair accommodation with self-defence, and Russia and China have offered only limited support.\n\nThe US naval blockade, sanctions and pressure on Iraq and the UAE are squeezing trade, the rial and energy supplies. With discontent high and the regime leaning more on coercion, Vatanka suggests 2027 may test whether its traditional survival formula can hold.",
+    "ar": "يرى أليكس فاتانكا أنّ الجمهورية الإسلامية نجت من الحرب الأميركية الإسرائيلية عام 2026، التي قُتل فيها علي خامنئي، لكنها خرجت أضعف، وأنّ استراتيجية الصمود باهظة الكلفة. فالمرشد الجديد مجتبى خامنئي لم يظهر علناً منذ الضربة، فيما يستحضر مسؤولون أمنيون اسمه لتبرير مواقف متعارضة، ما يثير تساؤلات عن استقلاليته. وكشفت موافقة طهران المشروطة على اتفاق حزيران مع واشنطن انقساماً داخل المؤسسة الحاكمة، يصفه بأنه خلاف على كيفية الحفاظ على النظام لا صراع بين إصلاحيين ومتشددين.\n\nويكتب أنّ نموذج الدفاع المتقدّم فشل مع ضعف حلفاء إيران الإقليميين، وأنّ المخطّطين يفضّلون الآن قدرات لامركزية تحت الأرض، لكنّ تحمّل الهجمات غير ردعها. ويعيد بعض المسؤولين النظر في السلاح النووي، وهو نقاش يراه غير محسوم، فيما سيهيمن التخصيب والمخزون على أيّ مفاوضات. وتسعى إيران إلى دور في هرمز وأمن الخليج، غير أنّ دول الخليج تجمع بين التهدئة والدفاع عن النفس، ولم تقدّم روسيا والصين سوى دعم محدود.\n\nويضيّق الحصار البحري الأميركي والعقوبات والضغط على العراق والإمارات على التجارة والريال وإمدادات الطاقة. ومع ارتفاع السخط واعتماد النظام المتزايد على القمع، يرى فاتانكا أنّ عام 2027 قد يختبر قدرة صيغة البقاء التقليدية على الصمود."
+   },
+   "quote": {
+    "text": "Iran denied Washington and Tel Aviv a decisive victory but has not emerged stronger.",
+    "lang": "en"
    }
   },
   {
@@ -2090,6 +2391,28 @@
    "summary": {
     "en": "Abdulwahab Badrakhan argues that the state has not retreated from its decisions and that society backs it, and that Hezbollah, sensing its campaign is failing, is being pushed towards more violence.\n\nThe Lebanese, he writes, have no alternative to the state, while Hezbollah's only aim is to remove it and take its place. After Israel killed its military commander, he notes, the party did not vow to retaliate against Israel but vowed instead to keep targeting the state. He says it invokes the constitution and the judiciary only when it suits it, as in the port explosion case, while shielding its own members from accountability.\n\nHe counts the blocking of the airport road, the obstruction of the cabinet and the provocation of the security forces as gains for Hezbollah, while the state's restraint yields nothing, and describes barricades of earth, rubbish and burning tyres as a deliberate push towards civil strife, with attacks on the security forces as test runs. He draws a parallel with Netanyahu, saying both refuse to accept that their era is ending, and argues that because Hezbollah depends on Iran, any settlement that frees it from the state's decisions would be a victory over the state.",
     "ar": "يرى عبدالوهاب بدرخان أن الدولة لم تتراجع عن قراراتها وأن المجتمع يدعم موقفها، وأن «حزب الله»، إذ يشعر بأن تحرّكه آيل إلى الفشل، يندفع نحو مزيد من العنف.\n\nويكتب أن لا بديل للبنانيين من الدولة، فيما لا هدف للحزب سوى إزاحتها والحلول محلّها. ويلاحظ أن الحزب، بعد اغتيال إسرائيل قائده العسكري، لم يتوعّد بالردّ على إسرائيل بل توعّد بمواصلة استهداف الدولة. ويقول إنه يحتكم إلى الدستور والقضاء حين يناسبه ذلك فقط، كما في قضية انفجار المرفأ، بينما يحمي عناصره من المساءلة.\n\nويعدّ قطع طريق المطار وتعطيل مجلس الوزراء واستفزاز القوى الأمنية مكاسب للحزب، في حين لا يثمر ضبط النفس الرسمي شيئاً، ويصف السواتر الترابية والنفايات والإطارات المشتعلة بأنها دفع متعمّد نحو الفتنة، والاعتداءات على القوى الأمنية بأنها «عيّنات اختبار». ويعقد مقارنة مع نتنياهو، فكلاهما يرفض الاعتراف بأفول عهده، ويرى أن ارتهان الحزب لإيران يجعل أي تسوية تعفيه من قرارات الدولة انتصاراً له عليها."
+   }
+  },
+  {
+   "id": "20261230-abdel-aziz-aluwaisheg-saudi-resilience-pivotal-security-challenges",
+   "slug": "abdel-aziz-aluwaisheg-saudi-resilience-pivotal-security-challenges",
+   "date": "2026-12-30",
+   "writer": "abdel-aziz-aluwaisheg",
+   "type": "opinion",
+   "theater": "saudi",
+   "lang": "en",
+   "title": {
+    "en": "Saudi resilience and pivotal security challenges",
+    "ar": "صمود السعودية والتحديات الأمنية المحورية"
+   },
+   "outlet": {
+    "en": "Arab News",
+    "ar": "عرب نيوز"
+   },
+   "url": "https://www.arabnews.com/opinion/saudi-resilience-and-pivotal-security-challenges-3015948",
+   "summary": {
+    "en": "Abdel Aziz Aluwaisheg, writing in a personal capacity, argues that Saudi Arabia showed resilience in 2026 in the face of war-driven economic pressure and the Iran-US conflict. On Vision 2030's tenth anniversary, he writes, GDP nearly doubled from $669 billion in 2015 to $1.34 trillion, national unemployment fell from 11.7 to 6.4 percent, and non-oil revenue rose from 22 to about 35 percent of the total; women's unemployment dropped from 33 to 9 percent and home ownership rose above 66 percent. He contrasts this with Iran.\n\nThe kingdom, he says, opposed the US-Israeli war on Iran that began on 28 February and chose restraint despite Iranian attacks on oil and civilian targets; exports fell in the second quarter but exceeded 8.5 million barrels a day in October and November. Riyadh kept channels open with Tehran, concluded the Makkah Joint Defense Agreement with Pakistan and Turkiye in August, and hosted the founding of a 14-nation maritime defence alliance for the Red Sea area, which he describes as purely defensive. In October, he notes, foreign ministers of eight countries opposed any return to war, but Iran rejected dialogue and kept Hormuz closed.\n\nHouthi attacks after the collapse of the truce, he writes, were the biggest threat of the second half of the year and drew a Saudi air campaign. Economic and Houthi challenges will likely persist, but he is optimistic, citing projected growth for 2027.",
+    "ar": "يرى عبد العزيز العويشق، في مقال يعبّر عن رأيه الشخصي، أنّ السعودية أظهرت صموداً في 2026 أمام الضغوط الاقتصادية الناجمة عن الحرب والصراع الإيراني الأميركي. ويكتب أنّه في الذكرى العاشرة لرؤية 2030 تضاعف الناتج المحلي تقريباً من 669 مليار دولار عام 2015 إلى 1.34 تريليون، وتراجعت البطالة بين المواطنين من 11.7 إلى 6.4 في المئة، وارتفعت الإيرادات غير النفطية من 22 إلى نحو 35 في المئة من المجموع، فيما انخفضت بطالة النساء من 33 إلى 9 في المئة وتجاوزت نسبة تملّك المساكن 66 في المئة. ويقارن ذلك بحال إيران.\n\nويقول إنّ المملكة عارضت الحرب الأميركية الإسرائيلية على إيران التي بدأت في 28 شباط، واختارت ضبط النفس رغم الهجمات الإيرانية على منشآت نفطية ومدنية، وإنّ صادراتها تراجعت في الربع الثاني ثم تجاوزت 8.5 ملايين برميل يومياً في تشرين الأول وتشرين الثاني. وأبقت الرياض قنواتها مع طهران مفتوحة، وأبرمت مع باكستان وتركيا «اتفاقية مكة للدفاع المشترك» في آب، واستضافت تأسيس تحالف دفاع بحري من 14 دولة لمنطقة البحر الأحمر يصفه بأنه دفاعي بحت. ويشير إلى أنّ وزراء خارجية ثماني دول عارضوا في تشرين الأول أيّ استئناف للحرب، لكنّ إيران رفضت الحوار وأبقت مضيق هرمز مغلقاً.\n\nويكتب أنّ هجمات الحوثيين بعد انهيار الهدنة كانت أكبر تهديد في النصف الثاني من العام واستدعت حملة جوية سعودية. ويرجّح استمرار التحديات الاقتصادية والحوثية، لكنه متفائل، مستشهداً بتوقعات النمو لعام 2027."
    }
   },
   {
