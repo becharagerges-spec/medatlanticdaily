@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:08:32Z",
+ "updated": "2026-12-31T00:08:47Z",
  "items": [
   {
    "id": "20261230-2134-trump-vetoes-permitting-fixes",
@@ -34,6 +34,17 @@
    "source": {
     "name": "ABC News",
     "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
+   }
+  },
+  {
+   "id": "20261230-1900-fed-minutes-more-hikes",
+   "time": "2026-12-30T19:00:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Minutes of the Federal Reserve's December meeting show almost all officials expect further rate hikes after the quarter-point rise to 4.00-4.25%, with a couple favouring a half-point move.",
+   "ar": "محضر اجتماع الاحتياطي الفيدرالي في كانون الأول يُظهر أن معظم المسؤولين تقريباً يتوقعون مزيداً من رفع الفائدة بعد زيادة ربع نقطة إلى 4.00-4.25%، فيما أيّد اثنان رفعاً بنصف نقطة.",
+   "source": {
+    "name": "Reuters"
    }
   },
   {
@@ -89,11 +100,11 @@
    "time": "2026-12-30T14:53:00Z",
    "theater": "lebanon",
    "status": "confirmed",
-   "en": "Israel's military says it struck a Hezbollah weapons shipment carried by a Syrian-plated bus near Tripoli; no casualties were reported, and army intelligence detained the driver and his assistant, MTV reports.",
-   "ar": "الجيش الإسرائيلي يقول إنه استهدف شحنة أسلحة لحزب الله تنقلها حافلة بلوحات سورية قرب طرابلس، ولم تُسجَّل إصابات، فيما أوقفت مخابرات الجيش السائق ومساعده، بحسب «إم تي في».",
+   "en": "Israel's military says it struck a Hezbollah weapons shipment on a bus near Tripoli; the Lebanese army says an initial inspection found no weapons and it detained two Syrians who fled the bus.",
+   "ar": "الجيش الإسرائيلي يقول إنه استهدف شحنة أسلحة لحزب الله على متن حافلة قرب طرابلس، والجيش اللبناني يقول إن الكشف الأولي لم يُظهر أي أسلحة وإنه أوقف سوريَّين فرّا من الحافلة.",
    "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/en/news/1773045"
+    "name": "Arab News",
+    "url": "https://www.arabnews.com/middle-east/israel-says-bus-hit-in-northern-lebanon-carried-hezbollah-arms-lebanese-army-finds-none-3018303"
    }
   },
   {
@@ -172,12 +183,12 @@
    "id": "20261230-1045-ukraine-strike-lgov-kursk-10-killed",
    "time": "2026-12-30T10:45:00Z",
    "theater": "russia",
-   "status": "confirmed",
-   "en": "Kursk region governor Alexander Khinshtein says a Ukrainian attack on the town of Lgov killed 10 people, including 2 police officers, and wounded more than 20 at a grocery store and police station.",
-   "ar": "قال حاكم منطقة كورسك ألكسندر خينشتين إن هجوماً أوكرانياً على بلدة لغوف قتل 10 أشخاص بينهم شرطيان وجرح أكثر من 20 في متجر بقالة ومركز للشرطة.",
+   "status": "reported",
+   "en": "Kursk region governor Alexander Khinshtein raises the toll from a Ukrainian attack on the town of Lgov to 18 killed and 40 injured, including the local police chief; Ukraine has not commented.",
+   "ar": "حاكم منطقة كورسك ألكسندر خينشتين يرفع حصيلة هجوم أوكراني على بلدة لغوف إلى 18 قتيلاً و40 جريحاً، بينهم قائد الشرطة المحلية، فيما لم تعلّق أوكرانيا.",
    "source": {
-    "name": "The Moscow Times",
-    "url": "https://www.themoscowtimes.com/2026/12/30/at-least-10-killed-in-ukrainian-strike-on-kursk-region-a812641"
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/"
    }
   },
   {
@@ -1594,54 +1605,6 @@
    "source": {
     "name": "Kyiv Independent",
     "url": "https://kyivindependent.com/ukrainian-forces-strike-russian-military-post-in-sochi-reports-say/"
-   }
-  },
-  {
-   "id": "20261228-0000-smolensk-aviation-plant-strike",
-   "time": "2026-12-28T00:00:00Z",
-   "theater": "russia",
-   "status": "reported",
-   "en": "A missile strike attributed to Ukraine set off a large fire at the Smolensk Aviation Plant in western Russia overnight, Russian monitoring channels report, per the Kyiv Independent; Russian officials have not confirmed it.",
-   "ar": "ضربة صاروخية منسوبة إلى أوكرانيا أشعلت حريقاً كبيراً في مصنع سمولينسك للطيران غرب روسيا ليلاً، بحسب قنوات رصد روسية نقلت عنها كييف إندبندنت، من دون تأكيد من المسؤولين الروس.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/"
-   }
-  },
-  {
-   "id": "20261227-2359-dahiyeh-strikes-reported-idf-denies",
-   "time": "2026-12-27T23:59:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Lebanon's army says preliminary information shows a fire in a building in Hay Madi, in Beirut's southern suburbs, set off several explosions, after security sources reported Israeli strikes; Israel denies striking.",
-   "ar": "الجيش اللبناني يعلن أنّ المعلومات الأولية تفيد بنشوب حريق في مبنى في حي ماضي بالضاحية الجنوبية أدّى إلى عدة انفجارات، بعد حديث مصادر أمنية عن غارات إسرائيلية نفتها إسرائيل.",
-   "source": {
-    "name": "Lebanese Army via MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1772234"
-   }
-  },
-  {
-   "id": "20261227-2344-serbia-saicic-partial-count",
-   "time": "2026-12-27T23:44:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "Serbia's electoral commission partial count gives student-backed candidate Radomir Saičić 84.12% in the presidential election with 88.18% of polling stations processed, against 8.89% for Ivica Dačić.",
-   "ar": "الفرز الجزئي للجنة الانتخابية في صربيا يمنح المرشح المدعوم من الحركة الطلابية رادومير سايتشيتش 84.12% في الانتخابات الرئاسية بعد احتساب 88.18% من مراكز الاقتراع، مقابل 8.89% لإيفيتسا داتشيتش.",
-   "source": {
-    "name": "Republic Electoral Commission of Serbia",
-    "url": "https://www.rik.parlament.gov.rs/542645/rezultati/"
-   }
-  },
-  {
-   "id": "20261227-2312-coalition-intercepts-three-houthi-drones",
-   "time": "2026-12-27T23:12:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi-led coalition spokesman Turki al-Malki says air defences intercepted and destroyed 3 Houthi drones launched at Saudi Arabia, two aimed at the western regions and one at Riyadh.",
-   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يقول إن الدفاعات الجوية اعترضت ودمّرت 3 مسيّرات حوثية أُطلقت نحو السعودية، اثنتان باتجاه المناطق الغربية وواحدة باتجاه الرياض.",
-   "source": {
-    "name": "Middle East Eye",
-    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-three-houthi-drones-launched"
    }
   }
  ]
