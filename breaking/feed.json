@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-31T00:08:47Z",
+ "updated": "2026-12-31T03:08:00Z",
  "items": [
+  {
+   "id": "20261231-0201-trump-aides-split-iran",
+   "time": "2026-12-31T02:01:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "Trump's aides are split between limited defensive strikes on Iran while keeping the naval blockade and a return to major combat operations, per the Wall Street Journal.",
+   "ar": "مساعدو ترامب منقسمون بين ضربات دفاعية محدودة على إيران مع الإبقاء على الحصار البحري، وبين العودة إلى عمليات قتالية واسعة، بحسب صحيفة وول ستريت جورنال.",
+   "source": {
+    "name": "Wall Street Journal"
+   }
+  },
+  {
+   "id": "20261231-0130-china-pmi-december",
+   "time": "2026-12-31T01:30:00Z",
+   "theater": "china",
+   "status": "confirmed",
+   "en": "China's official manufacturing PMI rises to 49.5 in December from 49.4, a third straight month of contraction, while the composite PMI stands at 50.4, Reuters reports.",
+   "ar": "مؤشر مديري المشتريات الصناعي الرسمي في الصين يرتفع إلى 49.5 في كانون الأول من 49.4، في انكماش للشهر الثالث توالياً، فيما يبلغ المؤشر المركّب 50.4، بحسب رويترز.",
+   "source": {
+    "name": "Reuters via Investing.com",
+    "url": "https://investing.com/news/economy-news/chinas-factory-sector-extends-contraction-in-december-pmi-shows-5108407"
+   }
+  },
+  {
+   "id": "20261231-0029-coalition-intercepts-riyadh-missile",
+   "time": "2026-12-31T00:29:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi-led coalition spokesman Turki Al-Maliki says Saudi air defences intercepted and destroyed a Houthi ballistic missile launched toward the Riyadh region.",
+   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يعلن أن الدفاعات الجوية السعودية اعترضت ودمّرت صاروخاً باليستياً حوثياً أُطلق باتجاه منطقة الرياض.",
+   "source": {
+    "name": "Saudi-led coalition, per Times of Israel",
+    "url": "https://timesofisrael.com/liveblog_entry/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-riyadh"
+   }
+  },
+  {
+   "id": "20261230-2344-maralago-iran-meeting",
+   "time": "2026-12-30T23:44:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "President Trump's top national security aides meet at Mar-a-Lago on next steps against Iran, including possible renewed military strikes, with no decision yet, Reuters and Axios report.",
+   "ar": "كبار مساعدي الرئيس ترامب للأمن القومي يجتمعون في مارالاغو لبحث الخطوات المقبلة ضد إيران، بما فيها احتمال استئناف الضربات العسكرية، من دون قرار حتى الآن، بحسب رويترز وأكسيوس.",
+   "source": {
+    "name": "Reuters",
+    "url": "https://www.reuters.com/world/us/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say-2026-12-30/"
+   }
+  },
+  {
+   "id": "20261230-2342-israel-alert-iran",
+   "time": "2026-12-30T23:42:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Israeli security agencies go on high alert for a possible attack by Iran or its proxies, and the security cabinet will convene Thursday, per Hebrew media and Times of Israel.",
+   "ar": "الأجهزة الأمنية الإسرائيلية في حالة تأهب قصوى تحسباً لهجوم محتمل من إيران أو حلفائها، والمجلس الوزاري الأمني ينعقد الخميس، بحسب الإعلام العبري وتايمز أوف إسرائيل.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/israel-on-high-alert-as-trump-huddles-with-aides-on-whether-to-renew-iran-strikes/"
+   }
+  },
+  {
+   "id": "20261230-2300-zibqin-shaft-strike",
+   "time": "2026-12-30T23:00:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Israel's military says it struck and dismantled a Hezbollah underground shaft near a mosque in the Zibqin area of south Lebanon, adding that it remains committed to the ceasefire.",
+   "ar": "الجيش الإسرائيلي يقول إنه استهدف ودمّر فتحة نفق تحت الأرض لحزب الله قرب مسجد في منطقة زبقين جنوب لبنان، مؤكداً التزامه وقف إطلاق النار.",
+   "source": {
+    "name": "Israeli military, per Iran International"
+   }
+  },
   {
    "id": "20261230-2134-trump-vetoes-permitting-fixes",
    "time": "2026-12-30T21:34:00Z",
@@ -1593,18 +1663,6 @@
    "source": {
     "name": "Mehr via Anadolu",
     "url": "https://www.anews.com.tr/middle-east/2026/12/28/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz"
-   }
-  },
-  {
-   "id": "20261228-0259-sochi-military-post-strike-reported",
-   "time": "2026-12-28T02:59:00Z",
-   "theater": "russia",
-   "status": "reported",
-   "en": "Ukrainian forces struck a Russian military post in Sochi overnight in an attack lasting about two hours, monitoring channels report per the Kyiv Independent, which could not verify the details.",
-   "ar": "القوات الأوكرانية استهدفت موقعًا عسكريًا روسيًا في سوتشي ليلًا في هجوم استمر نحو ساعتين، بحسب قنوات رصد نقلت عنها كييف إندبندنت التي لم تتمكن من التحقق من التفاصيل.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/ukrainian-forces-strike-russian-military-post-in-sochi-reports-say/"
    }
   }
  ]
