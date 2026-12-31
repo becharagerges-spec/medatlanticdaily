@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-31T05:08:11Z",
+ "updated": "2026-12-31T07:08:12Z",
  "items": [
+  {
+   "id": "20261231-0604-iraq-pm-factions-weapons-pledge",
+   "time": "2026-12-31T06:04:00Z",
+   "theater": "iraq",
+   "status": "reported",
+   "en": "Iraqi Prime Minister Ali Al Zaidi welcomes pledges by four Iran-backed factions, including Kataib Hezbollah and Nujaba, to bring their weapons under state control by 30 June 2027, per The National.",
+   "ar": "رئيس الوزراء العراقي علي الزيدي يرحّب بتعهّد أربعة فصائل مدعومة من إيران، بينها كتائب حزب الله والنجباء، بحصر سلاحها بيد الدولة بحلول 30 حزيران 2027، بحسب ذا ناشونال.",
+   "source": {
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/12/31/iraq-pm-welcomes-iran-backed-groups-pledge-to-surrender-weapons-to-state/"
+   }
+  },
+  {
+   "id": "20261231-0600-lme-copper-jumps-8pct",
+   "time": "2026-12-31T06:00:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "Three-month copper on the London Metal Exchange jumps as much as 8.1% to $12,974.50 a tonne after President Trump's new tariff on refined copper imports.",
+   "ar": "النحاس لثلاثة أشهر في بورصة لندن للمعادن يقفز بنسبة تصل إلى 8.1% إلى 12,974.50 دولاراً للطن بعد الرسوم الجمركية الجديدة التي فرضها الرئيس ترامب على واردات النحاس المكرّر.",
+   "source": {
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/"
+   }
+  },
   {
    "id": "20261231-0450-hamra-bdl-road-blocked",
    "time": "2026-12-31T04:50:00Z",
@@ -38,6 +62,18 @@
    }
   },
   {
+   "id": "20261231-0313-trump-signs-chinese-car-ban",
+   "time": "2026-12-31T03:13:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "President Trump signs legislation banning cars from Chinese automakers from the US market through at least 2042 and extending a ban on Chinese heavy trucks and buses to 2032, Reuters reports.",
+   "ar": "الرئيس ترامب يوقّع قانوناً يحظر سيارات شركات صناعة السيارات الصينية في السوق الأميركية حتى عام 2042 على الأقل، ويمدّد حظر الشاحنات الثقيلة والحافلات الصينية حتى 2032، بحسب رويترز.",
+   "source": {
+    "name": "Reuters",
+    "url": "https://wtvbam.com/2026/12/30/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/"
+   }
+  },
+  {
    "id": "20261231-0301-daraa-abidin-israeli-raid",
    "time": "2026-12-31T03:01:00Z",
    "theater": "mideast",
@@ -47,6 +83,18 @@
    "source": {
     "name": "Syrian state TV, per Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog-december-31-2026/"
+   }
+  },
+  {
+   "id": "20261231-0255-trump-copper-tariff-15pct",
+   "time": "2026-12-31T02:55:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "President Trump signs a proclamation imposing a 15% import duty on refined copper from 1 January 2027, rising to 30% a year later, the White House says.",
+   "ar": "الرئيس ترامب يوقّع إعلاناً يفرض رسماً جمركياً بنسبة 15% على واردات النحاس المكرّر اعتباراً من 1 كانون الثاني 2027، يرتفع إلى 30% بعد عام، بحسب البيت الأبيض.",
+   "source": {
+    "name": "Reuters",
+    "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html"
    }
   },
   {
@@ -1651,54 +1699,6 @@
    "source": {
     "name": "ABC News",
     "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
-   }
-  },
-  {
-   "id": "20261228-0708-us-precision-strike-havana",
-   "time": "2026-12-28T07:08:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "President Trump says the US military launched a 'precision strike' destroying a military facility and naval shipyard in Havana he says built and tested attack drones, warning of a 'much more powerful' attack.",
-   "ar": "الرئيس ترامب يعلن أن الجيش الأميركي نفّذ «ضربة دقيقة» دمّرت منشأة عسكرية وحوض بناء سفن في هافانا يقول إنها تصنّع مسيّرات هجومية وتختبرها، محذّراً من هجوم «أقوى بكثير».",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/trump-says-us-launched-precision-strike-against-sites-in-cuba"
-   }
-  },
-  {
-   "id": "20261228-0647-iran-army-three-tankers-mines",
-   "time": "2026-12-28T06:47:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's army claims three more tankers caught fire after hitting naval mines east of the Strait of Hormuz overnight, saying they entered a restricted zone with tracking switched off, per state TV IRIB.",
-   "ar": "الجيش الإيراني يزعم أن ثلاث ناقلات إضافية اشتعلت فيها النيران بعد اصطدامها بألغام بحرية شرق مضيق هرمز ليلاً، قائلاً إنها دخلت منطقة محظورة وأنظمة تتبعها مطفأة، بحسب التلفزيون الرسمي.",
-   "source": {
-    "name": "IRIB via ANI",
-    "url": "https://www.tribuneindia.com/news/world/iran-claims-three-more-tankers-catch-fire-near-strait-of-hormuz-after-ignoring-maritime-warnings"
-   }
-  },
-  {
-   "id": "20261228-0632-russia-197-drones-ukraine",
-   "time": "2026-12-28T06:32:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukraine's Air Force says Russia launched 197 Shahed-type drones overnight, 155 of them jet-powered, downing or suppressing 165 by 08:00, with hits recorded at 15 locations.",
-   "ar": "سلاح الجو الأوكراني يقول إن روسيا أطلقت ليلاً 197 مسيّرة من طراز شاهد، بينها 155 نفاثة، وإنه أسقط أو عطّل 165 منها حتى الساعة 08:00، مع تسجيل إصابات في 15 موقعاً.",
-   "source": {
-    "name": "Ukrainian Air Force via Censor.NET",
-    "url": "https://censor.net/en/news/4040869/russian-nighttime-attack-ukrainian-air-defense-shot-down-and-neutralized-165-drones"
-   }
-  },
-  {
-   "id": "20261228-0611-zaporizhzhia-three-killed",
-   "time": "2026-12-28T06:11:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "A Russian overnight strike destroyed a house in Zaporizhzhia's Dniprovskyi district, killing 3 people, and injured a 70-year-old woman in another district, regional military chief Mykhailo Semikin says.",
-   "ar": "ضربة روسية ليلية تدمّر منزلاً في حي دنيبروفسكي في زابوريجيا وتقتل 3 أشخاص، وتصيب امرأة في السبعين في حي آخر، بحسب رئيس الإدارة العسكرية الإقليمية ميخايلو سيميكين.",
-   "source": {
-    "name": "Zaporizhzhia Regional Military Administration via Glavnoe",
-    "url": "https://glavnoe.in.ua/en/news-en/russian-strike-destroys-house-in-zaporizhzhia-killing-three-people"
    }
   }
  ]
