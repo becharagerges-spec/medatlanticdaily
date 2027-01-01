@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:08:05Z",
+ "updated": "2027-01-01T16:08:33Z",
  "items": [
   {
    "id": "20270101-1504-drones-explode-shukin-nabatieh",
@@ -11,6 +11,18 @@
    "source": {
     "name": "National News Agency via Beirut 24",
     "url": "https://www.beirut24.org/2027/01/01/%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AB%D9%84%D8%A7%D8%AB-%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%85%D8%A8%D9%86%D9%89-%D9%81%D9%8A-%D8%B4%D9%88%D9%83%D9%8A%D9%86-%D9%88/"
+   }
+  },
+  {
+   "id": "20270101-1340-taiz-mosque-shelling",
+   "time": "2027-01-01T13:40:00Z",
+   "theater": "mideast",
+   "status": "reported",
+   "en": "Yemen's army says Houthi shelling hit the Uqba bin Nafi mosque in Taiz during Friday prayers, killing or wounding dozens of civilians; the Houthis have not commented.",
+   "ar": "الجيش اليمني يقول إن قصفاً حوثياً أصاب مسجد عقبة بن نافع في تعز خلال صلاة الجمعة، ما أوقع عشرات المدنيين بين قتيل وجريح، ولم يعلّق الحوثيون.",
+   "source": {
+    "name": "Arab News",
+    "url": "https://www.arabnews.pk/middle-east/yemen-army-accuses-houthis-of-shelling-taiz-mosque-during-friday-prayers-3011669"
    }
   },
   {
@@ -118,6 +130,18 @@
    "source": {
     "name": "Gulf News",
     "url": "https://gulfnews.com/uae/government/gargash-urges-iran-to-pursue-diplomacy-says-escalation-has-failed-to-resolve-crisis-1.500802340"
+   }
+  },
+  {
+   "id": "20270101-0619-qamati-escalation-march2",
+   "time": "2027-01-01T06:19:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah Political Council member Mahmoud Qamati tells supporters the group has 'many cards and a long program' until the government reverses its 2 March decision, per Daily Beirut.",
+   "ar": "عضو المجلس السياسي في حزب الله محمود قماطي يقول لمناصرين إن لدى الحزب «أوراقاً كثيرة وبرنامجاً طويلاً» حتى تتراجع الحكومة عن قرار 2 آذار، بحسب Daily Beirut.",
+   "source": {
+    "name": "Daily Beirut",
+    "url": "https://dailybeirut.com/en/lebanon-news/our-program-is-long-hezbollah-threatens-escalation-until-march-2-decision-revers/"
    }
   },
   {
@@ -1420,54 +1444,6 @@
    "source": {
     "name": "Reuters via Arab News",
     "url": "https://www.arabnews.com/middle-east/iran-boosts-arms-and-cash-to-iraqi-militia-ally-facing-government-pressure-3018182"
-   }
-  },
-  {
-   "id": "20261229-1553-putin-diaz-canel-solidarity",
-   "time": "2026-12-29T15:53:00Z",
-   "theater": "russia",
-   "status": "confirmed",
-   "en": "President Putin tells Cuban President Miguel Díaz-Canel by phone of Russia's 'firm solidarity' with Cuba and calls the US attack a violation of international law, the Kremlin says.",
-   "ar": "الرئيس بوتين يبلغ الرئيس الكوبي ميغيل دياز كانيل هاتفياً «تضامن روسيا الثابت» مع كوبا، ويعتبر الهجوم الأميركي انتهاكاً للقانون الدولي، بحسب الكرملين.",
-   "source": {
-    "name": "Kremlin via The Moscow Times",
-    "url": "https://www.themoscowtimes.com/2026/12/29/putin-voices-solidarity-with-cuba-in-call-with-president-diaz-canel-a812637"
-   }
-  },
-  {
-   "id": "20261229-1526-guterres-unsc-cuba-step-back",
-   "time": "2026-12-29T15:26:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "UN Secretary-General Antonio Guterres tells an emergency Security Council meeting on the US strikes on Cuba that 'all concerned must step back from further military action', Reuters and AP report.",
-   "ar": "الأمين العام للأمم المتحدة أنطونيو غوتيريش يقول أمام جلسة طارئة لمجلس الأمن حول الضربات الأميركية على كوبا إنّ على «جميع المعنيين التراجع عن أي عمل عسكري إضافي»، بحسب رويترز وأسوشيتد برس.",
-   "source": {
-    "name": "Reuters",
-    "url": "https://www.usnews.com/news/world/articles/2026-12-29/un-chief-calls-for-restraint-at-security-council-meeting-on-cuba-strikes"
-   }
-  },
-  {
-   "id": "20261229-1526-waltz-unsc-cuba-all-options",
-   "time": "2026-12-29T15:26:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "US Ambassador Mike Waltz tells the UN Security Council the Cuba bombing was needed to 'defend the homeland and eliminate the threat', saying 'all options are on the table' for further strikes.",
-   "ar": "السفير الأميركي مايك والتز يقول لمجلس الأمن إنّ قصف كوبا كان ضرورياً «للدفاع عن الوطن وإزالة التهديد»، مؤكداً أنّ «كل الخيارات مطروحة» لضربات إضافية.",
-   "source": {
-    "name": "Reuters",
-    "url": "https://www.usnews.com/news/world/articles/2026-12-29/un-chief-calls-for-restraint-at-security-council-meeting-on-cuba-strikes"
-   }
-  },
-  {
-   "id": "20261229-1517-feijoo-nominated-spain-pm",
-   "time": "2026-12-29T15:17:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "Spain's King Felipe VI nominates Popular Party leader Alberto Núñez Feijóo as prime minister candidate; the PP holds 132 of 350 seats and Vox 52, with no investiture date set.",
-   "ar": "الملك الإسباني فيليبي السادس يرشّح زعيم الحزب الشعبي ألبرتو نونييث فيخو لرئاسة الحكومة؛ يملك الحزب 132 مقعداً من 350 وفوكس 52، ولم يُحدَّد موعد جلسة الثقة بعد.",
-   "source": {
-    "name": "AP",
-    "url": "https://www.clickondetroit.com/news/2026/12/29/spains-king-nominates-feijoo-for-prime-minister-after-wrapping-up-political-consultations/"
    }
   }
  ]
