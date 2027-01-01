@@ -1,6 +1,66 @@
 {
- "updated": "2027-01-01T00:08:00Z",
+ "updated": "2027-01-01T03:07:55Z",
  "items": [
+  {
+   "id": "20270101-0219-baghaei-denies-cuba-drones",
+   "time": "2027-01-01T02:19:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iranian Foreign Ministry spokesman Esmaeil Baghaei tells state TV that Iran did not supply Cuba with drones and blames Israel for the claim, per Iran International.",
+   "ar": "المتحدث باسم الخارجية الإيرانية إسماعيل بقائي يقول للتلفزيون الرسمي إنّ إيران لم تزوّد كوبا بمسيّرات، ويحمّل إسرائيل مسؤولية هذا الادعاء، بحسب «إيران إنترناشونال».",
+   "source": {
+    "name": "Iran International",
+    "url": "https://www.iranintl.com/en/liveblog/202612267802"
+   }
+  },
+  {
+   "id": "20270101-0207-trump-nothing-imminent-iran",
+   "time": "2027-01-01T02:07:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "President Trump tells reporters at Mar-a-Lago that 'nothing imminent' is planned against Iran, though it is 'misbehaving', adding he would not announce strikes in advance.",
+   "ar": "الرئيس ترامب يقول للصحافيين في مارالاغو إنّ «لا شيء وشيكاً» مُخطَّط ضد إيران رغم أنّها «تسيء التصرّف»، مضيفاً أنّه لن يُعلن أي ضربات مسبقاً.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/trump-says-nothing-imminent-planned-against-iran-even-though-its-misbehaving/"
+   }
+  },
+  {
+   "id": "20270101-0024-tanker-projectile-north-sohar",
+   "time": "2027-01-01T00:24:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "UKMTO says a tanker reported an explosion from an unidentified projectile 9 nautical miles north of Oman's Sohar, with no casualties reported.",
+   "ar": "هيئة عمليات التجارة البحرية البريطانية تقول إنّ ناقلة أبلغت عن انفجار ناجم عن مقذوف مجهول على بُعد 9 أميال بحرية شمال صحار في عُمان، من دون تسجيل إصابات.",
+   "source": {
+    "name": "UKMTO via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/tanker-reports-explosion-casued-by-unknown-projectile-off-omans-sohar"
+   }
+  },
+  {
+   "id": "20270101-0017-us-tankers-land-tel-aviv",
+   "time": "2027-01-01T00:17:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Multiple US aerial refuelling aircraft landed in Tel Aviv late Thursday, visible on flight trackers, Fox News reports.",
+   "ar": "عدة طائرات تزويد بالوقود جوّاً أميركية هبطت في تل أبيب مساء الخميس وظهرت على مواقع تتبّع الرحلات، بحسب «فوكس نيوز».",
+   "source": {
+    "name": "Fox News via Iran International",
+    "url": "https://www.iranintl.com/en/liveblog/202612267802"
+   }
+  },
+  {
+   "id": "20261231-2352-explosions-bandar-abbas-qeshm",
+   "time": "2026-12-31T23:52:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iranian media report several explosions in Bandar Abbas and on Qeshm Island; CENTCOM officials deny any US strikes and Hormozgan's provincial government says Bandar Abbas airport was not hit.",
+   "ar": "وسائل إعلام إيرانية تفيد بعدة انفجارات في بندر عباس وجزيرة قشم؛ مسؤولون في القيادة المركزية الأميركية ينفون أي ضربات أميركية، ومحافظة هرمزغان تقول إنّ مطار بندر عباس لم يُستهدف.",
+   "source": {
+    "name": "Jerusalem Post",
+    "url": "https://www.jpost.com/middle-east/iran-news/article-920017"
+   }
+  },
   {
    "id": "20261231-2250-drc-fren-humanitarian-pause",
    "time": "2026-12-31T22:50:00Z",
@@ -1577,18 +1637,6 @@
    "source": {
     "name": "Reuters via Cyprus Mail",
     "url": "https://cyprus-mail.com/2026/12/29/saudi-airstrike-kills-37-in-houthi-stronghold"
-   }
-  },
-  {
-   "id": "20261229-0013-coons-rubio-war-powers-cuba",
-   "time": "2026-12-29T00:13:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "US Senator Chris Coons says he will call Secretary of State Marco Rubio to testify in January and will push a war powers resolution on Cuba when Congress returns, per ABC News.",
-   "ar": "السيناتور الأميركي كريس كونز يقول إنه سيستدعي وزير الخارجية ماركو روبيو للإدلاء بشهادته في كانون الثاني وسيدفع بقرار صلاحيات الحرب بشأن كوبا عند عودة الكونغرس، بحسب ABC News.",
-   "source": {
-    "name": "ABC News (Australia)",
-    "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
    }
   }
  ]
