@@ -1,6 +1,29 @@
 {
- "updated": "2027-01-01T11:08:23Z",
+ "updated": "2027-01-01T13:08:37Z",
  "items": [
+  {
+   "id": "20270101-1030-irgc-two-supertankers-mines",
+   "time": "2027-01-01T10:30:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards Navy says two supertankers it accuses of oil smuggling exploded after hitting mines near the Strait of Hormuz, and Iran's army navy says two more caught fire.",
+   "ar": "بحرية الحرس الثوري الإيراني تقول إن ناقلتين عملاقتين تتهمهما بتهريب النفط انفجرتا بعد اصطدامهما بألغام قرب مضيق هرمز، وبحرية الجيش الإيراني تقول إن ناقلتين أخريين اشتعلتا.",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+   }
+  },
+  {
+   "id": "20270101-0940-syrian-envoy-sharaa-message",
+   "time": "2027-01-01T09:40:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "A senior Syrian envoy visited Beirut in recent days with a message from President Ahmad al-Sharaa that Damascus has no plan to intervene militarily in Lebanon, MTV Lebanon reports.",
+   "ar": "موفد سوري رفيع زار بيروت في الأيام الماضية حاملاً رسالة من الرئيس أحمد الشرع بأن دمشق لا تنوي التدخل عسكرياً في لبنان، بحسب قناة MTV اللبنانية.",
+   "source": {
+    "name": "MTV Lebanon"
+   }
+  },
   {
    "id": "20270101-0754-unifil-drawdown-begins",
    "time": "2027-01-01T07:54:00Z",
@@ -197,12 +220,12 @@
    "id": "20261231-2233-hamra-grenade-soldiers",
    "time": "2026-12-31T22:33:00Z",
    "theater": "lebanon",
-   "status": "reported",
-   "en": "Clashes in Beirut on Thursday night, as the army reopened roads blocked by Hezbollah supporters, left 1 dead and more than 50 injured, including 16 soldiers, Lebanese media report.",
-   "ar": "أسفرت المواجهات في بيروت ليل الخميس، خلال فتح الجيش طرقاً قطعها مناصرو حزب الله، عن قتيل وأكثر من 50 جريحاً بينهم 16 عسكرياً، بحسب وسائل إعلام لبنانية.",
+   "status": "confirmed",
+   "en": "Lebanon's army says 24 soldiers and security personnel were injured, 2 seriously, some by a hand grenade, in Thursday night's Beirut protests by Hezbollah supporters; 2 people were arrested.",
+   "ar": "الجيش اللبناني يعلن إصابة 24 عسكرياً وعنصراً أمنياً، بينهم 2 بجروح خطرة وبعضهم بقنبلة يدوية، خلال احتجاجات مناصري حزب الله في بيروت ليل الخميس، وتوقيف شخصين.",
    "source": {
-    "name": "Veto",
-    "url": "https://www.vetogate.com/5803092"
+    "name": "Reuters via Al-Monitor",
+    "url": "https://www.al-monitor.com/originals/2027/01/lebanon-says-24-security-personnel-were-wounded-new-years-eve-protests"
    }
   },
   {
@@ -1457,66 +1480,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/golan-when-residents-lock-themselves-in-safe-rooms-to-escape-a-violent-mob-thats-terrorism/"
-   }
-  },
-  {
-   "id": "20261229-1254-hezbollah-suspects-sabotage-dahiyeh",
-   "time": "2026-12-29T12:54:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "A source familiar with Hezbollah's findings tells AFP the group suspects Israeli sabotage caused the fire behind three blasts at a Dahiyeh building housing a drone facility; army experts have not inspected the site.",
-   "ar": "مصدر مطّلع على تحقيقات حزب الله يقول لوكالة فرانس برس إن الحزب يشتبه بتخريب إسرائيلي وراء الحريق الذي أدّى إلى ثلاثة انفجارات في مبنى بالضاحية يضمّ منشأة مسيّرات، ولم يتمكّن خبراء الجيش من معاينة الموقع.",
-   "source": {
-    "name": "AFP via LBCI",
-    "url": "https://www.lbcgroup.tv/news/lebanon-news/975044/afp-hezbollah-suspects-sabotage-behind-explosions-at-building-housing/en"
-   }
-  },
-  {
-   "id": "20261229-1157-projectile-tanker-al-faw",
-   "time": "2026-12-29T11:57:00Z",
-   "theater": "iraq",
-   "status": "confirmed",
-   "en": "UKMTO says an unidentified projectile exploded near the starboard side of a tanker 42 nautical miles south of Iraq's Al Faw on Tuesday, with no damage or casualties reported.",
-   "ar": "أعلنت هيئة عمليات التجارة البحرية البريطانية أن مقذوفاً مجهولاً انفجر قرب الجانب الأيمن لناقلة على بعد 42 ميلاً بحرياً جنوب الفاو العراقية الثلاثاء، من دون أضرار أو إصابات.",
-   "source": {
-    "name": "Reuters via Devdiscourse",
-    "url": "https://www.devdiscourse.com/article/international/4026682-projectile-explodes-near-tanker-off-iraq-ukmto-says"
-   }
-  },
-  {
-   "id": "20261229-1129-police-death-to-arabs-arrests",
-   "time": "2026-12-29T11:29:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Israeli Deputy Police Commissioner Boaz Blatt has ordered the arrest and swift prosecution of anyone calling 'Death to Arabs', per Times of Israel.",
-   "ar": "أمر نائب المفوض العام للشرطة الإسرائيلية بوعز بلات باعتقال كل من يهتف «الموت للعرب» وملاحقته قضائياً بسرعة، بحسب تايمز أوف إسرائيل.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://timesofisrael.com/liveblog-december-29-2026"
-   }
-  },
-  {
-   "id": "20261229-1129-araghchi-iraq-misunderstandings",
-   "time": "2026-12-29T11:29:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iranian Foreign Minister Abbas Araghchi says 'certain misunderstandings have arisen' with Baghdad as Iraq presses pro-Iran groups to disarm, and urges Iraqi parties to settle issues through dialogue, Reuters reports.",
-   "ar": "وزير الخارجية الإيراني عباس عراقجي يقول إن «بعض سوء الفهم نشأ» مع بغداد فيما يضغط العراق لنزع سلاح الفصائل الموالية لإيران، ويدعو الأطراف العراقية إلى الحوار، بحسب رويترز.",
-   "source": {
-    "name": "Reuters via Al Arabiya",
-    "url": "https://english.alarabiya.net/News/middle-east/2026/12/29/tehran-sees-misunderstandings-with-baghdad-as-iraq-moves-to-disarm-proiran-groups"
-   }
-  },
-  {
-   "id": "20261229-1121-treasuries-10y-5pct-cuba",
-   "time": "2026-12-29T11:21:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "US 10-year Treasury yields rise 7 basis points to about 5.09% after the US strikes on Cuba fuel inflation and spending fears, while WTI crude gains 0.6% to $80.34 a barrel.",
-   "ar": "عائد سندات الخزانة الأميركية لعشر سنوات يرتفع 7 نقاط أساس إلى نحو 5.09% بعد الضربات الأميركية على كوبا وسط مخاوف التضخم والإنفاق، فيما يرتفع خام غرب تكساس 0.6% إلى 80.34 دولاراً للبرميل.",
-   "source": {
-    "name": "Bloomberg via swissinfo.ch",
-    "url": "https://www.swissinfo.ch/eng/treasuries-fall,-stocks-waver-as-crude-oil-rises:-markets-wrap/92608019"
    }
   }
  ]
