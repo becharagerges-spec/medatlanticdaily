@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><meta name="ma-site-tool" content="v2.7">
+<!doctype html><html lang="en"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><meta name="ma-site-tool" content="v2.8">
 <script src="/assets/menu.js" defer></script>
 <style id="ma-rail">/* ma-rail v2 (6 Dec 2026, Bechara's order: only the main headline moves, nothing else on the page). On the edition page the main headline, with its small label above and its line below, starts beside the side MENU tab instead of under it: the closed tab's full width (border and shadow) plus 12px from the screen edge. Every other part of the page keeps its own margins. */
 :root{--ma-rail:calc(40px + 16px + 12px)}
@@ -102,6 +102,13 @@ the title stays on one line and shrinks with the screen and with the reader's te
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="MedAtlantic Daily 01-01-2027">
 <meta name="twitter:description" content="Lebanon's army and ISF issue injury counts from Hezbollah supporters' protests. The UK says it evacuated its diplomats from Iran">
+<meta name="twitter:widgets:autoload" content="off">
+<meta name="twitter:dnt" content="on">
+<style id="ma-xembed-css">
+/* ma-xembed v1 (1 Jan 2027): the embedded @MedAtlanticX post starts where the text of the article starts and keeps the width X gives it (550px at most, the width of the column on a phone) */
+.xpost .twitter-tweet-rendered{margin:0!important}
+.xpost:has(.twitter-tweet-rendered){padding:8px 0 6px;background:transparent}
+</style>
 </head><body>
 <title>MedAtlantic Daily 01-01-2027</title>
 <meta name="color-scheme" content="light dark">
@@ -896,6 +903,17 @@ sits on the More line; the strip closes half a second after the control goes, li
 .card > label.more:has(.mx:checked) svg{transform:rotate(180deg)}
 .card > label.more:has(.mx:focus-visible){outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
 @media (prefers-reduced-motion: reduce){#v-compact:checked ~ .page .card > label.more svg{transition:none}}
+/* ---- v4.17 (1 Jan 2027): a published @MedAtlanticX post inside its item; in the Brief view it stays in sight, under the reading ---- */
+.xpost{display:grid;gap:6px;min-width:0;padding:11px 13px;border-radius:14px;background:var(--card-2)}
+.xpost .xph{margin:0;max-width:none;font:700 11.5px/1.25 var(--f-ui);letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+#l-ar:checked ~ .page .xpost .xph{font-family:var(--f-ar);font-size:13px;letter-spacing:0;text-transform:none}
+.xpost .xpm{min-width:0}
+.xpost blockquote.twitter-tweet{margin:0;padding:0;border:0;font:inherit;color:inherit}
+.xpost blockquote.twitter-tweet a{display:inline-flex;align-items:center;min-height:44px;font:650 15.5px/1.3 var(--f-ui)}
+#l-ar:checked ~ .page .xpost blockquote.twitter-tweet a{font-family:var(--f-ar);font-size:16.5px}
+.xpost .xpc{margin:0;max-width:none;font:400 11.5px/1.4 var(--f-ui);color:var(--ink-3)}
+#l-ar:checked ~ .page .xpost .xpc{font-family:var(--f-ar);font-size:12.5px;line-height:1.6}
+@media screen{@supports selector(:has(a)){#v-compact:checked ~ .page .card > .xpost{order:1}}}
 #c-political:checked ~ .page .group:not(.g-political){display:none}
 #c-political:checked ~ .page .sections .chip:not([data-cat="political"]){opacity:.42}
 #c-elections:checked ~ .page .group:not(.g-elections){display:none}
@@ -2644,6 +2662,7 @@ l-14-4l0-4l-8-10l0-5l-4-5l0-2l3 2l-2-4l5-1l-9 1l-9-18l2-10l-3-11l2-7l1-21l5 1l-5
 <p class="read"><b><span class="en">The read</span>
 <span class="ar" lang="ar">القراءة</span></b><span class="en">Trump is keeping the strike option open while lowering its urgency in public: &#x27;nothing imminent&#x27; and &#x27;no decisions yet&#x27; both leave a January decision in place. The rival reading, that the words rule out a strike before 3 January, is weakened by officials&#x27; &#x27;coming days&#x27; and Ynet&#x27;s account of IDF–CENTCOM preparation, but no order is reported. The test is 3 January, when the Democratic Congress is sworn in and Tehran&#x27;s proposed regional meeting is due: a strike before then, or a war-powers bill after.</span>
 <span class="ar" lang="ar">يُبقي ترامب خيار الضربة مفتوحاً فيما يخفّض إلحاحه علناً: فعبارتا «لا شيء وشيكاً» و«لا قرارات بعد» تتركان قرار كانون الثاني قائماً. والقراءة المنافسة، أن الكلام يستبعد ضربة قبل 3 كانون الثاني، يضعفها حديث المسؤولين عن «الأيام المقبلة» ورواية «يديعوت» عن الاستعداد الإسرائيلي مع القيادة المركزية، لكن لم يُنقل أي أمر. والاختبار في 3 كانون الثاني مع أداء الكونغرس الديمقراطي اليمين وموعد اجتماع طهران الإقليمي المقترح: ضربة قبل ذلك، أو مشروع قانون صلاحيات الحرب بعده.</span></p>
+<div class="xpost" data-xpost="2138820188342566939"><p class="xph"><span class="en">MedAtlanticX on X</span><span class="ar" lang="ar">MedAtlanticX على منصة X</span></p><div class="xpm"><blockquote class="twitter-tweet" data-dnt="true" data-conversation="none"><a href="https://x.com/MedAtlanticX/status/2138820188342566939" target="_blank" rel="noopener"><span class="en">View this post on X</span><span class="ar" lang="ar">عرض المنشور على منصة X</span></a></blockquote></div><p class="xpc"><span class="en">Media: White House (Rapid Response 47)</span><span class="ar" lang="ar">المادة المصوّرة: البيت الأبيض (Rapid Response 47)</span></p></div>
 <label class="more"><input type="checkbox" class="mx" id="mx-us1" autocomplete="off"><span class="m1"><span class="en">More: the story, key actors, sources</span><span class="ar" lang="ar">المزيد: الخبر، الأطراف، المصادر</span></span><span class="m2"><span class="en">Less</span><span class="ar" lang="ar">أقل</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-more"/></svg></label>
 <div class="box claim"><dl class="kv"><dt><span class="en">Who claims it</span>
 <span class="ar" lang="ar">من يدّعي</span></dt><dd><span class="en">Two US officials quoted by Axios; the NYT</span>
@@ -3083,6 +3102,7 @@ l9-2l-8 34l-11-29l8-15l4 0zM16 1l-3 3l-2 3l0-2l5-4zM31-8l-1 10l-9 2l1-4l4-2l-4-2
 <p class="read"><b><span class="en">The read</span>
 <span class="ar" lang="ar">القراءة</span></b><span class="en">The Houthis are testing Riyadh&#x27;s air defences and its commercial confidence at once, naming a civilian tower as a target while Saudi diplomacy keeps channels to Tehran open. The rival reading, that the missile hit Riyadh, is not what the coalition&#x27;s statement says. The test is whether SPA or the coalition reports a further launch, or any damage, in the next three days.</span>
 <span class="ar" lang="ar">يختبر الحوثيون دفاعات الرياض الجوية وثقتها التجارية معاً، بتسمية برج مدني هدفاً فيما تُبقي الدبلوماسية السعودية قنواتها مع طهران مفتوحة. والقراءة المنافسة، أن الصاروخ أصاب الرياض، ليست ما يقوله بيان التحالف. والاختبار ما إذا أعلنت وكالة الأنباء السعودية أو التحالف إطلاقاً جديداً أو أي أضرار خلال الأيام الثلاثة المقبلة.</span></p>
+<div class="xpost" data-xpost="2138741470542565442"><p class="xph"><span class="en">MedAtlanticX on X</span><span class="ar" lang="ar">MedAtlanticX على منصة X</span></p><div class="xpm"><blockquote class="twitter-tweet" data-dnt="true" data-conversation="none"><a href="https://x.com/MedAtlanticX/status/2138741470542565442" target="_blank" rel="noopener"><span class="en">View this post on X</span><span class="ar" lang="ar">عرض المنشور على منصة X</span></a></blockquote></div></div>
 <label class="more"><input type="checkbox" class="mx" id="mx-sa1" autocomplete="off"><span class="m1"><span class="en">More: the story, key actors, sources</span><span class="ar" lang="ar">المزيد: الخبر، الأطراف، المصادر</span></span><span class="m2"><span class="en">Less</span><span class="ar" lang="ar">أقل</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-more"/></svg></label>
 <div class="box claim"><dl class="kv"><dt><span class="en">Who claims it</span>
 <span class="ar" lang="ar">من يدّعي</span></dt><dd><span class="en">The Saudi-led coalition</span>
@@ -3279,6 +3299,7 @@ l-9-2l-5-1l3-3l-1-4l-2 1l-3 1l-1-5l1-1l-1-6l-2-7l-2-7l-2-6l7-4l6-4l7-4l7-4l7-4l8
 <p class="read"><b><span class="en">The read</span>
 <span class="ar" lang="ar">القراءة</span></b><span class="en">Zaidi has traded pledges for calm, which lowers the risk of a clash but leaves command where it was. The rival reading, a real handover under way, needs a published weapons inventory or change of command, which no source reports. The test is a published change of command or weapons inventory for the factions&#x27; brigades.</span>
 <span class="ar" lang="ar">قايض الزيدي التعهدات بالهدوء، ما يخفّض خطر الصدام لكنه يُبقي القيادة حيث هي. والقراءة المنافسة، أن تسليماً فعلياً جارٍ، تحتاج جرداً منشوراً للسلاح أو تغييراً في القيادة، وهو ما لا يذكره أي مصدر. والاختبار تغيير منشور في قيادة ألوية الفصائل أو جرد لسلاحها.</span></p>
+<div class="xpost" data-xpost="2138382512686498222"><p class="xph"><span class="en">MedAtlanticX on X</span><span class="ar" lang="ar">MedAtlanticX على منصة X</span></p><div class="xpm"><blockquote class="twitter-tweet" data-dnt="true" data-conversation="none"><a href="https://x.com/MedAtlanticX/status/2138382512686498222" target="_blank" rel="noopener"><span class="en">View this post on X</span><span class="ar" lang="ar">عرض المنشور على منصة X</span></a></blockquote></div></div>
 <label class="more"><input type="checkbox" class="mx" id="mx-iq2" autocomplete="off"><span class="m1"><span class="en">More: the story, key actors, sources</span><span class="ar" lang="ar">المزيد: الخبر، الأطراف، المصادر</span></span><span class="m2"><span class="en">Less</span><span class="ar" lang="ar">أقل</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-more"/></svg></label>
 <div class="src"><span class="sl"><span class="en">Sources</span>
 <span class="ar" lang="ar">المصادر</span></span><ul><li><span class="en">MedAtlantic Desk <span class="sep">|</span> <b>Rudaw</b> <span class="sep">|</span> Mohammed Rwanduzy <span class="sep">|</span> <a href="https://rudaw.net/english/categories/analysis/1080851/iraqi-pm-hails-iran-backed-factions-pledges-as-doubts-persist-over-disarmament" target="_blank" rel="noopener">Iraqi PM hails Iran-backed factions&#x27; pledges as doubts persist over disarmament</a> <span class="sep">|</span> <span class="num-i">31 Dec 2026</span></span>
@@ -3392,6 +3413,7 @@ l-3 5l-2-1l-2 5l0 6zM89-5l-1-1l1 1zM82-12l-1-1l1 1zM78 10l-6-6l-5 0l-4-1l-1-6l2-
 <p class="read"><b><span class="en">The read</span>
 <span class="ar" lang="ar">القراءة</span></b><span class="en">Tehran is trying to surround a US decision with regional voices before it is taken, and Amwaj&#x27;s account puts Riyadh, Ankara and Islamabad behind the idea rather than Tehran alone. The rival reading, that the meeting is a US–Iran channel, is not what any source says. The test is 2 and 3 January: Abdelatty&#x27;s arrival and confirmed attendance by at least one of the five ministers.</span>
 <span class="ar" lang="ar">تحاول طهران إحاطة القرار الأميركي بأصوات إقليمية قبل اتخاذه، ورواية «أمواج» تضع الرياض وأنقرة وإسلام آباد خلف الفكرة لا طهران وحدها. والقراءة المنافسة، أن الاجتماع قناة أميركية–إيرانية، لا يقولها أي مصدر. والاختبار في 2 و3 كانون الثاني: وصول عبد العاطي وتأكيد حضور وزير واحد على الأقل من الخمسة.</span></p>
+<div class="xpost" data-xpost="2138737826607067301"><p class="xph"><span class="en">MedAtlanticX on X</span><span class="ar" lang="ar">MedAtlanticX على منصة X</span></p><div class="xpm"><blockquote class="twitter-tweet" data-dnt="true" data-conversation="none"><a href="https://x.com/MedAtlanticX/status/2138737826607067301" target="_blank" rel="noopener"><span class="en">View this post on X</span><span class="ar" lang="ar">عرض المنشور على منصة X</span></a></blockquote></div></div>
 <label class="more"><input type="checkbox" class="mx" id="mx-ir1" autocomplete="off"><span class="m1"><span class="en">More: the story, key actors, sources</span><span class="ar" lang="ar">المزيد: الخبر، الأطراف، المصادر</span></span><span class="m2"><span class="en">Less</span><span class="ar" lang="ar">أقل</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-more"/></svg></label>
 <div class="src"><span class="sl"><span class="en">Sources</span>
 <span class="ar" lang="ar">المصادر</span></span><ul><li><span class="en">MedAtlantic Desk <span class="sep">|</span> <b>Amwaj.media</b> <span class="sep">|</span> <a href="https://amwaj.media/en/article/inside-story-iran-to-host-regional-powers-as-trump-weighs-new-strikes" target="_blank" rel="noopener">Inside story: Iran to host regional powers as Trump weighs new strikes</a> <span class="sep">|</span> <span class="num-i">1 Jan 2027</span></span>
@@ -3757,6 +3779,7 @@ l2 0l0-6l8-6l3 2l2 5l5 2l0 4l-1 1l1 1l-2 1l1 1l-2 1l0 3l1 7l3 2l0 8l-8 15l0-3l-2
 <p class="read"><b><span class="en">The read</span>
 <span class="ar" lang="ar">القراءة</span></b><span class="en">Drifting mines extend Houthi pressure from Riyadh&#x27;s skies to the Red Sea lanes at low cost. The claim is a party&#x27;s statement. The test is a UKMTO or JMIC notice on mines.</span>
 <span class="ar" lang="ar">تمدّ الألغام العائمة الضغط الحوثي من سماء الرياض إلى ممرات البحر الأحمر بكلفة منخفضة. والادعاء بيان طرف. والاختبار إشعار من هيئة العمليات البحرية البريطانية أو مركز المعلومات البحرية بشأن الألغام.</span></p>
+<div class="xpost" data-xpost="2138644464952283567"><p class="xph"><span class="en">MedAtlanticX on X</span><span class="ar" lang="ar">MedAtlanticX على منصة X</span></p><div class="xpm"><blockquote class="twitter-tweet" data-dnt="true" data-conversation="none"><a href="https://x.com/MedAtlanticX/status/2138644464952283567" target="_blank" rel="noopener"><span class="en">View this post on X</span><span class="ar" lang="ar">عرض المنشور على منصة X</span></a></blockquote></div><p class="xpc"><span class="en">Media: Saudi-led coalition (official release)</span><span class="ar" lang="ar">المادة المصوّرة: التحالف بقيادة السعودية (مادة رسمية)</span></p></div>
 <label class="more"><input type="checkbox" class="mx" id="mx-gf1" autocomplete="off"><span class="m1"><span class="en">More: the story, key actors, sources</span><span class="ar" lang="ar">المزيد: الخبر، الأطراف، المصادر</span></span><span class="m2"><span class="en">Less</span><span class="ar" lang="ar">أقل</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-more"/></svg></label>
 <div class="src"><span class="sl"><span class="en">Sources</span>
 <span class="ar" lang="ar">المصادر</span></span><ul><li><span class="en">MedAtlantic Desk <span class="sep">|</span> <b>Asharq Al-Awsat</b> <span class="sep">|</span> <i>التحالف: الحوثيون بدأوا زرع ألغام بحرية عائمة</i> <span class="sep">|</span> <span class="num-i">31 Dec 2026</span></span>
@@ -4996,4 +5019,39 @@ h.classList.add("js");spy();
 }catch(e){}})();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6b9fc030f95f41efb5dd3ecce988394c"}'></script><!-- End Cloudflare Web Analytics -->
+<script id="ma-xembed">
+/* ma-xembed v1 (1 Jan 2027). Each @MedAtlanticX post on this page is the official X embed markup: a blockquote.twitter-tweet
+   holding a link to the post. This script loads X's widgets.js once, only when a post comes near the screen, and has it show
+   that post in the page's language and display mode. If X cannot be reached, or does not show the post, the link stays. */
+(function(){try{
+var d=document,w=window,B=[].slice.call(d.querySelectorAll('.xpost[data-xpost]'));if(!B.length)return;
+var SRC=['https://platform.x.com/widgets.js','https://platform.twitter.com/widgets.js'],st=0,wait=[],n=0;
+function q(i){return d.getElementById(i)}
+function theme(){var k=q('t-dark'),l=q('t-light');if(k&&k.checked)return'dark';if(l&&l.checked)return'light';return w.matchMedia&&w.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}
+function lang(){var a=q('l-ar');return a&&a.checked?'ar':'en'}
+function flush(ok){var c=wait,i;wait=[];for(i=0;i<c.length;i++){try{c[i](ok)}catch(e){}}}
+function inject(){var s=d.createElement('script');s.id='twitter-wjs';s.async=true;s.charset='utf-8';s.src=SRC[n];
+ s.onerror=function(){if(s.parentNode)s.parentNode.removeChild(s);n++;if(n<SRC.length)inject();else if(st===1){st=3;flush(false)}};
+ (d.head||d.documentElement).appendChild(s)}
+function load(cb){if(st===2){cb(true);return}if(st===3){cb(false);return}wait.push(cb);if(st===1)return;st=1;
+ var t=w.twttr=w.twttr||{};
+ if(t.widgets&&t.widgets.load){st=2;flush(true);return}
+ t._e=t._e||[];if(!t.ready)t.ready=function(f){t._e.push(f)};
+ t.ready(function(){var late=st===3;st=2;flush(true);if(late)again(true)});
+ if(!q('twitter-wjs'))inject();
+ setTimeout(function(){if(st===1){st=3;flush(false)}},15000)}
+function draw(b,force){var m=b.querySelector('.xpm');if(!m)return;var k=theme()+'.'+lang();
+ if(b._k===k&&!force)return;b._k=k;
+ if(b._t===undefined)b._t=m.innerHTML;else m.innerHTML=b._t;
+ var bq=m.querySelector('blockquote.twitter-tweet');if(!bq)return;
+ bq.setAttribute('data-theme',theme());bq.setAttribute('data-lang',lang());
+ load(function(ok){if(!ok||b._k!==k)return;try{w.twttr.widgets.load(m)}catch(e){}})}
+function again(force){B.forEach(function(b){if(b._live)draw(b,force===true)})}
+function near(b){b._live=1;draw(b)}
+if('IntersectionObserver' in w){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);near(e.target)}})},{rootMargin:'1200px 0px 1200px 0px'});B.forEach(function(b){io.observe(b)})}
+else{var go=function(){B.forEach(near)};if(d.readyState==='complete')setTimeout(go,0);else w.addEventListener('load',go)}
+d.addEventListener('change',function(e){var t=e.target;if(t&&(t.name==='theme'||t.name==='lang'))setTimeout(again,0)},true);
+if(w.matchMedia){var mq=w.matchMedia('(prefers-color-scheme: dark)');if(mq.addEventListener)mq.addEventListener('change',again);else if(mq.addListener)mq.addListener(again)}
+}catch(e){}})();
+</script>
 </body></html>
