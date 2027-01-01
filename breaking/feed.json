@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-31T22:07:59Z",
+ "updated": "2027-01-01T00:08:00Z",
  "items": [
+  {
+   "id": "20261231-2250-drc-fren-humanitarian-pause",
+   "time": "2026-12-31T22:50:00Z",
+   "theater": "africa",
+   "status": "confirmed",
+   "en": "Congo's government and the Front for the Refoundation of the Nation agree a one-month humanitarian pause from 22:00 local time on 31 December, ceasing hostilities on all active fronts, per a joint statement.",
+   "ar": "حكومة الكونغو الديمقراطية و«جبهة إعادة تأسيس الأمة» تتفقان على هدنة إنسانية لمدة شهر تبدأ الساعة 22:00 بالتوقيت المحلي في 31 كانون الأول، مع وقف الأعمال القتالية على كل الجبهات، بحسب بيان مشترك.",
+   "source": {
+    "name": "US State Department",
+    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-by-the-representatives-of-the-government-of-the-democratic-republic-of-the-congo-and-of-the-front-for-the-refoundation-of-the-nation-on-a-humanitarian-pause/"
+   }
+  },
+  {
+   "id": "20261231-2235-barnea-iran-regime-plan",
+   "time": "2026-12-31T22:35:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Former Mossad chief David Barnea tells Channel 12 that Israel's plan to topple Iran's regime through Iranian Kurdish militias would have worked, saying President Trump halted it days into the war.",
+   "ar": "الرئيس السابق للموساد ديفيد برنياع يقول للقناة 12 إن خطة إسرائيل لإسقاط النظام الإيراني عبر ميليشيات كردية إيرانية كانت ستنجح، مؤكداً أن الرئيس ترامب أوقفها بعد أيام من بدء الحرب.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/ex-mossad-chief-our-plan-to-topple-iran-regime-would-have-worked-if-implemented-as-intended/"
+   }
+  },
+  {
+   "id": "20261231-2211-coalition-intercepts-cruise-missile-drones-boat",
+   "time": "2026-12-31T22:11:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi-led coalition spokesman Turki Al-Maliki says air defences destroyed a Houthi cruise missile and a drone aimed at the Riyadh region, another drone aimed at western Saudi Arabia, and an explosive-laden boat in the Red Sea.",
+   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يعلن تدمير صاروخ كروز حوثي ومسيّرة باتجاه منطقة الرياض، ومسيّرة ثانية باتجاه غرب المملكة، وزورق مفخخ في البحر الأحمر.",
+   "source": {
+    "name": "Xinhua",
+    "url": "https://english.news.cn/20270101/5acfa3a11aec40cea768d881fca59c8d/c.html"
+   }
+  },
   {
    "id": "20261231-2151-trump-35pct-tariff-canada-autos",
    "time": "2026-12-31T21:51:00Z",
@@ -1553,18 +1589,6 @@
    "source": {
     "name": "ABC News (Australia)",
     "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
-   }
-  },
-  {
-   "id": "20261228-2351-centcom-destroys-irgc-sea-drone",
-   "time": "2026-12-28T23:51:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "US Central Command says a US aircraft destroyed an IRGC sea drone launched from Iran's central coast as it tried to lay mines in the Strait of Hormuz.",
-   "ar": "القيادة المركزية الأميركية تعلن أن طائرة أميركية دمّرت زورقاً مسيّراً للحرس الثوري أُطلق من الساحل الإيراني الأوسط أثناء محاولته زرع ألغام في مضيق هرمز.",
-   "source": {
-    "name": "US Central Command",
-    "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/"
    }
   }
  ]
