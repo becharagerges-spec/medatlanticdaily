@@ -1,6 +1,42 @@
 {
- "updated": "2027-01-01T06:08:17Z",
+ "updated": "2027-01-01T08:08:31Z",
  "items": [
+  {
+   "id": "20270101-0754-unifil-drawdown-begins",
+   "time": "2027-01-01T07:54:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "UNIFIL says it begins reducing its troops and withdrawing from south Lebanon on Friday, to finish within a year, while continuing demining and support to the Lebanese army south of the Litani.",
+   "ar": "تقول اليونيفيل إنها تبدأ الجمعة خفض عديدها والانسحاب من جنوب لبنان على أن تُنجز ذلك خلال عام، مع مواصلة نزع الألغام ودعم الجيش اللبناني جنوب الليطاني.",
+   "source": {
+    "name": "UNIFIL via Sputnik Arabic",
+    "url": "https://sarabic.ae/20270101/%D9%8A%D9%88%D9%86%D9%8A%D9%81%D9%8A%D9%84-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D8%AA%D8%AF%D8%B1%D9%8A%D8%AC%D9%8A-%D9%85%D9%86-%D8%AC%D9%86%D9%88%D8%A8-%D9%84%D8%A8%D9%86%D8%A7%D9%86-1119929506.html"
+   }
+  },
+  {
+   "id": "20270101-0739-gaza-strikes-10-killed",
+   "time": "2027-01-01T07:39:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "Gaza's Hamas-run civil defence says Israeli strikes and gunfire killed 10 people in Gaza City and Deir al-Balah; Israel's military says it struck 'terrorists' in both areas, per AFP.",
+   "ar": "يقول الدفاع المدني في غزة التابع لحماس إن غارات ونيراناً إسرائيلية قتلت 10 أشخاص في مدينة غزة ودير البلح، فيما يقول الجيش الإسرائيلي إنه استهدف «إرهابيين» في المنطقتين، بحسب فرانس برس.",
+   "source": {
+    "name": "AFP via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/israeli-strikes-gunfire-reported-to-kill-10-people-in-gaza-strip"
+   }
+  },
+  {
+   "id": "20270101-0553-eu-russian-lng-ban-effect",
+   "time": "2027-01-01T05:53:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "The EU's ban on Russian LNG imports takes full effect on Friday; Russia supplied about 14% of EU LNG imports in 2025, and pipeline gas must stop by 30 September 2027.",
+   "ar": "يدخل حظر الاتحاد الأوروبي على واردات الغاز الطبيعي المسال الروسي حيّز التنفيذ الكامل الجمعة، علماً أن روسيا أمّنت نحو 14% من وارداته عام 2025، على أن يتوقف غاز الأنابيب بحلول 30 أيلول 2027.",
+   "source": {
+    "name": "Euronews",
+    "url": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high"
+   }
+  },
   {
    "id": "20270101-0309-zelensky-new-year-address-captives",
    "time": "2027-01-01T03:09:00Z",
@@ -1553,102 +1589,6 @@
    "source": {
     "name": "AP",
     "url": "https://www.clickorlando.com/business/2026/12/29/taiwan-pushes-back-against-trumps-repeated-suggestions-the-island-is-part-of-china/"
-   }
-  },
-  {
-   "id": "20261229-0757-iraq-second-crude-cargo-syria",
-   "time": "2026-12-29T07:57:00Z",
-   "theater": "iraq",
-   "status": "confirmed",
-   "en": "Iraq has shipped its second crude cargo from Syria's Tartous port in weeks, trucking Basrah Heavy overland to bypass the Gulf as more than 20 tankers have been hit near Hormuz since 14 December, Bloomberg reports.",
-   "ar": "العراق يصدّر ثاني شحنة نفط خام من مرفأ طرطوس السوري خلال أسابيع، بنقل خام البصرة الثقيل براً لتفادي الخليج، بعدما استُهدفت أكثر من 20 ناقلة قرب هرمز منذ 14 كانون الأول، بحسب بلومبرغ.",
-   "source": {
-    "name": "Bloomberg",
-    "url": "https://www.rigzone.com/news/iraq_sends_another_oil_cargo_via_syria-29-dec-2026-185417-article"
-   }
-  },
-  {
-   "id": "20261229-0736-nyt-hezbollah-syria-arms-chemists",
-   "time": "2026-12-29T07:36:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Hezbollah seized heavy weapons looted from Syrian army bases after Assad's fall in December 2024 and recruited Syrian security staff and former chemical weapons researchers, The New York Times reports.",
-   "ar": "استولى حزب الله على أسلحة ثقيلة نُهبت من قواعد الجيش السوري بعد سقوط الأسد في كانون الأول 2024، وجنّد عناصر أمنيين سوريين وباحثين سابقين في الأسلحة الكيميائية، بحسب صحيفة نيويورك تايمز.",
-   "source": {
-    "name": "The New York Times via Times of Israel",
-    "url": "https://timesofisrael.com/liveblog-december-29-2026"
-   }
-  },
-  {
-   "id": "20261229-0716-kharkiv-three-killed-barvinkove-izium",
-   "time": "2026-12-29T07:16:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Russian attacks killed 3 people in Ukraine's Kharkiv region, 2 in Barvinkove and a 46-year-old woman in Izium, regional governor Oleh Syniehubov says.",
-   "ar": "الهجمات الروسية تقتل 3 أشخاص في منطقة خاركيف الأوكرانية، اثنان في بارفينكوفي وامرأة في السادسة والأربعين في إيزيوم، بحسب الحاكم الإقليمي أوليه سينيهوبوف.",
-   "source": {
-    "name": "LB.ua",
-    "url": "https://en.lb.ua/news/2026/12/29/56694_three_killed_russian_attacks.html"
-   }
-  },
-  {
-   "id": "20261229-0705-eisenkot-skips-davos",
-   "time": "2026-12-29T07:05:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Prime Minister Eisenkot's office says he will skip January's World Economic Forum in Davos to deal with the domestic front amid anti-government protests.",
-   "ar": "أعلن مكتب رئيس الوزراء الإسرائيلي أيزنكوت أنه لن يشارك في المنتدى الاقتصادي العالمي في دافوس في كانون الثاني للتفرغ للجبهة الداخلية وسط احتجاجات مناهضة للحكومة.",
-   "source": {
-    "name": "Israeli Prime Minister's Office via Times of Israel",
-    "url": "https://timesofisrael.com/liveblog-december-29-2026"
-   }
-  },
-  {
-   "id": "20261229-0659-nakilat-bu-samra-lng-hit-hormuz",
-   "time": "2026-12-29T06:59:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "Qatar's Nakilat says its LNG carrier Bu Samra was hit by multiple unidentified objects while transiting the Strait of Hormuz on Monday and sustained damage, with no crew injured.",
-   "ar": "شركة ناقلات القطرية تعلن أن ناقلة الغاز المسال «بو سمرة» أُصيبت بعدة أجسام مجهولة أثناء عبورها مضيق هرمز يوم الاثنين وتعرّضت لأضرار، من دون إصابات بين الطاقم.",
-   "source": {
-    "name": "Gulf Times",
-    "url": "https://www.gulf-times.com/article/741086/qatar/nakilat-says-its-bu-samra-vessel-had-incident-in-strait-of-hormuz"
-   }
-  },
-  {
-   "id": "20261229-0641-seoul-cheonghae-near-hormuz",
-   "time": "2026-12-29T06:41:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "South Korea's parliament approves extending its Cheonghae naval unit's deployment and widening its operating area to waters south of Oman, closer to the Strait of Hormuz, Reuters reports.",
-   "ar": "أقرّ البرلمان الكوري الجنوبي تمديد مهمة وحدة تشونغهاي البحرية وتوسيع نطاق عملها إلى المياه جنوب عُمان، قرب مضيق هرمز، بحسب رويترز.",
-   "source": {
-    "name": "Reuters via Times of Israel",
-    "url": "https://timesofisrael.com/liveblog-december-29-2026"
-   }
-  },
-  {
-   "id": "20261229-0628-qalibaf-hezbollah-right-respond",
-   "time": "2026-12-29T06:28:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Iran's parliament speaker Mohammad Bagher Qalibaf says Hezbollah has a legitimate right to respond to Israel's killing of its chief of staff, per MTV Lebanon and Al Jadeed.",
-   "ar": "رئيس مجلس الشورى الإيراني محمد باقر قاليباف يقول إن لحزب الله الحق المشروع في الرد على اغتيال إسرائيل رئيس أركانه، بحسب «إم تي في» و«الجديد».",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1772487"
-   }
-  },
-  {
-   "id": "20261229-0626-israel-bus-security-unit",
-   "time": "2026-12-29T06:26:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Israel's public transport security unit starts operating in 6 cities including Jerusalem and Haifa after attacks on Arab bus drivers during right-wing riots, Channel 12 reports.",
-   "ar": "وحدة أمن النقل العام الإسرائيلية تبدأ العمل في 6 مدن بينها القدس وحيفا بعد اعتداءات على سائقي حافلات عرب خلال أعمال شغب يمينية، بحسب القناة 12.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/public-transportation-security-unit-begins-operations-in-6-cities-amid-attacks-on-arab-bus-drivers"
    }
   }
  ]
