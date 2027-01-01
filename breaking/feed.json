@@ -1,6 +1,42 @@
 {
- "updated": "2027-01-01T13:08:37Z",
+ "updated": "2027-01-01T14:08:05Z",
  "items": [
+  {
+   "id": "20270101-1320-israel-2027-2028-economic-plan",
+   "time": "2027-01-01T13:20:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israel's Finance Ministry unveils its 2027-2028 economic plan, cutting fruit, vegetable and dairy import tariffs, capping reserve duty days and banning very large cash holdings.",
+   "ar": "وزارة المالية الإسرائيلية تكشف خطتها الاقتصادية للعامين 2027-2028، وتشمل خفض الرسوم الجمركية على استيراد الفاكهة والخضار والألبان، ووضع سقف لأيام خدمة الاحتياط، وحظر حيازة مبالغ نقدية كبيرة جداً.",
+   "source": {
+    "name": "Israel National News",
+    "url": "https://www.israelnationalnews.com/news/440211"
+   }
+  },
+  {
+   "id": "20270101-1226-ukraine-russian-attacks-kill-six-truce",
+   "time": "2027-01-01T12:26:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "Ukraine's General Staff says Russian attacks killed 6 people and wounded 15 since the New Year truce began; Russia's Defence Ministry says Ukraine breached the truce over 4,000 times, AP reports.",
+   "ar": "هيئة الأركان العامة الأوكرانية تقول إن هجمات روسية قتلت 6 أشخاص وجرحت 15 منذ بدء هدنة رأس السنة، فيما تقول وزارة الدفاع الروسية إن أوكرانيا خرقت الهدنة أكثر من 4000 مرة، بحسب أسوشيتد برس.",
+   "source": {
+    "name": "AP via CBS News",
+    "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
+   }
+  },
+  {
+   "id": "20270101-1053-hezbollah-supporter-killed-grenade",
+   "time": "2027-01-01T10:53:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "A Hezbollah supporter was killed when a hand grenade he was holding exploded during Thursday night's clashes with security forces near Beirut's Grand Serail, a security source tells Sky News Arabia.",
+   "ar": "مقتل مناصر لحزب الله بانفجار قنبلة يدوية كان يحملها خلال مواجهات ليل الخميس مع القوى الأمنية قرب السراي الحكومي في بيروت، بحسب مصدر أمني لسكاي نيوز عربية.",
+   "source": {
+    "name": "Sky News Arabia",
+    "url": "https://www.skynewsarabia.com/middle-east/1915047-%D9%85%D8%B5%D8%AF%D8%B1-%D9%85%D9%82%D8%AA%D9%84-%D9%85%D9%86%D8%A7%D8%B5%D8%B1-%D9%84%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A8%D9%82%D9%86%D8%A8%D9%84%D8%A9-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA"
+   }
+  },
   {
    "id": "20270101-1030-irgc-two-supertankers-mines",
    "time": "2027-01-01T10:30:00Z",
@@ -1456,30 +1492,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/idf-slashes-wartime-bonuses-for-career-soldiers-as-it-shifts-to-state-of-combat-routine/"
-   }
-  },
-  {
-   "id": "20261229-1327-idf-strikes-mays-al-jabal",
-   "time": "2026-12-29T13:27:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Lebanon's National News Agency reports more than 11 Israeli airstrikes on Mays al-Jabal and Mhaibib, another on Baraashit, and an Israeli drone exploding over a house in Shoukin; no toll was released.",
-   "ar": "الوكالة الوطنية للإعلام تفيد بأكثر من 11 غارة إسرائيلية على ميس الجبل ومحيبيب، وغارة على برعشيت، وانفجار مسيّرة إسرائيلية فوق منزل في شوكين، من دون حصيلة رسمية.",
-   "source": {
-    "name": "National News Agency via Arab News",
-    "url": "https://www.arabnews.com/middle-east/wave-of-israeli-airstrikes-hits-several-towns-in-southern-lebanon-3018175"
-   }
-  },
-  {
-   "id": "20261229-1319-golan-montefiore-terrorism",
-   "time": "2026-12-29T13:19:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Public Security Minister Yair Golan's ministry calls Saturday's right-wing rioting against Tel Aviv residents 'terrorism' after he met the mayors of Tel Aviv, Givatayim and Ramat Gan.",
-   "ar": "وزارة الأمن العام برئاسة يائير غولان تصف أعمال الشغب اليمينية ضد سكان تل أبيب يوم السبت بـ\"الإرهاب\"، بعد لقائه رؤساء بلديات تل أبيب وجفعاتايم ورمات غان.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/golan-when-residents-lock-themselves-in-safe-rooms-to-escape-a-violent-mob-thats-terrorism/"
    }
   }
  ]
