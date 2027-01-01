@@ -1,6 +1,18 @@
 {
- "updated": "2027-01-01T14:08:05Z",
+ "updated": "2027-01-01T15:08:05Z",
  "items": [
+  {
+   "id": "20270101-1504-drones-explode-shukin-nabatieh",
+   "time": "2027-01-01T15:04:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Three explosive-laden drones blew up on a building rooftop on the Shukin–Nabatieh road in south Lebanon without causing injuries, amid shelling near Ali al-Taher hill and Khiam, per Lebanon's National News Agency.",
+   "ar": "انفجرت ثلاث مسيّرات مفخّخة على سطح مبنى على طريق شوكين–النبطية في جنوب لبنان من دون إصابات، وسط قصف في محيط تلة علي الطاهر والخيام، بحسب الوكالة الوطنية للإعلام.",
+   "source": {
+    "name": "National News Agency via Beirut 24",
+    "url": "https://www.beirut24.org/2027/01/01/%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AB%D9%84%D8%A7%D8%AB-%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%85%D8%A8%D9%86%D9%89-%D9%81%D9%8A-%D8%B4%D9%88%D9%83%D9%8A%D9%86-%D9%88/"
+   }
+  },
   {
    "id": "20270101-1320-israel-2027-2028-economic-plan",
    "time": "2027-01-01T13:20:00Z",
@@ -70,6 +82,18 @@
    "source": {
     "name": "UNIFIL via Sputnik Arabic",
     "url": "https://sarabic.ae/20270101/%D9%8A%D9%88%D9%86%D9%8A%D9%81%D9%8A%D9%84-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D8%AA%D8%AF%D8%B1%D9%8A%D8%AC%D9%8A-%D9%85%D9%86-%D8%AC%D9%86%D9%88%D8%A8-%D9%84%D8%A8%D9%86%D8%A7%D9%86-1119929506.html"
+   }
+  },
+  {
+   "id": "20270101-0742-zelensky-atlantic-frontline-ceasefire",
+   "time": "2027-01-01T07:42:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "President Zelensky tells The Atlantic that Ukraine is ready to halt fighting permanently along the current front line, but says Putin uses holiday truces only to keep Trump's support.",
+   "ar": "الرئيس زيلينسكي يقول لمجلة «ذي أتلانتيك» إن أوكرانيا مستعدة لوقف القتال نهائياً على خط الجبهة الحالي، لكنه يؤكد أن بوتين يستغل هدنات الأعياد فقط للحفاظ على دعم ترامب.",
+   "source": {
+    "name": "The Atlantic via UkrMedia",
+    "url": "https://ukrmedia.news/en/politics/zelensky-atlantic-ceasefire-front-line/"
    }
   },
   {
@@ -303,11 +327,11 @@
    "time": "2026-12-31T21:15:00Z",
    "theater": "iran",
    "status": "reported",
-   "en": "Iran's Foreign Ministry spokesman Esmaeil Baghaei says Tehran will host a regional summit next week, with foreign ministers of Pakistan, Turkey, Qatar, Saudi Arabia and Egypt expected, per Times of Israel.",
-   "ar": "المتحدث باسم الخارجية الإيرانية إسماعيل بقائي يقول إن طهران ستستضيف قمة إقليمية الأسبوع المقبل يُتوقَّع أن يحضرها وزراء خارجية باكستان وتركيا وقطر والسعودية ومصر، بحسب «تايمز أوف إسرائيل».",
+   "en": "Iran says the foreign ministers of Pakistan, Turkey, Egypt, Saudi Arabia and Qatar are scheduled to meet in Tehran on Sunday for talks on regional security, per Al Jazeera.",
+   "ar": "إيران تقول إن وزراء خارجية باكستان وتركيا ومصر والسعودية وقطر سيجتمعون في طهران يوم الأحد لبحث الأمن الإقليمي، بحسب «الجزيرة».",
    "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/iran-to-host-regional-summit-with-egypt-saudi-arabia-among-expected-attendees-as-trump-threatens-to-attack"
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
    }
   },
   {
@@ -1444,54 +1468,6 @@
    "source": {
     "name": "AP",
     "url": "https://www.clickondetroit.com/news/2026/12/29/spains-king-nominates-feijoo-for-prime-minister-after-wrapping-up-political-consultations/"
-   }
-  },
-  {
-   "id": "20261229-1503-settlers-riot-givat-shirat-zion",
-   "time": "2026-12-29T15:03:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israel's police, Shin Bet and army say dozens of settlers rioted overnight against the demolition of the illegal Givat Shirat Zion outpost near Bayt Lid in the West Bank; 5 were detained.",
-   "ar": "أعلنت الشرطة الإسرائيلية والشاباك والجيش أنّ عشرات المستوطنين شغّبوا ليلاً ضد هدم بؤرة غفعات شيرات تسيون غير القانونية قرب بيت ليد في الضفة الغربية، وأُوقف 5 منهم.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/five-settlers-detained-following-overnight-riot-against-demolition-of-illegal-west-bank-outposts/"
-   }
-  },
-  {
-   "id": "20261229-1456-tusk-drone-unequivocally-russian",
-   "time": "2026-12-29T14:56:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "Polish Prime Minister Donald Tusk shows wreckage photos and says the drone that exploded in Poland on 27 December was 'unequivocally' Russian, rejecting Putin's denial and promising to send the evidence to the Kremlin.",
-   "ar": "رئيس الوزراء البولندي دونالد توسك يعرض صور الحطام ويؤكد أن المسيّرة التي انفجرت في بولندا في 27 كانون الأول روسية «بلا لبس»، رافضاً نفي بوتين ومتعهّداً إرسال الأدلة إلى الكرملين.",
-   "source": {
-    "name": "Notes from Poland",
-    "url": "https://notesfrompoland.com/2026/12/29/downed-drone-unequivocally-russian-and-ill-send-evidence-to-kremlin-says-polish-pm-after-putin-denial/"
-   }
-  },
-  {
-   "id": "20261229-1454-italy-ukraine-aid-decree-2027",
-   "time": "2026-12-29T14:54:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "Italy's government approves a decree extending civilian and military aid to Ukraine through end-2027, but the coalition agrees to send no new weapons before the next general election, Reuters reports.",
-   "ar": "الحكومة الإيطالية تقرّ مرسوماً يمدّد المساعدات المدنية والعسكرية لأوكرانيا حتى نهاية 2027، لكن الائتلاف يتفق على عدم إرسال أسلحة جديدة قبل الانتخابات العامة المقبلة، بحسب رويترز.",
-   "source": {
-    "name": "Reuters via Censor.NET",
-    "url": "https://censor.net/en/news/4041186/italy-has-extended-its-aid-to-ukraine-into-2027-but-will-not-supply-any-new-weapons-before"
-   }
-  },
-  {
-   "id": "20261229-1411-idf-cuts-war-grants-combat-routine",
-   "time": "2026-12-29T14:11:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "The Israeli army cuts monthly war grants for career combat soldiers from NIS 3,000 to NIS 1,000 as it expects a state of 'combat routine' through 2027, per Times of Israel.",
-   "ar": "خفّض الجيش الإسرائيلي منحة الحرب الشهرية للعسكريين المحترفين في الوحدات القتالية من 3,000 إلى 1,000 شيكل، إذ يتوقّع حالة «روتين قتالي» حتى 2027، بحسب تايمز أوف إسرائيل.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/idf-slashes-wartime-bonuses-for-career-soldiers-as-it-shifts-to-state-of-combat-routine/"
    }
   }
  ]
