@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:08:12Z",
+ "updated": "2027-01-01T11:08:23Z",
  "items": [
   {
    "id": "20270101-0754-unifil-drawdown-begins",
@@ -17,12 +17,12 @@
    "id": "20270101-0739-gaza-strikes-10-killed",
    "time": "2027-01-01T07:39:00Z",
    "theater": "israel",
-   "status": "reported",
-   "en": "Gaza's Hamas-run civil defence says Israeli strikes and gunfire killed 10 people in Gaza City and Deir al-Balah; Israel's military says it struck 'terrorists' in both areas, per AFP.",
-   "ar": "يقول الدفاع المدني في غزة التابع لحماس إن غارات ونيراناً إسرائيلية قتلت 10 أشخاص في مدينة غزة ودير البلح، فيما يقول الجيش الإسرائيلي إنه استهدف «إرهابيين» في المنطقتين، بحسب فرانس برس.",
+   "status": "confirmed",
+   "en": "Israeli strikes and tank fire kill at least 14 Palestinians in Gaza on Friday, including 7 members of one family, per hospitals; Israel's military says it killed Hamas militants, AP reports.",
+   "ar": "غارات وقذائف دبابات إسرائيلية تقتل 14 فلسطينياً على الأقل في غزة يوم الجمعة، بينهم 7 من عائلة واحدة، بحسب مستشفيات، فيما يقول الجيش الإسرائيلي إنه قتل مسلحين من حماس، وفق أسوشييتد برس.",
    "source": {
-    "name": "AFP via Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/israeli-strikes-gunfire-reported-to-kill-10-people-in-gaza-strip"
+    "name": "AP",
+    "url": "https://www.ksat.com/news/world/2027/01/01/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14/"
    }
   },
   {
@@ -1517,66 +1517,6 @@
    "source": {
     "name": "Bloomberg via swissinfo.ch",
     "url": "https://www.swissinfo.ch/eng/treasuries-fall,-stocks-waver-as-crude-oil-rises:-markets-wrap/92608019"
-   }
-  },
-  {
-   "id": "20261229-1104-aoun-mps-airport-freedom-movement",
-   "time": "2026-12-29T11:04:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "President Aoun receives MPs Wadih al-Sadek, Michel Douaihy, Mark Daou and Firas Hamdan, who press for protecting Beirut airport and freedom of movement amid the airport-road protests, per Al Modon.",
-   "ar": "الرئيس عون يستقبل النواب وضاح الصادق وميشال الدويهي ومارك ضو وفراس حمدان الذين طالبوا بحماية مطار بيروت وحرية التنقّل في ظلّ احتجاجات طريق المطار، بحسب «المدن».",
-   "source": {
-    "name": "Al Modon",
-    "url": "https://almodon.com/politics/2026/12/29/%D9%85%D8%B7%D8%A7%D8%B1-%D8%AF%D9%85%D8%B4%D9%82-%D9%87%D9%88-%D8%A7%D9%84%D8%A8%D8%AF%D9%8A%D9%84-%D8%A7%D9%86%D8%AA%D9%81%D8%A7%D8%B6%D8%A9-%D9%86%D9%8A%D8%A7%D8%A8%D9%8A%D8%A9-%D9%84%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82"
-   }
-  },
-  {
-   "id": "20261229-1027-peskov-trump-no-notice-cuba",
-   "time": "2026-12-29T10:27:00Z",
-   "theater": "russia",
-   "status": "confirmed",
-   "en": "Kremlin spokesman Dmitry Peskov says President Trump did not inform President Putin in advance of the US strikes on Cuba and that no Putin-Trump phone call is currently planned, per TASS.",
-   "ar": "المتحدث باسم الكرملين دميتري بيسكوف يقول إن الرئيس ترامب لم يُبلغ الرئيس بوتين مسبقاً بالضربات الأميركية على كوبا، ولا اتصال هاتفياً مقرراً حالياً بينهما، بحسب «تاس».",
-   "source": {
-    "name": "TASS",
-    "url": "https://tass.com/politics/2242791"
-   }
-  },
-  {
-   "id": "20261229-1027-miliband-uk-cannot-support-cuba",
-   "time": "2026-12-29T10:27:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "UK Foreign Secretary Ed Miliband says Britain cannot support the US strikes on Cuba, having seen no evidence justifying them in international law, and calls for de-escalation and diplomacy.",
-   "ar": "وزير الخارجية البريطاني إد ميليباند يقول إن بريطانيا لا تستطيع دعم الضربات الأميركية على كوبا لعدم رؤيتها أدلة تبرّرها في القانون الدولي، ويدعو إلى خفض التصعيد والدبلوماسية.",
-   "source": {
-    "name": "ITV News via Yahoo News UK",
-    "url": "https://uk.news.yahoo.com/miliband-says-uk-cannot-support-092601054.html"
-   }
-  },
-  {
-   "id": "20261229-0935-geagea-army-no-political-decision",
-   "time": "2026-12-29T09:35:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Lebanese Forces leader Samir Geagea says the army and security services need no political decision or Higher Defence Council meeting to end the road blockades, adding Lebanon cannot stay hostage to Iranian policy.",
-   "ar": "رئيس حزب القوات اللبنانية سمير جعجع يقول إن الجيش والأجهزة الأمنية لا يحتاجون إلى قرار سياسي أو اجتماع للمجلس الأعلى للدفاع لإنهاء قطع الطرقات، مضيفاً أن لبنان لا يمكن أن يبقى رهينة السياسة الإيرانية.",
-   "source": {
-    "name": "Lebanese Forces",
-    "url": "https://lebanese-forces.com/2026/12/29/%D8%AC%D8%B9%D8%AC%D8%B9-935"
-   }
-  },
-  {
-   "id": "20261229-0928-russia-ukraine-700-pow-swap",
-   "time": "2026-12-29T09:28:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Russia and Ukraine handed over about 350 prisoners of war each at the Belarus border on Wednesday, the first half of a 1,400-prisoner swap due to end Thursday, per Russian and Belarusian state media.",
-   "ar": "روسيا وأوكرانيا سلّمتا نحو 350 أسير حرب لكل منهما على الحدود مع بيلاروسيا يوم الأربعاء، في النصف الأول من صفقة تبادل تشمل 1400 أسير تنتهي الخميس، بحسب الإعلام الرسمي الروسي والبيلاروسي.",
-   "source": {
-    "name": "CBS News",
-    "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
    }
   }
  ]
