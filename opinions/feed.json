@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:26:41Z",
+ "updated": "2027-01-01T05:25:33Z",
  "writers": [
   {
    "slug": "aaron-t-walter",
@@ -186,6 +186,17 @@
    "role": {
     "en": "Columnist, An-Nahar",
     "ar": "كاتب في «النهار»"
+   }
+  },
+  {
+   "slug": "ali-rizk",
+   "name": {
+    "en": "Ali Rizk",
+    "ar": "علي رزق"
+   },
+   "role": {
+    "en": "Security analyst",
+    "ar": "محلّل أمني"
    }
   },
   {
@@ -394,6 +405,14 @@
     "en": "Brig. Gen. (res.); Rueven International Fellow, The Washington Institute; senior research fellow, INSS",
     "ar": "عميد احتياط؛ زميل دولي في معهد واشنطن؛ باحث أول في معهد دراسات الأمن القومي"
    }
+  },
+  {
+   "slug": "avi-ashkenazi",
+   "name": {
+    "en": "Avi Ashkenazi",
+    "ar": "آفي أشكنازي"
+   },
+   "role": {}
   },
   {
    "slug": "avi-bareli",
@@ -775,6 +794,17 @@
    }
   },
   {
+   "slug": "elad-giladi",
+   "name": {
+    "en": "Elad Giladi",
+    "ar": "إلعاد غلعادي"
+   },
+   "role": {
+    "en": "Lecturer, Department of Middle Eastern and Islamic Studies, University of Haifa; research fellow, Chaikin Center for Geostrategy",
+    "ar": "محاضر في قسم دراسات الشرق الأوسط والإسلام في جامعة حيفا، وزميل باحث في مركز حايكين للجيوستراتيجيا"
+   }
+  },
+  {
    "slug": "eldad-shavit",
    "name": {
     "en": "Eldad Shavit",
@@ -895,6 +925,17 @@
    "role": {}
   },
   {
+   "slug": "gershon-hacohen",
+   "name": {
+    "en": "Gershon Hacohen",
+    "ar": "غرشون هكوهين"
+   },
+   "role": {
+    "en": "Maj. Gen. (res.)",
+    "ar": "لواء احتياط"
+   }
+  },
+  {
    "slug": "ghassan-charbel",
    "name": {
     "en": "Ghassan Charbel",
@@ -912,6 +953,17 @@
     "ar": "غسان حجار"
    },
    "role": {}
+  },
+  {
+   "slug": "gil-troy",
+   "name": {
+    "en": "Gil Troy",
+    "ar": "غيل تروي"
+   },
+   "role": {
+    "en": "Distinguished scholar of North American history, McGill University; senior research fellow, Jewish People Policy Institute",
+    "ar": "باحث متميّز في تاريخ أميركا الشمالية في جامعة ماكغيل، وزميل أبحاث أول في معهد سياسات الشعب اليهودي"
+   }
   },
   {
    "slug": "giorgio-cafiero",
@@ -1276,6 +1328,17 @@
     "ar": "مايكل أورين"
    },
    "role": {}
+  },
+  {
+   "slug": "michael-rossi",
+   "name": {
+    "en": "Michael Rossi",
+    "ar": "مايكل روسي"
+   },
+   "role": {
+    "en": "Lecturer in political science, Rutgers University; visiting professor, Webster University in Tashkent",
+    "ar": "محاضر في العلوم السياسية في جامعة روتغرز، وأستاذ زائر في جامعة ويبستر في طشقند"
+   }
   },
   {
    "slug": "michael-tomasky",
@@ -1714,6 +1777,14 @@
    "role": {}
   },
   {
+   "slug": "samir-al-taqi",
+   "name": {
+    "en": "Samir al-Taqi",
+    "ar": "سمير التقي"
+   },
+   "role": {}
+  },
+  {
    "slug": "sarkis-naoum",
    "name": {
     "en": "Sarkis Naoum",
@@ -1949,6 +2020,17 @@
    }
   },
   {
+   "slug": "vanessa-ghanem",
+   "name": {
+    "en": "Vanessa Ghanem",
+    "ar": "فانيسا غانم"
+   },
+   "role": {
+    "en": "Arab Affairs Editor, The National",
+    "ar": "محرّرة الشؤون العربية في ذا ناشونال"
+   }
+  },
+  {
    "slug": "venus-baban",
    "name": {
     "en": "Venus Baban",
@@ -2077,6 +2159,17 @@
    }
   },
   {
+   "slug": "zaid-m-belbagi",
+   "name": {
+    "en": "Zaid M. Belbagi",
+    "ar": "زيد م. بلباغي"
+   },
+   "role": {
+    "en": "Political commentator and adviser to private clients between London and the GCC",
+    "ar": "معلّق سياسي ومستشار لعملاء خاصّين بين لندن ودول مجلس التعاون الخليجي"
+   }
+  },
+  {
    "slug": "zalman-shoval",
    "name": {
     "en": "Zalman Shoval",
@@ -2086,6 +2179,107 @@
   }
  ],
  "items": [
+  {
+   "id": "20270101-samir-al-taqi-year-fragility-2027-balance-weakness",
+   "slug": "samir-al-taqi-year-fragility-2027-balance-weakness",
+   "date": "2027-01-01",
+   "writer": "samir-al-taqi",
+   "type": "opinion",
+   "theater": "world",
+   "lang": "ar",
+   "title": {
+    "en": "The year of fragility 2027: a balance of weakness in a year without certainty",
+    "ar": "عام الهشاشة 2027: توازن الضعف في عام بلا يقين"
+   },
+   "outlet": {
+    "en": "An-Nahar",
+    "ar": "النهار"
+   },
+   "url": "https://www.annahar.com/articles/annahar-writers/380013/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D9%87%D8%B4%D8%A7%D8%B4%D8%A9-2027-%D8%AA%D9%88%D8%A7%D8%B2%D9%86-%D8%A7%D9%84%D8%B6%D8%B9%D9%81-%D9%81%D9%8A-%D8%B9%D8%A7%D9%85-%D8%A8%D9%84%D8%A7-%D9%8A%D9%82%D9%8A%D9%86",
+   "summary": {
+    "en": "Samir al-Taqi argues that a balance of weakness is more dangerous than a balance of power: no one can deliver a decisive blow, yet every strong party can still cause widespread damage. The world enters 2027, he writes, with wars that neither end nor resume, negotiations without terms and alliances without a guarantor.\n\nIn the past year Washington toppled a government in Caracas, fought a war with Tehran and struck Cuba, settling nothing. America still holds the strongest assets, but strategic recklessness has turned them into inertia; after losing Congress, Trump can strike but cannot finish. No rival can fill the vacuum: China's record trade surplus sits beside a population in decline and purges of its military leadership, Russia can sustain the Ukraine war but not afford it, and Europe needs years to rebuild land defences.\n\nIran, with the thinnest reserves, peaked at its leverage over Hormuz; every month of closure pushes trade onto bypass routes. It can cause harm but cannot decide. A window for a settlement exists until June 2027, he writes, but Washington and Tehran may be unable to use it. The contest, he concludes, becomes who can endure longest until the others break.",
+    "ar": "يرى سمير التقي أنّ توازن الضعف أخطر من توازن القوى: فلا أحد قادر على توجيه ضربة حاسمة، لكنّ كلّ طرف قوي لا يزال قادراً على إلحاق ضرر واسع. ويكتب أنّ العالم يدخل عام 2027 بحروب لا تنتهي ولا تُستأنف، ومفاوضات بلا شروط، وتحالفات بلا ضامن.\n\nففي العام الماضي أسقطت واشنطن حكومة في كاراكاس وخاضت حرباً مع طهران وضربت كوبا، من دون أن تحسم شيئاً. ولا تزال أميركا تملك أقوى الأوراق، لكنّ التهوّر الاستراتيجي حوّلها إلى جمود؛ وبعد خسارة الكونغرس بات ترامب قادراً على الضرب لا على الحسم. ولا منافس قادراً على ملء الفراغ: فالفائض التجاري القياسي للصين يقابله تراجع سكاني وتطهير في قيادتها العسكرية، وروسيا تستطيع مواصلة حرب أوكرانيا لكنها لا تقوى على كلفتها، وأوروبا تحتاج إلى سنوات لإعادة بناء دفاعاتها البرية.\n\nأمّا إيران، صاحبة أضعف الاحتياطيات، فقد بلغت ذروة نفوذها في هرمز، وكلّ شهر إغلاق يدفع التجارة نحو طرق التفافية. فهي قادرة على الإيذاء لا على الحسم. ويكتب أنّ نافذة للتسوية قائمة حتى حزيران 2027، لكنّ واشنطن وطهران قد تعجزان عن استثمارها. ويخلص إلى أنّ المنافسة تصبح على من يصمد أطول حتى ينكسر الآخرون."
+   }
+  },
+  {
+   "id": "20270101-gershon-hacohen-eisenkot-government-test-fear-uprooting-communities",
+   "slug": "gershon-hacohen-eisenkot-government-test-fear-uprooting-communities",
+   "date": "2027-01-01",
+   "writer": "gershon-hacohen",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "he",
+   "title": {
+    "en": "The Eisenkot government put to the test: the fear of further uprooting of communities is still in the air",
+    "ar": "حكومة آيزنكوت على المحك: الخشية من اقتلاع مزيد من المستوطنات ما زالت قائمة"
+   },
+   "outlet": {
+    "en": "Israel Hayom",
+    "ar": "يسرائيل هيوم"
+   },
+   "url": "https://www.israelhayom.co.il/opinions/article/22188408",
+   "summary": {
+    "en": "Gershon Hacohen welcomes Prime Minister Gadi Eisenkot's pledge to act for all Israelis, including those who did not vote for him, and agrees that efficient government on transport, health, the cost of living and basic security can serve everyone. But the divisions tearing the country apart, he argues, lie in the remaining 20% of issues, the ones that matter for its future.\n\nCiting Ben-Gurion's view that the state's supreme aim is the ingathering of the exiles, he says Israel owes more than good administration, and that protesters are in the streets over the core of the Zionist vision. He contrasts this with former Supreme Court justice Yitzhak Zamir's argument in Haaretz that the Zionist aim was fulfilled in 1948.\n\nMore concretely, he writes, the trauma of the Gush Katif evacuation and fear of further uprootings drive the protests. The government's guidelines call settlement a fundamental Zionist value, which, suitably interpreted, could ease those fears. Under the Rabin framework, he notes, all recognised settlements lie in Area C. He urges Eisenkot, if he means to lead everyone, to rule out any further uprooting in Judea and Samaria, the Jordan Valley and the Golan.",
+    "ar": "يرحّب غرشون هكوهين بتعهّد رئيس الحكومة غادي آيزنكوت العمل لجميع الإسرائيليين، بمن فيهم من لم ينتخبوه، ويوافق على أنّ الإدارة الكفوءة في النقل والصحة وغلاء المعيشة والأمن الأساسي تخدم الجميع. لكنه يرى أنّ الانقسامات التي تمزّق البلاد تكمن في الـ20% المتبقية من القضايا، وهي القضايا التي تحسم مستقبلها.\n\nومستشهداً برأي بن غوريون بأنّ الغاية العليا للدولة هي «جمع الشتات»، يقول إنّ إسرائيل مطالبة بأكثر من حسن الإدارة، وإنّ المحتجّين في الشوارع يتظاهرون على جوهر الرؤية الصهيونية. ويقابل ذلك بحجّة القاضي السابق في المحكمة العليا يتسحاق زامير في «هآرتس» بأنّ الهدف الصهيوني تحقّق عام 1948.\n\nويكتب أنّ صدمة إخلاء غوش قطيف والخوف من اقتلاع مزيد من المستوطنات هما ما يحرّك الاحتجاجات عملياً. فالخطوط العريضة للحكومة تصف الاستيطان بأنه «قيمة صهيونية أساسية»، وهو ما قد يبدّد تلك المخاوف إذا فُسّر تفسيراً مناسباً. ويلفت إلى أنّ جميع المستوطنات المعترف بها تقع، وفق إطار رابين، في المنطقة «ج». ويحثّ آيزنكوت، إن كان يريد فعلاً أن يكون رئيس حكومة للجميع، على استبعاد أيّ اقتلاع إضافي في الضفة الغربية وغور الأردن والجولان."
+   },
+   "orig_title": "ממשלת איזנקוט במבחן - החשש מעקירת יישובים נוספת עדיין באוויר",
+   "quote": {
+    "text": "לא עוד עקירת יישובים - לא ביו\"ש ובבקעת הירדן, ולא בגולן.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261231-zaid-m-belbagi-strait-hormuz-not-chokepoint-weapon",
+   "slug": "zaid-m-belbagi-strait-hormuz-not-chokepoint-weapon",
+   "date": "2026-12-31",
+   "writer": "zaid-m-belbagi",
+   "type": "opinion",
+   "theater": "gulf",
+   "lang": "en",
+   "title": {
+    "en": "Strait of Hormuz is not just a chokepoint, it is a weapon",
+    "ar": "مضيق هرمز ليس مجرد ممرّ ضيّق، بل سلاح"
+   },
+   "outlet": {
+    "en": "Arab News",
+    "ar": "عرب نيوز"
+   },
+   "url": "https://www.arabnews.com/opinion/strait-of-hormuz-is-not-just-a-chokepoint-it-is-a-weapon-3017285",
+   "summary": {
+    "en": "Zaid M. Belbagi argues that since late February Iran's blockade and attacks on shipping have turned the Strait of Hormuz from a neutral route into an instrument of economic warfare, in which uncertainty itself is the weapon. He cites IMF estimates of oil averaging about $96 a barrel in 2026, 41 percent above 2025, with global growth slowing to 3.1 percent, and IMO records of at least 150 incidents involving commercial vessels by 2 December. Oil traffic through the strait, he writes, has fallen about 40 percent.\n\nA few strikes raise premiums, deter shipowners and cut supply at little cost to Tehran, making commercial shipping both target and instrument of the conflict. He warns that Iran's Persian Gulf Strait Authority, reportedly charging up to $2 million a passage, is turning a legal right of transit into a paid service, an idea that could spread to other waterways.\n\nCiting Crown Prince Mohammed bin Salman's G20 call to treat sea-lane protection as a shared responsibility, and Saudi Arabia's bypass routes and diversification, he concludes that national resilience cannot secure shared waters alone, and that restoring navigation to its pre-28 February state is the benchmark for the international response.",
+    "ar": "يرى زيد م. بلباغي أنّ الحصار الإيراني والهجمات على السفن منذ أواخر شباط حوّلت مضيق هرمز من ممرّ محايد إلى أداة حرب اقتصادية يكون فيها الغموض نفسه هو السلاح. ويستشهد بتقديرات صندوق النقد الدولي لمتوسط سعر نفط يقارب 96 دولاراً للبرميل في 2026، أي أعلى بـ41% من 2025، مع تباطؤ النمو العالمي إلى 3.1%، وبسجلات المنظمة البحرية الدولية التي تُحصي 150 حادثة على الأقل طالت سفناً تجارية حتى 2 كانون الأول. ويكتب أنّ حركة النفط عبر المضيق تراجعت بنحو 40%.\n\nفبضع ضربات ترفع أقساط التأمين وتردع مالكي السفن وتقلّص الإمدادات بكلفة زهيدة على طهران، ما يجعل الملاحة التجارية هدف الصراع وأداته معاً. ويحذّر من أنّ «هيئة مضيق الخليج الفارسي» الإيرانية، التي تفيد التقارير بأنها تتقاضى حتى مليوني دولار عن العبور الواحد، تحوّل حقاً قانونياً في المرور إلى خدمة مدفوعة، وهي فكرة قد تنتقل إلى ممرات مائية أخرى.\n\nومستشهداً بدعوة ولي العهد الأمير محمد بن سلمان في قمة العشرين إلى اعتبار حماية الممرات البحرية مسؤولية مشتركة، وبطرق التصدير البديلة والتنويع الاقتصادي في السعودية، يخلص إلى أنّ الصمود الوطني وحده لا يؤمّن المياه المشتركة، وأنّ إعادة الملاحة إلى ما كانت عليه قبل 28 شباط هي المعيار الذي يُقاس به الردّ الدولي."
+   },
+   "quote": {
+    "text": "Commercial shipping has thus become both the target and the instrument of the conflict.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261231-vanessa-ghanem-gulf-tenacity-tested-2026-path-beyond-war",
+   "slug": "vanessa-ghanem-gulf-tenacity-tested-2026-path-beyond-war",
+   "date": "2026-12-31",
+   "writer": "vanessa-ghanem",
+   "type": "opinion",
+   "theater": "uae",
+   "lang": "en",
+   "title": {
+    "en": "The Gulf's tenacity was tested in 2026. The challenge now is to chart a path beyond the war",
+    "ar": "اختُبرت صلابة الخليج في 2026، والتحدّي الآن رسم مسار يتجاوز الحرب"
+   },
+   "outlet": {
+    "en": "The National",
+    "ar": "ذا ناشونال"
+   },
+   "url": "https://www.thenationalnews.com/opinion/comment/2026/12/31/uae-iran-saudi-arabia-war/",
+   "summary": {
+    "en": "Vanessa Ghanem argues that ten months after the Iran war began on 28 February, the Gulf's image as an insulated haven has been tested but its states have shown resilience. The scale of Iranian strikes, including on civilian infrastructure, exceeded expectations. The UAE, the most targeted early on, lost some foreign residents and tourism has not fully recovered, yet most residents stayed, schools stayed full and businesses kept operating, while alternative trade routes eased the Hormuz disruption.\n\nResilience, she cautions, is not normality: the World Bank expects a contraction this year, and recovery depends on the conflict subsiding and route security returning. Iran is unlikely to give up its leverage over Hormuz, the Houthis will likely keep pressure on Bab Al Mandeb, and Kuwait and Bahrain remain exposed. She cites Arab League Secretary General Nabil Fahmy's warning that without quiet diplomacy the conflict could grow more violent before it eases, and notes the Makkah Joint Defence Pact among Saudi Arabia, Turkey and Pakistan.\n\nThe question for 2027, she concludes, is not only when the war ends but what regional order emerges, as the Gulf balances deterrence with diplomacy and redefines security and stability.",
+    "ar": "ترى فانيسا غانم أنه بعد عشرة أشهر على اندلاع الحرب مع إيران في 28 شباط، اختُبرت صورة الخليج كملاذ محصّن، لكنّ دوله أظهرت صلابة. فقد فاق حجم الضربات الإيرانية، ومنها ما طال البنى التحتية المدنية، كلّ التوقعات. وخسرت الإمارات، الأكثر استهدافاً في البداية، بعض المقيمين الأجانب ولم تتعافَ السياحة كلياً، لكنّ معظم السكان بقوا، وظلّت المدارس ممتلئة والأعمال مستمرة، فيما خفّفت طرق التجارة البديلة من أثر تعطّل هرمز.\n\nوتنبّه إلى أنّ الصمود ليس عودة إلى الطبيعي: فالبنك الدولي يتوقع انكماشاً هذا العام، والتعافي رهن بتراجع الصراع وعودة أمن الممرات. ومن المستبعد أن تتخلى إيران عن ورقة هرمز، ويُرجَّح أن يواصل الحوثيون الضغط على باب المندب، فيما تبقى الكويت والبحرين مكشوفتين. وتستشهد بتحذير الأمين العام لجامعة الدول العربية نبيل فهمي من أنّ الصراع قد يزداد عنفاً قبل أن يهدأ ما لم تُعتمد الدبلوماسية الهادئة، وتشير إلى ميثاق مكة للدفاع المشترك بين السعودية وتركيا وباكستان.\n\nوتخلص إلى أنّ سؤال 2027 ليس متى تنتهي الحرب فحسب، بل أيّ نظام إقليمي سيولد، فيما يوازن الخليج بين الردع والدبلوماسية ويعيد تعريف الأمن والاستقرار."
+   },
+   "quote": {
+    "text": "Looking towards 2027, the question is not simply when the war will end, but what kind of regional order will emerge.",
+    "lang": "en"
+   }
+  },
   {
    "id": "20261231-the-national-editorial-uae-putting-people-first-cutting-bureaucracy",
    "slug": "the-national-editorial-uae-putting-people-first-cutting-bureaucracy",
@@ -2110,6 +2304,55 @@
    "quote": {
     "text": "This is a welcome move that helps the labour market freely attract more expertise",
     "lang": "en"
+   }
+  },
+  {
+   "id": "20261231-raz-zimmt-another-round-iran-military-achievements-strategic-purpose",
+   "slug": "raz-zimmt-another-round-iran-military-achievements-strategic-purpose",
+   "date": "2026-12-31",
+   "writer": "raz-zimmt",
+   "type": "analysis",
+   "theater": "iran",
+   "lang": "he",
+   "title": {
+    "en": "Another round of fighting in Iran: between military achievements and strategic purpose",
+    "ar": "جولة قتال أخرى في إيران: بين الإنجازات العسكرية والغاية الاستراتيجية"
+   },
+   "outlet": {
+    "en": "Ynet",
+    "ar": "واي نت"
+   },
+   "url": "https://www.ynet.co.il/news/article/r1bofznfml",
+   "summary": {
+    "en": "Raz Zimmt argues that renewed fighting with Iran must be judged by whether it advances the aims of Operation \"Roaring Lion\" (regime change, neutralising the nuclear and missile capabilities) and the aim added during the war, reopening the Strait of Hormuz, not by the damage it causes.\n\nWith regime change no longer a central goal, he warns that further strikes on the leadership could radicalise it, strengthen the hawks and push a rethink of nuclear doctrine towards breakout. Neutralising the nuclear and missile programmes also looks unlikely to him: the test is whether the regime can rebuild them, especially without a political arrangement that limits it.\n\nFor the Trump administration, he suggests, a new round may mainly be an exit ticket, a last military move that lets the president declare the campaign complete. But Iran may refuse to cooperate and keep fighting to raise the price, turning the round into a war of attrition. A unilateral lifting of the naval blockade, backed by Democrats about to control Congress, could ease Hormuz shipping but would strip Washington of its main economic lever.\n\nThe real test, he concludes, is whether another round shapes a better strategic reality than today's.",
+    "ar": "يرى راز تسيمت أنّ أيّ جولة قتال جديدة مع إيران يجب أن تُقاس بمدى خدمتها لأهداف عملية «زئير الأسد» (تغيير النظام وتحييد القدرات النووية والصاروخية) وللهدف الذي أُضيف خلال الحرب، أي فتح مضيق هرمز، لا بحجم الدمار الذي تُحدثه.\n\nومع خروج تغيير النظام من صدارة الأهداف، يحذّر من أنّ ضرب القيادة مجدداً قد يدفعها إلى مزيد من التطرّف، ويقوّي الصقور، ويفتح الباب لمراجعة العقيدة النووية باتجاه الاختراق. ويستبعد كذلك تحييد البرنامجين النووي والصاروخي، إذ يبقى الامتحان في قدرة النظام على إعادة بنائهما، خصوصاً في غياب تسوية سياسية تقيّده.\n\nويرجّح أن تكون الجولة الجديدة بالنسبة لإدارة ترامب «بطاقة خروج» أساساً، أي خطوة عسكرية أخيرة تتيح للرئيس إعلان اكتمال الحملة. غير أنّ إيران قد ترفض التعاون وتواصل القتال لرفع الثمن، فتتحوّل الجولة إلى حرب استنزاف. أمّا رفع الحصار البحري من طرف واحد، الذي يؤيّده الديمقراطيون المقبلون على السيطرة على الكونغرس، فقد يسهّل الملاحة في هرمز لكنه يجرّد واشنطن من أداة ضغطها الاقتصادي الرئيسية.\n\nويخلص إلى أنّ الامتحان الحقيقي هو ما إذا كانت الجولة تصنع واقعاً استراتيجياً أفضل من الواقع الحالي."
+   },
+   "orig_title": "סבב לחימה נוסף באיראן: בין הישגים צבאיים לתכלית אסטרטגית",
+   "quote": {
+    "text": "המבחן האמיתי של סבב לחימה נוסף לא יהיה אפוא היקף ההרס שייגרם באיראן או מספר היעדים שיותקפו, אלא מידת תרומתו לעיצוב מציאות אסטרטגית טובה יותר מזו הקיימת כיום.",
+    "lang": "he"
+   }
+  },
+  {
+   "id": "20261231-michael-rossi-united-states-broadening-economic-stake-central-asia",
+   "slug": "michael-rossi-united-states-broadening-economic-stake-central-asia",
+   "date": "2026-12-31",
+   "writer": "michael-rossi",
+   "type": "analysis",
+   "theater": "usa",
+   "lang": "en",
+   "title": {
+    "en": "The United States is broadening its economic stake in Central Asia",
+    "ar": "الولايات المتحدة توسّع حصّتها الاقتصادية في آسيا الوسطى"
+   },
+   "outlet": {
+    "en": "RealClearWorld",
+    "ar": "ريل كلير وورلد"
+   },
+   "url": "https://www.realclearworld.com/articles/2026/12/31/the_united_states_is_broadening_its_economic_stake_in_central_asia_1227977.html",
+   "summary": {
+    "en": "Michael Rossi argues that the agreements Kazakhstan reached around the December G20 summit in Miami, valued by Astana at about $42.8 billion, could anchor American engagement in Central Asia beyond any single administration. He sees three areas, energy security, technology and industrial production, broadening a relationship long centred on oil and gas.\n\nKazakhstan produces nearly 40 percent of the world's uranium and supplied 28 percent of deliveries to US civilian reactor operators in 2025; a Kazatomprom supply deal with Kairos Power and a memorandum on small modular reactors differ in commitment but together show a wider relationship. An AI infrastructure project with NVIDIA chips, cloud and venture initiatives, John Deere assembly plans and Wabtec's locomotive deal point the same way, though computing capacity alone will not build a technology sector without skills and reliable power. Kazakhstan's backing for the Trump Route adds transport value.\n\nFraming this only as competition with Russia and China, he writes, misses its commercial logic, and Kazakhstan need not distance itself from other partners. Summit commitments are not guaranteed investment, he concludes, and durability may depend as much on commercial ties as on diplomacy in Washington.",
+    "ar": "يرى مايكل روسي أنّ الاتفاقات التي أبرمتها كازاخستان على هامش قمة مجموعة العشرين في ميامي في كانون الأول، والتي قدّرت أستانا قيمتها بنحو 42.8 مليار دولار، قد تُرسّخ الانخراط الأميركي في آسيا الوسطى بما يتجاوز أيّ إدارة بعينها. ويحدّد ثلاثة مجالات، هي أمن الطاقة والتكنولوجيا والإنتاج الصناعي، توسّع علاقة تمحورت طويلاً حول النفط والغاز.\n\nفكازاخستان تنتج قرابة 40% من يورانيوم العالم، ووفّرت 28% من إمدادات مشغّلي المفاعلات المدنية الأميركية عام 2025؛ واتفاق التوريد بين «كازاتومبروم» و«كايروس باور» ومذكرة المفاعلات المعيارية الصغيرة يختلفان في درجة الالتزام لكنهما يعكسان معاً علاقة أوسع. ويصبّ في الاتجاه نفسه مشروع بنية تحتية للذكاء الاصطناعي برقائق «إنفيديا»، ومبادرات للحوسبة السحابية ورأس المال المغامر، وخطط «جون دير» للتجميع، وصفقة قاطرات «وابتك»، وإن كانت القدرة الحاسوبية وحدها لا تبني قطاعاً تقنياً من دون مهارات وكهرباء موثوقة. ويضيف دعم كازاخستان لـ«طريق ترامب» قيمة على صعيد النقل.\n\nويكتب أنّ حصر ذلك في التنافس مع روسيا والصين يُغفل منطقه التجاري، وأنّ كازاخستان غير مضطرة للابتعاد عن شركائها الآخرين. ويخلص إلى أنّ التزامات القمم ليست استثمارات مضمونة، وأنّ الاستمرارية قد تتوقف على الروابط التجارية بقدر ما تتوقف على الدبلوماسية في واشنطن."
    }
   },
   {
@@ -2139,6 +2382,59 @@
    }
   },
   {
+   "id": "20261231-gil-troy-enemies-thrive-israeli-division-learned-nothing",
+   "slug": "gil-troy-enemies-thrive-israeli-division-learned-nothing",
+   "date": "2026-12-31",
+   "writer": "gil-troy",
+   "type": "opinion",
+   "theater": "israel",
+   "lang": "en",
+   "title": {
+    "en": "Our enemies thrive on Israeli division. Have we learned nothing?",
+    "ar": "أعداؤنا يزدهرون على الانقسام الإسرائيلي. ألم نتعلّم شيئاً؟"
+   },
+   "outlet": {
+    "en": "The Jerusalem Post",
+    "ar": "جيروزاليم بوست"
+   },
+   "url": "https://www.jpost.com/opinion/article-919840",
+   "summary": {
+    "en": "Gil Troy argues that two underreported stories sent outsiders, the left and the right into their own doom spirals, and urges Israelis to read the news more sceptically and treat fellow citizens with more respect.\n\nThe first was the 19 December mass terror alert around Ariel and the arrests that followed, which he says left-leaning media played down to protect the settler-violence narrative and right-leaning media played down to protect theirs. The second was Benjamin Netanyahu's boast, as he left office, that he had ordered preparations for an immediate strike on Iran, against military advice and without US coordination; Defence Minister Avigdor Liberman said he ignored the order. Troy, who long rejected claims that Netanyahu put politics before soldiers' lives, says he felt betrayed.\n\nRecalling that Yahya Sinwar watched Israel's divisions as a strategic opening, he warns that treating fellow Israelis as enemies pleases adversaries and weakens deterrence. He faults both camps for hypocrisy, calls on right-wing leaders to stop anti-Arab violence and on the government to reach out to protesters, and concludes that soldiers and reservists need unity.",
+    "ar": "يرى غيل تروي أنّ قصتين لم تنالا حقّهما من التغطية دفعتا المراقبين من الخارج واليسار واليمين كلاً إلى دوّامة تشاؤمه الخاصة، ويدعو الإسرائيليين إلى قراءة الأخبار بقدر أكبر من التشكّك ومعاملة مواطنيهم باحترام أكبر.\n\nالأولى إنذار إرهابي واسع في محيط أرييل في 19 كانون الأول وما تلاه من اعتقالات، يقول إنّ الإعلام المائل إلى اليسار قلّل من شأنه حمايةً لسردية «عنف المستوطنين»، وقلّل منه الإعلام اليميني حمايةً لسرديته. والثانية تباهي بنيامين نتنياهو، لدى مغادرته المنصب، بأنه أمر بالتحضير لضربة فورية على إيران خلافاً لرأي العسكريين ومن دون تنسيق مع واشنطن، فيما قال وزير الدفاع أفيغدور ليبرمان إنه تجاهل الأمر. ويقول تروي، الذي طالما رفض الاتهامات بأنّ نتنياهو قدّم السياسة على أرواح الجنود، إنه شعر بالخيانة.\n\nومذكّراً بأنّ يحيى السنوار كان يرى في الانقسامات الإسرائيلية فرصة استراتيجية، يحذّر من أنّ معاملة الإسرائيليين بعضهم بعضاً كأعداء تُرضي الخصوم وتُضعف الردع. ويأخذ على المعسكرين نفاقهما، ويدعو قادة اليمين إلى وقف العنف ضد العرب والحكومة إلى مدّ اليد للمحتجّين، ويخلص إلى أنّ الجنود وجنود الاحتياط يحتاجون إلى الوحدة."
+   },
+   "quote": {
+    "text": "Our soldiers and reservists need unity.",
+    "lang": "en"
+   }
+  },
+  {
+   "id": "20261231-elad-giladi-saudi-arabia-eisenkot-great-advantage",
+   "slug": "elad-giladi-saudi-arabia-eisenkot-great-advantage",
+   "date": "2026-12-31",
+   "writer": "elad-giladi",
+   "type": "analysis",
+   "theater": "saudi",
+   "lang": "he",
+   "title": {
+    "en": "\"A huge advantage none of his predecessors had\": in Saudi Arabia they point to Eisenkot's great advantage",
+    "ar": "«ميزة هائلة لم يحظَ بها أحد من أسلافه»: في السعودية يشيرون إلى الميزة الكبرى لآيزنكوت"
+   },
+   "outlet": {
+    "en": "Maariv",
+    "ar": "معاريف"
+   },
+   "url": "https://www.maariv.co.il/news/opinions/article-1403906",
+   "summary": {
+    "en": "Elad Giladi reviews how Saudi commentators read Israel's change of government. Arab News editor-in-chief Faisal Abbas wrote that Gadi Eisenkot's huge advantage is that he is not Benjamin Netanyahu, but Giladi says the Saudi debate turns on a bigger question: who should take the first step, Israel's new government or the Arab states.\n\nAbdulrahman Al-Rashed credits Netanyahu with weakening Israel's enemies but says he failed to turn military gains into diplomatic ones, and urges Arab states not to wait but to use the rest of Trump's term to launch a regional initiative. Najib Yamani, in Okaz, faults Arab passivity and political Islam and points to the 2002 Arab Peace Initiative. Abbas, by contrast, puts the first step on Israel and says normalisation still requires a credible, irreversible path to a Palestinian state.\n\nGiladi recalls that earlier Saudi initiatives were born in moments of upheaval, and argues that the change of government adds a new element. The columns are not an official royal position, he stresses, but in Riyadh normalisation is one part of a wider regional order. The real question is whether Israel and Saudi Arabia can shape something more ambitious than expanding the Abraham Accords.",
+    "ar": "يستعرض إلعاد غلعادي قراءة المعلّقين السعوديين لتغيّر الحكومة في إسرائيل. فقد كتب فيصل عباس، رئيس تحرير «عرب نيوز»، أنّ الميزة الهائلة لغادي آيزنكوت أنه ليس بنيامين نتنياهو، لكنّ غلعادي يرى أنّ النقاش السعودي يدور حول سؤال أكبر: من يخطو الخطوة الأولى، الحكومة الإسرائيلية الجديدة أم الدول العربية؟\n\nيَنسب عبد الرحمن الراشد إلى نتنياهو إضعاف أعداء إسرائيل، لكنه يرى أنه أخفق في تحويل المكاسب العسكرية إلى مكاسب دبلوماسية، ويدعو الدول العربية إلى عدم الانتظار واستثمار ما تبقّى من ولاية ترامب لإطلاق مبادرة إقليمية. ويأخذ نجيب يماني في «عكاظ» على العرب سلبيتهم وعلى الإسلام السياسي أضراره، ويحيل إلى مبادرة السلام العربية لعام 2002. في المقابل، يضع عباس الخطوة الأولى على عاتق إسرائيل ويؤكّد أنّ التطبيع لا يزال مشروطاً بمسار موثوق لا رجعة فيه نحو دولة فلسطينية.\n\nويذكّر غلعادي بأنّ المبادرات السعودية السابقة وُلدت في لحظات اضطراب، ويرى أنّ تغيّر الحكومة يضيف عنصراً جديداً. ويشدّد على أنّ هذه المقالات ليست موقفاً ملكياً رسمياً، لكنّ التطبيع في الرياض جزء من نظام إقليمي أوسع. والسؤال الحقيقي هو ما إذا كانت إسرائيل والسعودية قادرتين على صوغ مسار أطمح من توسيع اتفاقات أبراهام."
+   },
+   "orig_title": "\"יתרון עצום שלא היה לאיש מקודמיו\": בסעודיה מסמנים את היתרון הגדול של איזנקוט",
+   "quote": {
+    "text": "אין לראות בטורים המתפרסמים בתקשורת הסעודית הצהרת כוונות רשמית של בית המלוכה.",
+    "lang": "he"
+   }
+  },
+  {
    "id": "20261231-avi-shilon-11-october-question",
    "slug": "avi-shilon-11-october-question",
    "date": "2026-12-31",
@@ -2163,6 +2459,55 @@
    "quote": {
     "text": "מכך עולה שההיסטוריה תוכיח אם מה שנחגג אצלנו כמבצע המזהיר של המלחמה היה דווקא ההחמצה שלה.",
     "lang": "he"
+   }
+  },
+  {
+   "id": "20261231-avi-ashkenazi-unusual-strike-lebanon-hezbollah-passenger-plane",
+   "slug": "avi-ashkenazi-unusual-strike-lebanon-hezbollah-passenger-plane",
+   "date": "2026-12-31",
+   "writer": "avi-ashkenazi",
+   "type": "analysis",
+   "theater": "lebanon",
+   "lang": "he",
+   "title": {
+    "en": "The unusual IDF strike in Lebanon: Hezbollah planned a mega-attack on a passenger plane",
+    "ar": "الضربة الاستثنائية للجيش الإسرائيلي في لبنان: حزب الله خطّط لهجوم ضخم على طائرة ركاب"
+   },
+   "outlet": {
+    "en": "Maariv",
+    "ar": "معاريف"
+   },
+   "url": "https://www.maariv.co.il/news/opinions/article-1404115",
+   "summary": {
+    "en": "Avi Ashkenazi reports that the Israeli army now strikes Hezbollah across Lebanon, not only in the south, and that the campaign has, in Israel's view, no geographic limits. A Syrian bus hit by a drone near Tripoli, he writes, carried mortar bombs, anti-tank missiles and small surface-to-air missiles.\n\nIn what Maariv presents as a first report, he writes that a depot struck earlier in the week in a residential building in Nabi Sheet held surface-to-air missiles that Hezbollah meant to deploy near Beirut airport. An unnamed military source told him the strike spared the Lebanese government great embarrassment, since the missiles could have been used against a passenger plane. He adds that the strike on a strategic site in the Bekaa and the killing of Hezbollah's chief of staff were approved by the political echelon as a message to Iran.\n\nThe aim of current operations, he writes, is to stop Hezbollah rebuilding its strength, indirectly help the Lebanese government survive and keep the army ready to strike Iran. He describes a parallel defensive posture in Gaza, ready to shift to offence on command.",
+    "ar": "يفيد آفي أشكنازي بأنّ الجيش الإسرائيلي بات يضرب حزب الله في أنحاء لبنان كافة لا في الجنوب وحده، وأنّ الحملة، في نظر إسرائيل، لم تعد لها حدود جغرافية. ويكتب أنّ حافلة سورية أصابتها مسيّرة قرب طرابلس كانت تنقل قذائف هاون وصواريخ مضادة للدروع وصواريخ أرض-جو صغيرة.\n\nوفي ما تقدّمه «معاريف» على أنه نشر أول، يكتب أنّ مستودعاً استُهدف مطلع الأسبوع في مبنى سكني في النبي شيت كان يضمّ صواريخ أرض-جو أراد الحزب نشرها قرب مطار بيروت. ونقل عن مصدر عسكري لم يسمّه أنّ الضربة جنّبت الحكومة اللبنانية حرجاً كبيراً، لأنّ هذه الصواريخ كان يمكن استخدامها ضد طائرة ركاب. ويضيف أنّ ضرب موقع استراتيجي في البقاع واغتيال رئيس أركان الحزب حظيا بموافقة المستوى السياسي كرسالة إلى إيران.\n\nويكتب أنّ هدف العمليات الحالية منع الحزب من استعادة قوته، ومساعدة الحكومة اللبنانية بشكل غير مباشر على الصمود، وإبقاء الجيش جاهزاً لضرب إيران. ويصف انتشاراً دفاعياً موازياً في غزة جاهزاً للتحوّل إلى الهجوم عند صدور الأمر."
+   },
+   "orig_title": "התקיפה החריגה של צה\"ל בלבנון: חיזבאללה תכנן לבצע מגה פיגוע במטוס נוסעים |פרסום ראשון"
+  },
+  {
+   "id": "20261231-ali-rizk-israel-gets-its-way-un-peacekeepers-leave-lebanon",
+   "slug": "ali-rizk-israel-gets-its-way-un-peacekeepers-leave-lebanon",
+   "date": "2026-12-31",
+   "writer": "ali-rizk",
+   "type": "opinion",
+   "theater": "lebanon",
+   "lang": "en",
+   "title": {
+    "en": "Israel gets its way as UN peacekeepers set to leave Lebanon",
+    "ar": "إسرائيل تحقّق ما تريده مع استعداد قوات حفظ السلام الأممية لمغادرة لبنان"
+   },
+   "outlet": {
+    "en": "Responsible Statecraft",
+    "ar": "ريسبونسبل ستيتكرافت"
+   },
+   "url": "https://responsiblestatecraft.org/us-israel-lebanon-agreement/",
+   "summary": {
+    "en": "Ali Rizk argues that the US-sponsored trilateral arrangement on Lebanon looks like little more than a tool for renewed escalation. He points to Israel's killing of Hezbollah's top military commander near Beirut, reportedly approved by Trump, and a drone strike on a bus in Tripoli that the Lebanese army's preliminary inquiry found carried no weapons.\n\nSecurity Council Resolution 2844 begins a phased UNIFIL withdrawal to be completed by the end of 2027. It reaffirms Resolution 1701 but also cites the June trilateral framework, which makes Israeli redeployment conditional on verifiable Hezbollah disarmament. Rizk asks how 1701 can work without UNIFIL, citing a former UNIFIL spokesperson's warning of a dangerous gap, and notes that Israeli officials now treat the framework, not 1701, as the rulebook.\n\nBeirut has banned Hezbollah's military activity and taken unprecedented steps against it, yet Israeli praise for President Aoun, coupled with claims that the army cannot disarm the group, could hurt him politically. The framework's self-defence clauses, he concludes, let Israel justify action while sidelining Lebanon's own defence, weakening Washington's Lebanese partners.",
+    "ar": "يرى علي رزق أنّ الترتيب الثلاثي الذي ترعاه واشنطن بشأن لبنان يبدو مجرّد أداة لتصعيد متجدّد. ويستند إلى اغتيال إسرائيل القائد العسكري الأبرز لحزب الله قرب بيروت، بموافقة ترامب بحسب التقارير، وإلى ضربة مسيّرة على حافلة في طرابلس خلص التحقيق الأولي للجيش اللبناني إلى أنها لم تكن تحمل أسلحة.\n\nويطلق قرار مجلس الأمن 2844 انسحاباً تدريجياً لليونيفيل يكتمل بنهاية 2027. وهو يؤكّد القرار 1701 لكنه يستند أيضاً إلى الإطار الثلاثي الصادر في حزيران، الذي يربط إعادة انتشار إسرائيل بنزع سلاح حزب الله على نحو يمكن التحقّق منه. ويتساءل رزق كيف يمكن تطبيق الـ1701 من دون اليونيفيل، مستشهداً بتحذير متحدث سابق باسمها من فراغ خطير، ويلاحظ أنّ المسؤولين الإسرائيليين باتوا يعاملون الإطار، لا القرار 1701، بوصفه المرجع.\n\nوقد حظرت بيروت النشاط العسكري لحزب الله واتخذت بحقه خطوات غير مسبوقة، غير أنّ الإشادة الإسرائيلية بالرئيس عون، مقرونة بالقول إنّ الجيش عاجز عن نزع سلاح الحزب، قد تضرّه سياسياً. ويخلص إلى أنّ بنود الدفاع عن النفس في الإطار تتيح لإسرائيل تبرير تحرّكها فيما تُقصي الدفاع اللبناني، بما يُضعف شركاء واشنطن في لبنان."
+   },
+   "quote": {
+    "text": "The new U.S-sponsored trilateral arrangement looks to be little more than a tool for renewed escalation.",
+    "lang": "en"
    }
   },
   {
