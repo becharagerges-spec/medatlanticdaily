@@ -1,6 +1,18 @@
 {
- "updated": "2027-01-01T16:08:33Z",
+ "updated": "2027-01-01T18:08:06Z",
  "items": [
+  {
+   "id": "20270101-1728-trump-eisenkot-call-iran-meeting",
+   "time": "2027-01-01T17:28:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "President Trump spoke by phone on Thursday with Israeli Prime Minister Eisenkot, after a call with Qatar's emir, and is expected to convene his national security team on Iran again on Friday, per Axios.",
+   "ar": "الرئيس ترامب أجرى اتصالاً هاتفياً يوم الخميس برئيس الوزراء الإسرائيلي أيزنكوت بعد اتصال بأمير قطر، ويُتوقع أن يجمع فريقه للأمن القومي مجدداً بشأن إيران يوم الجمعة، بحسب أكسيوس.",
+   "source": {
+    "name": "Axios",
+    "url": "https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes"
+   }
+  },
   {
    "id": "20270101-1504-drones-explode-shukin-nabatieh",
    "time": "2027-01-01T15:04:00Z",
@@ -11,6 +23,30 @@
    "source": {
     "name": "National News Agency via Beirut 24",
     "url": "https://www.beirut24.org/2027/01/01/%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AB%D9%84%D8%A7%D8%AB-%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%85%D8%A8%D9%86%D9%89-%D9%81%D9%8A-%D8%B4%D9%88%D9%83%D9%8A%D9%86-%D9%88/"
+   }
+  },
+  {
+   "id": "20270101-1401-isf-16-injured-beirut-protests",
+   "time": "2027-01-01T14:01:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Lebanon's Internal Security Forces say 3 officers and 13 personnel were injured in Thursday night's protests in central Beirut, 6 of them still in hospital, and vow to arrest the attackers.",
+   "ar": "قوى الأمن الداخلي اللبنانية تعلن إصابة 3 ضباط و13 عنصراً خلال احتجاجات ليل الخميس في وسط بيروت، ستة منهم لا يزالون في المستشفى، وتتعهد بملاحقة المعتدين وتوقيفهم.",
+   "source": {
+    "name": "Lebanese Internal Security Forces, via Sada El Balad",
+    "url": "https://www.elbalad.news/7239913"
+   }
+  },
+  {
+   "id": "20270101-1353-hezbollah-probe-sharaf-killing",
+   "time": "2027-01-01T13:53:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah is investigating how the location of military commander Mohammad Ali Sharaf's safe apartment, known to about four people, leaked before Israel killed him, per MTV Lebanon.",
+   "ar": "حزب الله يحقق في كيفية تسرّب موقع الشقة الآمنة لقائده العسكري محمد علي شرف، التي لم يكن يعرفها سوى نحو أربعة أشخاص، قبل أن تغتاله إسرائيل، بحسب MTV.",
+   "source": {
+    "name": "MTV Lebanon, via Daily Beirut",
+    "url": "https://dailybeirut.com/%D9%84%D8%A8%D9%86%D8%A7%D9%86/%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%AD%D9%82%D9%91%D9%82-%D8%A8%D8%B4%D8%A3%D9%86-%D9%85%D9%82%D8%AA%D9%84-%D9%82%D8%A7%D8%A6%D8%AF%D9%87-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A/"
    }
   },
   {
@@ -1408,42 +1444,6 @@
    "source": {
     "name": "Channel 12 via Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/trump-seriously-considering-renewing-iran-war-report/"
-   }
-  },
-  {
-   "id": "20261229-1654-trump-iran-desperate-democrats",
-   "time": "2026-12-29T16:54:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "President Trump says on Truth Social that Iran is 'desperate to make a Deal' and that the war would end immediately if Democrats and Republicans showed 'even a minor sign of unity'.",
-   "ar": "قال الرئيس ترامب على «تروث سوشيال» إن إيران «متلهفة لإبرام صفقة» وإن الحرب ستنتهي فوراً لو أظهر الديمقراطيون والجمهوريون «ولو أدنى إشارة إلى الوحدة».",
-   "source": {
-    "name": "Middle East Eye",
-    "url": "https://middleeasteye.net/live-blog/live-blog-update/trump-says-iran-desperate-war-end-blames-democrats-obstructing-deal"
-   }
-  },
-  {
-   "id": "20261229-1639-iraq-factions-weapons-understandings",
-   "time": "2026-12-29T16:39:00Z",
-   "theater": "iraq",
-   "status": "reported",
-   "en": "A senior source tells the state-run Iraqi News Agency that Iraq reached new understandings to merge all armed factions into the Popular Mobilization Forces and settle the weapons issue before a 30 June deadline.",
-   "ar": "مصدر رفيع يقول لوكالة الأنباء العراقية الرسمية إن العراق توصّل إلى تفاهمات جديدة لدمج كل الفصائل المسلحة في الحشد الشعبي وحسم ملف السلاح قبل مهلة 30 حزيران.",
-   "source": {
-    "name": "Iraqi News Agency via 964media",
-    "url": "https://en.964media.com/57936/"
-   }
-  },
-  {
-   "id": "20261229-1609-iran-arms-cash-kataib-hezbollah",
-   "time": "2026-12-29T16:09:00Z",
-   "theater": "iraq",
-   "status": "reported",
-   "en": "Iran has increased arms and cash to Kataib Hezbollah, including missile and attack-drone components, to counter Prime Minister Ali al-Zaidi's disarmament drive, Reuters reports, citing three regional sources and a Western diplomat.",
-   "ar": "إيران زادت شحنات السلاح والأموال إلى كتائب حزب الله، بينها مكوّنات صواريخ ومسيّرات هجومية، لمواجهة مسعى رئيس الحكومة علي الزيدي لنزع سلاحها، بحسب رويترز نقلاً عن ثلاثة مصادر إقليمية ودبلوماسي غربي.",
-   "source": {
-    "name": "Reuters via Arab News",
-    "url": "https://www.arabnews.com/middle-east/iran-boosts-arms-and-cash-to-iraqi-militia-ally-facing-government-pressure-3018182"
    }
   }
  ]
