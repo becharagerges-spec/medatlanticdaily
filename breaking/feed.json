@@ -1,6 +1,18 @@
 {
- "updated": "2027-01-01T04:08:25Z",
+ "updated": "2027-01-01T05:08:27Z",
  "items": [
+  {
+   "id": "20270101-0309-zelensky-new-year-address-captives",
+   "time": "2027-01-01T03:09:00Z",
+   "theater": "ukraine",
+   "status": "confirmed",
+   "en": "President Zelensky says in his New Year address that Ukraine freed 3,738 people from Russian captivity in 2026 and expects Swedish Gripen fighter jets in February.",
+   "ar": "الرئيس زيلينسكي يقول في كلمته لمناسبة رأس السنة إن أوكرانيا حرّرت 3,738 شخصاً من الأسر الروسي في 2026 وتتوقع وصول مقاتلات غريبن السويدية في شباط.",
+   "source": {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/ukraine-brought-home-3-738-people-from-russian-captivity-in-2026-zelensky-says-in-new-years-address/"
+   }
+  },
   {
    "id": "20270101-0255-korea-exports-record-december",
    "time": "2027-01-01T02:55:00Z",
@@ -35,6 +47,18 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/trump-says-nothing-imminent-planned-against-iran-even-though-its-misbehaving/"
+   }
+  },
+  {
+   "id": "20270101-0108-pickaxe-mountain-defences",
+   "time": "2027-01-01T01:08:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "The Institute for Science and International Security says satellite images from 5 to 21 December show new defensive works at Iran's Pickaxe Mountain site near Natanz, per Iran International.",
+   "ar": "معهد العلوم والأمن الدولي يقول إن صور أقمار صناعية بين 5 و21 كانون الأول تُظهر تحصينات دفاعية جديدة في موقع جبل بيكاكس الإيراني قرب نطنز، بحسب إيران إنترناشونال.",
+   "source": {
+    "name": "Iran International",
+    "url": "https://www.iranintl.com/en/liveblog/202612267802"
    }
   },
   {
@@ -95,6 +119,18 @@
    "source": {
     "name": "US State Department",
     "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-by-the-representatives-of-the-government-of-the-democratic-republic-of-the-congo-and-of-the-front-for-the-refoundation-of-the-nation-on-a-humanitarian-pause/"
+   }
+  },
+  {
+   "id": "20261231-2240-ukraine-3940-truce-violations",
+   "time": "2026-12-31T22:40:00Z",
+   "theater": "ukraine",
+   "status": "reported",
+   "en": "Ukraine's General Staff says Russian forces committed 3,940 New Year truce violations, mostly drone attacks, and 3 people were killed after the ceasefire began, per ABC News.",
+   "ar": "هيئة الأركان الأوكرانية تقول إن القوات الروسية ارتكبت 3,940 خرقاً لهدنة رأس السنة معظمها بالمسيّرات، وإن 3 أشخاص قُتلوا بعد بدء وقف النار، بحسب ABC News.",
+   "source": {
+    "name": "ABC News (Australia)",
+    "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
    }
   },
   {
@@ -1649,30 +1685,6 @@
    "source": {
     "name": "Anadolu via TRT World",
     "url": "https://www.trtworld.com/article/dafc2258a1d8"
-   }
-  },
-  {
-   "id": "20261229-0438-us-cuba-level-3-advisory",
-   "time": "2026-12-29T04:38:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US State Department raises its Cuba travel advisory to Level 3, urging Americans to reconsider travel and citing unrest, crime and unreliable electricity, a day after the Havana strikes.",
-   "ar": "وزارة الخارجية الأميركية ترفع تحذير السفر إلى كوبا إلى المستوى 3 وتدعو الأميركيين إلى إعادة النظر في السفر بسبب الاضطرابات والجريمة وانقطاع الكهرباء، غداة الضربات على هافانا.",
-   "source": {
-    "name": "Reuters via Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/us-urges-americans-to-reconsider-cuba-travel-after-launching-airstrikes-on-island/"
-   }
-  },
-  {
-   "id": "20261229-0436-saba-mocha-strike-15-killed",
-   "time": "2026-12-29T04:36:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "The Houthi-run health ministry raises the toll of a strike it blames on Saudi Arabia in Mocha to 37 killed and 12 wounded; a Saudi-backed government official says forces targeted armed Houthis, Reuters reports.",
-   "ar": "وزارة الصحة التابعة للحوثيين ترفع حصيلة غارة تنسبها إلى السعودية في المخا إلى 37 قتيلاً و12 جريحاً؛ ومسؤول في الحكومة المدعومة سعودياً يقول إن القوات استهدفت مسلحين حوثيين، بحسب رويترز.",
-   "source": {
-    "name": "Reuters via Cyprus Mail",
-    "url": "https://cyprus-mail.com/2026/12/29/saudi-airstrike-kills-37-in-houthi-stronghold"
    }
   }
  ]
