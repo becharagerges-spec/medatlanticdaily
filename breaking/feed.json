@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:08:31Z",
+ "updated": "2027-01-01T09:08:12Z",
  "items": [
   {
    "id": "20270101-0754-unifil-drawdown-begins",
@@ -23,6 +23,18 @@
    "source": {
     "name": "AFP via Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/israeli-strikes-gunfire-reported-to-kill-10-people-in-gaza-strip"
+   }
+  },
+  {
+   "id": "20270101-0656-gargash-urges-iran-diplomacy",
+   "time": "2027-01-01T06:56:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "UAE presidential diplomatic adviser Anwar Gargash urges Iran to pursue diplomacy, saying on X that direct dialogue can achieve what escalation could not and regional security is a shared interest.",
+   "ar": "المستشار الدبلوماسي لرئيس الإمارات أنور قرقاش يدعو إيران إلى سلوك طريق الدبلوماسية، قائلاً على منصة إكس إن الحوار المباشر يحقق ما عجز عنه التصعيد وإن أمن المنطقة مصلحة مشتركة.",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/uae/government/gargash-urges-iran-to-pursue-diplomacy-says-escalation-has-failed-to-resolve-crisis-1.500802340"
    }
   },
   {
@@ -162,11 +174,11 @@
    "time": "2026-12-31T22:40:00Z",
    "theater": "ukraine",
    "status": "reported",
-   "en": "Ukraine's General Staff says Russian forces committed 3,940 New Year truce violations, mostly drone attacks, and 3 people were killed after the ceasefire began, per ABC News.",
-   "ar": "هيئة الأركان الأوكرانية تقول إن القوات الروسية ارتكبت 3,940 خرقاً لهدنة رأس السنة معظمها بالمسيّرات، وإن 3 أشخاص قُتلوا بعد بدء وقف النار، بحسب ABC News.",
+   "en": "Ukraine's General Staff says Russian forces committed 5,726 New Year truce violations by 08:00 on 1 January, including 4,681 drone strikes, killing 6 civilians and injuring 15, per Interfax-Ukraine.",
+   "ar": "هيئة الأركان الأوكرانية تقول إن القوات الروسية ارتكبت 5,726 خرقاً لهدنة رأس السنة حتى الساعة 08:00 من 1 كانون الثاني، بينها 4,681 ضربة بالمسيّرات، ما أدى إلى مقتل 6 مدنيين وإصابة 15، بحسب إنترفاكس أوكرانيا.",
    "source": {
-    "name": "ABC News (Australia)",
-    "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+    "name": "Interfax-Ukraine",
+    "url": "https://en.interfax.com.ua/news/general/1260735.html"
    }
   },
   {
@@ -1565,30 +1577,6 @@
    "source": {
     "name": "CBS News",
     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
-   }
-  },
-  {
-   "id": "20261229-0906-zaporizhzhia-three-killed-seven-hurt",
-   "time": "2026-12-29T09:06:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "A Russian attack on Zaporizhzhia on Tuesday morning killed 3 people, a woman in Shevchenkivskyi district and two men in Dniprovskyi district, and wounded 7, regional military chief Mykhailo Semikin says.",
-   "ar": "هجوم روسي على زابوريجيا صباح الثلاثاء قتل 3 أشخاص، امرأة في حي شيفتشينكيفسكي ورجلين في حي دنيبروفسكي، وأصاب 7، بحسب رئيس الإدارة العسكرية الإقليمية ميخايلو سيميكين.",
-   "source": {
-    "name": "Censor.net",
-    "url": "https://censor.net/en/news/4041115/russia-attacked-zaporizhzhia-three-dead-seven-wounded"
-   }
-  },
-  {
-   "id": "20261229-0848-taiwan-rejects-trump-chips-remark",
-   "time": "2026-12-29T08:48:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "Taiwan's Foreign Ministry spokesperson Hsiao Kuang-wei calls 'wrongful' President Trump's post that 'almost all Chips are made in China (Taiwan!)', pushing back on suggestions the island is part of China.",
-   "ar": "المتحدث باسم وزارة الخارجية التايوانية هسياو كوانغ وي يصف بـ«الخاطئ» منشور الرئيس ترامب بأن «كل الرقائق تقريباً تُصنع في الصين (تايوان!)»، رافضاً الإيحاء بأن الجزيرة جزء من الصين.",
-   "source": {
-    "name": "AP",
-    "url": "https://www.clickorlando.com/business/2026/12/29/taiwan-pushes-back-against-trumps-repeated-suggestions-the-island-is-part-of-china/"
    }
   }
  ]
