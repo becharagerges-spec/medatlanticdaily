@@ -1,6 +1,78 @@
 {
- "updated": "2027-01-02T16:08:13Z",
+ "updated": "2027-01-02T17:08:53Z",
  "items": [
+  {
+   "id": "20270102-1637-irgc-claims-akrotiri-alkharj",
+   "time": "2027-01-02T16:37:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards claim they struck Britain's Akrotiri air base in Cyprus and a US housing camp near Al-Kharj in Saudi Arabia, per Gulf News.",
+   "ar": "الحرس الثوري الإيراني يزعم أنه قصف قاعدة أكروتيري الجوية البريطانية في قبرص ومجمّعاً سكنياً أميركياً قرب الخرج في السعودية، بحسب غلف نيوز.",
+   "source": {
+    "name": "IRGC statement via Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+   }
+  },
+  {
+   "id": "20270102-1618-uae-intercepts-102-projectiles",
+   "time": "2027-01-02T16:18:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "The UAE Defence Ministry says air defences intercepted 21 ballistic missiles, 6 cruise missiles and 75 drones launched from Iran, with 1 Indian national killed and 14 injured.",
+   "ar": "وزارة الدفاع الإماراتية تعلن أن الدفاعات الجوية اعترضت 21 صاروخاً بالستياً و6 صواريخ كروز و75 مسيّرة أُطلقت من إيران، ما أدى إلى مقتل مواطن هندي وإصابة 14 آخرين.",
+   "source": {
+    "name": "UAE Ministry of Defence via Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+   }
+  },
+  {
+   "id": "20270102-1616-irgc-claims-8-vessels-hit",
+   "time": "2027-01-02T16:16:00Z",
+   "theater": "gulf",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards say on Telegram they hit 8 vessels in Gulf waters and near the Strait of Hormuz for ignoring their warnings, per Gulf News.",
+   "ar": "الحرس الثوري الإيراني يقول عبر تلغرام إنه استهدف 8 سفن في مياه الخليج وقرب مضيق هرمز لتجاهلها تحذيراته، بحسب غلف نيوز.",
+   "source": {
+    "name": "IRGC via Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+   }
+  },
+  {
+   "id": "20270102-1610-ratcliffe-chemical-biological",
+   "time": "2027-01-02T16:10:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "CIA Director John Ratcliffe accuses Iran of readying chemical and biological agents for use against US targets in the region, per Gulf News.",
+   "ar": "مدير وكالة الاستخبارات المركزية الأميركية جون راتكليف يتهم إيران بتجهيز عوامل كيميائية وبيولوجية لاستخدامها ضد أهداف أميركية في المنطقة، بحسب غلف نيوز.",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+   }
+  },
+  {
+   "id": "20270102-1606-france-italy-frigates-cyprus",
+   "time": "2027-01-02T16:06:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "President Macron says France is sending the frigate Forbin to the eastern Mediterranean, and Cyprus's government spokesman says Italy is also deploying a frigate.",
+   "ar": "الرئيس ماكرون يعلن أن فرنسا ترسل الفرقاطة «فوربان» إلى شرق المتوسط، والمتحدث باسم الحكومة القبرصية يقول إن إيطاليا تنشر فرقاطة أيضاً.",
+   "source": {
+    "name": "Macron and Cypriot government on X, via Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+   }
+  },
+  {
+   "id": "20270102-1543-caine-1000-targets",
+   "time": "2027-01-02T15:43:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "Joint Chiefs Chairman Gen. Dan Caine says the US plan involved more than 350 missions and sorties, striking more than 1,000 targets in Iran with nearly 1,000 munitions.",
+   "ar": "رئيس هيئة الأركان الأميركية المشتركة الجنرال دان كين يقول إن الخطة الأميركية شملت أكثر من 350 مهمة وطلعة جوية ضربت أكثر من 1000 هدف في إيران بنحو 1000 ذخيرة.",
+   "source": {
+    "name": "IANS",
+    "url": "https://ommcomnews.com/world-news/us-targets-over-1000-sites-in-iran-offensive/"
+   }
+  },
   {
    "id": "20270102-1538-waltz-zero-us-casualties",
    "time": "2027-01-02T15:38:00Z",
@@ -11,6 +83,42 @@
    "source": {
     "name": "CBS News",
     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+   }
+  },
+  {
+   "id": "20270102-1533-cyprus-evacuates-akrotiri",
+   "time": "2027-01-02T15:33:00Z",
+   "theater": "europe",
+   "status": "confirmed",
+   "en": "Cyprus orders a mandatory evacuation of the Akrotiri area after blasts near the British RAF base; the government spokesman says a ballistic missile may have been intercepted.",
+   "ar": "قبرص تأمر بإخلاء إلزامي لمنطقة أكروتيري بعد انفجارات قرب القاعدة الجوية البريطانية، والمتحدث باسم الحكومة يقول إن صاروخاً بالستياً ربما اعتُرض.",
+   "source": {
+    "name": "Euronews",
+    "url": "https://www.euronews.com/2027/01/02/cyprus-evacuates-akrotiri-area-after-blasts-near-raf-base-possible-missile-interception"
+   }
+  },
+  {
+   "id": "20270102-1531-tanajib-gas-plant-targeted",
+   "time": "2027-01-02T15:31:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi Arabia's Defence Ministry says an Iranian attack targeted the Tanajib gas plant, without giving the extent of damage.",
+   "ar": "وزارة الدفاع السعودية تعلن أن هجوماً إيرانياً استهدف معمل غاز تناجيب، من دون تحديد حجم الأضرار.",
+   "source": {
+    "name": "Saudi Ministry of Defence via Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+   }
+  },
+  {
+   "id": "20270102-1512-moab-farsi-island",
+   "time": "2027-01-02T15:12:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Defense Secretary Pete Hegseth confirms the US dropped a GBU-43 MOAB bomb on an IRGC Navy facility on Iran's Farsi Island in the Gulf.",
+   "ar": "وزير الدفاع الأميركي بيت هيغسيث يؤكد أن الولايات المتحدة ألقت قنبلة «أم القنابل» GBU-43 على منشأة لبحرية الحرس الثوري في جزيرة فارسي الإيرانية في الخليج.",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
    }
   },
   {
@@ -83,6 +191,18 @@
    "source": {
     "name": "CBS News",
     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+   }
+  },
+  {
+   "id": "20270102-1339-qassem-will-respond",
+   "time": "2027-01-02T13:39:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Hezbollah leader Naim Qassem says the assassination of commander Bilal Abu Issa 'will not go unanswered', without giving details, MTV reports.",
+   "ar": "الأمين العام لحزب الله نعيم قاسم يقول إن اغتيال القائد بلال أبو عيسى «لن يمرّ من دون ردّ» من دون أن يفصّل، بحسب «أم تي في».",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/en/news/1774069"
    }
   },
   {
@@ -1674,126 +1794,6 @@
    "source": {
     "name": "Reuters via Yahoo News",
     "url": "https://uk.news.yahoo.com/frances-id-agency-suspends-services-151423057.html"
-   }
-  },
-  {
-   "id": "20261231-1533-loyalty-bloc-government-retract",
-   "time": "2026-12-31T15:33:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Hezbollah's Loyalty to the Resistance bloc tells the Salam government to admit its 'mistake' and reverse course, blaming its concessions to US pressure for Israel's escalation in Lebanon.",
-   "ar": "كتلة الوفاء للمقاومة تطالب حكومة سلام بالاعتراف بـ«خطئها» والتراجع عنه، محمّلةً سياسة التنازل أمام الضغوط الأميركية مسؤولية التصعيد الإسرائيلي في لبنان.",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1773335"
-   }
-  },
-  {
-   "id": "20261231-1508-treasury-yield-oil-final-session",
-   "time": "2026-12-31T15:08:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "The US 10-year Treasury yield rises to 5.14% from 5.06% and Brent gains 5.9% to $89.27 a barrel as Wall Street falls on 2026's last trading day over possible new Iran strikes, AP reports.",
-   "ar": "عائد سندات الخزانة الأميركية لعشر سنوات يرتفع إلى 5.14% من 5.06% وبرنت يصعد 5.9% إلى 89.27 دولاراً للبرميل، فيما تتراجع وول ستريت في آخر جلسة من 2026 على وقع احتمال ضربات أميركية جديدة على إيران، بحسب أسوشيتد برس.",
-   "source": {
-    "name": "AP",
-    "url": "https://cp24.com/news/money/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026"
-   }
-  },
-  {
-   "id": "20261231-1435-coalition-houthi-red-sea-mines",
-   "time": "2026-12-31T14:35:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi-led coalition spokesman Turki Al-Maliki says the Houthis have begun laying naval mines along international shipping routes in the southern Red Sea and the coalition has found and removed 26.",
-   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يقول إن الحوثيين بدأوا زرع ألغام بحرية على خطوط الملاحة الدولية في جنوب البحر الأحمر، وإن التحالف رصد 26 لغماً وأزالها.",
-   "source": {
-    "name": "The National",
-    "url": "https://www.thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea/"
-   }
-  },
-  {
-   "id": "20261231-1334-kharkiv-child-killed-truce",
-   "time": "2026-12-31T13:34:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "A Russian Molniya drone struck a family car in Kharkiv on the first full day of the New Year truce, killing a child and injuring his father and another child, Mayor Ihor Terekhov says.",
-   "ar": "مسيّرة روسية من طراز «مولنيا» أصابت سيارة عائلة في خاركيف في أول يوم كامل من هدنة رأس السنة، فقتلت طفلاً وأصابت والده وطفلاً آخر، بحسب رئيس البلدية إيهور تيريخوف.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/"
-   }
-  },
-  {
-   "id": "20261231-1220-iran-official-cnn-wide-war",
-   "time": "2026-12-31T12:20:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "A senior Iranian security official tells CNN that any US attack would trigger a broad regional war, with enemy infrastructure and anything linked to it treated as legitimate targets.",
-   "ar": "مسؤول أمني إيراني رفيع يقول لشبكة CNN إن أي هجوم أميركي سيشعل حرباً إقليمية واسعة، وإن البنى التحتية للعدو وكل ما يرتبط بها ستُعدّ أهدافاً مشروعة.",
-   "source": {
-    "name": "CNN via Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/senior-iranian-official-we-will-inflict-painful-blows-across-region-if-attacked/"
-   }
-  },
-  {
-   "id": "20261231-1203-trump-signs-aviation-safety-law",
-   "time": "2026-12-31T12:03:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "President Trump signs an aviation safety law requiring larger aircraft to carry ADS-B In collision-avoidance equipment by end-2031, responding to the January 2025 Washington midair collision that killed 67 people.",
-   "ar": "الرئيس ترامب يوقّع قانوناً لسلامة الطيران يُلزم الطائرات الكبيرة بتجهيز أنظمة ADS-B In لتفادي التصادم بحلول نهاية 2031، رداً على تصادم واشنطن الجوي في كانون الثاني 2025 الذي أودى بحياة 67 شخصاً.",
-   "source": {
-    "name": "Reuters",
-    "url": "https://www.investing.com/news/stock-market-news/trump-signs-us-aviation-safety-bill-after-fatal-air-collision-5108681"
-   }
-  },
-  {
-   "id": "20261231-1127-pezeshkian-us-rejected-macron-understanding",
-   "time": "2026-12-31T11:27:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iranian President Masoud Pezeshkian says Washington rejected an understanding Iran reached with French President Emmanuel Macron in New York talks, adding Iran had shown considerable flexibility, per Iran International.",
-   "ar": "الرئيس الإيراني مسعود بزشكيان يقول إن واشنطن رفضت تفاهماً توصّلت إليه إيران مع الرئيس الفرنسي إيمانويل ماكرون خلال محادثات نيويورك، مضيفاً أن طهران أبدت مرونة كبيرة، بحسب إيران إنترناشونال.",
-   "source": {
-    "name": "Iran International",
-    "url": "https://www.iranintl.com/en/202612319968"
-   }
-  },
-  {
-   "id": "20261231-1050-dahdah-threat-message",
-   "time": "2026-12-31T10:50:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Judge Naji al-Dahdah, the judicial investigator in the Dahr al-Baidar explosives case, received a threatening message from an unknown number, per MTV Lebanon.",
-   "ar": "المحقق العدلي في ملف متفجرات ضهر البيدر القاضي ناجي الدحداح تلقّى رسالة تهديد من رقم مجهول المصدر، بحسب MTV.",
-   "source": {
-    "name": "MTV Lebanon",
-    "url": "https://www.mtv.com.lb/news/1773284"
-   }
-  },
-  {
-   "id": "20261231-1034-russia-accuses-ukraine-420-truce-violations",
-   "time": "2026-12-31T10:34:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Russia's Defence Ministry accuses Ukraine of 420 violations of the New Year truce, including 257 drone strikes, as both sides complete a 1,400-prisoner swap with 350 each handed over Thursday.",
-   "ar": "وزارة الدفاع الروسية تتّهم أوكرانيا بـ420 خرقاً لهدنة رأس السنة، بينها 257 ضربة بالمسيّرات، فيما يُنجز الطرفان تبادل 1,400 أسير بتسليم 350 من كل جانب الخميس.",
-   "source": {
-    "name": "Reuters via Yahoo News",
-    "url": "https://ca.news.yahoo.com/russia-accuses-ukraine-violating-truce-103438210.html"
-   }
-  },
-  {
-   "id": "20261231-1027-xi-growth-4-6-pct",
-   "time": "2026-12-31T10:27:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "President Xi Jinping says China met its main 2026 goals and expects growth of about 4.6%, within the 4.5% to 5% target, as momentum slowed in October and November.",
-   "ar": "الرئيس شي جين بينغ يقول إن الصين حققت أهدافها الرئيسية لعام 2026 ويتوقع نموًا بنحو 4.6%، ضمن هدف 4.5% إلى 5%، مع تباطؤ الزخم في تشرين الأول وتشرين الثاني.",
-   "source": {
-    "name": "Reuters via SRN News",
-    "url": "https://srnnews.com/xi-says-china-attains-years-major-economic-goals-expects-growth-of-about-4-6/"
    }
   }
  ]
