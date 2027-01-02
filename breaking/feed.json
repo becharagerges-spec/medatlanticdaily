@@ -1,6 +1,42 @@
 {
- "updated": "2027-01-02T11:08:06Z",
+ "updated": "2027-01-02T12:08:35Z",
  "items": [
+  {
+   "id": "20270102-1143-iran-health-ministry-97-killed",
+   "time": "2027-01-02T11:43:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iran's health ministry says Saturday's US and Israeli strikes on Iran killed 97 people and wounded 389.",
+   "ar": "قالت وزارة الصحة الإيرانية إنّ الضربات الأميركية والإسرائيلية على إيران يوم السبت أدّت إلى مقتل 97 شخصاً وإصابة 389 آخرين.",
+   "source": {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds"
+   }
+  },
+  {
+   "id": "20270102-1142-kuwait-airport-explosions",
+   "time": "2027-01-02T11:42:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "Fresh explosions are heard near Kuwait's international airport after an attack alert; Kuwait's army says its air defences are intercepting new missile attacks, AFP reports.",
+   "ar": "سُمع دويّ انفجارات جديدة قرب مطار الكويت الدولي بعد إنذار من هجمات، وقالت رئاسة الأركان الكويتية إنّ الدفاعات الجوية تتصدّى لهجمات صاروخية جديدة، بحسب وكالة الصحافة الفرنسية.",
+   "source": {
+    "name": "AFP via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/new-explosions-heard-near-kuwait-airport-after-alert/"
+   }
+  },
+  {
+   "id": "20270102-1105-us-embassy-doha-drone",
+   "time": "2027-01-02T11:05:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "Qatar's Interior Ministry says a drone targeted the US embassy building in Doha, causing material damage with no injuries reported.",
+   "ar": "قالت وزارة الداخلية القطرية إنّ طائرة مسيّرة استهدفت مبنى السفارة الأميركية في الدوحة، ما ألحق أضراراً مادية من دون تسجيل إصابات.",
+   "source": {
+    "name": "QNA via Gulf Times",
+    "url": "https://www.gulf-times.com/article/741331/qatar/ministry-of-interior-us-embassy-building-in-doha-targeted-by-drone-no-injuries-reported"
+   }
+  },
   {
    "id": "20270102-1103-eu-leaders-urge-restraint",
    "time": "2027-01-02T11:03:00Z",
@@ -23,6 +59,18 @@
    "source": {
     "name": "IRGC spokesman via L'Orient Today",
     "url": "https://today.lorientlejour.com/article/1559357/us-israel-strike-iran-explosions-heard-in-tehran-isfahan-and-mashhad-live.html"
+   }
+  },
+  {
+   "id": "20270102-1045-qatar-suspends-maritime",
+   "time": "2027-01-02T10:45:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "Qatar's Transport Ministry suspends sailing and all maritime activity in the country until further notice amid the Iranian attacks.",
+   "ar": "علّقت وزارة المواصلات القطرية الإبحار وجميع الأنشطة البحرية في البلاد حتى إشعار آخر، في ظلّ الهجمات الإيرانية.",
+   "source": {
+    "name": "The Peninsula",
+    "url": "https://thepeninsulaqatar.com/article/02/01/2027/transport-ministry-temporarily-suspends-sailing-and-maritime-activities"
    }
   },
   {
@@ -1741,54 +1789,6 @@
    "ar": "محضر اجتماع الاحتياطي الفيدرالي في كانون الأول يُظهر أن معظم المسؤولين تقريباً يتوقعون مزيداً من رفع الفائدة بعد زيادة ربع نقطة إلى 4.00-4.25%، فيما أيّد اثنان رفعاً بنصف نقطة.",
    "source": {
     "name": "Reuters"
-   }
-  },
-  {
-   "id": "20261230-1745-houthi-projectile-mawsim-jazan",
-   "time": "2026-12-30T17:45:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi-led coalition spokesman Maj. Gen. Turki Al-Maliki says a Houthi projectile landed in the Al-Mawsim area of Jazan on Wednesday and authorities are assessing possible damage.",
-   "ar": "المتحدث باسم التحالف بقيادة السعودية اللواء تركي المالكي يقول إن مقذوفًا أطلقه الحوثيون سقط في منطقة الموسم بجازان الأربعاء، والجهات المختصة تقيّم الأضرار المحتملة.",
-   "source": {
-    "name": "Arab News",
-    "url": "https://www.arabnews.com/saudi-arabia/houthi-projectile-lands-in-saudi-arabias-jazan-region-coalition-says-3018322"
-   }
-  },
-  {
-   "id": "20261230-1714-eisenkot-security-concept-140-days",
-   "time": "2026-12-30T17:14:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Prime Minister Eisenkot says he will present a new national security concept to the government within 140 days, adding that the war's goals have not been reached and the war has not ended.",
-   "ar": "رئيس الوزراء الإسرائيلي آيزنكوت يقول إنه سيعرض على الحكومة مفهومًا جديدًا للأمن القومي خلال 140 يومًا، مضيفًا أن أهداف الحرب لم تتحقق بعد وأن الحرب لم تنتهِ.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-vows-new-national-security-concept-in-140-days-notes-war-goals-still-unattained/"
-   }
-  },
-  {
-   "id": "20261230-1558-houthis-claim-four-saudi-sites",
-   "time": "2026-12-30T15:58:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Yemen's Houthis say they attacked a Riyadh power station, Jeddah port, Jazan Economic Port and Abha International Airport; there is no immediate Saudi confirmation, Reuters reports.",
-   "ar": "الحوثيون في اليمن يقولون إنهم هاجموا محطة كهرباء في الرياض وميناء جدة وميناء جازان الاقتصادي ومطار أبها الدولي، ولا تأكيد سعوديًا فوريًا، بحسب رويترز.",
-   "source": {
-    "name": "Reuters via Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/yemens-houthis-claim-to-have-attacked-four-sites-across-saudi-arabia/"
-   }
-  },
-  {
-   "id": "20261230-1512-hezbollah-axis-vows-response-sharaf",
-   "time": "2026-12-30T15:12:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "A senior Hezbollah official tells Middle East Eye that 'axis of resistance' members decided Israel's killing of military chief of staff Mohammad Ali Sharaf 'will not go without a response'.",
-   "ar": "مسؤول رفيع في حزب الله يقول لموقع ميدل إيست آي إن أطراف «محور المقاومة» قرّروا أن اغتيال إسرائيل لرئيس أركانه العسكري محمد علي شرف «لن يمرّ من دون ردّ».",
-   "source": {
-    "name": "Middle East Eye",
-    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanon-braces-turbulent-new-year-hezbollah-stand-collides-israeli"
    }
   }
  ]
