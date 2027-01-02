@@ -1,6 +1,30 @@
 {
- "updated": "2027-01-02T05:08:11Z",
+ "updated": "2027-01-02T06:08:15Z",
  "items": [
+  {
+   "id": "20270102-0542-idf-lebanon-severe-response",
+   "time": "2027-01-02T05:42:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "An Israeli military official says any violation of the security agreement with Lebanon will meet a severe response and that the army is prepared for a multi-front scenario, per Arab News.",
+   "ar": "مسؤول عسكري إسرائيلي يقول إن أي خرق للاتفاق الأمني مع لبنان سيُقابل بردّ قاسٍ وإن الجيش مستعد لسيناريو متعدد الجبهات، بحسب عرب نيوز.",
+   "source": {
+    "name": "Arab News",
+    "url": "https://www.arabnews.com/middle-east/any-attack-from-lebanon-will-be-met-with-severe-response-israeli-military-official-3018551"
+   }
+  },
+  {
+   "id": "20270102-0524-irgc-tanker-docking-ban",
+   "time": "2027-01-02T05:24:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "Iran's Revolutionary Guards ban oil tankers from docking at terminals in the Gulf and the Gulf of Oman from 5 pm Tehran time on Saturday, warning defiant terminals become legitimate targets.",
+   "ar": "الحرس الثوري الإيراني يحظر رسوّ ناقلات النفط في محطات الخليج وبحر عُمان اعتباراً من الساعة 5 مساء السبت بتوقيت طهران، محذّراً من أن المحطات المخالفة ستصبح أهدافاً مشروعة.",
+   "source": {
+    "name": "Fars news agency via Türkiye Today",
+    "url": "https://www.turkiyetoday.com/region/irgc-bans-tanker-docking-at-gulf-oman-sea-terminals-after-renewed-us-israeli-attacks-3235711"
+   }
+  },
   {
    "id": "20270102-0458-wti-weekend-trading-jump",
    "time": "2027-01-02T04:58:00Z",
@@ -23,6 +47,18 @@
    "source": {
     "name": "Dubai Media Office",
     "url": "https://www.dubaieye1038.com/news/local/one-dead-2-injured-in-fallen-debris-incident-in-dubais-nad-al-sheba/"
+   }
+  },
+  {
+   "id": "20270102-0449-iran-emergency-unsc-request",
+   "time": "2027-01-02T04:49:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iran's UN mission says Tehran sent an urgent letter to the Security Council president and the caretaker Secretary-General requesting an emergency council meeting over the US-Israeli strikes.",
+   "ar": "البعثة الإيرانية لدى الأمم المتحدة تقول إن طهران وجّهت رسالة عاجلة إلى رئيس مجلس الأمن والأمين العام بالوكالة تطلب فيها عقد جلسة طارئة للمجلس بشأن الضربات الأميركية الإسرائيلية.",
+   "source": {
+    "name": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-calls-emergency-un-security-council-meet-address-aggression"
    }
   },
   {
@@ -83,6 +119,18 @@
    "source": {
     "name": "US Central Command via The Jerusalem Post",
     "url": "https://www.jpost.com/middle-east/article-920077"
+   }
+  },
+  {
+   "id": "20270102-0231-south-lebanon-evacuations",
+   "time": "2027-01-02T02:31:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Residents of south Lebanon begin leaving over fears Hezbollah could join Iran's attacks on Israel and draw an Israeli response, The Jerusalem Post reports, citing Lebanese media.",
+   "ar": "سكان في جنوب لبنان يبدأون بالنزوح خشية انضمام حزب الله إلى الهجمات الإيرانية على إسرائيل واستدراج ردّ إسرائيلي، بحسب جيروزاليم بوست نقلاً عن وسائل إعلام لبنانية.",
+   "source": {
+    "name": "The Jerusalem Post",
+    "url": "https://www.jpost.com/middle-east/article-920082"
    }
   },
   {
@@ -1528,30 +1576,6 @@
    "source": {
     "name": "National News Agency via L'Orient Today",
     "url": "https://today.lorientlejour.com/article/1559200/several-roads-blocked-by-hezbollah-supporters-in-beirut-this-morning-then-reopened.html"
-   }
-  },
-  {
-   "id": "20261230-0559-russia-bombers-kh101-launch-ukraine",
-   "time": "2026-12-30T05:59:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Ukraine's Air Force says six Russian Tu-95MS and Tu-160 strategic bombers launched Kh-101 cruise missiles at Ukraine on Wednesday morning, hours before the New Year truce.",
-   "ar": "سلاح الجو الأوكراني يقول إن ست قاذفات استراتيجية روسية من طرازي Tu-95MS وTu-160 أطلقت صواريخ كروز Kh-101 على أوكرانيا صباح الأربعاء، قبل ساعات من هدنة رأس السنة.",
-   "source": {
-    "name": "Ukrainian Air Force via Censor.net",
-    "url": "https://censor.net/en/news/4041271/russia-has-deployed-tu-95ms-and-tu-160-strategic-bombers-they-reached-their-launch-lines-at-07-00"
-   }
-  },
-  {
-   "id": "20261230-0557-irgc-two-tankers-mines-overnight",
-   "time": "2026-12-30T05:57:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards say two oil tankers using routes Tehran calls unauthorised hit mines overnight, one near Oman's Musandam Peninsula and one in western Hormuz, causing explosions and fires, per Trend.",
-   "ar": "الحرس الثوري الإيراني يقول إن ناقلتَي نفط سلكتا مسارات تعتبرها طهران غير مرخّصة اصطدمتا بألغام ليلاً، واحدة قرب شبه جزيرة مسندم العُمانية وأخرى غرب هرمز، ما تسبّب بانفجارات وحرائق، بحسب «ترند».",
-   "source": {
-    "name": "Trend",
-    "url": "https://www.trend.az/iran/4262798.html"
    }
   }
  ]
