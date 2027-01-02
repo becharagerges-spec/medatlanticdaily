@@ -1,6 +1,54 @@
 {
- "updated": "2027-01-02T07:08:38Z",
+ "updated": "2027-01-02T08:08:00Z",
  "items": [
+  {
+   "id": "20270102-0739-irgc-claims-fifth-fleet-bahrain",
+   "time": "2027-01-02T07:39:00Z",
+   "theater": "gulf",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards claim they 'devastated' US Fifth Fleet infrastructure in Bahrain and radar sites in Oman, per Tasnim; Bahrain, Oman and the US have not confirmed.",
+   "ar": "الحرس الثوري الإيراني يزعم أنه «دمّر» منشآت للأسطول الخامس الأميركي في البحرين ومواقع رادار في عُمان، بحسب وكالة تسنيم؛ ولم تؤكد البحرين وعُمان والولايات المتحدة ذلك.",
+   "source": {
+    "name": "Tasnim via CBS News",
+    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+   }
+  },
+  {
+   "id": "20270102-0723-iaea-fordow-no-radiation",
+   "time": "2027-01-02T07:23:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "The IAEA says Iran reported that the Fordow nuclear facility was subjected to aerial and missile attacks, with no increase in off-site radiation levels reported.",
+   "ar": "الوكالة الدولية للطاقة الذرية تقول إن إيران أبلغتها بتعرّض منشأة فوردو النووية لهجمات جوية وصاروخية، من دون الإبلاغ عن أي ارتفاع في مستويات الإشعاع خارج الموقع.",
+   "source": {
+    "name": "IAEA via CBS News",
+    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+   }
+  },
+  {
+   "id": "20270102-0705-us-intel-iran-chemical-warheads",
+   "time": "2027-01-02T07:05:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "CIA Director John Ratcliffe and Director of National Intelligence Jay Clayton say in a joint statement that Iran accelerated efforts to develop chemical weapons-filled warheads, AP reports.",
+   "ar": "مدير وكالة الاستخبارات المركزية جون راتكليف ومدير الاستخبارات الوطنية جاي كلايتون يقولان في بيان مشترك إن إيران سرّعت جهودها لتطوير رؤوس حربية محمّلة بأسلحة كيميائية، بحسب أسوشيتد برس.",
+   "source": {
+    "name": "AP via CBS News",
+    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+   }
+  },
+  {
+   "id": "20270102-0701-pezeshkian-crushing-response",
+   "time": "2027-01-02T07:01:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iranian President Masoud Pezeshkian says Iran's response to the US and Israeli strikes will be 'crushing', Iranian state media reports.",
+   "ar": "الرئيس الإيراني مسعود بزشكيان يقول إن ردّ إيران على الضربات الأميركية والإسرائيلية سيكون «ساحقاً»، بحسب وسائل الإعلام الرسمية الإيرانية.",
+   "source": {
+    "name": "Iranian state media via CBS News",
+    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+   }
+  },
   {
    "id": "20270102-0641-saudia-cancels-gulf-flights",
    "time": "2027-01-02T06:41:00Z",
@@ -155,6 +203,18 @@
    "source": {
     "name": "Ukrainian Air Force via UNN",
     "url": "https://unn.ua/en/news/the-ceasefire-is-over-russia-attacked-ukraine-with-missiles-and-a-hundred-drones-how-many-were-destroyed"
+   }
+  },
+  {
+   "id": "20270102-0431-emirates-suspends-dubai-checkin",
+   "time": "2027-01-02T04:31:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "Emirates suspends check-in for all passengers departing Dubai and cancels 23 departures to 20 destinations as the UAE partly closes its airspace.",
+   "ar": "طيران الإمارات تعلّق إجراءات السفر لجميع المغادرين من دبي وتلغي 23 رحلة إلى 20 وجهة، فيما تغلق الإمارات مجالها الجوي جزئياً.",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/business/aviation/emirates-suspends-dubai-check-in-cancels-23-flights-as-iran-war-escalates-full-list-1.500803107"
    }
   },
   {
@@ -1684,18 +1744,6 @@
    "source": {
     "name": "Reuters via Iran International",
     "url": "https://www.iranintl.com/en/202612307931"
-   }
-  },
-  {
-   "id": "20261230-0740-beirut-roads-blocked-wednesday",
-   "time": "2026-12-30T07:40:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Hezbollah supporters blocked Beirut's Ring Bridge, Bechara al-Khoury and Salim Salam roads with burning tyres on Wednesday morning in protest at government decisions, Lebanon's National News Agency reports.",
-   "ar": "مناصرو حزب الله قطعوا صباح الأربعاء جسر الرينغ وطريقَي بشارة الخوري وسليم سلام في بيروت بالإطارات المشتعلة احتجاجاً على قرارات الحكومة، بحسب الوكالة الوطنية للإعلام.",
-   "source": {
-    "name": "National News Agency via L'Orient Today",
-    "url": "https://today.lorientlejour.com/article/1559200/several-roads-blocked-by-hezbollah-supporters-in-beirut-this-morning-then-reopened.html"
    }
   }
  ]
