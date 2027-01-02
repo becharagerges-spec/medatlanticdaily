@@ -1,6 +1,30 @@
 {
- "updated": "2027-01-02T04:07:41Z",
+ "updated": "2027-01-02T05:08:11Z",
  "items": [
+  {
+   "id": "20270102-0458-wti-weekend-trading-jump",
+   "time": "2027-01-02T04:58:00Z",
+   "theater": "markets",
+   "status": "confirmed",
+   "en": "US WTI crude futures rise nearly 8% in weekend trading on IG's platform after the US-Israeli strikes on Iran, Reuters reports; Brent last closed at $90.33 a barrel.",
+   "ar": "ارتفعت عقود خام غرب تكساس الأميركي نحو 8% في تداولات نهاية الأسبوع على منصة IG بعد الضربات الأميركية الإسرائيلية على إيران، بحسب رويترز، فيما أقفل برنت آخر مرة عند 90.33 دولاراً للبرميل.",
+   "source": {
+    "name": "Reuters via Business Standard",
+    "url": "https://www.business-standard.com/amp/markets/commodities/oil-prices-jump-8-as-us-israel-strikes-on-iran-raise-supply-concerns-127010200160_1.html"
+   }
+  },
+  {
+   "id": "20270102-0457-dubai-debris-one-killed",
+   "time": "2027-01-02T04:57:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "Dubai Media Office says debris from an air defence interception fell on a building in Nad Al Sheba, killing an Indian national and injuring 2 others, amid Iranian attacks.",
+   "ar": "أعلن المكتب الإعلامي لحكومة دبي أن حطام اعتراض جوي سقط على مبنى في منطقة ند الشبا، ما أدى إلى مقتل مواطن هندي وإصابة شخصين آخرين، وسط هجمات إيرانية.",
+   "source": {
+    "name": "Dubai Media Office",
+    "url": "https://www.dubaieye1038.com/news/local/one-dead-2-injured-in-fallen-debris-incident-in-dubais-nad-al-sheba/"
+   }
+  },
   {
    "id": "20270102-0321-fordow-hit",
    "time": "2027-01-02T03:21:00Z",
@@ -119,6 +143,30 @@
    "source": {
     "name": "Reuters via ABC News (Australia)",
     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+   }
+  },
+  {
+   "id": "20270102-0120-salam-shield-lebanon",
+   "time": "2027-01-02T01:20:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Prime Minister Nawaf Salam says on X that Lebanon has paid a heavy price for being dragged into wars it did not choose and urges unity to shield it from the Iran war.",
+   "ar": "قال رئيس الحكومة نواف سلام على منصة إكس إن لبنان دفع ثمناً باهظاً لجرّه إلى حروب لم يخترها، ودعا إلى الوحدة لتحييده عن مخاطر الحرب على إيران.",
+   "source": {
+    "name": "AFP via Naharnet",
+    "url": "https://www.naharnet.com/stories/en/324777-salam-calls-for-shielding-lebanon-as-war-on-iran-renews"
+   }
+  },
+  {
+   "id": "20270102-0110-karbala-airstrike-four-killed",
+   "time": "2027-01-02T01:10:00Z",
+   "theater": "iraq",
+   "status": "reported",
+   "en": "An airstrike in Iraq's Karbala kills 4 people and hits residential buildings, after strikes on Popular Mobilisation Forces sites including one near the Imam Hussein shrine, per Iraq's Al Sumaria TV.",
+   "ar": "أسفرت غارة جوية على كربلاء في العراق عن مقتل 4 أشخاص وأصابت مبانيَ سكنية، بعد ضربات على مواقع للحشد الشعبي بينها موقع قرب مرقد الإمام الحسين، بحسب قناة السومرية العراقية.",
+   "source": {
+    "name": "Al Sumaria via APA",
+    "url": "https://en.apa.az/asia/four-killed-in-airstrike-on-iraqs-karbala-545726"
    }
   },
   {
@@ -1504,18 +1552,6 @@
    "source": {
     "name": "Trend",
     "url": "https://www.trend.az/iran/4262798.html"
-   }
-  },
-  {
-   "id": "20261230-0412-abz-araghchi-call",
-   "time": "2026-12-30T04:12:00Z",
-   "theater": "gulf",
-   "status": "confirmed",
-   "en": "UAE Foreign Minister Sheikh Abdullah bin Zayed and Iranian Foreign Minister Abbas Araghchi discuss regional developments by phone, with the UAE reaffirming support for regional security and peace, WAM reports.",
-   "ar": "وزير الخارجية الإماراتي الشيخ عبدالله بن زايد ونظيره الإيراني عباس عراقجي يبحثان هاتفياً تطورات المنطقة، والإمارات تؤكد دعمها لأمن المنطقة وجهود السلام، بحسب وكالة «وام».",
-   "source": {
-    "name": "WAM via The National",
-    "url": "https://www.thenationalnews.com/news/uae/2026/12/30/sheikh-abdullah-bin-zayed-urges-peace-in-call-with-iranian-foreign-minister/"
    }
   }
  ]
