@@ -1,6 +1,30 @@
 {
- "updated": "2027-01-02T14:08:29Z",
+ "updated": "2027-01-02T15:08:43Z",
  "items": [
+  {
+   "id": "20270102-1444-trump-democrats-iran-hope",
+   "time": "2027-01-02T14:44:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "President Trump tells a Mar-a-Lago news conference that Democrats' pledge to end the Iran war gives Tehran 'hope', its 'single greatest weapon', adding: 'We're not dropping any war.'",
+   "ar": "الرئيس ترامب يقول في مؤتمر صحافي في مارالاغو إن تعهّد الديمقراطيين بإنهاء الحرب على إيران يمنح طهران «الأمل»، وهو «أعظم سلاح» لديها، مضيفاً: «لن نتخلى عن أي حرب».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/trump-democrats-opposition-to-war-gives-iran-its-single-greatest-weapon-hope/"
+   }
+  },
+  {
+   "id": "20270102-1440-trump-iran-attacking-modestly",
+   "time": "2027-01-02T14:40:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "President Trump says Iran has killed thousands of Americans over five decades and is attacking 5 regional countries only 'somewhat modestly' because its regime has been significantly degraded.",
+   "ar": "الرئيس ترامب يقول إن إيران قتلت آلاف الأميركيين على مدى خمسة عقود، وإنها تهاجم 5 دول في المنطقة «بشكل متواضع نوعاً ما» لأن نظامها أُضعف بشكل كبير.",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/trump-the-us-has-been-irans-number-one-target-it-has-killed-thousands-of-americans/"
+   }
+  },
   {
    "id": "20270102-1350-abdollahi-vows-retaliation",
    "time": "2027-01-02T13:50:00Z",
@@ -35,6 +59,18 @@
    "source": {
     "name": "CBS News",
     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+   }
+  },
+  {
+   "id": "20270102-1310-alborz-car-factory-27-killed",
+   "time": "2027-01-02T13:10:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "A deputy governor of Iran's Alborz province tells Mizan that US and Israeli strikes on the Mammut Khodro car factory killed at least 27 workers and engineers and injured more than 60.",
+   "ar": "نائب محافظ ألبرز الإيرانية يقول لموقع «ميزان» إن الضربات الأميركية والإسرائيلية على مصنع «ماموت خودرو» للسيارات قتلت 27 عاملاً ومهندساً على الأقل وأصابت أكثر من 60.",
+   "source": {
+    "name": "AFP via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/iran-says-us-israeli-strikes-hit-car-factory-killing-27"
    }
   },
   {
@@ -162,11 +198,11 @@
    "time": "2027-01-02T11:43:00Z",
    "theater": "iran",
    "status": "confirmed",
-   "en": "Iran's health ministry says Saturday's US and Israeli strikes on Iran killed 97 people and wounded 389.",
-   "ar": "قالت وزارة الصحة الإيرانية إنّ الضربات الأميركية والإسرائيلية على إيران يوم السبت أدّت إلى مقتل 97 شخصاً وإصابة 389 آخرين.",
+   "en": "Iran's health ministry emergency chief Jafar Miadfar tells state TV the renewed US and Israeli strikes have killed 161 people and injured 765.",
+   "ar": "رئيس منظمة الطوارئ في وزارة الصحة الإيرانية جعفر ميادفر يقول للتلفزيون الرسمي إن الضربات الأميركية والإسرائيلية المتجددة قتلت 161 شخصاً وأصابت 765.",
    "source": {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds"
+    "name": "AFP via Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/iranian-health-official-says-161-killed-765-injured-in-strikes-so-far/"
    }
   },
   {
@@ -263,6 +299,18 @@
    "source": {
     "name": "Gulf News",
     "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+   }
+  },
+  {
+   "id": "20270102-1036-araghchi-khamenei-alive",
+   "time": "2027-01-02T10:36:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Foreign Minister Abbas Araghchi has told regional leaders that Supreme Leader Mojtaba Khamenei is alive, The Guardian reports, as Israeli sources say he was killed in an overnight strike.",
+   "ar": "وزير الخارجية الإيراني عباس عراقجي أبلغ قادة المنطقة أن المرشد مجتبى خامنئي على قيد الحياة، بحسب «الغارديان»، فيما تقول مصادر إسرائيلية إنه قُتل في غارة ليلية.",
+   "source": {
+    "name": "The Guardian via Report.az",
+    "url": "https://report.az/en/other-countries/araghchi-denies-reports-of-mojtaba-khamenei-s-death"
    }
   },
   {
@@ -1746,54 +1794,6 @@
    "source": {
     "name": "The New York Times via The Jerusalem Post",
     "url": "https://www.jpost.com/middle-east/iran-news/article-919906"
-   }
-  },
-  {
-   "id": "20261231-0713-iran-army-seven-tankers-mines",
-   "time": "2026-12-31T07:13:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's army says 13 ships hit naval mines in a zone it bars east of the Strait of Hormuz over two nights, 7 of them catching fire from late Wednesday; the claim is unverified, AFP reports.",
-   "ar": "أعلن الجيش الإيراني أن 13 سفينة اصطدمت بألغام بحرية في منطقة يحظرها شرق مضيق هرمز خلال ليلتين، اشتعلت النار في 7 منها منذ ليل الأربعاء؛ والرواية غير مؤكدة، وفق فرانس برس.",
-   "source": {
-    "name": "AFP via African Insider",
-    "url": "https://www.africaninsider.com/world/iran-says-13-ships-hit-mines-near-hormuz-past-two-nigh/"
-   }
-  },
-  {
-   "id": "20261231-0604-iraq-pm-factions-weapons-pledge",
-   "time": "2026-12-31T06:04:00Z",
-   "theater": "iraq",
-   "status": "reported",
-   "en": "Iraqi Prime Minister Ali Al Zaidi welcomes pledges by four Iran-backed factions, including Kataib Hezbollah and Nujaba, to bring their weapons under state control by 30 June 2027, per The National.",
-   "ar": "رئيس الوزراء العراقي علي الزيدي يرحّب بتعهّد أربعة فصائل مدعومة من إيران، بينها كتائب حزب الله والنجباء، بحصر سلاحها بيد الدولة بحلول 30 حزيران 2027، بحسب ذا ناشونال.",
-   "source": {
-    "name": "The National",
-    "url": "https://www.thenationalnews.com/news/gulf/2026/12/31/iraq-pm-welcomes-iran-backed-groups-pledge-to-surrender-weapons-to-state/"
-   }
-  },
-  {
-   "id": "20261231-0600-lme-copper-jumps-8pct",
-   "time": "2026-12-31T06:00:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Three-month copper on the London Metal Exchange jumps as much as 8.1% to $12,974.50 a tonne after President Trump's new tariff on refined copper imports.",
-   "ar": "النحاس لثلاثة أشهر في بورصة لندن للمعادن يقفز بنسبة تصل إلى 8.1% إلى 12,974.50 دولاراً للطن بعد الرسوم الجمركية الجديدة التي فرضها الرئيس ترامب على واردات النحاس المكرّر.",
-   "source": {
-    "name": "The National",
-    "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/"
-   }
-  },
-  {
-   "id": "20261231-0450-hamra-bdl-road-blocked",
-   "time": "2026-12-31T04:50:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Hezbollah supporters block roads to the Banque du Liban on Beirut's Hamra Street and several downtown intersections on Thursday, with army soldiers guarding the bank, the National News Agency reports.",
-   "ar": "قطع مناصرون لحزب الله الطرق المؤدية إلى مصرف لبنان في شارع الحمرا وعدداً من تقاطعات وسط بيروت الخميس، فيما انتشر عناصر من الجيش لحماية المصرف، وفق الوكالة الوطنية للإعلام.",
-   "source": {
-    "name": "National News Agency, per Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank"
    }
   }
  ]
