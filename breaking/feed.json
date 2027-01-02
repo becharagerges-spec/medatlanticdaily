@@ -1,6 +1,90 @@
 {
- "updated": "2027-01-02T12:08:35Z",
+ "updated": "2027-01-02T13:07:31Z",
  "items": [
+  {
+   "id": "20270102-1246-strikes-agreed-florida-talks",
+   "time": "2027-01-02T12:46:00Z",
+   "theater": "israel",
+   "status": "reported",
+   "en": "An Israeli government spokesman says the US and Israel agreed on the Iran strikes during Prime Minister Eisenkot's Florida talks with Trump, and it is too early to say if the strike on Iran's supreme leader succeeded.",
+   "ar": "متحدث باسم الحكومة الإسرائيلية يقول إن الولايات المتحدة وإسرائيل اتفقتا على الضربات ضد إيران خلال محادثات رئيس الوزراء آيزنكوت مع ترامب في فلوريدا، وإن من المبكر الجزم بنجاح استهداف المرشد الإيراني.",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+   }
+  },
+  {
+   "id": "20270102-1239-kataib-hezbollah-undecided",
+   "time": "2027-01-02T12:39:00Z",
+   "theater": "iraq",
+   "status": "reported",
+   "en": "Kataib Hezbollah leader Ahmad al-Hamidawi says the Iraqi group has not yet decided whether to join the war, per Gulf News.",
+   "ar": "قائد «كتائب حزب الله» أحمد الحميداوي يقول إن الفصيل العراقي لم يقرر بعد ما إذا كان سينضم إلى الحرب، بحسب «غلف نيوز».",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+   }
+  },
+  {
+   "id": "20270102-1235-russia-condemns-strikes",
+   "time": "2027-01-02T12:35:00Z",
+   "theater": "russia",
+   "status": "reported",
+   "en": "Russia's Foreign Ministry condemns the US and Israeli strikes on Iran and warns of a 'devastating, large-scale war', per Gulf News.",
+   "ar": "وزارة الخارجية الروسية تدين الضربات الأميركية والإسرائيلية على إيران وتحذّر من «حرب مدمّرة واسعة النطاق»، بحسب «غلف نيوز».",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+   }
+  },
+  {
+   "id": "20270102-1230-tanker-hit-gulf-of-oman",
+   "time": "2027-01-02T12:30:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "UKMTO says a tanker was hit by 2 projectiles in the Gulf of Oman about 44 nautical miles northwest of Mina Al Fahal, with smoke in its accommodation block and all crew safe.",
+   "ar": "هيئة عمليات التجارة البحرية البريطانية تفيد بإصابة ناقلة بمقذوفين في خليج عُمان على بعد نحو 44 ميلاً بحرياً شمال غرب ميناء الفحل، مع تصاعد دخان في مكان إقامة الطاقم وسلامة جميع أفراده.",
+   "source": {
+    "name": "UKMTO via Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+   }
+  },
+  {
+   "id": "20270102-1224-salam-calls-aoun-berri",
+   "time": "2027-01-02T12:24:00Z",
+   "theater": "lebanon",
+   "status": "reported",
+   "en": "Prime Minister Nawaf Salam holds calls with President Joseph Aoun, Speaker Nabih Berri and ministers on shielding Lebanon from the regional war, MTV reports.",
+   "ar": "رئيس الحكومة نواف سلام يجري اتصالات مع رئيس الجمهورية جوزاف عون ورئيس مجلس النواب نبيه بري والوزراء المعنيين لحماية لبنان من تداعيات الحرب الإقليمية، بحسب «أم تي في».",
+   "source": {
+    "name": "MTV Lebanon",
+    "url": "https://www.mtv.com.lb/en/news/1773957"
+   }
+  },
+  {
+   "id": "20270102-1220-macron-strikes-must-cease",
+   "time": "2027-01-02T12:20:00Z",
+   "theater": "europe",
+   "status": "reported",
+   "en": "French President Emmanuel Macron says the strikes on Iran 'must swiftly cease' and calls on Iran to negotiate on its nuclear programme, per Gulf News.",
+   "ar": "الرئيس الفرنسي إيمانويل ماكرون يقول إن الضربات على إيران «يجب أن تتوقف سريعاً»، ويدعو طهران إلى التفاوض بشأن برنامجها النووي، بحسب «غلف نيوز».",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+   }
+  },
+  {
+   "id": "20270102-1208-riyadh-debris-12-killed",
+   "time": "2027-01-02T12:08:00Z",
+   "theater": "saudi",
+   "status": "confirmed",
+   "en": "Saudi Civil Defence says debris from the interception of 2 Iranian ballistic missiles fell on civilian facilities in Riyadh, killing 12 people and injuring 13.",
+   "ar": "الدفاع المدني السعودي يعلن أن شظايا اعتراض صاروخين باليستيين إيرانيين سقطت على منشآت مدنية في الرياض، ما أدى إلى مقتل 12 شخصاً وإصابة 13.",
+   "source": {
+    "name": "Saudi Civil Defence via Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+   }
+  },
   {
    "id": "20270102-1143-iran-health-ministry-97-killed",
    "time": "2027-01-02T11:43:00Z",
@@ -23,6 +107,30 @@
    "source": {
     "name": "AFP via Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/new-explosions-heard-near-kuwait-airport-after-alert/"
+   }
+  },
+  {
+   "id": "20270102-1128-idf-natanz-strike",
+   "time": "2027-01-02T11:28:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Israel's army says it is conducting an extensive strike on Iran's Natanz nuclear site.",
+   "ar": "الجيش الإسرائيلي يقول إنه ينفّذ ضربة واسعة على موقع نطنز النووي الإيراني.",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+   }
+  },
+  {
+   "id": "20270102-1120-kuwait-3-killed",
+   "time": "2027-01-02T11:20:00Z",
+   "theater": "gulf",
+   "status": "reported",
+   "en": "Kuwait says 3 people were killed and 3 injured in attacks on infrastructure and residential areas, per Gulf News.",
+   "ar": "الكويت تعلن مقتل 3 أشخاص وإصابة 3 آخرين في هجمات استهدفت منشآت بنى تحتية ومناطق سكنية، بحسب «غلف نيوز».",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
    }
   },
   {
@@ -71,6 +179,18 @@
    "source": {
     "name": "The Peninsula",
     "url": "https://thepeninsulaqatar.com/article/02/01/2027/transport-ministry-temporarily-suspends-sailing-and-maritime-activities"
+   }
+  },
+  {
+   "id": "20270102-1043-ali-bagheri-killed",
+   "time": "2027-01-02T10:43:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran confirms former acting foreign minister Ali Bagheri was killed in the US and Israeli strikes, per Gulf News.",
+   "ar": "إيران تؤكد مقتل وزير الخارجية بالوكالة السابق علي باقري في الضربات الأميركية والإسرائيلية، بحسب «غلف نيوز».",
+   "source": {
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
    }
   },
   {
@@ -244,10 +364,11 @@
    "time": "2027-01-02T07:51:00Z",
    "theater": "saudi",
    "status": "confirmed",
-   "en": "The US embassy in Riyadh was hit by drones, Western diplomats tell AFP; AP later reports officials saying the embassy is on fire, with no immediate word on casualties.",
-   "ar": "أصيبت السفارة الأميركية في الرياض بطائرات مسيّرة، بحسب دبلوماسيين غربيين لوكالة فرانس برس، ثم نقلت أسوشييتد برس عن مسؤولين أن النار تشتعل في السفارة، من دون معلومات فورية عن إصابات.",
+   "en": "Saudi Defence Ministry spokesman Turki Al-Maliki confirms 2 Iranian drones hit the US embassy in Riyadh, causing a fire, with no injuries or deaths reported.",
+   "ar": "المتحدث باسم وزارة الدفاع السعودية تركي المالكي يؤكد أن مسيّرتين إيرانيتين أصابتا السفارة الأميركية في الرياض وتسببتا بحريق، من دون تسجيل إصابات أو وفيات.",
    "source": {
-    "name": "AFP, AP"
+    "name": "Saudi Defence Ministry via Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
    }
   },
   {
@@ -1673,122 +1794,6 @@
    "source": {
     "name": "Reuters",
     "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html"
-   }
-  },
-  {
-   "id": "20261231-0201-trump-aides-split-iran",
-   "time": "2026-12-31T02:01:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "Trump's aides are split between limited defensive strikes on Iran while keeping the naval blockade and a return to major combat operations, per the Wall Street Journal.",
-   "ar": "مساعدو ترامب منقسمون بين ضربات دفاعية محدودة على إيران مع الإبقاء على الحصار البحري، وبين العودة إلى عمليات قتالية واسعة، بحسب صحيفة وول ستريت جورنال.",
-   "source": {
-    "name": "Wall Street Journal"
-   }
-  },
-  {
-   "id": "20261231-0130-china-pmi-december",
-   "time": "2026-12-31T01:30:00Z",
-   "theater": "china",
-   "status": "confirmed",
-   "en": "China's official manufacturing PMI rises to 49.5 in December from 49.4, a third straight month of contraction, while the composite PMI stands at 50.4, Reuters reports.",
-   "ar": "مؤشر مديري المشتريات الصناعي الرسمي في الصين يرتفع إلى 49.5 في كانون الأول من 49.4، في انكماش للشهر الثالث توالياً، فيما يبلغ المؤشر المركّب 50.4، بحسب رويترز.",
-   "source": {
-    "name": "Reuters via Investing.com",
-    "url": "https://investing.com/news/economy-news/chinas-factory-sector-extends-contraction-in-december-pmi-shows-5108407"
-   }
-  },
-  {
-   "id": "20261231-0029-coalition-intercepts-riyadh-missile",
-   "time": "2026-12-31T00:29:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "Saudi-led coalition spokesman Turki Al-Maliki says Saudi air defences intercepted a Houthi ballistic missile launched toward the Riyadh region, after the Houthis declared Riyadh's Majdoul Tower a target; AFP heard an explosion.",
-   "ar": "المتحدث باسم التحالف بقيادة السعودية تركي المالكي يعلن أن الدفاعات الجوية السعودية اعترضت صاروخاً باليستياً حوثياً أُطلق باتجاه منطقة الرياض، بعدما أعلن الحوثيون برج المجدول هدفاً؛ وسمع صحافي في فرانس برس دويّ انفجار.",
-   "source": {
-    "name": "Saudi-led coalition, per Times of Israel",
-    "url": "https://timesofisrael.com/liveblog_entry/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-riyadh"
-   }
-  },
-  {
-   "id": "20261230-2344-maralago-iran-meeting",
-   "time": "2026-12-30T23:44:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "President Trump's top national security aides meet at Mar-a-Lago on next steps against Iran, including possible renewed military strikes, with no decision yet, Reuters and Axios report.",
-   "ar": "كبار مساعدي الرئيس ترامب للأمن القومي يجتمعون في مارالاغو لبحث الخطوات المقبلة ضد إيران، بما فيها احتمال استئناف الضربات العسكرية، من دون قرار حتى الآن، بحسب رويترز وأكسيوس.",
-   "source": {
-    "name": "Reuters",
-    "url": "https://www.reuters.com/world/us/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say-2026-12-30/"
-   }
-  },
-  {
-   "id": "20261230-2342-israel-alert-iran",
-   "time": "2026-12-30T23:42:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Israeli security agencies go on high alert for a possible attack by Iran or its proxies, and the security cabinet will convene Thursday, per Hebrew media and Times of Israel.",
-   "ar": "الأجهزة الأمنية الإسرائيلية في حالة تأهب قصوى تحسباً لهجوم محتمل من إيران أو حلفائها، والمجلس الوزاري الأمني ينعقد الخميس، بحسب الإعلام العبري وتايمز أوف إسرائيل.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/israel-on-high-alert-as-trump-huddles-with-aides-on-whether-to-renew-iran-strikes/"
-   }
-  },
-  {
-   "id": "20261230-2300-zibqin-shaft-strike",
-   "time": "2026-12-30T23:00:00Z",
-   "theater": "lebanon",
-   "status": "reported",
-   "en": "Israel's military says it struck and dismantled a Hezbollah underground shaft near a mosque in the Zibqin area of south Lebanon, adding that it remains committed to the ceasefire.",
-   "ar": "الجيش الإسرائيلي يقول إنه استهدف ودمّر فتحة نفق تحت الأرض لحزب الله قرب مسجد في منطقة زبقين جنوب لبنان، مؤكداً التزامه وقف إطلاق النار.",
-   "source": {
-    "name": "Israeli military, per Iran International"
-   }
-  },
-  {
-   "id": "20261230-2134-trump-vetoes-permitting-fixes",
-   "time": "2026-12-30T21:34:00Z",
-   "theater": "usa",
-   "status": "reported",
-   "en": "President Trump vetoes bipartisan fixes to the landmark permitting law that passed both houses of Congress unanimously, saying they would impair the law, per Politico.",
-   "ar": "الرئيس ترامب يستخدم الفيتو ضد تعديلات حزبية مشتركة على قانون التراخيص الكبير أقرّها مجلسا الكونغرس بالإجماع، قائلاً إنها تُضعف القانون، بحسب بوليتيكو.",
-   "source": {
-    "name": "Politico"
-   }
-  },
-  {
-   "id": "20261230-2101-new-year-truce-begins",
-   "time": "2026-12-30T21:01:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "The 48-hour US-brokered New Year truce between Russia and Ukraine begins at 23:01 Kyiv time, after Russian strikes left 7 of Kyiv's 10 districts without power, per Kyiv Post.",
-   "ar": "الهدنة الأميركية لرأس السنة بين روسيا وأوكرانيا ومدتها 48 ساعة تبدأ عند الساعة 23:01 بتوقيت كييف، بعد ضربات روسية أغرقت 7 من أصل 10 أحياء في كييف بالظلام، بحسب كييف بوست.",
-   "source": {
-    "name": "Kyiv Post",
-    "url": "https://www.kyivpost.com/post/94256"
-   }
-  },
-  {
-   "id": "20261230-1913-cuba-war-powers-letter",
-   "time": "2026-12-30T19:13:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The White House formally notifies Congress of the US strikes on Cuba under the War Powers Resolution, saying they hit drone facilities including Havana's naval shipyard and involved no ground forces.",
-   "ar": "البيت الأبيض يُبلغ الكونغرس رسمياً بالضربات الأميركية على كوبا بموجب قانون صلاحيات الحرب، ويقول إنها استهدفت منشآت للمسيّرات بينها حوض هافانا البحري من دون مشاركة قوات برية.",
-   "source": {
-    "name": "ABC News",
-    "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
-   }
-  },
-  {
-   "id": "20261230-1900-fed-minutes-more-hikes",
-   "time": "2026-12-30T19:00:00Z",
-   "theater": "markets",
-   "status": "confirmed",
-   "en": "Minutes of the Federal Reserve's December meeting show almost all officials expect further rate hikes after the quarter-point rise to 4.00-4.25%, with a couple favouring a half-point move.",
-   "ar": "محضر اجتماع الاحتياطي الفيدرالي في كانون الأول يُظهر أن معظم المسؤولين تقريباً يتوقعون مزيداً من رفع الفائدة بعد زيادة ربع نقطة إلى 4.00-4.25%، فيما أيّد اثنان رفعاً بنصف نقطة.",
-   "source": {
-    "name": "Reuters"
    }
   }
  ]
