@@ -1,6 +1,54 @@
 {
- "updated": "2027-01-02T15:08:43Z",
+ "updated": "2027-01-02T16:08:13Z",
  "items": [
+  {
+   "id": "20270102-1538-waltz-zero-us-casualties",
+   "time": "2027-01-02T15:38:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "White House press secretary Mike Waltz says there have been 'zero US casualties' so far in the renewed US offensive against Iran.",
+   "ar": "المتحدث باسم البيت الأبيض مايك والتز يقول إنه «لا إصابات أميركية» حتى الآن في الهجوم الأميركي المتجدد على إيران.",
+   "source": {
+    "name": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+   }
+  },
+  {
+   "id": "20270102-1509-schumer-war-powers",
+   "time": "2027-01-02T15:09:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "Senate Democratic leader Chuck Schumer says Trump 'cannot bomb his way out' of the Iran war, as Democrats plan to use Congress's war powers and control of military funding, per CBS News.",
+   "ar": "زعيم الديمقراطيين في مجلس الشيوخ تشاك شومر يقول إن ترامب «لا يستطيع الخروج بالقصف» من حرب إيران، فيما يعتزم الديمقراطيون استخدام صلاحيات الكونغرس الحربية وسيطرته على التمويل العسكري، بحسب CBS.",
+   "source": {
+    "name": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+   }
+  },
+  {
+   "id": "20270102-1454-trump-total-victory",
+   "time": "2027-01-02T14:54:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "President Trump says US strikes on Iran will continue until all military objectives are completed and 'total victory', which he defines as Iran never having a nuclear weapon.",
+   "ar": "الرئيس ترامب يقول إن الضربات الأميركية على إيران ستستمر حتى تحقيق كل الأهداف العسكرية و«النصر الكامل»، الذي يعرّفه بأن إيران لن تمتلك سلاحاً نووياً أبداً.",
+   "source": {
+    "name": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+   }
+  },
+  {
+   "id": "20270102-1446-iran-targets-us-air-bases",
+   "time": "2027-01-02T14:46:00Z",
+   "theater": "gulf",
+   "status": "reported",
+   "en": "A US Defense Department official tells CBS News Iran's retaliatory strikes targeted US air bases Al Minhad in the UAE, Al Udeid in Qatar, Ali Al Salem in Kuwait and King Khalid in Saudi Arabia.",
+   "ar": "مسؤول في وزارة الدفاع الأميركية يقول لشبكة CBS إن الضربات الإيرانية الانتقامية استهدفت قواعد جوية أميركية: المنهاد في الإمارات والعديد في قطر وعلي السالم في الكويت والملك خالد في السعودية.",
+   "source": {
+    "name": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+   }
+  },
   {
    "id": "20270102-1444-trump-democrats-iran-hope",
    "time": "2027-01-02T14:44:00Z",
@@ -1746,54 +1794,6 @@
    "source": {
     "name": "Reuters via SRN News",
     "url": "https://srnnews.com/xi-says-china-attains-years-major-economic-goals-expects-growth-of-about-4-6/"
-   }
-  },
-  {
-   "id": "20261231-0943-liberman-close-fronts-gaza-april15",
-   "time": "2026-12-31T09:43:00Z",
-   "theater": "israel",
-   "status": "reported",
-   "en": "Israeli Defence Minister Avigdor Liberman tells Army Radio Israel must close its war fronts, including Syria, and that after 15 April it has freedom of action in Gaza.",
-   "ar": "وزير الدفاع الإسرائيلي أفيغدور ليبرمان يقول لإذاعة الجيش إن على إسرائيل إغلاق جبهات الحرب ومنها سوريا، وإنها ستملك حرية التحرك في غزة بعد 15 نيسان.",
-   "source": {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/liberman-israel-needs-to-close-war-fronts-am-willing-to-give-board-of-peace-a-chance-in-gaza/"
-   }
-  },
-  {
-   "id": "20261231-0906-ukraine-attacks-truce-day",
-   "time": "2026-12-31T09:06:00Z",
-   "theater": "ukraine",
-   "status": "reported",
-   "en": "Russian attacks killed at least 2 people and injured 37 across Ukraine over the past day as the US-monitored New Year ceasefire began, per the Kyiv Independent citing regional authorities.",
-   "ar": "أسفرت الهجمات الروسية عن مقتل شخصين على الأقل وإصابة 37 في أنحاء أوكرانيا خلال اليوم الماضي مع بدء هدنة رأس السنة بمراقبة أميركية، وفق كييف إندبندنت نقلاً عن السلطات المحلية.",
-   "source": {
-    "name": "Kyiv Independent",
-    "url": "https://kyivindependent.com/russian-attacks-kill-at-least-2-injure-37-across-ukraine-as-us-monitored-new-years-ceasefire-begins/"
-   }
-  },
-  {
-   "id": "20261231-0810-araghchi-region-locked-loaded",
-   "time": "2026-12-31T08:10:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iranian Foreign Minister Abbas Araghchi says any new US attack would endanger the whole region and that Iran's armed forces are 'locked and loaded', speaking in Minab, Reuters reports.",
-   "ar": "وزير الخارجية الإيراني عباس عراقجي يقول إن أي هجوم أميركي جديد سيعرّض المنطقة بأسرها للخطر وإن القوات المسلحة الإيرانية «في أتمّ الجهوزية» لمواجهة أي عدوان، متحدثاً من ميناب، بحسب رويترز.",
-   "source": {
-    "name": "Reuters via Arab News",
-    "url": "https://www.arabnews.com/middle-east/iran-foreign-minister-says-country-is-ready-for-war-3018387"
-   }
-  },
-  {
-   "id": "20261231-0736-iran-shamkhani-spy-probe",
-   "time": "2026-12-31T07:36:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran is secretly investigating whether Khamenei's longtime adviser Ali Shamkhani was a foreign intelligence asset and has detained the commander of the leader's IRGC protection unit, per The New York Times.",
-   "ar": "إيران تحقق سراً في ما إذا كان علي شمخاني، المستشار القديم لخامنئي، عميلاً لاستخبارات أجنبية، واحتجزت قائد وحدة الحرس الثوري المكلفة حماية المرشد، بحسب نيويورك تايمز.",
-   "source": {
-    "name": "The New York Times via The Jerusalem Post",
-    "url": "https://www.jpost.com/middle-east/iran-news/article-919906"
    }
   }
  ]
