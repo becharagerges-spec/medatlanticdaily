@@ -1,6 +1,42 @@
 {
- "updated": "2027-01-02T03:07:49Z",
+ "updated": "2027-01-02T04:07:41Z",
  "items": [
+  {
+   "id": "20270102-0321-fordow-hit",
+   "time": "2027-01-02T03:21:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iranian state TV says the Fordow enrichment plant near Qom was hit, while Iran's nuclear authority says there is no radioactive risk.",
+   "ar": "التلفزيون الرسمي الإيراني يقول إن منشأة فوردو للتخصيب قرب قم أُصيبت، فيما تؤكد هيئة الطاقة الذرية الإيرانية عدم وجود خطر إشعاعي.",
+   "source": {
+    "name": "ABC News (Australia)",
+    "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+   }
+  },
+  {
+   "id": "20270102-0254-trump-khamenei-odds",
+   "time": "2027-01-02T02:54:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "President Trump tells The New York Times there is a '50-50, maybe 70-30' chance a strike on a meeting killed Supreme Leader Mojtaba Khamenei and IRGC chief Ahmad Vahidi.",
+   "ar": "الرئيس ترامب يقول لصحيفة نيويورك تايمز إن احتمال مقتل المرشد مجتبى خامنئي وقائد الحرس الثوري أحمد وحيدي بضربة على اجتماع هو «50-50، وربما 70-30».",
+   "source": {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/liveblog_entry/trump-50-50-maybe-70-30-chance-khamenei-and-irgc-chief-killed-in-strike/"
+   }
+  },
+  {
+   "id": "20270102-0242-bandar-abbas-four-killed",
+   "time": "2027-01-02T02:42:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iranian state media says 4 people were killed in the US-Israeli strikes on the port city of Bandar Abbas.",
+   "ar": "وسائل الإعلام الرسمية الإيرانية تقول إن 4 أشخاص قُتلوا في الضربات الأميركية الإسرائيلية على مدينة بندر عباس الساحلية.",
+   "source": {
+    "name": "ABC News (Australia)",
+    "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+   }
+  },
   {
    "id": "20270102-0241-jalili-killed-tehran",
    "time": "2027-01-02T02:41:00Z",
@@ -11,6 +47,30 @@
    "source": {
     "name": "Tasnim via Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/top-hardliner-jalili-killed-with-family-in-strike-on-tehran-iranian-media-says/"
+   }
+  },
+  {
+   "id": "20270102-0238-us-moab-iran-island",
+   "time": "2027-01-02T02:38:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "US Central Command confirms US forces dropped a GBU-43 'Mother of All Bombs' on an island the IRGC used to threaten Hormuz shipping, its first use in the war.",
+   "ar": "القيادة المركزية الأميركية تؤكد أن القوات الأميركية ألقت قنبلة GBU-43 «أم القنابل» على جزيرة يستخدمها الحرس الثوري لتهديد الملاحة في هرمز، في أول استخدام لها في الحرب.",
+   "source": {
+    "name": "US Central Command via The Jerusalem Post",
+    "url": "https://www.jpost.com/middle-east/article-920077"
+   }
+  },
+  {
+   "id": "20270102-0220-trump-attack-not-over",
+   "time": "2027-01-02T02:20:00Z",
+   "theater": "usa",
+   "status": "reported",
+   "en": "President Trump tells Fox News the attack on Iran is 'not over' and will take 'a long time', naming the Pickaxe Mountain site as a possible target.",
+   "ar": "الرئيس ترامب يقول لفوكس نيوز إن الهجوم على إيران «لم ينتهِ» وسيستغرق «وقتاً طويلاً»، مشيراً إلى موقع جبل بيكاكس كهدف محتمل.",
+   "source": {
+    "name": "ABC News (Australia)",
+    "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
    }
   },
   {
@@ -30,8 +90,8 @@
    "time": "2027-01-02T02:03:00Z",
    "theater": "saudi",
    "status": "confirmed",
-   "en": "Saudi Arabia's Defence Ministry says it intercepted and destroyed 5 ballistic missiles launched from Iran toward Al-Kharj governorate, home to Prince Sultan Air Base, which hosts US forces.",
-   "ar": "وزارة الدفاع السعودية تعلن اعتراض وتدمير 5 صواريخ باليستية أُطلقت من إيران باتجاه محافظة الخرج، حيث تقع قاعدة الأمير سلطان الجوية التي تستضيف قوات أميركية.",
+   "en": "Saudi Arabia's Defence Ministry says it destroyed 5 ballistic missiles launched from Iran toward Al-Kharj, home to Prince Sultan Air Base, and reserves the right to respond.",
+   "ar": "وزارة الدفاع السعودية تقول إنها دمّرت 5 صواريخ باليستية أُطلقت من إيران نحو الخرج، حيث قاعدة الأمير سلطان الجوية، وتحتفظ بحق الرد.",
    "source": {
     "name": "Saudi Defence Ministry via Middle East Eye",
     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-defence-ministry-says-five-missiles-launched-iran-intercepted"
@@ -47,6 +107,18 @@
    "source": {
     "name": "Reuters via Al-Monitor",
     "url": "https://www.al-monitor.com/originals/2027/01/least-five-killed-strikes-iraqs-popular-mobilisation-forces"
+   }
+  },
+  {
+   "id": "20270102-0147-mbs-urged-trump",
+   "time": "2027-01-02T01:47:00Z",
+   "theater": "saudi",
+   "status": "reported",
+   "en": "Crown Prince Mohammed bin Salman urged President Trump not to restart attacks on Iran, a source tells Reuters; Riyadh later voiced 'grave concern' and urged Qatari and Pakistani mediation.",
+   "ar": "ولي العهد الأمير محمد بن سلمان حثّ الرئيس ترامب على عدم استئناف الهجمات على إيران، بحسب مصدر لرويترز؛ والرياض أعربت لاحقاً عن «قلق بالغ» ودعت إلى وساطة قطرية وباكستانية.",
+   "source": {
+    "name": "Reuters via ABC News (Australia)",
+    "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
    }
   },
   {
