@@ -1,6 +1,885 @@
 {
- "updated": "2027-01-02T00:26:54Z",
+ "updated": "2027-01-02T09:26:24Z",
  "items": [
+  {
+   "id": "20270102-R2-iran-retaliation-threat-widens-to-allies",
+   "time": "2027-01-02T09:26:24Z",
+   "round": "R2",
+   "theater": "iran",
+   "confidence": "moderate",
+   "head": {
+    "en": "Tehran's senior officials have widened their retaliation threat from Israel to the United States and its regional allies, making attacks on states that host US forces the likely next phase rather than a symbolic reply.",
+    "ar": "وسّع كبار المسؤولين في طهران تهديدهم بالردّ من إسرائيل إلى الولايات المتحدة وحلفائها في المنطقة، ما يجعل استهداف الدول التي تستضيف قوات أميركية المرحلة التالية المرجّحة لا ردّاً رمزياً."
+   },
+   "text": {
+    "en": "In a televised address rebroadcast in English by News Central, Mohsen Rezaei, Secretary of Iran's Supreme National Security Council, threatened the United States and its allies, saying \"this time another brilliant chapter will be added\". BBC News read a statement attributed to Iran's parliament speaker: \"We will inflict devastating blows on the criminal enemies and their allies in the region and beyond.\" NDTV reported Foreign Minister Abbas Araghchi saying Iran \"will teach enemies a lesson\". Our assessment: three centres of power used the same formula within hours, which points to a coordinated line that covers states hosting US forces; Saudi Arabia's defence ministry has already reported an attack on its territory. Alternative reading: the rhetoric masks a reduced capacity to strike if reported leadership losses are confirmed.",
+    "ar": "في خطاب متلفز أعادت News Central بثّه بالإنكليزية، هدّد أمين المجلس الأعلى للأمن القومي الإيراني محسن رضائي الولايات المتحدة وحلفاءها قائلاً إنه «هذه المرة ستُضاف صفحة مشرقة أخرى». وتلت BBC News بياناً منسوباً إلى رئيس البرلمان الإيراني جاء فيه: «سنوجّه ضربات مدمّرة إلى الأعداء المجرمين وحلفائهم في المنطقة وخارجها». ونقلت NDTV عن وزير الخارجية عباس عراقجي قوله إن إيران «ستلقّن الأعداء درساً». تقديرنا: ثلاثة مراكز قوة استخدمت الصيغة نفسها خلال ساعات، ما يدلّ على خط منسّق يشمل الدول المضيفة للقوات الأميركية، وقد أعلنت وزارة الدفاع السعودية بالفعل تعرّض أراضيها لاعتداء. القراءة البديلة: الخطاب يغطّي تراجعاً في القدرة على الضرب إذا تأكّدت الخسائر المعلنة في القيادة."
+   },
+   "basis": [
+    {
+     "channel": "News Central",
+     "title": {
+      "en": "Iran Security Chief Mohsen Rezaei Vows Unprecedented Strike on US After Airstrikes",
+      "ar": "أمين الأمن القومي الإيراني محسن رضائي يتوعّد بضربة غير مسبوقة على الولايات المتحدة بعد الغارات"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=xP67DHi3q4Q",
+     "speaker": {
+      "en": "Mohsen Rezaei, Secretary of Iran's Supreme National Security Council",
+      "ar": "محسن رضائي، أمين المجلس الأعلى للأمن القومي الإيراني"
+     },
+     "quote": {
+      "en": "assured that this time another brilliant chapter will be added",
+      "ar": "كونوا على ثقة بأنه هذه المرة ستُضاف صفحة مشرقة أخرى"
+     },
+     "at": "00:35",
+     "length": "5:25"
+    },
+    {
+     "channel": "BBC News",
+     "title": {
+      "en": "US dropped 'Mother of All Bombs' on Iran in joint attack with Israel",
+      "ar": "الولايات المتحدة ألقت «أمّ القنابل» على إيران في هجوم مشترك مع إسرائيل"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=Sh9dYahU2Oo",
+     "speaker": {
+      "en": "Statement attributed to Iran's parliament speaker, read by BBC News",
+      "ar": "بيان منسوب إلى رئيس البرلمان الإيراني تلته BBC News"
+     },
+     "quote": {
+      "en": "We will inflict devastating blows on the criminal enemies and their allies in the region and beyond, and we will avenge the innocent blood of our brothers.",
+      "ar": "سنوجّه ضربات مدمّرة إلى الأعداء المجرمين وحلفائهم في المنطقة وخارجها، وسنثأر للدماء البريئة لإخوتنا."
+     },
+     "at": "01:21",
+     "length": "17:51"
+    },
+    {
+     "channel": "NDTV",
+     "title": {
+      "en": "US Iran War | 'We Will Teach Our Enemies A Lesson': Iran FM Abbas Araghchi Warns US, Israel",
+      "ar": "حرب أميركا وإيران: «سنلقّن أعداءنا درساً»، وزير الخارجية عباس عراقجي يحذّر الولايات المتحدة وإسرائيل"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=JbzG9pLS7P4",
+     "speaker": {
+      "en": "NDTV anchor, reporting Foreign Minister Abbas Araghchi",
+      "ar": "مذيع NDTV ناقلاً كلام وزير الخارجية عباس عراقجي"
+     },
+     "quote": {
+      "en": "we will teach enemies a lesson",
+      "ar": "سنلقّن الأعداء درساً"
+     },
+     "at": "00:16",
+     "length": "4:01"
+    }
+   ],
+   "watch": {
+    "en": "An Iranian strike on a US base or partner territory in the Gulf, Iraq or Jordan, or a Gulf statement naming Iran as the attacker.",
+    "ar": "ضربة إيرانية على قاعدة أميركية أو أراضي دولة شريكة في الخليج أو العراق أو الأردن، أو بيان خليجي يسمّي إيران مهاجِماً."
+   }
+  },
+  {
+   "id": "20270102-R2-iran-leadership-strikes-blur-command",
+   "time": "2027-01-02T09:26:24Z",
+   "round": "R2",
+   "theater": "iran",
+   "confidence": "moderate",
+   "head": {
+    "en": "The first day's strikes targeted Iran's political leadership as well as its programmes; with Saeed Jalili reported killed and the Supreme Leader's condition unknown, who orders and limits Iran's response is now the central open question.",
+    "ar": "استهدفت ضربات اليوم الأول القيادة السياسية الإيرانية إلى جانب برامجها؛ ومع الإعلان عن مقتل سعيد جليلي وغموض وضع المرشد، بات السؤال المركزي من يقرّر ردّ إيران ومن يضبط حدوده."
+   },
+   "text": {
+    "en": "BBC News reported that Iranian state broadcaster Press TV had confirmed Saeed Jalili was killed in this round of US-Israeli strikes. Sky News's Dominic Waghorn said the targets included \"the senior leadership of the Iranian government\" and that \"a couple of assassinations have already been confirmed\", and called the apparent attempt on another Khamenei a bigger escalation. On NDTV, commentator Vishnu said of the leader: \"His condition nobody really knows.\" Our assessment: if the top of the system is disrupted, retaliation may be set by Revolutionary Guards commanders and the Supreme National Security Council without one clear arbiter, which makes its scale harder to predict. Alternative reading: a dispersed command keeps firing on pre-set plans whatever the losses at the top.",
+    "ar": "نقلت BBC News أن قناة Press TV الرسمية الإيرانية أكدت مقتل سعيد جليلي في هذه الجولة من الضربات الأميركية الإسرائيلية. وقال دومينيك واغورن من Sky News إن الأهداف شملت «القيادة العليا للحكومة الإيرانية» وإن «عمليتي اغتيال على الأقل تأكّدتا»، معتبراً أن المحاولة الظاهرة لاستهداف فرد آخر من عائلة خامنئي في اليوم الأول تصعيد أكبر. وقال المعلّق فيشنو على NDTV عن المرشد: «لا أحد يعرف حقاً وضعه». تقديرنا: إذا اضطرب رأس النظام فقد يحدّد قادة الحرس الثوري والمجلس الأعلى للأمن القومي الردّ من دون حَكَم واحد واضح، ما يجعل حجمه أصعب على التوقّع ووقفه التفاوضي أصعب على الترتيب. القراءة البديلة: قيادة موزّعة تواصل الضرب وفق خطط معدّة مسبقاً مهما كانت الخسائر في القمة."
+   },
+   "basis": [
+    {
+     "channel": "BBC News",
+     "title": {
+      "en": "US dropped 'Mother of All Bombs' on Iran in joint attack with Israel",
+      "ar": "الولايات المتحدة ألقت «أمّ القنابل» على إيران في هجوم مشترك مع إسرائيل"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=Sh9dYahU2Oo",
+     "speaker": {
+      "en": "BBC News presenter",
+      "ar": "مقدّم BBC News"
+     },
+     "quote": {
+      "en": "Now, Iranian state broadcaster Press TV has also confirmed that Said Jalili was killed in this round of U.S.-Israeli strikes.",
+      "ar": "وأكدت قناة Press TV الرسمية الإيرانية أيضاً أن سعيد جليلي قُتل في هذه الجولة من الضربات الأميركية الإسرائيلية."
+     },
+     "at": "01:02",
+     "length": "17:51"
+    },
+    {
+     "channel": "Sky News",
+     "title": {
+      "en": "REACTION: Israel and America launch major strikes on Iran",
+      "ar": "ردود فعل: إسرائيل وأميركا تشنّان ضربات كبرى على إيران"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=axNU_69ouSU",
+     "speaker": {
+      "en": "Dominic Waghorn, Sky News",
+      "ar": "دومينيك واغورن، Sky News"
+     },
+     "quote": {
+      "en": "targets, including the senior leadership of the Iranian government, a couple of assassinations have already been confirmed, more could be confirmed in the hours to come.",
+      "ar": "الأهداف شملت القيادة العليا للحكومة الإيرانية، وتأكّدت عمليتا اغتيال على الأقل، وقد تتأكّد عمليات أخرى في الساعات المقبلة."
+     },
+     "at": "00:24",
+     "length": "21:47"
+    },
+    {
+     "channel": "NDTV",
+     "title": {
+      "en": "US Iran War | 'We Will Teach Our Enemies A Lesson': Iran FM Abbas Araghchi Warns US, Israel",
+      "ar": "حرب أميركا وإيران: «سنلقّن أعداءنا درساً»، وزير الخارجية عباس عراقجي يحذّر الولايات المتحدة وإسرائيل"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=JbzG9pLS7P4",
+     "speaker": {
+      "en": "Vishnu, NDTV commentator",
+      "ar": "فيشنو، معلّق في NDTV"
+     },
+     "quote": {
+      "en": "His condition nobody really knows.",
+      "ar": "لا أحد يعرف حقاً وضعه."
+     },
+     "at": "02:05",
+     "length": "4:01"
+    }
+   ],
+   "watch": {
+    "en": "An on-camera appearance or official statement from the Supreme Leader's office, or Iranian confirmation of further senior deaths.",
+    "ar": "ظهور مصوَّر أو بيان رسمي من مكتب المرشد، أو تأكيد إيراني لمقتل مسؤولين كبار آخرين."
+   }
+  },
+  {
+   "id": "20270102-R2-iran-strikes-as-coercion-talks-doubted",
+   "time": "2027-01-02T09:26:24Z",
+   "round": "R2",
+   "theater": "iran",
+   "confidence": "moderate",
+   "head": {
+    "en": "Analysts read the renewed strikes as pressure to force softer Iranian terms, but the sceptics have the stronger case: no talks followed earlier rounds, so a negotiated pause before Iran retaliates is unlikely.",
+    "ar": "يقرأ محلّلون الضربات المتجدّدة على أنها ضغط لانتزاع شروط إيرانية أليَن، لكن حجّة المشكّكين أقوى: لم تعقب الجولاتِ السابقة مفاوضاتٌ، لذا فإن هدنة تفاوضية قبل أن تردّ إيران غير مرجّحة."
+   },
+   "text": {
+    "en": "On Al Hadath, Nizar Farsakh of George Washington University said the operation can weaken the regime and push it \"to change or soften its position in negotiations\", because hitting senior figures signals that continuing is not in its interest, but added that \"so far there are no results\". On Fox News, retired Air Force intelligence officer Jake Sotiriadis pushed back on repeated claims that Iran was ready \"to come to the table\". On CGTN, Negar Mortazavi said the US and Israel came to this war \"with military supremacy\" that has not produced a political agreement. Our assessment: Washington is betting that leadership losses change Tehran's calculation; the speakers' own record of unmet predictions favours the view that Iran answers force first, leaving the Qatar–Pakistan mediation idle in the coming days.",
+    "ar": "قال نزار فرسخ من جامعة جورج واشنطن على قناة «الحدث» إن العملية قد تُضعف النظام وتدفعه «لتغيير أو لتليين الموقف في المفاوضات»، لأن استهداف الشخصيات يوصل رسالة بأن الاستمرار ليس في مصلحته، لكنه أضاف أنه «حتى الآن لا توجد نتائج». وعلى Fox News اعترض ضابط الاستخبارات المتقاعد في سلاح الجو جيك سوتيرياديس على الادعاءات المتكرّرة بأن الإيرانيين مستعدون «للجلوس إلى الطاولة». وقالت نيغار مرتضوي على CGTN إن الولايات المتحدة وإسرائيل دخلتا هذه الحرب «بتفوّق عسكري» لم يُنتج اتفاقاً سياسياً. تقديرنا: تراهن واشنطن على أن خسائر القيادة ستغيّر حسابات طهران، لكن سجلّ التوقّعات غير المتحقّقة يرجّح أن تردّ إيران بالقوة أولاً، فتبقى وساطة قطر وباكستان معطّلة في الأيام المقبلة."
+   },
+   "basis": [
+    {
+     "channel": "Al Hadath",
+     "title": {
+      "en": "Analyst: military operations against Iran can weaken the regime and increase pressure on it",
+      "ar": "محلل: العمليات العسكرية ضد إيران بإمكانها إضعاف النظام وزيادة الضغط عليه"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=hfRdchoCbZI",
+     "speaker": {
+      "en": "Nizar Farsakh, lecturer in international affairs, George Washington University",
+      "ar": "نزار فرسخ، محاضر في الشؤون الدولية في جامعة جورج واشنطن"
+     },
+     "quote": {
+      "en": "As for weakening the regime and increasing pressure on it to change or soften its position in negotiations.",
+      "ar": "هو من حيث اضعاف النظام وزيادة الضغط عليه لتغيير أو لتليين الموقف في المفاوضات."
+     },
+     "at": "00:22",
+     "length": "2:45"
+    },
+    {
+     "channel": "Fox News",
+     "title": {
+      "en": "'BARBARIC' REGIME: Iran's leadership is 'very close' to collapse, ex-Thatcher aide predicts",
+      "ar": "نظام «همجي»: القيادة الإيرانية «قريبة جداً» من الانهيار، يتوقّع مساعد سابق لتاتشر"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=NY-vMagRzcM",
+     "speaker": {
+      "en": "Jake Sotiriadis, retired US Air Force intelligence officer",
+      "ar": "جيك سوتيرياديس، ضابط استخبارات متقاعد في سلاح الجو الأميركي"
+     },
+     "quote": {
+      "en": "IRANIANS ARE READY TO COME TO THE TABLE.",
+      "ar": "الإيرانيون مستعدون للجلوس إلى الطاولة."
+     },
+     "at": "02:38",
+     "length": "9:15"
+    },
+    {
+     "channel": "CGTN",
+     "title": {
+      "en": "Military superiority doesn't guarantee political victory, analyst says on Iran war",
+      "ar": "التفوّق العسكري لا يضمن نصراً سياسياً، تقول محلّلة عن حرب إيران"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=AWSR4Y6IUS8",
+     "speaker": {
+      "en": "Negar Mortazavi, editor and host of the Iran Podcast",
+      "ar": "نيغار مرتضوي، محرّرة ومقدّمة Iran Podcast"
+     },
+     "quote": {
+      "en": "and Israel came to this war with military supremacy",
+      "ar": "وإسرائيل دخلتا هذه الحرب بتفوّق عسكري"
+     },
+     "at": "02:45",
+     "length": "7:29"
+    }
+   ],
+   "watch": {
+    "en": "Any Qatari or Pakistani statement that mediation has resumed, or an Iranian reply to the Vance–Bessent letter.",
+    "ar": "أي بيان قطري أو باكستاني عن استئناف الوساطة، أو ردّ إيراني على رسالة فانس–بيسنت."
+   }
+  },
+  {
+   "id": "20270102-R2-usa-trump-strikes-not-finished",
+   "time": "2027-01-02T09:26:24Z",
+   "round": "R2",
+   "theater": "usa",
+   "confidence": "moderate",
+   "head": {
+    "en": "Trump has signalled that the strikes open a campaign rather than a one-night punishment, telling Fox they are not finished and that beating Iran is easier than a deal, making further waves likely before the new Congress can act.",
+    "ar": "أشار ترامب إلى أن الضربات تفتتح حملة لا عقاباً لليلة واحدة، إذ قال لـFox إنها لم تنتهِ وإن هزيمة إيران أسهل من اتفاق معها، ما يرجّح موجات أخرى قبل أن يتمكّن الكونغرس الجديد من التحرّك."
+   },
+   "text": {
+    "en": "Fox News chief foreign correspondent Trey Yingst said he had just spoken with President Trump, who told him the strikes are not finished, that he would do \"whatever it takes\" and that \"it's easier to beat them than to make a deal\". Retired General Robert Abrams told ABC News this was \"a major escalation\" and discussed what \"potentially could be the next level of strikes\". Retired Vice Admiral Robert Murrett told CBS News there \"might have been some growing impatience\". Our assessment: a President who says defeating Iran is easier than a deal leaves little room for the Qatar–Pakistan track,; the Congress sitting on 3 January will debate an expanding operation. This rests on a reported call, not a recorded statement.",
+    "ar": "قال كبير المراسلين الأجانب في Fox News تري يينغست إنه تحدّث للتوّ مع الرئيس ترامب الذي أبلغه أن الضربات لم تنتهِ وأنه سيفعل «كل ما يلزم» وأن «هزيمتهم أسهل من إبرام اتفاق». وقال الجنرال المتقاعد روبرت أبرامز لـABC News إن ما جرى «تصعيد كبير»، متحدّثاً عمّا «قد يكون المستوى التالي من الضربات». وقال نائب الأدميرال المتقاعد روبرت موريت لـCBS News إنه «ربما كان هناك نفاد صبر متزايد» في واشنطن. تقديرنا: رئيس يقول إن هزيمة إيران أسهل من الاتفاق معها لا يترك مجالاً يُذكر لمسار قطر وباكستان، والكونغرس الذي ينعقد في 3 كانون الثاني سيناقش عملية تتّسع لا عملية انتهت. يستند ذلك إلى اتصال هاتفي منقول لا إلى تصريح مسجّل."
+   },
+   "basis": [
+    {
+     "channel": "Fox News",
+     "title": {
+      "en": "Trump tells Fox: Latest round of Iran strikes 'not finished by a long shot'",
+      "ar": "ترامب لـFox: الجولة الأخيرة من الضربات على إيران «لم تنتهِ بعد على الإطلاق»"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=VvotiuaKD7o",
+     "speaker": {
+      "en": "Trey Yingst, Fox News chief foreign correspondent, relaying President Trump",
+      "ar": "تري يينغست، كبير المراسلين الأجانب في Fox News، ناقلاً كلام الرئيس ترامب"
+     },
+     "quote": {
+      "en": "WHATEVER IT TAKES. HE SAYS IT'S EASIER TO BEAT THEM THAN TO MAKE A DEAL.",
+      "ar": "كل ما يلزم. ويقول إن هزيمتهم أسهل من إبرام اتفاق."
+     },
+     "at": "00:24",
+     "length": "3:19"
+    },
+    {
+     "channel": "ABC News",
+     "title": {
+      "en": "New US strikes on Iran: A major escalation and what comes next",
+      "ar": "ضربات أميركية جديدة على إيران: تصعيد كبير وما الذي يلي"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=_0Tyu-cu04Q",
+     "speaker": {
+      "en": "Robert Abrams, retired four-star general, ABC News contributor",
+      "ar": "روبرت أبرامز، جنرال متقاعد بأربع نجوم ومساهم في ABC News"
+     },
+     "quote": {
+      "en": "potentially could be the next level of strikes",
+      "ar": "قد يكون المستوى التالي من الضربات"
+     },
+     "at": "02:20",
+     "length": "7:02"
+    },
+    {
+     "channel": "CBS News",
+     "title": {
+      "en": "Lawmakers react to U.S. and Israel's new strikes on Iran",
+      "ar": "المشرّعون يتفاعلون مع الضربات الأميركية الإسرائيلية الجديدة على إيران"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=8_rUCpe67PE",
+     "speaker": {
+      "en": "Robert Murrett, retired US Navy vice admiral",
+      "ar": "روبرت موريت، نائب أدميرال متقاعد في البحرية الأميركية"
+     },
+     "quote": {
+      "en": "I think there might have been some growing impatience",
+      "ar": "أعتقد أنه ربما كان هناك نفاد صبر متزايد"
+     },
+     "at": "01:17",
+     "length": "8:28"
+    }
+   ],
+   "watch": {
+    "en": "A further night of US strikes, or a White House statement setting an end point, before the House votes on war powers.",
+    "ar": "ليلة أخرى من الضربات الأميركية، أو بيان من البيت الأبيض يحدّد نقطة نهاية، قبل تصويت مجلس النواب على صلاحيات الحرب."
+   }
+  },
+  {
+   "id": "20270102-R2-usa-democrats-war-fight-through-costs",
+   "time": "2027-01-02T09:26:24Z",
+   "round": "R2",
+   "theater": "usa",
+   "confidence": "moderate",
+   "head": {
+    "en": "House Democrats are likely to fight the Iran war through household costs as much as war powers, with Rep. Debbie Dingell tying affordability to the war on the eve of the new majority taking office on 3 January.",
+    "ar": "يُرجَّح أن يخوض الديمقراطيون في مجلس النواب معركة حرب إيران من باب كلفة المعيشة بقدر ما هي من باب صلاحيات الحرب، إذ ربطت النائبة ديبي دينغل القدرة الشرائية بالحرب عشية تسلّم الأغلبية الجديدة في 3 كانون الثاني."
+   },
+   "text": {
+    "en": "On NBC's Meet the Press NOW, Rep. Debbie Dingell (D-Michigan) said the new majority has \"to do two things\", deliver affordability as well as oversight, tied voters' costs to concern over the Iran war, and expected cross-party support \"on many of these initial pieces of legislation\". On CGTN, Negar Mortazavi called the November result \"a referendum on this war\". France 24 noted the strikes came as a Democratic-controlled Congress that has vowed to push for an end to the war starts on Sunday. Our assessment: a fuel-price rise gives Democrats a cost argument that can draw Republican votes a war-powers vote alone would not; the first bills will show which route leadership takes. Alternative reading: a rally effect after Iranian retaliation narrows both routes.",
+    "ar": "قالت النائبة ديبي دينغل (ديمقراطية عن ميشيغن) في برنامج Meet the Press NOW على NBC إن على الأغلبية الجديدة «القيام بأمرين»: تحسين القدرة الشرائية إلى جانب الرقابة، وربطت أعباء الناخبين بالقلق من حرب إيران، متوقّعةً دعماً من الحزبين «لكثير من مشاريع القوانين الأولى». ووصفت نيغار مرتضوي على CGTN نتيجة تشرين الثاني بأنها «استفتاء على هذه الحرب». وأشارت France 24 إلى أن الضربات جاءت فيما يبدأ الأحد كونغرس يسيطر عليه الديمقراطيون تعهّد الدفع نحو إنهاء الحرب. تقديرنا: ارتفاع أسعار الوقود يمنح الديمقراطيين حجّة الكلفة التي قد تجذب أصواتاً جمهورية لا يجذبها تصويت صلاحيات الحرب وحده، وستكشف المشاريع الأولى أيّ طريق تختاره القيادة. القراءة البديلة: التفاف شعبي بعد الردّ الإيراني يضيّق الطريقين."
+   },
+   "basis": [
+    {
+     "channel": "NBC News",
+     "title": {
+      "en": "Meet the Press NOW — Jan. 1",
+      "ar": "Meet the Press NOW — 1 كانون الثاني"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=ErwjLdrcwLI",
+     "speaker": {
+      "en": "Rep. Debbie Dingell (D-Michigan)",
+      "ar": "النائبة ديبي دينغل (ديمقراطية عن ميشيغن)"
+     },
+     "quote": {
+      "en": "THINK THAT WE'VE GOT TO REMEMBER WE'VE GOT TO DO TWO THINGS.",
+      "ar": "أعتقد أن علينا أن نتذكّر أن علينا القيام بأمرين."
+     },
+     "at": "19:55",
+     "length": "49:52"
+    },
+    {
+     "channel": "CGTN",
+     "title": {
+      "en": "Military superiority doesn't guarantee political victory, analyst says on Iran war",
+      "ar": "التفوّق العسكري لا يضمن نصراً سياسياً، تقول محلّلة عن حرب إيران"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=AWSR4Y6IUS8",
+     "speaker": {
+      "en": "Negar Mortazavi, editor and host of the Iran Podcast",
+      "ar": "نيغار مرتضوي، محرّرة ومقدّمة Iran Podcast"
+     },
+     "quote": {
+      "en": "what I would call a referendum on this war.",
+      "ar": "ما أسمّيه استفتاءً على هذه الحرب."
+     },
+     "at": "00:12",
+     "length": "7:29"
+    },
+    {
+     "channel": "France 24 English",
+     "title": {
+      "en": "US and Israel launch strikes on Iran",
+      "ar": "الولايات المتحدة وإسرائيل تشنّان ضربات على إيران"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=9XlYocWNPRc",
+     "speaker": {
+      "en": "France 24 narrator",
+      "ar": "راوي France 24"
+     },
+     "quote": {
+      "en": "This latest wave of attacks comes at an important juncture in US politics when a new democratic controlled congress starts on Sunday.",
+      "ar": "تأتي هذه الموجة الأخيرة من الهجمات في منعطف مهم للسياسة الأميركية، إذ يبدأ الأحد كونغرس جديد يسيطر عليه الديمقراطيون."
+     },
+     "at": "01:46",
+     "length": "2:01"
+    }
+   ],
+   "watch": {
+    "en": "The first House texts filed after 3 January: a war-powers resolution, a funding limit or a cost-of-living package that cites the war.",
+    "ar": "النصوص الأولى المودَعة في مجلس النواب بعد 3 كانون الثاني: قرار صلاحيات حرب، أو قيد على التمويل، أو حزمة لكلفة المعيشة تستند إلى الحرب."
+   }
+  },
+  {
+   "id": "20270102-R2-israel-eisenkot-prolonged-capability-war",
+   "time": "2027-01-02T09:26:24Z",
+   "round": "R2",
+   "theater": "israel",
+   "confidence": "moderate",
+   "head": {
+    "en": "Prime Minister Gadi Eisenkot has framed the operation as a possibly prolonged campaign against Iran's nuclear and unconventional capabilities, not regime change, and has tied its launch to a US judgment that diplomacy is exhausted.",
+    "ar": "قدّم رئيس الوزراء غادي آيزنكوت العملية على أنها حملة قد تطول ضد القدرات النووية وغير التقليدية لإيران، لا لتغيير النظام، وربط إطلاقها بتقدير أميركي أن الدبلوماسية استُنفدت."
+   },
+   "text": {
+    "en": "In his official statement, Eisenkot said that after months of negotiations \"our American partners have reached the conclusion that the diplomatic track with the Iranian regime has, at this stage, been fully exhausted\", that Israel would work to turn military gains into long-term strategic and political ones, and that \"this may be a prolonged effort\". France 24's Noga Tarnopolsky called the remarks \"brief and sober\" and said he did not even hint at regime change. Our assessment: by placing the end of diplomacy in Washington and naming capabilities rather than the regime as the target, Eisenkot keeps an exit open if Tehran accepts limits, and shares responsibility with Trump ahead of a hostile Congress. His claims about Iran's rebuilt programme are his own; AP noted he gave no evidence.",
+    "ar": "قال آيزنكوت في بيانه الرسمي إنه بعد أشهر من المفاوضات «توصّل شركاؤنا الأميركيون إلى أن المسار الدبلوماسي مع النظام الإيراني استُنفد بالكامل في هذه المرحلة»، وإن إسرائيل ستعمل على تحويل الإنجازات العسكرية إلى إنجازات استراتيجية وسياسية بعيدة المدى، وإن «هذا قد يكون جهداً طويلاً». ووصفت نوغا تارنوبولسكي من France 24 كلامه بأنه «مقتضب ورصين»، وقالت إنه لم يلمّح حتى إلى تغيير النظام. تقديرنا: بنسبه نهاية الدبلوماسية إلى واشنطن وتسميته القدرات لا النظام هدفاً، يُبقي آيزنكوت باب الخروج مفتوحاً إذا قبلت طهران بقيود، ويتقاسم المسؤولية مع ترامب أمام كونغرس معادٍ. ادعاءاته عن إعادة بناء البرنامج الإيراني ادعاءاته هو، وقد أشارت AP إلى أنه لم يقدّم دليلاً."
+   },
+   "basis": [
+    {
+     "channel": "IsraeliPM",
+     "title": {
+      "en": "Statement by Prime Minister Gadi Eisenkot",
+      "ar": "بيان رئيس الوزراء غادي آيزنكوت"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=aMC--Ees7bs",
+     "speaker": {
+      "en": "Gadi Eisenkot, Prime Minister of Israel",
+      "ar": "غادي آيزنكوت، رئيس وزراء إسرائيل"
+     },
+     "quote": {
+      "en": "This may be a prolonged effort",
+      "ar": "قد يكون هذا جهداً طويلاً"
+     },
+     "at": "01:53",
+     "length": "3:38"
+    },
+    {
+     "channel": "France 24 English",
+     "title": {
+      "en": "US and Israel launch strikes on Iran",
+      "ar": "الولايات المتحدة وإسرائيل تشنّان ضربات على إيران"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=9XlYocWNPRc",
+     "speaker": {
+      "en": "Gadi Eisenkot, Prime Minister of Israel",
+      "ar": "غادي آيزنكوت، رئيس وزراء إسرائيل"
+     },
+     "quote": {
+      "en": "Following months of negotiations, our American partners have reached the conclusion that the diplomatic track with the Iranian regime has, at this stage, been fully exhausted.",
+      "ar": "بعد أشهر من المفاوضات، توصّل شركاؤنا الأميركيون إلى أن المسار الدبلوماسي مع النظام الإيراني استُنفد بالكامل في هذه المرحلة."
+     },
+     "at": "01:36",
+     "length": "2:01"
+    },
+    {
+     "channel": "France 24 English",
+     "title": {
+      "en": "Air raid sirens sound amid sense of 'massive attack' across Israel",
+      "ar": "صفارات الإنذار تدوّي وسط شعور بـ«هجوم واسع» في أنحاء إسرائيل"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=Genj5ZNn_dE",
+     "speaker": {
+      "en": "Noga Tarnopolsky, France 24 Jerusalem correspondent",
+      "ar": "نوغا تارنوبولسكي، مراسلة France 24 في القدس"
+     },
+     "quote": {
+      "en": "Eisenkot gave brief and sober remarks.",
+      "ar": "أدلى آيزنكوت بتصريحات مقتضبة ورصينة."
+     },
+     "at": "02:36",
+     "length": "4:11"
+    }
+   ],
+   "watch": {
+    "en": "Whether Israeli statements add regime targets to the stated aims, or name conditions under which the operation would stop.",
+    "ar": "ما إذا كانت التصريحات الإسرائيلية ستضيف أهدافاً تتعلّق بالنظام إلى الأهداف المعلنة، أو ستحدّد شروطاً لوقف العملية."
+   }
+  },
+  {
+   "id": "20270102-R2-israel-missile-waves-little-damage-threat-abroad",
+   "time": "2027-01-02T09:26:24Z",
+   "round": "R2",
+   "theater": "israel",
+   "confidence": "moderate",
+   "head": {
+    "en": "Iran's first missile waves caused little reported damage in Israel, and Israel's National Security Council now expects Tehran to turn to attacks on Israeli and Jewish targets abroad.",
+    "ar": "لم تُحدث الموجات الصاروخية الإيرانية الأولى أضراراً تُذكر في إسرائيل بحسب ما أُعلن، ويتوقّع مجلس الأمن القومي الإسرائيلي الآن أن تلجأ طهران إلى استهداف مصالح إسرائيلية ويهودية في الخارج."
+   },
+   "text": {
+    "en": "CNN's Nic Robertson, citing Israeli officials, said there had been \"five waves of incoming missiles from Iran, which include dozens of missiles\", with no reports of serious casualties or impacts, while hospitals moved patients to basements. He reported a warning from Israel's National Security Council that Iran will \"upscale its threats and attacks against Jewish and Israeli interests and targets across the world\". Al Hadath cited Israeli emergency services reporting 108 people hurt on the way to shelters. i24NEWS reported that the Airports Authority had suspended all civil aviation. Our assessment: if direct salvos keep failing, Iran's cheaper options are allied groups and attacks abroad, and the Council's warning shows Israel is preparing for that shift. Alternative reading: Iran is holding heavier missiles back for a later wave.",
+    "ar": "قال نيك روبرتسون من CNN، نقلاً عن مسؤولين إسرائيليين، إن «خمس موجات من الصواريخ الإيرانية تضمّنت عشرات الصواريخ» وصلت، من دون تقارير عن إصابات أو أضرار خطيرة، فيما نقلت المستشفيات مرضاها إلى الطوابق السفلية. ونقل تحذيراً من مجلس الأمن القومي الإسرائيلي من أن إيران «ستصعّد تهديداتها وهجماتها على المصالح والأهداف اليهودية والإسرائيلية حول العالم». ونقلت «الحدث» عن الإسعاف الإسرائيلي إصابة 108 أشخاص في طريقهم إلى الملاجئ. وأفادت i24NEWS بأن سلطة المطارات علّقت كل رحلات الطيران المدني. تقديرنا: إذا استمرّ فشل الرشقات المباشرة فإن خيارات إيران الأقل كلفة هي الجماعات الحليفة والهجمات في الخارج، وتحذير المجلس يُظهر أن إسرائيل تستعدّ لهذا التحوّل. القراءة البديلة: إيران تحتفظ بصواريخ أثقل لموجة لاحقة."
+   },
+   "basis": [
+    {
+     "channel": "CNN",
+     "title": {
+      "en": "Israel on high alert after waves of Iranian missile attacks",
+      "ar": "إسرائيل في حالة تأهّب قصوى بعد موجات من الهجمات الصاروخية الإيرانية"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=-ESnQDZxEWg",
+     "speaker": {
+      "en": "Nic Robertson, CNN, Tel Aviv",
+      "ar": "نيك روبرتسون، CNN، تل أبيب"
+     },
+     "quote": {
+      "en": "Now, we understand from Israeli officials that there have been five waves of incoming missiles from Iran, which include dozens of missiles.",
+      "ar": "نفهم من مسؤولين إسرائيليين أن خمس موجات من الصواريخ الإيرانية وصلت، وتضمّنت عشرات الصواريخ."
+     },
+     "at": "00:24",
+     "length": "1:36"
+    },
+    {
+     "channel": "Al Hadath",
+     "title": {
+      "en": "Analyst: military operations against Iran can weaken the regime and increase pressure on it",
+      "ar": "محلل: العمليات العسكرية ضد إيران بإمكانها إضعاف النظام وزيادة الضغط عليه"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=hfRdchoCbZI",
+     "speaker": {
+      "en": "Al Hadath anchor",
+      "ar": "مذيع «الحدث»"
+     },
+     "quote": {
+      "en": "I would like to point out that the Israeli emergency services are talking about 108 Israelis being injured",
+      "ar": "أشير إلى الإسعاف الإسرائيلي يتحدث عن إصابة 108 إسرائيليين"
+     },
+     "at": "01:03",
+     "length": "2:45"
+    },
+    {
+     "channel": "i24NEWS English",
+     "title": {
+      "en": "US and Israel launch major operation against Iranian regime",
+      "ar": "الولايات المتحدة وإسرائيل تطلقان عملية كبرى ضد النظام الإيراني"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=w7r-Nlemzjc",
+     "speaker": {
+      "en": "i24NEWS anchor",
+      "ar": "مذيع i24NEWS"
+     },
+     "quote": {
+      "en": "The Israel airports authority has suspended all civil aviation operations",
+      "ar": "علّقت سلطة المطارات الإسرائيلية كل عمليات الطيران المدني"
+     },
+     "at": "02:12",
+     "length": "2:59"
+    }
+   ],
+   "watch": {
+    "en": "An attack or foiled plot against an Israeli or Jewish target outside Israel, or a heavier Iranian salvo causing impacts.",
+    "ar": "هجوم أو مخطط محبَط ضد هدف إسرائيلي أو يهودي خارج إسرائيل، أو رشقة إيرانية أثقل تُحدث إصابات مباشرة."
+   }
+  },
+  {
+   "id": "20270102-R2-lebanon-hezbollah-entry-decisive-no-sign-yet",
+   "time": "2027-01-02T09:26:24Z",
+   "round": "R2",
+   "theater": "lebanon",
+   "confidence": "moderate",
+   "head": {
+    "en": "Whether Hezbollah enters the war is now the decisive variable for Lebanon: Israel has reinforced its northern border and kept striking in Lebanon, but in the first hours no sign of the party joining was reported.",
+    "ar": "بات دخول حزب الله الحرب أو عدمه المتغيّر الحاسم للبنان: عزّزت إسرائيل حدودها الشمالية وواصلت ضرباتها في لبنان، لكن لم تُسجَّل في الساعات الأولى أي إشارة إلى انخراط الحزب."
+   },
+   "text": {
+    "en": "DW's Jerusalem correspondent Tania Krämer said the Israeli military had \"reinforced, as they put it, their northern border\" and \"have been carrying out strikes in Lebanon as well\", adding that the Houthis could also join but \"so far, we haven't seen any indication that this is happening\". BBC's Jerusalem correspondent reported Israel reinforcing its presence along the northern border. Al Jadeed reported Prime Minister Nawaf Salam's call to keep the country out of the regional conflict, and an unnamed analyst on Al Araby said he could not rule out Hezbollah's involvement. Our assessment: Israel is positioned to punish entry quickly, and Hezbollah, already facing the army over its road campaign, would risk a fight at home and on the border at once, which argues for restraint unless Tehran orders otherwise.",
+    "ar": "قالت مراسلة DW في القدس تانيا كريمر إن الجيش الإسرائيلي «عزّز، بحسب تعبيره، حدوده الشمالية» و«ينفّذ أيضاً ضربات في لبنان»، مضيفةً أن الحوثيين قد ينضمّون أيضاً، لكن «حتى الآن لم نرَ أي مؤشّر على حدوث ذلك». وأفاد مراسل BBC في القدس بأن إسرائيل عزّزت وجودها على طول الحدود الشمالية. ونقلت «الجديد» دعوة رئيس الحكومة نواف سلام إلى تحييد البلاد عن الصراع الإقليمي، وقال محلّل لم يُذكر اسمه على «العربي» إنه لا يستبعد انخراط حزب الله. تقديرنا: إسرائيل في وضع يتيح لها معاقبة أي دخول بسرعة، وحزب الله الذي يواجه الجيش أصلاً بسبب حملة قطع الطرق سيخاطر بمعركة في الداخل وعلى الحدود معاً، ما يرجّح ضبط النفس ما لم تأمر طهران بغير ذلك."
+   },
+   "basis": [
+    {
+     "channel": "DW News",
+     "title": {
+      "en": "LIVE: US and Israel strike Iran - how far will this go?",
+      "ar": "مباشر: الولايات المتحدة وإسرائيل تضربان إيران، إلى أين يمضي ذلك؟"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=B17rqHdRpdM",
+     "speaker": {
+      "en": "Tania Krämer, DW correspondent in Jerusalem",
+      "ar": "تانيا كريمر، مراسلة DW في القدس"
+     },
+     "quote": {
+      "en": "So far, we haven't seen any indication that this is happening,",
+      "ar": "حتى الآن لم نرَ أي مؤشّر على حدوث ذلك،"
+     },
+     "at": "15:45",
+     "length": "29:39"
+    },
+    {
+     "channel": "BBC News",
+     "title": {
+      "en": "US dropped 'Mother of All Bombs' on Iran in joint attack with Israel",
+      "ar": "الولايات المتحدة ألقت «أمّ القنابل» على إيران في هجوم مشترك مع إسرائيل"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=Sh9dYahU2Oo",
+     "speaker": {
+      "en": "BBC correspondent in Jerusalem",
+      "ar": "مراسل BBC في القدس"
+     },
+     "quote": {
+      "en": "And the Israeli military have said that they're operating on multiple fronts, that they're reinforcing their navy and reinforcing other military capabilities in the country and their presence along the country's northern border.",
+      "ar": "وقال الجيش الإسرائيلي إنه يعمل على جبهات متعدّدة ويعزّز بحريته وقدرات عسكرية أخرى ووجوده على طول الحدود الشمالية للبلاد."
+     },
+     "at": "02:26",
+     "length": "17:51"
+    },
+    {
+     "channel": "AL Jadeed News",
+     "title": {
+      "en": "US-Israeli attack on Iran: Al Jadeed live coverage",
+      "ar": "هجوم أميركي - إسرائيلي على إيران.. الجديد في مواكبة مباشرة"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=n7Qz3cAbvIQ",
+     "speaker": {
+      "en": "Al Jadeed anchor",
+      "ar": "مذيع «الجديد»"
+     },
+     "quote": {
+      "en": "Prime Minister Nawaf Salam called for keeping the country out of the regional conflict.",
+      "ar": "حيث دعا رئيس الحكومه نواف سلام الى تحييد البلاد عن الصراع الاقليمي"
+     },
+     "at": "02:35",
+     "length": "51:14"
+    },
+    {
+     "channel": "Al Araby TV News",
+     "title": {
+      "en": "Israel declares alert on all fronts and warns Hezbollah; the new US account upends calculations",
+      "ar": "إسرائيل تعلن الاستنفار على كافة الجبهات وتحذر حزب الله.. والرواية الأميركية الجديدة تقلب الحسابات!"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=TW2L4th5tpM",
+     "speaker": {
+      "en": "Al Araby TV host",
+      "ar": "مقدّم «العربي»"
+     },
+     "quote": {
+      "en": "Israel is now announcing alert status on all fronts.",
+      "ar": "يعني الان الاسرائيليون يعلنون حاله استنفار على كل الجبهات"
+     },
+     "at": "00:00",
+     "length": "2:54"
+    }
+   ],
+   "watch": {
+    "en": "A Hezbollah statement or fire from south Lebanon, or an Israeli strike on Beirut's southern suburbs in the coming days.",
+    "ar": "بيان لحزب الله أو إطلاق نار من جنوب لبنان، أو ضربة إسرائيلية على الضاحية الجنوبية لبيروت في الأيام المقبلة."
+   }
+  },
+  {
+   "id": "20270102-R2-saudi-riyadh-from-mediator-to-injured-party",
+   "time": "2027-01-02T09:26:24Z",
+   "round": "R2",
+   "theater": "saudi",
+   "confidence": "moderate",
+   "head": {
+    "en": "Riyadh has moved from mediator to injured party: its defence ministry says the Kingdom was attacked and reserves the right to respond, undercutting Tehran's bet that Gulf states would press Washington to stop.",
+    "ar": "انتقلت الرياض من موقع الوسيط إلى موقع المتضرّر: تقول وزارة الدفاع إن المملكة تعرّضت لاعتداء وإنها تحتفظ بحق الردّ، ما يُضعف رهان طهران على أن تضغط دول الخليج على واشنطن للتوقّف."
+   },
+   "text": {
+    "en": "Saudi Al Ekhbariya reported the Kingdom's call to end the escalation and return to diplomacy, citing Qatari and Pakistani mediation. It then read a Foreign Ministry statement condemning \"hostile attacks\" that came \"despite the Kingdom's efforts\" to spare Iran the consequences of escalation, and quoted Defence Ministry spokesman Major General Turki al-Maliki as saying the aggression \"cannot be justified\" and that the Kingdom \"reserves the right to respond\". On CNN, retired Colonel Cedric Leighton said Iran hopes spillover prompts Gulf pressure on Washington: \"I don't know if they'll be successful with that.\" Our assessment: by hitting Saudi soil Tehran has turned the state best placed to press for restraint into one with its own grievance; the 7 January GCC summit in Riyadh will show any joint Gulf line.",
+    "ar": "أفادت قناة «الإخبارية» السعودية بأن المملكة تابعت التصعيد «بقلق بالغ» ودعت إلى العودة إلى المسار الدبلوماسي وأشارت إلى وساطة قطر وباكستان. ثم تلت بياناً لوزارة الخارجية يدين «الهجمات المعادية» التي أتت «رغم الجهود التي بذلتها المملكة» لتجنيب إيران انعكاسات التصعيد، ونقلت عن المتحدث باسم وزارة الدفاع اللواء الركن تركي المالكي أن الاعتداء «لا يمكن تبريره» وأن المملكة «تحتفظ بحق الرد». وقال العقيد المتقاعد سيدريك لايتون على CNN إن أمل إيران أن يدفع اتساع الصراع دول الخليج إلى الضغط على واشنطن: «لا أعرف إن كانوا سينجحون في ذلك». تقديرنا: بضرب الأراضي السعودية حوّلت طهران الدولة الأقدر على الدفع نحو التهدئة إلى دولة لها مظلوميتها الخاصة، وقمة مجلس التعاون في الرياض في 7 كانون الثاني هي المكان الذي سيظهر فيه موقف خليجي مشترك."
+   },
+   "basis": [
+    {
+     "channel": "Saudi Al Ekhbariya",
+     "title": {
+      "en": "The Kingdom follows with grave concern the current escalation between the United States and Iran",
+      "ar": "المملكة تتابع بقلق بالغ التصعيد الجاري حاليا بين الولايات المتحدة وإيران"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=5DEDVvdPZ_M",
+     "speaker": {
+      "en": "Al Ekhbariya newsreader, reporting the Saudi statement",
+      "ar": "مذيع «الإخبارية» ناقلاً البيان السعودي"
+     },
+     "quote": {
+      "en": "The Kingdom calls for ending escalation and returning to diplomacy.",
+      "ar": "المملكه الى انهاء التصعيد والعوده الى المسار الدبلوماسي"
+     },
+     "at": "00:09",
+     "length": "0:29"
+    },
+    {
+     "channel": "Saudi Al Ekhbariya",
+     "title": {
+      "en": "The Kingdom affirms its right to take all necessary measures to preserve its security and protect its territory, airspace and citizens",
+      "ar": "المملكة تؤكد حقها باتخاذ كل ما يلزم من إجراءات للحفاظ على أمنها وحماية أراضيها وأجوائها ومواطنيها"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=YcOXZof6XSA",
+     "speaker": {
+      "en": "Al Ekhbariya newsreader, reading the Foreign Ministry statement",
+      "ar": "مذيع «الإخبارية» تالياً بيان وزارة الخارجية"
+     },
+     "quote": {
+      "en": "The hostile attacks came despite the Kingdom's efforts.",
+      "ar": "الهجمات المعاديه اتت رغم الجهود التي بذلتها المملكه"
+     },
+     "at": "00:15",
+     "length": "0:28"
+    },
+    {
+     "channel": "Saudi Al Ekhbariya",
+     "title": {
+      "en": "Defence Ministry: the brutal aggression against the Kingdom is a flagrant violation of the law and of good-neighbourliness and cannot be justified",
+      "ar": "وزارة الدفاع: الاعتداء الغاشم على المملكة انتهاك صارخ للقانون ومبادئ حسن الجوار ولا يمكن تبريره."
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=VTyqLQaSHRM",
+     "speaker": {
+      "en": "Major General Turki al-Maliki, Defence Ministry spokesman (as reported)",
+      "ar": "اللواء الركن تركي المالكي، المتحدث باسم وزارة الدفاع (كما نُقل)"
+     },
+     "quote": {
+      "en": "Citizens and residents, and he affirmed the Kingdom reserves the right to respond.",
+      "ar": "المواطنين والمقيمين واكد ايضا احتفاظ المملكه بحق الرد"
+     },
+     "at": "00:24",
+     "length": "0:34"
+    },
+    {
+     "channel": "CNN",
+     "title": {
+      "en": "US drops largest non-nuclear bomb on Iran: Retired colonel reacts",
+      "ar": "الولايات المتحدة تلقي أكبر قنبلة غير نووية على إيران: عقيد متقاعد يعلّق"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=HnjTPZRb344",
+     "speaker": {
+      "en": "Cedric Leighton, retired US Air Force colonel, CNN analyst",
+      "ar": "سيدريك لايتون، عقيد متقاعد في سلاح الجو الأميركي ومحلّل في CNN"
+     },
+     "quote": {
+      "en": "I don't know if they'll be successful with that",
+      "ar": "لا أعرف إن كانوا سينجحون في ذلك"
+     },
+     "at": "02:59",
+     "length": "18:26"
+    }
+   ],
+   "watch": {
+    "en": "The final statement of the GCC summit in Riyadh on 7 January, and any Saudi military step described as a response.",
+    "ar": "البيان الختامي لقمة مجلس التعاون في الرياض في 7 كانون الثاني، وأي خطوة عسكرية سعودية تُقدَّم على أنها ردّ."
+   }
+  },
+  {
+   "id": "20270102-R2-iraq-neutrality-strained-army-sites-hit",
+   "time": "2027-01-02T09:26:24Z",
+   "round": "R2",
+   "theater": "iraq",
+   "confidence": "moderate",
+   "head": {
+    "en": "Iraq's neutrality is eroding on two fronts: its defence ministry reports army positions struck, and a Baghdad security analyst argues the Iran-aligned factions will not stay out whatever Hadi al-Amiri promised Tehran.",
+    "ar": "يتآكل حياد العراق على جبهتين: تعلن وزارة الدفاع استهداف مواقع للجيش، ويرى محلّل أمني في بغداد أن الفصائل الموالية لإيران لن تبقى خارج المعركة أيّاً كان ما وعد به هادي العامري طهران."
+   },
+   "text": {
+    "en": "One News reported the Iraqi Defence Ministry saying army sites were targeted, \"a flagrant violation of Iraq's sovereignty\", and that the attacks \"will not undermine the army's resolve\"; the channel's headline gives three soldiers killed and 14 wounded at an army headquarters in Rutba, figures attributed to the ministry. On the same channel, national-security specialist Dhafer al-Shammari said al-Amiri \"affirmed during his recent visit to Tehran\" that Iraq would not allow Iran to be targeted, and questioned whether anyone believes al-Amiri \"or those with him in ideological militias\" would stay neutral. Our assessment: strikes on army positions, not only faction bases, press Prime Minister al-Zaidi to choose between his army's interests and the factions'. Who struck Rutba is not established, and the pledge to Rezaei is the analyst's claim.",
+    "ar": "نقلت One News عن وزارة الدفاع العراقية أن مواقع للجيش استُهدفت، وأن ذلك «انتهاك صارخ لسيادة العراق» وأن الاعتداءات «لن تنال من عزيمة الجيش»، ويذكر عنوان القناة مقتل ثلاثة جنود وإصابة 14 في مقرّ للجيش في الرطبة، وهي أرقام منسوبة إلى الوزارة. وعلى القناة نفسها قال المتخصص في الأمن القومي ظافر الشمري إن العامري «أكد في زيارته الأخيرة لطهران» أن العراق لن يسمح باستهداف إيران، متسائلاً من يصدّق أن العامري «أو من معه من الميليشيات العقائدية» سيلتزمون الحياد. تقديرنا: استهداف مواقع الجيش لا مقار الفصائل وحدها يضغط على رئيس الوزراء الزيدي للاختيار بين مصلحة جيشه ومصلحة الفصائل. الجهة التي ضربت الرطبة غير محدّدة، والتعهّد لرضائي ادعاء المحلّل."
+   },
+   "basis": [
+    {
+     "channel": "One News Iraq",
+     "title": {
+      "en": "Iraqi Defence Ministry announces 3 soldiers killed and 14 wounded in an air strike on an army headquarters in Rutba",
+      "ar": "وزارة الدفاع العراقية تعلن استشهاد 3 جنود وإصابة 14 آخرين إثر قصف جوي استهدف مقراً للجيش في الرطبة"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=EdikRXbYmQY",
+     "speaker": {
+      "en": "One News anchor, reporting the Iraqi Defence Ministry",
+      "ar": "مذيع One News ناقلاً بيان وزارة الدفاع العراقية"
+     },
+     "quote": {
+      "en": "A flagrant violation of Iraq's sovereignty.",
+      "ar": "انتهاكا صارخا لسياده العراق"
+     },
+     "at": "00:22",
+     "length": "0:46"
+    },
+    {
+     "channel": "One News Iraq",
+     "title": {
+      "en": "National security specialist Dhafer al-Shammari: al-Amiri assured Mohsen Rezaei that Iraq will not allow Iran to be targeted",
+      "ar": "المتخصص في الأمن القومي ظافر الشمري: العامري أكد لمحسن رضائي أن العراق لن يسمح باستهداف إيران"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=nqB6GnCdl3A",
+     "speaker": {
+      "en": "Dhafer al-Shammari, national-security specialist",
+      "ar": "ظافر الشمري، متخصص في الأمن القومي"
+     },
+     "quote": {
+      "en": "Anyone would believe that al-Amiri or those with him in ideological militias...",
+      "ar": "يصدق احد ان العامري او من معه من الميليشيات العقائديه"
+     },
+     "at": "00:31",
+     "length": "1:29"
+    }
+   ],
+   "watch": {
+    "en": "An official Iraqi attribution of the Rutba strike, and any faction statement announcing attacks on US forces.",
+    "ar": "نسب عراقي رسمي لضربة الرطبة، وأي بيان لفصيل يعلن هجمات على القوات الأميركية."
+   }
+  },
+  {
+   "id": "20270102-R2-ukraine-breach-record-before-third-pause",
+   "time": "2027-01-02T09:26:24Z",
+   "round": "R2",
+   "theater": "ukraine",
+   "confidence": "low",
+   "head": {
+    "en": "Kyiv is building a record of Russian breaches before the third and last planned pause, reporting almost 10,000 violations in 48 hours, which makes a lasting truce around Orthodox Christmas unlikely.",
+    "ar": "تبني كييف سجلاً للخروقات الروسية قبل الهدنة الثالثة والأخيرة المقرّرة، إذ تتحدّث عن نحو 10 آلاف خرق في 48 ساعة، ما يجعل هدنة دائمة حول عيد الميلاد الأرثوذكسي غير مرجّحة."
+   },
+   "text": {
+    "en": "Ukraine's TSN reported that \"the second of three planned ceasefires is behind us\", that Russians violated it \"almost 10,000 times\", citing the General Staff, and that a third \"and last of the planned\" pauses is to follow; it also relayed President Volodymyr Zelenskyy's reading of Moscow's motives as given to The Atlantic. Our assessment: the count, which is Kyiv's and not independently reconciled, is aimed at showing Washington that short pauses serve Russia's positions; the 6–8 January window reported for the Orthodox Christmas pause will test whether long-range strikes stop. Moscow publishes its own breach counts, so neither side's figure settles who is keeping the truce.",
+    "ar": "أفادت قناة TSN الأوكرانية بأن «الهدنة الثانية من ثلاث هدن مقرّرة انتهت»، وبأن الروس خرقوها «نحو 10 آلاف مرة» نقلاً عن هيئة الأركان العامة، وبأن هدنة ثالثة «والأخيرة من الهدن المقرّرة» ستليها، كما نقلت قراءة الرئيس فولوديمير زيلينسكي لدوافع موسكو كما عرضها لمجلة The Atlantic. تقديرنا: هذا العدد، وهو رقم كييف غير المدقّق بشكل مستقل، يهدف إلى إقناع واشنطن بأن الهدن القصيرة تخدم مواقع روسيا، ونافذة 6 إلى 8 كانون الثاني المطروحة لهدنة الميلاد الأرثوذكسي ستختبر ما إذا كانت الضربات البعيدة المدى ستتوقّف. وتنشر موسكو أرقامها الخاصة عن الخروقات، فلا يحسم رقم أيّ من الطرفين من يلتزم الهدنة."
+   },
+   "basis": [
+    {
+     "channel": "ТСН",
+     "title": {
+      "en": "Why does Putin want a truce and what does Trump have to do with it? Almost 10,000 violations in 48 hours",
+      "ar": "لماذا يريد بوتين الهدنة وما علاقة ترامب؟ نحو 10 آلاف خرق في 48 ساعة"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=7brSTLzrz4Y",
+     "speaker": {
+      "en": "TSN newsreader, citing Ukraine's General Staff",
+      "ar": "مذيع TSN نقلاً عن هيئة الأركان الأوكرانية"
+     },
+     "quote": {
+      "en": "Russians violated the ceasefire almost 10,000 times.",
+      "ar": "خرق الروس وقف إطلاق النار نحو 10 آلاف مرة."
+     },
+     "at": "00:41",
+     "length": "1:38"
+    }
+   ],
+   "watch": {
+    "en": "Kremlin and Kyiv confirmation of the Orthodox Christmas pause dates, and whether long-range strikes stop on 6–8 January.",
+    "ar": "تأكيد الكرملين وكييف لمواعيد هدنة الميلاد الأرثوذكسي، وما إذا كانت الضربات البعيدة المدى ستتوقّف بين 6 و8 كانون الثاني."
+   }
+  },
+  {
+   "id": "20270102-R2-markets-brent-channel-reopening-test",
+   "time": "2027-01-02T09:26:24Z",
+   "round": "R2",
+   "theater": "markets",
+   "confidence": "low",
+   "head": {
+    "en": "Brent crude is the channel through which the renewed Iran war will reach global inflation, and the reopening of regular trading after the weekend, rather than futures indications, will show the size of the shock.",
+    "ar": "خام برنت هو القناة التي ستنقل حرب إيران المتجدّدة إلى التضخم العالمي، وإعادة فتح التداول المنتظم بعد عطلة نهاية الأسبوع، لا مؤشرات العقود الآجلة، هي التي ستكشف حجم الصدمة."
+   },
+   "text": {
+    "en": "On CNN Brasil, international business specialist Beny Fard said what he was following were \"futures markets\", that the indicator of inflationary pressure \"tends to be a barrel of Brent oil\", and that oil and transport costs \"directly affect the cost of practically everything around us\". Our assessment: with Hormuz traffic already well below normal, a sustained Brent rise would pass into fuel and freight prices within weeks, strengthening the cost argument against the war in Washington and squeezing importers in Europe and Asia. Alternative reading: a market expected to be oversupplied in 2027 absorbs the shock if Gulf export terminals are spared.",
+    "ar": "قال المتخصص في الأعمال الدولية بيني فارد على CNN Brasil إن ما يتابعه هو «أسواق العقود الآجلة»، وإن مؤشر الضغط التضخمي «يميل إلى أن يكون برميل خام برنت»، وإن كلفة النفط والنقل «تؤثّر مباشرة في كلفة كل ما يحيط بنا تقريباً». تقديرنا: مع تراجع حركة الملاحة في هرمز أصلاً إلى ما دون مستواها الطبيعي بكثير، فإن ارتفاعاً مستداماً في برنت سينتقل إلى أسعار الوقود والشحن خلال أسابيع، ما يعزّز حجّة الكلفة ضد الحرب في واشنطن ويضغط على المستوردين في أوروبا وآسيا. القراءة البديلة: سوق يُتوقَّع أن تشهد فائضاً في المعروض عام 2027 قد تمتصّ الصدمة إذا بقيت محطات التصدير الخليجية بمنأى عن الضربات."
+   },
+   "basis": [
+    {
+     "channel": "CNN Brasil",
+     "title": {
+      "en": "Iran: decentralisation of power makes regime change harder, says specialist",
+      "ar": "إيران: لامركزية السلطة تصعّب تغيير النظام، بحسب متخصص"
+     },
+     "date": "2 Jan 2027",
+     "url": "https://www.youtube.com/watch?v=-Z0FFdTL1eE",
+     "speaker": {
+      "en": "Beny Fard, international business specialist",
+      "ar": "بيني فارد، متخصص في الأعمال الدولية"
+     },
+     "quote": {
+      "en": "The inflation-pressure indicator tends to be a barrel of Brent oil.",
+      "ar": "يميل مؤشر الضغط التضخمي إلى أن يكون برميل خام برنت."
+     },
+     "at": "00:51",
+     "length": "19:44"
+    }
+   ],
+   "watch": {
+    "en": "Brent's move at the Monday open, and any strike on Gulf export terminals or Hormuz shipping.",
+    "ar": "حركة برنت عند افتتاح يوم الإثنين، وأي ضربة على محطات التصدير الخليجية أو الملاحة في هرمز."
+   }
+  },
   {
    "id": "20270102-R1-lebanon-roadblock-ban-firm-posture",
    "time": "2027-01-02T00:26:54Z",
