@@ -1,6 +1,78 @@
 {
- "updated": "2027-01-01T22:08:17Z",
+ "updated": "2027-01-02T00:07:44Z",
  "items": [
+  {
+   "id": "20270101-2358-idf-confirms-joint-strikes",
+   "time": "2027-01-01T23:58:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israel's military confirms it joined the US strikes on military assets in central and western Iran, aiming to degrade the nuclear program, and restricts gatherings until 20:00 on 3 January.",
+   "ar": "الجيش الإسرائيلي يؤكد مشاركته في الضربات الأميركية على أهداف عسكرية في وسط إيران وغربها بهدف إضعاف البرنامج النووي، ويقيّد التجمعات حتى الساعة 20:00 في 3 كانون الثاني.",
+   "source": {
+    "name": "CBS News",
+    "url": "https://cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran"
+   }
+  },
+  {
+   "id": "20270101-2348-iran-fires-missiles-israel",
+   "time": "2027-01-01T23:48:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's armed forces fire missiles at the 'American-Zionist enemy', Tasnim news agency says, as sirens sound across Israel.",
+   "ar": "القوات المسلحة الإيرانية تطلق صواريخ على «العدو الأميركي-الصهيوني» وفق وكالة تسنيم، فيما تدوّي صفارات الإنذار في أنحاء إسرائيل.",
+   "source": {
+    "name": "dpa",
+    "url": "https://www.yahoo.com/news/world/articles/iran-launches-retaliatory-strikes-response-234831220.html"
+   }
+  },
+  {
+   "id": "20270101-2339-strikes-targeted-mojtaba-khamenei",
+   "time": "2027-01-01T23:39:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "US officials tell CBS News the strikes targeted Supreme Leader Mojtaba Khamenei, along with commanders, missile sites and air defences; his status is unclear.",
+   "ar": "مسؤولون أميركيون يقولون لشبكة CBS إن الضربات استهدفت المرشد مجتبى خامنئي إلى جانب قادة ومواقع صواريخ ودفاعات جوية، ومصيره غير واضح.",
+   "source": {
+    "name": "CBS News",
+    "url": "https://cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran"
+   }
+  },
+  {
+   "id": "20270101-2328-trump-confirms-iran-strikes",
+   "time": "2027-01-01T23:28:00Z",
+   "theater": "usa",
+   "status": "confirmed",
+   "en": "President Trump confirms a US 'missile, aerial, and drone attack' on Iran and warns the US will obliterate Iran's energy and infrastructure if Tehran retaliates.",
+   "ar": "الرئيس ترامب يؤكد تنفيذ هجوم أميركي «صاروخي وجوي وبالمسيّرات» على إيران، ويحذّر من أن واشنطن ستدمّر منشآت الطاقة والبنى التحتية الإيرانية إذا ردّت طهران.",
+   "source": {
+    "name": "Axios",
+    "url": "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes"
+   }
+  },
+  {
+   "id": "20270101-2319-israel-closes-airspace",
+   "time": "2027-01-01T23:19:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israeli Transportation Minister Keren Turner closes Israel's airspace and suspends all passenger flights, as precautionary sirens sound nationwide after the strikes on Iran.",
+   "ar": "وزيرة النقل الإسرائيلية كيرين تيرنر تعلن إغلاق المجال الجوي وتعليق كل الرحلات المدنية، فيما دوّت صفارات الإنذار احترازياً في أنحاء إسرائيل بعد الضربات على إيران.",
+   "source": {
+    "name": "The Jerusalem Post",
+    "url": "https://www.jpost.com/israel-news/article-920068"
+   }
+  },
+  {
+   "id": "20270101-2250-us-israel-strike-iran",
+   "time": "2027-01-01T22:50:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "The United States and Israel launch a new round of air strikes on Iran, the first in more than three months, with explosions reported in Tehran, Karaj, Qom and Mashhad.",
+   "ar": "الولايات المتحدة وإسرائيل تشنّان جولة جديدة من الغارات الجوية على إيران، هي الأولى منذ أكثر من ثلاثة أشهر، مع انفجارات في طهران وكرج وقم ومشهد.",
+   "source": {
+    "name": "CNN",
+    "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+   }
+  },
   {
    "id": "20270101-2040-rezaei-warns-economic-crisis",
    "time": "2027-01-01T20:40:00Z",
@@ -1348,66 +1420,6 @@
    "source": {
     "name": "AFP via Gulf News",
     "url": "https://gulfnews.com/world/americas/trump-says-rubio-having-extremely-good-talks-with-cuba-1.500800046"
-   }
-  },
-  {
-   "id": "20261229-2339-houthis-claim-saudi-energy-attacks",
-   "time": "2026-12-29T23:39:00Z",
-   "theater": "saudi",
-   "status": "reported",
-   "en": "Yemen's Houthis say they attacked energy facilities in Najran and Jazan and an Aramco pumping station east of Yanbu, and urge evacuation of seven Saudi Red Sea ports; no Saudi confirmation, Reuters reports.",
-   "ar": "يقول الحوثيون في اليمن إنهم هاجموا منشآت طاقة في نجران وجازان ومحطة ضخ لأرامكو شرق ينبع، ويدعون إلى إخلاء سبعة موانئ سعودية على البحر الأحمر، من دون تأكيد سعودي، وفق رويترز.",
-   "source": {
-    "name": "Reuters",
-    "url": "https://kfgo.com/2026/12/29/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia/"
-   }
-  },
-  {
-   "id": "20261229-2332-us-embassy-riyadh-alert",
-   "time": "2026-12-29T23:32:00Z",
-   "theater": "saudi",
-   "status": "confirmed",
-   "en": "The US Embassy in Riyadh urges Americans across the Middle East to stay highly alert, citing a higher risk of Houthi armed attacks and Iranian efforts to target US officials and facilities.",
-   "ar": "السفارة الأميركية في الرياض تدعو الأميركيين في الشرق الأوسط إلى أقصى درجات الحذر، مشيرة إلى ارتفاع خطر هجمات الحوثيين ومساعي إيران لاستهداف مسؤولين ومنشآت أميركية.",
-   "source": {
-    "name": "US Embassy Riyadh, per Middle East Eye",
-    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-mission-saudi-issues-security-alert-americans-middle-east"
-   }
-  },
-  {
-   "id": "20261229-2323-vance-alon-three-hour-iran-talks",
-   "time": "2026-12-29T23:23:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Vice President Vance and Israeli National Security Council chief Nitzan Alon held three hours of 'in-depth and serious' talks on Iran in Ohio, joined by Joint Chiefs vice chair Gen. Christopher Mahoney, per Axios.",
-   "ar": "نائب الرئيس فانس ورئيس مجلس الأمن القومي الإسرائيلي نيتسان ألون عقدا محادثات «معمّقة وجدية» حول إيران استمرت ثلاث ساعات في أوهايو، بمشاركة نائب رئيس هيئة الأركان المشتركة الجنرال كريستوفر ماهوني، بحسب أكسيوس.",
-   "source": {
-    "name": "Axios via Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/talks-between-vance-and-nsc-chair-last-3-hours-are-in-depth-and-serious-report"
-   }
-  },
-  {
-   "id": "20261229-2258-baghaei-warns-seoul-cheonghae",
-   "time": "2026-12-29T22:58:00Z",
-   "theater": "iran",
-   "status": "confirmed",
-   "en": "Iranian Foreign Ministry spokesman Esmaeil Baghaei says South Korea 'will be held responsible for the consequences' of widening its Cheonghae naval unit's mission towards the Strait of Hormuz.",
-   "ar": "المتحدث باسم الخارجية الإيرانية إسماعيل بقائي يقول إن كوريا الجنوبية «ستتحمّل مسؤولية عواقب» توسيع مهمة وحدة تشونغهاي البحرية باتجاه مضيق هرمز.",
-   "source": {
-    "name": "Middle East Eye",
-    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-south-korea-over-decision-expand-naval-mission-near-hormuz"
-   }
-  },
-  {
-   "id": "20261229-2215-russia-ballistic-missiles-kyiv-pre-truce",
-   "time": "2026-12-29T22:15:00Z",
-   "theater": "ukraine",
-   "status": "confirmed",
-   "en": "Russian missiles and drones hit Kyiv overnight before the New Year truce, injuring 6 people including a minor and damaging a kindergarten, Ukraine's emergency service says; 1 person was killed in nearby Brovary.",
-   "ar": "أصابت صواريخ ومسيّرات روسية كييف ليلاً قبل هدنة رأس السنة، ما أدى إلى إصابة 6 أشخاص بينهم قاصر وتضرر روضة أطفال، بحسب خدمة الطوارئ الأوكرانية، فيما قُتل شخص في بروفاري المجاورة.",
-   "source": {
-    "name": "The New Voice of Ukraine",
-    "url": "https://english.nv.ua/nation/russia-s-dec-30-attack-on-kyiv-damages-kindergarten-and-homes-injures-six-50671927.html"
    }
   }
  ]
