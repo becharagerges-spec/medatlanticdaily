@@ -1,6 +1,66 @@
 {
- "updated": "2027-01-02T13:07:31Z",
+ "updated": "2027-01-02T14:08:29Z",
  "items": [
+  {
+   "id": "20270102-1350-abdollahi-vows-retaliation",
+   "time": "2027-01-02T13:50:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iran's armed forces chief, Maj. Gen. Ali Abdollahi, vows 'intense and devastating attacks' in retaliation for the US and Israeli strikes.",
+   "ar": "رئيس الأركان الإيرانية اللواء علي عبداللهي يتوعّد بـ«هجمات مكثفة ومدمّرة» ردًا على الضربات الأميركية والإسرائيلية.",
+   "source": {
+    "name": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+   }
+  },
+  {
+   "id": "20270102-1337-aref-prolonged-fight",
+   "time": "2027-01-02T13:37:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "Iran's First Vice President Mohammad Reza Aref orders officials to prepare for a prolonged fight, state broadcaster IRIB reports.",
+   "ar": "النائب الأول للرئيس الإيراني محمد رضا عارف يأمر المسؤولين بالاستعداد لمواجهة طويلة، بحسب التلفزيون الرسمي الإيراني.",
+   "source": {
+    "name": "AP via CBS News",
+    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+   }
+  },
+  {
+   "id": "20270102-1330-egypt-deep-concern",
+   "time": "2027-01-02T13:30:00Z",
+   "theater": "mideast",
+   "status": "confirmed",
+   "en": "Egypt's Foreign Ministry expresses 'deep concern' over the escalation with Iran and calls for an immediate halt to hostilities.",
+   "ar": "وزارة الخارجية المصرية تعرب عن «قلق بالغ» من التصعيد مع إيران وتدعو إلى وقف فوري للأعمال العدائية.",
+   "source": {
+    "name": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+   }
+  },
+  {
+   "id": "20270102-1309-hezbollah-condemns-strikes",
+   "time": "2027-01-02T13:09:00Z",
+   "theater": "lebanon",
+   "status": "confirmed",
+   "en": "Hezbollah condemns 'barbaric Israeli-American aggression' against Iran and declares 'full solidarity' with Tehran, without announcing any military action, AFP reports.",
+   "ar": "حزب الله يدين «العدوان الإسرائيلي الأميركي الهمجي» على إيران ويعلن «التضامن الكامل» معها، من دون الإعلان عن أي تحرّك عسكري، بحسب وكالة فرانس برس.",
+   "source": {
+    "name": "AFP via Arab News",
+    "url": "https://www.arabnews.com/middle-east/hezbollah-condemns-israeli-american-aggression-against-iran-3018576"
+   }
+  },
+  {
+   "id": "20270102-1303-israel-schools-closed-sunday",
+   "time": "2027-01-02T13:03:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Israel's national spokesman Daniel Hagari says schools will close nationwide on Sunday and there is no immediate chemical threat from Iran.",
+   "ar": "المتحدث الوطني الإسرائيلي دانيال هاغاري يعلن إغلاق المدارس في كل أنحاء إسرائيل يوم الأحد، ويقول إنه لا تهديد كيميائيًا فوريًا من إيران.",
+   "source": {
+    "name": "The Jerusalem Post",
+    "url": "https://www.jpost.com/israel-news/defense-news/article-920112"
+   }
+  },
   {
    "id": "20270102-1246-strikes-agreed-florida-talks",
    "time": "2027-01-02T12:46:00Z",
@@ -83,6 +143,18 @@
    "source": {
     "name": "Saudi Civil Defence via Gulf News",
     "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+   }
+  },
+  {
+   "id": "20270102-1201-qatarenergy-suspends-ports",
+   "time": "2027-01-02T12:01:00Z",
+   "theater": "gulf",
+   "status": "confirmed",
+   "en": "QatarEnergy orders all vessels, including oil and gas carriers, to leave its Ras Laffan and Mesaieed ports and suspends port operations until further notice, citing a direct threat.",
+   "ar": "قطر للطاقة تأمر جميع السفن، ومنها ناقلات النفط والغاز، بمغادرة مينائي رأس لفان ومسيعيد فورًا وتعلّق العمليات فيهما حتى إشعار آخر، بسبب «تهديد مباشر».",
+   "source": {
+    "name": "AFP via Business Recorder",
+    "url": "https://www.brecorder.com/news/40456471/qatarenergy-suspends-all-port-operations-until-further-notice"
    }
   },
   {
@@ -645,6 +717,18 @@
    "source": {
     "name": "Gulf News",
     "url": "https://gulfnews.com/business/aviation/emirates-suspends-dubai-check-in-cancels-23-flights-as-iran-war-escalates-full-list-1.500803107"
+   }
+  },
+  {
+   "id": "20270102-0427-cyprus-missile-alert",
+   "time": "2027-01-02T04:27:00Z",
+   "theater": "europe",
+   "status": "reported",
+   "en": "Cyprus tells Limassol residents to take cover over an aerial threat; a Cypriot defence source tells Politis 2 Iranian missiles fell into the sea and a US aircraft downed a third.",
+   "ar": "قبرص تطلب من سكان ليماسول الاحتماء بسبب تهديد جوي، ومصدر دفاعي قبرصي يقول لصحيفة «بوليتيس» إن صاروخين إيرانيين سقطا في البحر وإن طائرة أميركية أسقطت الثالث.",
+   "source": {
+    "name": "Politis via The Jerusalem Post",
+    "url": "https://www.jpost.com/international/article-920094"
    }
   },
   {
@@ -1710,90 +1794,6 @@
    "source": {
     "name": "National News Agency, per Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank"
-   }
-  },
-  {
-   "id": "20261231-0420-brent-jumps-iran-strike-fears",
-   "time": "2026-12-31T04:20:00Z",
-   "theater": "markets",
-   "status": "reported",
-   "en": "Brent crude rises 5.35% to $88.83 a barrel and WTI 5.5% to $80.58 on Thursday after reports that the US is weighing renewed strikes on Iran, per Euronews.",
-   "ar": "ارتفع خام برنت 5.35% إلى 88.83 دولاراً للبرميل وخام غرب تكساس 5.5% إلى 80.58 دولاراً الخميس، بعد تقارير عن دراسة واشنطن توجيه ضربات جديدة لإيران، وفق يورونيوز.",
-   "source": {
-    "name": "Euronews",
-    "url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years"
-   }
-  },
-  {
-   "id": "20261231-0420-treasury-iran-319-targets",
-   "time": "2026-12-31T04:20:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "The US Treasury says in its year-end review it has sanctioned more than 319 Iran-linked targets, including 33 vessels, since August and that Iran has loaded no crude since 25 August.",
-   "ar": "أعلنت وزارة الخزانة الأميركية في مراجعتها لنهاية العام أنها فرضت عقوبات على أكثر من 319 جهة مرتبطة بإيران، بينها 33 سفينة، منذ آب، وأن إيران لم تحمّل أي نفط خام منذ 25 آب.",
-   "source": {
-    "name": "US Treasury, per Iran International",
-    "url": "https://www.iranintl.com/en/202612317398"
-   }
-  },
-  {
-   "id": "20261231-0412-guterres-unifil-mandate-ends",
-   "time": "2026-12-31T04:12:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "UN Secretary-General Antonio Guterres pays tribute to UNIFIL as its mandate ends Thursday and a year-long withdrawal begins, calling for a full cessation of hostilities and Israel's withdrawal north of the Blue Line.",
-   "ar": "الأمين العام للأمم المتحدة أنطونيو غوتيريش يشيد بقوات اليونيفيل مع انتهاء ولايتها الخميس وبدء انسحاب يمتد عاماً، داعياً إلى وقف كامل للأعمال العدائية وانسحاب إسرائيل إلى شمال الخط الأزرق.",
-   "source": {
-    "name": "The National",
-    "url": "https://www.thenationalnews.com/news/mena/2026/12/31/guterres-pays-tribute-to-unifil-peacekeepers-as-missions-mandate-ends/"
-   }
-  },
-  {
-   "id": "20261231-0400-idf-2026-summary",
-   "time": "2026-12-31T04:00:00Z",
-   "theater": "israel",
-   "status": "confirmed",
-   "en": "Israel's military says in its 2026 summary it carried out over 10,800 strikes on more than 4,000 targets in Iran, hit over 11,700 Hezbollah targets, and no rockets were fired from Gaza.",
-   "ar": "أعلن الجيش الإسرائيلي في حصيلته لعام 2026 أنه نفّذ أكثر من 10,800 غارة على أكثر من 4,000 هدف في إيران، وضرب أكثر من 11,700 هدف لحزب الله، وأنه لم تُطلق أي صواريخ من غزة.",
-   "source": {
-    "name": "Israel Defense Forces, per The Jerusalem Post",
-    "url": "https://www.jpost.com/israel-news/defense-news/article-919881"
-   }
-  },
-  {
-   "id": "20261231-0313-trump-signs-chinese-car-ban",
-   "time": "2026-12-31T03:13:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "President Trump signs legislation banning cars from Chinese automakers from the US market through at least 2042 and extending a ban on Chinese heavy trucks and buses to 2032, Reuters reports.",
-   "ar": "الرئيس ترامب يوقّع قانوناً يحظر سيارات شركات صناعة السيارات الصينية في السوق الأميركية حتى عام 2042 على الأقل، ويمدّد حظر الشاحنات الثقيلة والحافلات الصينية حتى 2032، بحسب رويترز.",
-   "source": {
-    "name": "Reuters",
-    "url": "https://wtvbam.com/2026/12/30/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/"
-   }
-  },
-  {
-   "id": "20261231-0301-daraa-abidin-israeli-raid",
-   "time": "2026-12-31T03:01:00Z",
-   "theater": "mideast",
-   "status": "reported",
-   "en": "Syrian state TV says Israeli forces killed 1 person and wounded others in Abidin, Daraa province; Israel's military says its troops came under fire and no soldiers were hurt.",
-   "ar": "التلفزيون الرسمي السوري يقول إن القوات الإسرائيلية قتلت شخصاً وجرحت آخرين في بلدة عابدين بمحافظة درعا، فيما يقول الجيش الإسرائيلي إن جنوده تعرّضوا لإطلاق نار ولم يُصب أيّ منهم.",
-   "source": {
-    "name": "Syrian state TV, per Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog-december-31-2026/"
-   }
-  },
-  {
-   "id": "20261231-0255-trump-copper-tariff-15pct",
-   "time": "2026-12-31T02:55:00Z",
-   "theater": "usa",
-   "status": "confirmed",
-   "en": "President Trump signs a proclamation imposing a 15% import duty on refined copper from 1 January 2027, rising to 30% a year later, the White House says.",
-   "ar": "الرئيس ترامب يوقّع إعلاناً يفرض رسماً جمركياً بنسبة 15% على واردات النحاس المكرّر اعتباراً من 1 كانون الثاني 2027، يرتفع إلى 30% بعد عام، بحسب البيت الأبيض.",
-   "source": {
-    "name": "Reuters",
-    "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html"
    }
   }
  ]
