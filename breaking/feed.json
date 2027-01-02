@@ -1,6 +1,42 @@
 {
- "updated": "2027-01-02T17:08:53Z",
+ "updated": "2027-01-02T18:07:39Z",
  "items": [
+  {
+   "id": "20270102-1749-eisenkot-khamenei-opening-strike",
+   "time": "2027-01-02T17:49:00Z",
+   "theater": "israel",
+   "status": "confirmed",
+   "en": "Prime Minister Eisenkot's office says he told President Trump that Iran's Supreme Leader Mojtaba Khamenei was killed in the opening strike of the renewed offensive, per Axios and CBS News.",
+   "ar": "مكتب رئيس الوزراء آيزنكوت يقول إنه أبلغ الرئيس ترامب بأن المرشد الإيراني مجتبى خامنئي قُتل في الضربة الأولى من الهجوم المتجدد، بحسب أكسيوس وسي بي إس نيوز.",
+   "source": {
+    "name": "Axios",
+    "url": "https://www.axios.com/2027/01/02/iran-khamenei-dead-trump"
+   }
+  },
+  {
+   "id": "20270102-1732-trump-says-khamenei-dead",
+   "time": "2027-01-02T17:32:00Z",
+   "theater": "iran",
+   "status": "confirmed",
+   "en": "President Trump says on Truth Social that Supreme Leader Mojtaba Khamenei is dead along with 'numerous of his highest ranking generals'; Tehran denies his death, AP reports.",
+   "ar": "الرئيس ترامب يعلن عبر «تروث سوشال» مقتل المرشد الأعلى مجتبى خامنئي مع «عدد من كبار جنرالاته»، فيما تنفي طهران وفاته، بحسب أسوشيتد برس.",
+   "source": {
+    "name": "AP via Stars and Stripes",
+    "url": "https://www.stripes.com/theaters/middle_east/2027-01-02/trump-says-iran-leader-dead-23928495.html"
+   }
+  },
+  {
+   "id": "20270102-1659-irgc-claims-uss-paul-hamilton",
+   "time": "2027-01-02T16:59:00Z",
+   "theater": "iran",
+   "status": "reported",
+   "en": "Iran's Revolutionary Guards claim they fired missiles at the US destroyer USS Paul Hamilton about 290 km south of Chabahar; the US has not confirmed any attack or damage, per CBS News.",
+   "ar": "الحرس الثوري الإيراني يزعم أنه أطلق صواريخ على المدمّرة الأميركية «يو إس إس بول هاميلتون» على بُعد نحو 290 كلم جنوب تشابهار، ولم تؤكد واشنطن أي هجوم أو أضرار، بحسب سي بي إس نيوز.",
+   "source": {
+    "name": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+   }
+  },
   {
    "id": "20270102-1637-irgc-claims-akrotiri-alkharj",
    "time": "2027-01-02T16:37:00Z",
@@ -1758,42 +1794,6 @@
    "source": {
     "name": "Times of Israel",
     "url": "https://www.timesofisrael.com/liveblog_entry/keep-fighting-netanyahu-calls-for-another-saturday-night-anti-government-protest/"
-   }
-  },
-  {
-   "id": "20261231-1745-irgc-four-tankers-hormuz",
-   "time": "2026-12-31T17:45:00Z",
-   "theater": "iran",
-   "status": "reported",
-   "en": "Iran's Revolutionary Guards Navy says 4 oil tankers it accuses of smuggling exploded and caught fire in and around the Strait of Hormuz, and vows 'firm action' against ships using US-protected routes.",
-   "ar": "بحرية الحرس الثوري الإيراني تقول إن 4 ناقلات نفط تتهمها بالتهريب انفجرت واشتعلت فيها النيران في مضيق هرمز ومحيطه، وتتوعد بـ«إجراءات حازمة» ضد السفن التي تسلك مسارات تحميها واشنطن.",
-   "source": {
-    "name": "WANA",
-    "url": "https://wanaen.com/irgc-reports-explosions-fires-aboard-four-tankers-in-strait-of-hormuz/"
-   }
-  },
-  {
-   "id": "20261231-1736-hezbollah-roadblocks-new-years-eve",
-   "time": "2026-12-31T17:36:00Z",
-   "theater": "lebanon",
-   "status": "confirmed",
-   "en": "Hezbollah supporters block the airport road, the Ring highway, Tayyouneh and several Beirut streets on New Year's Eve; the army reopens some by force on Interior Minister Ahmad al-Hajjar's orders, AFP reports.",
-   "ar": "مناصرو حزب الله يقطعون طريق المطار والرينغ والطيونة وعدة شوارع في بيروت عشية رأس السنة، والجيش يعيد فتح بعضها بالقوة بتعليمات من وزير الداخلية أحمد الحجار، وفق وكالة فرانس برس.",
-   "source": {
-    "name": "AFP via Naharnet",
-    "url": "https://www.naharnet.com/stories/en/324764-hezbollah-supporters-block-roads-in-beirut-and-suburbs-on-new-year-s-eve"
-   }
-  },
-  {
-   "id": "20261231-1557-france-ants-data-breach",
-   "time": "2026-12-31T15:57:00Z",
-   "theater": "europe",
-   "status": "confirmed",
-   "en": "France's interior ministry says the ANTS agency, which handles ID cards, passports and driving licences, suspended its online services after a data breach that appears to have compromised personal data.",
-   "ar": "وزارة الداخلية الفرنسية تعلن أن وكالة ANTS المسؤولة عن بطاقات الهوية وجوازات السفر ورخص القيادة علّقت خدماتها الإلكترونية بعد اختراق يبدو أنه طال بيانات شخصية.",
-   "source": {
-    "name": "Reuters via Yahoo News",
-    "url": "https://uk.news.yahoo.com/frances-id-agency-suspends-services-151423057.html"
    }
   }
  ]
